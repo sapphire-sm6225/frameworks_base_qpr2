@@ -20,6 +20,7 @@ import android.content.*;
 import android.database.SQLException;
 import android.os.*;
 import android.preference.PreferenceManager;
+import android.provider.Settings;
 import android.provider.Telephony;
 import com.android.internal.telephony.*;
 import com.android.internal.telephony.gsm.stk.Service;
@@ -1282,6 +1283,8 @@ public class GSMPhone extends PhoneBase {
                 break;
 
                 case EVENT_RADIO_ON:
+                    Settings.System.putInt(mContext.getContentResolver(),
+                            Settings.System.DEVICE_PROVISIONED, 1);
                 break;
 
                 case EVENT_REGISTERED_TO_NETWORK:

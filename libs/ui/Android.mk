@@ -1,6 +1,10 @@
 LOCAL_PATH:= $(call my-dir)
 include $(CLEAR_VARS)
 
+ifeq ($(NO_PAGE_FLIP),true)
+LOCAL_CFLAGS := -DNO_PAGE_FLIP
+endif
+
 LOCAL_SRC_FILES:= \
 	BlitHardware.cpp \
 	Camera.cpp \

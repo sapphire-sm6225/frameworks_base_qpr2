@@ -64,6 +64,14 @@
 
 // ----------------------------------------------------------------------------
 
+#if !defined(KEY_KBDILLUMDOWN) && defined(KEY_SOFT1)
+#define KEY_KBDILLUMDOWN	KEY_SOFT1
+#endif
+
+#if !defined(KEY_KBDILLUMUP) && defined(KEY_SOFT2)
+#define KEY_KBDILLUMUP		KEY_SOFT2
+#endif
+
 namespace android {
 
 const int VNC_PORT = 5900;
@@ -392,7 +400,7 @@ void RFBServer::handleKeyEvent(const KeyEvent& msg)
     } else if (code>=0xFF50 && code<=0xFF58) {
         static const uint16_t map[] =
              {  KEY_HOME, KEY_LEFT, KEY_UP, KEY_RIGHT, KEY_DOWN,
-                KEY_SOFT1, KEY_SOFT2, KEY_END, 0 };
+                KEY_KBDILLUMDOWN, KEY_KBDILLUMUP, KEY_END, 0 };
         scancode = map[code & 0xF];
     } else if (code>=0xFFE1 && code<=0xFFEE) {
         static const uint16_t map[] =
@@ -413,10 +421,14 @@ void RFBServer::handleKeyEvent(const KeyEvent& msg)
         scancode = map[(code & 0x5F) - 'A'];
     } else {
         switch (code) {
+#ifdef KEY_CENTER
             case 0x0003:    scancode = KEY_CENTER;      break;
+#endif
             case 0x0020:    scancode = KEY_SPACE;       break;
+#ifdef KEY_SHARP
             case 0x0023:    scancode = KEY_SHARP;       break;
             case 0x0033:    scancode = KEY_SHARP;       break;
+#endif
             case 0x002C:    scancode = KEY_COMMA;       break;
             case 0x003C:    scancode = KEY_COMMA;       break;
             case 0x002E:    scancode = KEY_DOT;         break;
@@ -429,7 +441,9 @@ void RFBServer::handleKeyEvent(const KeyEvent& msg)
             case 0xFF1B:    scancode = KEY_BACK;        break;
             case 0xFF09:    scancode = KEY_TAB;         break;
             case 0xFF0D:    scancode = KEY_ENTER;       break;
+#ifdef KEY_STAR
             case 0x002A:    scancode = KEY_STAR;        break;
+#endif
             case 0xFFBE:    scancode = KEY_SEND;        break; // F1
             case 0xFFBF:    scancode = KEY_END;         break; // F2
             case 0xFFC0:    scancode = KEY_HOME;        break; // F3

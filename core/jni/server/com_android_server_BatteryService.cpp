@@ -44,8 +44,8 @@ namespace android {
 #define BATTERY_HEALTH_PATH "/sys/class/power_supply/battery/health"
 #define BATTERY_PRESENT_PATH "/sys/class/power_supply/battery/present"
 #define BATTERY_CAPACITY_PATH "/sys/class/power_supply/battery/capacity"
-#define BATTERY_VOLTAGE_PATH "/sys/class/power_supply/battery/batt_vol"
-#define BATTERY_TEMPERATURE_PATH "/sys/class/power_supply/battery/batt_temp"
+#define BATTERY_VOLTAGE_PATH "/sys/class/power_supply/battery/voltage_now"
+#define BATTERY_TEMPERATURE_PATH "/sys/class/power_supply/battery/temp"
 #define BATTERY_TECHNOLOGY_PATH "/sys/class/power_supply/battery/technology"
 
 struct FieldIds {

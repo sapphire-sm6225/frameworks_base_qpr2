@@ -92,7 +92,7 @@ public class WindowManagerImpl implements WindowManager {
     
     public void addViewNesting(View view, ViewGroup.LayoutParams params)
     {
-        addView(view, params, false);
+        addView(view, params, true);
     }
     
     private void addView(View view, ViewGroup.LayoutParams params, boolean nest)

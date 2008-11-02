@@ -303,7 +303,7 @@ public class SensorManager extends IRotationWatcher.Stub
                     // wait for an event
                     final int sensor_result = _sensors_data_poll(values, sensors_of_interest);
                     final int sensor_order = sensor_result & SENSOR_ORDER_MASK;
-                    final int sensor = 1 << sensor_result;
+                    final int sensor = 1 << sensor_order;
                     int accuracy = sensor_result>>>SENSOR_STATUS_SHIFT;
 
                     if ((sensors_of_interest & sensor)!=0) {

@@ -180,7 +180,7 @@ public class GpsLocationProvider extends LocationProviderImpl {
             mProperties.load(stream);
             stream.close();
         } catch (IOException e) {
-            Log.e(TAG, "Could not open GPS configuration file " + PROPERTIES_FILE, e);
+            Log.w(TAG, "Could not open GPS configuration file " + PROPERTIES_FILE);
         }
     }
 

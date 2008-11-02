@@ -120,6 +120,7 @@ LOCAL_C_INCLUDES += \
 	external/tremor/Tremor \
 	external/icu4c/i18n \
 	external/icu4c/common \
+	system/bluetooth/bluedroid/include
 
 LOCAL_SHARED_LIBRARIES := \
 	libexpat \

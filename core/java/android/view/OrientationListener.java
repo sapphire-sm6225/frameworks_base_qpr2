@@ -98,7 +98,8 @@ public abstract class OrientationListener implements SensorListener {
             }
         }
 
-        if (orientation != mOrientation) {
+        // Don't change orientation until it changes significantly
+        if (Math.abs(orientation - mOrientation) > 5) {
             mOrientation = orientation;
             onOrientationChanged(orientation);
         }

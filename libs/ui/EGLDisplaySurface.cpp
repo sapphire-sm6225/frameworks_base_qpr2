@@ -112,8 +112,10 @@ EGLDisplaySurface::~EGLDisplaySurface()
     mBlitEngine = 0;
     close(egl_native_window_t::fd);
     munmap(mFb[0].data, mSize);
+#if 0
     if (!(mFlags & PAGE_FLIP))
         free((void*)mFb[1].data);
+#endif
 }
 
 void EGLDisplaySurface::hook_incRef(NativeWindowType window) {
@@ -327,12 +329,18 @@ status_t EGLDisplaySurface::mapFrameBuffer()
     if (ioctl(fd, FBIOGET_VSCREENINFO, &info) == -1)
         return -errno;
 
+#ifndef NO_PAGE_FLIP
+    uint32_t flags = PAGE_FLIP;
+#else
+    uint32_t flags = 0;
+#endif
+
     info.reserved[0] = 0;
     info.reserved[1] = 0;
     info.reserved[2] = 0;
     info.xoffset = 0;
     info.yoffset = 0;
-    info.yres_virtual = info.yres * 2;
+    info.yres_virtual = (flags & PAGE_FLIP) ? info.yres * 2 : info.yres;
     info.bits_per_pixel = 16;
     /* Explicitly request 5/6/5 */
     info.red.offset = 11;
@@ -345,14 +353,13 @@ status_t EGLDisplaySurface::mapFrameBuffer()
     info.transp.length = 0;
     info.activate = FB_ACTIVATE_NOW;
 
-    uint32_t flags = PAGE_FLIP;
-    if (ioctl(fd, FBIOPUT_VSCREENINFO, &info) == -1) {
+    if ((flags & PAGE_FLIP) && ioctl(fd, FBIOPUT_VSCREENINFO, &info) == -1) {
         info.yres_virtual = info.yres;
         flags &= ~PAGE_FLIP;
         LOGW("FBIOPUT_VSCREENINFO failed, page flipping not supported");
     }
 
-    if (info.yres_virtual < info.yres * 2) {
+    if ((flags & PAGE_FLIP) && info.yres_virtual < info.yres * 2) {
         info.yres_virtual = info.yres;
         flags &= ~PAGE_FLIP;
         LOGW("page flipping not supported (yres_virtual=%d, requested=%d)",
@@ -443,11 +450,15 @@ status_t EGLDisplaySurface::mapFrameBuffer()
     if (flags & PAGE_FLIP) {
         offscreen[1] = (uint8_t*)buffer + finfo.line_length*info.yres;
     } else {
+#if 0
         offscreen[1] = (uint8_t*)malloc(finfo.smem_len);
         if (offscreen[1] == 0) {
             munmap(buffer, finfo.smem_len);
             return NO_MEMORY;
         }
+#else
+	    offscreen[1] = (uint8_t*)buffer;
+#endif
     }
 
     mFlags = flags;

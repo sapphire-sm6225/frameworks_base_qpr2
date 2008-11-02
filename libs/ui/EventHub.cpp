@@ -500,9 +500,6 @@ int EventHub::open_device(const char *deviceName)
         return -1;
     }
 
-    mFDs[mFDCount].fd = fd;
-    mFDs[mFDCount].events = POLLIN;
-
     // figure out the kinds of events the device reports
     uint8_t key_bitmask[(KEY_MAX+1)/8];
     memset(key_bitmask, 0, sizeof(key_bitmask));
@@ -552,74 +549,82 @@ int EventHub::open_device(const char *deviceName)
             if (test_bit(i, sw_bitmask)) {
                 if (mSwitches[i] == 0) {
                     mSwitches[i] = device->id;
+                    device->classes |= CLASS_SWITCH;
                 }
             }
         }
     }
 #endif
 
-    LOGI("New device: path=%s name=%s id=0x%x (of 0x%x) index=%d fd=%d classes=0x%x\n",
-         deviceName, name, device->id, mNumDevicesById, mFDCount, fd, device->classes);
+    if (device->classes) {
+        LOGI("New device: path=%s name=%s id=0x%x (of 0x%x) index=%d fd=%d classes=0x%x\n",
+             deviceName, name, device->id, mNumDevicesById, mFDCount, fd, device->classes);
 
-    if ((device->classes&CLASS_KEYBOARD) != 0) {
-        char devname[101];
-        char tmpfn[101];
-        char keylayoutFilename[300];
+        if ((device->classes&CLASS_KEYBOARD) != 0) {
+            char devname[101];
+            char tmpfn[101];
+            char keylayoutFilename[300];
 
-        // a more descriptive name
-        ioctl(mFDs[mFDCount].fd, EVIOCGNAME(sizeof(devname)-1), devname);
-        devname[sizeof(devname)-1] = 0;
-        device->name = devname;
+            // a more descriptive name
+            ioctl(fd, EVIOCGNAME(sizeof(devname)-1), devname);
+            devname[sizeof(devname)-1] = 0;
+            device->name = devname;
+            // replace all the spaces with underscores
+            strcpy(tmpfn, devname);
+            for (char *p = strchr(tmpfn, ' '); p && *p; p = strchr(tmpfn, ' '))
+                *p = '_';
 
-        // replace all the spaces with underscores
-        strcpy(tmpfn, devname);
-        for (char *p = strchr(tmpfn, ' '); p && *p; p = strchr(tmpfn, ' '))
-            *p = '_';
-
-        // find the .kl file we need for this device
-        const char* root = getenv("ANDROID_ROOT");
-        snprintf(keylayoutFilename, sizeof(keylayoutFilename),
-                 "%s/usr/keylayout/%s.kl", root, tmpfn);
-        bool defaultKeymap = false;
-        if (access(keylayoutFilename, R_OK)) {
+            // find the .kl file we need for this device
+            const char* root = getenv("ANDROID_ROOT");
             snprintf(keylayoutFilename, sizeof(keylayoutFilename),
-                     "%s/usr/keylayout/%s", root, "qwerty.kl");
-            defaultKeymap = true;
-        }
-        device->layoutMap->load(keylayoutFilename);
-
-        // tell the world about the devname (the descriptive name)
-        int32_t publicID;
-        if (!mHaveFirstKeyboard && !defaultKeymap) {
-            publicID = 0;
-            // the built-in keyboard has a well-known device ID of 0,
-            // this device better not go away.
-            mHaveFirstKeyboard = true;
-            mFirstKeyboardId = device->id;
-        } else {
-            publicID = device->id;
-            // ensure mFirstKeyboardId is set to -something-.
-            if (mFirstKeyboardId == 0) {
-                mFirstKeyboardId = device->id;
+                     "%s/usr/keylayout/%s.kl", root, tmpfn);
+            bool defaultKeymap = false;
+            if (access(keylayoutFilename, R_OK)) {
+                snprintf(keylayoutFilename, sizeof(keylayoutFilename),
+                         "%s/usr/keylayout/%s", root, "qwerty.kl");
+                defaultKeymap = true;
             }
-        }
-        char propName[100];
-        sprintf(propName, "hw.keyboards.%u.devname", publicID);
-        property_set(propName, devname);
+            device->layoutMap->load(keylayoutFilename);
 
-        LOGI("New keyboard: publicID=%d device->id=%d devname='%s propName='%s' keylayout='%s'\n",
-                publicID, device->id, devname, propName, keylayoutFilename);
+            // tell the world about the devname (the descriptive name)
+            int32_t publicID;
+            if (!mHaveFirstKeyboard && !defaultKeymap) {
+                publicID = 0;
+                // the built-in keyboard has a well-known device ID of 0,
+                // this device better not go away.
+                mHaveFirstKeyboard = true;
+                mFirstKeyboardId = device->id;
+            } else {
+                publicID = device->id;
+                // ensure mFirstKeyboardId is set to -something-.
+                if (mFirstKeyboardId == 0) {
+                    mFirstKeyboardId = device->id;
+                }
+            }
+            char propName[100];
+            sprintf(propName, "hw.keyboards.%u.devname", publicID);
+            property_set(propName, devname);
+
+            LOGI("New keyboard: publicID=%d device->id=%d devname='%s propName='%s' keylayout='%s'\n",
+                    publicID, device->id, devname, propName, keylayoutFilename);
+        }
+
+        LOGV("Adding device %s %p at %d, id = %d, classes = 0x%x\n",
+             deviceName, device, mFDCount, devid, device->classes);
+
+        mDevicesById[devid].device = device;
+        device->next = mOpeningDevices;
+        mOpeningDevices = device;
+        mDevices[mFDCount] = device;
+
+        mFDs[mFDCount].fd = fd;
+        mFDs[mFDCount].events = POLLIN;
+        mFDCount++;
+    } else {
+        close (fd);
+        delete device;
     }
 
-    LOGV("Adding device %s %p at %d, id = %d, classes = 0x%x\n",
-         deviceName, device, mFDCount, devid, device->classes);
-
-    mDevicesById[devid].device = device;
-    device->next = mOpeningDevices;
-    mOpeningDevices = device;
-    mDevices[mFDCount] = device;
-
-    mFDCount++;
     return 0;
 }
 

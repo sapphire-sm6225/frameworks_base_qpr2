@@ -32,9 +32,15 @@ import java.io.FileNotFoundException;
 class HeadsetObserver extends UEventObserver {
     private static final String TAG = HeadsetObserver.class.getSimpleName();
 
-    private static final String HEADSET_UEVENT_MATCH = "DEVPATH=/class/switch/h2w";
-    private static final String HEADSET_STATE_PATH = "/sys/class/switch/h2w/state";
-    private static final String HEADSET_NAME_PATH = "/sys/class/switch/h2w/name";
+    private static final String HEADSET_DEVICE_NAME =
+    	android.os.SystemProperties.get("headset.switch.name", "h2w");
+
+    private static final String HEADSET_UEVENT_MATCH =
+    	"DEVPATH=/class/switch/" + HEADSET_DEVICE_NAME;
+    private static final String HEADSET_STATE_PATH =
+    	"/sys/class/switch/" + HEADSET_DEVICE_NAME + "/state";
+    private static final String HEADSET_NAME_PATH =
+    	"/sys/class/switch/" + HEADSET_DEVICE_NAME + "/name";
 
     private Context mContext;
 

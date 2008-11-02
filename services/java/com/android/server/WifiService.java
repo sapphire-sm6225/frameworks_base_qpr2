@@ -1173,54 +1173,18 @@ public class WifiService extends IWifiManager.Stub {
                 }
                 int lineLen = lineEnd - lineBeg;
                 if (0 < lineLen && lineLen <= SCAN_RESULT_BUFFER_SIZE) {
-                    int scanResultLevel = 0;
                     /*
                      * At most one thread should have access to the buffer at a time!
                      */
                     synchronized(mScanResultBuffer) {
-                        boolean parsingScanResultLevel = false;
                         for (int i = lineBeg; i < lineEnd; ++i) {
-                            char ch = reply.charAt(i);
-                            /*
-                             * Assume that the signal level starts with a '-'
-                             */
-                            if (ch == '-') {
-                                /*
-                                 * Skip whatever instances of '-' we may have
-                                 * after we parse the signal level
-                                 */
-                                parsingScanResultLevel = (scanResultLevel == 0);
-                            } else if (parsingScanResultLevel) {
-                                int digit = Character.digit(ch, 10);
-                                if (0 <= digit) {
-                                    scanResultLevel =
-                                        10 * scanResultLevel + digit;
-                                    /*
-                                     * Replace the signal level number in
-                                     * the string with 0's for caching
-                                     */
-                                    ch = '0';
-                                } else {
-                                    /*
-                                     * Reset the flag if we meet a non-digit
-                                     * character
-                                     */
-                                    parsingScanResultLevel = false;
-                                }
-                            }
-                            mScanResultBuffer[i - lineBeg] = ch;
+                            mScanResultBuffer[i - lineBeg] = reply.charAt(i);
                         }
-                        if (scanResultLevel != 0) {
-                            ScanResult scanResult = parseScanResult(
-                                new String(mScanResultBuffer, 0, lineLen));
-                            if (scanResult != null) {
-                              scanResult.level = -scanResultLevel;
-                              scanList.add(scanResult);
-                              //if (DBG) Log.d(TAG, "ScanResult: " + scanResult);
-                            }
-                        } else if (DBG) {
-                            Log.w(TAG,
-                                  "ScanResult.level=0: misformatted scan result?");
+                        ScanResult scanResult = parseScanResult(
+                            new String(mScanResultBuffer, 0, lineLen));
+                        if (scanResult != null) {
+                          scanList.add(scanResult);
+                          //if (DBG) Log.d(TAG, "ScanResult: " + scanResult);
                         }
                     }
                 } else if (0 < lineLen) {

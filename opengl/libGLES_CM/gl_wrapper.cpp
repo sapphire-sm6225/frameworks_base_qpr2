@@ -616,7 +616,7 @@ void glVertexPointerBounds(GLint size, GLenum type,
 // Actual GL wrappers
 // ----------------------------------------------------------------------------
 
-#if __OPTIMIZE__ && defined(__arm__) && !defined(__thumb__) && !USE_SLOW_BINDING && !GL_LOGGER
+#if 0 && __OPTIMIZE__ && defined(__arm__) && !defined(__thumb__) && !USE_SLOW_BINDING && !GL_LOGGER
 
     #define API_ENTRY(_api) __attribute__((naked)) _api
     #define CALL_GL_API(_api, ...)                              \

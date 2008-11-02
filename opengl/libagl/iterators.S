@@ -84,5 +84,10 @@ iterators0032:
         rsb     r6, r6, r2, lsl #16
         str     r6, [r1, #0]
 
+#ifndef __ARM_ARCH_4__
         ldmfd	sp!, {r4, r5, r6, r7, r8, pc}
+#else
+        ldmfd	sp!, {r4, r5, r6, r7, r8, lr}
+        bx	lr
+#endif
 
