@@ -22,9 +22,11 @@
 
 void executablepath(char exe[PATH_MAX])
 {
-    char proc[100];
-    sprintf(proc, "/proc/%d/exe", getpid());
+    char proc[100] = {0};
+    snprintf(proc, 100, "/proc/%d/exe", getpid());
     
-    int err = readlink(proc, exe, PATH_MAX);
+    int err = readlink(proc, exe, PATH_MAX - 1);
+    
+    exe[err > 0 ? err : 0] = '\0';
 }
 
