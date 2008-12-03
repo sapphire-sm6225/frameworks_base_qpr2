@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "z4f375ce731809645321708b40aaae7a9",
+        "filename": "libs/surfaceflinger/BootAnimation.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1001489
+      },
+      "writtenOn": "2008-12-03T16:11:20Z",
+      "side": 1,
+      "message": "I prefer to change the magic number 33 to some constant variable.",
+      "revId": "7e0cfdc28cc9a8724104b907e88b25655bd531a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
