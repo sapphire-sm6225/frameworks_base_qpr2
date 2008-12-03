@@ -1,0 +1,225 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "z7c8969243feadeb3c4339d5e12e6143c",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1306,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:12Z",
+      "side": 1,
+      "message": "Single-line comments should use //, not /* */",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "z7a8a0545adf57e352a23095add8eab26",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1308,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:12Z",
+      "side": 1,
+      "message": "Do not surround changes with custom \"tags\", we have diff tools for that",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "zc40a1da6945b0cab7d104dc3c62d1ac6",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2045,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:12Z",
+      "side": 1,
+      "message": "You left a debugging statement",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "z6183d129e78cf5472e0efb1a5e1632a3",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2046,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:12Z",
+      "side": 1,
+      "message": "Showing the keyboard via a menu is not the right way to go: what if the activity overrides onCreateOptionsMenu and does not call the super method?",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "z49e4f455c8abe2397d3f6905909b8bc5",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3453,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:11Z",
+      "side": 1,
+      "message": "Debug statement",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "z98a21339cf613132f0871629abfa9d15",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3460,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:12Z",
+      "side": 1,
+      "message": "Debug",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "z264dfef5ac7ca2d4e0c98f7a1fd0c1c4",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3479,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:11Z",
+      "side": 1,
+      "message": "Debug",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "z2de6381fe5aaf930149503e9105e50ac",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3484,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:11Z",
+      "side": 1,
+      "message": "Why do you need a new configuration? Your configuration is always set to the defaults. The configuration can be obtained via the Resources.",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "z0236a5d132ecab525f14542597a143c4",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3492,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:11Z",
+      "side": 1,
+      "message": "This method will work only for the one qwerty keyboard you have defined. It does not allow different implementations (layouts, languages, use of drawing, etc.)",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "zcb297639e6f9288b6a3486f2bc15f5f7",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3692,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:12Z",
+      "side": 1,
+      "message": "Debug statement, remove it or guard it with a if (Config.LOGD) (the same goes for all the other Log.d you left below)",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "z6499d325d226d152dd00ca96e0567c96",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3884,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:12Z",
+      "side": 1,
+      "message": "What if on the G1 the physical keyboard is closed?",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "z5e48eea3c165d80d3a63716e16e04478",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3898,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:12Z",
+      "side": 1,
+      "message": "What if on the G1 the physical keyboard is open? Also, this configuration instance does not carry other configuration information",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "za09a07c17d49a1089f3977af5de19cdb",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3922,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:12Z",
+      "side": 1,
+      "message": "Do not hard code colors, it makes the keyboard incompatible with themes",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
