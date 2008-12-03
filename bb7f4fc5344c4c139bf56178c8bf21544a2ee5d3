@@ -305,6 +305,23 @@
       "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "z17e8fceadce61018e12dd1e688a9a861",
+        "filename": "core/res/res/layout/keyboard.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:14Z",
+      "side": 1,
+      "message": "See the comments in your other patch",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
