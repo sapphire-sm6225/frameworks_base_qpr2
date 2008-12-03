@@ -36,6 +36,23 @@
     },
     {
       "key": {
+        "uuid": "zd5f4e5e62a70e5bfdaa759940d8bfd61",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1306,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:13Z",
+      "side": 1,
+      "message": "Do not use tabs, 4 spaces indents instead",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "z7a8a0545adf57e352a23095add8eab26",
         "filename": "core/java/android/app/Activity.java",
         "patchSetId": 1
@@ -115,6 +132,23 @@
       "writtenOn": "2008-12-03T16:11:12Z",
       "side": 1,
       "message": "Debug",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "zd573101ca9cf9c5897b969fb23cd44d1",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3463,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:13Z",
+      "side": 1,
+      "message": "debug",
       "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -234,6 +268,23 @@
       "writtenOn": "2008-12-03T16:11:12Z",
       "side": 1,
       "message": "Do not hard code colors, it makes the keyboard incompatible with themes",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "zddaab2d26c68563fb28a090fb636e175",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4096,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2008-12-03T16:11:13Z",
+      "side": 1,
+      "message": "Fields go at the top of the class",
       "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
