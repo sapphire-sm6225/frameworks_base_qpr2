@@ -189,6 +189,23 @@
     },
     {
       "key": {
+        "uuid": "zf9e7663f36018d99d66f604a646ca77b",
+        "filename": "core/java/android/app/Activity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3484,
+      "author": {
+        "id": 1001158
+      },
+      "writtenOn": "2008-12-03T16:11:13Z",
+      "side": 1,
+      "message": "Didn\u0027t knew that :)\n\nOn 2008/11/27 07:05:32, Romain Guy wrote:\n\u003e Why do you need a new configuration? Your configuration is always set to the\n\u003e defaults. The configuration can be obtained via the Resources.\n\n",
+      "revId": "bb7f4fc5344c4c139bf56178c8bf21544a2ee5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "z0236a5d132ecab525f14542597a143c4",
         "filename": "core/java/android/app/Activity.java",
         "patchSetId": 1
