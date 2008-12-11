@@ -228,9 +228,9 @@ public class DateFormat {
     public static final java.text.DateFormat getLongDateFormat(Context context) {
         String value = getDateFormatString(context);
         if (value.indexOf('M') < value.indexOf('d')) {
-            value = "MMMM dd, yyyy";
+            value = "MMMM d, yyyy";
         } else {
-            value = "dd MMMM, yyyy";
+            value = "d MMMM, yyyy";
         }
         return new java.text.SimpleDateFormat(value);
     }
