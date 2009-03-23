@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAANX////8\u003d",
+        "filename": "media/libmediaplayerservice/MediaPlayerService.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1001760
+      },
+      "writtenOn": "2009-03-23T01:36:46Z",
+      "side": 1,
+      "message": "Did you mean\n#ifndef NO_OPENCORE\nhere?",
+      "revId": "2bc38f022edb0c5b4aa4fc1d74deb08b64186c3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
