@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAANn///9M\u003d",
+        "filename": "camera/libcameraservice/CameraService.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1000387
+      },
+      "writtenOn": "2009-03-27T20:03:52Z",
+      "side": 1,
+      "message": "Mixed tabs/space alignment issues. We use 4 spaces, no tabs.",
+      "revId": "91345410a6eec91795f677fd7bc725136ceb074f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAANn///9I\u003d",
+        "filename": "camera/libcameraservice/CameraService.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1000387
+      },
+      "writtenOn": "2009-03-27T20:03:52Z",
+      "side": 1,
+      "message": "Alignment",
+      "revId": "91345410a6eec91795f677fd7bc725136ceb074f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
