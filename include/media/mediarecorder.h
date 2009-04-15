@@ -54,6 +54,7 @@ enum output_format {
 enum audio_encoder {
     AUDIO_ENCODER_DEFAULT = 0,
     AUDIO_ENCODER_AMR_NB = 1,
+    AUDIO_ENCODER_AAC = 2,
 };
 
 enum video_encoder {
