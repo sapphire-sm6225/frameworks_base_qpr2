@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAQn////Y\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 1001295
+      },
+      "writtenOn": "2009-04-29T13:14:16Z",
+      "side": 1,
+      "message": "If parameter value is not well known value, key of contentParameters becomes null.  Could you consider the way that we can handle such vendor specific content type parameter correctly?",
+      "revId": "01efad4e342d94dcebe07cb4a447f225ee91a323",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
