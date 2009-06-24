@@ -19,6 +19,23 @@
     },
     {
       "key": {
+        "uuid": "AAAAZn///3k\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1001295
+      },
+      "writtenOn": "2009-06-24T05:11:26Z",
+      "side": 1,
+      "message": "Should we pass the headerLength to decodeContentType()?",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAZn///5Y\u003d",
         "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
         "patchSetId": 4
@@ -234,6 +251,23 @@
       "writtenOn": "2009-06-24T04:55:58Z",
       "side": 1,
       "message": "line too long",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///3g\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1001295
+      },
+      "writtenOn": "2009-06-24T05:11:26Z",
+      "side": 1,
+      "message": "I\u0027m not sure, but I think headersLength is just for decoding content type and it does not include the length of content parameter.\nShould we use the header length passing by the caller (WapPushOverSms.dispatchWapPdu()) ?",
       "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
