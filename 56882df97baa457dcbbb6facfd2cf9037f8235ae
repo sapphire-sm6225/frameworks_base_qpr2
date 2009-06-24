@@ -1,0 +1,429 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAZn///5c\u003d",
+        "filename": "core/java/android/provider/Telephony.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 508,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "minor style issues: remove trailing white space; use spaces instead of tabs.",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///5Y\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///5U\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///5Q\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "trailing whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///5M\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///5E\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///5A\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///48\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "indent",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///44\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "indnent",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///40\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///4w\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace this line and below",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///4s\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///4o\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "line too long (code \u003c\u003d 100 chars, comments preferably \u003c\u003d 80).\nsame for next line.",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///4k\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "line too long",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///4g\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "line too long",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///4c\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "line too long",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///4Y\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 504,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///4U\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 507,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///4Q\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 525,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "line too long",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///4M\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 526,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///4I\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 530,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///4E\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///4A\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 635,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///38\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 639,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAZn///34\u003d",
+        "filename": "tests/CoreTests/com/android/internal/telephony/gsm/Wap230WspContentTypeTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2009-06-24T04:55:58Z",
+      "side": 1,
+      "message": "style issues:\n- remove trailing whitespace\n- use spaces instead of tabs\n- make sure lines are \u003c\u003d 100 chars",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
