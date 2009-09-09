@@ -274,6 +274,23 @@
     },
     {
       "key": {
+        "uuid": "AAAAl3///7A\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1002545
+      },
+      "writtenOn": "2009-09-09T15:42:37Z",
+      "side": 1,
+      "message": "According to Wap-230-Wsp Section 8.4.2.24:\n\nContent-general-form \u003d Value-length Media-type\n\nMedia-type \u003d (Well-known-media | Extension-Media) *(Parameter)\n\nSo, headersLength - is length of all Media-type, including parameters, not only length of \"content type\"",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAZn///4g\u003d",
         "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
         "patchSetId": 4
@@ -336,6 +353,23 @@
       "writtenOn": "2009-06-24T04:55:58Z",
       "side": 1,
       "message": "whitespace",
+      "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAl3///7E\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 509,
+      "author": {
+        "id": 1002545
+      },
+      "writtenOn": "2009-09-09T15:42:37Z",
+      "side": 1,
+      "message": "This condition is incorrect. No-value is encoded by \u003cOctet 0\u003e.\nAnd current implementation of decodeIntegerValue() will return 0 in this case. But this condition prevents any parameter to have 0 integer value.\nInstead check for \u003cOctet 0\u003e should be made before call to decodeIntegerValue().",
       "revId": "56882df97baa457dcbbb6facfd2cf9037f8235ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
