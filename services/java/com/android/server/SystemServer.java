@@ -226,6 +226,13 @@ class ServerThread extends Thread {
             } catch (Throwable e) {
                 Log.e(TAG, "Failure starting Connectivity Service", e);
             }
+            
+            try {
+                Log.i(TAG, "Starting Wimax Service.");
+                ServiceManager.addService(Context.WIMAX_SERVICE, new WimaxService(context));
+            } catch (Throwable e) {
+                Log.e(TAG, "Failure starting Wimax Service", e);
+            }
 
             try {
               Log.i(TAG, "Starting Accessibility Manager.");

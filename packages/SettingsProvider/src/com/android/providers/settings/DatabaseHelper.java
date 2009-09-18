@@ -64,7 +64,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
     private static final String TAG = "SettingsProvider";
     private static final String DATABASE_NAME = "settings.db";
-    private static final int DATABASE_VERSION = 35;
+    private static final int DATABASE_VERSION = 36;
 
     private Context mContext;
 
@@ -400,6 +400,30 @@ public class DatabaseHelper extends SQLiteOpenHelper {
             upgradeVersion = 35;
         }
         
+        if (upgradeVersion == 35) {
+            /* This upgrade is for the Wimax framework */
+            db.beginTransaction();
+            try {
+                //Add the wimax radio to the airplane mode radios list
+                db.execSQL("DELETE FROM system WHERE name='"
+                        + Settings.System.AIRPLANE_MODE_RADIOS + "'");
+                db.execSQL("INSERT INTO system ('name', 'value') values ('"
+                        + Settings.System.AIRPLANE_MODE_RADIOS + "', '"
+                        + mContext.getResources().getString(R.string.def_airplane_mode_radios) + "')");
+                db.execSQL("INSERT INTO secure ('name', 'value') values ('"
+                        + Settings.Secure.WIMAX_ON + "', '" +
+                        (mContext.getResources().getBoolean(R.bool.def_wimax_on) ? "1" : "0") + "')");
+                db.execSQL("INSERT INTO secure ('name', 'value') values ('"
+                        + Settings.Secure.WIMAX_AUTO_CONNECT_ON + "', '" +
+                        (mContext.getResources().getBoolean(R.bool.def_wimax_auto_connect_on) ? "1" : "0") + "')");
+                db.setTransactionSuccessful();
+            } finally {
+                db.endTransaction();
+            }
+
+            upgradeVersion = 36;
+        }
+        
         if (upgradeVersion != currentVersion) {
             Log.w(TAG, "Got stuck trying to upgrade from version " + upgradeVersion
                     + ", must wipe the settings provider");
@@ -703,6 +727,10 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         // Allow mock locations default, based on build
         loadSetting(stmt, Settings.Secure.ALLOW_MOCK_LOCATION,
                 "1".equals(SystemProperties.get("ro.allow.mock.location")) ? 1 : 0);
+        
+        // WIMAX off, auto connect off
+        loadBooleanSetting(stmt, Settings.Secure.WIMAX_ON, R.bool.def_wimax_on);
+        loadBooleanSetting(stmt, Settings.Secure.WIMAX_AUTO_CONNECT_ON, R.bool.def_wimax_auto_connect_on);
 
         loadSecure35Settings(stmt);
         
