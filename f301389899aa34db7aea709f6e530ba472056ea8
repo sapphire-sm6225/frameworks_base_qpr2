@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAr3//+m0\u003d",
+        "filename": "core/java/android/view/ViewDebug.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 993,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-02-09T05:31:39Z",
+      "side": 1,
+      "message": "Do not add extra properties that are not part of the views.",
+      "revId": "f301389899aa34db7aea709f6e530ba472056ea8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAr3//+nE\u003d",
+        "filename": "core/java/android/widget/AnalogClock.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-02-09T05:31:39Z",
+      "side": 1,
+      "message": "Do not add properties just for HierarchyViewer. Either you make it a public API and return something sensible (i.e. the time in millis), or you don\u0027t.",
+      "revId": "f301389899aa34db7aea709f6e530ba472056ea8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAr3//+nI\u003d",
+        "filename": "core/java/android/widget/CheckedTextView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-02-09T05:31:39Z",
+      "side": 1,
+      "message": "Indent is wrong",
+      "revId": "f301389899aa34db7aea709f6e530ba472056ea8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAr3//+nA\u003d",
+        "filename": "core/java/android/widget/CompoundButton.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-02-09T05:31:39Z",
+      "side": 1,
+      "message": "Indent is wrong",
+      "revId": "f301389899aa34db7aea709f6e530ba472056ea8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAr3//+m8\u003d",
+        "filename": "core/java/android/widget/DigitalClock.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-02-09T05:31:39Z",
+      "side": 1,
+      "message": "Same comment as for AnalogClock.",
+      "revId": "f301389899aa34db7aea709f6e530ba472056ea8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAr3//+m4\u003d",
+        "filename": "core/java/android/widget/TextView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5729,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-02-09T05:31:39Z",
+      "side": 1,
+      "message": "These 2 properties don\u0027t make much sense in the context of HierarchyViewer. Please remove them.",
+      "revId": "f301389899aa34db7aea709f6e530ba472056ea8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
