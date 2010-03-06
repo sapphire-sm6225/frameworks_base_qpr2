@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAvX///+M\u003d",
+        "filename": "core/java/android/content/SyncStorageEngine.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 955,
+      "author": {
+        "id": 1003425
+      },
+      "writtenOn": "2010-03-06T01:54:13Z",
+      "side": 1,
+      "message": "valueat should only return null if a null was explicitly store, which we are not doing. I don\u0027t see how stats can ever be null.\n\nDo you have a test case that exercises this bug?",
+      "revId": "2d9c58a07d722616f4acfd804303081ad880b251",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAvX///+I\u003d",
+        "filename": "core/java/android/content/SyncStorageEngine.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1290,
+      "author": {
+        "id": 1003425
+      },
+      "writtenOn": "2010-03-06T01:54:13Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "2d9c58a07d722616f4acfd804303081ad880b251",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
