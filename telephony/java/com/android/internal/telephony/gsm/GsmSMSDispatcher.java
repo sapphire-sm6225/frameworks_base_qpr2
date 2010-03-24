@@ -39,6 +39,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 
 import static android.telephony.SmsMessage.MessageClass;
+import static android.telephony.SmsMessage.PROT_ID_TYPE_ZERO_MSG;
 
 final class GsmSMSDispatcher extends SMSDispatcher {
     private static final String TAG = "GSM";
@@ -93,6 +94,14 @@ final class GsmSMSDispatcher extends SMSDispatcher {
         }
         SmsMessage sms = (SmsMessage) smsb;
         boolean handled = false;
+
+        if (sms.getProtocolIdentifier() == PROT_ID_TYPE_ZERO_MSG) {
+            // As per 3GPP TS 23.040 9.2.3.9, Type Zero messages indicated by TP_PID field
+            // set to value 0x40, should not be Displayed/Stored/Notified. They should
+            // only be acknowledged.
+            Log.d(TAG, "Received TYPE_ZERO_MSG. Need to acked but not displayed/stored.");
+            return Intents.RESULT_SMS_HANDLED;
+        }
 
         // Special case the message waiting indicator messages
         if (sms.isMWISetMessage()) {

@@ -75,6 +75,12 @@ public class SmsMessage {
      */
     public static final int MAX_USER_DATA_SEPTETS_WITH_HEADER = 153;
 
+    /**
+     * @hide
+     * Protocol Identifier Value for TYPE_ZERO message
+     */
+    public static final int PROT_ID_TYPE_ZERO_MSG = 0x40;
+
     /** Contains actual SmsMessage. Only public for debugging and for framework layer.
      *
      * @hide
