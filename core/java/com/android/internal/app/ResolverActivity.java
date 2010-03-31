@@ -212,9 +212,12 @@ public class ResolverActivity extends AlertActivity implements
             mIntent.setComponent(null);
             mInflater = (LayoutInflater)context.getSystemService(Context.LAYOUT_INFLATER_SERVICE);
 
+            int flags = (mAlwaysCheck != null ? PackageManager.GET_RESOLVED_FILTER : 0);
+            if (!(Intent.ACTION_MAIN.equals(intent.getAction()) && intent.hasCategory(Intent.CATEGORY_LAUNCHER))) {
+                flags |= PackageManager.MATCH_DEFAULT_ONLY;
+            }
             List<ResolveInfo> rList = mPm.queryIntentActivities(
-                    intent, PackageManager.MATCH_DEFAULT_ONLY
-                    | (mAlwaysCheck != null ? PackageManager.GET_RESOLVED_FILTER : 0));
+                    intent, flags);
             int N;
             if ((rList != null) && ((N = rList.size()) > 0)) {
                 // Only display the first matches that are either of equal
