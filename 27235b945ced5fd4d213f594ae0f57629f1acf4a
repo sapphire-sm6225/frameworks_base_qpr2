@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAwX///7k\u003d",
+        "filename": "core/java/com/android/internal/app/ResolverActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2010-03-31T06:37:11Z",
+      "side": 1,
+      "message": "This is not right -- there is no treating of ACTION_MAIN as a special case; it should have consistent semantics with all other intents.",
+      "revId": "27235b945ced5fd4d213f594ae0f57629f1acf4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
