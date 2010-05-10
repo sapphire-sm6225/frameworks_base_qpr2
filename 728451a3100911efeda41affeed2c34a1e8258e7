@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAyX///aw\u003d",
+        "filename": "tests/FrameworkTest/tests/src/com/android/frameworktest/view/VelocityTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-05-10T22:57:08Z",
+      "side": 1,
+      "message": "Please reformat the code to fit in 100 columns (see 4 more instances below).",
+      "revId": "728451a3100911efeda41affeed2c34a1e8258e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
