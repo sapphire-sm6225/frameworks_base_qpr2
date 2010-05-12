@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAyn///lg\u003d",
+        "filename": "core/java/android/database/sqlite/SQLiteCursor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-05-12T16:35:36Z",
+      "side": 1,
+      "message": "Make sure that line is \u003c 100 chars",
+      "revId": "1e03791676916097a298e08444f5d3a95f35502a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAyn///lk\u003d",
+        "filename": "core/java/android/database/sqlite/SQLiteCursor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-05-12T16:35:36Z",
+      "side": 1,
+      "message": "The indent of the try block is wrong.",
+      "revId": "1e03791676916097a298e08444f5d3a95f35502a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
