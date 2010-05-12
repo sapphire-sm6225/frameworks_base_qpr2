@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAyn///lQ\u003d",
+        "filename": "tests/FrameworkTest/tests/src/com/android/frameworktest/view/VelocityTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1003263
+      },
+      "writtenOn": "2010-05-12T17:16:09Z",
+      "side": 1,
+      "message": "For future reference we normally like spaces around operators. Not a big deal here though.",
+      "revId": "ade63a0555f2afa760329038024fc819715b0e72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
