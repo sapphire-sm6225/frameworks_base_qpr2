@@ -16,6 +16,24 @@
       "revId": "ade63a0555f2afa760329038024fc819715b0e72",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAyn///kw\u003d",
+        "filename": "tests/FrameworkTest/tests/src/com/android/frameworktest/view/VelocityTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-05-12T18:55:57Z",
+      "side": 1,
+      "message": "At least a patch should be consistent: in this patch there are spaces around operators sometimes, and sometimes not. Inconsistency in style usually doesn\u0027t bode well as to the quality of the code itself ;-)",
+      "parentUuid": "AAAAyn///lQ\u003d",
+      "revId": "ade63a0555f2afa760329038024fc819715b0e72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
