@@ -34,6 +34,24 @@
       "revId": "ade63a0555f2afa760329038024fc819715b0e72",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAyn///kM\u003d",
+        "filename": "tests/FrameworkTest/tests/src/com/android/frameworktest/view/VelocityTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-05-12T19:05:59Z",
+      "side": 1,
+      "message": "In this case the code is quite consistent: all regular code uses spaces and none of the assert strings do. Because there\u0027s little risk that anyone will modify the assert strings, and because reading those is hard anyway regardless of spaces, Adam and I decided that it was OK letting those through, confident that Marc will pay more attention to those for future changes.",
+      "parentUuid": "AAAAyn///kw\u003d",
+      "revId": "ade63a0555f2afa760329038024fc819715b0e72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
