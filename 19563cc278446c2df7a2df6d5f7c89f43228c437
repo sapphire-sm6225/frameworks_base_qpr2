@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAzX///T8\u003d",
+        "filename": "test-runner/android/test/ProviderTestCase2.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1003771
+      },
+      "writtenOn": "2010-06-07T21:57:28Z",
+      "side": 0,
+      "message": "we do this kind of asserts in several places. but I don\u0027t think it is incorrect to do this sortof \u0027not-needed\u0027 asserts - because this is after all a unittest and if the method that returns mProvider somehow returned null due to a programming mistake, then this assert will catch it and fail fast.\n\nmaybe you want to move it above by one line.",
+      "revId": "19563cc278446c2df7a2df6d5f7c89f43228c437",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
