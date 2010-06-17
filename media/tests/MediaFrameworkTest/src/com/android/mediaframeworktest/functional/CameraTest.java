@@ -30,47 +30,48 @@ import android.test.ActivityInstrumentationTestCase;
 import android.util.Log;
 import android.view.SurfaceHolder;
 
+import android.os.Environment;
 import android.os.Looper;
 
 import android.test.suitebuilder.annotation.LargeTest;
 
 /**
  * Junit / Instrumentation test case for the camera api
- 
- */  
-public class CameraTest extends ActivityInstrumentationTestCase<MediaFrameworkTest> {    
+
+ */
+public class CameraTest extends ActivityInstrumentationTestCase<MediaFrameworkTest> {
     private String TAG = "CameraTest";
-    
+
     private boolean rawPreviewCallbackResult = false;
     private boolean shutterCallbackResult = false;
     private boolean rawPictureCallbackResult = false;
     private boolean jpegPictureCallbackResult = false;
-    
+
     private static int WAIT_FOR_COMMAND_TO_COMPLETE = 10000;  // Milliseconds.
-    
+
     private RawPreviewCallback mRawPreviewCallback = new RawPreviewCallback();
     private TestShutterCallback mShutterCallback = new TestShutterCallback();
     private RawPictureCallback mRawPictureCallback = new RawPictureCallback();
     private JpegPictureCallback mJpegPictureCallback = new JpegPictureCallback();
-    
+
     private boolean mInitialized = false;
     private Looper mLooper = null;
     private final Object lock = new Object();
     private final Object previewDone = new Object();
-    
+
     Camera mCamera;
     Context mContext;
-  
+
     public CameraTest() {
         super("com.android.mediaframeworktest", MediaFrameworkTest.class);
     }
 
     protected void setUp() throws Exception {
-        super.setUp(); 
+        super.setUp();
     }
-   
+
     /*
-     * Initializes the message looper so that the Camera object can 
+     * Initializes the message looper so that the Camera object can
      * receive the callback messages.
      */
     private void initializeMessageLooper() {
@@ -81,10 +82,10 @@ public class CameraTest extends ActivityInstrumentationTestCase<MediaFrameworkTe
                 // Set up a looper to be used by camera.
                 Looper.prepare();
                 Log.v(TAG, "start loopRun");
-                // Save the looper so that we can terminate this thread 
+                // Save the looper so that we can terminate this thread
                 // after we are done with it.
-                mLooper = Looper.myLooper();                
-                mCamera = Camera.open();                                
+                mLooper = Looper.myLooper();
+                mCamera = Camera.open();
                 synchronized (lock) {
                     mInitialized = true;
                     lock.notify();
@@ -94,7 +95,7 @@ public class CameraTest extends ActivityInstrumentationTestCase<MediaFrameworkTe
             }
         }.start();
     }
-    
+
     /*
      * Terminates the message looper thread.
      */
@@ -108,11 +109,11 @@ public class CameraTest extends ActivityInstrumentationTestCase<MediaFrameworkTe
         }
         mCamera.release();
     }
-    
+
     //Implement the previewCallback
-    private final class RawPreviewCallback implements PreviewCallback { 
-        public void onPreviewFrame(byte [] rawData, Camera camera) {         
-            Log.v(TAG, "Preview callback start");            
+    private final class RawPreviewCallback implements PreviewCallback {
+        public void onPreviewFrame(byte [] rawData, Camera camera) {
+            Log.v(TAG, "Preview callback start");
             int rawDataLength = 0;
             if (rawData != null) {
                 rawDataLength = rawData.length;
@@ -126,11 +127,11 @@ public class CameraTest extends ActivityInstrumentationTestCase<MediaFrameworkTe
                 Log.v(TAG, "notify the preview callback");
                 previewDone.notify();
             }
-            
+
             Log.v(TAG, "Preview callback stop");
         }
     };
-    
+
     //Implement the shutterCallback
     private final class TestShutterCallback implements ShutterCallback {
         public void onShutter() {
@@ -138,9 +139,9 @@ public class CameraTest extends ActivityInstrumentationTestCase<MediaFrameworkTe
             Log.v(TAG, "onShutter called");
         }
     };
-    
+
     //Implement the RawPictureCallback
-    private final class RawPictureCallback implements PictureCallback { 
+    private final class RawPictureCallback implements PictureCallback {
         public void onPictureTaken(byte [] rawData, Camera camera) {
            // no support for raw data - success if we get the callback
            rawPictureCallbackResult = true;
@@ -152,16 +153,16 @@ public class CameraTest extends ActivityInstrumentationTestCase<MediaFrameworkTe
             Log.v(TAG, "RawPictureCallback callback");
         }
     };
-    
+
     //Implement the JpegPictureCallback
-    private final class JpegPictureCallback implements PictureCallback {   
-        public void onPictureTaken(byte [] rawData, Camera camera) {           
-            try {         
+    private final class JpegPictureCallback implements PictureCallback {
+        public void onPictureTaken(byte [] rawData, Camera camera) {
+            try {
                 if (rawData != null) {
                     int rawDataLength = rawData.length;
-                    File rawoutput = new File("/sdcard/test.bmp");
+                    File rawoutput = new File(Environment.getExternalStorageDirectory(), "test.bmp");
                     FileOutputStream outstream = new FileOutputStream(rawoutput);
-                    outstream.write(rawData);                   
+                    outstream.write(rawData);
                     Log.v(TAG, "JpegPictureCallback rawDataLength = " + rawDataLength);
                     jpegPictureCallbackResult = true;
                 } else {
@@ -173,9 +174,9 @@ public class CameraTest extends ActivityInstrumentationTestCase<MediaFrameworkTe
             }
         }
     };
-   
-    
-    private void checkTakePicture() { 
+
+
+    private void checkTakePicture() {
         SurfaceHolder mSurfaceHolder;
         try {
             mSurfaceHolder = MediaFrameworkTest.mSurfaceView.getHolder();
@@ -195,16 +196,16 @@ public class CameraTest extends ActivityInstrumentationTestCase<MediaFrameworkTe
             Thread.sleep(MediaNames.WAIT_LONG);
         } catch (Exception e) {
             Log.v(TAG, e.toString());
-        }      
+        }
     }
-    
-    private void checkPreviewCallback() { 
+
+    private void checkPreviewCallback() {
         SurfaceHolder mSurfaceHolder;
         try {
             mSurfaceHolder = MediaFrameworkTest.mSurfaceView.getHolder();
             mCamera.setPreviewDisplay(mSurfaceHolder);
             Log.v(TAG, "start preview");
-            mCamera.startPreview();                      
+            mCamera.startPreview();
             synchronized (previewDone) {
                 try {
                     previewDone.wait(WAIT_FOR_COMMAND_TO_COMPLETE);
@@ -216,19 +217,19 @@ public class CameraTest extends ActivityInstrumentationTestCase<MediaFrameworkTe
             mCamera.setPreviewCallback(null);
         } catch (Exception e) {
             Log.v(TAG, e.toString());
-        }      
+        }
     }
-    
+
     /*
-     * TODO(yslau): Need to setup the golden rawData and compare the 
-     * the new captured rawData with the golden one.       
-     * 
+     * TODO(yslau): Need to setup the golden rawData and compare the
+     * the new captured rawData with the golden one.
+     *
      * Test case 1: Take a picture and verify all the callback
      * functions are called properly.
      */
     // TODO: add this back to LargeTest once bug 2141755 is fixed
     // @LargeTest
-    public void testTakePicture() throws Exception {  
+    public void testTakePicture() throws Exception {
         synchronized (lock) {
             initializeMessageLooper();
             try {
@@ -244,13 +245,13 @@ public class CameraTest extends ActivityInstrumentationTestCase<MediaFrameworkTe
         assertTrue("rawPictureCallbackResult", rawPictureCallbackResult);
         assertTrue("jpegPictureCallbackResult", jpegPictureCallbackResult);
     }
-    
+
     /*
-     * Test case 2: Set the preview and 
+     * Test case 2: Set the preview and
      * verify the RawPreviewCallback is called
      */
     @LargeTest
-    public void testCheckPreview() throws Exception {  
+    public void testCheckPreview() throws Exception {
         synchronized (lock) {
             initializeMessageLooper();
             try {
@@ -260,7 +261,7 @@ public class CameraTest extends ActivityInstrumentationTestCase<MediaFrameworkTe
             }
         }
         mCamera.setPreviewCallback(mRawPreviewCallback);
-        checkPreviewCallback();     
+        checkPreviewCallback();
         terminateMessageLooper();
         assertTrue("RawPreviewCallbackResult", rawPreviewCallbackResult);
     }
