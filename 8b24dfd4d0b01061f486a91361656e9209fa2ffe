@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA0n///z0\u003d",
+        "filename": "libs/ui/EventHub.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2010-06-23T22:37:25Z",
+      "side": 1,
+      "message": "It doesn\u0027t look like we need this macro at all.",
+      "revId": "8b24dfd4d0b01061f486a91361656e9209fa2ffe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA0n///zw\u003d",
+        "filename": "libs/ui/EventHub.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2010-06-23T22:37:25Z",
+      "side": 1,
+      "message": "id_to_fd is unnecessary here since we already have the device pointer.  We might as well access device-\u003efd directly.",
+      "revId": "8b24dfd4d0b01061f486a91361656e9209fa2ffe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA0n///zs\u003d",
+        "filename": "libs/ui/EventHub.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2010-06-23T22:37:25Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "8b24dfd4d0b01061f486a91361656e9209fa2ffe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA0n///zo\u003d",
+        "filename": "libs/ui/EventHub.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2010-06-23T22:37:25Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "8b24dfd4d0b01061f486a91361656e9209fa2ffe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA0n///zk\u003d",
+        "filename": "libs/ui/EventHub.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2010-06-23T22:37:25Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "8b24dfd4d0b01061f486a91361656e9209fa2ffe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
