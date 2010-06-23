@@ -54,7 +54,7 @@ import android.util.Log;
 public final class BluetoothHeadset {
 
     private static final String TAG = "BluetoothHeadset";
-    private static final boolean DBG = true; //false;
+    private static final boolean DBG = false;
 
     @SdkConstant(SdkConstantType.BROADCAST_INTENT_ACTION)
     public static final String ACTION_STATE_CHANGED =
