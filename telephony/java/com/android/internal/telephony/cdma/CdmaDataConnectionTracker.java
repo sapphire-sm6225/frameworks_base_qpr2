@@ -920,7 +920,13 @@ public final class CdmaDataConnectionTracker extends DataConnectionTracker {
                 Log.i(LOG_TAG, "onDataStateChanged: No active connection"
                         + "state is CONNECTED, disconnecting/cleanup");
                 writeEventLogCdmaDataDrop();
-                cleanUpConnection(true, null);
+                boolean desiredPowerState = mCdmaPhone.mSST.getDesiredPowerState();
+                if (desiredPowerState == true) {
+                    cleanUpConnection(true, null);
+                } else {
+                    Log.i(LOG_TAG, "Due to radio turn off cleanup the data call");
+                    cleanUpConnection(false, Phone.REASON_RADIO_TURNED_OFF);
+                }
                 return;
             }
 
