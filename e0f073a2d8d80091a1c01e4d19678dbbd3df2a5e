@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA0n//+wg\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1004132
+      },
+      "writtenOn": "2010-07-06T06:07:11Z",
+      "side": 1,
+      "message": "Replace tabs with spaces",
+      "revId": "e0f073a2d8d80091a1c01e4d19678dbbd3df2a5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
