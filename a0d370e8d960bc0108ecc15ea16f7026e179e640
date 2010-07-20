@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA2n///+U\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-20T00:59:25Z",
+      "side": 1,
+      "message": "2010 for new files",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA2n///+M\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-20T00:59:25Z",
+      "side": 1,
+      "message": "I see lots of success tests here (great!) but no failure tests, e.g. decoding a mime type that\u0027s not in the list, or (where possible) bad data that should cause the decoders to fail, throw exceptions, etc.",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA2n///+Q\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-20T00:59:25Z",
+      "side": 1,
+      "message": "Fragile.  Suggest using three lists and then you can just check the size of each list to confirm this value.",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
