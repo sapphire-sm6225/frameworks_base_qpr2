@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA3X///y8\u003d",
+        "filename": "cmds/servicemanager/service_manager.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-07-27T19:29:33Z",
+      "side": 1,
+      "message": "remove the Tab after AID_DRM",
+      "revId": "e6beb749c532e4a1cdf1d5964c4ad9e53a95525d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
