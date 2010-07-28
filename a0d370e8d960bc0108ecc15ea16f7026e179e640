@@ -104,6 +104,143 @@
       "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3X///ig\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-28T19:27:10Z",
+      "side": 1,
+      "message": "Fair enough, but the test still doesn\u0027t smell quite right, so I\u0027ll make three observations.\n\n1.  I still think you\u0027re doing too much work by piling the two sets of test data into a single map, and then looping through the entire map and skipping part of it each time.  Unless you\u0027re planning to write a test that uses all of the types in a single pass, I would just make this into two maps.\n\n2.  If 0x55 and 0x28 are specific values that are defined by the spec, then they should probably be called out using constants (to avoid magic numbers).\n\n3.  From reading these tests, it looks like they will fail immediately if a well known type (from your test map) is not properly returned by the decoder.  This is good, you want them to fail quickly and fail at the point where the data is missing.  \n\nIn that case, the final asserts (on numberFound) appears to trigger only if someone changed the test maps.  Thus, these are not unit tests per se - they are \"testing the test\".  That\u0027s a good thing to do, but it\u0027s a different test, and I would recommend pulling them out into their own test methods.",
+      "parentUuid": "AAAA3X///1I\u003d",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3X///iU\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-28T19:27:10Z",
+      "side": 1,
+      "message": "Why not just re-use testType here ?  (same comment applies to most of these methods)",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3X///ho\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-28T19:27:10Z",
+      "side": 1,
+      "message": "suggest making this dynamic wherever possible, which will make the test less fragile \u0026 more self-documenting.... e.g. this appears to be\n\n  out.write(testType.length() + 1);",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3X///h0\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-28T19:27:10Z",
+      "side": 1,
+      "message": "General comment:  You\u0027ve got a lot of code that uses small constants and then follows it with a comment describing what the constant is.  I think you might consider setting up a pile of byte constants with meaningful names, and just use those.  e.g.\n\n  static final byte WSP_END_OF_STRING \u003d 0x00;\n  static final byte WSP_WELL_KNOWN_MEDIA \u003d 0x3F;\n  static final byte WSP_SHORT_INTEGER \u003d 0x80;\n\nThis makes the code more self-documenting (and you need fewer comments).",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3X///iM\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-28T19:27:10Z",
+      "side": 1,
+      "message": "For many of these tests, you could simplify this code to simply start and end with an array, e.g.\n\n  byte[] wsp \u003d new byte[] { 0x03, 0x02, 0x03, 0x14 };\n\nNot critical, but the tests will run a teeny bit faster.",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3X///ic\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-28T19:27:10Z",
+      "side": 1,
+      "message": "check 100col line wrap here and a couple of places below",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3X///iY\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 380,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-28T19:27:10Z",
+      "side": 1,
+      "message": "why not just reuse testType ?",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3X///iI\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 436,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-28T19:27:10Z",
+      "side": 1,
+      "message": "You should be able to re-wrap this (and \"Long-integer\" below) in 100col",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
