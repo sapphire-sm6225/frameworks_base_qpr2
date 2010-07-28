@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA3X///1M\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-28T16:54:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA2n///+U\u003d",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA2n///+M\u003d",
         "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
         "patchSetId": 9
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA3X///1E\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-28T16:54:57Z",
+      "side": 1,
+      "message": "Fair point.  Added a few tests to cover these sort of situations (which also prompted a change in WspTypeDecoder, so consider the point proven :)",
+      "parentUuid": "AAAA2n///+M\u003d",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA2n///+Q\u003d",
         "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
         "patchSetId": 9
@@ -47,6 +83,24 @@
       "writtenOn": "2010-07-20T00:59:25Z",
       "side": 1,
       "message": "Fragile.  Suggest using three lists and then you can just check the size of each list to confirm this value.",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3X///1I\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-28T16:54:57Z",
+      "side": 1,
+      "message": "I disagree - the assertion is that we have implemented, and tested for, as many short-integer well-known MIME types as defined by the specification, which is 85.  If you are adding or removing items from the list defined in the test, this assertion ought to fail - it\u0027s more likely that you\u0027ve done something unintentional rather than the spec has changed!",
+      "parentUuid": "AAAA2n///+Q\u003d",
       "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
