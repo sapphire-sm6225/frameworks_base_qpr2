@@ -125,6 +125,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA3n///6M\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-29T15:54:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA3X///ig\u003d",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3X///iU\u003d",
         "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
         "patchSetId": 9
@@ -136,6 +154,24 @@
       "writtenOn": "2010-07-28T19:27:10Z",
       "side": 1,
       "message": "Why not just re-use testType here ?  (same comment applies to most of these methods)",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///6I\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-29T15:54:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA3X///iU\u003d",
       "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -159,6 +195,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA3n///5o\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-29T15:54:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA3X///ho\u003d",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3X///h0\u003d",
         "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
         "patchSetId": 9
@@ -170,6 +224,24 @@
       "writtenOn": "2010-07-28T19:27:10Z",
       "side": 1,
       "message": "General comment:  You\u0027ve got a lot of code that uses small constants and then follows it with a comment describing what the constant is.  I think you might consider setting up a pile of byte constants with meaningful names, and just use those.  e.g.\n\n  static final byte WSP_END_OF_STRING \u003d 0x00;\n  static final byte WSP_WELL_KNOWN_MEDIA \u003d 0x3F;\n  static final byte WSP_SHORT_INTEGER \u003d 0x80;\n\nThis makes the code more self-documenting (and you need fewer comments).",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///5k\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-29T15:54:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA3X///h0\u003d",
       "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -210,6 +282,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA3n///6E\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-29T15:54:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA3X///ic\u003d",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3X///iY\u003d",
         "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
         "patchSetId": 9
@@ -227,6 +317,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA3n///6A\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 380,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-29T15:54:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA3X///iY\u003d",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3X///iI\u003d",
         "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
         "patchSetId": 9
@@ -238,6 +346,24 @@
       "writtenOn": "2010-07-28T19:27:10Z",
       "side": 1,
       "message": "You should be able to re-wrap this (and \"Long-integer\" below) in 100col",
+      "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///5g\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 436,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-29T15:54:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA3X///iI\u003d",
       "revId": "a0d370e8d960bc0108ecc15ea16f7026e179e640",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
