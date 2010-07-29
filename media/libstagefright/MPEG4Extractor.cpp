@@ -1633,25 +1633,65 @@ status_t MPEG4Source::read(
     }
 }
 
+bool validBrand(uint8_t *brand) {
+    if (!memcmp(brand, "3gp", 3) || !memcmp(brand, "mp42", 4)
+        || !memcmp(brand, "3gr6", 4) || !memcmp(brand, "3gs6", 4)
+        || !memcmp(brand, "3ge6", 4) || !memcmp(brand, "3gg6", 4)
+        || !memcmp(brand, "isom", 4) || !memcmp(brand, "M4V ", 4)
+        || !memcmp(brand, "M4A ", 4) || !memcmp(brand, "f4v ", 4)
+        || !memcmp(brand, "kddi", 4) || !memcmp(brand, "M4VP", 4)) {
+        return true;
+    }
+    return false;
+}
+
 bool SniffMPEG4(
         const sp<DataSource> &source, String8 *mimeType, float *confidence) {
-    uint8_t header[8];
+    uint32_t size;
+    uint32_t pos = sizeof(size);
+    uint8_t typeAndMajorBrand[8];
 
-    ssize_t n = source->readAt(4, header, sizeof(header));
-    if (n < (ssize_t)sizeof(header)) {
+    if (source->readAt(
+            pos, typeAndMajorBrand, sizeof(typeAndMajorBrand))
+            != (ssize_t)sizeof(typeAndMajorBrand)) {
         return false;
     }
 
-    if (!memcmp(header, "ftyp3gp", 7) || !memcmp(header, "ftypmp42", 8)
-        || !memcmp(header, "ftyp3gr6", 8) || !memcmp(header, "ftyp3gs6", 8)
-        || !memcmp(header, "ftyp3ge6", 8) || !memcmp(header, "ftyp3gg6", 8)
-        || !memcmp(header, "ftypisom", 8) || !memcmp(header, "ftypM4V ", 8)
-        || !memcmp(header, "ftypM4A ", 8) || !memcmp(header, "ftypf4v ", 8)
-        || !memcmp(header, "ftypkddi", 8) || !memcmp(header, "ftypM4VP", 8)) {
+    if (memcmp(typeAndMajorBrand, "ftyp", 4)) {
+        return false;
+    }
+
+    if (validBrand(&typeAndMajorBrand[4])) {
         *mimeType = MEDIA_MIMETYPE_CONTAINER_MPEG4;
         *confidence = 0.1;
 
         return true;
+    }
+
+    if (source->readAt(0, &size, sizeof(size)) != (ssize_t)sizeof(size)) {
+        return false;
+    }
+    size = ntohl(size);
+
+    pos += sizeof(typeAndMajorBrand);
+    pos += 4;   // Skip over minor version field
+
+    uint8_t compatibleBrand[4];
+    while (pos + sizeof(compatibleBrand) < size) {
+        if (source->readAt(
+                pos, compatibleBrand, sizeof(compatibleBrand))
+                != (ssize_t)sizeof(compatibleBrand)) {
+            return false;
+        }
+
+        if (validBrand(compatibleBrand)) {
+            *mimeType = MEDIA_MIMETYPE_CONTAINER_MPEG4;
+            *confidence = 0.1;
+
+            return true;
+        }
+
+        pos += sizeof(compatibleBrand);
     }
 
     return false;
