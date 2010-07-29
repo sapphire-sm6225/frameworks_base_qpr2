@@ -1,0 +1,174 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA3n///uU\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-29T22:49:35Z",
+      "side": 1,
+      "message": "If you\u0027re feeling adventurous, you could also consider splitting out the bulk of this code into a separate function (let\u0027s call it createWapPduIntent()).  Then this function becomes fairly lightweight, primarily just calling the creator, and then calling the dispatcher.\n\nThe advantage is that you could then quite easily write a unit test for createWapPduIntent() and thus validate most of the code here (and most of the code that you changed.)\n\nIf you\u0027re feeling rigorous, you could unwind your changes here, refactor the original code as described above, and then write a bunch of tests against the original code.  Then add new tests for the new functionality you\u0027re writing.  Then make your changes and make sure the tests didn\u0027t break....\n\n\nMotivation:  It\u0027s good that you\u0027re unit testing the new code in the decoder (in the other file), but there\u0027s a lot of code here to set up the intent properly, that deserves testing as well.",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///tk\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-29T22:49:35Z",
+      "side": 1,
+      "message": "I don\u0027t know anything about the caller, but I\u0027m surprised to see these raw array accesses without any range checking.  Who validates these messages?  Does the caller catch ArrayIndex bounds exceptions?",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///uE\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-29T22:49:35Z",
+      "side": 1,
+      "message": "Does it make sense to copy the data even when the content type is CONTENT_TYPE_B_PUSH_CO in which case it appears that \"data\" is discarded?\n\nI think it might be better to handle the preparation of intentData independently here, with a simple if/then, and make sure you don\u0027t do too much work or make unnecessary copies.  Then the case statement below can focus on the permission.",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///tg\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-29T22:49:35Z",
+      "side": 1,
+      "message": "I wonder if this should be logged, since we\u0027re silently discarding bad data here  (unless there\u0027s sufficient logging from the caller)",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///tI\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-29T22:49:35Z",
+      "side": 1,
+      "message": "is this (byte) cast required?",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///tM\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-29T22:49:35Z",
+      "side": 1,
+      "message": "100 col wraparound",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///tE\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-29T22:49:35Z",
+      "side": 1,
+      "message": "heh, this isn\u0027t quite in the spirit of the request :)\n\nI\u0027d move the declarations up to the static section, and comment them clearly as coming from the spec (not just an artifact of the test code)",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///s8\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-29T22:49:35Z",
+      "side": 1,
+      "message": "This would be more readable if you split it after the ( instead of in the middle of the HexDump reference",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///s4\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-29T22:49:35Z",
+      "side": 1,
+      "message": "too far over, just tab it +8 from the previous line",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///ss\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-29T22:49:35Z",
+      "side": 1,
+      "message": "Is something forcing you to declare \"throws Exception\" here?  Usually we can leave that out.",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
