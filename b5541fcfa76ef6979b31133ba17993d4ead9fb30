@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA3n///w0\u003d",
+        "filename": "cmds/servicemanager/service_manager.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-07-29T21:34:53Z",
+      "side": 1,
+      "message": "Tab here - this should be using spaces",
+      "revId": "b5541fcfa76ef6979b31133ba17993d4ead9fb30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///ws\u003d",
+        "filename": "drm/common/Android.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-07-29T21:34:53Z",
+      "side": 1,
+      "message": "It wouldn\u0027t hurt to have a copyright notice here",
+      "revId": "b5541fcfa76ef6979b31133ba17993d4ead9fb30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///wk\u003d",
+        "filename": "drm/common/DrmConstraints.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-07-29T21:34:53Z",
+      "side": 1,
+      "message": "This needs to be \"Copyright (C) 2009 The Android Open Source Project\"",
+      "revId": "b5541fcfa76ef6979b31133ba17993d4ead9fb30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///wg\u003d",
+        "filename": "drm/common/DrmConstraints.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-07-29T21:34:53Z",
+      "side": 1,
+      "message": "Trailing tab",
+      "revId": "b5541fcfa76ef6979b31133ba17993d4ead9fb30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA3n///wc\u003d",
+        "filename": "drm/common/DrmConstraints.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-07-29T21:34:53Z",
+      "side": 1,
+      "message": "Tab should be replaced by space",
+      "revId": "b5541fcfa76ef6979b31133ba17993d4ead9fb30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
