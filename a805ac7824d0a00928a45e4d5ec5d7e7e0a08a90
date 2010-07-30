@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA33///18\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-30T22:51:02Z",
+      "side": 1,
+      "message": "Fair enough!  Sorry, I was probably getting ahead of myself in making the suggestion.",
+      "parentUuid": "AAAA33///9A\u003d",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3n///tk\u003d",
         "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
         "patchSetId": 10
@@ -72,6 +90,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA33///10\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-30T22:51:02Z",
+      "side": 1,
+      "message": "OK",
+      "parentUuid": "AAAA33///88\u003d",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3n///uE\u003d",
         "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
         "patchSetId": 10
@@ -101,6 +137,24 @@
       "side": 1,
       "message": "Done.\n\nI\u0027m actually not convinced that there ought to be a special case for PushCO, unless the code that receives that intent is doing it\u0027s own reading of the WSP headers or something.  But again, that\u0027s code as we found it, so I\u0027m wary about trying to change the world in one go.",
       "parentUuid": "AAAA3n///uE\u003d",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA33///1o\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1001252
+      },
+      "writtenOn": "2010-07-30T22:51:02Z",
+      "side": 1,
+      "message": "I\u0027m confident that you\u0027ve gotten it right, but hopefully someone else (a more direct owner of this code) can weigh in.",
+      "parentUuid": "AAAA33///80\u003d",
       "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
