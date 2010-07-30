@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA33///9A\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-30T12:36:00Z",
+      "side": 1,
+      "message": "I agree - in fact I\u0027ve been using a test class that makes use of a modified version of this class in order to do regression testing.  That modified version has a no-args constructor, because I don\u0027t know how to mock up the required dependencies in a unit test, and the other tests in this package offer no help.  If you have some suggestions, that would be great.\n\nHowever, 18 months after originally submitting this change, would you blame us if we were neither adventurous or rigorous? ;)  I\u0027m happy to take a look at that as another change, but I think we need to constrain the scope of this particular change.",
+      "parentUuid": "AAAA3n///uU\u003d",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3n///tk\u003d",
         "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
         "patchSetId": 10
@@ -30,6 +48,24 @@
       "writtenOn": "2010-07-29T22:49:35Z",
       "side": 1,
       "message": "I don\u0027t know anything about the caller, but I\u0027m surprised to see these raw array accesses without any range checking.  Who validates these messages?  Does the caller catch ArrayIndex bounds exceptions?",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA33///88\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-30T12:36:00Z",
+      "side": 1,
+      "message": "Again, I think we need to constrain the scope of this change.  This code is as we found it.",
+      "parentUuid": "AAAA3n///tk\u003d",
       "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA33///80\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-30T12:36:00Z",
+      "side": 1,
+      "message": "Done.\n\nI\u0027m actually not convinced that there ought to be a special case for PushCO, unless the code that receives that intent is doing it\u0027s own reading of the WSP headers or something.  But again, that\u0027s code as we found it, so I\u0027m wary about trying to change the world in one go.",
+      "parentUuid": "AAAA3n///uE\u003d",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3n///tg\u003d",
         "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
         "patchSetId": 10
@@ -64,6 +118,24 @@
       "writtenOn": "2010-07-29T22:49:35Z",
       "side": 1,
       "message": "I wonder if this should be logged, since we\u0027re silently discarding bad data here  (unless there\u0027s sufficient logging from the caller)",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA33///8w\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-30T12:36:00Z",
+      "side": 1,
+      "message": "The caller logs an error if this method returns false.",
+      "parentUuid": "AAAA3n///tg\u003d",
       "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA33///8I\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-30T12:36:00Z",
+      "side": 1,
+      "message": "Yup - 0x80 \u003d 128, too big for a signed byte.",
+      "parentUuid": "AAAA3n///tI\u003d",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3n///tM\u003d",
         "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
         "patchSetId": 10
@@ -98,6 +188,24 @@
       "writtenOn": "2010-07-29T22:49:35Z",
       "side": 1,
       "message": "100 col wraparound",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA33///8s\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-30T12:36:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA3n///tM\u003d",
       "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA33///8o\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-30T12:36:00Z",
+      "side": 1,
+      "message": "Done.\n\nSee your point about the naming :)  The constant isn\u0027t used outside this test though, so I\u0027m not sure if there\u0027s a tangible benefit to moving the scope?",
+      "parentUuid": "AAAA3n///tE\u003d",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3n///s8\u003d",
         "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
         "patchSetId": 10
@@ -132,6 +258,24 @@
       "writtenOn": "2010-07-29T22:49:35Z",
       "side": 1,
       "message": "This would be more readable if you split it after the ( instead of in the middle of the HexDump reference",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA33///8k\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-30T12:36:00Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "AAAA3n///s8\u003d",
       "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -155,6 +299,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA33///8g\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-30T12:36:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA3n///s4\u003d",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA3n///ss\u003d",
         "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
         "patchSetId": 10
@@ -166,6 +328,24 @@
       "writtenOn": "2010-07-29T22:49:35Z",
       "side": 1,
       "message": "Is something forcing you to declare \"throws Exception\" here?  Usually we can leave that out.",
+      "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA33///74\u003d",
+        "filename": "telephony/tests/telephonytests/src/com/android/internal/telephony/Wap230WspContentTypeTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-07-30T12:36:00Z",
+      "side": 1,
+      "message": "Nothing but force of habit!",
+      "parentUuid": "AAAA3n///ss\u003d",
       "revId": "a805ac7824d0a00928a45e4d5ec5d7e7e0a08a90",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
