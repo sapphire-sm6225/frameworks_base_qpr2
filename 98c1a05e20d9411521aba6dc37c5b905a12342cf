@@ -33,6 +33,40 @@
       "revId": "98c1a05e20d9411521aba6dc37c5b905a12342cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA33///yc\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2010-07-31T00:11:06Z",
+      "side": 1,
+      "message": "Why do these need to be public?",
+      "revId": "98c1a05e20d9411521aba6dc37c5b905a12342cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA33///x0\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 552,
+      "author": {
+        "id": 1000718
+      },
+      "writtenOn": "2010-07-31T00:11:06Z",
+      "side": 1,
+      "message": "I could use a WAP spec 101 here:  Does this mean that \"extension media\" never maps to a binaryContentType (since unsigned32bit \u003d -1), and \"well-known\" and \"constrained\" media never have mime types directly encoded (always mapped from binaryContentType)?",
+      "revId": "98c1a05e20d9411521aba6dc37c5b905a12342cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
