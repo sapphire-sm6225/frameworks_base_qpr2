@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA33///pM\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1004230
+      },
+      "writtenOn": "2010-08-02T15:00:56Z",
+      "side": 1,
+      "message": "it seems HashMap is unused in the class, you may need to remove  thie import.",
+      "revId": "989dff0a0b9c68a5f281a7758d06eb5b25091347",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
