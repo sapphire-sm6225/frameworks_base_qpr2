@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA33///p4\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-08-02T13:54:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA33///1k\u003d",
+      "revId": "98c1a05e20d9411521aba6dc37c5b905a12342cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA33///1Q\u003d",
         "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
         "patchSetId": 11
@@ -30,6 +48,24 @@
       "writtenOn": "2010-07-30T22:52:01Z",
       "side": 1,
       "message": "sorry to keep nit-picking but this could now be an if/then as well.  I think with the previous change the that change it will be very readable and clear!",
+      "revId": "98c1a05e20d9411521aba6dc37c5b905a12342cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA33///p8\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WapPushOverSms.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-08-02T13:54:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA33///1Q\u003d",
       "revId": "98c1a05e20d9411521aba6dc37c5b905a12342cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA33///p0\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-08-02T13:54:58Z",
+      "side": 1,
+      "message": "I think we were originally using them outside of this class (possibly in the tests) but that\u0027s no longer the case - reverted to private.",
+      "parentUuid": "AAAA33///yc\u003d",
+      "revId": "98c1a05e20d9411521aba6dc37c5b905a12342cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA33///x0\u003d",
         "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
         "patchSetId": 11
@@ -64,6 +118,24 @@
       "writtenOn": "2010-07-31T00:11:06Z",
       "side": 1,
       "message": "I could use a WAP spec 101 here:  Does this mean that \"extension media\" never maps to a binaryContentType (since unsigned32bit \u003d -1), and \"well-known\" and \"constrained\" media never have mime types directly encoded (always mapped from binaryContentType)?",
+      "revId": "98c1a05e20d9411521aba6dc37c5b905a12342cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA33///s8\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/WspTypeDecoder.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 552,
+      "author": {
+        "id": 1002906
+      },
+      "writtenOn": "2010-08-02T13:54:58Z",
+      "side": 1,
+      "message": "Correct, \"extension media\" is a way to specify mime types that have no binary value defined in the spec.  \n\nIt\u0027s theoretically possible for someone to directly specify a \"well known\" mime type as a string instead of using it\u0027s binary equivalent.  Good spot, because that would actually break the case where e.g. mms is specified as a string, not a binary content type.\n\nHave changed WapPushOverSms to use the mimeType strings in the conditional statements, as we should always have a mime type, but aren\u0027t guaranteed a binaryContentType.",
+      "parentUuid": "AAAA33///x0\u003d",
       "revId": "98c1a05e20d9411521aba6dc37c5b905a12342cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
