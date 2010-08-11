@@ -1,0 +1,446 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA4n///ow\u003d",
+        "filename": "drm/common/Android.mk",
+        "patchSetId": 9
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "I\u0027m not sure - is it a good idea to use .. after LOCAL_PATH ?",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///oo\u003d",
+        "filename": "drm/common/DrmConstraints.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "strlen is being calculated 3 times",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///ok\u003d",
+        "filename": "drm/common/DrmConstraints.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "The memset seems to be redundant - how about use strncpy ?",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///og\u003d",
+        "filename": "drm/common/DrmEngineBase.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "const is redundant on an int",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///oY\u003d",
+        "filename": "drm/common/DrmInfoRequest.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "Could these be collected in one place, rather than scattered in different files? See the top of DrmConstraints.cpp.",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///oU\u003d",
+        "filename": "drm/common/DrmInfoRequest.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "It seems dangerous to call indexOf and valueOf as separate calls, as there could be a race or double lookup. How about a single call that returns both index and value?",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///ng\u003d",
+        "filename": "drm/common/ReadWriteUtils.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "Check return value",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///nY\u003d",
+        "filename": "drm/common/ReadWriteUtils.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "Check return value",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///nQ\u003d",
+        "filename": "drm/common/ReadWriteUtils.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "Check return value",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///nI\u003d",
+        "filename": "drm/common/ReadWriteUtils.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "Not sure - does this return a value? Can it fail?",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///nE\u003d",
+        "filename": "drm/common/ReadWriteUtils.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "Check return value",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///m8\u003d",
+        "filename": "drm/common/ReadWriteUtils.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "offset can be -1",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///m4\u003d",
+        "filename": "drm/common/ReadWriteUtils.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "return value",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///m0\u003d",
+        "filename": "drm/common/ReadWriteUtils.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "can this fail",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///ms\u003d",
+        "filename": "drm/drmioserver/Android.mk",
+        "patchSetId": 9
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "Same comment as other Android.mk",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///mo\u003d",
+        "filename": "drm/drmserver/Android.mk",
+        "patchSetId": 9
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "Same comment about ..",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///mk\u003d",
+        "filename": "drm/drmserver/DrmManager.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "!\u003d then no ? : needed",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///mc\u003d",
+        "filename": "drm/drmserver/DrmManager.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "if result",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///mU\u003d",
+        "filename": "drm/drmserver/DrmManagerService.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "return values of mkdir not checked",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///mI\u003d",
+        "filename": "drm/drmserver/StringTokenizer.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "Doesn\u0027t Android platform have something like this already?",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///mE\u003d",
+        "filename": "drm/java/android/drm/DrmInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "This doesn\u0027t look clean - the exception will be logged and then silently ignored",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///mA\u003d",
+        "filename": "drm/java/android/drm/DrmInfoRequest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "Can these be centralized in one place?",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///l8\u003d",
+        "filename": "drm/java/android/drm/DrmManagerClient.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "Why replace e by a new exception and lose the information in original e?",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///l4\u003d",
+        "filename": "drm/java/android/drm/DrmUtils.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "Why create a new exception to replace e",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///l0\u003d",
+        "filename": "drm/java/android/drm/DrmUtils.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "Here too etc.",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///lw\u003d",
+        "filename": "drm/jni/Android.mk",
+        "patchSetId": 9
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1004395
+      },
+      "writtenOn": "2010-08-11T22:03:57Z",
+      "side": 1,
+      "message": "..",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
