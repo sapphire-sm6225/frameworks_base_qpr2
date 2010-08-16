@@ -87,6 +87,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA4n///UY\u003d",
+        "filename": "drm/common/DrmInfoRequest.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1004291
+      },
+      "writtenOn": "2010-08-16T14:46:24Z",
+      "side": 1,
+      "message": "Because these constants are used by DrmInfoRequest only, we have defined them here.\nIs it better to have one cpp file where all constants should be defined?",
+      "parentUuid": "AAAA4n///oY\u003d",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA4n///oU\u003d",
         "filename": "drm/common/DrmInfoRequest.cpp",
         "patchSetId": 9
@@ -98,6 +116,24 @@
       "writtenOn": "2010-08-11T22:03:57Z",
       "side": 1,
       "message": "It seems dangerous to call indexOf and valueOf as separate calls, as there could be a race or double lookup. How about a single call that returns both index and value?",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///UU\u003d",
+        "filename": "drm/common/DrmInfoRequest.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1004291
+      },
+      "writtenOn": "2010-08-16T14:46:24Z",
+      "side": 1,
+      "message": "Currently, android::KeyedVector seems not have a single API which returns both index and value.",
+      "parentUuid": "AAAA4n///oU\u003d",
       "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -336,6 +372,24 @@
       "writtenOn": "2010-08-11T22:03:57Z",
       "side": 1,
       "message": "Doesn\u0027t Android platform have something like this already?",
+      "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA4n///UQ\u003d",
+        "filename": "drm/drmserver/StringTokenizer.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1004291
+      },
+      "writtenOn": "2010-08-16T14:46:24Z",
+      "side": 1,
+      "message": "So far, it seems Android does not have this utility.",
+      "parentUuid": "AAAA4n///mI\u003d",
       "revId": "2efb5b77242174cf4059ed2557c000e83125f4c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
