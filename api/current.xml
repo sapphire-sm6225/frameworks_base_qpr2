@@ -7852,6 +7852,28 @@
  visibility="public"
 >
 </field>
+<field name="tabHostStyle"
+ type="int"
+ transient="false"
+ volatile="false"
+ value="16843454"
+ static="true"
+ final="true"
+ deprecated="not deprecated"
+ visibility="public"
+>
+</field>
+<field name="tabIndicatorLayout"
+ type="int"
+ transient="false"
+ volatile="false"
+ value="16843455"
+ static="true"
+ final="true"
+ deprecated="not deprecated"
+ visibility="public"
+>
+</field>
 <field name="tabStripEnabled"
  type="int"
  transient="false"
@@ -13643,6 +13665,17 @@
  transient="false"
  volatile="false"
  value="16973864"
+ static="true"
+ final="true"
+ deprecated="not deprecated"
+ visibility="public"
+>
+</field>
+<field name="Widget_TabHost"
+ type="int"
+ transient="false"
+ volatile="false"
+ value="16973925"
  static="true"
  final="true"
  deprecated="not deprecated"
@@ -209438,6 +209471,20 @@
 <parameter name="context" type="android.content.Context">
 </parameter>
 <parameter name="attrs" type="android.util.AttributeSet">
+</parameter>
+</constructor>
+<constructor name="TabHost"
+ type="android.widget.TabHost"
+ static="false"
+ final="false"
+ deprecated="not deprecated"
+ visibility="public"
+>
+<parameter name="context" type="android.content.Context">
+</parameter>
+<parameter name="attrs" type="android.util.AttributeSet">
+</parameter>
+<parameter name="defStyle" type="int">
 </parameter>
 </constructor>
 <method name="addTab"

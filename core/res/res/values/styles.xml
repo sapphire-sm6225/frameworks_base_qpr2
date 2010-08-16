@@ -514,7 +514,13 @@
         <item name="android:popupBackground">@android:drawable/spinner_dropdown_background</item>
     </style>
 
+    <style name="Widget.TabHost">
+        <item name="android:tabIndicatorLayout">@android:layout/tab_indicator</item>
+    </style>
+
     <style name="Widget.TabWidget">
+        <item name="android:tabStripLeft">@android:drawable/tab_bottom_left</item>
+        <item name="android:tabStripRight">@android:drawable/tab_bottom_right</item>
         <item name="android:textAppearance">@style/TextAppearance.Widget.TabWidget</item>
         <item name="ellipsize">marquee</item>
         <item name="singleLine">true</item>

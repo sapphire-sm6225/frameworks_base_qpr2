@@ -1239,4 +1239,9 @@
     
   <public type="anim" name="cycle_interpolator" id="0x010a000c" />
 
+  <public type="attr" name="tabHostStyle" id="0x010102be" />
+  <public type="attr" name="tabIndicatorLayout" id="0x010102bf" />
+
+  <public type="style" name="Widget.TabHost" id="0x01030065" />
+
 </resources>

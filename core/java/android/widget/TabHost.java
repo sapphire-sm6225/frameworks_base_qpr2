@@ -21,6 +21,7 @@ import com.android.internal.R;
 import android.app.LocalActivityManager;
 import android.content.Context;
 import android.content.Intent;
+import android.content.res.TypedArray;
 import android.graphics.drawable.Drawable;
 import android.os.Build;
 import android.util.AttributeSet;
@@ -40,9 +41,12 @@ import java.util.List;
  * user clicks to select a specific tab, and a FrameLayout object that displays the contents of that
  * page. The individual elements are typically controlled using this container object, rather than
  * setting values on the child elements themselves.
+ *
+ * @attr ref android.R.styleable#TabHost_tabIndicatorLayout
  */
 public class TabHost extends FrameLayout implements ViewTreeObserver.OnTouchModeChangeListener {
 
+    private int mTabIndicatorLayout;
     private TabWidget mTabWidget;
     private FrameLayout mTabContent;
     private List<TabSpec> mTabSpecs = new ArrayList<TabSpec>(2);
@@ -61,13 +65,25 @@ public class TabHost extends FrameLayout implements ViewTreeObserver.OnTouchMode
     private OnKeyListener mTabKeyListener;
 
     public TabHost(Context context) {
-        super(context);
-        initTabHost();
+        this(context, null);
     }
 
     public TabHost(Context context, AttributeSet attrs) {
-        super(context, attrs);
+        this(context, attrs, com.android.internal.R.attr.tabHostStyle);
+    }
+
+    public TabHost(Context context, AttributeSet attrs, int defStyle) {
+        super(context, attrs, defStyle);
         initTabHost();
+
+        TypedArray a =
+            context.obtainStyledAttributes(attrs, com.android.internal.R.styleable.TabHost,
+                    defStyle, 0);
+
+        mTabIndicatorLayout = a.getResourceId(R.styleable.TabHost_tabIndicatorLayout,
+            R.layout.tab_indicator);
+
+        a.recycle();
     }
 
     private void initTabHost() {
@@ -505,7 +521,7 @@ mTabHost.addTab(TAB_TAG_1, "Hello, world!", "Tab 1");
             final Context context = getContext();
             LayoutInflater inflater =
                     (LayoutInflater) context.getSystemService(Context.LAYOUT_INFLATER_SERVICE);
-            View tabIndicator = inflater.inflate(R.layout.tab_indicator,
+            View tabIndicator = inflater.inflate(mTabIndicatorLayout,
                     mTabWidget, // tab widget is the parent
                     false); // no inflate params
 
@@ -539,7 +555,7 @@ mTabHost.addTab(TAB_TAG_1, "Hello, world!", "Tab 1");
             final Context context = getContext();
             LayoutInflater inflater =
                     (LayoutInflater) context.getSystemService(Context.LAYOUT_INFLATER_SERVICE);
-            View tabIndicator = inflater.inflate(R.layout.tab_indicator,
+            View tabIndicator = inflater.inflate(mTabIndicatorLayout,
                     mTabWidget, // tab widget is the parent
                     false); // no inflate params
 

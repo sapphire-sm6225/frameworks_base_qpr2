@@ -392,6 +392,8 @@
         <attr name="spinnerStyle" format="reference" />
         <!-- Default Star style. -->
         <attr name="starStyle" format="reference" />
+        <!-- Default TabHost style. -->
+        <attr name="tabHostStyle" format="reference" />
         <!-- Default TabWidget style. -->
         <attr name="tabWidgetStyle" format="reference" />
         <!-- Default TextView style. -->
@@ -1862,6 +1864,10 @@
         <attr name="layout_column" format="integer" />
         <!-- Defines how many columns this child should span.  Must be >= 1.-->
         <attr name="layout_span" format="integer" />
+    </declare-styleable>
+    <declare-styleable name="TabHost">
+        <!-- Defines the layout in the tab widget. -->
+        <attr name="tabIndicatorLayout" format="reference" />
     </declare-styleable>
     <declare-styleable name="TabWidget">
         <!-- Drawable used to draw the divider between tabs. -->
