@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA6H///qE\u003d",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2280,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2010-08-24T14:48:06Z",
+      "side": 1,
+      "message": "This defeats the purpose of having a local package cache if it makes a call to PackageManagerService no matter what.\n\nThe package should be getting removed through \"dispatchPackageBroadcast()\" calls when a package is removed. If that\u0027s not happening, that should be investigated first.",
+      "revId": "695e7d5d85d70306c2fc4d9ea79c3a80030de040",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
