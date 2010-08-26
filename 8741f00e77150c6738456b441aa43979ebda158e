@@ -1,0 +1,157 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA6X///kA\u003d",
+        "filename": "drm/java/android/drm/DrmInfo.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2010-08-26T21:58:59Z",
+      "side": 1,
+      "message": "Looks like these should be final?",
+      "revId": "8741f00e77150c6738456b441aa43979ebda158e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA6X///kE\u003d",
+        "filename": "drm/java/android/drm/DrmInfo.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2010-08-26T21:58:59Z",
+      "side": 1,
+      "message": "final",
+      "revId": "8741f00e77150c6738456b441aa43979ebda158e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA6X///j8\u003d",
+        "filename": "drm/java/android/drm/DrmInfoRequest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2010-08-26T21:58:59Z",
+      "side": 1,
+      "message": "Our naming convention would be to not have these in an inner class, but use a prefix with the constants such as TYPE_REGISTRATION_INFO.",
+      "revId": "8741f00e77150c6738456b441aa43979ebda158e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA6X///j4\u003d",
+        "filename": "drm/java/android/drm/DrmInfoRequest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2010-08-26T21:58:59Z",
+      "side": 1,
+      "message": "Should these be final?",
+      "revId": "8741f00e77150c6738456b441aa43979ebda158e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA6X///j0\u003d",
+        "filename": "drm/java/android/drm/DrmInfoRequest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2010-08-26T21:58:59Z",
+      "side": 1,
+      "message": "final",
+      "revId": "8741f00e77150c6738456b441aa43979ebda158e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA6X///kI\u003d",
+        "filename": "drm/java/android/drm/DrmSupportInfo.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2010-08-26T21:58:59Z",
+      "side": 1,
+      "message": "Please use ArrayList, which is the modern non-synchronized version.  Also these should be final fields.",
+      "revId": "8741f00e77150c6738456b441aa43979ebda158e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA6X///kY\u003d",
+        "filename": "drm/java/android/drm/Event.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2010-08-26T21:58:59Z",
+      "side": 1,
+      "message": "Could we please use a more descriptive name for this?  Like DrmEvent?",
+      "revId": "8741f00e77150c6738456b441aa43979ebda158e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA6X///kU\u003d",
+        "filename": "drm/java/android/drm/Event.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2010-08-26T21:58:59Z",
+      "side": 1,
+      "message": "These should be final, shouldn\u0027t they?",
+      "revId": "8741f00e77150c6738456b441aa43979ebda158e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA6X///kM\u003d",
+        "filename": "drm/java/android/drm/InfoEvent.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2010-08-26T21:58:59Z",
+      "side": 1,
+      "message": "DrmInfoEvent?",
+      "revId": "8741f00e77150c6738456b441aa43979ebda158e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
