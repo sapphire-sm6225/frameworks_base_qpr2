@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA7H///gQ\u003d",
+        "filename": "core/java/android/app/WallpaperManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1000269
+      },
+      "writtenOn": "2010-09-02T15:45:13Z",
+      "side": 1,
+      "message": "indentation level is wrong.  should be 8 on a continuing line, not 1.",
+      "revId": "5bddef12e9aaf369baa1f0d01eef469d3b4b5277",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
