@@ -19,6 +19,23 @@
     },
     {
       "key": {
+        "uuid": "AAAA7n//+hI\u003d",
+        "filename": "core/java/android/net/Proxy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1002348
+      },
+      "writtenOn": "2010-10-01T17:31:12Z",
+      "side": 1,
+      "message": "Andreas\u0027 explanation makes this make sense. \n\nCan you change the comment, so instead of \"without triggering DNS lookup if host is a hostname\" to \"without triggering a DNS lookup is host is not localhost\"\n\nI misunderstood this because I thought you wanted to prevent DNS lookups for \"localhost\" but what you really want is to prevent DNS lookups for everything else. \n\nMakes sense.",
+      "revId": "51b50d01499913d2da9993dacc65200f3f77cc39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA7n//+kk\u003d",
         "filename": "core/java/android/net/Proxy.java",
         "patchSetId": 1
