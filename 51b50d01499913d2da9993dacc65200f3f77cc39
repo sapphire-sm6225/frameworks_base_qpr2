@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA7n//+ko\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000269
+      },
+      "writtenOn": "2010-10-01T03:11:54Z",
+      "side": 1,
+      "message": "s/degrade/regression/ ?",
+      "revId": "51b50d01499913d2da9993dacc65200f3f77cc39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA7n//+kk\u003d",
+        "filename": "core/java/android/net/Proxy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1000269
+      },
+      "writtenOn": "2010-10-01T03:11:54Z",
+      "side": 1,
+      "message": "host.startsWith(\"127.\")  ?\n\n bradfitz@mini:~$ ping 127.5.6.7 \n PING 127.5.6.7 (127.5.6.7) 56(84) bytes of data.\n 64 bytes from 127.5.6.7: icmp_seq\u003d1 ttl\u003d64 time\u003d0.070 ms\n 64 bytes from 127.5.6.7: icmp_seq\u003d2 ttl\u003d64 time\u003d0.060 ms\n 64 bytes from 127.5.6.7: icmp_seq\u003d3 ttl\u003d64 time\u003d0.061 ms\n 64 bytes from 127.5.6.7: icmp_seq\u003d4 ttl\u003d64 time\u003d0.064 ms\n\nProbably doesn\u0027t matter.",
+      "revId": "51b50d01499913d2da9993dacc65200f3f77cc39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
