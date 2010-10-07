@@ -101,6 +101,210 @@
       "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///U4\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:44:47Z",
+      "side": 1,
+      "message": "make the copy construct and operator\u003d private.",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///WE\u003d",
+        "filename": "media/libstagefright/FileSource.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:44:47Z",
+      "side": 1,
+      "message": "Please split this off into its own method.",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///WA\u003d",
+        "filename": "media/libstagefright/FileSource.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:44:47Z",
+      "side": 1,
+      "message": "Who is responsible for closing this session ... ever?",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///VY\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 448,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:44:47Z",
+      "side": 1,
+      "message": "You could document what this function does, i.e. reads an encoded integer 7 bits at a time until it encounters the high bit clear.",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///Vk\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:44:47Z",
+      "side": 1,
+      "message": "this should be const sp\u003cDataSource\u003e \u0026dataSource",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///Vc\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 455,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:44:47Z",
+      "side": 1,
+      "message": "rename this to moreData or something more descriptive.",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///VU\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:44:47Z",
+      "side": 1,
+      "message": "How do you distinguish between a 0 value and this error?",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///VM\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 1133,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:44:47Z",
+      "side": 1,
+      "message": "You\u0027re subtracting 11 from size below, shouldn\u0027t this be a test for size \u003e\u003d 11?",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///VI\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 1152,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:44:47Z",
+      "side": 1,
+      "message": "Do you know what loop you want to break out of here? This entire thing should be in its own function really.",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///VE\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 1758,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:44:47Z",
+      "side": 1,
+      "message": "check that drm !\u003d 0 as well",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///VA\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 1772,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:44:47Z",
+      "side": 1,
+      "message": "only do this once up at line 1757, do a \"bool usesDRM \u003d mFormat-\u003efindInt32(kKeyIsDRM, \u0026drm) \u0026\u0026 drm !\u003d 0;\"\n\nand here if (usesDRM) ...",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///U8\u003d",
+        "filename": "media/libstagefright/include/DRMExtractor.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:44:47Z",
+      "side": 1,
+      "message": "make the copy constructor and operator\u003d private",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
