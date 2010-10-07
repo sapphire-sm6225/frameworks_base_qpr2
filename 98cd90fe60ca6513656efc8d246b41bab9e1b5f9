@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA73///Wg\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:22:11Z",
+      "side": 1,
+      "message": "Why do all this here when this could all be centralized in setDataSource_l(const sp\u003cMediaExtractor\u003e \u0026extractor) called below?",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///Wc\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:22:11Z",
+      "side": 1,
+      "message": "This is where the full code from lines 288ff should be IMO.",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///WY\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:22:11Z",
+      "side": 1,
+      "message": "Who is freeing the memory allocated for mDecryptHandle?",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///WU\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 772,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:22:11Z",
+      "side": 1,
+      "message": "Why do a PAUSE followed by a START?",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///WQ\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 973,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:22:11Z",
+      "side": 1,
+      "message": "Why do a PAUSE followed by a START?",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///WM\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 1201,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-07T23:22:11Z",
+      "side": 1,
+      "message": "Again this code should live in setDataSource_l(extractor) called below.",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
