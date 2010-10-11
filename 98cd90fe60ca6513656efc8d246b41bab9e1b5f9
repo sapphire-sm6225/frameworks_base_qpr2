@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA73///Hk\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "This is used to manage the rights. Different DRM schemes need this call in different places. Actually we\u0027ll move the management of business rules to DRM plugins, so these consumeRights() calls will be removed eventually.",
+      "parentUuid": "AAAA73///Wg\u003d",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA73///Wc\u003d",
         "filename": "media/libstagefright/AwesomePlayer.cpp",
         "patchSetId": 6
@@ -30,6 +48,24 @@
       "writtenOn": "2010-10-07T23:22:11Z",
       "side": 1,
       "message": "This is where the full code from lines 288ff should be IMO.",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///Hg\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "This call will be removed later.",
+      "parentUuid": "AAAA73///Wc\u003d",
       "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA73///Hc\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "DRM framework will do the cleaning in closeDecryptSession()",
+      "parentUuid": "AAAA73///WY\u003d",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA73///WU\u003d",
         "filename": "media/libstagefright/AwesomePlayer.cpp",
         "patchSetId": 6
@@ -64,6 +118,24 @@
       "writtenOn": "2010-10-07T23:22:11Z",
       "side": 1,
       "message": "Why do a PAUSE followed by a START?",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///HQ\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 772,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "This is a requirement from DRM agents to handle seeking.",
+      "parentUuid": "AAAA73///WU\u003d",
       "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA73///HM\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 973,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "Same as the previous one.",
+      "parentUuid": "AAAA73///WQ\u003d",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA73///WM\u003d",
         "filename": "media/libstagefright/AwesomePlayer.cpp",
         "patchSetId": 6
@@ -98,6 +188,24 @@
       "writtenOn": "2010-10-07T23:22:11Z",
       "side": 1,
       "message": "Again this code should live in setDataSource_l(extractor) called below.",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///HI\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 1201,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "This call of consumeRights() will be removed later.",
+      "parentUuid": "AAAA73///WM\u003d",
       "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA73///K0\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "AAAA73///U4\u003d",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA73///WE\u003d",
         "filename": "media/libstagefright/FileSource.cpp",
         "patchSetId": 6
@@ -132,6 +258,24 @@
       "writtenOn": "2010-10-07T23:44:47Z",
       "side": 1,
       "message": "Please split this off into its own method.",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///Kk\u003d",
+        "filename": "media/libstagefright/FileSource.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA73///WE\u003d",
       "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -155,6 +299,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA73///KU\u003d",
+        "filename": "media/libstagefright/FileSource.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "Move the closeDecryptSession() from reset_l() of AwesomePlayer to the destructor of FileSource",
+      "parentUuid": "AAAA73///WA\u003d",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA73///VY\u003d",
         "filename": "media/libstagefright/MPEG4Extractor.cpp",
         "patchSetId": 6
@@ -166,6 +328,24 @@
       "writtenOn": "2010-10-07T23:44:47Z",
       "side": 1,
       "message": "You could document what this function does, i.e. reads an encoded integer 7 bits at a time until it encounters the high bit clear.",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///HE\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 448,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA73///VY\u003d",
       "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -189,6 +369,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA73///HA\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA73///Vk\u003d",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA73///Vc\u003d",
         "filename": "media/libstagefright/MPEG4Extractor.cpp",
         "patchSetId": 6
@@ -200,6 +398,24 @@
       "writtenOn": "2010-10-07T23:44:47Z",
       "side": 1,
       "message": "rename this to moreData or something more descriptive.",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///G8\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 455,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA73///Vc\u003d",
       "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -223,6 +439,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA73///Gc\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "Done. Return -1 if readAt()\u003c1.",
+      "parentUuid": "AAAA73///VU\u003d",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA73///VM\u003d",
         "filename": "media/libstagefright/MPEG4Extractor.cpp",
         "patchSetId": 6
@@ -234,6 +468,24 @@
       "writtenOn": "2010-10-07T23:44:47Z",
       "side": 1,
       "message": "You\u0027re subtracting 11 from size below, shouldn\u0027t this be a test for size \u003e\u003d 11?",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///Gw\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 1133,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA73///VM\u003d",
       "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -257,6 +509,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA73///Gs\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 1152,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "done. Define a function for SINF parser.",
+      "parentUuid": "AAAA73///VI\u003d",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA73///VE\u003d",
         "filename": "media/libstagefright/MPEG4Extractor.cpp",
         "patchSetId": 6
@@ -268,6 +538,24 @@
       "writtenOn": "2010-10-07T23:44:47Z",
       "side": 1,
       "message": "check that drm !\u003d 0 as well",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///G0\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 1758,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA73///VE\u003d",
       "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -291,6 +579,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA73///G4\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 1772,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAA73///VA\u003d",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA73///U8\u003d",
         "filename": "media/libstagefright/include/DRMExtractor.h",
         "patchSetId": 6
@@ -302,6 +608,24 @@
       "writtenOn": "2010-10-07T23:44:47Z",
       "side": 1,
       "message": "make the copy constructor and operator\u003d private",
+      "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73///K4\u003d",
+        "filename": "media/libstagefright/include/DRMExtractor.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1004305
+      },
+      "writtenOn": "2010-10-11T19:10:48Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "AAAA73///U8\u003d",
       "revId": "98cd90fe60ca6513656efc8d246b41bab9e1b5f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
