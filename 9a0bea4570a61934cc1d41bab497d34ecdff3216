@@ -16,6 +16,23 @@
       "revId": "9a0bea4570a61934cc1d41bab497d34ecdff3216",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73//+y8\u003d",
+        "filename": "core/java/android/widget/FastScroller.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-10-12T16:24:34Z",
+      "side": 1,
+      "message": "Why are the old width and height set to the new width and height? Shouldn\u0027t they be 0,0?",
+      "revId": "9a0bea4570a61934cc1d41bab497d34ecdff3216",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
