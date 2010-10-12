@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA73//+zI\u003d",
+        "filename": "core/java/android/widget/FastScroller.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1000269
+      },
+      "writtenOn": "2010-10-12T15:28:11Z",
+      "side": 1,
+      "message": "Android/Google style nit:  always put braces after your if conditions, even if it\u0027s a single line.",
+      "revId": "9a0bea4570a61934cc1d41bab497d34ecdff3216",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
