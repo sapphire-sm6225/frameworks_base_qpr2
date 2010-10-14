@@ -937,7 +937,7 @@ public class StatusBarPolicy {
                 mSimState = IccCard.State.PUK_REQUIRED;
             }
             else {
-                mSimState = IccCard.State.NETWORK_LOCKED;
+                mSimState = IccCard.State.PERSO_LOCKED;
             }
         } else {
             mSimState = IccCard.State.UNKNOWN;

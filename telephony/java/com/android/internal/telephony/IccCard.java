@@ -26,6 +26,7 @@ import android.os.Registrant;
 import android.os.RegistrantList;
 import android.util.Log;
 
+import com.android.internal.telephony.IccCardApplication.PersoSubState;
 import com.android.internal.telephony.PhoneBase;
 import com.android.internal.telephony.CommandsInterface.RadioState;
 
@@ -42,7 +43,9 @@ public abstract class IccCard {
     private RegistrantList mAbsentRegistrants = new RegistrantList();
     private RegistrantList mPinLockedRegistrants = new RegistrantList();
     private RegistrantList mNetworkLockedRegistrants = new RegistrantList();
+    private RegistrantList mPersoLockedRegistrants = new RegistrantList();
 
+    private PersoSubState mPersoSubState = PersoSubState.PERSOSUBSTATE_UNKNOWN;
     private boolean mDesiredPinLocked;
     private boolean mDesiredFdnEnabled;
     private boolean mIccPinLocked = true; // Default to locked
@@ -72,6 +75,8 @@ public abstract class IccCard {
     static public final String INTENT_VALUE_LOCKED_ON_PUK = "PUK";
     /* NETWORK means ICC is locked on NETWORK PERSONALIZATION */
     static public final String INTENT_VALUE_LOCKED_NETWORK = "NETWORK";
+    /* PERSO means ICC is locked on PERSONALIZATION */
+    static public final String INTENT_VALUE_LOCKED_PERSO = "PERSO";
 
     protected static final int EVENT_ICC_LOCKED_OR_ABSENT = 1;
     private static final int EVENT_GET_ICC_STATUS_DONE = 2;
@@ -95,7 +100,7 @@ public abstract class IccCard {
         ABSENT,
         PIN_REQUIRED,
         PUK_REQUIRED,
-        NETWORK_LOCKED,
+        PERSO_LOCKED,
         READY,
         NOT_READY;
 
@@ -165,20 +170,39 @@ public abstract class IccCard {
     }
 
     /**
-     * Notifies handler of any transition into State.NETWORK_LOCKED
+     * @deprecated use registerForPersoLocked
+     * Notifies handler of any transition into State.PERSO_LOCKED and PERSOSUBSTATE_SIM_NETWORK
      */
     public void registerForNetworkLocked(Handler h, int what, Object obj) {
         Registrant r = new Registrant (h, what, obj);
 
         mNetworkLockedRegistrants.add(r);
 
-        if (getState() == State.NETWORK_LOCKED) {
+        if ((getState() == State.PERSO_LOCKED) && (mPersoSubState.isPersoSubStateSimNetwork())) {
             r.notifyRegistrant();
         }
     }
 
     public void unregisterForNetworkLocked(Handler h) {
         mNetworkLockedRegistrants.remove(h);
+    }
+
+    /**
+     * Notifies handler of any transition into State.PERSO_LOCKED
+     */
+    public void registerForPersoLocked(Handler h, int what, Object obj) {
+        Registrant r = new Registrant (h, what, obj);
+
+        mPersoLockedRegistrants.add(r);
+
+        if (getState() == State.PERSO_LOCKED) {
+            AsyncResult ar = new AsyncResult(null, mPersoSubState.ordinal(), null);
+            r.notifyRegistrant(ar);
+        }
+    }
+
+    public void unregisterForPersoLocked(Handler h) {
+        mPersoLockedRegistrants.remove(h);
     }
 
     /**
@@ -239,9 +263,19 @@ public abstract class IccCard {
                 mHandler.obtainMessage(EVENT_PINPUK_DONE, onComplete));
     }
 
+    /*
+     * @deprecated
+     * Use supplyDepersonalization instead.
+     */
     public void supplyNetworkDepersonalization (String pin, Message onComplete) {
         if(mDbg) log("Network Despersonalization: " + pin);
         mPhone.mCM.supplyNetworkDepersonalization(pin,
+                mHandler.obtainMessage(EVENT_PINPUK_DONE, onComplete));
+    }
+
+    public void supplyDepersonalization (String pin, int type, Message onComplete) {
+        log("supplyDepersonalization: type "  + type);
+        mPhone.mCM.supplyDepersonalization(pin, type,
                 mHandler.obtainMessage(EVENT_PINPUK_DONE, onComplete));
     }
 
@@ -392,11 +426,13 @@ public abstract class IccCard {
     private void handleIccCardStatus(IccCardStatus newCardStatus) {
         boolean transitionedIntoPinLocked;
         boolean transitionedIntoAbsent;
-        boolean transitionedIntoNetworkLocked;
+        boolean transitionedIntoPersoLocked;
 
         State oldState, newState;
+        PersoSubState oldPersoSubState;
 
         oldState = mState;
+        oldPersoSubState = mPersoSubState;
         mIccCardStatus = newCardStatus;
         newState = getIccCardState();
         mState = newState;
@@ -407,8 +443,8 @@ public abstract class IccCard {
                  (oldState != State.PIN_REQUIRED && newState == State.PIN_REQUIRED)
               || (oldState != State.PUK_REQUIRED && newState == State.PUK_REQUIRED));
         transitionedIntoAbsent = (oldState != State.ABSENT && newState == State.ABSENT);
-        transitionedIntoNetworkLocked = (oldState != State.NETWORK_LOCKED
-                && newState == State.NETWORK_LOCKED);
+        transitionedIntoPersoLocked = ((newState == State.PERSO_LOCKED) &&
+              (mPersoSubState != oldPersoSubState));
 
         if (transitionedIntoPinLocked) {
             if(mDbg) log("Notify SIM pin or puk locked.");
@@ -420,11 +456,21 @@ public abstract class IccCard {
             if(mDbg) log("Notify SIM missing.");
             mAbsentRegistrants.notifyRegistrants();
             broadcastIccStateChangedIntent(INTENT_VALUE_ICC_ABSENT, null);
-        } else if (transitionedIntoNetworkLocked) {
-            if(mDbg) log("Notify SIM network locked.");
-            mNetworkLockedRegistrants.notifyRegistrants();
+        } else if (transitionedIntoPersoLocked) {
+            if(mDbg) log("Notify SIM Perso locked.");
+            AsyncResult ar = new AsyncResult(null, mPersoSubState.ordinal(), null);
+            mPersoLockedRegistrants.notifyRegistrants(ar);
             broadcastIccStateChangedIntent(INTENT_VALUE_ICC_LOCKED,
-                  INTENT_VALUE_LOCKED_NETWORK);
+                  INTENT_VALUE_LOCKED_PERSO);
+            // This is to support registerForNetworkLocked registrants if any.
+            // This should not be used. Use registerForPersoLocked for any
+            // Personalization notifications.
+            if (mPersoSubState.isPersoSubStateSimNetwork()) {
+                if(mDbg) log("Notify SIM network locked.");
+                mNetworkLockedRegistrants.notifyRegistrants();
+                broadcastIccStateChangedIntent(INTENT_VALUE_ICC_LOCKED,
+                      INTENT_VALUE_LOCKED_NETWORK);
+            }
         }
     }
 
@@ -515,7 +561,7 @@ public abstract class IccCard {
                     getIccCardStatusDone(ar);
                     break;
                 case EVENT_PINPUK_DONE:
-                    // a PIN/PUK/PIN2/PUK2/Network Personalization
+                    // a PIN/PUK/PIN2/PUK2/De-Personalization
                     // request has completed. ar.userObj is the response Message
                     // Repoll before returning
                     ar = (AsyncResult)msg.obj;
@@ -641,7 +687,8 @@ public abstract class IccCard {
                 return IccCard.State.PUK_REQUIRED;
             }
             if (app.app_state.isSubscriptionPersoEnabled()) {
-                return IccCard.State.NETWORK_LOCKED;
+                mPersoSubState = app.perso_substate;
+                return IccCard.State.PERSO_LOCKED;
             }
             if (app.app_state.isAppReady()) {
                 return IccCard.State.READY;
