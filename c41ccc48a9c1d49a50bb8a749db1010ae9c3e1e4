@@ -1,0 +1,208 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA8H///Yw\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-18T23:34:44Z",
+      "side": 1,
+      "message": "This piece of code is still executed again in setDataSource_l(extractor) called below.",
+      "revId": "c41ccc48a9c1d49a50bb8a749db1010ae9c3e1e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///Yo\u003d",
+        "filename": "media/libstagefright/AwesomePlayer.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 1196,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-18T23:34:44Z",
+      "side": 1,
+      "message": "same comment as above.",
+      "revId": "c41ccc48a9c1d49a50bb8a749db1010ae9c3e1e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///Yg\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-18T23:34:44Z",
+      "side": 1,
+      "message": "couldn\u0027t you just allocate encryptedDrmBuffer and decryptedDrmBuffer on the stack instead?",
+      "revId": "c41ccc48a9c1d49a50bb8a749db1010ae9c3e1e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///Yc\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-18T23:34:44Z",
+      "side": 1,
+      "message": "you\u0027re leaking the decryptedDrmBuffer and its data here.",
+      "revId": "c41ccc48a9c1d49a50bb8a749db1010ae9c3e1e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///YY\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-18T23:34:44Z",
+      "side": 1,
+      "message": "this really only applies to h.264/avc data, right? The other formats don\u0027t know anything about NAL start codes.",
+      "revId": "c41ccc48a9c1d49a50bb8a749db1010ae9c3e1e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///YU\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-18T23:34:44Z",
+      "side": 1,
+      "message": "These branches are all missing a break; !",
+      "revId": "c41ccc48a9c1d49a50bb8a749db1010ae9c3e1e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///YQ\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-18T23:34:44Z",
+      "side": 1,
+      "message": "have a default branch that asserts that this should never happen.",
+      "revId": "c41ccc48a9c1d49a50bb8a749db1010ae9c3e1e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///YM\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-18T23:34:44Z",
+      "side": 1,
+      "message": "you\u0027re leaking memory like the case above.",
+      "revId": "c41ccc48a9c1d49a50bb8a749db1010ae9c3e1e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///YI\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-18T23:34:44Z",
+      "side": 1,
+      "message": "This really should be thread-safe. Btw, is the drm manager client thread-safe? otherwise you\u0027ll need to wrap all calls to it in a mutex.",
+      "revId": "c41ccc48a9c1d49a50bb8a749db1010ae9c3e1e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///YE\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-18T23:34:44Z",
+      "side": 1,
+      "message": "Is there any memory to free in this case?",
+      "revId": "c41ccc48a9c1d49a50bb8a749db1010ae9c3e1e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///YA\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 482,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-18T23:34:44Z",
+      "side": 1,
+      "message": "At this point your size should be exactly 0, right? Error/assertion it\u0027s if not?",
+      "revId": "c41ccc48a9c1d49a50bb8a749db1010ae9c3e1e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///X8\u003d",
+        "filename": "media/libstagefright/MPEG4Extractor.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 1826,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-18T23:34:44Z",
+      "side": 1,
+      "message": "It\u0027s usually a good idea to handle the smaller branch first, so that the reader of the code can move on.",
+      "revId": "c41ccc48a9c1d49a50bb8a749db1010ae9c3e1e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
