@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA8H///Ik\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-20T16:42:49Z",
+      "side": 1,
+      "message": "Just make that \"DrmBuffer encryptedDrmBuffer(src, len);\"",
+      "revId": "0e3f757d2e964b9e0cd761ab987896826f0ec7a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///Ig\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-20T16:42:49Z",
+      "side": 1,
+      "message": "Just make that \"DrmBuffer decryptedDrmBuffer;\"",
+      "revId": "0e3f757d2e964b9e0cd761ab987896826f0ec7a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///Io\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-20T16:42:49Z",
+      "side": 1,
+      "message": "Since ::decrypt takes a pointer to a pointer, can it modify pDecryptedDrmBuffer? If yes, does it free the original memory or not? Who is responsible for this?",
+      "revId": "0e3f757d2e964b9e0cd761ab987896826f0ec7a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///Ic\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-20T16:42:49Z",
+      "side": 1,
+      "message": "If ::decrypt must NOT change pDecryptedDrmBuffer, please assert that it didn\u0027t, i.e. CHECK(pDecryptedDrmBuffer \u003d\u003d \u0026decryptedDrmBuffer);",
+      "revId": "0e3f757d2e964b9e0cd761ab987896826f0ec7a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///IY\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-20T16:42:49Z",
+      "side": 1,
+      "message": "Make this a more descriptive error message.",
+      "revId": "0e3f757d2e964b9e0cd761ab987896826f0ec7a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///IU\u003d",
+        "filename": "media/libstagefright/DRMExtractor.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 277,
+      "author": {
+        "id": 1004762
+      },
+      "writtenOn": "2010-10-20T16:42:49Z",
+      "side": 1,
+      "message": "You could even limit the scope of the lock to just the section \"if (gDrmManagerClient \u003d\u003d NULL) { ... }\"",
+      "revId": "0e3f757d2e964b9e0cd761ab987896826f0ec7a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
