@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA8H//9HY\u003d",
+        "filename": "core/java/android/widget/TextView.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4560,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-11-04T17:48:39Z",
+      "side": 1,
+      "message": "Don\u0027t use tabs for indentation, use spaces.",
+      "revId": "4b8d45144b76594bd237cd199490953ea1be3605",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
