@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA9n///Rw\u003d",
+        "filename": "core/java/android/app/WallpaperManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 720,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-11-22T22:16:53Z",
+      "side": 1,
+      "message": "style nitpick: space between \"if\" and \"(\"",
+      "revId": "9d7c469edd5f07b1770c300d11c1e7c57cfed6ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA9n///Rs\u003d",
+        "filename": "core/java/android/app/WallpaperManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 725,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-11-22T22:16:53Z",
+      "side": 1,
+      "message": "Same here",
+      "revId": "9d7c469edd5f07b1770c300d11c1e7c57cfed6ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
