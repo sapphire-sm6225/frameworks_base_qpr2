@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA9n//+1w\u003d",
+        "filename": "core/java/android/widget/TextView.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4560,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2010-11-24T22:19:07Z",
+      "side": 1,
+      "message": "Don\u0027t use tabs for indentation, please use paces instead.",
+      "revId": "19110a85a28b329f62e2350f7bca49bb69564063",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
