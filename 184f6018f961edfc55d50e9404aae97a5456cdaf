@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA9n//9wk\u003d",
+        "filename": "core/java/android/os/Handler.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-12-02T23:39:27Z",
+      "side": 1,
+      "message": "Android code style uses spaces, not tabs",
+      "revId": "184f6018f961edfc55d50e9404aae97a5456cdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA9n//9wg\u003d",
+        "filename": "core/java/android/os/Handler.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-12-02T23:39:27Z",
+      "side": 1,
+      "message": "Indentation",
+      "revId": "184f6018f961edfc55d50e9404aae97a5456cdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA9n//9wc\u003d",
+        "filename": "telephony/java/android/telephony/Call.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-12-02T23:39:27Z",
+      "side": 1,
+      "message": "This is missing a copyright notice. Should be (c) 2010 AOSP (see the exact full notice in existing files).",
+      "revId": "184f6018f961edfc55d50e9404aae97a5456cdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA9n//9wY\u003d",
+        "filename": "telephony/java/android/telephony/Call.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-12-02T23:39:27Z",
+      "side": 1,
+      "message": "Tab",
+      "revId": "184f6018f961edfc55d50e9404aae97a5456cdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA9n//9wU\u003d",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 906,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2010-12-02T23:39:27Z",
+      "side": 1,
+      "message": "Please wrap code to 100 columns (with 8 spaces of extra indentation for line continuations)",
+      "revId": "184f6018f961edfc55d50e9404aae97a5456cdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
