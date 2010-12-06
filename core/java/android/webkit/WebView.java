@@ -525,6 +525,8 @@ public class WebView extends AbsoluteLayout
     private static final int MIN_FLING_TIME = 250;
     // draw unfiltered after drag is held without movement
     private static final int MOTIONLESS_TIME = 100;
+    // needed to avoid accelerating flings when not intended by the user
+    private static final int MAX_FLING_ACCELERATION_TIME = 500;
     // The time that the Zoom Controls are visible before fading away
     private static final long ZOOM_CONTROLS_TIMEOUT =
             ViewConfiguration.getZoomControlsTimeout();
@@ -5123,6 +5125,11 @@ public class WebView extends AbsoluteLayout
                     case TOUCH_DRAG_MODE:
                         mPrivateHandler.removeMessages(DRAG_HELD_MOTIONLESS);
                         mPrivateHandler.removeMessages(AWAKEN_SCROLL_BARS);
+                        // if the user stops the scrolling we shouldn't accelerate
+                        // the fling when starting to scroll again
+                        if (eventTime - ev.getDownTime() >= MAX_FLING_ACCELERATION_TIME) {
+                            abortAnimation();
+                        }
                         // if the user waits a while w/o moving before the
                         // up, we don't want to do a fling
                         if (eventTime - mLastTouchTime <= MIN_FLING_TIME) {
@@ -7385,6 +7392,14 @@ public class WebView extends AbsoluteLayout
         // Also place our generation number so that when we look at the cache
         // we recognize that it is up to date.
         nativeUpdateCachedTextfield(updatedText, mTextGeneration);
+    }
+
+    /**
+     * Used to get the current scroll speed.
+     * Needs to be accessible for testing.
+     */
+    /* package */ float getScrollSpeed() {
+        return mScroller.getCurrVelocity();
     }
 
     private native int nativeCacheHitFramePointer();
