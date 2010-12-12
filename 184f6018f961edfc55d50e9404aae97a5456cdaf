@@ -19,6 +19,23 @@
     },
     {
       "key": {
+        "uuid": "AAAA+X///+A\u003d",
+        "filename": "core/java/android/os/Handler.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2010-12-12T16:36:05Z",
+      "side": 1,
+      "message": "A change to add a new telephony feature should not include a new Handler API.",
+      "revId": "184f6018f961edfc55d50e9404aae97a5456cdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA9n//9wg\u003d",
         "filename": "core/java/android/os/Handler.java",
         "patchSetId": 1
@@ -81,6 +98,23 @@
       "writtenOn": "2010-12-02T23:39:27Z",
       "side": 1,
       "message": "Please wrap code to 100 columns (with 8 spaces of extra indentation for line continuations)",
+      "revId": "184f6018f961edfc55d50e9404aae97a5456cdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA+X///98\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/PhoneControlProxy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2010-12-12T16:36:05Z",
+      "side": 1,
+      "message": "I really don\u0027t think there should be a new service interface introduced for this.  There is already a telephony interface...  and that one has the advantage of running in the system process so if the telephony process crashes its clients won\u0027t break.",
       "revId": "184f6018f961edfc55d50e9404aae97a5456cdaf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
