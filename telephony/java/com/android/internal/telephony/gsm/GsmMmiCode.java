@@ -596,9 +596,6 @@ public final class GsmMmiCode extends Handler implements MmiCode {
                 Log.d(LOG_TAG, "isShortCode");
                 // These just get treated as USSD.
                 sendUssd(dialingNumber);
-            } else if (dialingNumber != null) {
-                // We should have no dialing numbers here
-                throw new RuntimeException ("Invalid or Unsupported MMI Code");
             } else if (sc != null && sc.equals(SC_CLIP)) {
                 Log.d(LOG_TAG, "is CLIP");
                 if (isInterrogate()) {
@@ -763,7 +760,12 @@ public final class GsmMmiCode extends Handler implements MmiCode {
                     throw new RuntimeException ("Invalid or Unsupported MMI Code");
                 }
             } else if (poundString != null) {
-                sendUssd(poundString);
+                if (dialingNumber != null) {
+                    // It is an uncommon USSD with "#" in the middle.
+                    sendUssd(poundString + dialingNumber);
+                } else {
+                    sendUssd(poundString);
+                }
             } else {
                 throw new RuntimeException ("Invalid or Unsupported MMI Code");
             }
