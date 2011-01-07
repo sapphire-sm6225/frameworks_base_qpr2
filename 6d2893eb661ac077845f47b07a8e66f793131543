@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA+3//9xE\u003d",
+        "filename": "core/java/android/text/InputFilter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1005324
+      },
+      "writtenOn": "2011-01-07T16:54:40Z",
+      "side": 1,
+      "message": "I seem to a variable \"keepEnd\" is not necessary.\nkeep +\u003d start;\nWhat do you think about this idea?",
+      "revId": "6d2893eb661ac077845f47b07a8e66f793131543",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
