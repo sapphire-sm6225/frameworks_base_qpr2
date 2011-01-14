@@ -1080,6 +1080,8 @@ class PowerManagerService extends IPowerManager.Stub
                         ? "SCREEN_BRIGHT_BIT " : "")
                 + (((state & SCREEN_ON_BIT) != 0)
                         ? "SCREEN_ON_BIT " : "")
+                + (((state & BUTTON_BRIGHT_BIT) != 0)
+                        ? "BUTTON_BRIGHT_BIT " : "")
                 + (((state & BATTERY_LOW_BIT) != 0)
                         ? "BATTERY_LOW_BIT " : "");
     }
@@ -2793,7 +2795,10 @@ class PowerManagerService extends IPowerManager.Stub
             brightness = Math.max(brightness, Power.BRIGHTNESS_DIM);
             mLcdLight.setBrightness(brightness);
             mKeyboardLight.setBrightness(mKeyboardVisible ? brightness : 0);
+            mUserState |= (mKeyboardVisible ? KEYBOARD_BRIGHT_BIT : 0);
             mButtonLight.setBrightness(brightness);
+            mUserState |= BUTTON_BRIGHT_BIT;
+            forceUserActivityLocked();
             long identity = Binder.clearCallingIdentity();
             try {
                 mBatteryStats.noteScreenBrightness(brightness);
