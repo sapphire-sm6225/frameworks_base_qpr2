@@ -259,6 +259,8 @@ public final class BluetoothClass implements Parcelable {
     public static final int PROFILE_A2DP = 1;
     /** @hide */
     public static final int PROFILE_OPP = 2;
+    /** @hide */
+    public static final int PROFILE_PAN = 3;
 
     /**
      * Check class bits for possible bluetooth profile support.
@@ -324,6 +326,23 @@ public final class BluetoothClass implements Parcelable {
                 default:
                     return false;
             }
+        } else if (profile == PROFILE_PAN) {
+            if (hasService(Service.NETWORKING)) {
+                return true;
+            }
+            switch (getDeviceClass()) {
+                case Device.COMPUTER_UNCATEGORIZED:
+                case Device.COMPUTER_DESKTOP:
+                case Device.COMPUTER_SERVER:
+                case Device.COMPUTER_LAPTOP:
+                case Device.COMPUTER_HANDHELD_PC_PDA:
+                case Device.COMPUTER_PALM_SIZE_PC_PDA:
+                case Device.COMPUTER_WEARABLE:
+                    return true;
+                default:
+                    return false;
+            }
+
         } else {
             return false;
         }

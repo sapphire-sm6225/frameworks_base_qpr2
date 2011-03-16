@@ -63,6 +63,7 @@ class NetworkManagementService extends INetworkManagementService.Stub {
         public static final int TetherInterfaceListResult = 111;
         public static final int TetherDnsFwdTgtListResult = 112;
         public static final int TtyListResult             = 113;
+        public static final int BtPANListResult           = 114;
 
         public static final int TetherStatusResult        = 210;
         public static final int IpFwdStatusResult         = 211;
@@ -596,6 +597,87 @@ class NetworkManagementService extends INetworkManagementService.Stub {
             }
         }
         throw new IllegalStateException("Got an empty response");
+    }
+
+    public void startBtPanNap() throws IllegalStateException {
+        mContext.enforceCallingOrSelfPermission(
+                android.Manifest.permission.CHANGE_NETWORK_STATE, "NetworkManagementService");
+        try {
+            mConnector.doCommand("pan start");
+        } catch (NativeDaemonConnectorException e) {
+            throw new IllegalStateException(
+                    "Error communicating to native daemon for starting Bluetooth PAN", e);
+        }
+    }
+
+    public void stopBtPan() throws IllegalStateException {
+        mContext.enforceCallingOrSelfPermission(
+                android.Manifest.permission.CHANGE_NETWORK_STATE, "NetworkManagementService");
+        try {
+            mConnector.doCommand("pan stop");
+        } catch (NativeDaemonConnectorException e) {
+            throw new IllegalStateException("Error communicating to native daemon", e);
+        }
+    }
+
+    public boolean isBtPanStarted() throws IllegalStateException {
+        mContext.enforceCallingOrSelfPermission(
+                android.Manifest.permission.ACCESS_NETWORK_STATE, "NetworkManagementService");
+        ArrayList<String> rsp;
+        try {
+            rsp = mConnector.doCommand("pan status");
+        } catch (NativeDaemonConnectorException e) {
+            throw new IllegalStateException(
+                    "Error communicating to native daemon to check Bluetooth PAN status", e);
+        }
+
+        for (String line : rsp) {
+            String []tok = line.split(" ");
+            int code = Integer.parseInt(tok[0]);
+            if (code == NetdResponseCode.BtPANStatusResult) {
+                if (tok[3].equals("started"))
+                    return true;
+                return false;
+            } else {
+                throw new IllegalStateException(String.format("Unexpected response code %d", code));
+            }
+        }
+        throw new IllegalStateException("Got an empty response");
+    }
+
+
+    public String[] listBtPanConnections() throws IllegalStateException {
+        mContext.enforceCallingOrSelfPermission(
+                android.Manifest.permission.CHANGE_NETWORK_STATE, "NetworkManagementService");
+        try {
+            return mConnector.doListCommand("pan list", NetdResponseCode.BtPANListResult);
+        } catch (NativeDaemonConnectorException e) {
+            Slog.e(TAG, "listBtPANConnections IllegalStateException");
+            throw new IllegalStateException(
+                    "Error communicating to native daemon for starting Bluetooth PAN", e);
+        }
+    }
+
+    public void connectBtPan(String adress, String role) throws IllegalStateException {
+        mContext.enforceCallingOrSelfPermission(
+                android.Manifest.permission.CHANGE_NETWORK_STATE, "NetworkManagementService");
+        try {
+            mConnector.doCommand(String.format("pan connect " + adress + " " + role));
+        } catch (NativeDaemonConnectorException e) {
+            throw new IllegalStateException(
+                    "Error communicating to native daemon for starting Bluetooth PAN", e);
+        }
+    }
+
+    public void disconnectBtPan(String adress) throws IllegalStateException {
+        mContext.enforceCallingOrSelfPermission(
+                android.Manifest.permission.CHANGE_NETWORK_STATE, "NetworkManagementService");
+        try {
+            mConnector.doCommand(String.format("pan disconnect " + adress));
+        } catch (NativeDaemonConnectorException e) {
+            throw new IllegalStateException(
+                    "Error communicating to native daemon for starting Bluetooth PAN", e);
+        }
     }
 
     public void startAccessPoint(WifiConfiguration wifiConfig, String wlanIface, String softapIface)

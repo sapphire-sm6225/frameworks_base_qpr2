@@ -119,6 +119,13 @@
     <string-array translatable="false" name="config_tether_wifi_regexs">
     </string-array>
 
+    <!-- Access point ip to use by Bluetooth for tethering purposes -->
+    <string-array translatable="false" name="config_tether_bt_ap_ip">
+    </string-array>
+
+    <!-- Netmask to use by Bluetooth for tethering purposes -->
+    <string translatable="false" name="config_tether_bt_netmask">@null</string>
+
     <!-- Dhcp range (min, max) to use for tethering purposes -->
     <string-array translatable="false" name="config_tether_dhcp_range">
     </string-array>

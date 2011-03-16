@@ -87,6 +87,11 @@ public class Tethering extends INetworkManagementEventObserver.Stub {
     private static final String USB_NEAR_IFACE_ADDR      = "192.168.42.129";
     private static final String USB_NETMASK              = "255.255.255.0";
 
+    private static final String BT_NEAR_IFACE_ADDR      = "192.168.44.1";
+    private static final String BT_NETMASK              = "255.255.255.0";
+    private String[] mBtAccessPointIp;
+    private String mBtNetmask;
+
     // FYI - the default wifi is 192.168.43.1 and 255.255.255.0
 
     private String[] mDhcpRange;
@@ -174,6 +179,10 @@ public class Tethering extends INetworkManagementEventObserver.Stub {
                 com.android.internal.R.array.config_tether_wifi_regexs);
         mUpstreamIfaceRegexs = context.getResources().getStringArray(
                 com.android.internal.R.array.config_tether_upstream_regexs);
+        mBtAccessPointIp = context.getResources().getStringArray(
+                com.android.internal.R.array.config_tether_bt_ap_ip);
+        mBtNetmask = context.getResources().getString(
+                com.android.internal.R.string.config_tether_bt_netmask);
 
         // TODO - remove and rely on real notifications of the current iface
         mDnsServers = new String[2];
@@ -250,6 +259,10 @@ public class Tethering extends INetworkManagementEventObserver.Stub {
             sm = new TetherInterfaceSM(iface, mLooper, usb);
             mIfaces.put(iface, sm);
             sm.start();
+
+            if (bt) {
+                sm.sendMessage(TetherInterfaceSM.CMD_TETHER_REQUESTED);
+            }
         }
         Log.d(TAG, "interfaceAdded :" + iface);
     }
@@ -451,8 +464,7 @@ public class Tethering extends INetworkManagementEventObserver.Stub {
             } else if (action.equals(Intent.ACTION_MEDIA_SHARED)) {
                 mUsbMassStorageOff = false;
                 updateUsbStatus();
-            }
-            else if (action.equals(Intent.ACTION_MEDIA_UNSHARED)) {
+            } else if (action.equals(Intent.ACTION_MEDIA_UNSHARED)) {
                 mUsbMassStorageOff = true;
                 updateUsbStatus();
             } else if (action.equals(ConnectivityManager.CONNECTIVITY_ACTION)) {
@@ -559,6 +571,89 @@ public class Tethering extends INetworkManagementEventObserver.Stub {
         }
 
         return true;
+    }
+
+    private String getBtIfaceIpConfig(String IfaceName) {
+        Log.d(TAG, "getBtIfaceIpConfig" + IfaceName);
+
+        int i = 0;
+        for (String iface : mTetherableBtRegexs) {
+            if (mBtAccessPointIp.length <= i) {
+                Log.d(TAG, "out of ip addresses (" + 
+                    IfaceName + ") return default (" + BT_NEAR_IFACE_ADDR + ")");
+                return BT_NEAR_IFACE_ADDR;
+            }
+
+            if (IfaceName.matches(iface)) {
+                Log.d(TAG, "getBtIfaceIpConfig iface (" +
+                    IfaceName + ") = (" + mBtAccessPointIp[i] + ")");
+                return mBtAccessPointIp[i];
+            }
+            i++;
+        }
+        return BT_NEAR_IFACE_ADDR;
+    }
+
+    private String getBtIfaceNetmask() {
+        if (mBtNetmask != null) {
+            Log.d(TAG, "getBtIfaceNetmask mBtNetmask=(" +
+                  mBtNetmask + ")");
+            return mBtNetmask;
+        } else {
+            return BT_NETMASK;
+        }
+    }
+
+
+    // configured when we start tethering
+    private boolean configureBtIface(boolean enabled, String IfaceName) {
+        Log.d(TAG, "configureBtIface(" + enabled + ")");
+
+        IBinder b = ServiceManager.getService(Context.NETWORKMANAGEMENT_SERVICE);
+        INetworkManagementService service = INetworkManagementService.Stub.asInterface(b);
+
+        // bring toggle the interfaces
+        String[] ifaces = new String[0];
+
+        try {
+            ifaces = service.listInterfaces();
+        } catch (Exception e) {
+            Log.e(TAG, "Error listing Interfaces :" + e);
+            return false;
+        }
+        for (String iface : ifaces) {
+            if (IfaceName.matches(iface)) {
+                InterfaceConfiguration ifcg = null;
+                try {
+                    ifcg = service.getInterfaceConfig(iface);
+                    if (ifcg != null) {
+                        String[] addr = getBtIfaceIpConfig(IfaceName).split("\\.");
+                        ifcg.ipAddr = (Integer.parseInt(addr[0]) << 24) +
+                                (Integer.parseInt(addr[1]) << 16) +
+                                (Integer.parseInt(addr[2]) << 8) +
+                                (Integer.parseInt(addr[3]));
+                        addr = getBtIfaceNetmask().split("\\.");
+                        ifcg.netmask = (Integer.parseInt(addr[0]) << 24) +
+                                (Integer.parseInt(addr[1]) << 16) +
+                                (Integer.parseInt(addr[2]) << 8) +
+                                (Integer.parseInt(addr[3]));
+                        if (enabled) {
+                            ifcg.interfaceFlags = ifcg.interfaceFlags.replace("down", "up");
+                        } else {
+                            ifcg.interfaceFlags = ifcg.interfaceFlags.replace("up", "down");
+                        }
+                        ifcg.interfaceFlags = ifcg.interfaceFlags.replace("running", "");
+                        ifcg.interfaceFlags = ifcg.interfaceFlags.replace("  "," ");
+                        service.setInterfaceConfig(iface, ifcg);
+                    }
+                } catch (Exception e) {
+                    Log.e(TAG, "Error configuring interface " + iface + ", :" + e);
+                    return false;
+                }
+                return true;
+            }
+        }
+        return false;
     }
 
     public String[] getTetherableUsbRegexs() {
@@ -723,6 +818,9 @@ public class Tethering extends INetworkManagementEventObserver.Stub {
                     // note everything's been unwound by this point so nothing to do on
                     // further error..
                     Tethering.this.configureUsbIface(false);
+				}
+				if (mBt)
+                    Tethering.this.configureBtIface(false, mIfaceName);
                 }
             }
         }
@@ -794,6 +892,16 @@ public class Tethering extends INetworkManagementEventObserver.Stub {
                         return;
                     }
                 }
+                if (mBt) {
+                    if (!Tethering.this.configureBtIface(true, mIfaceName)) {
+                        mTetherMasterSM.sendMessage(TetherMasterSM.CMD_TETHER_MODE_UNREQUESTED,
+                                TetherInterfaceSM.this);
+                        setLastError(ConnectivityManager.TETHER_ERROR_IFACE_CFG_ERROR);
+
+                        transitionTo(mInitialState);
+                        return;
+                    }
+                }
                 sendTetherStateChangedBroadcast();
 
                 // Skipping StartingState
@@ -810,6 +918,13 @@ public class Tethering extends INetworkManagementEventObserver.Stub {
                                 TetherInterfaceSM.this);
                         if (mUsb) {
                             if (!Tethering.this.configureUsbIface(false)) {
+                                setLastErrorAndTransitionToInitialState(
+                                    ConnectivityManager.TETHER_ERROR_IFACE_CFG_ERROR);
+                                break;
+                            }
+                        }
+                        if (mBt) {
+                            if (!Tethering.this.configureBtIface(false, mIfaceName)) {
                                 setLastErrorAndTransitionToInitialState(
                                     ConnectivityManager.TETHER_ERROR_IFACE_CFG_ERROR);
                                 break;
@@ -899,6 +1014,12 @@ public class Tethering extends INetworkManagementEventObserver.Stub {
                         if (message.what == CMD_TETHER_UNREQUESTED) {
                             if (mUsb) {
                                 if (!Tethering.this.configureUsbIface(false)) {
+                                    setLastError(
+                                            ConnectivityManager.TETHER_ERROR_IFACE_CFG_ERROR);
+                                }
+                            }
+                            if (mBt) {
+                                if (!Tethering.this.configureBtIface(false, mIfaceName)) {
                                     setLastError(
                                             ConnectivityManager.TETHER_ERROR_IFACE_CFG_ERROR);
                                 }

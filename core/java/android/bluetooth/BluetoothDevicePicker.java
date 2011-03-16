@@ -64,4 +64,7 @@ public interface BluetoothDevicePicker {
     public static final int FILTER_TYPE_AUDIO = 1;
     /** Ask device picker to show BT devices that support Object Transfer */
     public static final int FILTER_TYPE_TRANSFER = 2;
+    /** Ask device picker to show BT devices that support PAN profiles */
+    public static final int FILTER_TYPE_NETWORKING = 3;
+
 }

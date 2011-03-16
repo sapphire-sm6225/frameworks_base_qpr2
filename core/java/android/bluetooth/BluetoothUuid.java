@@ -49,6 +49,12 @@ public final class BluetoothUuid {
             ParcelUuid.fromString("0000110C-0000-1000-8000-00805F9B34FB");
     public static final ParcelUuid ObexObjectPush =
             ParcelUuid.fromString("00001105-0000-1000-8000-00805f9b34fb");
+    public static final ParcelUuid PANU =
+            ParcelUuid.fromString("00001115-0000-1000-8000-00805F9B34FB");
+    public static final ParcelUuid NAP =
+            ParcelUuid.fromString("00001116-0000-1000-8000-00805F9B34FB");
+    public static final ParcelUuid GN =
+            ParcelUuid.fromString("00001117-0000-1000-8000-00805F9B34FB");
 
     public static final ParcelUuid[] RESERVED_UUIDS = {
         AudioSink, AudioSource, AdvAudioDist, HSP, Handsfree, AvrcpController, AvrcpTarget,
@@ -80,6 +86,18 @@ public final class BluetoothUuid {
 
     public static boolean isAvrcpTarget(ParcelUuid uuid) {
         return uuid.equals(AvrcpTarget);
+    }
+
+    public static boolean isPanUser(ParcelUuid uuid) {
+        return uuid.equals(PANU);
+    }
+
+    public static boolean isNetworkAccessPoint(ParcelUuid uuid) {
+        return uuid.equals(NAP);
+    }
+
+    public static boolean isGroupNetwork(ParcelUuid uuid) {
+        return uuid.equals(GN);
     }
 
     /**

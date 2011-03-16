@@ -22,6 +22,7 @@ import android.bluetooth.BluetoothA2dp;
 import android.bluetooth.BluetoothAdapter;
 import android.bluetooth.BluetoothHeadset;
 import android.bluetooth.BluetoothPbap;
+import android.bluetooth.BluetoothPan;
 import android.content.BroadcastReceiver;
 import android.content.ContentResolver;
 import android.content.Context;
@@ -322,6 +323,7 @@ public class StatusBarPolicy {
     private int mBluetoothHeadsetState;
     private boolean mBluetoothA2dpConnected;
     private int mBluetoothPbapState;
+    private boolean mBluetoothPanConnected;
     private boolean mBluetoothEnabled;
 
     // wifi
@@ -371,6 +373,8 @@ public class StatusBarPolicy {
             else if (action.equals(BluetoothAdapter.ACTION_STATE_CHANGED) ||
                     action.equals(BluetoothHeadset.ACTION_STATE_CHANGED) ||
                     action.equals(BluetoothA2dp.ACTION_SINK_STATE_CHANGED) ||
+                    action.equals(BluetoothPan.INTERFACE_ADDED) ||
+                    action.equals(BluetoothPan.ALL_DISCONNECTED) ||
                     action.equals(BluetoothPbap.PBAP_STATE_CHANGED_ACTION)) {
                 updateBluetooth(intent);
             }
@@ -457,6 +461,7 @@ public class StatusBarPolicy {
         mBluetoothA2dpConnected = false;
         mBluetoothHeadsetState = BluetoothHeadset.STATE_DISCONNECTED;
         mBluetoothPbapState = BluetoothPbap.STATE_DISCONNECTED;
+        mBluetoothPanConnected = false;
         mService.setIconVisibility("bluetooth", mBluetoothEnabled);
 
         // Gps status
@@ -493,6 +498,8 @@ public class StatusBarPolicy {
         filter.addAction(BluetoothHeadset.ACTION_STATE_CHANGED);
         filter.addAction(BluetoothA2dp.ACTION_SINK_STATE_CHANGED);
         filter.addAction(BluetoothPbap.PBAP_STATE_CHANGED_ACTION);
+        filter.addAction(BluetoothPan.INTERFACE_ADDED);
+        filter.addAction(BluetoothPan.ALL_DISCONNECTED);
         filter.addAction(WifiManager.WIFI_STATE_CHANGED_ACTION);
         filter.addAction(WifiManager.SUPPLICANT_CONNECTION_CHANGE_ACTION);
         filter.addAction(WifiManager.NETWORK_STATE_CHANGED_ACTION);
@@ -1076,12 +1083,16 @@ public class StatusBarPolicy {
         } else if (action.equals(BluetoothPbap.PBAP_STATE_CHANGED_ACTION)) {
             mBluetoothPbapState = intent.getIntExtra(BluetoothPbap.PBAP_STATE,
                     BluetoothPbap.STATE_DISCONNECTED);
+        } else if (action.equals(BluetoothPan.INTERFACE_ADDED)) {
+            mBluetoothPanConnected = true;
+        } else if (action.equals(BluetoothPan.ALL_DISCONNECTED)) {
+            mBluetoothPanConnected = false;
         } else {
             return;
         }
 
         if (mBluetoothHeadsetState == BluetoothHeadset.STATE_CONNECTED || mBluetoothA2dpConnected ||
-                mBluetoothPbapState == BluetoothPbap.STATE_CONNECTED) {
+                mBluetoothPbapState == BluetoothPbap.STATE_CONNECTED || mBluetoothPanConnected) {
             iconId = R.drawable.stat_sys_data_bluetooth_connected;
         }
 
