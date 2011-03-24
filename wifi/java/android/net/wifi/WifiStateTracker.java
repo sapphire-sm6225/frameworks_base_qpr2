@@ -935,6 +935,7 @@ public class WifiStateTracker extends NetworkStateTracker {
                 }
                 // When supplicant dies, kill the DHCP thread
                 mDhcpTarget.getLooper().quit();
+                mDhcpTarget.closeBluetoothHeadset();
 
                 mContext.removeStickyBroadcast(new Intent(WifiManager.NETWORK_STATE_CHANGED_ACTION));
                 if (ActivityManagerNative.isSystemReady()) {
@@ -2510,6 +2511,12 @@ public class WifiStateTracker extends NetworkStateTracker {
         private boolean shouldDisableCoexistenceMode() {
             int state = mBluetoothHeadset.getState(mBluetoothHeadset.getCurrentHeadset());
             return state == BluetoothHeadset.STATE_DISCONNECTED;
+        }
+
+        public void closeBluetoothHeadset() {
+            if (mBluetoothHeadset != null) {
+                mBluetoothHeadset.close();
+            }
         }
     }
     
