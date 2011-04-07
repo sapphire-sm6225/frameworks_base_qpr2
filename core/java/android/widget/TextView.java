@@ -8174,8 +8174,14 @@ public class TextView extends View implements ViewTreeObserver.OnPreDrawListener
                 return;
             }
 
-            mStartHandle.positionAtCursor(selectionStart, true);
-            mEndHandle.positionAtCursor(selectionEnd, true);
+            if (selectionStart > selectionEnd) {
+                // Preventing the cursors to be reversed due to extended selection
+                mStartHandle.positionAtCursor(selectionEnd, true);
+                mEndHandle.positionAtCursor(selectionStart, true);
+            } else{
+                mStartHandle.positionAtCursor(selectionStart, true);
+                mEndHandle.positionAtCursor(selectionEnd, true);
+            }
         }
 
         public boolean onTouchEvent(MotionEvent event) {
