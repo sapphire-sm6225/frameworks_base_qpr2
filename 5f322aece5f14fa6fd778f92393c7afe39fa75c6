@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAABBn///eI\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/cat/CatService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1001401
+      },
+      "writtenOn": "2011-05-26T21:46:08Z",
+      "side": 1,
+      "message": "Since this is a singleton and we\u0027re manipulating state, especially sInstance we should wrap all of this code in synchronized(sInstanceLock)",
+      "revId": "5f322aece5f14fa6fd778f92393c7afe39fa75c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
