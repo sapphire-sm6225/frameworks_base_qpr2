@@ -1,0 +1,157 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAABB3///38\u003d",
+        "filename": "cmds/installd/commands.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1093,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-06-01T16:23:40Z",
+      "side": 1,
+      "message": "Might as well make this 32 or something in case we go to 64-bit. We have something similar elsewhere in the code...",
+      "revId": "32d86186937c6ad05ef419a62e34ffaa209861a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAABB3///4A\u003d",
+        "filename": "cmds/installd/commands.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1096,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-06-01T16:23:40Z",
+      "side": 1,
+      "message": "snprintf",
+      "revId": "32d86186937c6ad05ef419a62e34ffaa209861a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAABB3///40\u003d",
+        "filename": "cmds/installd/commands.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1114,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-06-01T16:23:40Z",
+      "side": 1,
+      "message": "could overflow and wrap back to \u003c N",
+      "revId": "32d86186937c6ad05ef419a62e34ffaa209861a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAABB3///4w\u003d",
+        "filename": "cmds/installd/commands.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1118,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-06-01T16:23:40Z",
+      "side": 1,
+      "message": "combined with overflow above, buffer overrun.\n\nuse snprintf",
+      "revId": "32d86186937c6ad05ef419a62e34ffaa209861a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAABB3///4k\u003d",
+        "filename": "cmds/installd/commands.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1131,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-06-01T16:23:40Z",
+      "side": 1,
+      "message": "This should probably be LOGV",
+      "revId": "32d86186937c6ad05ef419a62e34ffaa209861a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAABB3///4s\u003d",
+        "filename": "cmds/installd/commands.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1134,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-06-01T16:23:40Z",
+      "side": 1,
+      "message": "Use a #defined constant here (PATH_MAX?)",
+      "revId": "32d86186937c6ad05ef419a62e34ffaa209861a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAABB3///4o\u003d",
+        "filename": "cmds/installd/commands.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1136,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-06-01T16:23:40Z",
+      "side": 1,
+      "message": "use sizeof(idmap_path)",
+      "revId": "32d86186937c6ad05ef419a62e34ffaa209861a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAABB3///4g\u003d",
+        "filename": "cmds/installd/commands.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1143,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-06-01T16:23:40Z",
+      "side": 1,
+      "message": "Is this a failure for EEXIST?",
+      "revId": "32d86186937c6ad05ef419a62e34ffaa209861a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAABB3///4Q\u003d",
+        "filename": "cmds/installd/commands.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1156,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-06-01T16:23:40Z",
+      "side": 1,
+      "message": "I need to go examine all the other file descriptors this process holds open.",
+      "revId": "32d86186937c6ad05ef419a62e34ffaa209861a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
