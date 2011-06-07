@@ -60,7 +60,8 @@ public abstract class IccCard {
     private boolean mIccPinLocked = true; // Default to locked
     private boolean mIccFdnEnabled = false; // Default to disabled.
                                             // Will be updated when SIM_READY.
-
+    private boolean mIccFdnAvailable = true; // Default is enabled.
+                                             // Will be updated when SIM_READY.
 
     /* The extra data for broacasting intent INTENT_ICC_STATE_CHANGE */
     static public final String INTENT_KEY_ICC_STATE = "ss";
@@ -270,6 +271,15 @@ public abstract class IccCard {
     public void supplyNetworkDepersonalization (String pin, Message onComplete) {
         mPhone.mCM.supplyNetworkDepersonalization(pin,
                 mHandler.obtainMessage(EVENT_PINPUK_DONE, onComplete));
+    }
+
+    /**
+     * Check whether fdn (fixed dialing number) service is available.
+     * @return true if ICC fdn service available
+     *         false if ICC fdn service not available
+     */
+    public boolean getIccFdnAvailable() {
+        return mIccFdnAvailable;
     }
 
     /**
@@ -525,8 +535,15 @@ public abstract class IccCard {
 
         int[] ints = (int[])ar.result;
         if(ints.length != 0) {
-            mIccFdnEnabled = (0!=ints[0]);
-            if(mDbg) log("Query facility lock : "  + mIccFdnEnabled);
+            if (ints[0] != 2) {
+                mIccFdnEnabled = (0!=ints[0]);
+                mIccFdnAvailable = true;
+            } else {
+                if(mDbg) log("Query facility lock: FDN Service Unavailable!");
+                mIccFdnAvailable = false;
+                mIccFdnEnabled = false;
+            }
+        if(mDbg) log("Query facility lock for FDN : "  + mIccFdnEnabled);
         } else {
             Log.e(mLogTag, "[IccCard] Bogus facility lock response");
         }
