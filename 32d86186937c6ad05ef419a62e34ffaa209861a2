@@ -152,6 +152,24 @@
       "revId": "32d86186937c6ad05ef419a62e34ffaa209861a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAABCH//+90\u003d",
+        "filename": "cmds/installd/commands.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1156,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2011-06-14T12:50:58Z",
+      "side": 1,
+      "message": "This function is heavily inspired by int dexopt(const char *, uid_t, int) above. For better and for worse, unless I\u0027ve missed to copy any syscall, this function and dexopt are equally secure.",
+      "parentUuid": "AAABB3///4Q\u003d",
+      "revId": "32d86186937c6ad05ef419a62e34ffaa209861a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
