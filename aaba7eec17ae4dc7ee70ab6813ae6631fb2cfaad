@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAABDX///98\u003d",
+        "filename": "cmds/installd/commands.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 1113,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-06-17T08:01:42Z",
+      "side": 1,
+      "message": "This should also check to make sure the path is absolute.\n\n  if (len_skin_path \u003c 2 || skin_path[0] !\u003d \u0027/\u0027)",
+      "revId": "aaba7eec17ae4dc7ee70ab6813ae6631fb2cfaad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAABDX///94\u003d",
+        "filename": "cmds/installd/commands.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 1122,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2011-06-17T08:01:42Z",
+      "side": 1,
+      "message": "Put a LOGD statement here and above to indicate that the filename is too long.",
+      "revId": "aaba7eec17ae4dc7ee70ab6813ae6631fb2cfaad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
