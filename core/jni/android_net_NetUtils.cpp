@@ -48,12 +48,26 @@ int dhcp_do_request_renew(const char *ifname,
                     uint32_t *lease,
                     const char *vendorInfo);
 
+int dhcp_do_populate(const char *ifname,
+                     const char *ipaddr,
+                     const char *gateway,
+                     uint32_t *prefixLength,
+                     const char *dns1,
+                     const char *dns2,
+                     const char *server,
+                     uint32_t  *lease,
+                     const char *vendorInfo);
+
 int dhcp_stop(const char *ifname);
 int dhcp_release_lease(const char *ifname);
 char *dhcp_get_errmsg();
 }
 
 #define NETUTILS_PKG_NAME "android/net/NetworkUtils"
+
+#define NETUTILS_DHCP_REQUEST_RUN 0
+#define NETUTILS_DHCP_REQUEST_RENEW 1
+#define NETUTILS_DHCP_REQUEST_POPULATE 2
 
 namespace android {
 
@@ -109,7 +123,7 @@ static jint android_net_utils_resetConnections(JNIEnv* env, jobject clazz,
 }
 
 static jboolean android_net_utils_runDhcpCommon(JNIEnv* env, jobject clazz, jstring ifname,
-        jobject info, bool renew)
+        jobject info, int type)
 {
     int result;
     char  ipaddr[PROPERTY_VALUE_MAX];
@@ -124,12 +138,18 @@ static jboolean android_net_utils_runDhcpCommon(JNIEnv* env, jobject clazz, jstr
     const char *nameStr = env->GetStringUTFChars(ifname, NULL);
     if (nameStr == NULL) return (jboolean)false;
 
-    if (renew) {
+    if (type == NETUTILS_DHCP_REQUEST_RENEW) {
         result = ::dhcp_do_request_renew(nameStr, ipaddr, gateway, &prefixLength,
                 dns1, dns2, server, &lease, vendorInfo);
-    } else {
+    } else if (type == NETUTILS_DHCP_REQUEST_RUN) {
         result = ::dhcp_do_request(nameStr, ipaddr, gateway, &prefixLength,
                 dns1, dns2, server, &lease, vendorInfo);
+    } else if (type == NETUTILS_DHCP_REQUEST_POPULATE) {
+        result = ::dhcp_do_populate(nameStr, ipaddr, gateway, &prefixLength,
+                dns1, dns2, server, &lease, vendorInfo);
+    } else {
+        ALOGE("android_net_utils_runDhcpCommon incorrect run type");
+        result = 1;
     }
 
     env->ReleaseStringUTFChars(ifname, nameStr);
@@ -170,14 +190,20 @@ static jboolean android_net_utils_runDhcpCommon(JNIEnv* env, jobject clazz, jstr
     return (jboolean)(result == 0);
 }
 
+static jboolean android_net_utils_populateDhcp(JNIEnv* env, jobject clazz, jstring ifname, jobject info)
+{
+    return android_net_utils_runDhcpCommon(env, clazz, ifname, info,
+        NETUTILS_DHCP_REQUEST_POPULATE);
+}
+
 static jboolean android_net_utils_runDhcp(JNIEnv* env, jobject clazz, jstring ifname, jobject info)
 {
-    return android_net_utils_runDhcpCommon(env, clazz, ifname, info, false);
+    return android_net_utils_runDhcpCommon(env, clazz, ifname, info, NETUTILS_DHCP_REQUEST_RUN);
 }
 
 static jboolean android_net_utils_runDhcpRenew(JNIEnv* env, jobject clazz, jstring ifname, jobject info)
 {
-    return android_net_utils_runDhcpCommon(env, clazz, ifname, info, true);
+    return android_net_utils_runDhcpCommon(env, clazz, ifname, info, NETUTILS_DHCP_REQUEST_RENEW);
 }
 
 
@@ -219,6 +245,7 @@ static JNINativeMethod gNetworkUtilMethods[] = {
     { "resetConnections", "(Ljava/lang/String;I)I",  (void *)android_net_utils_resetConnections },
     { "runDhcp", "(Ljava/lang/String;Landroid/net/DhcpInfoInternal;)Z",  (void *)android_net_utils_runDhcp },
     { "runDhcpRenew", "(Ljava/lang/String;Landroid/net/DhcpInfoInternal;)Z",  (void *)android_net_utils_runDhcpRenew },
+    { "populateDhcp", "(Ljava/lang/String;Landroid/net/DhcpInfoInternal;)Z",  (void *)android_net_utils_populateDhcp },
     { "stopDhcp", "(Ljava/lang/String;)Z",  (void *)android_net_utils_stopDhcp },
     { "releaseDhcpLease", "(Ljava/lang/String;)Z",  (void *)android_net_utils_releaseDhcpLease },
     { "getDhcpError", "()Ljava/lang/String;", (void*) android_net_utils_getDhcpError },

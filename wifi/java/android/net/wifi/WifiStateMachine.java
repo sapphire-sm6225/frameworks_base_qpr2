@@ -1812,6 +1812,16 @@ public class WifiStateMachine extends StateMachine {
         }).start();
     }
 
+    private boolean isSupportedIPAddress(DhcpInfoInternal dhcpInfoInternal) {
+        if (Settings.System.getInt(mContext.getContentResolver(),
+                Settings.System.WIFI_AUTO_IP_SUPPORT, 0) == 0) {
+            InetAddress inetAddress =
+                NetworkUtils.numericToInetAddress(dhcpInfoInternal.ipAddress);
+            return !inetAddress.isLinkLocalAddress();
+        }
+        return true;
+    }
+
     /********************************************************
      * HSM states
      *******************************************************/
@@ -3059,9 +3069,16 @@ public class WifiStateMachine extends StateMachine {
               case DhcpStateMachine.CMD_POST_DHCP_ACTION:
                   handlePostDhcpSetup();
                   if (message.arg1 == DhcpStateMachine.DHCP_SUCCESS) {
-                      if (DBG) log("DHCP successful");
-                      handleSuccessfulIpConfiguration((DhcpInfoInternal) message.obj);
-                      transitionTo(mVerifyingLinkState);
+                      DhcpInfoInternal dhcpInfoInternal = (DhcpInfoInternal) message.obj;
+                      if (isSupportedIPAddress(dhcpInfoInternal)) {
+                          if (DBG) log("DHCP successful");
+                          handleSuccessfulIpConfiguration(dhcpInfoInternal);
+                          transitionTo(mVerifyingLinkState);
+                      } else {
+                          if (DBG) log("DHCP failed");
+                          handleFailedIpConfiguration();
+                          transitionTo(mDisconnectingState);
+                      }
                   } else if (message.arg1 == DhcpStateMachine.DHCP_FAILURE) {
                       if (DBG) log("DHCP failed");
                       handleFailedIpConfiguration();

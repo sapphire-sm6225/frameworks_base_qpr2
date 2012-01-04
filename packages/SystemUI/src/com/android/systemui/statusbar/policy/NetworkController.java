@@ -18,6 +18,7 @@ package com.android.systemui.statusbar.policy;
 
 import java.io.FileDescriptor;
 import java.io.PrintWriter;
+import java.net.InetAddress;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -28,6 +29,7 @@ import android.content.IntentFilter;
 import android.content.res.Resources;
 import android.net.ConnectivityManager;
 import android.net.NetworkInfo;
+import android.net.NetworkUtils;
 import android.net.wifi.WifiConfiguration;
 import android.net.wifi.WifiInfo;
 import android.net.wifi.WifiManager;
@@ -107,6 +109,7 @@ public class NetworkController extends BroadcastReceiver {
     int mWifiIconId = 0;
     int mWifiActivityIconId = 0; // overlay arrows for wifi direction
     int mWifiActivity = WifiManager.DATA_ACTIVITY_NONE;
+    private int[][] mWifiIcons = WifiIcons.WIFI_SIGNAL_STRENGTH;
 
     // bluetooth
     private boolean mBluetoothTethered = false;
@@ -220,6 +223,7 @@ public class NetworkController extends BroadcastReceiver {
         filter.addAction(WifiManager.RSSI_CHANGED_ACTION);
         filter.addAction(WifiManager.WIFI_STATE_CHANGED_ACTION);
         filter.addAction(WifiManager.NETWORK_STATE_CHANGED_ACTION);
+        filter.addAction(WifiManager.LINK_CONFIGURATION_CHANGED_ACTION);
         filter.addAction(TelephonyIntents.ACTION_SIM_STATE_CHANGED);
         filter.addAction(TelephonyIntents.SPN_STRINGS_UPDATED_ACTION);
         filter.addAction(ConnectivityManager.CONNECTIVITY_ACTION);
@@ -329,7 +333,8 @@ public class NetworkController extends BroadcastReceiver {
         final String action = intent.getAction();
         if (action.equals(WifiManager.RSSI_CHANGED_ACTION)
                 || action.equals(WifiManager.WIFI_STATE_CHANGED_ACTION)
-                || action.equals(WifiManager.NETWORK_STATE_CHANGED_ACTION)) {
+                || action.equals(WifiManager.NETWORK_STATE_CHANGED_ACTION)
+                || action.equals(WifiManager.LINK_CONFIGURATION_CHANGED_ACTION)) {
             updateWifiState(intent);
             refreshViews();
         } else if (action.equals(TelephonyIntents.ACTION_SIM_STATE_CHANGED)) {
@@ -774,6 +779,8 @@ public class NetworkController extends BroadcastReceiver {
                     intent.getParcelableExtra(WifiManager.EXTRA_NETWORK_INFO);
             boolean wasConnected = mWifiConnected;
             mWifiConnected = networkInfo != null && networkInfo.isConnected();
+
+            updateWifiConnectionState(intent);
             // If we just connected, grab the inintial signal strength and ssid
             if (mWifiConnected && !wasConnected) {
                 // try getting it out of the intent first
@@ -789,6 +796,8 @@ public class NetworkController extends BroadcastReceiver {
             } else if (!mWifiConnected) {
                 mWifiSsid = null;
             }
+        } else if (action.equals(WifiManager.LINK_CONFIGURATION_CHANGED_ACTION)) {
+            updateWifiConnectionState(intent);
         } else if (action.equals(WifiManager.RSSI_CHANGED_ACTION)) {
             mWifiRssi = intent.getIntExtra(WifiManager.EXTRA_NEW_RSSI, -200);
             mWifiLevel = WifiManager.calculateSignalLevel(
@@ -798,9 +807,24 @@ public class NetworkController extends BroadcastReceiver {
         updateWifiIcons();
     }
 
-    private void updateWifiIcons() {
+    private void updateWifiConnectionState(Intent intent) {
+        boolean isLimited = false;
+        // try getting it out of the intent first
+        WifiInfo info = (WifiInfo) intent.getParcelableExtra(WifiManager.EXTRA_WIFI_INFO);
+        if (info == null) {
+            info = mWifiManager.getConnectionInfo();
+        }
+        if (info != null) {
+            InetAddress inetAddress = NetworkUtils.intToInetAddress(info.getIpAddress());
+            isLimited = inetAddress.isLinkLocalAddress();
+        }
+        mWifiIcons = isLimited ?
+            WifiIcons.WIFI_LIMITED_SIGNAL_STRENGTH : WifiIcons.WIFI_SIGNAL_STRENGTH;
+    }
+
+    protected void updateWifiIcons() {
         if (mWifiConnected) {
-            mWifiIconId = WifiIcons.WIFI_SIGNAL_STRENGTH[mInetCondition][mWifiLevel];
+            mWifiIconId = mWifiIcons[mInetCondition][mWifiLevel];
             mContentDescriptionWifi = mContext.getString(
                     AccessibilityContentDescriptions.WIFI_CONNECTION_STRENGTH[mWifiLevel]);
         } else {

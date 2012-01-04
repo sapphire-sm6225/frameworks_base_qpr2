@@ -1270,6 +1270,13 @@ public final class Settings {
          */
         public static final int WIFI_SLEEP_POLICY_NEVER = 2;
 
+        /**
+         * If AutoIP is supported or not. 0 or not available means not supported.
+         * All other values means that AutoIP is supported.
+         * {@hide}
+         */
+        public static final String WIFI_AUTO_IP_SUPPORT = "wifi_autoip_support";
+
         //TODO: deprecate static IP constants
         /**
          * Whether to use static IP and other static network attributes.

@@ -28,10 +28,15 @@ import android.content.Intent;
 import android.content.IntentFilter;
 import android.net.DhcpInfoInternal;
 import android.net.NetworkUtils;
+import android.os.FileObserver;
 import android.os.Message;
 import android.os.PowerManager;
 import android.os.SystemClock;
+import android.text.TextUtils;
 import android.util.Log;
+
+import java.net.InetAddress;
+import java.io.File;
 
 /**
  * StateMachine that interacts with the native DHCP client and can talk to
@@ -96,6 +101,8 @@ public class DhcpStateMachine extends StateMachine {
     /* Command from controller to indicate DHCP discovery/renewal can continue
      * after pre DHCP action is complete */
     public static final int CMD_PRE_DHCP_ACTION_COMPLETE    = BASE + 6;
+
+    public static final int CMD_POPULATE_DHCP               = BASE + 7;
 
     /* Message.arg1 arguments to CMD_POST_DHCP notification */
     public static final int DHCP_SUCCESS = 1;
@@ -260,9 +267,12 @@ public class DhcpStateMachine extends StateMachine {
     }
 
     class RunningState extends State {
+        private DhcpObserver mDhcpObserver = new DhcpObserver();
+
         @Override
         public void enter() {
             if (DBG) Log.d(TAG, getName() + "\n");
+            mDhcpObserver.startWatching();
         }
 
         @Override
@@ -293,10 +303,39 @@ public class DhcpStateMachine extends StateMachine {
                 case CMD_START_DHCP:
                     //ignore
                     break;
+                case CMD_POPULATE_DHCP:
+                    populateDhcp();
+                    break;
                 default:
                     retValue = NOT_HANDLED;
             }
             return retValue;
+        }
+
+        @Override
+        public void exit() {
+            mDhcpObserver.stopWatching();
+        }
+
+        private class DhcpObserver extends FileObserver {
+            private static final String DHCP_LEASE_DIR = "/data/misc/dhcp";
+
+            public DhcpObserver() {
+                super(DHCP_LEASE_DIR, FileObserver.CLOSE_WRITE);
+                File f = new File(DHCP_LEASE_DIR);
+                if (!(f.canExecute() && f.canRead())) {
+                    Log.e(TAG, "Error! Cannot access dhcpcd lease dir: " + DHCP_LEASE_DIR);
+                }
+            }
+            public void onEvent(int event, String path) {
+                if (path != null && path.endsWith(".lease")) {
+                    if (DBG) Log.d(TAG, "dhcpcd lease file updated");
+                    // When the dhcpcd lease file is updated it will take a few seconds until
+                    // dhcpcd will update the properties we need. Add a big margin to avoid
+                    // getting old values anyway.
+                    sendMessageDelayed(CMD_POPULATE_DHCP, 10000);
+                }
+            }
         }
     }
 
@@ -340,6 +379,28 @@ public class DhcpStateMachine extends StateMachine {
         }
     }
 
+    private void populateDhcp() {
+        DhcpInfoInternal dhcpInfoInternal = new DhcpInfoInternal();
+
+        if (NetworkUtils.populateDhcp(mInterfaceName, dhcpInfoInternal)) {
+            boolean changed = false;
+            if (!TextUtils.equals(dhcpInfoInternal.ipAddress, mDhcpInfo.ipAddress)) {
+                changed = true;
+            }
+            if (!changed && !TextUtils.equals(dhcpInfoInternal.dns1, mDhcpInfo.dns1)) {
+                changed = true;
+            }
+            if (!changed && !TextUtils.equals(dhcpInfoInternal.dns2, mDhcpInfo.dns2)) {
+                changed = true;
+            }
+            if (changed) {
+                mDhcpInfo = dhcpInfoInternal;
+                mController.obtainMessage(CMD_POST_DHCP_ACTION, DHCP_SUCCESS, 0, dhcpInfoInternal)
+                    .sendToTarget();
+            }
+        }
+    }
+
     private boolean runDhcp(DhcpAction dhcpAction) {
         boolean success = false;
         DhcpInfoInternal dhcpInfoInternal = new DhcpInfoInternal();
@@ -358,8 +419,16 @@ public class DhcpStateMachine extends StateMachine {
             if (DBG) Log.d(TAG, "DHCP succeeded on " + mInterfaceName);
             long leaseDuration = dhcpInfoInternal.leaseDuration; //int to long conversion
 
+            boolean isLinkLocal = false;
+            try {
+                InetAddress addr = InetAddress.parseNumericAddress(dhcpInfoInternal.ipAddress);
+                isLinkLocal = addr.isLinkLocalAddress();
+            } catch (IllegalArgumentException e) {
+                Log.e(TAG, "Failed to get IP address type!");
+            }
+
             //Sanity check for renewal
-            if (leaseDuration >= 0) {
+            if (leaseDuration >= 0 && !isLinkLocal) {
                 //TODO: would be good to notify the user that his network configuration is
                 //bad and that the device cannot renew below MIN_RENEWAL_TIME_SECS
                 if (leaseDuration < MIN_RENEWAL_TIME_SECS) {
