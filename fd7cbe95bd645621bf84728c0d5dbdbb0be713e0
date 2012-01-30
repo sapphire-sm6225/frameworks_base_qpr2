@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAACdX////o\u003d",
+        "filename": "core/jni/com_android_internal_content_NativeLibraryHelper.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1010092
+      },
+      "writtenOn": "2012-01-30T18:40:25Z",
+      "side": 1,
+      "message": "bestAbiMatched",
+      "revId": "fd7cbe95bd645621bf84728c0d5dbdbb0be713e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
