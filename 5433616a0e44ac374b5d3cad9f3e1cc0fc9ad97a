@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAADLH////Q\u003d",
+        "filename": "media/libstagefright/codecs/aacenc/basic_op/basic_op.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 277,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2012-02-23T17:48:58Z",
+      "side": 1,
+      "message": "i like this \"[mask]\" stuff. hadn\u0027t seen that before.",
+      "revId": "5433616a0e44ac374b5d3cad9f3e1cc0fc9ad97a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
