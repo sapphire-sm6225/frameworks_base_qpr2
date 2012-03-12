@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAADx3///8s\u003d",
+        "filename": "core/java/android/view/ScaleGestureDetector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1003263
+      },
+      "writtenOn": "2012-03-12T19:04:02Z",
+      "side": 1,
+      "message": "If index0 \u003c 0 mActiveId0 will hold a bad value. This error condition needs to be handled.",
+      "revId": "b3634899ab20c8e8cb20adb2ef4192de2a6eb220",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
