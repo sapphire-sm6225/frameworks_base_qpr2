@@ -16,6 +16,24 @@
       "revId": "b3634899ab20c8e8cb20adb2ef4192de2a6eb220",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAD1n////8\u003d",
+        "filename": "core/java/android/view/ScaleGestureDetector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1005324
+      },
+      "writtenOn": "2012-03-13T00:59:42Z",
+      "side": 1,
+      "message": "As far as I understand, this error condition should be marked as invalid and call onScaleEnd event immediately.",
+      "parentUuid": "AAADx3///8s\u003d",
+      "revId": "b3634899ab20c8e8cb20adb2ef4192de2a6eb220",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
