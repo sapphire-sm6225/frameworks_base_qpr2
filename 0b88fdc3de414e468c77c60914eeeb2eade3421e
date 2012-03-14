@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAD7X////w\u003d",
+        "filename": "core/java/android/view/ScaleGestureDetector.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1005324
+      },
+      "writtenOn": "2012-03-14T04:31:11Z",
+      "side": 1,
+      "message": "I think this error handling procedure can be split to a method named handleBrokenEventStream(int index0);",
+      "revId": "0b88fdc3de414e468c77c60914eeeb2eade3421e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
