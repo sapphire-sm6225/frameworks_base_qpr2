@@ -162,6 +162,14 @@ class MountService extends IMountService.Stub
         public static final int VolumeBadRemoval               = 632;
     }
 
+    private final BroadcastReceiver mLocaleChangedReceiver = new BroadcastReceiver() {
+        public void onReceive(Context context, Intent intent) {
+            synchronized(mVolumes) {
+                readStorageList(context.getResources());
+            }
+        }
+    };
+
     private Context                               mContext;
     private NativeDaemonConnector                 mConnector;
     private final ArrayList<StorageVolume>        mVolumes = new ArrayList<StorageVolume>();
@@ -1056,6 +1064,9 @@ class MountService extends IMountService.Stub
     private static final String TAG_STORAGE = "storage";
 
     private void readStorageList(Resources resources) {
+        mVolumes.clear();
+        mVolumeMap.clear();
+
         int id = com.android.internal.R.xml.storage_list;
         XmlResourceParser parser = resources.getXml(id);
         AttributeSet attrs = Xml.asAttributeSet(parser);
@@ -1195,6 +1206,9 @@ class MountService extends IMountService.Stub
         if (WATCHDOG_ENABLE) {
             Watchdog.getInstance().addMonitor(this);
         }
+
+        mContext.registerReceiver(mLocaleChangedReceiver,
+                new IntentFilter(Intent.ACTION_LOCALE_CHANGED));
     }
 
     /**
