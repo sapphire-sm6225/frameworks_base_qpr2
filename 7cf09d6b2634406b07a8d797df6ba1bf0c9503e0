@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAEqH////w\u003d",
+        "filename": "core/java/android/view/SurfaceView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 522,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2012-04-10T22:32:13Z",
+      "side": 1,
+      "message": "We can\u0027t bail out of everything right here; this is the actual real new surface from the window manager, so we at least need to update mSurface so we don\u0027t get stuck holding on to a reference to an old out-of-date surface.\n\nThere are also problems with not executing other parts of the code -- for example visibleChanged is set because mVisible has been changed; it won\u0027t be set the next time we come through here because mVisible will already be changed, so we can have bugs where we don\u0027t call the surface holder callbacks when we should.",
+      "revId": "7cf09d6b2634406b07a8d797df6ba1bf0c9503e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
