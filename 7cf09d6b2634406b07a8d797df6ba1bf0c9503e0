@@ -16,6 +16,41 @@
       "revId": "7cf09d6b2634406b07a8d797df6ba1bf0c9503e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAFbn////8\u003d",
+        "filename": "core/java/android/view/SurfaceView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 522,
+      "author": {
+        "id": 1006067
+      },
+      "writtenOn": "2012-05-11T08:46:32Z",
+      "side": 1,
+      "message": "Agree that the mSurface should be updated.\n\nDoes, explicitly inverting the value of mVisible, a solution.",
+      "parentUuid": "AAAEqH////w\u003d",
+      "revId": "7cf09d6b2634406b07a8d797df6ba1bf0c9503e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAFbn////4\u003d",
+        "filename": "core/java/android/view/SurfaceView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 1006067
+      },
+      "writtenOn": "2012-05-11T08:46:32Z",
+      "side": 1,
+      "message": "As the solution is to avoid calling surfaceCreated callback only, the check (mNewSurface.isValid()) should be made part of this if condition instead of keeping it at a generic place of line 522",
+      "revId": "7cf09d6b2634406b07a8d797df6ba1bf0c9503e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
