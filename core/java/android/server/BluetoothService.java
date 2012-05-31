@@ -1172,7 +1172,7 @@ public class BluetoothService extends IBluetooth.Stub {
       return mBondState.listInState(state);
     }
 
-    public synchronized int getBondState(String address) {
+    public int getBondState(String address) {
         mContext.enforceCallingOrSelfPermission(BLUETOOTH_PERM, "Need BLUETOOTH permission");
         if (!BluetoothAdapter.checkBluetoothAddress(address)) {
             return BluetoothDevice.ERROR;
