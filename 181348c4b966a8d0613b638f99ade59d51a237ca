@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAGsn////M\u003d",
+        "filename": "core/java/android/view/SurfaceView.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 533,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2012-06-18T20:15:11Z",
+      "side": 1,
+      "message": "Should this be moved out to the if (visible) check?\n\nHaving the check here would seem to put us in a bad state -- with mSurfaceCreated true, even though we haven\u0027t called c.surfaceCreated().  One could argue that this indicates a deeper problem -- the SurfaceView thinks it is visible, even though the window manager doesn\u0027t.  This is possibly okay, maybe there are races where other state is driving the window manager to make the surface not visible for good reasons, which the code here can\u0027t know about.  But regardless, if it isn\u0027t getting a valid surface from the window manager, I don\u0027t think it should be doing stuff like setting mSurfaceCreated to true.",
+      "revId": "181348c4b966a8d0613b638f99ade59d51a237ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
