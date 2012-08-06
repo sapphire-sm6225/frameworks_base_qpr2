@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAIDH///20\u003d",
+        "filename": "media/java/android/mtp/MtpStorage.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2012-08-06T15:29:45Z",
+      "side": 1,
+      "message": "This return message is wrong as well. Should say something like \"@return reserved space in bytes\"",
+      "revId": "250354dabb49f7fbf37d766ebef8976b31c1fc17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
