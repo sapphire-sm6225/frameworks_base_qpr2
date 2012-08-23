@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAI13//+P4\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/IccCardConstants.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1001401
+      },
+      "writtenOn": "2012-08-23T21:07:24Z",
+      "side": 1,
+      "message": "switch to \"public static final\" like the others.",
+      "revId": "5db4d65d06606b6746760c82024e3422800a108f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
