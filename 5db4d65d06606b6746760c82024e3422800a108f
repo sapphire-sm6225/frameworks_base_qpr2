@@ -16,6 +16,24 @@
       "revId": "5db4d65d06606b6746760c82024e3422800a108f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI2H//+gU\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/IccCardConstants.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1003902
+      },
+      "writtenOn": "2012-08-23T21:10:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAI13//+P4\u003d",
+      "revId": "5db4d65d06606b6746760c82024e3422800a108f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
