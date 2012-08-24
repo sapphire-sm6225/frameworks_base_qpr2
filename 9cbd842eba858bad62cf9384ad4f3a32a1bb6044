@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAI2X//9x0\u003d",
+        "filename": "core/java/android/view/WindowOrientationListener.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2012-08-24T16:54:04Z",
+      "side": 1,
+      "message": "Please use braces",
+      "revId": "9cbd842eba858bad62cf9384ad4f3a32a1bb6044",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
