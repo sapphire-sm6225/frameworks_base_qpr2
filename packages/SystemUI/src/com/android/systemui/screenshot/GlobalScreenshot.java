@@ -58,6 +58,7 @@ import android.widget.ImageView;
 import com.android.systemui.R;
 
 import java.io.File;
+import java.io.IOException;
 import java.io.OutputStream;
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -198,9 +199,16 @@ class SaveImageInBackgroundTask extends AsyncTask<SaveImageInBackgroundData, Voi
                              PendingIntent.FLAG_CANCEL_CURRENT));
 
             OutputStream out = resolver.openOutputStream(uri);
-            image.compress(Bitmap.CompressFormat.PNG, 100, out);
+            boolean success = image.compress(Bitmap.CompressFormat.PNG, 100, out);
             out.flush();
             out.close();
+
+            if (!success) {
+                resolver.delete(uri, null, null);
+                File file = new File(mImageFilePath);
+                file.delete();
+                throw new IOException();
+            }
 
             // update file size in the database
             values.clear();
