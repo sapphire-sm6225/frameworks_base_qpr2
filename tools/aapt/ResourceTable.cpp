@@ -1998,6 +1998,9 @@ uint32_t ResourceTable::getResId(const String16& package,
                                  const String16& name,
                                  bool onlyPublic) const
 {
+    uint32_t id = mResourceIdCache.lookup(package, type, name, onlyPublic);
+    if (id != 0) return id;     // cache hit
+
     sp<Package> p = mPackages.valueFor(package);
     if (p == NULL) return 0;
 
@@ -2016,6 +2019,7 @@ uint32_t ResourceTable::getResId(const String16& package,
         }
         
         if (Res_INTERNALID(rid)) {
+            mResourceIdCache.store(package, type, name, onlyPublic, rid);
             return rid;
         }
         return Res_MAKEID(p->getAssignedId()-1,
@@ -2029,7 +2033,10 @@ uint32_t ResourceTable::getResId(const String16& package,
     if (c == NULL) return 0;
     int32_t ei = c->getEntryIndex();
     if (ei < 0) return 0;
-    return getResId(p, t, ei);
+
+    id = getResId(p, t, ei);
+    mResourceIdCache.store(package, type, name, onlyPublic, id);
+    return id;
 }
 
 uint32_t ResourceTable::getResId(const String16& ref,
@@ -2439,6 +2446,7 @@ status_t ResourceTable::assignResourceIds()
             }
         }
     }
+    //mResourceIdCache.dump();
     return firstError;
 }
 

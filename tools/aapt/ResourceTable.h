@@ -9,6 +9,7 @@
 
 #include "StringPool.h"
 #include "SourcePos.h"
+#include "ResourceIdCache.h"
 
 #include <set>
 #include <map>
@@ -549,6 +550,7 @@ private:
     size_t mNumLocal;
     SourcePos mCurrentXmlPos;
     Bundle* mBundle;
+    mutable ResourceIdCache mResourceIdCache;
     
     // key = string resource name, value = set of locales in which that name is defined
     map<String16, set<String8> > mLocalizations;
