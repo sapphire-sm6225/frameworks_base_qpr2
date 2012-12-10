@@ -503,8 +503,13 @@ public class DynamicLayout extends Layout
 
         mNumberOfBlocks = newNumberOfBlocks;
         final int deltaLines = newLineCount - (endLine - startLine + 1);
-        for (int i = firstBlock + numAddedBlocks; i < mNumberOfBlocks; i++) {
-            mBlockEndLines[i] += deltaLines;
+        if (deltaLines != 0) {
+            mFirstOfChangedBlocks = firstBlock + numAddedBlocks;
+            for (int i = mFirstOfChangedBlocks; i < mNumberOfBlocks; i++) {
+                mBlockEndLines[i] += deltaLines;
+            }
+        } else {
+            mFirstOfChangedBlocks = mNumberOfBlocks + 1;
         }
 
         int blockIndex = firstBlock;
@@ -557,6 +562,15 @@ public class DynamicLayout extends Layout
      */
     public int getNumberOfBlocks() {
         return mNumberOfBlocks;
+    }
+
+    /**
+     * @hide
+     */
+    public int getFirstOfChangedBlocks() {
+        int firstOfChangedBlocks = mFirstOfChangedBlocks;
+        mFirstOfChangedBlocks = mNumberOfBlocks + 1;
+        return firstOfChangedBlocks;
     }
 
     @Override
@@ -697,6 +711,8 @@ public class DynamicLayout extends Layout
     private int[] mBlockIndices;
     // Number of items actually currently being used in the above 2 arrays
     private int mNumberOfBlocks;
+    // The first index of the blocks whose locations are changed
+    private int mFirstOfChangedBlocks;
 
     private int mTopPadding, mBottomPadding;
 
