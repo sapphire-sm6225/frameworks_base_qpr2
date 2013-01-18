@@ -1367,6 +1367,25 @@ public class RelativeLayout extends ViewGroup {
             for (int n = LEFT_OF; n < VERB_COUNT; n++) {
                 mRules[n] = mInitialRules[n];
             }
+            // Make sure that a rule defined as start/end doesn't have a left/right
+            // rule with the same id. Start/end has precedence over left/right.
+            if (mRules[ALIGN_START] != 0 && mRules[ALIGN_START] == mRules[ALIGN_LEFT]) {
+                mRules[ALIGN_LEFT] = 0;
+            }
+            if (mRules[ALIGN_END] != 0 && mRules[ALIGN_END] == mRules[ALIGN_RIGHT]) {
+                mRules[ALIGN_RIGHT] = 0;
+            }
+            if (mRules[START_OF] != 0 && mRules[START_OF] == mRules[LEFT_OF]) {
+                mRules[LEFT_OF] = 0;
+            }
+            if (mRules[END_OF] != 0 && mRules[END_OF] == mRules[RIGHT_OF]) {
+                mRules[RIGHT_OF] = 0;
+            }
+            // If either align parent start or end is TRUE left and right should be 0
+            if (mRules[ALIGN_PARENT_START] != 0 || mRules[ALIGN_PARENT_END] != 0) {
+                mRules[ALIGN_PARENT_LEFT] = 0;
+                mRules[ALIGN_PARENT_RIGHT] = 0;
+            }
             // Apply rules depending on direction
             if (mRules[ALIGN_START] != 0) {
                 mRules[isLayoutRtl ? ALIGN_RIGHT : ALIGN_LEFT] = mRules[ALIGN_START];
