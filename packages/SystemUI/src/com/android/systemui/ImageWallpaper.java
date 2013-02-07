@@ -379,7 +379,14 @@ public class ImageWallpaper extends WallpaperService {
                 Log.d(TAG, "Redrawing wallpaper");
             }
             if (mIsHwAccelerated) {
-                if (!drawWallpaperWithOpenGL(sh, availw, availh, xPixels, yPixels)) {
+                try {
+                    if (!drawWallpaperWithOpenGL(sh, availw, availh, xPixels, yPixels)) {
+                        drawWallpaperWithCanvas(sh, availw, availh, xPixels, yPixels);
+                    }
+                } catch(RuntimeException e) {
+                    Log.e(GL_LOG_TAG, "Error while drawing background with OpenGL: " + Log.getStackTraceString(e));
+                    Log.e(TAG, "Switching back to redering with canvas.");
+                    mIsHwAccelerated = false;
                     drawWallpaperWithCanvas(sh, availw, availh, xPixels, yPixels);
                 }
             } else {
