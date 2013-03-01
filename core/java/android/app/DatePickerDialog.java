@@ -46,6 +46,7 @@ public class DatePickerDialog extends AlertDialog implements OnClickListener,
     private final DatePicker mDatePicker;
     private final OnDateSetListener mCallBack;
     private final Calendar mCalendar;
+    private final Calendar mTempDate;
 
     private boolean mTitleNeedsUpdate = true;
 
@@ -93,6 +94,46 @@ public class DatePickerDialog extends AlertDialog implements OnClickListener,
             int year,
             int monthOfYear,
             int dayOfMonth) {
+        this(context, theme, callBack, year, monthOfYear, dayOfMonth, 1902, 2036);
+    }
+
+    /**
+     * @param context The context the dialog is to run in.
+     * @param callBack How the parent is notified that the date is set.
+     * @param year The initial year of the dialog.
+     * @param monthOfYear The initial month of the dialog.
+     * @param dayOfMonth The initial day of the dialog.
+     * @param startYear The minimal year of the dialog.
+     * @param endYear The maximal year of the dialog.
+     */
+    public DatePickerDialog(Context context,
+            OnDateSetListener callBack,
+            int year,
+            int monthOfYear,
+            int dayOfMonth,
+            int startYear,
+            int endYear) {
+        this(context, 0, callBack, year, monthOfYear, dayOfMonth, startYear, endYear);
+    }
+
+    /**
+     * @param context The context the dialog is to run in.
+     * @param theme the theme to apply to this dialog
+     * @param callBack How the parent is notified that the date is set.
+     * @param year The initial year of the dialog.
+     * @param monthOfYear The initial month of the dialog.
+     * @param dayOfMonth The initial day of the dialog.
+     * @param startYear The minimal year of the dialog.
+     * @param endYear The maximal year of the dialog.
+     */
+    public DatePickerDialog(Context context,
+            int theme,
+            OnDateSetListener callBack,
+            int year,
+            int monthOfYear,
+            int dayOfMonth,
+            int startYear,
+            int endYear) {
         super(context, theme);
 
         mCallBack = callBack;
@@ -108,6 +149,16 @@ public class DatePickerDialog extends AlertDialog implements OnClickListener,
         View view = inflater.inflate(R.layout.date_picker_dialog, null);
         setView(view);
         mDatePicker = (DatePicker) view.findViewById(R.id.datePicker);
+
+        mTempDate = Calendar.getInstance();
+        mTempDate.clear();
+        mTempDate.set(startYear, 0, 1);
+        mDatePicker.setMinDate(mTempDate.getTimeInMillis());
+
+        mTempDate.clear();
+        mTempDate.set(endYear, 11, 31);
+        mDatePicker.setMaxDate(mTempDate.getTimeInMillis());
+
         mDatePicker.init(year, monthOfYear, dayOfMonth, this);
         updateTitle(year, monthOfYear, dayOfMonth);
     }
