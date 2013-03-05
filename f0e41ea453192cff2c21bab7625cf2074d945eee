@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "QvMmeVUk",
+        "filename": "core/java/android/widget/FastScroller.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 649,
+      "author": {
+        "id": 1003263
+      },
+      "writtenOn": "2013-03-05T17:31:51Z",
+      "side": 1,
+      "message": "This could stay final if you leave off the initialization to 0 since the block below will set it.",
+      "revId": "f0e41ea453192cff2c21bab7625cf2074d945eee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
