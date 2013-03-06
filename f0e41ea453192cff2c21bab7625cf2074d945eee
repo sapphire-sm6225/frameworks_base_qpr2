@@ -16,6 +16,24 @@
       "revId": "f0e41ea453192cff2c21bab7625cf2074d945eee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "Q50RVpP0",
+        "filename": "core/java/android/widget/FastScroller.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 649,
+      "author": {
+        "id": 1004254
+      },
+      "writtenOn": "2013-03-06T07:03:28Z",
+      "side": 1,
+      "message": "Fixed this. On a side note, does this function have to deal with sections and their positions in the first place? This is invoked when user performs a regular scroll of the list view and this function\u0027s responsibility is to determine y coordinates of the thumb icon. That could very well be determined based on totalItemCount and incrementalPos and trackHeight. Could you share the idea of relying on section\u0027s positions over here?",
+      "parentUuid": "QvMmeVUk",
+      "revId": "f0e41ea453192cff2c21bab7625cf2074d945eee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
