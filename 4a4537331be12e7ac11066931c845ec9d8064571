@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "Sk34e3Xw",
+        "filename": "services/java/com/android/server/pm/Settings.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1377,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2013-03-28T00:39:39Z",
+      "side": 1,
+      "message": "Is there validation anywhere that this doesn\u0027t contain any spaces?",
+      "revId": "4a4537331be12e7ac11066931c845ec9d8064571",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
