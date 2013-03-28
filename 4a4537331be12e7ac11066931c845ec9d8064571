@@ -16,6 +16,24 @@
       "revId": "4a4537331be12e7ac11066931c845ec9d8064571",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "SnAkB7Xg",
+        "filename": "services/java/com/android/server/pm/Settings.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1377,
+      "author": {
+        "id": 1013887
+      },
+      "writtenOn": "2013-03-28T02:04:14Z",
+      "side": 1,
+      "message": "The parser in SELinuxMMAC allows any string, even those that contain spaces. Since the seinfo value is becoming a foundation for other functionality, I agree, we should not be making assumptions about the correctness of the input. I\u0027ll upload a patch for SELinuxMMAC.java with a new validate routine and include the normal crew for reviews and comments.",
+      "parentUuid": "Sk34e3Xw",
+      "revId": "4a4537331be12e7ac11066931c845ec9d8064571",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
