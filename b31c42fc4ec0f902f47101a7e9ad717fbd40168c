@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "TBUCmEKU",
+        "filename": "core/java/android/widget/HorizontalScrollView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2013-04-04T22:36:46Z",
+      "side": 1,
+      "message": "This can be done in onLayout() instead of using a listener and setting it on children.",
+      "revId": "b31c42fc4ec0f902f47101a7e9ad717fbd40168c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
