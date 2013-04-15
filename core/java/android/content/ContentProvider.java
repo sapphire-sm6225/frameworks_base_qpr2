@@ -861,8 +861,7 @@ public abstract class ContentProvider implements ComponentCallbacks2 {
         }
 
         c.moveToFirst();
-        int i = c.getColumnIndex("_data");
-        String path = (i >= 0 ? c.getString(i) : null);
+        String path = c.getString(0);
         c.close();
         if (path == null) {
             throw new FileNotFoundException("Column _data not found.");
