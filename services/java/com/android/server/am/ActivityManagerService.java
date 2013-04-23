@@ -11625,7 +11625,32 @@ public final class ActivityManagerService extends ActivityManagerNative
             boolean ordered, boolean sticky, int callingPid, int callingUid,
             int userId) {
         intent = new Intent(intent);
+// Add by huaqin_gongpeicai_003 M: Low battery condition, video record. when low battery shutdown, the video content is not saved. --start
+// close recenttasks when SHUTDOWN_IPO@{ 
+        String action = intent.getAction(); 
 
+        if ("android.intent.action.ACTION_SHUTDOWN_IPO".equals(action)) 
+        { 
+            TaskRecord tr = null; 
+            int i = 1; 
+            while (mRecentTasks.size() > 1) 
+            { 
+                TaskRecord t = mRecentTasks.get(mRecentTasks.size()-i); 
+
+                if (DEBUG_BACKGROUND_BROADCAST) 
+                { 
+                    Slog.v(TAG, "Broadcast clear task t.affinity = "+ t.affinity); 
+                } 
+                if ("com.android.launcher".equals(t.affinity)) 
+                { 
+                    i++; 
+                    continue; 
+                } 
+                removeTask(t.taskId, 1); 
+            } 
+        } 
+/// @} 
+// Add by huaqin_gongpeicai_003 M: Low battery condition, video record. when low battery shutdown, the video content is not saved. --end
         // By default broadcasts do not go to stopped apps.
         intent.addFlags(Intent.FLAG_EXCLUDE_STOPPED_PACKAGES);
 
