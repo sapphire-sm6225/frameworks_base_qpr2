@@ -481,9 +481,20 @@ public class DatePicker extends FrameLayout {
 
         mNumberOfMonths = mTempDate.getActualMaximum(Calendar.MONTH) + 1;
         mShortMonths = new String[mNumberOfMonths];
-        for (int i = 0; i < mNumberOfMonths; i++) {
-            mShortMonths[i] = DateUtils.getMonthString(Calendar.JANUARY + i,
-                    DateUtils.LENGTH_MEDIUM);
+
+        String january = DateUtils.getMonthString(Calendar.JANUARY, DateUtils.LENGTH_MEDIUM);
+        if (Character.isDigit(january.charAt(0))) {
+            // We're in kr/ja/zh, where we should either be all-numeric, or all text.
+            // All text would be harder because we couldn't use NumberPickers for day and year.
+            for (int i = 0; i < mNumberOfMonths; ++i) {
+                mShortMonths[i] = String.format("%d", i + 1);
+            }
+        } else {
+            // We're in a locale where the months have regular names.
+            for (int i = 0; i < mNumberOfMonths; ++i) {
+                mShortMonths[i] = DateUtils.getMonthString(Calendar.JANUARY + i,
+                                                           DateUtils.LENGTH_MEDIUM);
+            }
         }
     }
 
