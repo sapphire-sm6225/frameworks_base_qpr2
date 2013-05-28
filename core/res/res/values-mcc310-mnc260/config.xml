@@ -37,4 +37,13 @@
          note that empty fields can be ommitted: "name,apn,,,,,,,,,310,260,,DUN" -->
     <string translatable="false" name="config_tether_apndata">T-Mobile Tethering,pcweb.tmobile.com,,,,,,,,,310,260,,DUN</string>
 
+    <!-- Array of Strings containing the apn value for mvno tethering.
+         Value is a comma separated series of strings:  "name,apn,proxy,port,username,password,
+         server,mmsc,mmsproxy,mmsport,mcc,mnc,auth,type,mvnotype,mvnodata"
+         mvnotype can be one of "gid", "imsi" or "spn".
+         note that empty fields can be ommitted: "name,apn,,,,,,,,,310,260,,DUN,gid,4d" -->
+    <string-array translatable="false" name="config_tether_apndata_mvno">
+        <item>MetroPCS Tethering,pcweb.metropcs.com,,,,,,,,,310,260,,DUN,gid,6D</item>
+    </string-array>
+
 </resources>

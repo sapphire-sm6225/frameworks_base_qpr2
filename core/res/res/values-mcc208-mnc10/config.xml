@@ -35,4 +35,18 @@
          note that empty fields can be ommitted: "name,apn,,,,,,,,,310,260,,DUN" -->
     <string translatable="false" name="config_tether_apndata">SFR option modem,websfr,,,,,,,,,208,10,,DUN</string>
 
+    <!-- Array of Strings containing the apn value for mvno tethering.
+         Value is a comma separated series of strings:  "name,apn,proxy,port,username,password,
+         server,mmsc,mmsproxy,mmsport,mcc,mnc,auth,type,mvnotype,mvnodata"
+         mvnotype can be one of "gid", "imsi" or "spn".
+         note that empty fields can be ommitted: "name,apn,,,,,,,,,310,260,,DUN,gid,4d" -->
+    <string-array translatable="false" name="config_tether_apndata_mvno">
+        <item>INTERNET NRJ,internetnrj,,,,,,,,,208,10,,DUN,gid,4E</item>
+        <item>Auchan,wap65,,,,,,,,,208,10,,DUN,spn,A MOBILE</item>
+        <item>LeclercMobile,wap66,,,,,,,,,208,10,,DUN,spn,LeclercMobile</item>
+        <item>Coriolis,fnetcoriolis,,,,,,,,,208,10,,DUN,gid,12</item>
+        <item>WEB La Poste Mobile,wapdebitel,,,,,,,,,208,10,,DUN,gid,4C</item>
+        <item>Darty Surf Mails,wap68,,,,,,,,,208,10,,DUN,gid,44</item>
+    </string-array>
+
 </resources>
