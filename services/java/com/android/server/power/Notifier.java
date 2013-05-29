@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-  
+
 package com.android.server.power;
 
 import com.android.internal.app.IBatteryStats;
@@ -463,6 +463,9 @@ final class Notifier {
                 break;
             case PowerManager.GO_TO_SLEEP_REASON_TIMEOUT:
                 why = WindowManagerPolicy.OFF_BECAUSE_OF_TIMEOUT;
+                break;
+            case PowerManager.GO_TO_SLEEP_REASON_PROX_SENSOR:
+                why = WindowManagerPolicy.OFF_BECAUSE_OF_PROX_SENSOR;
                 break;
         }
 

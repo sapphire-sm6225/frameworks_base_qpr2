@@ -290,6 +290,11 @@ public final class PowerManager {
      */
     public static final int GO_TO_SLEEP_REASON_TIMEOUT = 2;
 
+    /**
+     * Go to sleep reason code: Going to sleep due to a screen timeout.
+     * @hide
+     */
+    public static final int GO_TO_SLEEP_REASON_PROX_SENSOR = 3;
     final Context mContext;
     final IPowerManager mService;
     final Handler mHandler;

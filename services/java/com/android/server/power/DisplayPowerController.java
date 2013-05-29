@@ -609,6 +609,16 @@ final class DisplayPowerController {
                     && mProximity == PROXIMITY_POSITIVE
                     && mPowerRequest.screenState != DisplayPowerRequest.SCREEN_STATE_OFF) {
                 setProximitySensorEnabled(true);
+            } else if (mPowerRequest.useProximitySensorInAsleep
+                    && mPowerRequest.screenState == DisplayPowerRequest.SCREEN_STATE_OFF) {
+                // Use the proximity sensor in asleep state while calling
+                setProximitySensorEnabled(true);
+                if (!mScreenOffBecauseOfProximity
+                        && mProximity == PROXIMITY_POSITIVE) {
+                    mScreenOffBecauseOfProximity = true;
+                    sendOnProximityPositive();
+                    setScreenOn(false);
+                }
             } else {
                 setProximitySensorEnabled(false);
                 mWaitingForNegativeProximity = false;

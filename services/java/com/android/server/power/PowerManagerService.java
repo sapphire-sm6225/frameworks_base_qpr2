@@ -615,6 +615,11 @@ public final class PowerManagerService extends IPowerManager.Stub
                 mWakeLocks.add(wakeLock);
             }
 
+            // Use the proximity sensor in asleep state while calling
+            if ((flags & PowerManager.PROXIMITY_SCREEN_OFF_WAKE_LOCK) != 0) {
+                mDisplayPowerRequest.useProximitySensorInAsleep = true;
+            }
+
             applyWakeLockFlagsOnAcquireLocked(wakeLock);
             mDirty |= DIRTY_WAKE_LOCKS;
             updatePowerStateLocked();
@@ -673,6 +678,11 @@ public final class PowerManagerService extends IPowerManager.Stub
 
             if ((flags & PowerManager.WAIT_FOR_PROXIMITY_NEGATIVE) != 0) {
                 mRequestWaitForNegativeProximity = true;
+            }
+
+            // Use the proximity sensor in asleep state while calling
+            if ((wakeLock.mFlags & PowerManager.PROXIMITY_SCREEN_OFF_WAKE_LOCK) != 0) {
+                mDisplayPowerRequest.useProximitySensorInAsleep = false;
             }
 
             applyWakeLockFlagsOnReleaseLocked(wakeLock);
@@ -913,7 +923,7 @@ public final class PowerManagerService extends IPowerManager.Stub
         }
 
         if (eventTime < mLastSleepTime || mWakefulness == WAKEFULNESS_AWAKE
-                || !mBootCompleted || !mSystemReady) {
+                || !mBootCompleted || !mSystemReady || mProximityPositive) {
             return false;
         }
 
@@ -921,6 +931,7 @@ public final class PowerManagerService extends IPowerManager.Stub
             case WAKEFULNESS_ASLEEP:
                 Slog.i(TAG, "Waking up from sleep...");
                 sendPendingNotificationsLocked();
+                mWakefulness = WAKEFULNESS_AWAKE;
                 mNotifier.onWakeUpStarted();
                 mSendWakeUpFinishedNotificationWhenReady = true;
                 break;
@@ -980,12 +991,25 @@ public final class PowerManagerService extends IPowerManager.Stub
             return false;
         }
 
+        if (shouldUseProximitySensorLocked()) {
+            if (!mDisplayPowerRequest.useProximitySensorInAsleep
+                && ((reason == PowerManager.GO_TO_SLEEP_REASON_TIMEOUT)||(reason == PowerManager.GO_TO_SLEEP_REASON_PROX_SENSOR))) {
+                mDisplayPowerRequest.useProximitySensorInAsleep = true;
+            }
+            else if (mDisplayPowerRequest.useProximitySensorInAsleep && (reason == PowerManager.GO_TO_SLEEP_REASON_USER)) {
+                mDisplayPowerRequest.useProximitySensorInAsleep = false;
+            }
+        }
+
         switch (reason) {
             case PowerManager.GO_TO_SLEEP_REASON_DEVICE_ADMIN:
                 Slog.i(TAG, "Going to sleep due to device administration policy...");
                 break;
             case PowerManager.GO_TO_SLEEP_REASON_TIMEOUT:
                 Slog.i(TAG, "Going to sleep due to screen timeout...");
+                break;
+            case PowerManager.GO_TO_SLEEP_REASON_PROX_SENSOR:
+                Slog.i(TAG, "Going to sleep due to proximity sensor...");
                 break;
             default:
                 Slog.i(TAG, "Going to sleep by user request...");
@@ -1685,6 +1709,7 @@ public final class PowerManagerService extends IPowerManager.Stub
         public void onProximityPositive() {
             mProximityPositive = true;
             mDirty |= DIRTY_PROXIMITY_POSITIVE;
+            goToSleepNoUpdateLocked(SystemClock.uptimeMillis(), PowerManager.GO_TO_SLEEP_REASON_PROX_SENSOR);
             updatePowerStateLocked();
         }
 
@@ -1692,8 +1717,15 @@ public final class PowerManagerService extends IPowerManager.Stub
         public void onProximityNegative() {
             mProximityPositive = false;
             mDirty |= DIRTY_PROXIMITY_POSITIVE;
-            userActivityNoUpdateLocked(SystemClock.uptimeMillis(),
-                    PowerManager.USER_ACTIVITY_EVENT_OTHER, 0, Process.SYSTEM_UID);
+
+            // Use the proximity sensor in asleep state while calling
+            if (mWakefulness == WAKEFULNESS_ASLEEP) {
+                wakeUpNoUpdateLocked(SystemClock.uptimeMillis());
+            }
+            else {
+                userActivityNoUpdateLocked(SystemClock.uptimeMillis(),
+                        PowerManager.USER_ACTIVITY_EVENT_OTHER, 0, Process.SYSTEM_UID);
+            }
             updatePowerStateLocked();
         }
     };
@@ -1746,7 +1778,7 @@ public final class PowerManagerService extends IPowerManager.Stub
     private boolean isScreenOnInternal() {
         synchronized (mLock) {
             return !mSystemReady
-                    || mDisplayPowerRequest.screenState != DisplayPowerRequest.SCREEN_STATE_OFF;
+                    || mDisplayPowerRequest.screenState != DisplayPowerRequest.SCREEN_STATE_OFF || mWakefulness == WAKEFULNESS_AWAKE;
         }
     }
 

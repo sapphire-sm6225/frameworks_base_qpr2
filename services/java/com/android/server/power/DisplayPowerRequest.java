@@ -62,6 +62,8 @@ final class DisplayPowerRequest {
     // visible to the user.
     public boolean blockScreenOn;
 
+    public boolean useProximitySensorInAsleep;
+
     public DisplayPowerRequest() {
         screenState = SCREEN_STATE_BRIGHT;
         useProximitySensor = false;
@@ -69,6 +71,7 @@ final class DisplayPowerRequest {
         screenAutoBrightnessAdjustment = 0.0f;
         useAutoBrightness = false;
         blockScreenOn = false;
+        useProximitySensorInAsleep = false;
     }
 
     public DisplayPowerRequest(DisplayPowerRequest other) {
@@ -82,6 +85,7 @@ final class DisplayPowerRequest {
         screenAutoBrightnessAdjustment = other.screenAutoBrightnessAdjustment;
         useAutoBrightness = other.useAutoBrightness;
         blockScreenOn = other.blockScreenOn;
+        useProximitySensorInAsleep = other.useProximitySensorInAsleep;
     }
 
     @Override
@@ -97,7 +101,8 @@ final class DisplayPowerRequest {
                 && screenBrightness == other.screenBrightness
                 && screenAutoBrightnessAdjustment == other.screenAutoBrightnessAdjustment
                 && useAutoBrightness == other.useAutoBrightness
-                && blockScreenOn == other.blockScreenOn;
+                && blockScreenOn == other.blockScreenOn
+                && useProximitySensorInAsleep == other.useProximitySensorInAsleep;
     }
 
     @Override
