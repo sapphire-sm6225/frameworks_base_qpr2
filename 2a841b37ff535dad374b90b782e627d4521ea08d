@@ -1,0 +1,157 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bdaa1198_048c1af0",
+        "filename": "core/java/android/hardware/display/DisplayManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1021920
+      },
+      "writtenOn": "2013-06-07T08:33:38Z",
+      "side": 1,
+      "message": "I would add spaces after commas",
+      "revId": "2a841b37ff535dad374b90b782e627d4521ea08d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1d9cfd82_007cfb7c",
+        "filename": "core/java/android/hardware/display/DisplayManagerGlobal.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1021920
+      },
+      "writtenOn": "2013-06-07T08:33:38Z",
+      "side": 1,
+      "message": "I would change names to follow naming conventions:\nmName, mDisplay, mSyncObj",
+      "revId": "2a841b37ff535dad374b90b782e627d4521ea08d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1d131ddd_a95add34",
+        "filename": "services/java/com/android/server/display/DisplayManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1021920
+      },
+      "writtenOn": "2013-06-07T08:33:38Z",
+      "side": 1,
+      "message": "display isn\u0027t null here, since you checked it already. I would replace that whole if + last \"return false\" with just:\n\"return (owningUid \u003d\u003d -1) || (uid \u003d\u003d Process.SYSTEM_UID) || (uid \u003d\u003d owningUid);\"",
+      "revId": "2a841b37ff535dad374b90b782e627d4521ea08d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3d0e21b6_ea7687a0",
+        "filename": "services/java/com/android/server/display/DisplayManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1021920
+      },
+      "writtenOn": "2013-06-07T08:33:38Z",
+      "side": 1,
+      "message": "I would add space after comma here and in return",
+      "revId": "2a841b37ff535dad374b90b782e627d4521ea08d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1d9cfd82_60850748",
+        "filename": "services/java/com/android/server/display/DisplayManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1013,
+      "author": {
+        "id": 1021920
+      },
+      "writtenOn": "2013-06-07T08:33:38Z",
+      "side": 1,
+      "message": "I would change it to foreach loop",
+      "revId": "2a841b37ff535dad374b90b782e627d4521ea08d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1d9cfd82_40820342",
+        "filename": "services/java/com/android/server/display/DisplayManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1019,
+      "author": {
+        "id": 1021920
+      },
+      "writtenOn": "2013-06-07T08:33:38Z",
+      "side": 1,
+      "message": "You don\u0027t need to do: \"mTempCallbacks.get(i)\" again, since you have result in cb variable, anyway changing that loop to foreach should simplify it",
+      "revId": "2a841b37ff535dad374b90b782e627d4521ea08d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3d0e21b6_aae52f2a",
+        "filename": "services/java/com/android/server/display/SurfaceDisplayAdapter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1021920
+      },
+      "writtenOn": "2013-06-07T08:33:38Z",
+      "side": 1,
+      "message": "Since you are setting surface anyway, you can remove those if-else statements and left just:\nsetSurfaceInTransactionLocked(mSurface);",
+      "revId": "2a841b37ff535dad374b90b782e627d4521ea08d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1d131ddd_4952411e",
+        "filename": "services/java/com/android/server/display/SurfaceDisplayAdapter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1021920
+      },
+      "writtenOn": "2013-06-07T08:33:38Z",
+      "side": 1,
+      "message": "I would add spaces before and after \"!\u003d\"",
+      "revId": "2a841b37ff535dad374b90b782e627d4521ea08d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1d131ddd_294f0d72",
+        "filename": "services/java/com/android/server/display/SurfaceDisplayAdapter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1021920
+      },
+      "writtenOn": "2013-06-07T08:33:38Z",
+      "side": 1,
+      "message": "I would add spaces here",
+      "revId": "2a841b37ff535dad374b90b782e627d4521ea08d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
