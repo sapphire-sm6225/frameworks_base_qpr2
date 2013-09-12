@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "277c55f0_0e842f09",
+        "filename": "core/java/android/view/View.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 16750,
+      "author": {
+        "id": 1001146
+      },
+      "writtenOn": "2013-09-12T04:51:50Z",
+      "side": 1,
+      "message": "This is wrong. TRANSPARENT doesn\u0027t mean the drawable is entirely transparent, it means the drawable is using 1 bit of translucency (a pixel is either opaque or fully transparent.)",
+      "revId": "9e950cce49be917d1f84c55ab31c88f05c7d9778",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
