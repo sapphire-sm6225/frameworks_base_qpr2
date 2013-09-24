@@ -16,24 +16,20 @@
 
 package android.util;
 
-import android.content.res.Resources;
-import android.content.res.XmlResourceParser;
 import android.os.SystemClock;
 import android.text.format.DateUtils;
 
-import com.android.internal.util.XmlUtils;
-
-import org.xmlpull.v1.XmlPullParser;
-import org.xmlpull.v1.XmlPullParserException;
-
-import java.io.IOException;
 import java.io.PrintWriter;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.Collection;
+import java.util.Collections;
 import java.util.Date;
+import java.util.List;
+import java.util.Locale;
 import java.util.TimeZone;
 
+import libcore.icu.TimeZoneNames;
 import libcore.util.ZoneInfoDB;
 
 /**
@@ -46,7 +42,7 @@ public class TimeUtils {
 
     /** Cached results of getTineZones */
     private static final Object sLastLockObj = new Object();
-    private static ArrayList<TimeZone> sLastZones = null;
+    private static List<TimeZone> sLastZones = null;
     private static String sLastCountry = null;
 
     /** Cached results of getTimeZonesWithUniqueOffsets */
@@ -61,10 +57,9 @@ public class TimeUtils {
      * Returns null if no suitable zone could be found.
      */
     public static TimeZone getTimeZone(int offset, boolean dst, long when, String country) {
+      System.err.println("getTimeZone offset=" + offset + " dst=" + dst + " when=" + when + " country=" + country);
         TimeZone best = null;
 
-        Resources r = Resources.getSystem();
-        XmlResourceParser parser = r.getXml(com.android.internal.R.xml.time_zones_by_country);
         Date d = new Date(when);
 
         TimeZone current = TimeZone.getDefault();
@@ -73,10 +68,10 @@ public class TimeUtils {
         boolean currentDst = current.inDaylightTime(d);
 
         for (TimeZone tz : getTimeZones(country)) {
+            System.err.println("  " + tz);
             // If the current time zone is from the right country
             // and meets the other known properties, keep it
             // instead of changing to another one.
-
             if (tz.getID().equals(currentName)) {
                 if (currentOffset == offset && currentDst == dst) {
                     return current;
@@ -87,11 +82,11 @@ public class TimeUtils {
             // country that has the correct current offset and DST.
             // (Keep iterating instead of returning in case we
             // haven't encountered the current time zone yet.)
-
             if (best == null) {
-                if (tz.getOffset(when) == offset &&
-                    tz.inDaylightTime(d) == dst) {
-                    best = tz;
+              System.err.println("  tz.getOffset(when)=" + tz.getOffset(when) + " offset=" + offset + " tz.inDaylightTime(d)=" + tz.inDaylightTime(d));
+                if (tz.getOffset(when) == offset && tz.inDaylightTime(d) == dst) {
+                  System.err.println("  best=" + tz);
+                  best = tz;
                 }
             }
         }
@@ -148,70 +143,26 @@ public class TimeUtils {
     }
 
     /**
-     * Returns the time zones for the country, which is the code
-     * attribute of the timezone element in time_zones_by_country.xml. Do not modify.
-     *
-     * @param country is a two character country code.
-     * @return TimeZone list, maybe empty but never null. Do not modify.
-     * @hide
+     * Returns the (possibly empty) list of time zones for the given ISO 639-1 country code.
      */
-    public static ArrayList<TimeZone> getTimeZones(String country) {
+    private static List<TimeZone> getTimeZones(String country) {
         synchronized (sLastLockObj) {
             if ((country != null) && country.equals(sLastCountry)) {
-                if (DBG) Log.d(TAG, "getTimeZones(" + country + "): return cached version");
                 return sLastZones;
             }
         }
 
-        ArrayList<TimeZone> tzs = new ArrayList<TimeZone>();
-
         if (country == null) {
-            if (DBG) Log.d(TAG, "getTimeZones(null): return empty list");
-            return tzs;
+            return Collections.emptyList();
         }
 
-        Resources r = Resources.getSystem();
-        XmlResourceParser parser = r.getXml(com.android.internal.R.xml.time_zones_by_country);
-
-        try {
-            XmlUtils.beginDocument(parser, "timezones");
-
-            while (true) {
-                XmlUtils.nextElement(parser);
-
-                String element = parser.getName();
-                if (element == null || !(element.equals("timezone"))) {
-                    break;
-                }
-
-                String code = parser.getAttributeValue(null, "code");
-
-                if (country.equals(code)) {
-                    if (parser.next() == XmlPullParser.TEXT) {
-                        String zoneIdString = parser.getText();
-                        TimeZone tz = TimeZone.getTimeZone(zoneIdString);
-                        if (tz.getID().startsWith("GMT") == false) {
-                            // tz.getID doesn't start not "GMT" so its valid
-                            tzs.add(tz);
-                            if (DBG) {
-                                Log.d(TAG, "getTimeZone('" + country + "'): found tz.getID=="
-                                    + ((tz != null) ? tz.getID() : "<no tz>"));
-                            }
-                        }
-                    }
-                }
-            }
-        } catch (XmlPullParserException e) {
-            Log.e(TAG, "Got xml parser exception getTimeZone('" + country + "'): e=", e);
-        } catch (IOException e) {
-            Log.e(TAG, "Got IO exception getTimeZone('" + country + "'): e=", e);
-        } finally {
-            parser.close();
+        ArrayList<TimeZone> tzs = new ArrayList<TimeZone>();
+        for (String tzId : TimeZoneNames.forLocale(new Locale("", country))) {
+            tzs.add(TimeZone.getTimeZone(tzId));
         }
 
         synchronized(sLastLockObj) {
-            // Cache the last result;
-            sLastZones = tzs;
+            sLastZones = Collections.unmodifiableList(tzs);
             sLastCountry = country;
             return sLastZones;
         }
