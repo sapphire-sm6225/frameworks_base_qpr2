@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c13fe9e6_a03fd4e5",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1155,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2013-10-04T16:35:17Z",
+      "side": 1,
+      "message": "go the other way - config_callBarringMMI.  Have the default actually list these.  Then the code is simpler: no exception, just the list of callBarringMMI match string.",
+      "revId": "ce6f97bf0786962547138d2589e3e99d52bae49d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
