@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7e5dfd5e_d85124f5",
+        "filename": "core/java/com/android/internal/os/ZygoteConnection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 721,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2013-11-08T05:58:59Z",
+      "side": 0,
+      "message": "Effectively, the SELinux code (line 725) was never reachable, because system_server would never direct a process to start with capabilities. With the changes on line 200, we now guarantee that no process, not even system_server, can direct a process to start with credentials.  This feels like a net win to me.",
+      "revId": "0b807d2e74f786af0d44162d92cc0bf85883349a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

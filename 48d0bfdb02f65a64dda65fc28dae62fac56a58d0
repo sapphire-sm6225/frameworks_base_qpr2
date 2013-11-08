@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "de65092b_9b5b2c6f",
+        "filename": "core/java/com/android/internal/os/ZygoteConnection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2013-11-08T05:58:59Z",
+      "side": 1,
+      "message": "nice. :-)\n\nI would include the effective / permitted capabilities in the thrown exception.",
+      "revId": "48d0bfdb02f65a64dda65fc28dae62fac56a58d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
