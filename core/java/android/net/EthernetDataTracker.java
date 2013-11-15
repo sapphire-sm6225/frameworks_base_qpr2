@@ -179,9 +179,6 @@ public class EthernetDataTracker implements NetworkStateTracker {
                 mLinkProperties = dhcpResults.linkProperties;
 
                 mNetworkInfo.setIsAvailable(true);
-                mNetworkInfo.setDetailedState(DetailedState.CONNECTED, null, mHwAddr);
-                Message msg = mCsHandler.obtainMessage(EVENT_STATE_CHANGED, mNetworkInfo);
-                msg.sendToTarget();
             }
         });
         dhcpThread.start();
@@ -272,6 +269,19 @@ public class EthernetDataTracker implements NetworkStateTracker {
             mTeardownRequested.set(false);
             runDhcp();
         }
+        InterfaceConfiguration cfg = null;
+        try {
+            cfg = mNMService.getInterfaceConfig(mIface);
+        } catch (Exception e) {
+            Log.e(TAG, "Error getting interface " + mIface + ": " + e);
+        }
+        if (cfg != null && cfg.isActive()) {
+            Log.d(TAG, "Active on link address " + cfg.getLinkAddress());
+            mNetworkInfo.setDetailedState(DetailedState.CONNECTED, null, mHwAddr);
+            Message msg = mCsHandler.obtainMessage(EVENT_STATE_CHANGED, mNetworkInfo);
+            msg.sendToTarget();
+        }
+
         return mLinkUp;
     }
 
