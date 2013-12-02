@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4325c2ed_30e4ce02",
+        "filename": "core/java/android/net/LinkAddress.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2013-12-02T21:21:48Z",
+      "side": 1,
+      "message": "should we validate flags and scope or are all combinations valid?",
+      "revId": "d1e97802d93db2da6cc1bb1a57c6330994113223",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "832b3ac2_bd29b76f",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2013-12-02T21:21:48Z",
+      "side": 1,
+      "message": "why ignore the scope and flags here?",
+      "revId": "d1e97802d93db2da6cc1bb1a57c6330994113223",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
