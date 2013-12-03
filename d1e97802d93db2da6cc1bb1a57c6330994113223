@@ -69,6 +69,57 @@
       "revId": "d1e97802d93db2da6cc1bb1a57c6330994113223",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "03dcaa2e_06f88097",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2013-12-03T08:02:41Z",
+      "side": 1,
+      "message": "Maybe just\n\n    return findLinkAddressIndex(toRemove) \u003c 0;\n\nat the end, regardless?",
+      "revId": "d1e97802d93db2da6cc1bb1a57c6330994113223",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "03dcaa2e_a6c50c49",
+        "filename": "core/tests/coretests/src/android/net/LinkAddressTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2013-12-03T08:02:41Z",
+      "side": 1,
+      "message": "We should take a note to review the non-6724-compliance of calling net10 address site-local.",
+      "revId": "d1e97802d93db2da6cc1bb1a57c6330994113223",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c3e532f4_24c81891",
+        "filename": "wifi/java/android/net/wifi/WifiStateMachine.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 258,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2013-12-03T08:02:41Z",
+      "side": 1,
+      "message": "You might consider a private static message that makes the common parts of these two messages.",
+      "revId": "d1e97802d93db2da6cc1bb1a57c6330994113223",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
