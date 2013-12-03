@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "e3e876cd_c5ecd0a7",
+        "filename": "core/java/android/net/LinkAddress.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2013-12-03T01:32:58Z",
+      "side": 1,
+      "message": "I\u0027m not sure we want to validate, for two reasons:\n\n1. Currently the main use for this constructor is when these objects are created from netlink messages (the addressUpdated notifications in INetworkManagementObserver). In that case the information comes directly from the kernel, which is authoritative, and there\u0027s no point second-guessing it (or throwing exceptions and not accepting what it tells us).\n\n2. We don\u0027t have all the information to determine what is valid or not. We can say things such as \"it doesn\u0027t make sense for an IPv4 addresses to be deprecated\", or \"we have no idea what this flag is\", but other combinations aren\u0027t necessarily obviously valid or invalid. I\u0027m not sure partial validation is better than no validation at all.",
+      "parentUuid": "4325c2ed_30e4ce02",
+      "revId": "d1e97802d93db2da6cc1bb1a57c6330994113223",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "832b3ac2_bd29b76f",
         "filename": "core/java/android/net/LinkProperties.java",
         "patchSetId": 10
@@ -30,6 +48,24 @@
       "writtenOn": "2013-12-02T21:21:48Z",
       "side": 1,
       "message": "why ignore the scope and flags here?",
+      "revId": "d1e97802d93db2da6cc1bb1a57c6330994113223",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "03dcaa2e_23500e4c",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2013-12-03T01:32:58Z",
+      "side": 1,
+      "message": "The basic idea is that what actually identifies an IP address on an interface is the address and prefix length; scope and flags are just properties of the address, and they can and do change over time. So you should be able to remove the address just by specifying the address and prefix length, without knowing the other properties.",
+      "parentUuid": "832b3ac2_bd29b76f",
       "revId": "d1e97802d93db2da6cc1bb1a57c6330994113223",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
