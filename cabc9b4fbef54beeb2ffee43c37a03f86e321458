@@ -16,6 +16,24 @@
       "revId": "cabc9b4fbef54beeb2ffee43c37a03f86e321458",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "03d10a3f_988e5912",
+        "filename": "core/jni/android/graphics/Graphics.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 555,
+      "author": {
+        "id": 1015378
+      },
+      "writtenOn": "2013-12-05T01:58:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "23d9ae6f_ee2b3f99",
+      "revId": "cabc9b4fbef54beeb2ffee43c37a03f86e321458",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
