@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "23d9ae6f_ee2b3f99",
+        "filename": "core/jni/android/graphics/Graphics.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 555,
+      "author": {
+        "id": 1003723
+      },
+      "writtenOn": "2013-12-05T01:51:32Z",
+      "side": 1,
+      "message": "I\u0027d just reverse this to be like the top and return NULL early if ExceptionCheck !\u003d 0. The caller isn\u0027t going to see arrayObj, lets not pretend they are",
+      "revId": "cabc9b4fbef54beeb2ffee43c37a03f86e321458",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
