@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "a8649bc8_e9ee8172",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4192,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2013-12-20T03:01:08Z",
+      "side": 1,
+      "message": "something like the current TimezoneGetter (whose name and package i\u0027ve wanted to change since 2009, so adding more functionality to it suits me)?\n\nwhat does this cost?",
+      "parentUuid": "884ef754_d11fa4e7",
+      "revId": "af1d40328960a7d513b5fa0c2c55c408fc3182d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "884ef754_f124a842",
         "filename": "services/java/com/android/server/am/ActivityManagerService.java",
         "patchSetId": 1
