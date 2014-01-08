@@ -454,8 +454,10 @@ public class KeyguardHostView extends KeyguardViewBase {
     }
 
     private boolean cameraDisabledByDpm() {
-        return mCameraDisabled
-                || (mDisabledFeatures & DevicePolicyManager.KEYGUARD_DISABLE_SECURE_CAMERA) != 0;
+        boolean disabledSecureKeyguard =
+                (mDisabledFeatures & DevicePolicyManager.KEYGUARD_DISABLE_SECURE_CAMERA) != 0
+                && mSecurityModel.getSecurityMode() != SecurityMode.None;
+        return mCameraDisabled || disabledSecureKeyguard;
     }
 
     private void updateSecurityViews() {
