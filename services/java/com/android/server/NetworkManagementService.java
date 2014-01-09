@@ -75,6 +75,7 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.io.PrintWriter;
 import java.net.Inet4Address;
+import java.net.Inet6Address;
 import java.net.InetAddress;
 import java.net.InterfaceAddress;
 import java.net.NetworkInterface;
@@ -86,6 +87,7 @@ import java.util.Map;
 import java.util.NoSuchElementException;
 import java.util.StringTokenizer;
 import java.util.concurrent.CountDownLatch;
+import java.util.List;
 
 /**
  * @hide
@@ -1022,6 +1024,34 @@ public class NetworkManagementService extends INetworkManagementService.Stub
         }
     }
 
+    private List<InterfaceAddress> getinterfaceAddresses(List<InterfaceAddress> ifaddr,
+        boolean skipLinkLocalAddress) {
+        ArrayList<InterfaceAddress> interfaceaddresses = new ArrayList<InterfaceAddress>();
+        if (skipLinkLocalAddress == false) return ifaddr;
+
+        for (InterfaceAddress ia : ifaddr) {
+            InetAddress addr = NetworkUtils.getNetworkPart(
+                    ia.getAddress(), ia.getNetworkPrefixLength());
+            if (addr instanceof Inet6Address) {
+                Inet6Address v6addr = (Inet6Address)addr;
+                if (v6addr.isLinkLocalAddress()) {
+                    if (DBG) Slog.d(TAG, "Skip V6 Link Local Address");
+                    continue;
+                }
+            }
+            /*No ip v4 scope link address is configured on a interface, skip this checking
+            if (addr instanceof Inet4Address) {
+                Inet4Address v4addr = (Inet4Address)addr;
+                if (v4addr.isLinkLocalAddress()) {
+                    if (DBG) Slog.d(TAG, "Skip V4 Link Local Address");
+                    continue;
+                }
+            }*/
+            interfaceaddresses.add(ia);
+        }
+        return interfaceaddresses;
+    }
+
     private void modifyNat(String action, String internalInterface, String externalInterface)
             throws SocketException {
         final Command cmd = new Command("nat", action, internalInterface, externalInterface);
@@ -1031,8 +1061,8 @@ public class NetworkManagementService extends INetworkManagementService.Stub
         if (internalNetworkInterface == null) {
             cmd.appendArg("0");
         } else {
-            Collection<InterfaceAddress> interfaceAddresses = internalNetworkInterface
-                    .getInterfaceAddresses();
+            Collection<InterfaceAddress> interfaceAddresses = getinterfaceAddresses(internalNetworkInterface
+                    .getInterfaceAddresses(), true);
             cmd.appendArg(interfaceAddresses.size());
             for (InterfaceAddress ia : interfaceAddresses) {
                 InetAddress addr = NetworkUtils.getNetworkPart(
