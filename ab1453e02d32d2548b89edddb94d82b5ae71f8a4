@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0dd6993f_cd6d2920",
+        "filename": "graphics/java/android/graphics/Movie.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-01-10T10:16:44Z",
+      "side": 1,
+      "message": "What\u0027s the point of casting this to a long ? AssetInputStream.getAssetInt returns int anyway and It\u0027s also a public API so we can\u0027t change it.\n\nOne really has to question why we have a public API that returns a pointer on the native heap.\n\nAnyway, I think the best course of action is to strongly deprecate that API and introduce a new API (getAssetLong) that returns a 64 bit value.\n\nFunnily enough, there\u0027s a CTS \"test\" for getAssetInt that goes like this :\n\npublic void testGetAssetInt() {\n     // the return value of getAssetInt is a random number\n     mAssetInputStream.getAssetInt();\n}\n\n(heh, \"random number\")",
+      "revId": "ab1453e02d32d2548b89edddb94d82b5ae71f8a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
