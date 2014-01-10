@@ -116,6 +116,30 @@
       "revId": "af1d40328960a7d513b5fa0c2c55c408fc3182d7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad33cd7d_c267223d",
+        "filename": "services/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1678,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-01-10T21:01:23Z",
+      "side": 1,
+      "message": "I\u0027m following the pattern used by other similar methods (updateTimeZone and clearDnsCache for example).\n\nI\u0027m assuming they were implemented that way to make sure the broadcast is delivered only to processes that have active main threads. (I.e that are \"active\").",
+      "parentUuid": "cdcac190_955cd7b2",
+      "range": {
+        "startLine": 1678,
+        "startChar": 41,
+        "endLine": 1678,
+        "endChar": 56
+      },
+      "revId": "af1d40328960a7d513b5fa0c2c55c408fc3182d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
