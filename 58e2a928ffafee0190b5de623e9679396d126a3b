@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d23f98e_ce929741",
+        "filename": "core/java/android/widget/AbsSeekBar.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1001525
+      },
+      "writtenOn": "2014-01-17T16:02:53Z",
+      "side": 1,
+      "message": "The result doesn\u0027t need to be casted anymore since Math.round() returns an int. I\u0027d just add 0.5f before casting instead of calling into Math though.",
+      "revId": "58e2a928ffafee0190b5de623e9679396d126a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
