@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d23f98e_59ce736b",
+        "filename": "services/java/com/android/server/LockSettingsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1001986
+      },
+      "writtenOn": "2014-01-17T18:46:12Z",
+      "side": 1,
+      "message": "Why is this exception happening in the first place?\nAnd have you verified that the default value is restrictive in all cases? Otherwise a \"temporary\" database error could result in bypassing security.\n\nHow does not catching the exception pass on sensitive information? Do you mean some logging in the bugreport?",
+      "revId": "fb601ae40dca7696393f028498ea5b2901e61f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
