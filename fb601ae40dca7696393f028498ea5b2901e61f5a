@@ -16,6 +16,24 @@
       "revId": "fb601ae40dca7696393f028498ea5b2901e61f5a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9271cac9_bc6e4d3f",
+        "filename": "services/java/com/android/server/LockSettingsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1017042
+      },
+      "writtenOn": "2014-01-21T11:11:25Z",
+      "side": 1,
+      "message": "Thanks Amith for your comment.\n\nThe exception happened when user lost read/write access to file system. (please see error stack at the bottom). This was observed in JB MR2. However, we found that it is not reproducible in Kitkat. In addition, defaultValue seems not to be restrictive, instead it seems to push user to a swipe lockscreen behavior as you concerned. Therefore, we think we need to cancel this contribution. Sorry for bothering you and thanks for your review.\n\n\u003d\u003d\u003d Below is error stack we observed in JB MR2 \u003d\u003d\u003d\n\nERROR [ 91988.461175] (565:736) AndroidRuntime *** FATAL EXCEPTION IN SYSTEM PROCESS: PowerManagerService\nandroid.database.sqlite.SQLiteDiskIOException: disk I/O error (code 3850): Could not open the database in read/write mode.\nat android.database.sqlite.SQLiteConnection.nativeOpen(Native Method)\nat android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:213)\nat android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:197)\nat android.database.sqlite.SQLiteConnectionPool.openConnectionLocked(SQLiteConnectionPool.java:463)\nat android.database.sqlite.SQLiteConnectionPool.tryAcquireNonPrimaryConnectionLocked(SQLiteConnectionPool.java:899)\nat android.database.sqlite.SQLiteConnectionPool.waitForConnection(SQLiteConnectionPool.java:609)\nat android.database.sqlite.SQLiteConnectionPool.acquireConnection(SQLiteConnectionPool.java:348)\nat android.database.sqlite.SQLiteSession.acquireConnection(SQLiteSession.java:894)\nat android.database.sqlite.SQLiteSession.prepare(SQLiteSession.java:586)\nat android.database.sqlite.SQLiteProgram.\u003cinit\u003e(SQLiteProgram.java:58)\nat android.database.sqlite.SQLiteQuery.\u003cinit\u003e(SQLiteQuery.java:37)\nat android.database.sqlite.SQLiteDirectCursorDriver.query(SQLiteDirectCursorDriver.java:44)\nat android.database.sqlite.SQLiteDatabase.rawQueryWithFactory(SQLiteDatabase.java:1318)\nat android.database.sqlite.SQLiteDatabase.queryWithFactory(SQLiteDatabase.java:1165)\nat android.database.sqlite.SQLiteDatabase.query(SQLiteDatabase.java:1036)\nat android.database.sqlite.SQLiteDatabase.query(SQLiteDatabase.java:1204)\nat com.android.internal.widget.LockSettingsService.readFromDb(LockSettingsService.java:387)\nat com.android.internal.widget.LockSettingsService.getBoolean(LockSettingsService.java:160)\nat com.android.internal.widget.LockPatternUtils.getBoolean(LockPatternUtils.java:1108)\nat com.android.internal.widget.LockPatternUtils.getPowerButtonInstantlyLocks(LockPatternUtils.java:1245)\nat com.android.internal.policy.impl.KeyguardViewMediator.onScreenTurnedOff(KeyguardViewMediator.java:384)\nat com.android.internal.policy.impl.PhoneWindowManager.screenTurnedOff(PhoneWindowManager.java:4302)\nat com.android.server.PowerManagerService$4.run(PowerManagerService.java:1581)\nat android.os.Handler.handleCallback(Handler.java:615)\nat android.os.Handler.dispatchMessage(Handler.java:92)\nat android.os.Looper.loop(Looper.java:213)\nat android.os.HandlerThread.run(HandlerThread.java:60)",
+      "parentUuid": "0d23f98e_59ce736b",
+      "revId": "fb601ae40dca7696393f028498ea5b2901e61f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
