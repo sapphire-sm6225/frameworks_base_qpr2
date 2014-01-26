@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2014 The Android Open Source Project
+ * Copyright (C) 2008 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -25,9 +25,7 @@ import android.os.ServiceManager;
 import android.os.SystemProperties;
 import android.text.TextUtils;
 
-import com.android.internal.telephony.ITelephonyMSim;
-import com.android.internal.telephony.ITelephonyRegistryMSim;
-import com.android.internal.telephony.IPhoneSubInfoMSim;
+import com.android.internal.telephony.ITelephony;
 import com.android.internal.telephony.MSimConstants;
 import com.android.internal.telephony.PhoneConstants;
 import com.android.internal.telephony.TelephonyProperties;
@@ -44,7 +42,7 @@ import java.util.List;
  * You do not instantiate this class directly; instead, you retrieve
  * a reference to an instance through
  * {@link android.content.Context#getSystemService
- * Context.getSystemService(Context.MSIM_TELEPHONY_SERVICE)}.
+ * Context.getSystemService(Context.TELEPHONY_SERVICE)}.
  * <p>
  * Note that access to some telephony information is
  * permission-protected. Your application cannot access the protected
@@ -53,11 +51,8 @@ import java.util.List;
  * the methods through which you access the protected information.
  * @hide
  */
-public class MSimTelephonyManager {
+public class MSimTelephonyManager extends TelephonyManager {
     /** @hide */
-    private static Context sContext;
-    /** @hide */
-    protected static ITelephonyRegistryMSim sRegistryMsim;
 
     protected static String multiSimConfig =
             SystemProperties.get(TelephonyProperties.PROPERTY_MULTI_SIM_CONFIG);
@@ -76,17 +71,7 @@ public class MSimTelephonyManager {
 
     /** @hide */
     public MSimTelephonyManager(Context context) {
-        if (sContext == null) {
-            Context appContext = context.getApplicationContext();
-            if (appContext != null) {
-                sContext = appContext;
-            } else {
-                sContext = context;
-            }
-
-            sRegistryMsim = ITelephonyRegistryMSim.Stub.asInterface(ServiceManager.getService(
-                    "telephony.msim.registry"));
-        }
+        super(context);
     }
 
     /** @hide */
@@ -103,13 +88,14 @@ public class MSimTelephonyManager {
 
     /** {@hide} */
     public static MSimTelephonyManager from(Context context) {
-        return (MSimTelephonyManager) context.getSystemService(Context.MSIM_TELEPHONY_SERVICE);
+        return (MSimTelephonyManager) context.getSystemService(Context.TELEPHONY_SERVICE);
     }
 
     public boolean isMultiSimEnabled() {
         return (multiSimConfig.equals("dsds") || multiSimConfig.equals("dsda") ||
             multiSimConfig.equals("tsts"));
     }
+
 
     /**
      * Returns the multi SIM variant
@@ -162,7 +148,7 @@ public class MSimTelephonyManager {
      */
     public String getDeviceSoftwareVersion(int subscription) {
         try {
-            return getMSimSubscriberInfo().getDeviceSvn(subscription);
+            return getSubscriberInfo().getDeviceSvnOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -182,7 +168,7 @@ public class MSimTelephonyManager {
     public String getDeviceId(int subscription) {
 
         try {
-            return getMSimSubscriberInfo().getDeviceId(subscription);
+            return getSubscriberInfo().getDeviceIdOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -203,11 +189,11 @@ public class MSimTelephonyManager {
     public int getCurrentPhoneType(int subscription) {
 
         try{
-            ITelephonyMSim telephony = getITelephonyMSim();
+            ITelephony telephony = getITelephony();
             if (telephony != null) {
-                return telephony.getActivePhoneType(subscription);
+                return telephony.getActivePhoneTypeOnSubscription(subscription);
             } else {
-                // This can happen when the ITelephonyMSim interface is not up yet.
+                // This can happen when the ITelephony interface is not up yet.
                 return getPhoneTypeFromProperty(subscription);
             }
         } catch (RemoteException ex) {
@@ -233,13 +219,13 @@ public class MSimTelephonyManager {
      * @param subscription for which phone type is returned
      * @hide
      */
-    public int getPhoneType(int subscription) {
+/*    public int getPhoneType(int subscription) {
         if (!TelephonyManager.getDefault().isVoiceCapable()) {
             return TelephonyManager.PHONE_TYPE_NONE;
         }
         return getCurrentPhoneType(subscription);
     }
-
+*/
     private int getPhoneTypeFromProperty(int subscription) {
         String type =
             getTelephonyProperty
@@ -277,6 +263,13 @@ public class MSimTelephonyManager {
      * on a CDMA network).
      * @param subscription
      */
+
+   @Override
+    public String getNetworkOperatorName() {
+        return getTelephonyProperty(TelephonyProperties.PROPERTY_OPERATOR_ALPHA,
+                getDefaultSubscription(), "");
+    }
+
     public String getNetworkOperatorName(int subscription) {
 
         return getTelephonyProperty(TelephonyProperties.PROPERTY_OPERATOR_ALPHA,
@@ -293,6 +286,13 @@ public class MSimTelephonyManager {
      *
      * @param subscription
      */
+
+   @Override
+    public String getNetworkOperator() {
+        return getTelephonyProperty(TelephonyProperties.PROPERTY_OPERATOR_NUMERIC,
+                getDefaultSubscription(), "");
+    }
+
     public String getNetworkOperator(int subscription) {
 
         return getTelephonyProperty(TelephonyProperties.PROPERTY_OPERATOR_NUMERIC,
@@ -307,6 +307,13 @@ public class MSimTelephonyManager {
      *
      * @param subscription
      */
+
+   @Override
+    public boolean isNetworkRoaming() {
+        return "true".equals(getTelephonyProperty(TelephonyProperties.PROPERTY_OPERATOR_ISROAMING,
+                getDefaultSubscription(), "false"));
+    }
+
     public boolean isNetworkRoaming(int subscription) {
         return "true".equals(getTelephonyProperty(TelephonyProperties.PROPERTY_OPERATOR_ISROAMING,
                 subscription, null));
@@ -323,9 +330,33 @@ public class MSimTelephonyManager {
      * @param subscription for which Network CountryIso is returned
      * @hide
      */
+
+   @Override
+    public String getNetworkCountryIso() {
+        return getTelephonyProperty(TelephonyProperties.PROPERTY_OPERATOR_ISO_COUNTRY,
+                getDefaultSubscription(), "");
+    }
+
     public String getNetworkCountryIso(int subscription) {
         return getTelephonyProperty(TelephonyProperties.PROPERTY_OPERATOR_ISO_COUNTRY,
                 subscription, "");
+    }
+
+    /**
+     * Gets the telephony property.
+     *
+     * @hide
+     */
+    public static String getTelephonyProperty(String property, int index, String defaultVal) {
+        String propVal = null;
+        String prop = SystemProperties.get(property);
+         if ((prop != null) && (prop.length() > 0)) {
+            String values[] = prop.split(",");
+            if ((index >= 0) && (index < values.length) && (values[index] != null)) {
+                propVal = values[index];
+            }
+        }
+        return propVal == null ? defaultVal : propVal;
     }
 
     /**
@@ -354,9 +385,9 @@ public class MSimTelephonyManager {
      */
     public int getNetworkType(int subscription) {
         try {
-            ITelephonyMSim iTelephony = getITelephonyMSim();
+            ITelephony iTelephony = getITelephony();
             if (iTelephony != null) {
-                return iTelephony.getNetworkType(subscription);
+                return iTelephony.getNetworkTypeOnSubscription(subscription);
             } else {
                 // This can happen when the ITelephony interface is not up yet.
                 return TelephonyManager.NETWORK_TYPE_UNKNOWN;
@@ -397,11 +428,11 @@ public class MSimTelephonyManager {
      */
     public int getDataNetworkType(int subscription) {
         try{
-            ITelephonyMSim telephony = getITelephonyMSim();
+            ITelephony telephony = getITelephony();
             if (telephony != null) {
-                return telephony.getDataNetworkType(subscription);
+                return telephony.getDataNetworkTypeOnSubscription(subscription);
             } else {
-                // This can happen when the ITelephonyMSim interface is not up yet.
+                // This can happen when the ITelephony interface is not up yet.
                 return TelephonyManager.NETWORK_TYPE_UNKNOWN;
             }
         } catch(RemoteException ex) {
@@ -420,11 +451,11 @@ public class MSimTelephonyManager {
      */
     public int getVoiceNetworkType(int subscription) {
         try{
-            ITelephonyMSim telephony = getITelephonyMSim();
+            ITelephony telephony = getITelephony();
             if (telephony != null) {
-                return telephony.getVoiceNetworkType(subscription);
+                return telephony.getVoiceNetworkTypeOnSubscription(subscription);
             } else {
-                // This can happen when the ITelephonyMSim interface is not up yet.
+                // This can happen when the ITelephony interface is not up yet.
                 return TelephonyManager.NETWORK_TYPE_UNKNOWN;
             }
         } catch(RemoteException ex) {
@@ -444,10 +475,10 @@ public class MSimTelephonyManager {
      *
      * @hide pending API council review
      */
-    public String getNetworkTypeName(int subscription) {
+ /*   public String getNetworkTypeName(int subscription) {
         return TelephonyManager.getNetworkTypeName(getNetworkType(subscription));
     }
-
+*/
     //
     //
     // SIM Card
@@ -462,7 +493,7 @@ public class MSimTelephonyManager {
     public boolean hasIccCard(int subscription) {
 
         try {
-            return getITelephonyMSim().hasIccCard(subscription);
+            return getITelephony().hasIccCardOnSubscription(subscription);
         } catch (RemoteException ex) {
             // Assume no ICC card if remote exception which shouldn't happen
             return false;
@@ -485,6 +516,31 @@ public class MSimTelephonyManager {
      * @see #SIM_STATE_NETWORK_LOCKED
      * @see #SIM_STATE_READY
      */
+
+   @Override
+    public int getSimState() {
+        String prop = getTelephonyProperty(TelephonyProperties.PROPERTY_SIM_STATE,
+                getDefaultSubscription(), "");
+        if ("ABSENT".equals(prop)) {
+            return SIM_STATE_ABSENT;
+        }
+        else if ("PIN_REQUIRED".equals(prop)) {
+            return SIM_STATE_PIN_REQUIRED;
+        }
+        else if ("PUK_REQUIRED".equals(prop)) {
+            return SIM_STATE_PUK_REQUIRED;
+        }
+        else if ("NETWORK_LOCKED".equals(prop)) {
+            return SIM_STATE_NETWORK_LOCKED;
+        }
+        else if ("READY".equals(prop)) {
+            return SIM_STATE_READY;
+        }
+        else {
+            return SIM_STATE_UNKNOWN;
+        }
+    }
+
     public int getSimState(int slotId) {
         String prop =
             getTelephonyProperty(TelephonyProperties.PROPERTY_SIM_STATE, slotId, "");
@@ -519,6 +575,13 @@ public class MSimTelephonyManager {
      * @param subscription for which SimOperator is returned
      * @hide
      */
+
+   @Override
+    public String getSimOperator() {
+        return getTelephonyProperty(TelephonyProperties.PROPERTY_ICC_OPERATOR_NUMERIC,
+                getDefaultSubscription(), "");
+    }
+
     public String getSimOperator(int subscription) {
         return getTelephonyProperty(TelephonyProperties.PROPERTY_ICC_OPERATOR_NUMERIC,
                 subscription, "");
@@ -534,6 +597,13 @@ public class MSimTelephonyManager {
      * @param subscription for which SimOperatorName is returned
      * @hide
      */
+
+   @Override
+    public String getSimOperatorName() {
+        return getTelephonyProperty(TelephonyProperties.PROPERTY_ICC_OPERATOR_ALPHA,
+                getDefaultSubscription(), "");
+    }
+
     public String getSimOperatorName(int subscription) {
         return getTelephonyProperty(TelephonyProperties.PROPERTY_ICC_OPERATOR_ALPHA,
                 subscription, "");
@@ -545,6 +615,13 @@ public class MSimTelephonyManager {
      * @param subscription for which SimCountryIso is returned
      * @hide
      */
+
+   @Override
+    public String getSimCountryIso() {
+        return getTelephonyProperty(TelephonyProperties.PROPERTY_ICC_OPERATOR_ISO_COUNTRY,
+                getDefaultSubscription(), "");
+    }
+
     public String getSimCountryIso(int subscription) {
         return getTelephonyProperty(TelephonyProperties.PROPERTY_ICC_OPERATOR_ISO_COUNTRY,
                 subscription, "");
@@ -559,7 +636,7 @@ public class MSimTelephonyManager {
      */
     public String getSimSerialNumber(int subscription) {
         try {
-            return getMSimSubscriberInfo().getIccSerialNumber(subscription);
+            return getSubscriberInfo().getIccSerialNumberOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -580,7 +657,7 @@ public class MSimTelephonyManager {
      */
     public int getLteOnCdmaMode(int subscription) {
         try {
-            return getITelephonyMSim().getLteOnCdmaMode(subscription);
+            return getITelephony().getLteOnCdmaModeOnSubscription(subscription);
         } catch (RemoteException ex) {
             // Assume no ICC card if remote exception which shouldn't happen
             return PhoneConstants.LTE_ON_CDMA_UNKNOWN;
@@ -608,7 +685,7 @@ public class MSimTelephonyManager {
      */
     public String getSubscriberId(int subscription) {
         try {
-            return getMSimSubscriberInfo().getSubscriberId(subscription);
+            return getSubscriberInfo().getSubscriberIdOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -628,7 +705,7 @@ public class MSimTelephonyManager {
      */
     public String getLine1Number(int subscription) {
         try {
-            return getMSimSubscriberInfo().getLine1Number(subscription);
+            return getSubscriberInfo().getLine1NumberOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -650,7 +727,7 @@ public class MSimTelephonyManager {
      */
     public String getLine1AlphaTag(int subscription) {
         try {
-            return getMSimSubscriberInfo().getLine1AlphaTag(subscription);
+            return getSubscriberInfo().getLine1AlphaTagOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -671,7 +748,7 @@ public class MSimTelephonyManager {
      */
     public String getMsisdn(int subscription) {
         try {
-            return getMSimSubscriberInfo().getMsisdn(subscription);
+            return getSubscriberInfo().getMsisdnOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -690,7 +767,7 @@ public class MSimTelephonyManager {
      */
     public String getVoiceMailNumber(int subscription) {
         try {
-            return getMSimSubscriberInfo().getVoiceMailNumber(subscription);
+            return getSubscriberInfo().getVoiceMailNumberOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -710,7 +787,7 @@ public class MSimTelephonyManager {
      */
     public String getCompleteVoiceMailNumber(int subscription) {
         try {
-            return getMSimSubscriberInfo().getCompleteVoiceMailNumber(subscription);
+            return getSubscriberInfo().getCompleteVoiceMailNumberOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -730,7 +807,7 @@ public class MSimTelephonyManager {
      */
     public int getVoiceMessageCount(int subscription) {
         try {
-            return getITelephonyMSim().getVoiceMessageCount(subscription);
+            return getITelephony().getVoiceMessageCountOnSubscription(subscription);
         } catch (RemoteException ex) {
             return 0;
         } catch (NullPointerException ex) {
@@ -750,21 +827,13 @@ public class MSimTelephonyManager {
      */
     public String getVoiceMailAlphaTag(int subscription) {
         try {
-            return getMSimSubscriberInfo().getVoiceMailAlphaTag(subscription);
+            return getSubscriberInfo().getVoiceMailAlphaTagOnSubscription(subscription);
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
             // This could happen before phone restarts due to crashing
             return null;
         }
-    }
-
-    /**
-     * @hide
-     */
-    protected IPhoneSubInfoMSim getMSimSubscriberInfo() {
-        // get it each time because that process crashes a lot
-        return IPhoneSubInfoMSim.Stub.asInterface(ServiceManager.getService("iphonesubinfo_msim"));
     }
 
     /**
@@ -775,7 +844,7 @@ public class MSimTelephonyManager {
      */
     public int getCallState(int subscription) {
         try {
-            return getITelephonyMSim().getCallState(subscription);
+            return getITelephony().getCallStateOnSubscription(subscription);
         } catch (RemoteException ex) {
             // the phone process is restarting.
             return TelephonyManager.CALL_STATE_IDLE;
@@ -797,7 +866,7 @@ public class MSimTelephonyManager {
      */
     public int getDataActivity() {
         try {
-            return getITelephonyMSim().getDataActivity();
+            return getITelephony().getDataActivity();
         } catch (RemoteException ex) {
             // the phone process is restarting.
             return TelephonyManager.DATA_ACTIVITY_NONE;
@@ -818,59 +887,12 @@ public class MSimTelephonyManager {
      */
     public int getDataState() {
         try {
-            return getITelephonyMSim().getDataState();
+            return getITelephony().getDataState();
         } catch (RemoteException ex) {
             // the phone process is restarting.
             return TelephonyManager.DATA_DISCONNECTED;
         } catch (NullPointerException ex) {
             return TelephonyManager.DATA_DISCONNECTED;
-        }
-    }
-
-    private ITelephonyMSim getITelephonyMSim() {
-        return ITelephonyMSim.Stub.asInterface(ServiceManager.getService(
-                Context.MSIM_TELEPHONY_SERVICE));
-    }
-
-    //
-    //
-    // PhoneStateListener
-    //
-    //
-
-    /**
-     * Registers a listener object to receive notification of changes
-     * in specified telephony states.
-     * <p>
-     * To register a listener, pass a {@link PhoneStateListener}
-     * and specify at least one telephony state of interest in
-     * the events argument.
-     *
-     * At registration, and when a specified telephony state
-     * changes, the telephony manager invokes the appropriate
-     * callback method on the listener object and passes the
-     * current (udpated) values.
-     * <p>
-     * To unregister a listener, pass the listener object and set the
-     * events argument to
-     * {@link PhoneStateListener#LISTEN_NONE LISTEN_NONE} (0).
-     *
-     * @param listener The {@link PhoneStateListener} object to register
-     *                 (or unregister)
-     * @param events The telephony state(s) of interest to the listener,
-     *               as a bitwise-OR combination of {@link PhoneStateListener}
-     *               LISTEN_ flags.
-     */
-    public void listen(PhoneStateListener listener, int events) {
-        String pkgForDebug = sContext != null ? sContext.getPackageName() : "<unknown>";
-        try {
-            Boolean notifyNow = (getITelephonyMSim() != null);
-            sRegistryMsim.listen(pkgForDebug, listener.callback, events, notifyNow,
-                                           listener.mSubscription);
-        } catch (RemoteException ex) {
-            // system process dead
-        } catch (NullPointerException ex) {
-            // system process dead
         }
     }
 
@@ -881,7 +903,7 @@ public class MSimTelephonyManager {
      */
     public int getCdmaEriIconIndex(int subscription) {
         try {
-            return getITelephonyMSim().getCdmaEriIconIndex(subscription);
+            return getITelephony().getCdmaEriIconIndexOnSubscription(subscription);
         } catch (RemoteException ex) {
             // the phone process is restarting.
             return -1;
@@ -899,7 +921,7 @@ public class MSimTelephonyManager {
      */
     public int getCdmaEriIconMode(int subscription) {
         try {
-            return getITelephonyMSim().getCdmaEriIconMode(subscription);
+            return getITelephony().getCdmaEriIconModeOnSubscription(subscription);
         } catch (RemoteException ex) {
             // the phone process is restarting.
             return -1;
@@ -915,7 +937,7 @@ public class MSimTelephonyManager {
      */
     public String getCdmaEriText(int subscription) {
         try {
-            return getITelephonyMSim().getCdmaEriText(subscription);
+            return getITelephony().getCdmaEriTextOnSubscription(subscription);
         } catch (RemoteException ex) {
             // the phone process is restarting.
             return null;
@@ -937,7 +959,7 @@ public class MSimTelephonyManager {
      */
     public List<CellInfo> getAllCellInfo() {
         try {
-            return getITelephonyMSim().getAllCellInfo();
+            return getITelephony().getAllCellInfo();
         } catch (RemoteException ex) {
             return null;
         } catch (NullPointerException ex) {
@@ -983,6 +1005,7 @@ public class MSimTelephonyManager {
      *
      * @hide
      */
+/*
     public static String getTelephonyProperty(String property, int index, String defaultVal) {
         String propVal = null;
         String prop = SystemProperties.get(property);
@@ -995,14 +1018,15 @@ public class MSimTelephonyManager {
         }
         return propVal == null ? defaultVal : propVal;
     }
-
+*/
     /**
      * Returns Default subscription.
      * Returns default value 0, if default subscription is not available
      */
-    public int getDefaultSubscription() {
+    public static int getDefaultSubscription() {
+        ITelephony mITelephony = ITelephony.Stub.asInterface(ServiceManager.getService(Context.TELEPHONY_SERVICE));
         try {
-            return getITelephonyMSim().getDefaultSubscription();
+            return mITelephony.getDefaultSubscription();
         } catch (RemoteException ex) {
             return MSimConstants.DEFAULT_SUBSCRIPTION;
         } catch (NullPointerException ex) {
@@ -1015,7 +1039,7 @@ public class MSimTelephonyManager {
      */
     public int getPreferredDataSubscription() {
         try {
-            return getITelephonyMSim().getPreferredDataSubscription();
+            return getITelephony().getPreferredDataSubscription();
         } catch (RemoteException ex) {
             return MSimConstants.DEFAULT_SUBSCRIPTION;
         } catch (NullPointerException ex) {
@@ -1028,7 +1052,7 @@ public class MSimTelephonyManager {
      */
     public boolean setPreferredDataSubscription(int subscription) {
         try {
-            return getITelephonyMSim().setPreferredDataSubscription(subscription);
+            return getITelephony().setPreferredDataSubscription(subscription);
         } catch (RemoteException ex) {
             return false;
         } catch (NullPointerException ex) {
@@ -1041,7 +1065,7 @@ public class MSimTelephonyManager {
      */
     public int getPreferredVoiceSubscription() {
         try {
-            return getITelephonyMSim().getPreferredVoiceSubscription();
+            return getITelephony().getPreferredVoiceSubscription();
         } catch (RemoteException ex) {
             return MSimConstants.DEFAULT_SUBSCRIPTION;
         } catch (NullPointerException ex) {
