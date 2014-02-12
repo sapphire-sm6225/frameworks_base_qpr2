@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2f6c3514_9c47adda",
+        "filename": "core/java/com/android/internal/os/storage/ExternalStorageFormatter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2014-02-12T17:35:09Z",
+      "side": 1,
+      "message": "please don\u0027t hardcode paths like this, especially since they differ between devices.\n\ninstead, please have the caller use EXTRA_STORAGE_VOLUME to indicate which volume to format.",
+      "revId": "7483653f4c9e9f61fcd121b06d8e0a3103eb16d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
