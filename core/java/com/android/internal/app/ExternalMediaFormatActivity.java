@@ -95,6 +95,9 @@ public class ExternalMediaFormatActivity extends AlertActivity implements Dialog
         if (which == POSITIVE_BUTTON) {
             Intent intent = new Intent(ExternalStorageFormatter.FORMAT_ONLY);
             intent.setComponent(ExternalStorageFormatter.COMPONENT_NAME);
+            // It should be safe to copy all extras. The receiver is only
+            // looking for StorageVolume.EXTRA_STORAGE_VOLUME.
+            intent.putExtras(getIntent());
             startService(intent);
         }
 
