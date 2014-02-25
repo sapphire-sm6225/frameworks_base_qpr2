@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9c3ac1c3_94a68aa0",
+        "filename": "core/java/android/app/ApplicationThreadNative.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 630,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-02-25T17:22:16Z",
+      "side": 1,
+      "message": "(existing style seems to leave a blank line between cases.)",
+      "revId": "f311c942c1a0cff90a068ca2d05e105dcb8c7b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9c3ac1c3_34911e38",
+        "filename": "services/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1680,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-02-25T17:22:16Z",
+      "side": 1,
+      "message": "i\u0027m confused. UPDATE_TIME sounds like a system wall clock change to me. the call to updateTimePrefs makes me think this is actually handling the 12-24 format change. and the log message sounds like a time zone change.\n\nthe only thing i know this isn\u0027t is a time zone transition data change, because i know we don\u0027t support that yet (though we need to at some point) :-)",
+      "revId": "f311c942c1a0cff90a068ca2d05e105dcb8c7b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9c3ac1c3_f47a7646",
+        "filename": "services/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 13459,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-02-25T17:22:16Z",
+      "side": 1,
+      "message": "oh, the 12-24 hour preference is bundled in the same message? i see. that does actually make sense (because you\u0027ll want to re-format any times regardless of which actually changed), but maybe worth a comment above? and i guess the log message is just plain wrong, since L13451 seems to handle time zone changes?",
+      "revId": "f311c942c1a0cff90a068ca2d05e105dcb8c7b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
