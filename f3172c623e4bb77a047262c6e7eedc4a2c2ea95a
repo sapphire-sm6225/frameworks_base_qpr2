@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3c2475a3_d97457a3",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2014-02-25T02:26:33Z",
+      "side": 0,
+      "message": "I would prefer that we don\u0027t move imports around in these kinds of changes, to avoid merge problems.",
+      "revId": "f3172c623e4bb77a047262c6e7eedc4a2c2ea95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

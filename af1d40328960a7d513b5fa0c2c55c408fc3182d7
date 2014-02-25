@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "3c2475a3_996edfd1",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4192,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2014-02-25T02:26:33Z",
+      "side": 1,
+      "message": "There is already a facility to pass always needed settings to a process when it starts -- see the coreSettings Bundle in bindApplication(), which will be in the AppBindData here.",
+      "parentUuid": "cdcac190_b556b392",
+      "revId": "af1d40328960a7d513b5fa0c2c55c408fc3182d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2dd43d2d_c22f2f0c",
         "filename": "core/java/android/app/ApplicationThreadNative.java",
         "patchSetId": 1
@@ -137,6 +155,24 @@
         "endLine": 1678,
         "endChar": 56
       },
+      "revId": "af1d40328960a7d513b5fa0c2c55c408fc3182d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1c217195_55524ca6",
+        "filename": "services/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1678,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2014-02-25T02:26:33Z",
+      "side": 1,
+      "message": "Fwiw I would consider this cleaner to put in the arg1 field as an int than in the generic obj field.",
+      "parentUuid": "ad33cd7d_c267223d",
       "revId": "af1d40328960a7d513b5fa0c2c55c408fc3182d7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
