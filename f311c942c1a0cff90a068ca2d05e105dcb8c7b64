@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "7c0a6d15_5bdf17a7",
+        "filename": "services/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1680,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-02-25T17:30:07Z",
+      "side": 1,
+      "message": "As you\u0027ve already figured out, UPDATE_TIME is called whenever we receive an ACTION_TIME_CHANGED. The settings app broadcasts this intent whenever the user switches time preferences. We will add a boolean extra that tell us whether the user switched to or from a 24h clock.\n\nThe log message is wrong, (copy paste error, originally on line 1236)",
+      "parentUuid": "9c3ac1c3_34911e38",
+      "revId": "f311c942c1a0cff90a068ca2d05e105dcb8c7b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9c3ac1c3_f47a7646",
         "filename": "services/java/com/android/server/am/ActivityManagerService.java",
         "patchSetId": 2
