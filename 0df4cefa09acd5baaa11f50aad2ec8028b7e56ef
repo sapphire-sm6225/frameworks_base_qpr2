@@ -73,6 +73,24 @@
     },
     {
       "key": {
+        "uuid": "39fba735_8dd8cd96",
+        "filename": "services/java/com/android/server/pm/Installer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1013157
+      },
+      "writtenOn": "2014-03-28T17:11:41Z",
+      "side": 1,
+      "message": "If wanted I can set a default value inside SELinuxMMAC.java to some hardcoded string that only gets applied if a package doesn\u0027t hit any of the mac_permissions stanzas (currently its the null object). I would imagine that at some place we would need a default value whether it\u0027s here in Installer.java or elsewhere.",
+      "parentUuid": "b910773f_aea14fbb",
+      "revId": "0df4cefa09acd5baaa11f50aad2ec8028b7e56ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b935d7d3_59ecd4e5",
         "filename": "services/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 7
