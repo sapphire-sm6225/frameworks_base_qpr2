@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "f91d8f5d_45b60d06",
+        "filename": "services/java/com/android/server/pm/Installer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2014-03-28T16:18:53Z",
+      "side": 1,
+      "message": "IMHO, we should assert that these values are never null.\n\nif (pkgName \u003d\u003d null) {\n  throw new NullPointerException(\"invalid package name\");\n}\n\nif (seinfo \u003d\u003d null) {\n  throw new NullPointerException(\"invalid seinfo\");\n}\n\nI really don\u0027t like silently replacing values, when we can bubble up this error and fix it properly...",
+      "parentUuid": "5944db56_b2f87e94",
+      "revId": "0df4cefa09acd5baaa11f50aad2ec8028b7e56ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b935d7d3_59ecd4e5",
         "filename": "services/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 7
