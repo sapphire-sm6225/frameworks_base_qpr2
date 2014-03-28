@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "b910773f_aea14fbb",
+        "filename": "services/java/com/android/server/pm/Installer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1013157
+      },
+      "writtenOn": "2014-03-28T16:41:48Z",
+      "side": 1,
+      "message": "If the pkgName is null that would have been caught already by the PMS well before this function is even called. That pkgName is just taken from pkg.packageName which has already been vetted. Are you concerned that this function might be called elsewhere which doesn\u0027t have such prior checks? \n\nIf we\u0027re concerned with a null seinfo here than we need similar checks elsewhere. We presently use the \"!\" notation with two other Installer.java functions. If the seinfo tag is \"null\" or \"!\" then the app data directory label will fall through to the default domain (no entry in seapp_contexts).  What would be the proper way to fix this anyways? If we bubble up and catch from the caller I guess we can then set \"null\" ourselves? I would think we should be issuing the restorecon regardless of the seinfo value so that the app domain and data labels are consistent even if they are null.",
+      "parentUuid": "f91d8f5d_45b60d06",
+      "revId": "0df4cefa09acd5baaa11f50aad2ec8028b7e56ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b935d7d3_59ecd4e5",
         "filename": "services/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 7
