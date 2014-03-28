@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "5944db56_b2f87e94",
+        "filename": "services/java/com/android/server/pm/Installer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1013157
+      },
+      "writtenOn": "2014-03-28T16:15:18Z",
+      "side": 1,
+      "message": "The check is just a safeguard in case something is malformed (maybe with the mac_permissions.xml) where seinfo values couldn\u0027t be derived or assigned. \n\nWay back with our first set of patches in this are we just appended the string with no consideration if it would be null. Knowing that with StringBuilder and its append method that a null string is converted to \"null\" this was ok with us. We were asked to change it to \"!\" to jibe with the rest of the file.\n\nI don\u0027t think we have a preference one way or another but just want to be consistent. The createUserData and install methods in Installer.java already use the \"!\" notation for seinfo strings that are null.",
+      "parentUuid": "b935d7d3_99e23cf4",
+      "revId": "0df4cefa09acd5baaa11f50aad2ec8028b7e56ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b935d7d3_59ecd4e5",
         "filename": "services/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 7
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "1926e3b5_2d39cd03",
+        "filename": "services/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1013157
+      },
+      "writtenOn": "2014-03-28T16:15:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b935d7d3_59ecd4e5",
+      "revId": "0df4cefa09acd5baaa11f50aad2ec8028b7e56ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7958bf41_eb1ded7a",
         "filename": "services/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 7
@@ -47,6 +83,24 @@
       "writtenOn": "2014-03-28T16:01:41Z",
       "side": 1,
       "message": "Does it make sense to move this assignment to the variable declaration on line 397? That way, we assure this value is set correctly as early as we can.",
+      "revId": "0df4cefa09acd5baaa11f50aad2ec8028b7e56ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5944db56_f2fe0682",
+        "filename": "services/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1159,
+      "author": {
+        "id": 1013157
+      },
+      "writtenOn": "2014-03-28T16:15:18Z",
+      "side": 1,
+      "message": "Wouldn\u0027t hurt to have it there. Done.",
+      "parentUuid": "7958bf41_eb1ded7a",
       "revId": "0df4cefa09acd5baaa11f50aad2ec8028b7e56ef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
