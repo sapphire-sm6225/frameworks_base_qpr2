@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b935d7d3_99e23cf4",
+        "filename": "services/java/com/android/server/pm/Installer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2014-03-28T16:01:41Z",
+      "side": 1,
+      "message": "when is seinfo null?",
+      "revId": "0df4cefa09acd5baaa11f50aad2ec8028b7e56ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b935d7d3_59ecd4e5",
+        "filename": "services/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2014-03-28T16:01:41Z",
+      "side": 1,
+      "message": "Doesn\u0027t appear to be used outside of this class. Can be private.",
+      "revId": "0df4cefa09acd5baaa11f50aad2ec8028b7e56ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7958bf41_eb1ded7a",
+        "filename": "services/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1159,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2014-03-28T16:01:41Z",
+      "side": 1,
+      "message": "Does it make sense to move this assignment to the variable declaration on line 397? That way, we assure this value is set correctly as early as we can.",
+      "revId": "0df4cefa09acd5baaa11f50aad2ec8028b7e56ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
