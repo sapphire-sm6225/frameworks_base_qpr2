@@ -91,6 +91,24 @@
     },
     {
       "key": {
+        "uuid": "d948cb7a_e37ab2fd",
+        "filename": "services/java/com/android/server/pm/Installer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2014-03-28T18:31:32Z",
+      "side": 1,
+      "message": "The pkgName suggestion was just paranoia on my part. I was just trying to make it robust even in the presence of code refactoring, where assumptions we make today may not be true tomorrow.\n\nFor seinfo: If there\u0027s no appropriate entry in seapp_contexts, doesn\u0027t that indicate a programming / configuration bug? Why would that ever legitimately occur?\n\nAs for catching the exception: In general, I don\u0027t think we should catch exceptions which detect programming bugs. IMHO, programming bugs should fail hard and loud so that they get fixed, and not ignored.\n\nI\u0027m just confused how we could ever get to this point in the code where seinfo is null which doesn\u0027t represent a programming bug.",
+      "parentUuid": "b910773f_aea14fbb",
+      "revId": "0df4cefa09acd5baaa11f50aad2ec8028b7e56ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b935d7d3_59ecd4e5",
         "filename": "services/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 7
