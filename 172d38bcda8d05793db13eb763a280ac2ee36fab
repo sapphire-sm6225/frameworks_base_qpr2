@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1926e3b5_90c8da91",
+        "filename": "services/java/com/android/server/pm/Installer.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1013157
+      },
+      "writtenOn": "2014-03-28T18:28:10Z",
+      "side": 1,
+      "message": "Whatever way we decided to go with this is o.k. with me.",
+      "revId": "172d38bcda8d05793db13eb763a280ac2ee36fab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
