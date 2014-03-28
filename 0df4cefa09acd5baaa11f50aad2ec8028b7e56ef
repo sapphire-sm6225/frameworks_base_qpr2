@@ -109,6 +109,24 @@
     },
     {
       "key": {
+        "uuid": "3929e785_d17d46c6",
+        "filename": "services/java/com/android/server/pm/Installer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1010111
+      },
+      "writtenOn": "2014-03-28T18:35:29Z",
+      "side": 1,
+      "message": "Missing or corrupt mac_permissions.xml file or valid mac_permissions.xml file with no \u003cdefault\u003e stanza will leave seinfo null IIUC.  Always has been that way.\nThat\u0027s why there is an entry in seapp_contexts with no seinfo\u003d specifier that maps to domain\u003duntrusted_app.",
+      "parentUuid": "d948cb7a_e37ab2fd",
+      "revId": "0df4cefa09acd5baaa11f50aad2ec8028b7e56ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b935d7d3_59ecd4e5",
         "filename": "services/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 7
