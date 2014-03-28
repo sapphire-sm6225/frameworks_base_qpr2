@@ -127,6 +127,24 @@
     },
     {
       "key": {
+        "uuid": "3929e785_7156924d",
+        "filename": "services/java/com/android/server/pm/Installer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1010111
+      },
+      "writtenOn": "2014-03-28T18:38:02Z",
+      "side": 1,
+      "message": "To clarify, SELinuxMMAC assigns seinfo value to package based on mac_permissions.xml, then that seinfo value gets passed down here and elsewhere for use in looking up entries in seapp_contexts.  seapp_contexts doesn\u0027t determine the seinfo value; it takes the seinfo value as input and determines the domain or type.",
+      "parentUuid": "3929e785_d17d46c6",
+      "revId": "0df4cefa09acd5baaa11f50aad2ec8028b7e56ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b935d7d3_59ecd4e5",
         "filename": "services/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 7
