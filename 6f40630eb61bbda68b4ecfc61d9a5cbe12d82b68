@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "99349308_c4783098",
+        "filename": "cmds/app_process/app_main.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2014-04-01T20:30:15Z",
+      "side": 1,
+      "message": "argv0Size seems confusing here; should this be strlen(argv[0])?  Treating the pointer as a size_t feels odd.\n\nDoes the logic here assume that all argv are allocated as a contiguous block?",
+      "revId": "6f40630eb61bbda68b4ecfc61d9a5cbe12d82b68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
