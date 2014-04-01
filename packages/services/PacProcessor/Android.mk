@@ -14,6 +14,8 @@
 # limitations under the License.
 #
 
+ifeq ($(BUILD_HOST_64bit),)
+
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
@@ -30,3 +32,5 @@ LOCAL_REQUIRED_MODULES := libjni_pacprocessor
 include $(BUILD_PACKAGE)
 
 include $(call all-makefiles-under,$(LOCAL_PATH))
+
+endif
