@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "99349308_6d3940b5",
+        "filename": "cmds/app_process/app_main.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-04-02T16:06:56Z",
+      "side": 1,
+      "message": "comments like this...",
+      "revId": "98a2cac83656e1d6e002203d5bd161d6397149f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "79399f00_c380286f",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-04-02T16:06:56Z",
+      "side": 1,
+      "message": "...and this are quite misleading if we\u0027re actually overwriting the whole argument block.",
+      "revId": "98a2cac83656e1d6e002203d5bd161d6397149f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
