@@ -16,6 +16,24 @@
       "revId": "6f40630eb61bbda68b4ecfc61d9a5cbe12d82b68",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "79b43fb0_eb8e2dd7",
+        "filename": "cmds/app_process/app_main.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-04-02T08:40:34Z",
+      "side": 1,
+      "message": "Eeek, this is a bug. Should be (argv[argc] - argv[0]) -1\n\nAfter that bugfix, this code is equivalent to the old code, which assumed that all arguments were contiguous.\n\nIn fact, the previous code was even more obnoxious. It stored global variables for argc and argv, and then went ahead and clobbered them every time a process name was set.\n\nSee the previous code here :\n\nhttps://cs.corp.google.com/#android/frameworks/native/libs/binder/ProcessState.cpp\u0026sq\u003dpackage:%5Eandroid$\u0026l\u003d288 where the length is calculated,\n\nand see code here \n\nhttps://cs.corp.google.com/#android/frameworks/native/libs/binder/ProcessState.cpp\u0026sq\u003dpackage:%5Eandroid$\u0026l\u003d308\n\nwhere the length was used.",
+      "parentUuid": "99349308_c4783098",
+      "revId": "6f40630eb61bbda68b4ecfc61d9a5cbe12d82b68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
