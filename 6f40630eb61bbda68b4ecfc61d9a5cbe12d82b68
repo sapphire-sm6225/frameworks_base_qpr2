@@ -34,6 +34,24 @@
       "revId": "6f40630eb61bbda68b4ecfc61d9a5cbe12d82b68",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99349308_8db64403",
+        "filename": "cmds/app_process/app_main.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1006166
+      },
+      "writtenOn": "2014-04-02T15:57:14Z",
+      "side": 1,
+      "message": "If it really is designed to be the length of all args, then I\u0027d rename s/argv0Size/argvSize/ above to make it clearer.\n\nAlso, if we really want the full command line, I\u0027d feel much safer if we strcat()\u0027ed all the arguments together ourselves.  It feels really fragile to rely on argv[] pointer layout details.\n\nOr can we get away with only using argv0 and ignoring the other arguments for now?",
+      "parentUuid": "79b43fb0_eb8e2dd7",
+      "revId": "6f40630eb61bbda68b4ecfc61d9a5cbe12d82b68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
