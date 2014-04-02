@@ -33,6 +33,24 @@
       "revId": "98a2cac83656e1d6e002203d5bd161d6397149f3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "59b93ba9_308b4e5b",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-04-02T16:16:49Z",
+      "side": 1,
+      "message": "I\u0027ll just get rid of this comment and rename the variable to mArgBlockLength",
+      "parentUuid": "79399f00_c380286f",
+      "revId": "98a2cac83656e1d6e002203d5bd161d6397149f3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
