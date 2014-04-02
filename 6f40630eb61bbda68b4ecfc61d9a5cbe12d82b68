@@ -52,6 +52,24 @@
       "revId": "6f40630eb61bbda68b4ecfc61d9a5cbe12d82b68",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99bf338c_d21d1a7b",
+        "filename": "cmds/app_process/app_main.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-04-02T15:59:53Z",
+      "side": 1,
+      "message": "You\u0027re probably understanding this wrong.\n\nWe don\u0027t want the full command line, we want argv[0], and then the maximum size process name we can replace this with.... In order for the kernel to notice changes to the process name, we *have* to replace the memory starting at argv[0] with the new process name.\n\nI know it\u0027s extremely messed up, but that\u0027s how it has been working so far.",
+      "parentUuid": "99349308_8db64403",
+      "revId": "6f40630eb61bbda68b4ecfc61d9a5cbe12d82b68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
