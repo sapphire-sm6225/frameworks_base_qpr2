@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "99349308_8d22c430",
+        "filename": "cmds/app_process/app_main.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-04-02T16:33:23Z",
+      "side": 1,
+      "message": "\"...but this is how the kernel sets things up in fs/exec.c\"?",
+      "revId": "4b4955b7cc5339842f66477a545b1c4fc587a9c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "79399f00_66384aaf",
+        "filename": "include/android_runtime/AndroidRuntime.h",
+        "patchSetId": 5
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2014-04-02T16:33:23Z",
+      "side": 1,
+      "message": "didn\u0027t you want to change these too?",
+      "revId": "4b4955b7cc5339842f66477a545b1c4fc587a9c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
