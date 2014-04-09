@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9938135e_012f4aa4",
+        "filename": "services/java/com/android/server/accessibility/TouchExplorer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 648,
+      "author": {
+        "id": 1003338
+      },
+      "writtenOn": "2014-04-09T17:44:26Z",
+      "side": 1,
+      "message": "It would be better if errors like these lead to a crash on engineering and user debug bulds and log a message on user ones.\n\n\nCan you please switch the log vs crash based on whether the build is debuggable? Something like that:\n\n\nprivate static final boolean ENFORCE_VALID_STATE \u003d Build.IS_DEBUGGABLE;\n\n...\n\nif (ENFORCE_VALID_STATE) {\n    // Throw\n} else }\n    // Log\n}",
+      "range": {
+        "startLine": 648,
+        "startChar": 16,
+        "endLine": 648,
+        "endChar": 28
+      },
+      "revId": "2cd5f9b6f398efe3d5d08485fc02695bd7fc9d48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
