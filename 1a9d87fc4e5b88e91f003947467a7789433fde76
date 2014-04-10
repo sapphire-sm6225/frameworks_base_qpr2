@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "79027fbc_41a6483e",
+        "filename": "services/java/com/android/server/accessibility/TouchExplorer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1003338
+      },
+      "writtenOn": "2014-04-10T19:25:03Z",
+      "side": 1,
+      "message": "DEBUG_BUILD -\u003e ERRORS_FATAL",
+      "range": {
+        "startLine": 70,
+        "startChar": 33,
+        "endLine": 70,
+        "endChar": 44
+      },
+      "revId": "1a9d87fc4e5b88e91f003947467a7789433fde76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f97e6f24_c1c070d0",
+        "filename": "services/java/com/android/server/accessibility/TouchExplorer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1003338
+      },
+      "writtenOn": "2014-04-10T19:25:03Z",
+      "side": 1,
+      "message": "DEBUG_BUILD -\u003e DEBUG",
+      "range": {
+        "startLine": 315,
+        "startChar": 12,
+        "endLine": 315,
+        "endChar": 23
+      },
+      "revId": "1a9d87fc4e5b88e91f003947467a7789433fde76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
