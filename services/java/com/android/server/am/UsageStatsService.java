@@ -569,7 +569,7 @@ public final class UsageStatsService extends IUsageStats.Stub {
                 if (dayChanged) {
                     mLastWriteDay.set(curDay);
                     // clear stats
-                    synchronized (mStats) {
+                    synchronized (mStatsLock) {
                         mStats.clear();
                     }
                     mFile = new File(mDir, mFileLeaf);
