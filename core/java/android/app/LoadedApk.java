@@ -40,6 +40,7 @@ import android.os.StrictMode;
 import android.os.Trace;
 import android.os.UserHandle;
 import android.util.AndroidRuntimeException;
+import android.util.DisplayMetrics;
 import android.util.Slog;
 import android.view.DisplayAdjustments;
 import android.view.Display;
@@ -140,10 +141,13 @@ public final class LoadedApk {
                 ActivityThread.mSystemContext =
                     ContextImpl.createSystemContext(mainThread);
                 ResourcesManager resourcesManager = ResourcesManager.getInstance();
+                DisplayMetrics dm = null;
+                synchronized(resourcesManager) {
+                    dm = resourcesManager.getDisplayMetricsLocked(
+                                 Display.DEFAULT_DISPLAY, mDisplayAdjustments);
+                }
                 ActivityThread.mSystemContext.getResources().updateConfiguration(
-                        resourcesManager.getConfiguration(),
-                        resourcesManager.getDisplayMetricsLocked(
-                                 Display.DEFAULT_DISPLAY, mDisplayAdjustments), compatInfo);
+                        resourcesManager.getConfiguration(), dm, compatInfo);
                 //Slog.i(TAG, "Created system resources "
                 //        + mSystemContext.getResources() + ": "
                 //        + mSystemContext.getResources().getConfiguration());
