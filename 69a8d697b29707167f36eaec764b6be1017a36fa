@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "df74307d_1e421151",
+        "filename": "libs/hwui/LayerRenderer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1010333
+      },
+      "writtenOn": "2014-06-12T18:00:08Z",
+      "side": 1,
+      "message": "nit: put this on a single line",
+      "revId": "69a8d697b29707167f36eaec764b6be1017a36fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
