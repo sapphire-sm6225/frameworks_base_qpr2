@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6421f930_bf71df61",
+        "filename": "include/androidfw/AssetManager.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1004424
+      },
+      "writtenOn": "2014-06-30T13:24:05Z",
+      "side": 1,
+      "message": "not sure about this, not present in patch internally, will check out why this happened.",
+      "revId": "2aca98f33f74d104dae1b72ac2f2cc154d929a33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
