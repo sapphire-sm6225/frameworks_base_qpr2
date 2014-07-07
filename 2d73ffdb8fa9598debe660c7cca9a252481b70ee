@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "04cafddd_5c291aef",
+        "filename": "services/java/com/android/server/am/BaseErrorDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1013810
+      },
+      "writtenOn": "2014-07-07T15:57:10Z",
+      "side": 1,
+      "message": "Now that we have more than one message, please use descriptive labels in place of 0 and -1. E.g. private static final int ENABLE_BUTTONS \u003d 0;... DISABLE_BUTTONS \u003d 1.",
+      "range": {
+        "startLine": 44,
+        "startChar": 34,
+        "endLine": 44,
+        "endChar": 36
+      },
+      "revId": "2d73ffdb8fa9598debe660c7cca9a252481b70ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4c6c9d8_1864cc29",
+        "filename": "services/java/com/android/server/am/BaseErrorDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1013810
+      },
+      "writtenOn": "2014-07-07T15:57:10Z",
+      "side": 1,
+      "message": "As long as you\u0027re in this area, please change to sendEmptyMessageDelayed(ENABLE_BUTTONS, 1000);",
+      "range": {
+        "startLine": 45,
+        "startChar": 17,
+        "endLine": 45,
+        "endChar": 35
+      },
+      "revId": "2d73ffdb8fa9598debe660c7cca9a252481b70ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4c6c9d8_d8423475",
+        "filename": "services/java/com/android/server/am/BaseErrorDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1013810
+      },
+      "writtenOn": "2014-07-07T15:57:10Z",
+      "side": 1,
+      "message": "Please move to top of class.",
+      "range": {
+        "startLine": 82,
+        "startChar": 0,
+        "endLine": 83,
+        "endChar": 38
+      },
+      "revId": "2d73ffdb8fa9598debe660c7cca9a252481b70ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
