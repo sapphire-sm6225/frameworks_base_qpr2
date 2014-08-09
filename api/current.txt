@@ -35934,8 +35934,8 @@ package java.lang.reflect {
     method public java.lang.annotation.Annotation[] getDeclaredAnnotations();
     method public boolean isAccessible();
     method public boolean isAnnotationPresent(java.lang.Class<? extends java.lang.annotation.Annotation>);
+    method public void setAccessible(boolean) throws java.lang.SecurityException;
     method public static void setAccessible(java.lang.reflect.AccessibleObject[], boolean);
-    method public void setAccessible(boolean);
   }
 
   public abstract interface AnnotatedElement {
