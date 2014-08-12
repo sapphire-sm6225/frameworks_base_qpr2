@@ -18,6 +18,7 @@ package android.app;
 
 import android.util.ArrayMap;
 import com.android.internal.util.ArrayUtils;
+import java.util.ArrayList;
 
 import android.content.BroadcastReceiver;
 import android.content.ComponentName;
@@ -537,11 +538,23 @@ public final class LoadedApk {
     public void removeContextRegistrations(Context context,
             String who, String what) {
         final boolean reportRegistrationLeaks = StrictMode.vmRegistrationLeaksEnabled();
-        ArrayMap<BroadcastReceiver, LoadedApk.ReceiverDispatcher> rmap =
-                mReceivers.remove(context);
-        if (rmap != null) {
-            for (int i=0; i<rmap.size(); i++) {
-                LoadedApk.ReceiverDispatcher rd = rmap.valueAt(i);
+        ArrayList<LoadedApk.ReceiverDispatcher> receiversToUnregister = null;
+        synchronized (mReceivers) {
+            ArrayMap<BroadcastReceiver, LoadedApk.ReceiverDispatcher> rmap =
+                    mReceivers.remove(context);
+            if (rmap != null) {
+                if (rmap.size() > 0) {
+                    receiversToUnregister = new ArrayList<LoadedApk.ReceiverDispatcher>(rmap.size());
+                }
+                for (int i=0; i<rmap.size(); i++) {
+                    receiversToUnregister.add(rmap.valueAt(i));
+                }
+            }
+            mUnregisteredReceivers.remove(context);
+        }
+        if (receiversToUnregister != null) {
+            for (int i = 0; i < receiversToUnregister.size(); i++) {
+                LoadedApk.ReceiverDispatcher rd = receiversToUnregister.get(i);
                 IntentReceiverLeaked leak = new IntentReceiverLeaked(
                         what + " " + who + " has leaked IntentReceiver "
                         + rd.getIntentReceiver() + " that was " +
@@ -560,13 +573,24 @@ public final class LoadedApk {
                 }
             }
         }
-        mUnregisteredReceivers.remove(context);
         //Slog.i(TAG, "Receiver registrations: " + mReceivers);
-        ArrayMap<ServiceConnection, LoadedApk.ServiceDispatcher> smap =
-            mServices.remove(context);
-        if (smap != null) {
-            for (int i=0; i<smap.size(); i++) {
-                LoadedApk.ServiceDispatcher sd = smap.valueAt(i);
+        ArrayList<LoadedApk.ServiceDispatcher> servicesToUnbind = null;
+        synchronized (mServices) {
+            ArrayMap<ServiceConnection, LoadedApk.ServiceDispatcher> smap =
+                mServices.remove(context);
+            if (smap != null) {
+                if (smap.size() > 0) {
+                    servicesToUnbind = new ArrayList<LoadedApk.ServiceDispatcher>(smap.size());
+                }
+                for (int i=0; i<smap.size(); i++) {
+                    servicesToUnbind.add(smap.valueAt(i));
+                }
+            }
+            mUnboundServices.remove(context);
+        }
+        if (servicesToUnbind != null) {
+            for (int i = 0; i < servicesToUnbind.size(); i++) {
+                LoadedApk.ServiceDispatcher sd = servicesToUnbind.get(i);
                 ServiceConnectionLeaked leak = new ServiceConnectionLeaked(
                         what + " " + who + " has leaked ServiceConnection "
                         + sd.getServiceConnection() + " that was originally bound here");
@@ -584,7 +608,6 @@ public final class LoadedApk {
                 sd.doForget();
             }
         }
-        mUnboundServices.remove(context);
         //Slog.i(TAG, "Service registrations: " + mServices);
     }
 
