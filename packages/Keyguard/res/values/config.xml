@@ -28,4 +28,16 @@
 
     <!-- Threshold in micro amperes above which a charger is rated as "fast" -->
     <integer name="config_chargingFastThreshold">1500000</integer>
+
+    <!-- When true the user may choose to enable the ICE button,
+         if false ICE button is disabled at all times -->
+    <bool name="config_enableIceButtonInLockScreen">true</bool>
+
+    <!-- When true the ICE icon is displayed on the ICE button in Lockscreen, if false the
+         ICE icon is not displayed (but the ICE button is still displayed normally) -->
+    <bool name="config_enableIceIconInLockScreen">true</bool>
+
+    <!-- When 0 the ICE button has a long label ("ICE - In Case of Emergency"), when 1 the ICE
+         button has a short label ("ICE") -->
+    <integer name="config_IceButtonLabelIndex">0</integer>
 </resources>

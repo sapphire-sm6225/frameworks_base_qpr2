@@ -355,4 +355,9 @@
     <!-- Fingerprint hint message when finger was not recognized.-->
     <string name="fingerprint_not_recognized">Not recognized</string>
 
+    <!-- Label shown on ICE call button in keyguard when a longer label is preferred -->
+    <string name="keyguard_ice_button_label_0" translatable="false">ICE – In Case of Emergency</string>
+    <!-- Label shown on ICE call button in keyguard when a shorter label is preferred -->
+    <string name="keyguard_ice_button_label_1" translatable="false">ICE</string>
+
 </resources>

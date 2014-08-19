@@ -36,7 +36,7 @@
 
     <!-- EmergencyCarrierArea overlap - amount to overlap the emergency button and carrier text.
          Should be 0 on devices with plenty of room (e.g. tablets) -->
-    <dimen name="eca_overlap">-10dip</dimen>
+    <dimen name="eca_overlap">0dip</dimen>
 
     <!-- Default clock parameters -->
     <dimen name="bottom_text_spacing_digital">-10dp</dimen>
@@ -57,4 +57,17 @@
 
     <!-- The translation for disappearing security views after having solved them. -->
     <dimen name="disappear_y_translation">-32dp</dimen>
+
+    <!-- Bottom margin for carrier text. Should be 2 x keyguard_security_view_margin -->
+    <dimen name="keyguard_carrier_text_bottom_margin">16dp</dimen>
+
+    <!-- Bottom margin for the emergency and ICE button layout -->
+    <dimen name="keyguard_emergency_carrier_area_layout_bottom_margin">20dp</dimen>
+
+    <!-- Padding for emergency area to make room for icons. -->
+    <dimen name="keyguard_emergency_carrier_area_button_icon_left_padding">20dp</dimen>
+
+    <!-- Padding for drawing inside emergency area button icons. -->
+    <dimen name="keyguard_emergency_carrier_area_button_icon_drawing_padding">4dp</dimen>
+
 </resources>
