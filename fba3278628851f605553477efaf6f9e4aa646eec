@@ -59,6 +59,30 @@
     },
     {
       "key": {
+        "uuid": "d07188c8_3f51cf24",
+        "filename": "tools/aapt/Resource.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-10-01T04:29:11Z",
+      "side": 1,
+      "message": "I usually prefer to see !\u003d instead of \u003c when working with unsigned types like this. I suppose that indexOfKey() returns -1 when the value is not found. Perhaps size_t is the wrong type for baseIndex. The same holds for the usage below.",
+      "parentUuid": "d07188c8_5f44c375",
+      "range": {
+        "startLine": 602,
+        "startChar": 20,
+        "endLine": 602,
+        "endChar": 66
+      },
+      "revId": "fba3278628851f605553477efaf6f9e4aa646eec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b08df4f4_746bf0e3",
         "filename": "tools/aapt/Resource.cpp",
         "patchSetId": 1
