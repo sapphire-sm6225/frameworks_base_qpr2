@@ -126,6 +126,24 @@
     },
     {
       "key": {
+        "uuid": "f05e8c2a_8d8a0523",
+        "filename": "tools/aapt/Images.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 727,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-10-01T05:11:47Z",
+      "side": 1,
+      "message": "Yeah. I moved that to a global variable and actual if (...). Fun fact: debug code doesn\u0027t compile because of API changes.",
+      "parentUuid": "d07188c8_3f89cf03",
+      "revId": "fba3278628851f605553477efaf6f9e4aa646eec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d07188c8_5f44c375",
         "filename": "tools/aapt/Resource.cpp",
         "patchSetId": 1
