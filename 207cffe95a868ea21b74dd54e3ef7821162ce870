@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b066d410_3b79e3f1",
+        "filename": "tools/aapt/ResourceTable.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3440,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-01T04:45:43Z",
+      "side": 0,
+      "message": "ಠ_ಠ",
+      "revId": "207cffe95a868ea21b74dd54e3ef7821162ce870",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
