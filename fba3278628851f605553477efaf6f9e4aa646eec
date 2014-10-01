@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "d07188c8_1fc3ab65",
+        "filename": "tools/aapt/Images.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-10-01T04:35:53Z",
+      "side": 1,
+      "message": "This one I could remove easily, I guess.",
+      "parentUuid": "b08df4f4_54deec6f",
+      "revId": "fba3278628851f605553477efaf6f9e4aa646eec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b066d410_7b951bca",
         "filename": "tools/aapt/Images.cpp",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2014-10-01T04:22:48Z",
       "side": 1,
       "message": "More dead code to remove.",
+      "revId": "fba3278628851f605553477efaf6f9e4aa646eec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b08df4f4_7407700b",
+        "filename": "tools/aapt/Images.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 727,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-10-01T04:35:53Z",
+      "side": 1,
+      "message": "This one is in a couple of commented-out debug things, so I want to leave this one in.",
+      "parentUuid": "b066d410_7b951bca",
       "revId": "fba3278628851f605553477efaf6f9e4aa646eec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -117,6 +153,24 @@
       "writtenOn": "2014-10-01T04:22:48Z",
       "side": 1,
       "message": "What does mFileName become if the length was zero? You should probably NULL it out. Also, the original implementation leaked by not deleting the existing buffers at all. Check out the destructor to make sure that everything else gets cleaned up.",
+      "revId": "fba3278628851f605553477efaf6f9e4aa646eec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d07188c8_9fb6dbfd",
+        "filename": "tools/aapt/ZipEntry.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 701,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-10-01T04:35:53Z",
+      "side": 1,
+      "message": "Yeah, not leaking is a good idea.",
+      "parentUuid": "b066d410_3bd4837c",
       "revId": "fba3278628851f605553477efaf6f9e4aa646eec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
