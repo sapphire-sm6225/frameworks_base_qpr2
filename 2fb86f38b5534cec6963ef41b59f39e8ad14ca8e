@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b066d410_21d9b486",
+        "filename": "tools/aapt/Images.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 745,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-10-01T07:45:33Z",
+      "side": 1,
+      "message": "This seems unnecessary. The entire function is used to print the image, and only called when NOISY (aka kIsDebug) is on.",
+      "revId": "2fb86f38b5534cec6963ef41b59f39e8ad14ca8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b066d410_e1e2dc31",
+        "filename": "tools/aapt/Resource.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 619,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-10-01T07:45:33Z",
+      "side": 1,
+      "message": "Much improved. ssize_t is better when initializing from signed values.",
+      "revId": "2fb86f38b5534cec6963ef41b59f39e8ad14ca8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b066d410_c1e9d814",
+        "filename": "tools/aapt/ResourceTable.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 3828,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-10-01T07:45:33Z",
+      "side": 1,
+      "message": "I guess that this part disappeared many refactorings ago. ;)",
+      "revId": "2fb86f38b5534cec6963ef41b59f39e8ad14ca8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
