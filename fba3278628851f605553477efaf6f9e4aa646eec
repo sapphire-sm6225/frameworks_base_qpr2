@@ -108,6 +108,24 @@
     },
     {
       "key": {
+        "uuid": "d07188c8_3f89cf03",
+        "filename": "tools/aapt/Images.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 727,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-01T04:50:10Z",
+      "side": 1,
+      "message": "Oh, I see commenting out debug code seems to be the norm here.",
+      "parentUuid": "b066d410_fe903958",
+      "revId": "fba3278628851f605553477efaf6f9e4aa646eec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d07188c8_5f44c375",
         "filename": "tools/aapt/Resource.cpp",
         "patchSetId": 1
