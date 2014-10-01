@@ -191,6 +191,30 @@
     },
     {
       "key": {
+        "uuid": "f05e8c2a_cd17dd36",
+        "filename": "tools/aapt/Resource.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-10-01T06:58:49Z",
+      "side": 1,
+      "message": "OK, I traced this. indexOfKey is ssize_t in KeyedVector, which is indexOf in SortedVector, which is IndexOf in SortedVectorImpl. On failure of finding, it returns NAME_NOT_FOUND \u003d -ENOENT, and we have ENOENT\u003d2, I believe.\n\nBase_index is used below, and there the parameter is size_t. \n\nSo the \"semantics\" seem right, but messed up \u003d unreadable. I\u0027ll change with an intermediate.",
+      "parentUuid": "d07188c8_3f51cf24",
+      "range": {
+        "startLine": 602,
+        "startChar": 20,
+        "endLine": 602,
+        "endChar": 66
+      },
+      "revId": "fba3278628851f605553477efaf6f9e4aa646eec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b08df4f4_746bf0e3",
         "filename": "tools/aapt/Resource.cpp",
         "patchSetId": 1
