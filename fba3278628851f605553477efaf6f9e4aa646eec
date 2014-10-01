@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d07188c8_5f44c375",
+        "filename": "tools/aapt/Resource.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-10-01T04:22:31Z",
+      "side": 1,
+      "message": "This is weird and likely not doing what it was ever meant to be. But UNKNOWN_ERROR is INT_MIN. So this is semantics preserving. Dear reviewer, please check that this is really what was meant!",
+      "range": {
+        "startLine": 602,
+        "startChar": 20,
+        "endLine": 602,
+        "endChar": 66
+      },
+      "revId": "fba3278628851f605553477efaf6f9e4aa646eec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b08df4f4_746bf0e3",
+        "filename": "tools/aapt/Resource.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 631,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-10-01T04:22:31Z",
+      "side": 1,
+      "message": "Same here.",
+      "range": {
+        "startLine": 631,
+        "startChar": 28,
+        "endLine": 631,
+        "endChar": 78
+      },
+      "revId": "fba3278628851f605553477efaf6f9e4aa646eec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
