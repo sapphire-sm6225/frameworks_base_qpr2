@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "50abd856_e8486b27",
+        "filename": "tools/aapt/StringPool.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-01T23:23:35Z",
+      "side": 1,
+      "message": "*sigh*",
+      "revId": "2412f84064c26b643c722ce914a97c4ec7776c69",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
