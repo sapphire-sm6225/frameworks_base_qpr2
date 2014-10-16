@@ -4224,19 +4224,8 @@ public final class ActivityThread {
             // Isolated processes aren't going to do UI.
             return;
         }
-        try {
-            int uid = Process.myUid();
-            String[] packages = getPackageManager().getPackagesForUid(uid);
-
-            // If there are several packages in this application we won't
-            // initialize the graphics disk caches 
-            if (packages != null && packages.length == 1) {
-                HardwareRenderer.setupDiskCache(cacheDir);
-                RenderScript.setupDiskCache(cacheDir);
-            }
-        } catch (RemoteException e) {
-            // Ignore
-        }
+        HardwareRenderer.setupDiskCache(cacheDir);
+        RenderScript.setupDiskCache(cacheDir);
     }
 
     private void updateDefaultDensity() {
