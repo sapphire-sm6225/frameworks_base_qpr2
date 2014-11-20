@@ -22,6 +22,30 @@
       "revId": "3e4c1943e9f21f31c6993e457aa1fbdd36065acc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a3d1b9e_2e540748",
+        "filename": "core/tests/hosttests/test-apps/MultiDexLegacyTestApp/src/com/android/multidexlegacytestapp/Test.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1023201
+      },
+      "writtenOn": "2014-11-20T14:18:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7a3d1b9e_4e5eb332",
+      "range": {
+        "startLine": 47,
+        "startChar": 27,
+        "endLine": 47,
+        "endChar": 83
+      },
+      "revId": "3e4c1943e9f21f31c6993e457aa1fbdd36065acc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
