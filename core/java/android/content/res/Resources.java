@@ -33,7 +33,6 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.IBinder;
 import android.os.Trace;
-import android.util.ArrayMap;
 import android.util.AttributeSet;
 import android.util.DisplayMetrics;
 import android.util.Log;
@@ -45,6 +44,8 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.lang.ref.WeakReference;
 import java.util.Locale;
+import java.util.WeakHashMap;
+import java.util.Set;
 
 import libcore.icu.NativePluralRules;
 
@@ -109,10 +110,10 @@ public class Resources {
     // These are protected by mAccessLock.
     private final Object mAccessLock = new Object();
     private final Configuration mTmpConfig = new Configuration();
-    private final ArrayMap<String, LongSparseArray<WeakReference<ConstantState>>> mDrawableCache =
-            new ArrayMap<String, LongSparseArray<WeakReference<ConstantState>>>();
-    private final ArrayMap<String, LongSparseArray<WeakReference<ConstantState>>> mColorDrawableCache =
-            new ArrayMap<String, LongSparseArray<WeakReference<ConstantState>>>();
+    private final WeakHashMap<String, LongSparseArray<WeakReference<ConstantState>>> mDrawableCache =
+            new WeakHashMap<String, LongSparseArray<WeakReference<ConstantState>>>();
+    private final WeakHashMap<String, LongSparseArray<WeakReference<ConstantState>>> mColorDrawableCache =
+            new WeakHashMap<String, LongSparseArray<WeakReference<ConstantState>>>();
     private final LongSparseArray<WeakReference<ColorStateList>> mColorStateListCache =
             new LongSparseArray<WeakReference<ColorStateList>>();
 
@@ -1838,11 +1839,12 @@ public class Resources {
     }
 
     private void clearDrawableCachesLocked(
-            ArrayMap<String, LongSparseArray<WeakReference<ConstantState>>> caches,
+            WeakHashMap<String, LongSparseArray<WeakReference<ConstantState>>> caches,
             int configChanges) {
-        final int N = caches.size();
-        for (int i = 0; i < N; i++) {
-            clearDrawableCacheLocked(caches.valueAt(i), configChanges);
+        final Set<String> keySet = caches.keySet();
+        Object[] objectArray = keySet.toArray();
+        for (Object key : objectArray) {
+            clearDrawableCacheLocked(caches.get(key), configChanges);
         }
     }
 
@@ -2290,7 +2292,7 @@ public class Resources {
         }
 
         final boolean isColorDrawable;
-        final ArrayMap<String, LongSparseArray<WeakReference<ConstantState>>> caches;
+        final WeakHashMap<String, LongSparseArray<WeakReference<ConstantState>>> caches;
         final long key;
         if (value.type >= TypedValue.TYPE_FIRST_COLOR_INT
                 && value.type <= TypedValue.TYPE_LAST_COLOR_INT) {
@@ -2341,7 +2343,7 @@ public class Resources {
     }
 
     private void cacheDrawable(TypedValue value, Theme theme, boolean isColorDrawable,
-            ArrayMap<String, LongSparseArray<WeakReference<ConstantState>>> caches,
+            WeakHashMap<String, LongSparseArray<WeakReference<ConstantState>>> caches,
             long key, Drawable dr) {
         final ConstantState cs = dr.getConstantState();
         if (cs == null) {
@@ -2436,7 +2438,7 @@ public class Resources {
     }
 
     private Drawable getCachedDrawable(
-            ArrayMap<String, LongSparseArray<WeakReference<ConstantState>>> caches,
+            WeakHashMap<String, LongSparseArray<WeakReference<ConstantState>>> caches,
             long key, Theme theme) {
         synchronized (mAccessLock) {
             final String themeKey = theme != null ? theme.mKey : "";
