@@ -964,7 +964,8 @@ class WindowStateAnimator {
         }
 
         // Destroy any deferred thumbnail surfaces
-        if (mAppAnimator != null) {
+        if (mAppAnimator != null && mWin.mAppToken != null &&
+                mWin.mAppToken.findMainWindow() == mWin) {
             mAppAnimator.clearDeferredThumbnail();
         }
     }
