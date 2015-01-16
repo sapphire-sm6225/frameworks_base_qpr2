@@ -22,6 +22,30 @@
       "revId": "e4998e1ea93253c177f2358dc37c39d117b2f6c4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4b7def9e_58d2a118",
+        "filename": "libs/hwui/Matrix.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1064590
+      },
+      "writtenOn": "2015-01-16T00:55:22Z",
+      "side": 1,
+      "message": "It\u0027s v.isPureTranslate() that returns true, not this.isPureTranslate(). There might be something in this.data[kTranslateZ]",
+      "parentUuid": "8b6b67dc_f74f0032",
+      "range": {
+        "startLine": 227,
+        "startChar": 0,
+        "endLine": 227,
+        "endChar": 35
+      },
+      "revId": "e4998e1ea93253c177f2358dc37c39d117b2f6c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
