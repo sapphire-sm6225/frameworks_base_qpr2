@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8b6b67dc_f74f0032",
+        "filename": "libs/hwui/Matrix.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1017638
+      },
+      "writtenOn": "2015-01-16T00:54:26Z",
+      "side": 1,
+      "message": "then this reset step is superfluous, no?",
+      "range": {
+        "startLine": 227,
+        "startChar": 0,
+        "endLine": 227,
+        "endChar": 35
+      },
+      "revId": "e4998e1ea93253c177f2358dc37c39d117b2f6c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
