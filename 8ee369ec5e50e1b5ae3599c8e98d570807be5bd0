@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "96d55502_a0c17ab6",
+        "filename": "keystore/java/android/security/KeyStore.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-02-11T21:34:29Z",
+      "side": 1,
+      "message": "A more descriptive name would be great. How about \"mAppToken\" to make it clearer that this token is for the whole app?",
+      "revId": "8ee369ec5e50e1b5ae3599c8e98d570807be5bd0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b6d09910_01d94a26",
         "filename": "keystore/java/android/security/KeyStore.java",
         "patchSetId": 1
