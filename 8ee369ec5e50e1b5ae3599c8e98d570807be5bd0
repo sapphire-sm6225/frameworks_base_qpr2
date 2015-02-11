@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b6d09910_01d94a26",
+        "filename": "keystore/java/android/security/KeyStore.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 436,
+      "author": {
+        "id": 1018773
+      },
+      "writtenOn": "2015-02-11T21:18:58Z",
+      "side": 1,
+      "message": "This is not thread-safe. I suggest either making the mToken field final and assigning it as KeyStore construction time, or adding a private getToken/getMyToken method which uses the synchronized keyword and perform lazy initialization.",
+      "revId": "8ee369ec5e50e1b5ae3599c8e98d570807be5bd0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
