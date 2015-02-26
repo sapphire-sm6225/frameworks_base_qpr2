@@ -294,7 +294,7 @@ public class LauncherApps {
      */
     public void registerCallback(Callback callback, Handler handler) {
         synchronized (this) {
-            if (callback != null && !mCallbacks.contains(callback)) {
+            if (callback != null && !hasCallbackLocked(callback)) {
                 boolean addedFirstCallback = mCallbacks.size() == 0;
                 addCallbackLocked(callback, handler);
                 if (addedFirstCallback) {
@@ -336,6 +336,19 @@ public class LauncherApps {
                 return;
             }
         }
+    }
+
+    private boolean hasCallbackLocked(Callback callback) {
+        if (callback == null) {
+            return false;
+        }
+        final int size = mCallbacks.size();
+        for (int i = 0; i < size; ++i) {
+            if (mCallbacks.get(i).mCallback == callback) {
+                return true;
+            }
+        }
+        return false;
     }
 
     private void addCallbackLocked(Callback callback, Handler handler) {
