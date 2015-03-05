@@ -70,6 +70,8 @@ public final class Zygote {
      * setrlimit(2) call.
      * @param seInfo null-ok a string specifying SELinux information for
      * the new process.
+     * @param profileOwner - the user-profile owner associated with this
+     * instance.
      * @param niceName null-ok a string specifying the process name.
      * @param fdsToClose an array of ints, holding one or more POSIX
      * file descriptor numbers that are to be closed by the child
@@ -82,19 +84,19 @@ public final class Zygote {
      * if this is the parent, or -1 on error.
      */
     public static int forkAndSpecialize(int uid, int gid, int[] gids, int debugFlags,
-          int[][] rlimits, int mountExternal, String seInfo, String niceName, int[] fdsToClose,
-          String instructionSet, String appDataDir) {
+            int[][] rlimits, int mountExternal, String seInfo, int profileOwner,
+            String niceName, int[] fdsToClose, String instructionSet, String appDataDir) {
         VM_HOOKS.preFork();
         int pid = nativeForkAndSpecialize(
-                  uid, gid, gids, debugFlags, rlimits, mountExternal, seInfo, niceName, fdsToClose,
-                  instructionSet, appDataDir);
+                  uid, gid, gids, debugFlags, rlimits, mountExternal, seInfo, profileOwner, niceName,
+                  fdsToClose, instructionSet, appDataDir);
         VM_HOOKS.postForkCommon();
         return pid;
     }
 
     native private static int nativeForkAndSpecialize(int uid, int gid, int[] gids,int debugFlags,
-          int[][] rlimits, int mountExternal, String seInfo, String niceName, int[] fdsToClose,
-          String instructionSet, String appDataDir);
+          int[][] rlimits, int mountExternal, String seInfo, int profileOwner, String niceName,
+          int[] fdsToClose, String instructionSet, String appDataDir);
 
     /**
      * Special method to start the system server process. In addition to the

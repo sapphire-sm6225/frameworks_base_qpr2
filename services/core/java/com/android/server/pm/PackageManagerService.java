@@ -4901,8 +4901,14 @@ public class PackageManagerService extends IPackageManager.Stub {
         }
         for (int user : users) {
             if (user != 0) {
+                int profileOwner = user;
+
+                UserInfo ui = sUserManager.getUserInfo(user);
+                if (ui.isManagedProfile()) {
+                    profileOwner = ui.profileGroupId;
+                }
                 res = mInstaller.createUserData(packageName,
-                        UserHandle.getUid(user, uid), user, seinfo);
+                        UserHandle.getUid(user, uid), user, seinfo, profileOwner);
                 if (res < 0) {
                     return res;
                 }
@@ -5481,9 +5487,20 @@ public class PackageManagerService extends IPackageManager.Stub {
                 }
                 pkg.applicationInfo.dataDir = dataPath.getPath();
                 if (mShouldRestoreconData) {
+
+                    Slog.i(TAG, "dacashman - doing restoreconData!");
+                    // report all users w/managed profiles
+                    ArrayList<UserInfo> managedProfiles = new ArrayList<UserInfo>();
+                    int[] users = sUserManager.getUserIds();
+                    for (int u: users) {
+                        UserInfo ui = sUserManager.getUserInfo(u);
+                        if (ui.isManagedProfile()) {
+                            managedProfiles.add(ui);
+                        }
+                    }
                     Slog.i(TAG, "SELinux relabeling of " + pkg.packageName + " issued.");
                     mInstaller.restoreconData(pkg.packageName, pkg.applicationInfo.seinfo,
-                                pkg.applicationInfo.uid);
+                            pkg.applicationInfo.uid, managedProfiles);
                 }
             } else {
                 if (DEBUG_PACKAGE_SCANNING) {

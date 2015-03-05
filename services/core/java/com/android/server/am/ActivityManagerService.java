@@ -2926,6 +2926,13 @@ public final class ActivityManagerService extends ActivityManagerNative
 
         try {
             int uid = app.uid;
+            int profileOwner = UserHandle.getUserId(uid);
+
+            // Grab the uid of the profileGroupOwner if this is for a managed profile
+            UserInfo ui = getUserManagerLocked().getUserInfo(profileOwner);
+            if (ui.isManagedProfile()) {
+                profileOwner = ui.profileGroupId;
+            }
 
             int[] gids = null;
             int mountExternal = Zygote.MOUNT_EXTERNAL_NONE;
@@ -3019,8 +3026,8 @@ public final class ActivityManagerService extends ActivityManagerNative
             checkTime(startTime, "startProcess: asking zygote to start proc");
             Process.ProcessStartResult startResult = Process.start(entryPoint,
                     app.processName, uid, uid, gids, debugFlags, mountExternal,
-                    app.info.targetSdkVersion, app.info.seinfo, requiredAbi, instructionSet,
-                    app.info.dataDir, entryPointArgs);
+                    app.info.targetSdkVersion, app.info.seinfo, profileOwner,
+                    requiredAbi, instructionSet, app.info.dataDir, entryPointArgs);
             checkTime(startTime, "startProcess: returned from zygote!");
 
             if (app.isolated) {

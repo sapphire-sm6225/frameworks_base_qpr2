@@ -3099,6 +3099,12 @@ final class Settings {
         path.mkdir();
         FileUtils.setPermissions(path.toString(), FileUtils.S_IRWXU | FileUtils.S_IRWXG
                 | FileUtils.S_IXOTH, -1, -1);
+
+        int profileUidHandle = userHandle;
+        UserInfo ui = UserManagerService.getInstance().getUserInfo(userHandle);
+        if (ui.isManagedProfile()) {
+            profileUidHandle = ui.profileGroupId;
+        }
         for (PackageSetting ps : mPackages.values()) {
             if (ps.pkg == null || ps.pkg.applicationInfo == null) {
                 continue;
@@ -3108,7 +3114,8 @@ final class Settings {
             // Need to create a data directory for all apps under this user.
             installer.createUserData(ps.name,
                     UserHandle.getUid(userHandle, ps.appId), userHandle,
-                    ps.pkg.applicationInfo.seinfo);
+                    ps.pkg.applicationInfo.seinfo,
+                    UserHandle.getUid(profileUidHandle, ps.appId));
         }
         readDefaultPreferredAppsLPw(service, userHandle);
         writePackageRestrictionsLPr(userHandle);

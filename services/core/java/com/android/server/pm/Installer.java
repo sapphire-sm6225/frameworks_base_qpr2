@@ -18,9 +18,12 @@ package com.android.server.pm;
 
 import android.content.Context;
 import android.content.pm.PackageStats;
+import android.content.pm.UserInfo;
 import android.os.Build;
 import android.util.Slog;
 import dalvik.system.VMRuntime;
+
+import java.util.ArrayList;
 
 import com.android.internal.os.InstallerConnection;
 import com.android.server.SystemService;
@@ -181,7 +184,7 @@ public final class Installer extends SystemService {
         return mInstaller.execute(builder.toString());
     }
 
-    public int createUserData(String name, int uid, int userId, String seinfo) {
+    public int createUserData(String name, int uid, int userId, String seinfo, int profileOwner) {
         StringBuilder builder = new StringBuilder("mkuserdata");
         builder.append(' ');
         builder.append(name);
@@ -191,6 +194,8 @@ public final class Installer extends SystemService {
         builder.append(userId);
         builder.append(' ');
         builder.append(seinfo != null ? seinfo : "!");
+        builder.append(' ');
+        builder.append(profileOwner);
         return mInstaller.execute(builder.toString());
     }
 
@@ -320,7 +325,25 @@ public final class Installer extends SystemService {
         return mInstaller.execute(builder.toString());
     }
 
-    public boolean restoreconData(String pkgName, String seinfo, int uid) {
+
+    /*
+     * Builds a string representation of the managed profile -> owning profiles for
+     * SELinux labeling purposes in restorecondata.
+     */
+    private StringBuilder buildManagedProfilesString(ArrayList<UserInfo> managedProfiles) {
+        StringBuilder builder = new StringBuilder();
+        for (UserInfo ui : managedProfiles) {
+            builder.append(Integer.toString(ui.id));
+            builder.append(",");
+            builder.append(Integer.toString(ui.profileGroupId));
+            builder.append(":");
+        }
+        builder.deleteCharAt(builder.length() - 1);
+        return builder;
+    }
+
+    public boolean restoreconData(String pkgName, String seinfo, int uid,
+            ArrayList<UserInfo> managedProfiles) {
         StringBuilder builder = new StringBuilder("restorecondata");
         builder.append(' ');
         builder.append(pkgName);
@@ -328,6 +351,10 @@ public final class Installer extends SystemService {
         builder.append(seinfo != null ? seinfo : "!");
         builder.append(' ');
         builder.append(uid);
+        builder.append(' ');
+        builder.append(Integer.toString(managedProfiles.size()));
+        builder.append(' ');
+        builder.append(managedProfiles.size() > 0 ? buildManagedProfilesString(managedProfiles) : "!");
         return (mInstaller.execute(builder.toString()) == 0);
     }
 

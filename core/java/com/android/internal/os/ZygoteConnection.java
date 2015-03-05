@@ -27,6 +27,7 @@ import android.net.LocalSocket;
 import android.os.Process;
 import android.os.SELinux;
 import android.os.SystemProperties;
+import android.os.UserHandle;
 import android.system.ErrnoException;
 import android.system.Os;
 import android.util.Log;
@@ -224,8 +225,8 @@ class ZygoteConnection {
 
             pid = Zygote.forkAndSpecialize(parsedArgs.uid, parsedArgs.gid, parsedArgs.gids,
                     parsedArgs.debugFlags, rlimits, parsedArgs.mountExternal, parsedArgs.seInfo,
-                    parsedArgs.niceName, fdsToClose, parsedArgs.instructionSet,
-                    parsedArgs.appDataDir);
+                    parsedArgs.profileOwner, parsedArgs.niceName, fdsToClose,
+                    parsedArgs.instructionSet, parsedArgs.appDataDir);
         } catch (ErrnoException ex) {
             logAndPrintError(newStderr, "Exception creating pipe", ex);
         } catch (IllegalArgumentException ex) {
@@ -345,6 +346,10 @@ class ZygoteConnection {
         boolean seInfoSpecified;
         String seInfo;
 
+        /** from --profile-owner */
+        int profileOwner = 0;
+        boolean profileOwnerSpecified;
+
         /** from all --rlimit=r,c,m */
         ArrayList<int[]> rlimits;
 
@@ -445,6 +450,14 @@ class ZygoteConnection {
                     }
                     seInfoSpecified = true;
                     seInfo = arg.substring(arg.indexOf('=') + 1);
+                } else if (arg.startsWith("--profile-owner=")) {
+                    if (profileOwnerSpecified) {
+                        throw new IllegalArgumentException(
+                                "Duplicate arg specified");
+                    }
+                    profileOwnerSpecified = true;
+                    profileOwner = Integer.parseInt(
+                            arg.substring(arg.indexOf('=') + 1));
                 } else if (arg.startsWith("--capabilities=")) {
                     if (capabilitiesSpecified) {
                         throw new IllegalArgumentException(
@@ -629,6 +642,10 @@ class ZygoteConnection {
         if (!args.gidSpecified) {
             args.gid = peer.getGid();
             args.gidSpecified = true;
+        }
+        if (!args.profileOwnerSpecified) {
+            args.profileOwner = UserHandle.getUserId(args.uid);
+            args.profileOwnerSpecified = true;
         }
     }
 

@@ -467,6 +467,7 @@ public class Process {
      * @param debugFlags Additional flags.
      * @param targetSdkVersion The target SDK version for the app.
      * @param seInfo null-ok SELinux information for the new process.
+     * @param profileOwner The user-id of the profileGroupOwner.
      * @param abi non-null the ABI this app should be started with.
      * @param instructionSet null-ok the instruction set to use.
      * @param appDataDir null-ok the data directory of the app.
@@ -483,6 +484,7 @@ public class Process {
                                   int debugFlags, int mountExternal,
                                   int targetSdkVersion,
                                   String seInfo,
+                                  int profileOwner,
                                   String abi,
                                   String instructionSet,
                                   String appDataDir,
@@ -490,7 +492,7 @@ public class Process {
         try {
             return startViaZygote(processClass, niceName, uid, gid, gids,
                     debugFlags, mountExternal, targetSdkVersion, seInfo,
-                    abi, instructionSet, appDataDir, zygoteArgs);
+                    profileOwner, abi, instructionSet, appDataDir, zygoteArgs);
         } catch (ZygoteStartFailedEx ex) {
             Log.e(LOG_TAG,
                     "Starting VM process through Zygote failed");
@@ -586,12 +588,13 @@ public class Process {
      * @param processClass Class name whose static main() to run
      * @param niceName 'nice' process name to appear in ps
      * @param uid a POSIX uid that the new process should setuid() to
-     * @param gid a POSIX gid that the new process shuold setgid() to
+     * @param gid a POSIX gid that the new process should setgid() to
      * @param gids null-ok; a list of supplementary group IDs that the
      * new process should setgroup() to.
      * @param debugFlags Additional flags.
      * @param targetSdkVersion The target SDK version for the app.
      * @param seInfo null-ok SELinux information for the new process.
+     * @param profileOwner - the user corresponding to the profileGroupOwner
      * @param abi the ABI the process should use.
      * @param instructionSet null-ok the instruction set to use.
      * @param appDataDir null-ok the data directory of the app.
@@ -606,6 +609,7 @@ public class Process {
                                   int debugFlags, int mountExternal,
                                   int targetSdkVersion,
                                   String seInfo,
+                                  final int profileOwner,
                                   String abi,
                                   String instructionSet,
                                   String appDataDir,
@@ -667,6 +671,8 @@ public class Process {
             if (seInfo != null) {
                 argsForZygote.add("--seinfo=" + seInfo);
             }
+
+            argsForZygote.add("--profile-owner=" + profileOwner);
 
             if (instructionSet != null) {
                 argsForZygote.add("--instruction-set=" + instructionSet);
