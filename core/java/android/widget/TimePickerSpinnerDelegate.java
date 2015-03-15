@@ -287,7 +287,7 @@ class TimePickerSpinnerDelegate extends TimePicker.AbstractTimePickerDelegate {
 
     private void setCurrentHour(Integer currentHour, boolean notifyTimeChanged) {
         // why was Integer used in the first place?
-        if (currentHour == null || currentHour == getCurrentHour()) {
+        if (getCurrentHour().equals(currentHour)) {
             return;
         }
         if (!is24HourView()) {
@@ -325,7 +325,7 @@ class TimePickerSpinnerDelegate extends TimePicker.AbstractTimePickerDelegate {
 
     @Override
     public void setCurrentMinute(Integer currentMinute) {
-        if (currentMinute == getCurrentMinute()) {
+        if (getCurrentMinute().equals(currentMinute)) {
             return;
         }
         mMinuteSpinner.setValue(currentMinute);
