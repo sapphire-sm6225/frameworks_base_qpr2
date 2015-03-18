@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e6bd08e7_b1e01010",
+        "filename": "core/java/android/preference/Preference.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1431,
+      "author": {
+        "id": 1044446
+      },
+      "writtenOn": "2015-03-18T19:47:14Z",
+      "side": 1,
+      "message": "TextUtils.equals(value, getPersistedString(null))",
+      "range": {
+        "startLine": 1430,
+        "startChar": 16,
+        "endLine": 1431,
+        "endChar": 68
+      },
+      "revId": "45d4c9647b8e030aa47adc8c04456d77c775c9c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
