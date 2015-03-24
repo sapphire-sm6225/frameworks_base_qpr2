@@ -16,6 +16,24 @@
       "revId": "c3e1c2148209658829e66e6f3f109d8b9227c597",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c626449c_06cf3aac",
+        "filename": "core/java/android/preference/Preference.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1428,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2015-03-24T16:05:20Z",
+      "side": 1,
+      "message": "I believe it\u0027s a bogus comment. I had left it in...\n\nI would think that pushing value \u003d\u003d null is supposed to remove the previously persisted value. That is what was happening before, also.",
+      "parentUuid": "c63d64a0_8e5edb53",
+      "revId": "c3e1c2148209658829e66e6f3f109d8b9227c597",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
