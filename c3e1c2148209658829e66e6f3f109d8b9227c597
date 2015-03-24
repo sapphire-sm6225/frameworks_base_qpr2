@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c63d64a0_8e5edb53",
+        "filename": "core/java/android/preference/Preference.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1428,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2015-03-24T09:49:51Z",
+      "side": 1,
+      "message": "what is this comment supposed to mean ? we will persist \"null\" if the persisted string for this key is non-null.",
+      "revId": "c3e1c2148209658829e66e6f3f109d8b9227c597",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
