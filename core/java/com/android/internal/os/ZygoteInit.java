@@ -465,12 +465,11 @@ public class ZygoteInit {
 
         try {
             for (String classPathElement : classPathElements) {
-                final byte dexopt = DexFile.isDexOptNeededInternal(classPathElement, "*", instructionSet,
-                        false /* defer */);
-                if (dexopt == DexFile.DEXOPT_NEEDED) {
-                    installer.dexopt(classPathElement, Process.SYSTEM_UID, false, instructionSet);
-                } else if (dexopt == DexFile.PATCHOAT_NEEDED) {
-                    installer.patchoat(classPathElement, Process.SYSTEM_UID, false, instructionSet);
+                final byte dexoptStatus = DexFile.isDexOptNeededInternal(
+                        classPathElement, "*", instructionSet, false /* defer */);
+                if (dexoptStatus != DexFile.UP_TO_DATE) {
+                    installer.dexopt(classPathElement, Process.SYSTEM_UID, false,
+                            instructionSet, dexoptStatus);
                 }
             }
         } catch (IOException ioe) {
