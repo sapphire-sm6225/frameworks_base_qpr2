@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e3d89a3c_938e8c7e",
+        "filename": "services/core/java/com/android/server/am/ActivityRecord.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 982,
+      "author": {
+        "id": 1057059
+      },
+      "writtenOn": "2015-04-01T01:05:55Z",
+      "side": 1,
+      "message": "update comment.",
+      "range": {
+        "startLine": 980,
+        "startChar": 43,
+        "endLine": 982,
+        "endChar": 29
+      },
+      "revId": "01728adb53ac5995013360ba5ef59ffaac0c6aa7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
