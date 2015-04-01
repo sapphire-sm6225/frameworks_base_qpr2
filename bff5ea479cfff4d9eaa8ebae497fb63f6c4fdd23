@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c352b622_29fc2985",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1057059
+      },
+      "writtenOn": "2015-04-01T02:01:26Z",
+      "side": 1,
+      "message": "Limit each comment lint to 70 characters or less.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 18
+      },
+      "revId": "bff5ea479cfff4d9eaa8ebae497fb63f6c4fdd23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
