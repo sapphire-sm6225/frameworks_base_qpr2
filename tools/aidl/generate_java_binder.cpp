@@ -298,6 +298,10 @@ generate_method(const method_type* method, Class* interface,
     c->statements->Add(new MethodCall(stubClass->transact_data,
             "enforceInterface", 1, new LiteralExpression("DESCRIPTOR")));
 
+    Type *trace_class = new Type("android.os", "Trace", Type::BUILT_IN, false, false, false);
+    StringLiteralExpression *trace_param = new StringLiteralExpression(method->name.data);
+    c->statements->Add(new MethodCall(trace_class, "beginSection", 1, trace_param));
+
     // args
     Variable* cl = NULL;
     VariableFactory stubArgs("_arg");
@@ -376,6 +380,10 @@ generate_method(const method_type* method, Class* interface,
 
         arg = arg->next;
     }
+
+    //end Tracing
+    c->statements->Add(new MethodCall(trace_class, "endSection"));
+
 
     // return true
     c->statements->Add(new ReturnStatement(TRUE_VALUE));
