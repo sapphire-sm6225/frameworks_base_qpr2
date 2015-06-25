@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3e856e59_d167e4cd",
+        "filename": "core/java/android/app/ApplicationPackageManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1776,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2015-06-25T09:55:58Z",
+      "side": 1,
+      "message": "The only situation where getProfiles() can return null is if the system_server is dead. the system is probably going to restart itself very soon if that\u0027s the case.\n\ndid you reproduce the problem in any other situation ?",
+      "revId": "5eef3cfeef75983830805c660ec09a10acd35b6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
