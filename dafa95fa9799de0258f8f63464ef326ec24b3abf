@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "f356b1ec_92235ab4",
+        "filename": "core/java/android/hardware/Camera.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2015-07-06T21:08:33Z",
+      "side": 1,
+      "message": "it\u0027d be fine to update to have the negative signs at usage locations. if you think that\u0027s confusing, also fine to leave in the local negated definitions and use them like in the current CL.",
+      "parentUuid": "b3219987_451cca98",
+      "revId": "dafa95fa9799de0258f8f63464ef326ec24b3abf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "334da95a_11212c30",
         "filename": "core/java/android/hardware/Camera.java",
         "patchSetId": 1
@@ -101,6 +119,24 @@
       "side": 1,
       "message": "Same question about positive/negative values (but with public EACCESS, EBUSY... constants). We would probably have to change couple of other files that use these.",
       "parentUuid": "135425e3_f0ed803e",
+      "revId": "dafa95fa9799de0258f8f63464ef326ec24b3abf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f356b1ec_b2285e91",
+        "filename": "core/java/android/hardware/camera2/utils/CameraBinderDecorator.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2015-07-06T21:08:33Z",
+      "side": 1,
+      "message": "since these don\u0027t have names that match the OS constant names, we should keep using them, so leaving them as they are in this CL is good.",
+      "parentUuid": "731ba15b_4305a644",
       "revId": "dafa95fa9799de0258f8f63464ef326ec24b3abf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
