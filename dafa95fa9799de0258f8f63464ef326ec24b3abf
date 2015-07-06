@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f356b1ec_afad59f9",
+        "filename": "core/java/android/hardware/Camera.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2015-07-06T19:58:07Z",
+      "side": 1,
+      "message": "It\u0027d probably be cleaner to use \n  import static android.system.OsConstants.*\nand remove these private statics\nand update the actual usages below to be\n-EACCESS, -ENODEV, and so on.",
+      "revId": "dafa95fa9799de0258f8f63464ef326ec24b3abf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "334da95a_11212c30",
+        "filename": "core/java/android/hardware/Camera.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2015-07-06T19:58:07Z",
+      "side": 1,
+      "message": "why do you want to replace the switch with a cascaded if/else (and everywhere else)? I don\u0027t see any obvious reason for changing this, and generally I feel the switch is easier to read.",
+      "revId": "dafa95fa9799de0258f8f63464ef326ec24b3abf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "135425e3_f0ed803e",
+        "filename": "core/java/android/hardware/camera2/utils/CameraBinderDecorator.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2015-07-06T19:58:07Z",
+      "side": 1,
+      "message": "since these have actually different names, probably should keep using them like this in the code to match the native-side naming, unlike the enums that have exactly the same names.",
+      "revId": "dafa95fa9799de0258f8f63464ef326ec24b3abf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
