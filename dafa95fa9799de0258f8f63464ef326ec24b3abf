@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b3219987_451cca98",
+        "filename": "core/java/android/hardware/Camera.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1062659
+      },
+      "writtenOn": "2015-07-06T20:27:02Z",
+      "side": 1,
+      "message": "Note that values from OsConstants are positive, while the ones defined here are negative. If we remove constant definitions, we will also have to change all usages. \n\nFor example:\nif (err \u003d\u003d EACCESS) { \nto \nif(err \u003d\u003d -EACCESS) {\n\nNot sure if this is a problem or not...",
+      "parentUuid": "f356b1ec_afad59f9",
+      "revId": "dafa95fa9799de0258f8f63464ef326ec24b3abf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "334da95a_11212c30",
         "filename": "core/java/android/hardware/Camera.java",
         "patchSetId": 1
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "d3260d9c_66d0ee3b",
+        "filename": "core/java/android/hardware/Camera.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1062659
+      },
+      "writtenOn": "2015-07-06T20:27:02Z",
+      "side": 1,
+      "message": "While previous constants\u0027 values were known during build time, OsConstants is initialized during the class load, so compiler cannot generate a switch statement.",
+      "parentUuid": "334da95a_11212c30",
+      "revId": "dafa95fa9799de0258f8f63464ef326ec24b3abf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "135425e3_f0ed803e",
         "filename": "core/java/android/hardware/camera2/utils/CameraBinderDecorator.java",
         "patchSetId": 1
@@ -47,6 +83,24 @@
       "writtenOn": "2015-07-06T19:58:07Z",
       "side": 1,
       "message": "since these have actually different names, probably should keep using them like this in the code to match the native-side naming, unlike the enums that have exactly the same names.",
+      "revId": "dafa95fa9799de0258f8f63464ef326ec24b3abf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "731ba15b_4305a644",
+        "filename": "core/java/android/hardware/camera2/utils/CameraBinderDecorator.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1062659
+      },
+      "writtenOn": "2015-07-06T20:27:02Z",
+      "side": 1,
+      "message": "Same question about positive/negative values (but with public EACCESS, EBUSY... constants). We would probably have to change couple of other files that use these.",
+      "parentUuid": "135425e3_f0ed803e",
       "revId": "dafa95fa9799de0258f8f63464ef326ec24b3abf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
