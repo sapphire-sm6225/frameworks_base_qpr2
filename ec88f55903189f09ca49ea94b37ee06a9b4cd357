@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "731ba15b_b7b77074",
+        "filename": "core/java/android/hardware/camera2/legacy/LegacyExceptionUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1062659
+      },
+      "writtenOn": "2015-07-09T13:36:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1840c241_b9e18398",
+      "range": {
+        "startLine": 64,
+        "startChar": 8,
+        "endLine": 64,
+        "endChar": 17
+      },
+      "revId": "ec88f55903189f09ca49ea94b37ee06a9b4cd357",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1867e20f_987835a1",
         "filename": "core/java/android/hardware/camera2/utils/CameraBinderDecorator.java",
         "patchSetId": 2
@@ -36,6 +60,24 @@
       "writtenOn": "2015-07-09T13:23:32Z",
       "side": 1,
       "message": "same complaint here.",
+      "revId": "ec88f55903189f09ca49ea94b37ee06a9b4cd357",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "58e87a65_6bad71f6",
+        "filename": "core/java/android/hardware/camera2/utils/CameraBinderDecorator.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1062659
+      },
+      "writtenOn": "2015-07-09T13:36:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1867e20f_987835a1",
       "revId": "ec88f55903189f09ca49ea94b37ee06a9b4cd357",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
