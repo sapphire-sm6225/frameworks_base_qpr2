@@ -257,8 +257,20 @@ public class JetPlayer
     public boolean pause() {
         return native_pauseJet();
     }
-    
-    
+
+
+    /**
+     * Set Volume the playback of the Jet segment.
+     * @hide
+     * @param leftVolume the left side volume
+     * @param rightVolume the right side volume
+     * @return true if successfully volume is set, false otherwise
+     */
+    public boolean setVolume(float leftVolume, float rightVolume) {
+        return native_setVolume(leftVolume, rightVolume);
+    }    
+
+
     /**
      * Queues the specified segment in the JET queue.
      * @param segmentNum the identifier of the segment.
@@ -546,6 +558,7 @@ public class JetPlayer
     private native final boolean native_closeJetFile();
     private native final boolean native_playJet();
     private native final boolean native_pauseJet();
+    private native final boolean native_setVolume(float leftVolume, float rightVolume);
     private native final boolean native_queueJetSegment(int segmentNum, int libNum,
             int repeatCount, int transpose, int muteFlags, byte userID);
     private native final boolean native_queueJetSegmentMuteArray(int segmentNum, int libNum, 

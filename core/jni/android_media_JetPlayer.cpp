@@ -264,6 +264,25 @@ android_media_JetPlayer_pause(JNIEnv *env, jobject thiz)
     }
 }
 
+//----------------------------------------------------------------------------
+static jboolean
+android_media_JetPlayer_setVolume(JNIEnv *env, jobject thiz, jfloat leftVolume, jfloat rightVolume)
+{
+    JetPlayer *lpJet = (JetPlayer *)env->GetLongField(
+        thiz, javaJetPlayerFields.nativePlayerInJavaObj);
+    if (lpJet == NULL) {
+        jniThrowException(env, "java/lang/IllegalStateException",
+            "Unable to retrieve JetPlayer pointer for setVolume()");
+        return JNI_FALSE;
+    }
+
+    EAS_RESULT result = lpJet->setVolume((float)leftVolume, (float)rightVolume);
+    if (result==EAS_SUCCESS) {
+        return JNI_TRUE;
+    } else {
+        return JNI_FALSE;
+    }
+}
 
 // ----------------------------------------------------------------------------
 static jboolean
@@ -500,6 +519,7 @@ static JNINativeMethod gMethods[] = {
     {"native_closeJetFile","()Z",                   (void *)android_media_JetPlayer_closeFile},
     {"native_playJet",     "()Z",                   (void *)android_media_JetPlayer_play},
     {"native_pauseJet",    "()Z",                   (void *)android_media_JetPlayer_pause},
+    {"native_setVolume",   "(FF)Z",                 (void *)android_media_JetPlayer_setVolume},
     {"native_queueJetSegment",
                            "(IIIIIB)Z",             (void *)android_media_JetPlayer_queueSegment},
     {"native_queueJetSegmentMuteArray",
