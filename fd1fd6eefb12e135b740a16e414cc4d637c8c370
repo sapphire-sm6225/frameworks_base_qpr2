@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c42ba915_89194907",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-21T02:37:03Z",
+      "side": 1,
+      "message": "We should always be suggesting the support library, unless a developer really knows what they are doing (and why it is ok to skip the support mode).\n\nAs far as improving these docs further, I think that we could probably fix a bit more here. I do think, however, that it is critical that we stop telling people to do the worst thing ever for performance (and it really is that bad - according to this doc, users of the M SDK won\u0027t have their code running on native RS until devices start actually running M).",
+      "parentUuid": "84253145_4216ac7d",
+      "range": {
+        "startLine": 219,
+        "startChar": 41,
+        "endLine": 219,
+        "endChar": 45
+      },
+      "revId": "fd1fd6eefb12e135b740a16e414cc4d637c8c370",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "048f817d_83482e34",
         "filename": "docs/html/guide/topics/renderscript/compute.jd",
         "patchSetId": 1
