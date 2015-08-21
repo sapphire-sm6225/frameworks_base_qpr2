@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "84253145_4216ac7d",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-08-21T02:30:58Z",
+      "side": 1,
+      "message": "Should we provide a more nuanced guidance here?  We\u0027re in effect suggesting to always use the support library.",
+      "range": {
+        "startLine": 219,
+        "startChar": 41,
+        "endLine": 219,
+        "endChar": 45
+      },
+      "revId": "fd1fd6eefb12e135b740a16e414cc4d637c8c370",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "048f817d_83482e34",
+        "filename": "docs/html/guide/topics/renderscript/compute.jd",
+        "patchSetId": 1
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-08-21T02:30:58Z",
+      "side": 1,
+      "message": "I see from above that it expects \"true\".  We should specify this.",
+      "range": {
+        "startLine": 223,
+        "startChar": 34,
+        "endLine": 223,
+        "endChar": 38
+      },
+      "revId": "fd1fd6eefb12e135b740a16e414cc4d637c8c370",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
