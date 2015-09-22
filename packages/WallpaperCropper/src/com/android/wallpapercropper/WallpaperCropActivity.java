@@ -551,15 +551,19 @@ public class WallpaperCropActivity extends Activity {
         }
 
         public Point getImageBounds() {
-            InputStream is = regenerateInputStream();
-            if (is != null) {
-                BitmapFactory.Options options = new BitmapFactory.Options();
-                options.inJustDecodeBounds = true;
-                BitmapFactory.decodeStream(is, null, options);
-                Utils.closeSilently(is);
-                if (options.outWidth != 0 && options.outHeight != 0) {
-                    return new Point(options.outWidth, options.outHeight);
+            InputStream is = null;
+            try {
+                is = regenerateInputStream();
+                if (is != null) {
+                    BitmapFactory.Options options = new BitmapFactory.Options();
+                    options.inJustDecodeBounds = true;
+                    BitmapFactory.decodeStream(is, null, options);
+                    if (options.outWidth != 0 && options.outHeight != 0) {
+                        return new Point(options.outWidth, options.outHeight);
+                    }
                 }
+            } finally {
+                Utils.closeSilently(is);
             }
             return null;
         }
@@ -582,15 +586,17 @@ public class WallpaperCropActivity extends Activity {
 
 
             if (mSetWallpaper && mNoCrop) {
+                InputStream is = null;
                 try {
-                    InputStream is = regenerateInputStream();
+                    is = regenerateInputStream();
                     if (is != null) {
                         wallpaperManager.setStream(is);
-                        Utils.closeSilently(is);
                     }
                 } catch (IOException e) {
                     Log.w(LOGTAG, "cannot write stream to wallpaper", e);
                     failure = true;
+                } finally {
+                    Utils.closeSilently(is);
                 }
                 return !failure;
             } else {
@@ -646,7 +652,6 @@ public class WallpaperCropActivity extends Activity {
                         return false;
                     }
                     decoder = BitmapRegionDecoder.newInstance(is, false);
-                    Utils.closeSilently(is);
                 } catch (IOException e) {
                     Log.w(LOGTAG, "cannot open region decoder for file: " + mInUri.toString(), e);
                 } finally {
