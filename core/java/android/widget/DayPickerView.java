@@ -305,6 +305,10 @@ class DayPickerView extends ListView implements AbsListView.OnScrollListener {
         mAdapter.setCalendarTextColor(colors);
     }
 
+    int getCalendarTextAppearance() {
+        return mAdapter.getCalendarTextAppearance();
+    }
+
     void setCalendarTextAppearance(int resId) {
         mAdapter.setCalendarTextAppearance(resId);
     }

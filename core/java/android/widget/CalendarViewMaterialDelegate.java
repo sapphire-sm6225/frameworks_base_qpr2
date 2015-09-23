@@ -132,12 +132,12 @@ class CalendarViewMaterialDelegate extends CalendarView.AbstractCalendarViewDele
 
     @Override
     public void setDateTextAppearance(int resourceId) {
-
+        mDayPickerView.setCalendarTextAppearance(resourceId);
     }
 
     @Override
     public int getDateTextAppearance() {
-        return 0;
+        return mDayPickerView.getCalendarTextAppearance();
     }
 
     @Override

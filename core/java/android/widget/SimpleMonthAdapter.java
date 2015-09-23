@@ -42,6 +42,7 @@ class SimpleMonthAdapter extends BaseAdapter {
     private OnDaySelectedListener mOnDaySelectedListener;
 
     private int mFirstDayOfWeek;
+    private int mCalendarTextAppearanceId;
 
     public SimpleMonthAdapter(Context context) {
         mContext = context;
@@ -88,12 +89,19 @@ class SimpleMonthAdapter extends BaseAdapter {
         mCalendarTextColors = colors;
     }
 
+    int getCalendarTextAppearance() {
+        return mCalendarTextAppearanceId;
+    }
+
     /**
      * Sets the text color, size, style, hint color, and highlight color from
      * the specified TextAppearance resource. This is mostly copied from
      * {@link TextView#setTextAppearance(Context, int)}.
      */
     void setCalendarTextAppearance(int resId) {
+        if (mCalendarTextAppearanceId == resId) {
+            return;
+        }
         final TypedArray a = mContext.obtainStyledAttributes(resId, R.styleable.TextAppearance);
 
         final ColorStateList textColor = a.getColorStateList(R.styleable.TextAppearance_textColor);
@@ -101,9 +109,8 @@ class SimpleMonthAdapter extends BaseAdapter {
             mCalendarTextColors = textColor;
         }
 
-        // TODO: Support font size, etc.
-
         a.recycle();
+        mCalendarTextAppearanceId = resId;
     }
 
     @Override
@@ -146,6 +153,9 @@ class SimpleMonthAdapter extends BaseAdapter {
 
             if (mCalendarTextColors != null) {
                 v.setTextColor(mCalendarTextColors);
+            }
+            if (mCalendarTextAppearanceId != 0) {
+                v.setDateTextAppearance(mCalendarTextAppearanceId);
             }
         }
 
