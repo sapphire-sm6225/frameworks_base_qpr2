@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ee616dea_158f3723",
+        "filename": "services/core/java/com/android/server/pm/Installer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1060678
+      },
+      "writtenOn": "2015-09-25T20:52:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ae5bf53d_86b2df64",
+      "range": {
+        "startLine": 35,
+        "startChar": 7,
+        "endLine": 36,
+        "endChar": 49
+      },
+      "revId": "6a704afee5e4f738f2df637b6d384e2e7e9ea9e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0e5fa128_51a5c3a4",
         "filename": "services/core/java/com/android/server/pm/Installer.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2015-09-25T17:34:24Z",
       "side": 1,
       "message": "You like to leave bit zero unused? Intentional?",
+      "range": {
+        "startLine": 38,
+        "startChar": 55,
+        "endLine": 38,
+        "endChar": 56
+      },
+      "revId": "6a704afee5e4f738f2df637b6d384e2e7e9ea9e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e5fa128_31c6cf36",
+        "filename": "services/core/java/com/android/server/pm/Installer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1060678
+      },
+      "writtenOn": "2015-09-25T20:52:47Z",
+      "side": 1,
+      "message": "y. following pattern in other flags constants",
+      "parentUuid": "0e5fa128_51a5c3a4",
       "range": {
         "startLine": 38,
         "startChar": 55,
