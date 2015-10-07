@@ -6361,6 +6361,8 @@ public class PhoneWindowManager implements WindowManagerPolicy {
             intent = new Intent(intent);
             intent.setClassName(ai.packageName, ai.name);
             return intent;
+        } else if (info != null) {
+            return intent;
         }
 
         return null;
