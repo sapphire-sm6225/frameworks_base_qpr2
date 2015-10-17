@@ -47,7 +47,11 @@ easier.
          Everywhere</a>.</p>
          <p>Styles used by the DeviceDefault theme are named using the convention
          Type.DeviceDefault.Etc (for example, {@code Widget.DeviceDefault.Button} and
-         {@code TextAppearance.DeviceDefault.Widget.PopupMenu.Large}).</p>
+         {@code TextAppearance.DeviceDefault.Widget.PopupMenu.Large}).Platform
+         developers are expected to retain the same style names and not to introduce
+         new style names like inherited styles like Widget.DeviceDefault.Button.Tiny etc.
+         This is because the existing device default style names are a part of the
+         public sdk</p>
           -->
     <style name="Theme.DeviceDefault" parent="Theme.Material" >
         <!-- Text styles -->
