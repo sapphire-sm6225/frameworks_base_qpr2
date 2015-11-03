@@ -22,6 +22,30 @@
       "revId": "fce33d58d87fd494686aae4e21332b58ec260b73",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16d0aae3_ac55a346",
+        "filename": "services/core/java/com/android/server/pm/DefaultPermissionGrantPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 673,
+      "author": {
+        "id": 1003338
+      },
+      "writtenOn": "2015-11-03T19:35:20Z",
+      "side": 1,
+      "message": "This is handled by getSystemPackageLPr() which calls isSysComponentOrPersistentPlatformSignedPrivAppLPr which returns true since the chooser is a system component and as a result getSystemPackageLPr returns null.",
+      "parentUuid": "56722192_a8956340",
+      "range": {
+        "startLine": 673,
+        "startChar": 85,
+        "endLine": 673,
+        "endChar": 87
+      },
+      "revId": "fce33d58d87fd494686aae4e21332b58ec260b73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
