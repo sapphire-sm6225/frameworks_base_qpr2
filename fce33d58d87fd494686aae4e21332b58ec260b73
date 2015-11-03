@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "56722192_a8956340",
+        "filename": "services/core/java/com/android/server/pm/DefaultPermissionGrantPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 673,
+      "author": {
+        "id": 1006484
+      },
+      "writtenOn": "2015-11-03T17:51:04Z",
+      "side": 1,
+      "message": "What about the case that resolveIntent returns ResolverActivity (there is more than one activity with the same priority and no prefer is set)?\nIt\u0027s better to call findPreferredActivity after queryIntent and do corresponding handle if it does not return null.",
+      "range": {
+        "startLine": 673,
+        "startChar": 85,
+        "endLine": 673,
+        "endChar": 87
+      },
+      "revId": "fce33d58d87fd494686aae4e21332b58ec260b73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
