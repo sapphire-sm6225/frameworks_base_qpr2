@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "56278298_ef9911ef",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 693,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2015-11-19T14:09:16Z",
+      "side": 1,
+      "message": "The name is too long and will be ignored. The limit is 32 characters.\n\nbionic/libc/include/sys/system_properties.h\n#define PROP_NAME_MAX   32\n#define PROP_VALUE_MAX  92",
+      "range": {
+        "startLine": 693,
+        "startChar": 24,
+        "endLine": 693,
+        "endChar": 61
+      },
+      "revId": "edbfee2dc9165ab651666f5e8fa04d620de0efc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
