@@ -1982,6 +1982,10 @@ public class PhoneStatusBar extends BaseStatusBar implements DemoMode,
     @Override  // UnlockMethodCache.OnUnlockMethodChangedListener
     public void onUnlockMethodStateChanged() {
         logStateToEventlog();
+
+        updatePublicMode();
+        updateStackScrollerState(false);
+        updateNotifications();
     }
 
     @Override
@@ -3609,8 +3613,7 @@ public class PhoneStatusBar extends BaseStatusBar implements DemoMode,
 
     private void updatePublicMode() {
         setLockscreenPublicMode(
-                mStatusBarKeyguardViewManager.isShowing() && mStatusBarKeyguardViewManager
-                        .isSecure(mCurrentUserId));
+                mStatusBarKeyguardViewManager.isShowing() && isKeyguardCurrentlySecure());
     }
 
     private void updateKeyguardState(boolean goingToFullShade, boolean fromShadeLocked) {
