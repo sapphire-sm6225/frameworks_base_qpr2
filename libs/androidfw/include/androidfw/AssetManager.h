@@ -228,7 +228,13 @@ private:
     const ResTable* getResTable(bool required = true) const;
     void setLocaleLocked(const char* locale);
     void updateResourceParamsLocked() const;
-    bool appendPathToResTable(const asset_path& ap, bool appAsLib=false) const;
+    /*
+     * An item of mAssetPaths can be passed to ap parameter of this method.
+     * Meanwhile, this method might extend capacity of mAssetPaths vector and relocate items.
+     * If a reference of mAssetPaths item is passed, it points to invalid address.
+     * Call by value parameter is used.
+     */
+    bool appendPathToResTable(const asset_path ap, bool appAsLib=false) const;
 
     Asset* openIdmapLocked(const struct asset_path& ap) const;
 
