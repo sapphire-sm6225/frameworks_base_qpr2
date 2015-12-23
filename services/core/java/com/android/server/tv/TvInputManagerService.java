@@ -107,8 +107,10 @@ public final class TvInputManagerService extends SystemService {
     private static final String TAG = "TvInputManagerService";
 
     // Pattern for selecting the DVB frontend devices from the list of files in the /dev directory.
+    private static final Pattern sAdapterDirectoryPattern =
+            Pattern.compile("^adapter([0-9]+)$");
     private static final Pattern sFrontEndDevicePattern =
-            Pattern.compile("^dvb([0-9]+)\\.frontend([0-9]+)$");
+            Pattern.compile("^frontend([0-9]+)$");
 
     private final Context mContext;
     private final TvInputHardwareManager mTvInputHardwareManager;
@@ -1540,13 +1542,19 @@ public final class TvInputManagerService extends SystemService {
             final long identity = Binder.clearCallingIdentity();
             try {
                 ArrayList<DvbDeviceInfo> deviceInfos = new ArrayList<>();
-                File devDirectory = new File("/dev");
-                for (String fileName : devDirectory.list()) {
-                    Matcher matcher = sFrontEndDevicePattern.matcher(fileName);
-                    if (matcher.find()) {
-                        int adapterId = Integer.parseInt(matcher.group(1));
-                        int deviceId = Integer.parseInt(matcher.group(2));
-                        deviceInfos.add(new DvbDeviceInfo(adapterId, deviceId));
+                File dvbDirectory = new File("/dev/dvb");
+                for (String dirName : dvbDirectory.list()) {
+                    Matcher adapter = sAdapterDirectoryPattern.matcher(dirName);
+                    if (adapter.find()) {
+                        int adapterId = Integer.parseInt(adapter.group(1));
+                        File adapterDirectory = new File("/dev/dvb/" + adapter.group());
+                        for (String fileName : adapterDirectory.list()) {
+                            Matcher matcher = sFrontEndDevicePattern.matcher(fileName);
+                            if (matcher.find()) {
+                                int deviceId = Integer.parseInt(matcher.group(1));
+                                deviceInfos.add(new DvbDeviceInfo(adapterId, deviceId));
+                            }
+                        }
                     }
                 }
                 return Collections.unmodifiableList(deviceInfos);
@@ -1568,15 +1576,15 @@ public final class TvInputManagerService extends SystemService {
                 String deviceFileName;
                 switch (device) {
                     case TvInputManager.DVB_DEVICE_DEMUX:
-                        deviceFileName = String.format("/dev/dvb%d.demux%d", info.getAdapterId(),
+                        deviceFileName = String.format("/dev/dvb/adapter%d/demux%d", info.getAdapterId(),
                                 info.getDeviceId());
                         break;
                     case TvInputManager.DVB_DEVICE_DVR:
-                        deviceFileName = String.format("/dev/dvb%d.dvr%d", info.getAdapterId(),
+                        deviceFileName = String.format("/dev/dvb/adapter%d/dvr%d", info.getAdapterId(),
                                 info.getDeviceId());
                         break;
                     case TvInputManager.DVB_DEVICE_FRONTEND:
-                        deviceFileName = String.format("/dev/dvb%d.frontend%d", info.getAdapterId(),
+                        deviceFileName = String.format("/dev/dvb/adapter%d/frontend%d", info.getAdapterId(),
                                 info.getDeviceId());
                         break;
                     default:
