@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e2b0b90b_7043968b",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 274,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2016-02-23T22:26:21Z",
+      "side": 1,
+      "message": "line too long",
+      "range": {
+        "startLine": 274,
+        "startChar": 0,
+        "endLine": 274,
+        "endChar": 122
+      },
+      "revId": "709a8940ec27b1ab0e1717e5d3f9dcb67e3b028e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a29b218c_98575b2f",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 284,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2016-02-23T22:26:21Z",
+      "side": 1,
+      "message": "lines too long",
+      "range": {
+        "startLine": 284,
+        "startChar": 0,
+        "endLine": 284,
+        "endChar": 135
+      },
+      "revId": "709a8940ec27b1ab0e1717e5d3f9dcb67e3b028e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
