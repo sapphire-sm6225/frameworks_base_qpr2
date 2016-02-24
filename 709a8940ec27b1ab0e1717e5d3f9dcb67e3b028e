@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "c20f35b0_eab8c741",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2016-02-24T00:49:14Z",
+      "side": 1,
+      "message": "This code is the same as the code in onAppAdded above. Please factor it out to a common function. Perhaps something like this:\n\n    Boolean highestPermissionForApp(Boolean currentPermission, String name) {\n        if (currentPermission) {\n            return true;\n        }\n        try {\n            PackageInfo app \u003d ...\n            boolean isNetwork \u003d ...\n            boolean isSystem \u003d ...\n            if (isNetwork || isSystem) {\n                currentPermission \u003d isSystem;\n            }\n        } catch (NameNotFoundException e) {\n            // App not found.\n            loge(...);\n        }\n        return currentPermission;\n    }",
+      "range": {
+        "startLine": 268,
+        "startChar": 0,
+        "endLine": 273,
+        "endChar": 21
+      },
+      "revId": "709a8940ec27b1ab0e1717e5d3f9dcb67e3b028e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e2b0b90b_7043968b",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 3
