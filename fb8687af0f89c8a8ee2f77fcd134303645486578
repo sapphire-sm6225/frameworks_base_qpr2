@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "77172dd9_78a0416b",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2016-03-09T13:41:42Z",
+      "side": 1,
+      "message": "I think you can simplify the code by making these be Booleans, like so:\n\n    private static final Boolean SYSTEM \u003d true;\n    private static final Boolean NETWORK \u003d false;",
+      "range": {
+        "startLine": 58,
+        "startChar": 33,
+        "endLine": 58,
+        "endChar": 47
+      },
+      "revId": "fb8687af0f89c8a8ee2f77fcd134303645486578",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "77172dd9_58a3fd78",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2016-03-09T13:41:42Z",
+      "side": 1,
+      "message": "Suggest:\n\n    if (currentPermission \u003d\u003d Boolean.TRUE) {\n        return currentPermission;\n    }\n\nor, better, if you make SYSTEM be a Boolean:\n\n    if (currentPermission \u003d\u003d SYSTEM) {\n        return currentPermission;\n    }",
+      "range": {
+        "startLine": 231,
+        "startChar": 8,
+        "endLine": 231,
+        "endChar": 61
+      },
+      "revId": "fb8687af0f89c8a8ee2f77fcd134303645486578",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "77172dd9_18ad8562",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2016-03-09T13:41:42Z",
+      "side": 1,
+      "message": "Can you move this comment two lines earlier, just before the call to highestPermissionForApp? I think it\u0027s misleading here.",
+      "range": {
+        "startLine": 256,
+        "startChar": 12,
+        "endLine": 257,
+        "endChar": 91
+      },
+      "revId": "fb8687af0f89c8a8ee2f77fcd134303645486578",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "77172dd9_78c7e10f",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2016-03-09T13:41:42Z",
+      "side": 1,
+      "message": "I\u0027m not sure I\u0027m following the code correctly because the flow seems a bit complicated. I find the following code clearer. Does it do what you want?\n\n\n    Boolean permission \u003d null;\n    if (packages !\u003d null \u0026\u0026 packages.length \u003e 0) {\n        for (String name : packages) {\n            permission \u003d highestPermissionForApp(permission, name);\n            if (permission \u003d\u003d SYSTEM) {\n                // An app with this UID still has the SYSTEM permission.\n                // Therefore, this UID must already have the SYSTEM permission.\n                // Nothing to do.\n                return;\n            }\n        }\n    }\n\n    if (permission \u003d\u003d mApps.get(appUid)) {\n        // The permissions of this UID have not changed. Nothing to do.\n        return;\n    } else if (permission !\u003d null) {\n        mApps.put(appUid, permission);\n        apps.put(appUid, permission);\n        update(mUsers, apps, true);\n    } else {\n        mApps.remove(appUid);\n        apps.put(appUid, NETWORK);  // doesn\u0027t matter which permission we pick here\n        update(mUsers, apps, false);\n    }",
+      "range": {
+        "startLine": 274,
+        "startChar": 8,
+        "endLine": 300,
+        "endChar": 36
+      },
+      "revId": "fb8687af0f89c8a8ee2f77fcd134303645486578",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
