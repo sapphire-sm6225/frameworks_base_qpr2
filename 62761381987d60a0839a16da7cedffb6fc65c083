@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "37793574_56e554f0",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2016-03-11T05:58:56Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 235,
+        "startChar": 12,
+        "endLine": 235,
+        "endChar": 23
+      },
+      "revId": "62761381987d60a0839a16da7cedffb6fc65c083",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37793574_76e250eb",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2016-03-11T05:58:56Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 236,
+        "startChar": 12,
+        "endLine": 236,
+        "endChar": 19
+      },
+      "revId": "62761381987d60a0839a16da7cedffb6fc65c083",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37793574_960d2c8f",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2016-03-11T05:58:56Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 237,
+        "startChar": 12,
+        "endLine": 237,
+        "endChar": 19
+      },
+      "revId": "62761381987d60a0839a16da7cedffb6fc65c083",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37793574_b61228a8",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 274,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2016-03-11T05:58:56Z",
+      "side": 1,
+      "message": "Where does this variable get defined?",
+      "range": {
+        "startLine": 274,
+        "startChar": 12,
+        "endLine": 274,
+        "endChar": 20
+      },
+      "revId": "62761381987d60a0839a16da7cedffb6fc65c083",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
