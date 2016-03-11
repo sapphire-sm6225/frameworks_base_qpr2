@@ -22,6 +22,30 @@
       "revId": "b8998c920a26f0ceb88244a9c09d9c16fabb37cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37793574_762330ee",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2016-03-11T08:22:03Z",
+      "side": 1,
+      "message": "I think you can fix this like so:\n\n    private static final Boolean SYSTEM \u003d Boolean.TRUE;\n    private static final boolean NETWORK \u003d Boolean.FALSE;",
+      "parentUuid": "37793574_162cbcdf",
+      "range": {
+        "startLine": 231,
+        "startChar": 12,
+        "endLine": 231,
+        "endChar": 39
+      },
+      "revId": "b8998c920a26f0ceb88244a9c09d9c16fabb37cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
