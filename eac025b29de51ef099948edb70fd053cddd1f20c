@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "37793574_f691003c",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2016-03-11T08:32:58Z",
+      "side": 1,
+      "message": "I know I suggested this name, but could you change it to highestPermissionForUid? I think that\u0027s a more accurate name.",
+      "range": {
+        "startLine": 230,
+        "startChar": 20,
+        "endLine": 230,
+        "endChar": 43
+      },
+      "revId": "eac025b29de51ef099948edb70fd053cddd1f20c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
