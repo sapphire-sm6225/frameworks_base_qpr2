@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "37793574_162cbcdf",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2016-03-11T08:17:46Z",
+      "side": 1,
+      "message": "I think this will throw a NullPointerException if currentPermission is null.\n\nHave you tested this code?",
+      "range": {
+        "startLine": 231,
+        "startChar": 12,
+        "endLine": 231,
+        "endChar": 39
+      },
+      "revId": "b8998c920a26f0ceb88244a9c09d9c16fabb37cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
