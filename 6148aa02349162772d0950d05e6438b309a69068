@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "37793574_39744bd4",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1777,
+      "author": {
+        "id": 1043980
+      },
+      "writtenOn": "2016-03-16T12:00:42Z",
+      "side": 1,
+      "message": "This is as per Android coding guidelines defined in https://source.android.com/source/code-style.html\n\nWe require braces around the statements for a conditional. Exception: If the entire conditional (the condition and the body) fit on one line, you may (but are not obligated to) put it all on one line. For example, this is acceptable:\n\nif (condition) {\n    body();\n}\nand this is acceptable:\n\nif (condition)\n    body();  // bad!\n\nIS this changed now ?",
+      "parentUuid": "37cbf5e3_7514f2cf",
+      "range": {
+        "startLine": 1775,
+        "startChar": 53,
+        "endLine": 1777,
+        "endChar": 9
+      },
+      "revId": "6148aa02349162772d0950d05e6438b309a69068",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37cbf5e3_5511f6dd",
         "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
         "patchSetId": 3
@@ -36,6 +60,30 @@
       "writtenOn": "2016-03-15T21:31:49Z",
       "side": 1,
       "message": "add space after //",
+      "range": {
+        "startLine": 1779,
+        "startChar": 14,
+        "endLine": 1779,
+        "endChar": 15
+      },
+      "revId": "6148aa02349162772d0950d05e6438b309a69068",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37793574_598107e9",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1779,
+      "author": {
+        "id": 1043980
+      },
+      "writtenOn": "2016-03-16T12:00:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37cbf5e3_5511f6dd",
       "range": {
         "startLine": 1779,
         "startChar": 14,
