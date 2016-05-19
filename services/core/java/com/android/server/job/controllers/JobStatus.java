@@ -209,9 +209,17 @@ public class JobStatus {
     public synchronized boolean isReady() {
         // Deadline constraint trumps other constraints
         // AppNotIdle implicit constraint trumps all!
-        return (isConstraintsSatisfied()
+        return ((hasConstraints() && isConstraintsSatisfied())
                     || (hasDeadlineConstraint() && deadlineConstraintSatisfied.get()))
                 && appNotIdleConstraintSatisfied.get();
+    }
+
+    private synchronized boolean hasConstraints() {
+        return hasChargingConstraint()
+                || hasTimingDelayConstraint()
+                || hasConnectivityConstraint()
+                || hasUnmeteredConstraint()
+                || hasIdleConstraint();
     }
 
     /**
