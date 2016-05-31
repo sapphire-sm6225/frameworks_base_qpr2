@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "996dc1ef_5aeb7586",
+        "filename": "core/java/android/content/ContentResolver.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1043718
+      },
+      "writtenOn": "2016-05-31T17:02:49Z",
+      "side": 1,
+      "message": "nit: line length",
+      "revId": "aa582f47c665c248b5231fcae0cfac3d42ae5866",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
