@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fd76b211_46ea927c",
+        "filename": "packages/SystemUI/res/values/config.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1097598
+      },
+      "writtenOn": "2016-07-04T09:24:04Z",
+      "side": 1,
+      "message": "It seems a lot of different changes a lumped together in one configuration flag. The following changes are done with this flag.\n\nRat icon ‘E’/’3G’ is replaced with ‘E’ for EDGE\nRat icon ‘3G’ is replaced with ‘3G+’ for HSDPA\nRat icon ‘3G’ is replaced with ‘3G+’ for HSUPA\nRat icon ‘3G’ is replaced with ‘3G+’ for HSPA\nRat icon ‘3G’ is replaced with ‘H+’ for HSPAP\n\nThis setting also changes the behavior of the LTE-icon and overrides the behavior of show4gForLte (see separate comment in MobileSignalController.java)\n\nAt Sony we have all these requirements from a lot of different operators. However, most operators do not require exactly this setup. We propose a more flexible solution where each of the changes above is configured with a different flag.  We suggest using three separate flags:\n\nuse_e_for_edge:\nRat icon ‘G’ is replaced with ‘E’ for EDGE\n\nuse_3gp_for_hspa:\nRat icon ‘3G’ is replaced with ‘3G+’ for HSDPA\nRat icon ‘3G’ is replaced with ‘3G+’ for HSUPA\nRat icon ‘3G’ is replaced with ‘3G+’ for HSPA\n\nuse_hplus_for_hspap:\nRat icon ‘3G’ is replaced with ‘H+’ for HSPAP”",
+      "range": {
+        "startLine": 297,
+        "startChar": 15,
+        "endLine": 297,
+        "endChar": 39
+      },
+      "revId": "771bdc1a3786ec1ddcabcaf35a6d888ce6b6dd13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd76b211_a600a633",
+        "filename": "packages/SystemUI/res/values/config.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1097598
+      },
+      "writtenOn": "2016-07-04T09:24:04Z",
+      "side": 1,
+      "message": "Please explain how this setting works. If we understand this setting correctly it will show both a RAT-icon and a roaming icon. However we not understand how you prevent the RAT-icon and the roaming from overlapping. Do you not need to use a different layout for these icons when this setting is enabled?\n\nAlso, it seems we are now contributing the same feature in the following gerrit. Thus, could you remove \"show_roaming_and_network_icons\" feature from this gerrit, if you agree?\nhttps://android-review.googlesource.com/#/c/240181/",
+      "range": {
+        "startLine": 300,
+        "startChar": 16,
+        "endLine": 300,
+        "endChar": 46
+      },
+      "revId": "771bdc1a3786ec1ddcabcaf35a6d888ce6b6dd13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd76b211_26f59659",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/policy/MobileSignalController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1097598
+      },
+      "writtenOn": "2016-07-04T09:24:04Z",
+      "side": 1,
+      "message": "Please explain Line 211 to 214 further. It seems that these lines undoes the effect of show4gForLte (line 206 to 209). The LTE-icon will be changed here with no regard to the setting of show4gForLte.",
+      "revId": "771bdc1a3786ec1ddcabcaf35a6d888ce6b6dd13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
