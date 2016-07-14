@@ -95,6 +95,13 @@ public class CarrierConfigManager {
     public static final String
             KEY_ENABLE_DIALER_KEY_VIBRATION_BOOL = "enable_dialer_key_vibration_bool";
 
+    /**
+     * If true, HD audio quality is set to connection when AMR-WB codec is used for voice call.
+     * This causes UI to display HD audio indicator even in CS call.
+     * @hide
+     */
+    public static final String KEY_ENABLE_HD_AUDIO_FOR_CS_BOOL = "enable_hd_audio_for_cs_bool";
+
     /** Flag indicating if dtmf tone type is enabled */
     public static final String KEY_DTMF_TYPE_ENABLED_BOOL = "dtmf_type_enabled_bool";
 
@@ -533,6 +540,7 @@ public class CarrierConfigManager {
         sDefaults.putBoolean(KEY_DISABLE_CDMA_ACTIVATION_CODE_BOOL, false);
         sDefaults.putBoolean(KEY_DTMF_TYPE_ENABLED_BOOL, false);
         sDefaults.putBoolean(KEY_ENABLE_DIALER_KEY_VIBRATION_BOOL, true);
+        sDefaults.putBoolean(KEY_ENABLE_HD_AUDIO_FOR_CS_BOOL, false);
         sDefaults.putBoolean(KEY_HAS_IN_CALL_NOISE_SUPPRESSION_BOOL, false);
         sDefaults.putBoolean(KEY_HIDE_CARRIER_NETWORK_SETTINGS_BOOL, false);
         sDefaults.putBoolean(KEY_HIDE_SIM_LOCK_SETTINGS_BOOL, false);
