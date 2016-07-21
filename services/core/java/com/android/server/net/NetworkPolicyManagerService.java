@@ -3232,6 +3232,18 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
         }
     }
 
+    private void dumpPackageNamesForUid(IndentingPrintWriter fout, int uid) {
+        final String[] packageNames = mContext.getPackageManager().getPackagesForUid(uid);
+        if (packageNames != null) {
+            fout.print(" packageNames=");
+            for (final String packageName : packageNames) {
+                fout.print("[");
+                fout.print(packageName);
+                fout.print("]");
+            }
+        }
+    }
+
     @Override
     protected void dump(FileDescriptor fd, PrintWriter writer, String[] args) {
         if (!DumpUtils.checkDumpPermission(mContext, TAG, writer)) return;
@@ -3362,8 +3374,10 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
                     fout.println("Default restrict background whitelist uids revoked by users:");
                     fout.increaseIndent();
                     for (int i = 0; i < size; i++) {
+                        final int uid = mRestrictBackgroundWhitelistRevokedUids.keyAt(i);
                         fout.print("UID=");
-                        fout.print(mRestrictBackgroundWhitelistRevokedUids.keyAt(i));
+                        fout.print(uid);
+                        dumpPackageNamesForUid(fout, uid);
                         fout.println();
                     }
                     fout.decreaseIndent();
@@ -3408,6 +3422,7 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
                     final int uidRules = mUidRules.get(uid, RULE_NONE);
                     fout.print(" rules=");
                     fout.print(uidRulesToString(uidRules));
+                    dumpPackageNamesForUid(fout, uid);
                     fout.println();
                 }
                 fout.decreaseIndent();
