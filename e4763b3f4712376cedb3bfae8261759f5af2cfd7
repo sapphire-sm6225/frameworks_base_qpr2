@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "af6fa1aa_d4b31c52",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1097598
+      },
+      "writtenOn": "2016-08-01T05:49:59Z",
+      "side": 1,
+      "message": "Please remove this, because this feature is no longer relevant to this carrier config.",
+      "range": {
+        "startLine": 7,
+        "startChar": 32,
+        "endLine": 7,
+        "endChar": 45
+      },
+      "revId": "e4763b3f4712376cedb3bfae8261759f5af2cfd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "af6fa1aa_14be7418",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1097598
+      },
+      "writtenOn": "2016-08-01T05:49:59Z",
+      "side": 1,
+      "message": "You do not have to put line feed before \"a default value\", because the length of comment does not exceed 72 characters.\n\nThis is not mandatory, but just recommend to supply some more useful description about functionality like below.\n\n\u003e This carrier config provides user with option for dialing FDN contact directly via pop-up. The default value is false.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 15
+      },
+      "revId": "e4763b3f4712376cedb3bfae8261759f5af2cfd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
