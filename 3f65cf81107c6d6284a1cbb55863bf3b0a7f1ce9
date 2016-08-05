@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "145606ee_a922b1be",
+        "filename": "cmds/am/src/com/android/commands/am/Am.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1269,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2016-08-05T01:27:15Z",
+      "side": 1,
+      "message": "Line too long.",
+      "range": {
+        "startLine": 1269,
+        "startChar": 100,
+        "endLine": 1269,
+        "endChar": 102
+      },
+      "revId": "3f65cf81107c6d6284a1cbb55863bf3b0a7f1ce9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "145606ee_891ecd6e",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 19700,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2016-08-05T01:27:15Z",
+      "side": 1,
+      "message": "?",
+      "range": {
+        "startLine": 19700,
+        "startChar": 21,
+        "endLine": 19700,
+        "endChar": 24
+      },
+      "revId": "3f65cf81107c6d6284a1cbb55863bf3b0a7f1ce9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "145606ee_49fb0517",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 19754,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2016-08-05T01:27:15Z",
+      "side": 1,
+      "message": "Remove empty line.",
+      "range": {
+        "startLine": 19754,
+        "startChar": 0,
+        "endLine": 19754,
+        "endChar": 0
+      },
+      "revId": "3f65cf81107c6d6284a1cbb55863bf3b0a7f1ce9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
