@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "99478f8f_5b3ec370",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2016-08-09T09:46:59Z",
+      "side": 1,
+      "message": "ER: I note that \n/tools/loganalysis/src/com/android/loganalysis/parser/LogcatParser.java\nduplicates the \"FATAL EXCEPTION\" string but I don\u0027t even know how to check that code out so I can add it to this CL. What\u0027s the magic incantation to add that git repository to what my repo tracks?",
+      "revId": "dd8c09f5ec1b097a9fc88f76bc96e74e7914833f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99478f8f_bb3267a1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2016-08-09T09:46:59Z",
+      "side": 1,
+      "message": "any suggestions for what tests to run?",
+      "range": {
+        "startLine": 26,
+        "startChar": 6,
+        "endLine": 26,
+        "endChar": 13
+      },
+      "revId": "dd8c09f5ec1b097a9fc88f76bc96e74e7914833f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
