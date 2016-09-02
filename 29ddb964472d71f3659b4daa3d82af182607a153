@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b1be3135_921702b3",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 516,
+      "author": {
+        "id": 1043929
+      },
+      "writtenOn": "2016-09-02T03:34:16Z",
+      "side": 1,
+      "message": "don\u0027t name the key this way, put the verb first, like\nsupport_direct_fdn_dialing",
+      "range": {
+        "startLine": 516,
+        "startChar": 31,
+        "endLine": 516,
+        "endChar": 67
+      },
+      "revId": "29ddb964472d71f3659b4daa3d82af182607a153",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
