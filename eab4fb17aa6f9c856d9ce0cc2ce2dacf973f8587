@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3642374d_727d7677",
+        "filename": "services/core/java/com/android/server/pm/PackageDexOptimizer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2016-09-03T00:43:55Z",
+      "side": 1,
+      "message": "Line too long.",
+      "range": {
+        "startLine": 178,
+        "startChar": 100,
+        "endLine": 178,
+        "endChar": 104
+      },
+      "revId": "eab4fb17aa6f9c856d9ce0cc2ce2dacf973f8587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
