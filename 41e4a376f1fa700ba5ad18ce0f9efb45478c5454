@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b6ff0722_fbb70fd4",
+        "filename": "services/core/java/com/android/server/pm/PackageDexOptimizer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2016-09-04T12:30:32Z",
+      "side": 1,
+      "message": "this line split looks pretty bad",
+      "range": {
+        "startLine": 178,
+        "startChar": 8,
+        "endLine": 179,
+        "endChar": 21
+      },
+      "revId": "41e4a376f1fa700ba5ad18ce0f9efb45478c5454",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
