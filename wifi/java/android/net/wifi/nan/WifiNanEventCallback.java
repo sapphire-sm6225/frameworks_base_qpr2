@@ -63,7 +63,7 @@ public class WifiNanEventCallback {
      * {@link WifiNanManager#connect(android.os.Handler, WifiNanEventCallback)}
      * is completed and that we can now start discovery sessions or connections.
      */
-    public void onConnectSuccess() {
+    public void onConnectSuccess(WifiNanSession session) {
         /* empty */
     }
 

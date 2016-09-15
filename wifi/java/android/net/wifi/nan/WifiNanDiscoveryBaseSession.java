@@ -68,7 +68,10 @@ public class WifiNanDiscoveryBaseSession {
 
     /** @hide */
     public WifiNanDiscoveryBaseSession(WifiNanManager manager, int sessionId) {
-        if (VDBG) Log.v(TAG, "New client created: manager=" + manager + ", sessionId=" + sessionId);
+        if (VDBG) {
+            Log.v(TAG, "New discovery session created: manager=" + manager + ", sessionId="
+                    + sessionId);
+        }
 
         mMgr = new WeakReference<>(manager);
         mSessionId = sessionId;

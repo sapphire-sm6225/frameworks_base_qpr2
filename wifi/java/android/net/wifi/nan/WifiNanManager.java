@@ -122,8 +122,6 @@ public class WifiNanManager {
     private static final boolean DBG = false;
     private static final boolean VDBG = false; // STOPSHIP if true
 
-    private static final int INVALID_CLIENT_ID = 0;
-
     /**
      * Keys used to generate a Network Specifier for the NAN network request. The network specifier
      * is formatted as a JSON string.
@@ -396,27 +394,13 @@ public class WifiNanManager {
         mCloseGuard.open("disconnect");
     }
 
-    /**
-     * Disconnect from the Wi-Fi NAN service and, if no other applications are connected to NAN,
-     * also disconnect from the NAN cluster. This method destroys all outstanding operations -
-     * i.e. all publish and subscribes are terminated, and any outstanding data-links are
-     * shut-down. However, it is good practice to terminate these discovery sessions and
-     * connections explicitly before a disconnect.
-     * <p>
-     * An application may re-connect after a disconnect using
-     * {@link WifiNanManager#connect(Handler, WifiNanEventCallback)} .
-     */
-    public void disconnect() {
+    /** @hide */
+    public void disconnect(int clientId) {
         if (VDBG) Log.v(TAG, "disconnect()");
 
         IBinder binder;
         int clientId;
         synchronized (mLock) {
-            if (mClientId == INVALID_CLIENT_ID) {
-                Log.w(TAG, "disconnect(): called with invalid client ID - not connected first?");
-                return;
-            }
-
             binder = mBinder;
             clientId = mClientId;
 
@@ -443,31 +427,7 @@ public class WifiNanManager {
         }
     }
 
-    /**
-     * Issue a request to the NAN service to create a new NAN publish discovery session, using
-     * the specified {@code publishConfig} configuration. The results of the publish operation
-     * are routed to the callbacks of {@link WifiNanDiscoverySessionCallback}:
-     * <ul>
-     *     <li>{@link WifiNanDiscoverySessionCallback#onPublishStarted(WifiNanPublishDiscoverySession)}
-     *     is called when the publish session is created and provides a handle to the session.
-     *     Further operations on the publish session can be executed on that object.
-     *     <li>{@link WifiNanDiscoverySessionCallback#onSessionConfigFail(int)} is called if the
-     *     publish operation failed.
-     * </ul>
-     * <p>
-     * Other results of the publish session operations will also be routed to callbacks
-     * on the {@code callback} object. The resulting publish session can be modified using
-     * {@link WifiNanPublishDiscoverySession#updatePublish(PublishConfig)}.
-     * <p>
-     *      An application must use the {@link WifiNanDiscoveryBaseSession#terminate()} to
-     *      terminate the publish discovery session once it isn't needed. This will free
-     *      resources as well terminate any on-air transmissions.
-     *
-     * @param publishConfig The {@link PublishConfig} specifying the
-     *            configuration of the requested publish session.
-     * @param callback A {@link WifiNanDiscoverySessionCallback} derived object to be used for
-     *                 session event callbacks.
-     */
+    /** @hide */
     public void publish(@NonNull PublishConfig publishConfig,
             @NonNull WifiNanDiscoverySessionCallback callback) {
         if (VDBG) Log.v(TAG, "publish(): config=" + publishConfig);
@@ -512,31 +472,7 @@ public class WifiNanManager {
         }
     }
 
-    /**
-     * Issue a request to the NAN service to create a new NAN subscribe discovery session, using
-     * the specified {@code subscribeConfig} configuration. The results of the subscribe
-     * operation are routed to the callbacks of {@link WifiNanDiscoverySessionCallback}:
-     * <ul>
-     *     <li>{@link WifiNanDiscoverySessionCallback#onSubscribeStarted(WifiNanSubscribeDiscoverySession)}
-     *     is called when the subscribe session is created and provides a handle to the session.
-     *     Further operations on the subscribe session can be executed on that object.
-     *     <li>{@link WifiNanDiscoverySessionCallback#onSessionConfigFail(int)} is called if the
-     *     subscribe operation failed.
-     * </ul>
-     * <p>
-     * Other results of the subscribe session operations will also be routed to callbacks
-     * on the {@code callback} object. The resulting subscribe session can be modified using
-     * {@link WifiNanSubscribeDiscoverySession#updateSubscribe(SubscribeConfig)}.
-     * <p>
-     *      An application must use the {@link WifiNanDiscoveryBaseSession#terminate()} to
-     *      terminate the subscribe discovery session once it isn't needed. This will free
-     *      resources as well terminate any on-air transmissions.
-     *
-     * @param subscribeConfig The {@link SubscribeConfig} specifying the
-     *            configuration of the requested subscribe session.
-     * @param callback A {@link WifiNanDiscoverySessionCallback} derived object to be used for
-     *                 session event callbacks.
-     */
+    /** @hide */
     public void subscribe(@NonNull SubscribeConfig subscribeConfig,
             @NonNull WifiNanDiscoverySessionCallback callback) {
         if (VDBG) {
@@ -886,8 +822,8 @@ public class WifiNanManager {
                     }
 
                     switch (msg.what) {
-                        case CALLBACK_CONNECT_SUCCESS:
-                            originalCallback.onConnectSuccess();
+                        case CALLBACK_CONNECT_SUCCESS: {
+                            originalCallback.onConnectSuccess(new WifiNanSession(mgr, msg.arg1));
                             break;
                         case CALLBACK_CONNECT_FAIL:
                             synchronized (mgr.mLock) {
@@ -937,10 +873,11 @@ public class WifiNanManager {
         }
 
         @Override
-        public void onConnectSuccess() {
-            if (VDBG) Log.v(TAG, "onConnectSuccess");
+        public void onConnectSuccess(int clientId) {
+            if (VDBG) Log.v(TAG, "onConnectSuccess: clientId" + clientId);
 
             Message msg = mHandler.obtainMessage(CALLBACK_CONNECT_SUCCESS);
+            msg.arg1 = clientId;
             mHandler.sendMessage(msg);
         }
 
