@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e5c1c7c3_10378103",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/policy/MobileSignalController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1043929
+      },
+      "writtenOn": "2016-09-28T22:14:38Z",
+      "side": 1,
+      "message": "1. LTE_CA is also possible\n2. why check the data RAT instead of voice RAT directly?",
+      "range": {
+        "startLine": 421,
+        "startChar": 23,
+        "endLine": 421,
+        "endChar": 76
+      },
+      "revId": "7894927d3ff026e07a167016dcec970e53a45878",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
