@@ -22,6 +22,30 @@
       "revId": "7894927d3ff026e07a167016dcec970e53a45878",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5f626490_68a3a34c",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/policy/MobileSignalController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1097598
+      },
+      "writtenOn": "2016-10-11T02:37:18Z",
+      "side": 1,
+      "message": "Done.\nI have removed this data RAT check at new patch-set because we verified other two conditions(IMS reg and VoLTE capability) are enough to judge if showing VoLTE icon. Thanks for your review.",
+      "parentUuid": "e5c1c7c3_10378103",
+      "range": {
+        "startLine": 421,
+        "startChar": 23,
+        "endLine": 421,
+        "endChar": 76
+      },
+      "revId": "7894927d3ff026e07a167016dcec970e53a45878",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
