@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0be7d3fb_a590a467",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2016-11-07T22:02:51Z",
+      "side": 1,
+      "message": "is there any reason we want to hide this? Thought this should not be hidden.",
+      "range": {
+        "startLine": 214,
+        "startChar": 7,
+        "endLine": 214,
+        "endChar": 12
+      },
+      "revId": "748657ac6e269e5e51c63195b2b309babd682d9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
