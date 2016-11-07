@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2b19f7c0_68765b4b",
+        "filename": "core/jni/android_os_HwBinder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1013030
+      },
+      "writtenOn": "2016-11-07T22:21:20Z",
+      "side": 1,
+      "message": "Out of curiosity, why getStringCritical() instead of getStringUTFChars()? Can\u0027t find much online, except for getStringCritical() may avoid a copy - but then we do a copy here anyway.",
+      "range": {
+        "startLine": 227,
+        "startChar": 9,
+        "endLine": 227,
+        "endChar": 30
+      },
+      "revId": "38d4e5c6935cafba9a792aaaa75d68c06475c065",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
