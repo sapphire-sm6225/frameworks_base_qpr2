@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cbcdbb7a_82171ab8",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 10592,
+      "author": {
+        "id": 1016598
+      },
+      "writtenOn": "2016-11-07T05:13:54Z",
+      "side": 1,
+      "message": "ProcessRecord.kill will both set killed and killedByAm, not sure if the below condition will work. BTW, the \"!cpr.proc.killed\" at here has bug because firstClass is false then not re-add into ProviderByClass that results the new starting provider uses new cpr and never notifies the original one.",
+      "range": {
+        "startLine": 10592,
+        "startChar": 74,
+        "endLine": 10592,
+        "endChar": 89
+      },
+      "revId": "b1b1742236ca0d28a1314482559c3798241216b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
