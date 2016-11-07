@@ -22,6 +22,30 @@
       "revId": "38d4e5c6935cafba9a792aaaa75d68c06475c065",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0be7d3fb_f08a6835",
+        "filename": "core/jni/android_os_HwBinder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1014088
+      },
+      "writtenOn": "2016-11-07T22:54:38Z",
+      "side": 1,
+      "message": "I guess that would have been an option too, primary reason I originally used GetStringCritical was that I _wanted_ UCS-2/UTF-16 chars rather than UTF-8, but clearly some of the APIs supported later on wanted UTF-8, so now it\u0027s a toss-up.",
+      "parentUuid": "2b19f7c0_68765b4b",
+      "range": {
+        "startLine": 227,
+        "startChar": 9,
+        "endLine": 227,
+        "endChar": 30
+      },
+      "revId": "38d4e5c6935cafba9a792aaaa75d68c06475c065",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
