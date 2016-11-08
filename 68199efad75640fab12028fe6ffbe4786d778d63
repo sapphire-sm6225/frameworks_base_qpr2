@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "0be7d3fb_14517a49",
+        "filename": "telecomm/java/android/telecom/ConnectionService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2016-11-08T22:03:39Z",
+      "side": 1,
+      "message": "oops",
+      "parentUuid": "0be7d3fb_d469d239",
+      "range": {
+        "startLine": 518,
+        "startChar": 100,
+        "endLine": 518,
+        "endChar": 101
+      },
+      "revId": "68199efad75640fab12028fe6ffbe4786d778d63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0be7d3fb_94a90a35",
         "filename": "telecomm/java/android/telecom/Log.java",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2016-11-08T21:59:35Z",
       "side": 1,
       "message": "will this end up allowing switching logging levels without reboot?",
+      "range": {
+        "startLine": 343,
+        "startChar": 8,
+        "endLine": 343,
+        "endChar": 51
+      },
+      "revId": "68199efad75640fab12028fe6ffbe4786d778d63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0be7d3fb_94458a8e",
+        "filename": "telecomm/java/android/telecom/Log.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2016-11-08T22:03:39Z",
+      "side": 1,
+      "message": "No, only if the Log tag changes after boot (like it does when i set it to Telecom/Telephony). I was having an issue where the levels were not being set when setTag method was called. This resulted in the wrong log level messages being printed in Telecom/Telephony",
+      "parentUuid": "0be7d3fb_94a90a35",
       "range": {
         "startLine": 343,
         "startChar": 8,
