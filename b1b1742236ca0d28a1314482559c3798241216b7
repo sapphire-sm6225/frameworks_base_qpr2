@@ -22,6 +22,30 @@
       "revId": "b1b1742236ca0d28a1314482559c3798241216b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cbcdbb7a_e2d54646",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 10592,
+      "author": {
+        "id": 1112683
+      },
+      "writtenOn": "2016-11-08T14:42:53Z",
+      "side": 1,
+      "message": "thanks rid, yeah, the flags \"!cpr.proc.killed\"  at here has bug, I agree with it. \nI test my code in Android 6.0 without this flags.\n\nwhen cpr.proc.killed is true, will start new cpr  but not remove old cpr from AMS.mProviderMap. right way is invoking appDiedLocked() or waiting binderDied().\nI think need commit another patch about this.",
+      "parentUuid": "cbcdbb7a_82171ab8",
+      "range": {
+        "startLine": 10592,
+        "startChar": 74,
+        "endLine": 10592,
+        "endChar": 89
+      },
+      "revId": "b1b1742236ca0d28a1314482559c3798241216b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
