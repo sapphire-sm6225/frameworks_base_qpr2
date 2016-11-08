@@ -22,6 +22,30 @@
       "revId": "748657ac6e269e5e51c63195b2b309babd682d9c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0be7d3fb_2d69d2d4",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2016-11-08T18:49:04Z",
+      "side": 1,
+      "message": "release team previously asked for no api changes in aosp, but I guess it\u0027s okay as of now so I\u0027m unhiding it",
+      "parentUuid": "0be7d3fb_a590a467",
+      "range": {
+        "startLine": 214,
+        "startChar": 7,
+        "endLine": 214,
+        "endChar": 12
+      },
+      "revId": "748657ac6e269e5e51c63195b2b309babd682d9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
