@@ -2718,7 +2718,7 @@ public final class Parcel {
             if (DEBUG_ARRAY_MAP) Log.d(TAG, "  Read #" + (N-1) + " "
                     + (dataPosition()-startPos) + " bytes: key=0x"
                     + Integer.toHexString((key != null ? key.hashCode() : 0)) + " " + key);
-            outVal.append(key, value);
+            outVal.put(key, value);
             N--;
         }
         outVal.validate();
@@ -2797,7 +2797,7 @@ public final class Parcel {
             int key = readInt();
             Object value = readValue(loader);
             //Log.i(TAG, "Unmarshalling key=" + key + " value=" + value);
-            outVal.append(key, value);
+            outVal.put(key, value);
             N--;
         }
     }
@@ -2808,7 +2808,7 @@ public final class Parcel {
             int key = readInt();
             boolean value = this.readByte() == 1;
             //Log.i(TAG, "Unmarshalling key=" + key + " value=" + value);
-            outVal.append(key, value);
+            outVal.put(key, value);
             N--;
         }
     }
