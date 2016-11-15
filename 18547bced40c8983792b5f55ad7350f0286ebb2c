@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6b8e8f82_fe5e6d8c",
+        "filename": "telecomm/java/android/telecom/Logging/Session.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2016-11-15T14:56:16Z",
+      "side": 1,
+      "message": "strike into.",
+      "range": {
+        "startLine": 30,
+        "startChar": 54,
+        "endLine": 30,
+        "endChar": 58
+      },
+      "revId": "18547bced40c8983792b5f55ad7350f0286ebb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
