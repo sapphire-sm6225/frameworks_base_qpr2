@@ -22,6 +22,30 @@
       "revId": "18547bced40c8983792b5f55ad7350f0286ebb2c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7037600d_e6b3a899",
+        "filename": "telecomm/java/android/telecom/Logging/Session.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2016-11-15T21:28:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6b8e8f82_fe5e6d8c",
+      "range": {
+        "startLine": 30,
+        "startChar": 54,
+        "endLine": 30,
+        "endChar": 58
+      },
+      "revId": "18547bced40c8983792b5f55ad7350f0286ebb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
