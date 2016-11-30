@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "30288869_3069acd7",
+        "filename": "services/backup/java/com/android/server/backup/BackupManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2372,
+      "author": {
+        "id": 1000322
+      },
+      "writtenOn": "2016-11-30T22:21:06Z",
+      "side": 1,
+      "message": "This call can also throw RemoteException, but you are no longer enclosing it in a try/catch, so this fails to compile.",
+      "range": {
+        "startLine": 2371,
+        "startChar": 0,
+        "endLine": 2372,
+        "endChar": 45
+      },
+      "revId": "8c8c5013b00f4817f04fc596261960921bb4af58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
