@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "30288869_8986c7a2",
+        "filename": "services/backup/java/com/android/server/backup/BackupManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2385,
+      "author": {
+        "id": 1000322
+      },
+      "writtenOn": "2016-11-30T01:41:06Z",
+      "side": 1,
+      "message": "Use spaces for indentation rather than tabs",
+      "range": {
+        "startLine": 2385,
+        "startChar": 4,
+        "endLine": 2385,
+        "endChar": 5
+      },
+      "revId": "11eda06a968dc07266cfc074212d8b4c807318d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30288869_a9838392",
+        "filename": "services/backup/java/com/android/server/backup/BackupManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2386,
+      "author": {
+        "id": 1000322
+      },
+      "writtenOn": "2016-11-30T01:41:06Z",
+      "side": 1,
+      "message": "Use spaces for indentation rather than tabs",
+      "range": {
+        "startLine": 2386,
+        "startChar": 4,
+        "endLine": 2386,
+        "endChar": 5
+      },
+      "revId": "11eda06a968dc07266cfc074212d8b4c807318d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
