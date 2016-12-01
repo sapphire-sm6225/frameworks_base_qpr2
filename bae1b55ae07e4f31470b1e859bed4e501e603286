@@ -22,6 +22,29 @@
       "revId": "bae1b55ae07e4f31470b1e859bed4e501e603286",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d556338_23dc7575",
+        "filename": "core/jni/android_os_HwBinder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2016-12-01T18:52:36Z",
+      "side": 1,
+      "message": "same above",
+      "range": {
+        "startLine": 295,
+        "startChar": 26,
+        "endLine": 297,
+        "endChar": 27
+      },
+      "revId": "bae1b55ae07e4f31470b1e859bed4e501e603286",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
