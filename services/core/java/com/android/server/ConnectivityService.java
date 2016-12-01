@@ -4449,6 +4449,11 @@ public class ConnectivityService extends IConnectivityManager.Stub
             synchronized (nai) {
                 nai.networkCapabilities = networkCapabilities;
             }
+            try {
+                mPolicyManager.onNetworkCapabilitiesChanged(nai.network, networkCapabilities);
+            } catch (RemoteException e) {
+                loge("Exception in PolicyManager.onNetworkCapabilitiesChanged: " + e);
+            }
             rematchAllNetworksAndRequests(nai, oldScore);
             notifyNetworkCallbacks(nai, ConnectivityManager.CALLBACK_CAP_CHANGED);
         }

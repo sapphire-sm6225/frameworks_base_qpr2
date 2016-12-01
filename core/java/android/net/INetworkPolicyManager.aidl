@@ -17,6 +17,8 @@
 package android.net;
 
 import android.net.INetworkPolicyListener;
+import android.net.Network;
+import android.net.NetworkCapabilities;
 import android.net.NetworkPolicy;
 import android.net.NetworkQuotaInfo;
 import android.net.NetworkState;
@@ -75,4 +77,7 @@ interface INetworkPolicyManager {
     boolean isNetworkMetered(in NetworkState state);
 
     void factoryReset(String subscriber);
+
+    void onNetworkCapabilitiesChanged(in Network network,
+            in NetworkCapabilities networkCapabilities);
 }

@@ -116,6 +116,8 @@ import android.net.INetworkPolicyListener;
 import android.net.INetworkPolicyManager;
 import android.net.INetworkStatsService;
 import android.net.LinkProperties;
+import android.net.Network;
+import android.net.NetworkCapabilities;
 import android.net.NetworkIdentity;
 import android.net.NetworkInfo;
 import android.net.NetworkPolicy;
@@ -214,6 +216,7 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
     private static final int VERSION_SWITCH_APP_ID = 8;
     private static final int VERSION_ADDED_NETWORK_ID = 9;
     private static final int VERSION_SWITCH_UID = 10;
+    private static final int VERSION_MOVED_METERED_WIFI_POLICIES = 11;
     private static final int VERSION_LATEST = VERSION_SWITCH_UID;
 
     @VisibleForTesting
@@ -629,15 +632,6 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
         mContext.registerReceiver(mSnoozeWarningReceiver, snoozeWarningFilter,
                 MANAGE_NETWORK_POLICY, mHandler);
 
-        // listen for configured wifi networks to be removed
-        final IntentFilter wifiConfigFilter = new IntentFilter(CONFIGURED_NETWORKS_CHANGED_ACTION);
-        mContext.registerReceiver(mWifiConfigReceiver, wifiConfigFilter, null, mHandler);
-
-        // listen for wifi state changes to catch metered hint
-        final IntentFilter wifiStateFilter = new IntentFilter(
-                WifiManager.NETWORK_STATE_CHANGED_ACTION);
-        mContext.registerReceiver(mWifiStateReceiver, wifiStateFilter, null, mHandler);
-
         mUsageStats.addAppIdleStateChangeListener(new AppIdleStateChangeListener());
 
     }
@@ -872,6 +866,39 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
             }
         }
     };
+
+    @Override
+    public void onNetworkCapabilitiesChanged(Network network,
+                                      NetworkCapabilities networkCapabilities) {
+        // update metered ifaces on capability change and notify ifaces changed.
+        boolean metered = !networkCapabilities.hasCapability(
+                NetworkCapabilities.NET_CAPABILITY_NOT_METERED);
+        boolean ifacesChanged = false;
+        List<String> ifaces;
+        try {
+            ifaces = mConnManager.getLinkProperties(network).getAllInterfaceNames();
+        } catch (RemoteException e) {
+            // ignored; service lives in system_server
+            return;
+        }
+        if (metered) {
+            synchronized (mRulesLock) {
+                for (String iface : ifaces) {
+                    if (!mMeteredIfaces.contains(iface)) {
+                        mMeteredIfaces.add(iface);
+                        ifacesChanged = true;
+                    }
+                }
+
+                if (ifacesChanged) {
+                    final String[] meteredIfaces = mMeteredIfaces.toArray(
+                            new String[mMeteredIfaces.size()]);
+                    mHandler.obtainMessage(MSG_METERED_IFACES_CHANGED, meteredIfaces)
+                            .sendToTarget();
+                }
+            }
+        }
+    }
 
     static NetworkPolicy newWifiPolicy(NetworkTemplate template, boolean metered) {
         return new NetworkPolicy(template, CYCLE_NONE, Time.TIMEZONE_UTC,
@@ -1480,6 +1507,12 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
                             inferred = false;
                         }
 
+                        if (version >= VERSION_MOVED_METERED_WIFI_POLICIES) {
+                            // TODO: Set WifiConfiguration.meteredOverride for existing user-marked
+                            // metered Wi-Fi policies when metered=true && inferred=false
+
+                        }
+
                         final NetworkTemplate template = new NetworkTemplate(networkTemplate,
                                 subscriberId, networkId);
                         if (template.isPersistable()) {
@@ -1524,6 +1557,18 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
                     }
 
                 }
+            }
+
+            if (version < VERSION_MOVED_METERED_WIFI_POLICIES) {
+                // listen for configured wifi networks to be removed
+                final IntentFilter wifiConfigFilter =
+                        new IntentFilter(CONFIGURED_NETWORKS_CHANGED_ACTION);
+                mContext.registerReceiver(mWifiConfigReceiver, wifiConfigFilter, null, mHandler);
+
+                // listen for wifi state changes to catch metered hint
+                final IntentFilter wifiStateFilter = new IntentFilter(
+                        WifiManager.NETWORK_STATE_CHANGED_ACTION);
+                mContext.registerReceiver(mWifiStateReceiver, wifiStateFilter, null, mHandler);
             }
 
         } catch (FileNotFoundException e) {
