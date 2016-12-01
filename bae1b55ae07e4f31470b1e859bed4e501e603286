@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d556338_63e14db6",
+        "filename": "core/jni/android_os_HwBinder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2016-12-01T18:28:12Z",
+      "side": 1,
+      "message": "I am not sure if this is the correct way. maco@ is there any meaningful tests that I can run to make sure this is correct? hidl_test_java?",
+      "range": {
+        "startLine": 244,
+        "startChar": 4,
+        "endLine": 244,
+        "endChar": 86
+      },
+      "revId": "bae1b55ae07e4f31470b1e859bed4e501e603286",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
