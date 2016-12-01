@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4d556338_03b2112e",
+        "filename": "core/jni/android_os_HwBinder.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2016-12-01T18:55:47Z",
+      "side": 1,
+      "message": "Also, I should probably also check if base \u003d\u003d nullptr here and throw exceptions if so.",
+      "parentUuid": "4d556338_63e14db6",
+      "range": {
+        "startLine": 244,
+        "startChar": 4,
+        "endLine": 244,
+        "endChar": 86
+      },
+      "revId": "bae1b55ae07e4f31470b1e859bed4e501e603286",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4d556338_23dc7575",
         "filename": "core/jni/android_os_HwBinder.cpp",
         "patchSetId": 1
