@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "da6aeb2c_00b2372c",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1060801
+      },
+      "writtenOn": "2016-12-14T19:18:17Z",
+      "side": 1,
+      "message": "Somewhat unrelated to this CL but this won\u0027t be useful in the single network use case and adds overhead.",
+      "range": {
+        "startLine": 81,
+        "startChar": 8,
+        "endLine": 81,
+        "endChar": 61
+      },
+      "revId": "8eb334e4f397baa46f91e73143a4b3661fb5d8aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_c053bf2c",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1060801
+      },
+      "writtenOn": "2016-12-14T19:18:17Z",
+      "side": 1,
+      "message": "Seems like you could just use a Consumer instead of defining your own interface.",
+      "range": {
+        "startLine": 233,
+        "startChar": 28,
+        "endLine": 233,
+        "endChar": 41
+      },
+      "revId": "8eb334e4f397baa46f91e73143a4b3661fb5d8aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
