@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "da6aeb2c_9bf8510a",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1000691
+      },
+      "writtenOn": "2016-12-14T22:32:38Z",
+      "side": 1,
+      "message": "throw illegal argument exception if listener XOR handler are null",
+      "range": {
+        "startLine": 74,
+        "startChar": 63,
+        "endLine": 74,
+        "endChar": 73
+      },
+      "revId": "aa8a721a49aafd9cf05422d12b7ad9322e2bc6e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_db0ac944",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1000691
+      },
+      "writtenOn": "2016-12-14T22:32:38Z",
+      "side": 1,
+      "message": "NPE.",
+      "revId": "aa8a721a49aafd9cf05422d12b7ad9322e2bc6e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
