@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "da6aeb2c_4978d36a",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-14T23:55:48Z",
+      "side": 1,
+      "message": "Isn\u0027t the main purpose of this class (as it stood before), the caching of ScoredNetworks? I agree there are some methods that don\u0027t belong in here that predate this CL and can be refactored at a later point in time, but IMO the fundamental purpose of this class is to cache networks (and register a listener for cache changes)",
+      "parentUuid": "da6aeb2c_7ea9c3c6",
+      "range": {
+        "startLine": 81,
+        "startChar": 8,
+        "endLine": 81,
+        "endChar": 61
+      },
+      "revId": "8eb334e4f397baa46f91e73143a4b3661fb5d8aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_c053bf2c",
         "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
         "patchSetId": 1
@@ -132,6 +156,30 @@
       "side": 1,
       "message": "Yes it would be but Consumer was added in Java 8 so there wasn\u0027t much of an alternative before then. It doesn\u0027t seem like an explicit interface is buying you much in this case.",
       "parentUuid": "da6aeb2c_5b78996a",
+      "range": {
+        "startLine": 233,
+        "startChar": 28,
+        "endLine": 233,
+        "endChar": 41
+      },
+      "revId": "8eb334e4f397baa46f91e73143a4b3661fb5d8aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_c916830e",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-14T23:55:48Z",
+      "side": 1,
+      "message": "ACK. Per jlapenna\u0027s comments we\u0027ve changed this to an abstract class which encapsulates the handler logic.",
+      "parentUuid": "da6aeb2c_1ee44f21",
       "range": {
         "startLine": 233,
         "startChar": 28,
