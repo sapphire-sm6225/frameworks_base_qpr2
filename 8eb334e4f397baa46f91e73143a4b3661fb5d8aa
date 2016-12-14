@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "da6aeb2c_7ea9c3c6",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1060801
+      },
+      "writtenOn": "2016-12-14T23:14:41Z",
+      "side": 1,
+      "message": "It feels like the storage of ScoredNetwork items should be external to this class.",
+      "parentUuid": "da6aeb2c_db02c9eb",
+      "range": {
+        "startLine": 81,
+        "startChar": 8,
+        "endLine": 81,
+        "endChar": 61
+      },
+      "revId": "8eb334e4f397baa46f91e73143a4b3661fb5d8aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_c053bf2c",
         "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
         "patchSetId": 1
@@ -84,6 +108,30 @@
       "side": 1,
       "message": "Wouldn\u0027t that be an arugument against all listeners which have a single parameter?\n\nI prefer an explicit interface for documentation and typing purposes.",
       "parentUuid": "da6aeb2c_c053bf2c",
+      "range": {
+        "startLine": 233,
+        "startChar": 28,
+        "endLine": 233,
+        "endChar": 41
+      },
+      "revId": "8eb334e4f397baa46f91e73143a4b3661fb5d8aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_1ee44f21",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1060801
+      },
+      "writtenOn": "2016-12-14T23:14:41Z",
+      "side": 1,
+      "message": "Yes it would be but Consumer was added in Java 8 so there wasn\u0027t much of an alternative before then. It doesn\u0027t seem like an explicit interface is buying you much in this case.",
+      "parentUuid": "da6aeb2c_5b78996a",
       "range": {
         "startLine": 233,
         "startChar": 28,
