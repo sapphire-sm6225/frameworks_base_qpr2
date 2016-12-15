@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "da6aeb2c_0186af68",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1130756
+      },
+      "writtenOn": "2016-12-15T07:08:35Z",
+      "side": 1,
+      "message": "Style guide says continue still needs to be surrounded by brackets, at which point it\u0027s easier to change the condition to networkKey !\u003d null",
+      "range": {
+        "startLine": 86,
+        "startChar": 0,
+        "endLine": 86,
+        "endChar": 49
+      },
+      "revId": "34a03a2616975c1ca287194e65d9474c4a1d2dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_a1c23b95",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1130756
+      },
+      "writtenOn": "2016-12-15T07:08:35Z",
+      "side": 1,
+      "message": "Why do you use this DBG instead of\nif (Log.isLoggable(Level.DEBUG)) {\n    Log.d(......);\n}",
+      "range": {
+        "startLine": 130,
+        "startChar": 12,
+        "endLine": 130,
+        "endChar": 22
+      },
+      "revId": "34a03a2616975c1ca287194e65d9474c4a1d2dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_41b2672d",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1130756
+      },
+      "writtenOn": "2016-12-15T07:08:35Z",
+      "side": 1,
+      "message": "I know this isn\u0027t part of the review, but you could use the hash of the ssid and bssid as the key and save some memory instead of keeping strings around.",
+      "range": {
+        "startLine": 195,
+        "startChar": 0,
+        "endLine": 200,
+        "endChar": 9
+      },
+      "revId": "34a03a2616975c1ca287194e65d9474c4a1d2dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
