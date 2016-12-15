@@ -283,6 +283,30 @@
     },
     {
       "key": {
+        "uuid": "da6aeb2c_94457b69",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1060801
+      },
+      "writtenOn": "2016-12-15T14:35:54Z",
+      "side": 1,
+      "message": "Then you should assert that in the ctor (fail early) and document it. It\u0027s a common idiom to pass a null handler so you should clearly state that isn\u0027t supported.",
+      "parentUuid": "da6aeb2c_1e628abf",
+      "range": {
+        "startLine": 231,
+        "startChar": 12,
+        "endLine": 231,
+        "endChar": 20
+      },
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_bec256ec",
         "filename": "wifi/tests/src/android/net/wifi/WifiNetworkScoreCacheTest.java",
         "patchSetId": 3
@@ -294,6 +318,30 @@
       "writtenOn": "2016-12-15T02:24:47Z",
       "side": 1,
       "message": "Better to use a CountDownLatch for this with a timeout because you don\u0027t know how responsive the host device will be. This test could fail on some devices and pass on others.",
+      "range": {
+        "startLine": 186,
+        "startChar": 8,
+        "endLine": 186,
+        "endChar": 41
+      },
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_b43a77d7",
+        "filename": "wifi/tests/src/android/net/wifi/WifiNetworkScoreCacheTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1060801
+      },
+      "writtenOn": "2016-12-15T14:35:54Z",
+      "side": 1,
+      "message": "This still holds.",
+      "parentUuid": "da6aeb2c_bec256ec",
       "range": {
         "startLine": 186,
         "startChar": 8,
