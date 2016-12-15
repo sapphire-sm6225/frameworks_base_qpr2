@@ -68,6 +68,29 @@
       "revId": "34a03a2616975c1ca287194e65d9474c4a1d2dd8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_5434e3ee",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1060801
+      },
+      "writtenOn": "2016-12-15T14:35:54Z",
+      "side": 1,
+      "message": "Access to the listener needs to be synchronized.",
+      "range": {
+        "startLine": 222,
+        "startChar": 7,
+        "endLine": 222,
+        "endChar": 29
+      },
+      "revId": "34a03a2616975c1ca287194e65d9474c4a1d2dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
