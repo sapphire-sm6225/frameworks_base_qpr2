@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "da6aeb2c_8a7559aa",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1000691
+      },
+      "writtenOn": "2016-12-15T01:53:21Z",
+      "side": 1,
+      "message": "package private, protect it from exposure.",
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
