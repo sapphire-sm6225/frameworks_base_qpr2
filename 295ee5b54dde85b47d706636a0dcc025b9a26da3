@@ -307,6 +307,54 @@
     },
     {
       "key": {
+        "uuid": "da6aeb2c_2d539587",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T23:16:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da6aeb2c_1e628abf",
+      "range": {
+        "startLine": 231,
+        "startChar": 12,
+        "endLine": 231,
+        "endChar": 20
+      },
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_ed697d37",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T23:16:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da6aeb2c_94457b69",
+      "range": {
+        "startLine": 231,
+        "startChar": 12,
+        "endLine": 231,
+        "endChar": 20
+      },
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_bec256ec",
         "filename": "wifi/tests/src/android/net/wifi/WifiNetworkScoreCacheTest.java",
         "patchSetId": 3
@@ -341,6 +389,54 @@
       "writtenOn": "2016-12-15T14:35:54Z",
       "side": 1,
       "message": "This still holds.",
+      "parentUuid": "da6aeb2c_bec256ec",
+      "range": {
+        "startLine": 186,
+        "startChar": 8,
+        "endLine": 186,
+        "endChar": 41
+      },
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_0d46d9c1",
+        "filename": "wifi/tests/src/android/net/wifi/WifiNetworkScoreCacheTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T23:16:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da6aeb2c_b43a77d7",
+      "range": {
+        "startLine": 186,
+        "startChar": 8,
+        "endLine": 186,
+        "endChar": 41
+      },
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_2d3ab527",
+        "filename": "wifi/tests/src/android/net/wifi/WifiNetworkScoreCacheTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T23:16:50Z",
+      "side": 1,
+      "message": "Done",
       "parentUuid": "da6aeb2c_bec256ec",
       "range": {
         "startLine": 186,
