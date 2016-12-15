@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "da6aeb2c_fe8bee3e",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T04:10:08Z",
+      "side": 1,
+      "message": "Done. Would that ever be the case in a one cache per use world with one listener per cache? I guess there are cases where the listener wouldn\u0027t exist but the cache would?",
+      "parentUuid": "da6aeb2c_def39279",
+      "range": {
+        "startLine": 71,
+        "startChar": 50,
+        "endLine": 71,
+        "endChar": 82
+      },
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_3e2bc6f4",
         "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
         "patchSetId": 3
@@ -42,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "da6aeb2c_de771276",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T04:10:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da6aeb2c_3e2bc6f4",
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_7e5ffe8f",
         "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
         "patchSetId": 3
@@ -53,6 +95,24 @@
       "writtenOn": "2016-12-15T02:24:47Z",
       "side": 1,
       "message": "or empty",
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_be725686",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T04:10:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da6aeb2c_7e5ffe8f",
       "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -82,6 +142,30 @@
     },
     {
       "key": {
+        "uuid": "da6aeb2c_9e7d9a5c",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T04:10:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da6aeb2c_1e052a7b",
+      "range": {
+        "startLine": 81,
+        "startChar": 12,
+        "endLine": 81,
+        "endChar": 13
+      },
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_5e316245",
         "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
         "patchSetId": 3
@@ -93,6 +177,24 @@
       "writtenOn": "2016-12-15T02:24:47Z",
       "side": 1,
       "message": "Document ctor too",
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_7e78de6a",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T04:10:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da6aeb2c_5e316245",
       "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -116,6 +218,24 @@
     },
     {
       "key": {
+        "uuid": "da6aeb2c_5e6c02b2",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T04:10:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da6aeb2c_8a7559aa",
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_1e37ea3e",
         "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
         "patchSetId": 3
@@ -127,6 +247,30 @@
       "writtenOn": "2016-12-15T02:24:47Z",
       "side": 1,
       "message": "What if mHandler is null?",
+      "range": {
+        "startLine": 231,
+        "startChar": 12,
+        "endLine": 231,
+        "endChar": 20
+      },
+      "revId": "295ee5b54dde85b47d706636a0dcc025b9a26da3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_1e628abf",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T04:10:08Z",
+      "side": 1,
+      "message": "The constructor is not marked with @Nullable so users should never pass in a null value.",
+      "parentUuid": "da6aeb2c_1e37ea3e",
       "range": {
         "startLine": 231,
         "startChar": 12,
