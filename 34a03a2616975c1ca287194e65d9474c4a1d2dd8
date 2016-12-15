@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "da6aeb2c_2a40db72",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T23:16:50Z",
+      "side": 1,
+      "message": "Discussed offline. None of this code was written in this CL (only indentation was fixed). Punting.",
+      "parentUuid": "da6aeb2c_0186af68",
+      "range": {
+        "startLine": 86,
+        "startChar": 0,
+        "endLine": 86,
+        "endChar": 49
+      },
+      "revId": "34a03a2616975c1ca287194e65d9474c4a1d2dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_a1c23b95",
         "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
         "patchSetId": 6
@@ -36,6 +60,30 @@
       "writtenOn": "2016-12-15T07:08:35Z",
       "side": 1,
       "message": "Why do you use this DBG instead of\nif (Log.isLoggable(Level.DEBUG)) {\n    Log.d(......);\n}",
+      "range": {
+        "startLine": 130,
+        "startChar": 12,
+        "endLine": 130,
+        "endChar": 22
+      },
+      "revId": "34a03a2616975c1ca287194e65d9474c4a1d2dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_aa176b6d",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T23:16:50Z",
+      "side": 1,
+      "message": "Discussed offline. None of this code was written in this CL (only indentation was fixed). Punting.",
+      "parentUuid": "da6aeb2c_a1c23b95",
       "range": {
         "startLine": 130,
         "startChar": 12,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "da6aeb2c_2a0b7b4a",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T23:16:50Z",
+      "side": 1,
+      "message": "Discussed offline. None of this code was written in this CL (only indentation was fixed). Punting.",
+      "parentUuid": "da6aeb2c_41b2672d",
+      "range": {
+        "startLine": 195,
+        "startChar": 0,
+        "endLine": 200,
+        "endChar": 9
+      },
+      "revId": "34a03a2616975c1ca287194e65d9474c4a1d2dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_5434e3ee",
         "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
         "patchSetId": 6
@@ -82,6 +154,30 @@
       "writtenOn": "2016-12-15T14:35:54Z",
       "side": 1,
       "message": "Access to the listener needs to be synchronized.",
+      "range": {
+        "startLine": 222,
+        "startChar": 7,
+        "endLine": 222,
+        "endChar": 29
+      },
+      "revId": "34a03a2616975c1ca287194e65d9474c4a1d2dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_0d9259a3",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-15T23:16:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da6aeb2c_5434e3ee",
       "range": {
         "startLine": 222,
         "startChar": 7,
