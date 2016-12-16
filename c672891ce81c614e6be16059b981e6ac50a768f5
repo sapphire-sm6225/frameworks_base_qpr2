@@ -22,6 +22,30 @@
       "revId": "c672891ce81c614e6be16059b981e6ac50a768f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a51fff3_84e15613",
+        "filename": "services/core/java/com/android/server/BluetoothManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1073753
+      },
+      "writtenOn": "2016-12-16T16:29:40Z",
+      "side": 1,
+      "message": "When we reach this function, BluetoothAdapter is telling us \"I\u0027ve reached BLE_ON state from a state where BLE was OFF\".  This function then needs to decide whether to signal to continue to STATE_ON, or if we should be in BLE only mode.\n\nBecause there are two ways to get to this function, through enable() by the user, or enableBLE() by the system, the way that differentiation happens is to test whether a BLE app is registered - because if a BLE app is registered, that _should_ mean that enable() was called by enableBLE(), right?\nSo if there *isn\u0027t* an app present, that means we should signal to go on to STATE_ON and persist that we are in an \"ON\" state.\n\nIt turns out that this is not a reliable test, especially when the Bluetooth daemon crashes and needs to be restarted.  \n\nWe should replace it with something else soon and it\u0027s on my list for O (see b/32403631) but because this problem is happening in MR2 it\u0027s important to do something to improve the situation now.",
+      "parentUuid": "7a51fff3_a4449a94",
+      "range": {
+        "startLine": 627,
+        "startChar": 12,
+        "endLine": 627,
+        "endChar": 77
+      },
+      "revId": "c672891ce81c614e6be16059b981e6ac50a768f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
