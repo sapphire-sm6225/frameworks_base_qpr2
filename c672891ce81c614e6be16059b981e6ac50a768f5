@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7a51fff3_a4449a94",
+        "filename": "services/core/java/com/android/server/BluetoothManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1076123
+      },
+      "writtenOn": "2016-12-16T15:43:38Z",
+      "side": 1,
+      "message": "Why do we turn on Bluetooth if !isBleAppPresent()?",
+      "range": {
+        "startLine": 627,
+        "startChar": 12,
+        "endLine": 627,
+        "endChar": 77
+      },
+      "revId": "c672891ce81c614e6be16059b981e6ac50a768f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
