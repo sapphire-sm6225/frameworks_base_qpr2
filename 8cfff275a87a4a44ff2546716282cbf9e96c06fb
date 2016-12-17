@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7a51fff3_02e70ccc",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1060801
+      },
+      "writtenOn": "2016-12-17T06:07:08Z",
+      "side": 1,
+      "message": "This isn\u0027t correct because the listener ref can change between the null check and the synchronization block. You should also avoid synchronizing on non-final fields because you aren\u0027t guaranteed a consistent lock. The correct fix is to add a new lock field and synchronize on it.",
+      "range": {
+        "startLine": 94,
+        "startChar": 8,
+        "endLine": 98,
+        "endChar": 9
+      },
+      "revId": "8cfff275a87a4a44ff2546716282cbf9e96c06fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
