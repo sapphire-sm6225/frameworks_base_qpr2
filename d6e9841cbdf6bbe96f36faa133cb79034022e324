@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7a51fff3_97341439",
+        "filename": "core/res/res/drawable/ic_signal_wifi_badged_0_bars.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1122613
+      },
+      "writtenOn": "2016-12-19T21:39:34Z",
+      "side": 1,
+      "message": "TODO: this color should not be hardcoded - it should refer to the correct color attribute for the given theme",
+      "range": {
+        "startLine": 26,
+        "startChar": 31,
+        "endLine": 26,
+        "endChar": 38
+      },
+      "revId": "d6e9841cbdf6bbe96f36faa133cb79034022e324",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
