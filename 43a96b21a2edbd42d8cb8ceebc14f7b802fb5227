@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7a51fff3_913a64f4",
+        "filename": "packages/CarrierDefaultApp/src/com/android/carrierdefaultapp/CaptivePortalLaunchActivity.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2016-12-19T20:03:06Z",
+      "side": 1,
+      "message": "Are you sure we want to do this?  What\u0027s the use case?",
+      "range": {
+        "startLine": 69,
+        "startChar": 0,
+        "endLine": 69,
+        "endChar": 80
+      },
+      "revId": "43a96b21a2edbd42d8cb8ceebc14f7b802fb5227",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
