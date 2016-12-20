@@ -16,6 +16,24 @@
       "revId": "78413c7db0ac01ab810778fb9da58b5ded60eb0b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "372b2280_b1851af5",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1060892
+      },
+      "writtenOn": "2016-12-20T23:10:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7a50a83_f5b8370f",
+      "revId": "78413c7db0ac01ab810778fb9da58b5ded60eb0b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
