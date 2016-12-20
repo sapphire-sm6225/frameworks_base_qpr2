@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f7a50a83_f5b8370f",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1060801
+      },
+      "writtenOn": "2016-12-20T22:55:58Z",
+      "side": 1,
+      "message": "Also add:\n@GuardedBy(\"mCacheLock\")",
+      "revId": "78413c7db0ac01ab810778fb9da58b5ded60eb0b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
