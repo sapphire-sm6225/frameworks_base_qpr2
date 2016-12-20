@@ -5837,6 +5837,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
     @VisibleForTesting
     public NetworkMonitor createNetworkMonitor(Context context, Handler handler,
             NetworkAgentInfo nai, NetworkRequest defaultRequest) {
+        mLingerDelayMs = mSystemProperties.getInt(
+                LINGER_DELAY_PROPERTY, DEFAULT_LINGER_DELAY_MS);
         return new NetworkMonitor(context, handler, nai, defaultRequest);
     }
 
