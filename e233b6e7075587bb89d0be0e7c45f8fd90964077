@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "372b2280_77c6825f",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2929,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2017-01-05T09:20:36Z",
+      "side": 1,
+      "message": "why was this NumberFormatException added in ?",
+      "range": {
+        "startLine": 2929,
+        "startChar": 56,
+        "endLine": 2929,
+        "endChar": 79
+      },
+      "revId": "e233b6e7075587bb89d0be0e7c45f8fd90964077",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
