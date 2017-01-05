@@ -22,6 +22,30 @@
       "revId": "e233b6e7075587bb89d0be0e7c45f8fd90964077",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "570b36a9_87f3867c",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2929,
+      "author": {
+        "id": 1103638
+      },
+      "writtenOn": "2017-01-05T12:56:56Z",
+      "side": 1,
+      "message": "If the xml file is bad, try to read it will occurs the NumberFormatException:\n\n01-01 08:00:24.586  1660  1660 D AndroidRuntime: Shutting down VM\n01-01 08:00:24.586  1660  1660 E AndroidRuntime: *** FATAL EXCEPTION IN SYSTEM PROCESS: main\n01-01 08:00:24.586  1660  1660 E AndroidRuntime: java.lang.NumberFormatException: Invalid int: \"\"\n01-01 08:00:24.586  1660  1660 E AndroidRuntime: \tat java.lang.Integer.invalidInt(Integer.java:138)\n01-01 08:00:24.586  1660  1660 E AndroidRuntime: \tat java.lang.Integer.parse(Integer.java:410)\n01-01 08:00:24.586  1660  1660 E AndroidRuntime: \tat java.lang.Integer.parseInt(Integer.java:367)\n01-01 08:00:24.586  1660  1660 E AndroidRuntime: \tat com.android.server.pm.Settings.readInstallPermissionsLPr(Settings.java:1904)\n01-01 08:00:24.586  1660  1660 E AndroidRuntime: \tat com.android.server.pm.Settings.readPackageLPw(Settings.java:3511)\n01-01 08:00:24.586  1660  1660 E AndroidRuntime: \tat com.android.server.pm.Settings.readLPw(Settings.java:2569)\n01-01 08:00:24.586  1660  1660 E AndroidRuntime: \tat com.android.server.pm.PackageManagerService.\u003cinit\u003e(PackageManagerService.java:1931)\n01-01 08:00:24.586  1660  1660 E AndroidRuntime: \tat com.android.server.pm.PackageManagerService.main(PackageManagerService.java:1782)\n01-01 08:00:24.586  1660  1660 E AndroidRuntime: \tat com.android.server.SystemServer.startBootstrapServices(SystemServer.java:394)\n01-01 08:00:24.586  1660  1660 E AndroidRuntime: \tat com.android.server.SystemServer.run(SystemServer.java:278)\n01-01 08:00:24.586  1660  1660 E AndroidRuntime: \tat com.android.server.SystemServer.main(SystemServer.java:175)",
+      "parentUuid": "372b2280_77c6825f",
+      "range": {
+        "startLine": 2929,
+        "startChar": 56,
+        "endLine": 2929,
+        "endChar": 79
+      },
+      "revId": "e233b6e7075587bb89d0be0e7c45f8fd90964077",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
