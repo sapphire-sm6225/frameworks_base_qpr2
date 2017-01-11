@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a3d9950f_d048b16d",
+        "filename": "packages/CarrierDefaultApp/src/com/android/carrierdefaultapp/CustomConfigLoader.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1121193
+      },
+      "writtenOn": "2017-01-11T22:53:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3d9950f_ed9722d7",
+      "range": {
+        "startLine": 71,
+        "startChar": 24,
+        "endLine": 71,
+        "endChar": 31
+      },
+      "revId": "2181ccf6e13ce3df1e4c599d8d0ff2ae873df0cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a3d9950f_da27727e",
         "filename": "packages/CarrierDefaultApp/src/com/android/carrierdefaultapp/CustomConfigLoader.java",
         "patchSetId": 9
@@ -36,6 +60,30 @@
       "writtenOn": "2017-01-11T22:03:01Z",
       "side": 1,
       "message": "should use intent.getAction()",
+      "range": {
+        "startLine": 77,
+        "startChar": 81,
+        "endLine": 77,
+        "endChar": 90
+      },
+      "revId": "2181ccf6e13ce3df1e4c599d8d0ff2ae873df0cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_4d742ea9",
+        "filename": "packages/CarrierDefaultApp/src/com/android/carrierdefaultapp/CustomConfigLoader.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1121193
+      },
+      "writtenOn": "2017-01-11T22:53:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3d9950f_da27727e",
       "range": {
         "startLine": 77,
         "startChar": 81,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "a3d9950f_706545f5",
+        "filename": "packages/CarrierDefaultApp/src/com/android/carrierdefaultapp/CustomConfigLoader.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1121193
+      },
+      "writtenOn": "2017-01-11T22:53:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3d9950f_ad7a7ad1",
+      "range": {
+        "startLine": 94,
+        "startChar": 47,
+        "endLine": 94,
+        "endChar": 58
+      },
+      "revId": "2181ccf6e13ce3df1e4c599d8d0ff2ae873df0cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a3d9950f_cd8edec0",
         "filename": "packages/CarrierDefaultApp/src/com/android/carrierdefaultapp/CustomConfigLoader.java",
         "patchSetId": 9
@@ -82,6 +154,30 @@
       "writtenOn": "2017-01-11T22:03:01Z",
       "side": 1,
       "message": "must?",
+      "range": {
+        "startLine": 109,
+        "startChar": 69,
+        "endLine": 109,
+        "endChar": 75
+      },
+      "revId": "2181ccf6e13ce3df1e4c599d8d0ff2ae873df0cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_906a29c5",
+        "filename": "packages/CarrierDefaultApp/src/com/android/carrierdefaultapp/CustomConfigLoader.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1121193
+      },
+      "writtenOn": "2017-01-11T22:53:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3d9950f_cd8edec0",
       "range": {
         "startLine": 109,
         "startChar": 69,
