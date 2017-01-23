@@ -46,6 +46,30 @@
       "revId": "da8d1be065953f2a3b14c11df5c7d7125a908a61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_e048226c",
+        "filename": "core/java/android/bluetooth/le/PeriodicAdvertisingManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1094328
+      },
+      "writtenOn": "2017-01-23T23:18:13Z",
+      "side": 1,
+      "message": "Yes, considering that there is connectionless sync, it would makes sense to allow multiple Apps to listen to the sync.\n\nSnippet from spec:\n7.8.67 LE Periodic Advertising Create Sync Command\n\n\"If the Host issues this command for a periodic advertising set from an advertiser that the Controller is already synchronized to, the Controller shall return the error code Connection Already Exists (0x0B).\"\n\nSo, it would have to be handled somewhere in stack/framework. \n\nI like the idea of sticking to the first App\u0027s skip/timeout.\n\nAnother (ugly) way would be to arbitrate the skip/timeout parameters of multiple Apps. For eg. If sync is established by App_1 with skip_1/timeout_1 and App_2 wants to sync: disconnect the sync and arbitrate between skip_1, skip_2 and timeout_1, timeout_2 and reestablish sync with skip_1.5/timeout_1.5. After App_1 is done, framework would re-sync with skip_2/timeout_2 automatically for App_2.\n\nEither ways, it would make sense to have the document in the API definition that the skip/timeout parameters are \"suggestion\" but not guaranteed to be applied.",
+      "parentUuid": "88902e0b_88077b92",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 2
+      },
+      "revId": "da8d1be065953f2a3b14c11df5c7d7125a908a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
