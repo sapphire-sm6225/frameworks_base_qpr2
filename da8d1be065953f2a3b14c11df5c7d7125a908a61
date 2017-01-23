@@ -22,6 +22,30 @@
       "revId": "da8d1be065953f2a3b14c11df5c7d7125a908a61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "88902e0b_88077b92",
+        "filename": "core/java/android/bluetooth/le/PeriodicAdvertisingManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2017-01-23T22:46:42Z",
+      "side": 1,
+      "message": "There is no way app can list all sync right now, so it won\u0027t be able to reuse existing connection. I\u0027m wondering if there should be a method added to list sync so other apps can reuse. What do you think ?\n\ncan multiple sync be established between two controllers? I can\u0027t find anything about it in spec. If yes then this will be solved by controller.\nIf no then the first device creating sync will pick the skip and timeout.",
+      "parentUuid": "284ae270_5237cc4e",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 2
+      },
+      "revId": "da8d1be065953f2a3b14c11df5c7d7125a908a61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
