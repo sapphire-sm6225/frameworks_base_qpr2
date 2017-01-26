@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4ecb2b3d_85d6ea7a",
+        "filename": "wifi/java/android/net/wifi/hotspot2/PasspointConfiguration.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 326,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-01-26T01:07:41Z",
+      "side": 1,
+      "message": "Consider using Objects.hash(Object... objs) that will do something like this generically.\n\nIs this hashCode() method potentially called a lot on this object ? If this is the case, and if the object state is immutable, you might consider cashing the hash value.",
+      "range": {
+        "startLine": 326,
+        "startChar": 4,
+        "endLine": 326,
+        "endChar": 25
+      },
+      "revId": "fdb2fb5ba2aed02cb8aaab1623751100c497c7f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "59313a40_34d048e3",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-01-26T01:07:41Z",
+      "side": 1,
+      "message": "Consider doing return Objects.hash(mTag, mText, mChildren);\n\nObject.hash is null-robust and knows how to deal with collections as well.",
+      "range": {
+        "startLine": 105,
+        "startChar": 4,
+        "endLine": 105,
+        "endChar": 23
+      },
+      "revId": "fdb2fb5ba2aed02cb8aaab1623751100c497c7f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a053dd2_367eeea6",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-01-26T01:07:41Z",
+      "side": 1,
+      "message": "Just FYI: std Java classes implementing Collection have a hashCode() method that does this.",
+      "range": {
+        "startLine": 110,
+        "startChar": 12,
+        "endLine": 112,
+        "endChar": 13
+      },
+      "revId": "fdb2fb5ba2aed02cb8aaab1623751100c497c7f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
