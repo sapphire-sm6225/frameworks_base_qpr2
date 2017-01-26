@@ -25,6 +25,29 @@
     },
     {
       "key": {
+        "uuid": "87eb0d0e_cfc8c3b3",
+        "filename": "wifi/java/android/net/wifi/hotspot2/PasspointConfiguration.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 326,
+      "author": {
+        "id": 1079868
+      },
+      "writtenOn": "2017-01-26T17:25:43Z",
+      "side": 1,
+      "message": "Thanks for the tip, will update to use Objects.hash(..).\n\nThis function is mainly used in unit tests for verifying equality between two objects and the object state is mutable, so no for caching hash value.",
+      "range": {
+        "startLine": 326,
+        "startChar": 4,
+        "endLine": 326,
+        "endChar": 25
+      },
+      "revId": "fdb2fb5ba2aed02cb8aaab1623751100c497c7f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "59313a40_34d048e3",
         "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
         "patchSetId": 1
@@ -48,6 +71,29 @@
     },
     {
       "key": {
+        "uuid": "b190f607_a7b33d09",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1079868
+      },
+      "writtenOn": "2017-01-26T17:25:43Z",
+      "side": 1,
+      "message": "Will do, thanks.",
+      "range": {
+        "startLine": 105,
+        "startChar": 4,
+        "endLine": 105,
+        "endChar": 23
+      },
+      "revId": "fdb2fb5ba2aed02cb8aaab1623751100c497c7f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7a053dd2_367eeea6",
         "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
         "patchSetId": 1
@@ -59,6 +105,29 @@
       "writtenOn": "2017-01-26T01:07:41Z",
       "side": 1,
       "message": "Just FYI: std Java classes implementing Collection have a hashCode() method that does this.",
+      "range": {
+        "startLine": 110,
+        "startChar": 12,
+        "endLine": 112,
+        "endChar": 13
+      },
+      "revId": "fdb2fb5ba2aed02cb8aaab1623751100c497c7f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed24ef9d_b3d7dc26",
+        "filename": "wifi/java/android/net/wifi/hotspot2/omadm/XMLNode.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1079868
+      },
+      "writtenOn": "2017-01-26T17:25:43Z",
+      "side": 1,
+      "message": "Yeah, I used it in other places, just forget about it here for some reason.",
       "range": {
         "startLine": 110,
         "startChar": 12,
