@@ -20,7 +20,9 @@ import static com.android.internal.util.Preconditions.checkNotNull;
 import android.content.Context;
 import android.os.IBinder;
 import android.os.INetworkManagementService;
+import android.os.RemoteException;
 import android.os.ServiceManager;
+import android.util.Log;
 
 /**
  * This class contains methods for managing IPSec sessions.
@@ -51,7 +53,13 @@ public class IpSecManager {
      */
     public void addTransportModeTransform(IpSecTransform transform)
             throws SocketNotBoundException, TransformCollisionException,
-                    InsufficientPermissionException {}
+                    InsufficientPermissionException {
+        try {
+            mService.addTransportModeTransform(transform.getConfig());
+        } catch (RemoteException e) {
+            Log.e(TAG, "Binder call failed");
+        }
+    }
 
     /**
      * Request creation of a security association and security policy to perform transport-mode
