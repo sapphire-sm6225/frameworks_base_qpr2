@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bd78f0bc_27e82e26",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 781,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-01-31T20:29:32Z",
+      "side": 1,
+      "message": "will these work anymore?  Should we remove them?",
+      "range": {
+        "startLine": 781,
+        "startChar": 28,
+        "endLine": 781,
+        "endChar": 58
+      },
+      "revId": "f878e9f0c756203570434c01d5112903027cacf8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
