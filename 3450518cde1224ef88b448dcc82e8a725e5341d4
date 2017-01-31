@@ -22,6 +22,23 @@
       "revId": "3450518cde1224ef88b448dcc82e8a725e5341d4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2f15875e_cbd381f6",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1060801
+      },
+      "writtenOn": "2017-01-31T22:49:29Z",
+      "side": 1,
+      "message": "Good call, I had forgotten about the Process class.",
+      "revId": "3450518cde1224ef88b448dcc82e8a725e5341d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
