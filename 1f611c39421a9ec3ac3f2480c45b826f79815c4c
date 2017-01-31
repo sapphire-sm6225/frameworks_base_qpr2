@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0374bcdd_35fbe090",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-01-31T03:51:36Z",
+      "side": 1,
+      "message": "typo",
+      "range": {
+        "startLine": 9,
+        "startChar": 54,
+        "endLine": 9,
+        "endChar": 62
+      },
+      "revId": "1f611c39421a9ec3ac3f2480c45b826f79815c4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "27857dbf_67a836d1",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1123,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-01-31T03:51:36Z",
+      "side": 1,
+      "message": "Looks like the defualt is -1. I guess -1 means as many tethered connections as you want. You should add to the comment here that -1 means that.",
+      "range": {
+        "startLine": 1123,
+        "startChar": 7,
+        "endLine": 1123,
+        "endChar": 74
+      },
+      "revId": "1f611c39421a9ec3ac3f2480c45b826f79815c4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
