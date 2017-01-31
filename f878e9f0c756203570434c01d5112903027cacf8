@@ -22,6 +22,29 @@
       "revId": "f878e9f0c756203570434c01d5112903027cacf8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7658f02f_90e76a61",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 781,
+      "author": {
+        "id": 1121193
+      },
+      "writtenOn": "2017-01-31T20:53:28Z",
+      "side": 1,
+      "message": "the original CL has been partially checked-in, API is present without implementation. those have never been used by any party and should be safe to remove. my only concern is directly removing might cause some breakage on old SDK\nmake update-api is not enough.. still looking into it",
+      "range": {
+        "startLine": 781,
+        "startChar": 28,
+        "endLine": 781,
+        "endChar": 58
+      },
+      "revId": "f878e9f0c756203570434c01d5112903027cacf8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
