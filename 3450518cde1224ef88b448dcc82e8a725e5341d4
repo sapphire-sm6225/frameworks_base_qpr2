@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "14c3e278_d1109061",
+        "filename": "wifi/java/android/net/wifi/WifiNetworkScoreCache.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1122613
+      },
+      "writtenOn": "2017-01-31T21:59:08Z",
+      "side": 1,
+      "message": "Won\u0027t this always be the same as Process.myUid? What is the case when a WifiNetworkScoreCache is created during a Binder transaction?",
+      "range": {
+        "startLine": 82,
+        "startChar": 22,
+        "endLine": 82,
+        "endChar": 44
+      },
+      "revId": "3450518cde1224ef88b448dcc82e8a725e5341d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
