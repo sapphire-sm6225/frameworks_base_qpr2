@@ -1072,13 +1072,35 @@ public class Tethering extends BaseNetworkObserver implements IControlsTethering
                     }
                 }
 
-                for (Integer netType : cfg.preferredUpstreamIfaceTypes) {
-                    NetworkInfo info = cm.getNetworkInfo(netType.intValue());
-                    // TODO: if the network is suspended we should consider
-                    // that to be the same as connected here.
-                    if ((info != null) && info.isConnected()) {
-                        upType = netType.intValue();
+                NetworkState state = null;
+                for (Integer type : cfg.preferredUpstreamIfaceTypes) {
+                    final int t = type.intValue();
+
+                    // Check for network state accumulated thus far.
+                    final NetworkState ns = mUpstreamNetworkMonitor.lookupByType(t);
+                    if (ns == null) continue;
+
+                    // See if there's an IPv4 default route.
+                    // TODO: Need to check for more thorough provisioning data,
+                    // of any address family.
+                    final String v4Dflt = getIPv4DefaultRouteInterface(ns.linkProperties);
+                    if (v4Dflt != null) {
+                        state = ns;
+                        iface = v4Dflt;
+                        upType = t;
                         break;
+                    }
+                }
+
+                if (upType == ConnectivityManager.TYPE_NONE) {
+                    for (Integer netType : cfg.preferredUpstreamIfaceTypes) {
+                        NetworkInfo info = cm.getNetworkInfo(netType.intValue());
+                        // TODO: if the network is suspended we should consider
+                        // that to be the same as connected here.
+                        if ((info != null) && info.isConnected()) {
+                            upType = netType.intValue();
+                            break;
+                        }
                     }
                 }
 
@@ -1120,27 +1142,17 @@ public class Tethering extends BaseNetworkObserver implements IControlsTethering
                 Network network = null;
                 if (upType != ConnectivityManager.TYPE_NONE) {
                     LinkProperties linkProperties = cm.getLinkProperties(upType);
-                    if (linkProperties != null) {
-                        // Find the interface with the default IPv4 route. It may be the
-                        // interface described by linkProperties, or one of the interfaces
-                        // stacked on top of it.
-                        Log.i(TAG, "Finding IPv4 upstream interface on: " + linkProperties);
-                        RouteInfo ipv4Default = RouteInfo.selectBestRoute(
-                            linkProperties.getAllRoutes(), Inet4Address.ANY);
-                        if (ipv4Default != null) {
-                            iface = ipv4Default.getInterface();
-                            Log.i(TAG, "Found interface " + ipv4Default.getInterface());
-                        } else {
-                            Log.i(TAG, "No IPv4 upstream interface, giving up.");
-                        }
-                    }
-
+                    Log.i(TAG, "Finding IPv4 upstream interface on: " + linkProperties);
+                    iface = getIPv4DefaultRouteInterface(linkProperties);
                     if (iface != null) {
+                        Log.i(TAG, "Found interface " + iface);
+
                         network = cm.getNetworkForType(upType);
                         if (network == null) {
                             Log.e(TAG, "No Network for upstream type " + upType + "!");
                         }
-                        setDnsForwarders(network, linkProperties);
+                    } else {
+                        Log.i(TAG, "No IPv4 upstream interface, giving up.");
                     }
                 }
                 notifyTetheredOfNewUpstreamIface(iface);
@@ -1190,6 +1202,9 @@ public class Tethering extends BaseNetworkObserver implements IControlsTethering
             }
 
             protected void handleNewUpstreamNetworkState(NetworkState ns) {
+                if (ns != null && ns.linkProperties != null) {
+                    setDnsForwarders(ns.network, ns.linkProperties);
+                }
                 mIPv6TetheringCoordinator.updateUpstreamNetworkState(ns);
             }
         }
@@ -1424,7 +1439,7 @@ public class Tethering extends BaseNetworkObserver implements IControlsTethering
                     case EVENT_UPSTREAM_CALLBACK: {
                         final NetworkState ns = (NetworkState) message.obj;
 
-                        if (ns == null || !pertainsToCurrentUpstream(ns)) {
+                        if (!pertainsToCurrentUpstream(ns)) {
                             // TODO: In future, this is where upstream evaluation and selection
                             // could be handled for notifications which include sufficient data.
                             // For example, after CONNECTIVITY_ACTION listening is removed, here
@@ -1454,15 +1469,17 @@ public class Tethering extends BaseNetworkObserver implements IControlsTethering
                                 handleNewUpstreamNetworkState(ns);
                                 break;
                             case UpstreamNetworkMonitor.EVENT_ON_LINKPROPERTIES:
-                                setDnsForwarders(ns.network, ns.linkProperties);
                                 handleNewUpstreamNetworkState(ns);
                                 break;
                             case UpstreamNetworkMonitor.EVENT_ON_LOST:
-                                // TODO: Re-evaluate possible upstreams. Currently upstream
-                                // reevaluation is triggered via received CONNECTIVITY_ACTION
-                                // broadcasts that result in being passed a
-                                // TetherMasterSM.CMD_UPSTREAM_CHANGED.
+                                // The current upstream is gone. Notify the
+                                // relevant subsystems and try to choose a new
+                                // upstream. If none is immediately available
+                                // other notifications in the future cause us
+                                // to reevaluate.
                                 handleNewUpstreamNetworkState(null);
+                                notifyTetheredOfNewUpstreamIface(null);
+                                chooseUpstreamType(true);
                                 break;
                             default:
                                 break;
@@ -1650,6 +1667,20 @@ public class Tethering extends BaseNetworkObserver implements IControlsTethering
                 new IPv6TetheringInterfaceServices(iface, mNMService)));
         mTetherStates.put(iface, tetherState);
         tetherState.mStateMachine.start();
+    }
+
+    private static String getIPv4DefaultRouteInterface(LinkProperties lp) {
+        if (lp == null) return null;
+
+        // Find the interface with the default IPv4 route. It may be the
+        // interface described by linkProperties, or one of the interfaces
+        // stacked on top of it.
+        RouteInfo ipv4Default = RouteInfo.selectBestRoute(lp.getAllRoutes(), Inet4Address.ANY);
+        if (ipv4Default != null) {
+            return ipv4Default.getInterface();
+        }
+
+        return null;
     }
 
     private static String[] copy(String[] strarray) {

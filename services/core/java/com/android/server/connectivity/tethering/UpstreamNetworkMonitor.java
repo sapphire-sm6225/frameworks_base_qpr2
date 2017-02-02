@@ -168,6 +168,18 @@ public class UpstreamNetworkMonitor {
         return (network != null) ? mNetworkMap.get(network) : null;
     }
 
+    public NetworkState lookupByType(int type) {
+        final NetworkCapabilities nc = ConnectivityManager.networkCapabilitiesForType(type);
+
+        for (NetworkState state : mNetworkMap.values()) {
+            if (nc.satisfiedByNetworkCapabilities(state.networkCapabilities)) {
+                return state;
+            }
+        }
+
+        return null;
+    }
+
     private void handleAvailable(int callbackType, Network network) {
         if (VDBG) Log.d(TAG, "EVENT_ON_AVAILABLE for " + network);
 
