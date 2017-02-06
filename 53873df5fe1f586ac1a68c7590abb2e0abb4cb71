@@ -22,6 +22,30 @@
       "revId": "53873df5fe1f586ac1a68c7590abb2e0abb4cb71",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "825c2993_af755dd1",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2941,
+      "author": {
+        "id": 1039103
+      },
+      "writtenOn": "2017-02-06T15:05:31Z",
+      "side": 0,
+      "message": "Timeout was never functional (from the beginning) - purely a stub function to describe desired functionality (unfortunate since even with @hide it got used).\n\nThis has been fixed in the CLs listed in the corresponding bug.",
+      "parentUuid": "3964ff76_38ba2fec",
+      "range": {
+        "startLine": 2941,
+        "startChar": 13,
+        "endLine": 2941,
+        "endChar": 31
+      },
+      "revId": "53873df5fe1f586ac1a68c7590abb2e0abb4cb71",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
