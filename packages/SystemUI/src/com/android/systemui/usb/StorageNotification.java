@@ -17,6 +17,7 @@
 package com.android.systemui.usb;
 
 import android.annotation.NonNull;
+import android.app.ActivityManager;
 import android.app.Notification;
 import android.app.Notification.Action;
 import android.app.NotificationChannel;
@@ -124,6 +125,16 @@ public class StorageNotification extends SystemUI {
         }
     };
 
+    private final BroadcastReceiver mUserSwitchedReceiver = new BroadcastReceiver() {
+        @Override
+        public void onReceive(Context context, Intent intent) {
+            final List<VolumeInfo> volumes = mStorageManager.getVolumes();
+            for (VolumeInfo vol : volumes) {
+                onVolumeStateChangedInternal(vol);
+            }
+        }
+    };
+
     private final MoveCallback mMoveCallback = new MoveCallback() {
         @Override
         public void onCreated(int moveId, Bundle extras) {
@@ -165,6 +176,8 @@ public class StorageNotification extends SystemUI {
                 android.Manifest.permission.MOUNT_UNMOUNT_FILESYSTEMS, null);
         mContext.registerReceiver(mFinishReceiver, new IntentFilter(ACTION_FINISH_WIZARD),
                 android.Manifest.permission.MOUNT_UNMOUNT_FILESYSTEMS, null);
+        mContext.registerReceiverAsUser(mUserSwitchedReceiver, UserHandle.CURRENT,
+                new IntentFilter(Intent.ACTION_USER_SWITCHED), null, null);
 
         // Kick current state into place
         final List<DiskInfo> disks = mStorageManager.getDisks();
@@ -354,7 +367,8 @@ public class StorageNotification extends SystemUI {
 
         // Don't annoy when user dismissed in past.  (But make sure the disk is adoptable; we
         // used to allow snoozing non-adoptable disks too.)
-        if (rec.isSnoozed() && disk.isAdoptable()) {
+        if (rec.isSnoozed() && disk.isAdoptable() || vol.getMountUserId() != ActivityManager
+                .getCurrentUser()) {
             return null;
         }
 
