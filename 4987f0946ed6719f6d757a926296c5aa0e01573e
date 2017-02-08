@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "062952ad_9284d7f0",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 634,
+      "author": {
+        "id": 1058798
+      },
+      "writtenOn": "2017-02-08T01:00:28Z",
+      "side": 1,
+      "message": "Needs JavaDoc and reject BT \u003c5 controllers (somehow)",
+      "range": {
+        "startLine": 634,
+        "startChar": 4,
+        "endLine": 634,
+        "endChar": 15
+      },
+      "revId": "4987f0946ed6719f6d757a926296c5aa0e01573e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
