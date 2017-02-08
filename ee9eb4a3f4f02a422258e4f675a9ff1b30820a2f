@@ -46,6 +46,52 @@
       "revId": "ee9eb4a3f4f02a422258e4f675a9ff1b30820a2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8979daf3_84be6d52",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2949,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-02-08T19:30:20Z",
+      "side": 1,
+      "message": "Spelling?",
+      "range": {
+        "startLine": 2949,
+        "startChar": 7,
+        "endLine": 2949,
+        "endChar": 17
+      },
+      "revId": "ee9eb4a3f4f02a422258e4f675a9ff1b30820a2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "042b7569_ec4008b5",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2953,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-02-08T19:30:20Z",
+      "side": 1,
+      "message": "Let\u0027s just delete the constant and update the in-tree callers. The only possible use of this constant was misguided.",
+      "range": {
+        "startLine": 2953,
+        "startChar": 28,
+        "endLine": 2953,
+        "endChar": 58
+      },
+      "revId": "ee9eb4a3f4f02a422258e4f675a9ff1b30820a2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
