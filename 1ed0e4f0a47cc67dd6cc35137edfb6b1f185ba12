@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7cbe37cb_236be4a6",
+        "filename": "cmds/svc/src/com/android/commands/svc/UsbCommand.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2017-02-15T22:34:46Z",
+      "side": 1,
+      "message": "Nit (take it or leave it): I think unlockData is a better name as it does not describe the current state.",
+      "revId": "1ed0e4f0a47cc67dd6cc35137edfb6b1f185ba12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
