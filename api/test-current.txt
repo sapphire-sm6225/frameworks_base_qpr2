@@ -8199,6 +8199,7 @@ package android.content {
     field public static final java.lang.String HARDWARE_PROPERTIES_SERVICE = "hardware_properties";
     field public static final java.lang.String INPUT_METHOD_SERVICE = "input_method";
     field public static final java.lang.String INPUT_SERVICE = "input";
+    field public static final java.lang.String IPSEC_SERVICE = "ipsec";
     field public static final java.lang.String JOB_SCHEDULER_SERVICE = "jobscheduler";
     field public static final java.lang.String KEYGUARD_SERVICE = "keyguard";
     field public static final java.lang.String LAUNCHER_APPS_SERVICE = "launcherapps";
@@ -23794,6 +23795,86 @@ package android.net {
     method public byte[] getRawAddress();
     method public void writeToParcel(android.os.Parcel, int);
     field public static final android.os.Parcelable.Creator<android.net.IpPrefix> CREATOR;
+  }
+
+  public class IpSecAlgorithm implements android.os.Parcelable {
+    ctor public IpSecAlgorithm(java.lang.String, byte[]);
+    ctor public IpSecAlgorithm(java.lang.String, byte[], int);
+    method public int describeContents();
+    method public byte[] getKey();
+    method public java.lang.String getName();
+    method public int getTruncationLengthBits();
+    method public void writeToParcel(android.os.Parcel, int);
+    field public static final java.lang.String ALGO_AES_CBC = "cbc(aes)";
+    field public static final java.lang.String ALGO_HMAC_MD5 = "hmac(md5)";
+    field public static final java.lang.String ALGO_HMAC_SHA1 = "hmac(sha1)";
+    field public static final java.lang.String ALGO_HMAC_SHA256 = "hmac(sha256)";
+    field public static final java.lang.String ALGO_HMAC_SHA384 = "hmac(sha384)";
+    field public static final java.lang.String ALGO_HMAC_SHA512 = "hmac(sha512)";
+    field public static final android.os.Parcelable.Creator<android.net.IpSecAlgorithm> CREATOR;
+  }
+
+  public static abstract class IpSecAlgorithm.AlgorithmName implements java.lang.annotation.Annotation {
+  }
+
+  public class IpSecManager {
+    method public android.net.IpSecManager.ConfigHandle activateIpSecConfig(android.net.IpSecTransportModeConfig);
+    method public android.net.IpSecManager.ConfigHandle activateIpSecConfig(android.net.IpSecTunnelModeConfig);
+    method public void applyIpSecConfig(java.net.DatagramSocket, android.net.IpSecManager.ConfigHandle);
+    method public void applyIpSecConfig(java.net.Socket, android.net.IpSecManager.ConfigHandle);
+    method public android.net.IpSecManager.PolicyHandle applyIpSecConfig(android.net.Network, android.net.IpSecManager.ConfigHandle, android.net.Network);
+    method public void deactivateAllConfigs();
+    method public void deactivateConfig(android.net.IpSecManager.ConfigHandle);
+    method public void removeAllPolicies();
+    method public void removePolicy(android.net.IpSecManager.PolicyHandle);
+  }
+
+  public class IpSecManager.ConfigHandle {
+    ctor public IpSecManager.ConfigHandle();
+  }
+
+  public class IpSecManager.PolicyHandle {
+    ctor public IpSecManager.PolicyHandle();
+  }
+
+  public class IpSecManager.TransformCollisionException extends java.lang.Exception {
+    ctor public IpSecManager.TransformCollisionException();
+  }
+
+  public final class IpSecTransportModeConfig implements android.os.Parcelable {
+    ctor public IpSecTransportModeConfig();
+    method public int describeContents();
+    method public void writeToParcel(android.os.Parcel, int);
+    field public static final android.os.Parcelable.Creator<android.net.IpSecTransportModeConfig> CREATOR;
+    field public static final int ENCAP_ESPINIP = 0; // 0x0
+    field public static final int ENCAP_ESPINUDP = 1; // 0x1
+    field public static final int ENCAP_ESPINUDP_NONIKE = 2; // 0x2
+    field public int encapsulationLocalPort;
+    field public int encapsulationRemotePort;
+    field public int encapsulationType;
+  }
+
+  public static class IpSecTransportModeConfig.IpSecFlowConfig {
+    ctor public IpSecTransportModeConfig.IpSecFlowConfig();
+  }
+
+  public class IpSecTunnelModeConfig implements android.os.Parcelable {
+    ctor public IpSecTunnelModeConfig();
+    method public int describeContents();
+    method public void writeToParcel(android.os.Parcel, int);
+    field public static final android.os.Parcelable.Creator<android.net.IpSecTunnelModeConfig> CREATOR;
+    field public static final int ENCAP_ESPINIP = 0; // 0x0
+    field public static final int ENCAP_ESPINUDP = 1; // 0x1
+    field public static final int ENCAP_ESPINUDP_NONIKE = 2; // 0x2
+    field public int encapsulationLocalPort;
+    field public int encapsulationRemotePort;
+    field public int encapsulationType;
+    field public android.net.IpSecTunnelModeConfig.IpSecFlowConfig in;
+    field public android.net.IpSecTunnelModeConfig.IpSecFlowConfig out;
+  }
+
+  public static class IpSecTunnelModeConfig.IpSecFlowConfig {
+    ctor public IpSecTunnelModeConfig.IpSecFlowConfig();
   }
 
   public class LinkAddress implements android.os.Parcelable {
