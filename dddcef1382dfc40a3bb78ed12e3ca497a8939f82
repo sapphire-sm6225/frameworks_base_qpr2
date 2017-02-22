@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3bc4a04c_51bc969e",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-02-22T12:37:06Z",
+      "side": 1,
+      "message": "Does this comment need to be updated ?",
+      "range": {
+        "startLine": 320,
+        "startChar": 31,
+        "endLine": 321,
+        "endChar": 44
+      },
+      "revId": "dddcef1382dfc40a3bb78ed12e3ca497a8939f82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
