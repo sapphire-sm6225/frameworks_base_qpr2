@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8793096a_9d72a814",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2934,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-02-23T09:13:37Z",
+      "side": 1,
+      "message": "Does making this method public mean that we can make private the method which was previously being called by this method\u0027s caller?",
+      "range": {
+        "startLine": 2934,
+        "startChar": 4,
+        "endLine": 2934,
+        "endChar": 10
+      },
+      "revId": "55006872630b5b87ac4b138a16724bc9dc9c84da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
