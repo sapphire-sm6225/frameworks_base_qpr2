@@ -49,6 +49,54 @@
     },
     {
       "key": {
+        "uuid": "93745b7b_d0bba5c9",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2934,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-02-24T04:07:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8793096a_9d72a814",
+      "range": {
+        "startLine": 2934,
+        "startChar": 4,
+        "endLine": 2934,
+        "endChar": 10
+      },
+      "revId": "55006872630b5b87ac4b138a16724bc9dc9c84da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e8e3afd1_8c1d400d",
+        "filename": "core/java/android/net/ConnectivityManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2934,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-02-24T04:07:14Z",
+      "side": 1,
+      "message": "Resolved by removing the old function and fixing up one caller in this file.",
+      "parentUuid": "7b117b91_1680fa01",
+      "range": {
+        "startLine": 2934,
+        "startChar": 4,
+        "endLine": 2934,
+        "endChar": 10
+      },
+      "revId": "55006872630b5b87ac4b138a16724bc9dc9c84da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1c4a32f6_a0eb3e26",
         "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
         "patchSetId": 2
@@ -60,6 +108,30 @@
       "writtenOn": "2017-02-24T02:18:54Z",
       "side": 1,
       "message": "Just checking: if two looper objects wrap the same thread object, should this check fail ? Can this happen and be legit ?",
+      "range": {
+        "startLine": 362,
+        "startChar": 16,
+        "endLine": 362,
+        "endChar": 57
+      },
+      "revId": "55006872630b5b87ac4b138a16724bc9dc9c84da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7579ff3c_ead56a8a",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 362,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-02-24T04:07:14Z",
+      "side": 1,
+      "message": "Looper#myLooper() returns the thread-local object, so I think this is safe.  It\u0027s also the same check the Handler code itself uses in the awesomely-named runWithScissors() method.",
+      "parentUuid": "1c4a32f6_a0eb3e26",
       "range": {
         "startLine": 362,
         "startChar": 16,
