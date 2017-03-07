@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "b97e3872_e8ff827f",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1777,
+      "author": {
+        "id": 1077498
+      },
+      "writtenOn": "2017-03-07T02:30:40Z",
+      "side": 1,
+      "message": "No sorry, I was thinking of C/C++. This is correct",
+      "parentUuid": "37793574_39744bd4",
+      "range": {
+        "startLine": 1775,
+        "startChar": 53,
+        "endLine": 1777,
+        "endChar": 9
+      },
+      "revId": "6148aa02349162772d0950d05e6438b309a69068",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37cbf5e3_5511f6dd",
         "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
         "patchSetId": 3
