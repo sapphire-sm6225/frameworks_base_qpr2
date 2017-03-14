@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "650b5a4d_77703f12",
+        "filename": "packages/SettingsLib/res/values/arrays.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1071489
+      },
+      "writtenOn": "2017-03-14T17:12:19Z",
+      "side": 1,
+      "message": "I am sure the translators will find this description ambiguous, so we\nmight have to modify / update the wording. Leaving it as-is for now.",
+      "range": {
+        "startLine": 213,
+        "startChar": 14,
+        "endLine": 213,
+        "endChar": 25
+      },
+      "revId": "aa7f83f69239408225663604a6570f7cd483a2b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
