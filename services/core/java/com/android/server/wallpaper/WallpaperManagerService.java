@@ -132,7 +132,7 @@ public class WallpaperManagerService extends IWallpaperManager.Stub {
         public void onBootPhase(int phase) {
             if (phase == SystemService.PHASE_ACTIVITY_MANAGER_READY) {
                 mService.systemReady();
-            } else if (phase == SystemService.PHASE_THIRD_PARTY_APPS_CAN_START) {
+            } else if (phase == SystemService.PHASE_ACTIVITY_MANAGER_READY) {
                 mService.switchUser(UserHandle.USER_SYSTEM, null);
             }
         }
