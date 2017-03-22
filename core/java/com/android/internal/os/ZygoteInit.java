@@ -508,7 +508,7 @@ public class ZygoteInit {
             int dexoptNeeded;
             try {
                 dexoptNeeded = DexFile.getDexOptNeeded(
-                    classPathElement, instructionSet, "speed",
+                    classPathElement, instructionSet, "speed-profile",
                     false /* newProfile */);
             } catch (FileNotFoundException ignored) {
                 // Do not add to the classpath.
