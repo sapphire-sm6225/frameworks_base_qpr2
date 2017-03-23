@@ -33,6 +33,24 @@
       "revId": "1385dc9db374cbe8b7a8f5c566ef39e05619c20a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a7d01239_2938636b",
+        "filename": "core/java/android/bluetooth/le/AdvertisingSetParameters.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1051163
+      },
+      "writtenOn": "2017-03-23T09:41:12Z",
+      "side": 1,
+      "message": "Actually legacy advertisement must be scannable always and may be connectable or not, isn\u0027t it?",
+      "parentUuid": "7599095c_f196338c",
+      "revId": "1385dc9db374cbe8b7a8f5c566ef39e05619c20a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
