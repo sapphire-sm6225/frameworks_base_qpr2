@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2060aecf_85b54c02",
+        "filename": "core/java/android/bluetooth/le/AdvertisingSetParameters.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 256,
+      "author": {
+        "id": 1051163
+      },
+      "writtenOn": "2017-03-23T09:24:00Z",
+      "side": 1,
+      "message": "Legacy adv may also be non-connectable and non-scannable, so I\u0027d change to:\nLegacy advertisement must be either connectable and scannable or non-connectable and non-scannable.",
+      "revId": "1385dc9db374cbe8b7a8f5c566ef39e05619c20a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7599095c_f196338c",
+        "filename": "core/java/android/bluetooth/le/AdvertisingSetParameters.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1051163
+      },
+      "writtenOn": "2017-03-23T09:24:00Z",
+      "side": 1,
+      "message": "What does it mean scannable? Id non-scannable the Scan Request will not be sent, as I understand. Shouldn\u0027t it depend on whether the scanResponseData was set or not, instead of this flag? What if the data were set and this is false? What if data weren\u0027t set and this is true (I guess 0 bytes returned then).",
+      "revId": "1385dc9db374cbe8b7a8f5c566ef39e05619c20a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
