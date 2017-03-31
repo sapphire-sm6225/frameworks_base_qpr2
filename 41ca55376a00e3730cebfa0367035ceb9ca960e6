@@ -16,6 +16,24 @@
       "revId": "41ca55376a00e3730cebfa0367035ceb9ca960e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "680ceeed_9531595a",
+        "filename": "services/core/java/com/android/server/am/ActiveServices.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2239,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2017-03-31T18:04:34Z",
+      "side": 1,
+      "message": "The original code is correct.  If you look at where we check it, we don\u0027t allow the service to be stopped if there are any pending start requests, and before that we do scheduleServiceRestartLocked() where we re-add any delivered but not yet complete start requests back to the pending list.\n\nThe comment here should definitely be better (or at least not completely misleading!).",
+      "parentUuid": "fec99be4_0e7a62b9",
+      "revId": "41ca55376a00e3730cebfa0367035ceb9ca960e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
