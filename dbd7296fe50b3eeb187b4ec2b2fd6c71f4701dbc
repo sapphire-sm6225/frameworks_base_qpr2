@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8b712639_46287d41",
+        "filename": "wifi/java/android/net/wifi/IWifiManager.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-03-31T16:20:27Z",
+      "side": 1,
+      "message": "I\u0027m also fine with s/SoftAp/ApMode/, since this \"soft\" part doesn\u0027t really need to be in the name, I think.",
+      "range": {
+        "startLine": 128,
+        "startChar": 17,
+        "endLine": 128,
+        "endChar": 23
+      },
+      "revId": "dbd7296fe50b3eeb187b4ec2b2fd6c71f4701dbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df6c1379_cfa25c99",
+        "filename": "wifi/java/android/net/wifi/WifiManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-03-31T16:20:27Z",
+      "side": 1,
+      "message": "um...sure?  whitespace is nice, but...",
+      "revId": "dbd7296fe50b3eeb187b4ec2b2fd6c71f4701dbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
