@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fec99be4_0e7a62b9",
+        "filename": "services/core/java/com/android/server/am/ActiveServices.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2239,
+      "author": {
+        "id": 1127303
+      },
+      "writtenOn": "2017-03-31T16:34:20Z",
+      "side": 1,
+      "message": "ServiceRecord.stopIfKilled is related to whether schedule a restart service after the process is killed. \n\nAnd according the comment of Service.java, a restart will be scheduled after process is killed if the return result of onStartCommand is Service.START_REDELIVER_INTENT\n\nThus, I think, here, stopIfKilled should be set false as the case Service.START_STICKY above.",
+      "revId": "41ca55376a00e3730cebfa0367035ceb9ca960e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
