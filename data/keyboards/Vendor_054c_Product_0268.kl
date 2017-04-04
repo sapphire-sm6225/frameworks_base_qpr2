@@ -21,6 +21,7 @@ key 0x125    DPAD_RIGHT
 key 0x126    DPAD_DOWN
 key 0x127    DPAD_LEFT
 
+# Mapping according to https://www.kernel.org/doc/Documentation/input/gamepad.txt
 key 0x120    BUTTON_SELECT
 key 0x123    BUTTON_START
 key 0x12e    BUTTON_A
