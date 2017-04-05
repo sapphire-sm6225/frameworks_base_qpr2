@@ -34,6 +34,24 @@
       "revId": "41ca55376a00e3730cebfa0367035ceb9ca960e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2b26c2a9_fb49ee26",
+        "filename": "services/core/java/com/android/server/am/ActiveServices.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2239,
+      "author": {
+        "id": 1127303
+      },
+      "writtenOn": "2017-04-05T09:44:26Z",
+      "side": 1,
+      "message": "Hi Dianne,\nThanks for your review\nYes, I agree with you. For non-persistent process, the service will not be stopped. However, for the service of persistent process, the service will be stopped and will not start again if the persistent process is killed?",
+      "parentUuid": "680ceeed_9531595a",
+      "revId": "41ca55376a00e3730cebfa0367035ceb9ca960e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
