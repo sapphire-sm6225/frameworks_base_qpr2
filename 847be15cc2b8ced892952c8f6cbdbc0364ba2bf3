@@ -1,0 +1,234 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cab41836_1d7bcf7b",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-12T09:31:42Z",
+      "side": 1,
+      "message": "Can we do better than just a generic RE? What do we throw in other codepaths?",
+      "range": {
+        "startLine": 410,
+        "startChar": 34,
+        "endLine": 410,
+        "endChar": 62
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7e693c7c_fee96560",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-12T09:31:42Z",
+      "side": 1,
+      "message": "Do you need to dup() this? See b/35927643 for an example of the grief that can be caused by the ParcelFileDescriptor finalizer.",
+      "range": {
+        "startLine": 418,
+        "startChar": 16,
+        "endLine": 418,
+        "endChar": 50
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b9fc08c_cedb3f0d",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-12T09:31:42Z",
+      "side": 1,
+      "message": "Can you add a few lines of comments explaining how this class uses resource IDs to keep track of and free objects that it hands out to clients?",
+      "range": {
+        "startLine": 73,
+        "startChar": 0,
+        "endLine": 73,
+        "endChar": 78
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4daee853_e1eb8af6",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-12T09:31:42Z",
+      "side": 1,
+      "message": "Can this throw something else such as SocketException or IoException",
+      "range": {
+        "startLine": 251,
+        "startChar": 21,
+        "endLine": 251,
+        "endChar": 35
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "baeac8e2_9eeb7bd1",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 271,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-12T09:31:42Z",
+      "side": 1,
+      "message": "Is there a benefit to this sort of fine-grained locking? Would a single lock suffice? If so, that\u0027s likely to be easier to maintain.",
+      "range": {
+        "startLine": 264,
+        "startChar": 0,
+        "endLine": 271,
+        "endChar": 87
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cbb29fa6_4d66a679",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-12T09:31:42Z",
+      "side": 1,
+      "message": "Note somewhere that this method is only safe to call from an IPC (or a callsite that catches IllegalArgumentException). If we were to call this from service code it would crash the system.",
+      "range": {
+        "startLine": 382,
+        "startChar": 26,
+        "endLine": 382,
+        "endChar": 50
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bd7e1f2e_43c22036",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-12T09:31:42Z",
+      "side": 1,
+      "message": "Suggest:\n\nimport static OsConstants.AF_INET;\nimport static OsConstants.SOCK_DGRAM;\n...",
+      "range": {
+        "startLine": 427,
+        "startChar": 30,
+        "endLine": 427,
+        "endChar": 49
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc4a4a63_95fc3bcb",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 437,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-12T09:31:42Z",
+      "side": 1,
+      "message": "Instead of having to parse the port range, why not have the kernel pick? Something like (warning, untested):\n\n    FileDescriptor sockFd \u003d Os.socket(AF_INET_SOCK_DGRAM, 0);\n\n    for (int i \u003d 0; i \u003c ATTEMPTS; i++) {\n        FileDescriptor rover \u003d Os.socket(AF_INET_SOCK_DGRAM, 0);\n        Os.bind(rover, INADDR_ANY, 0);\n        int port \u003d ((InetSocketAddress) Os.getsockname(rover)).getPort();\n        Os.close(rover);\n        try {\n            Os.bind(sockFd, INADDR_ANY, port);\n            break;\n        } catch (ErrnoException e) {\n            if (e.errno !\u003d EADDRINUSE) {\n                throw e;\n            }\n        }\n    }\n\n    if (i \u003d\u003d ATTEMPTS) {\n        throw new IllegalArgumentException(\"Couldn\u0027t bind to a free port after \" + ATTEMPTS + \" attempts\");\n    }",
+      "range": {
+        "startLine": 437,
+        "startChar": 20,
+        "endLine": 437,
+        "endChar": 85
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "598f4c90_cb587031",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-12T09:31:42Z",
+      "side": 1,
+      "message": "Can EADDRNOTAVAIL actually happen?",
+      "range": {
+        "startLine": 446,
+        "startChar": 58,
+        "endLine": 446,
+        "endChar": 71
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "09d8a60f_1f970634",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-12T09:31:42Z",
+      "side": 1,
+      "message": "I\u0027d prefer these variables to be declared in the loop over DIRECTIONS like they were before. That way they are guaranteed not to be usable outside the loop, where they are meaningless.",
+      "range": {
+        "startLine": 500,
+        "startChar": 0,
+        "endLine": 502,
+        "endChar": 16
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
