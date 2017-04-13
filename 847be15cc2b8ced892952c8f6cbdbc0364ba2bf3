@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "973ea8d2_4449b04f",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-13T02:29:02Z",
+      "side": 1,
+      "message": "In this particular case, I think this is precisely the thing to throw here (the service returned a specific error code). There are other cases where I\u0027m not especially pleased with the Exception type, and I\u0027m leaning towards having this interface generally throw ErrnoException. But in this particular case, I\u0027m happy with ResourceUnavailableException().\n\nAre you thinking about the disambiguation between \"you\u0027ve got too many sockets\" and \"you\u0027ve tried to reserve a socket that\u0027s in use\"?",
+      "parentUuid": "cab41836_1d7bcf7b",
+      "range": {
+        "startLine": 410,
+        "startChar": 34,
+        "endLine": 410,
+        "endChar": 62
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7e693c7c_fee96560",
         "filename": "core/java/android/net/IpSecManager.java",
         "patchSetId": 8
@@ -36,6 +60,30 @@
       "writtenOn": "2017-04-12T09:31:42Z",
       "side": 1,
       "message": "Do you need to dup() this? See b/35927643 for an example of the grief that can be caused by the ParcelFileDescriptor finalizer.",
+      "range": {
+        "startLine": 418,
+        "startChar": 16,
+        "endLine": 418,
+        "endChar": 50
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a9c3de5e_6c6ed93a",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-13T02:29:02Z",
+      "side": 1,
+      "message": "Short answer: yes. Rather than dup() in the FD (and thus temporarily creating 2 FDs how about I cache the PFD and return the underlying FD on request, which will prevent creating yet-another FD and will prevent the finalizer from working its magic?",
+      "parentUuid": "7e693c7c_fee96560",
       "range": {
         "startLine": 418,
         "startChar": 16,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "2250a84a_d65b48f0",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-13T02:29:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b9fc08c_cedb3f0d",
+      "range": {
+        "startLine": 73,
+        "startChar": 0,
+        "endLine": 73,
+        "endChar": 78
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4daee853_e1eb8af6",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 8
@@ -82,6 +154,30 @@
       "writtenOn": "2017-04-12T09:31:42Z",
       "side": 1,
       "message": "Can this throw something else such as SocketException or IoException",
+      "range": {
+        "startLine": 251,
+        "startChar": 21,
+        "endLine": 251,
+        "endChar": 35
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "18354375_62f0cb4c",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-13T02:29:02Z",
+      "side": 1,
+      "message": "It can, but my reasoning is thus: if it fails... what can we do? Both SocketException and IoException are checked, which is just a hassle for something that I don\u0027t think anybody can handle. I actually can\u0027t think of anything else that would cause a failure other than the FD being already deleted for some reason, which is bad but means that releaseResources() is moot.",
+      "parentUuid": "4daee853_e1eb8af6",
       "range": {
         "startLine": 251,
         "startChar": 21,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "d4f0885e_a3478331",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 271,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-13T02:29:02Z",
+      "side": 1,
+      "message": "I don\u0027t think there\u0027s much benefit. I\u0027ve converted them all to be synchronized on mLock. I took a quick look at just using synchronized() at the method level, but since some of it is done by inner classes I still have to use the explicit synchronized(object){...} syntax. Hence... mLock.",
+      "parentUuid": "baeac8e2_9eeb7bd1",
+      "range": {
+        "startLine": 264,
+        "startChar": 0,
+        "endLine": 271,
+        "endChar": 87
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cbb29fa6_4d66a679",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 8
@@ -128,6 +248,30 @@
       "writtenOn": "2017-04-12T09:31:42Z",
       "side": 1,
       "message": "Note somewhere that this method is only safe to call from an IPC (or a callsite that catches IllegalArgumentException). If we were to call this from service code it would crash the system.",
+      "range": {
+        "startLine": 382,
+        "startChar": 26,
+        "endLine": 382,
+        "endChar": 50
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bc956b91_4f2def3a",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-13T02:29:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cbb29fa6_4d66a679",
       "range": {
         "startLine": 382,
         "startChar": 26,
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "7df384ee_82ba8236",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-13T02:29:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd7e1f2e_43c22036",
+      "range": {
+        "startLine": 427,
+        "startChar": 30,
+        "endLine": 427,
+        "endChar": 49
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dc4a4a63_95fc3bcb",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 8
@@ -174,6 +342,30 @@
       "writtenOn": "2017-04-12T09:31:42Z",
       "side": 1,
       "message": "Instead of having to parse the port range, why not have the kernel pick? Something like (warning, untested):\n\n    FileDescriptor sockFd \u003d Os.socket(AF_INET_SOCK_DGRAM, 0);\n\n    for (int i \u003d 0; i \u003c ATTEMPTS; i++) {\n        FileDescriptor rover \u003d Os.socket(AF_INET_SOCK_DGRAM, 0);\n        Os.bind(rover, INADDR_ANY, 0);\n        int port \u003d ((InetSocketAddress) Os.getsockname(rover)).getPort();\n        Os.close(rover);\n        try {\n            Os.bind(sockFd, INADDR_ANY, port);\n            break;\n        } catch (ErrnoException e) {\n            if (e.errno !\u003d EADDRINUSE) {\n                throw e;\n            }\n        }\n    }\n\n    if (i \u003d\u003d ATTEMPTS) {\n        throw new IllegalArgumentException(\"Couldn\u0027t bind to a free port after \" + ATTEMPTS + \" attempts\");\n    }",
+      "range": {
+        "startLine": 437,
+        "startChar": 20,
+        "endLine": 437,
+        "endChar": 85
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a992fad1_0f6badd6",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 437,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-13T02:29:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dc4a4a63_95fc3bcb",
       "range": {
         "startLine": 437,
         "startChar": 20,
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "511faf55_faafe907",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-13T02:29:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "598f4c90_cb587031",
+      "range": {
+        "startLine": 446,
+        "startChar": 58,
+        "endLine": 446,
+        "endChar": 71
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "09d8a60f_1f970634",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 8
@@ -220,6 +436,30 @@
       "writtenOn": "2017-04-12T09:31:42Z",
       "side": 1,
       "message": "I\u0027d prefer these variables to be declared in the loop over DIRECTIONS like they were before. That way they are guaranteed not to be usable outside the loop, where they are meaningless.",
+      "range": {
+        "startLine": 500,
+        "startChar": 0,
+        "endLine": 502,
+        "endChar": 16
+      },
+      "revId": "847be15cc2b8ced892952c8f6cbdbc0364ba2bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "615e0cfc_a7b673a2",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-13T02:29:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "09d8a60f_1f970634",
       "range": {
         "startLine": 500,
         "startChar": 0,
