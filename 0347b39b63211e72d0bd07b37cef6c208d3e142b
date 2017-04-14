@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "25d93237_9081c878",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1249,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2017-04-14T17:06:43Z",
+      "side": 1,
+      "message": "a case statement makes more sense here.",
+      "revId": "0347b39b63211e72d0bd07b37cef6c208d3e142b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
