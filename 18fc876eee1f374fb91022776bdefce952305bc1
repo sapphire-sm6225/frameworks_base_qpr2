@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "0cb0e4ae_86459a72",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1212,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2017-04-14T17:20:59Z",
+      "side": 1,
+      "message": "Maybe remove IWLAN from here and reuse this.\nThis function is used in GsmCdmaPhone, IccCardProxy and ServiceStateTracker. We should check if IWLAN really needs to be checked in those places, and if yes, we can add a new isGsmOrIwlan() function that can check for return isGsm() || isIwlan()",
+      "revId": "18fc876eee1f374fb91022776bdefce952305bc1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9f558655_c86a0d20",
         "filename": "telephony/java/android/telephony/ServiceState.java",
         "patchSetId": 3
