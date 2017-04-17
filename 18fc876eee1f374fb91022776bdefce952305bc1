@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "0c247219_62bc5279",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1212,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2017-04-17T20:36:43Z",
+      "side": 1,
+      "message": "OK, i will check how its used and try to optimize it.",
+      "parentUuid": "233318b0_e9696fb7",
+      "revId": "18fc876eee1f374fb91022776bdefce952305bc1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9f558655_c86a0d20",
         "filename": "telephony/java/android/telephony/ServiceState.java",
         "patchSetId": 3
