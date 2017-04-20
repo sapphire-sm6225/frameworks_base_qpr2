@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1181e1d1_9efcf64d",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-20T15:37:23Z",
+      "side": 1,
+      "message": "Nit: the current code can never return false here, because it returns way before it actually attempts to do anything meaningful. Is there a way for it to actually communicate back an error?",
+      "range": {
+        "startLine": 416,
+        "startChar": 27,
+        "endLine": 416,
+        "endChar": 50
+      },
+      "revId": "ceb54c63dc7af8f11ec9eac4993a43b9e788ee2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
