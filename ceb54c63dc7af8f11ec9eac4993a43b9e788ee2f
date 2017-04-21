@@ -22,6 +22,30 @@
       "revId": "ceb54c63dc7af8f11ec9eac4993a43b9e788ee2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffe22a06_ee2e3109",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-21T01:07:39Z",
+      "side": 1,
+      "message": "In the code as it exists now, null is a \"valid\" config and that\u0027s the only real codepath that could have returned false.\n\nCurrently we just learn about success in the WIFI_AP_STATE_CHANGED broadast + state\u003denabled extra.  Nothing happens (and no settings UI is updated), until WiFi sends us a WIFI_AP_STATE_FAILED extra in the notification.",
+      "parentUuid": "1181e1d1_9efcf64d",
+      "range": {
+        "startLine": 416,
+        "startChar": 27,
+        "endLine": 416,
+        "endChar": 50
+      },
+      "revId": "ceb54c63dc7af8f11ec9eac4993a43b9e788ee2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
