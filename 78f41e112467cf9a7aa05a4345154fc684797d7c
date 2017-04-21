@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "de246c9d_15463508",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T00:33:47Z",
+      "side": 1,
+      "message": "Just curious: why no blank line here and in-between KEY_SOCKET and KEY_PORT ?",
+      "range": {
+        "startLine": 64,
+        "startChar": 3,
+        "endLine": 64,
+        "endChar": 16
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "752a2d2e_b407c7ad",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T00:33:47Z",
+      "side": 1,
+      "message": "Does this need to happen if a RE gets thrown ?",
+      "range": {
+        "startLine": 143,
+        "startChar": 12,
+        "endLine": 143,
+        "endChar": 32
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c6142405_0bb338b4",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 531,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T00:33:47Z",
+      "side": 1,
+      "message": "This needs a better comment.\n\nAlso I suggest \"(port \u0026 ~0xffff) !\u003d 0\" for more magic.",
+      "range": {
+        "startLine": 531,
+        "startChar": 11,
+        "endLine": 531,
+        "endChar": 19
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f84bde2b_5ac1734e",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 558,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T00:33:47Z",
+      "side": 1,
+      "message": "So with current code, this is expected to fail for port\u003d0 right ?",
+      "range": {
+        "startLine": 558,
+        "startChar": 52,
+        "endLine": 558,
+        "endChar": 53
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "13da6307_928e40be",
+        "filename": "core/java/android/net/IpSecUdpEncap.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T00:33:47Z",
+      "side": 1,
+      "message": "Maybe just a short one line comment about what this is, what it is used with ?",
+      "range": {
+        "startLine": 24,
+        "startChar": 4,
+        "endLine": 24,
+        "endChar": 10
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ec7a9416_5478fd6a",
+        "filename": "core/java/android/net/IpSecUdpEncap.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T00:33:47Z",
+      "side": 1,
+      "message": "Consider using ternary ? for single assignment statement.",
+      "range": {
+        "startLine": 63,
+        "startChar": 8,
+        "endLine": 67,
+        "endChar": 9
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9dd22c64_8e1c6bd6",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T00:33:47Z",
+      "side": 1,
+      "message": "Just new RuntimeException(e) is enough I think. Stack trace will be informative enough.",
+      "range": {
+        "startLine": 75,
+        "startChar": 39,
+        "endLine": 75,
+        "endChar": 70
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
