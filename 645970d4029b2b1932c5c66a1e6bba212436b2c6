@@ -1,0 +1,326 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f0e350cb_ea5db1cb",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "Does this array needs to be copied, or taking an alias is fine (looks like it s fine) ?",
+      "range": {
+        "startLine": 179,
+        "startChar": 11,
+        "endLine": 179,
+        "endChar": 24
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e4a3b6c_33e5685f",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "Consider scoping this definition in the for loop.",
+      "range": {
+        "startLine": 203,
+        "startChar": 12,
+        "endLine": 203,
+        "endChar": 20
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "19b67055_b32010c3",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "Does this need to be volatile, or is the callers of setLockedByTransform and releaseResources always on the same thread ?",
+      "range": {
+        "startLine": 242,
+        "startChar": 7,
+        "endLine": 242,
+        "endChar": 51
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b09d88c4_d539a45a",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "twice, or more than one ? i.e should there be a codepath with \"mLockedByTransform \u003d false\" somewhere ?",
+      "range": {
+        "startLine": 291,
+        "startChar": 52,
+        "endLine": 291,
+        "endChar": 57
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "626338ff_d0a7c6a4",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "This probably needs to be volatile.",
+      "range": {
+        "startLine": 301,
+        "startChar": 8,
+        "endLine": 301,
+        "endChar": 40
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f11586cf_50ae54f1",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "Avoid internal logic duplication and use isLockedByTransform()",
+      "range": {
+        "startLine": 312,
+        "startChar": 12,
+        "endLine": 312,
+        "endChar": 38
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cc0b6546_d4ebfc1b",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "just for safety, I would replace \u003e 0 with !\u003d 0",
+      "range": {
+        "startLine": 341,
+        "startChar": 36,
+        "endLine": 341,
+        "endChar": 37
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9d23da56_573f93b6",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "EIFTRUERETURNSTRUE \n\nConsider returning the result of the boolean expression directly.",
+      "range": {
+        "startLine": 341,
+        "startChar": 19,
+        "endLine": 341,
+        "endChar": 56
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7c6b53df_e99532d9",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "So why put it there then ?",
+      "range": {
+        "startLine": 440,
+        "startChar": 4,
+        "endLine": 440,
+        "endChar": 69
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "79b00978_da8d8285",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "Why not folding declaration and initial value together ?",
+      "range": {
+        "startLine": 444,
+        "startChar": 12,
+        "endLine": 447,
+        "endChar": 18
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "14dcf3be_cb76b9b8",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 484,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "What is the purpose of this retry loop ? There seems to be no change in the arguments across iteration, and no sleeps either ? i.e if it fails one, what could make it not fail again the second time ?",
+      "range": {
+        "startLine": 484,
+        "startChar": 16,
+        "endLine": 484,
+        "endChar": 66
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bc94bed9_206322a6",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "Shouldn\u0027t there be something to check that the socket bind was successful in one of the MAX_PORT_BIND_ATTEMPTS ?",
+      "range": {
+        "startLine": 502,
+        "startChar": 12,
+        "endLine": 502,
+        "endChar": 13
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f0f39c91_5592735b",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 533,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "Is this a valid codepath ? It looks like this can only happen if the socket setup fails and line 513 does not return ? Shouldn\u0027t this codepath throw/return an error ?",
+      "range": {
+        "startLine": 521,
+        "startChar": 7,
+        "endLine": 533,
+        "endChar": 9
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb127ec7_b8f17264",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 685,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-21T05:05:30Z",
+      "side": 1,
+      "message": "As a first approximation you can use toString on SparseArray to print the content.",
+      "range": {
+        "startLine": 685,
+        "startChar": 8,
+        "endLine": 685,
+        "endChar": 84
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
