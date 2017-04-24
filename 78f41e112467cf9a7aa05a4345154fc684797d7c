@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c2f18d6c_773762d9",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "Done (removed).",
+      "parentUuid": "de246c9d_15463508",
+      "range": {
+        "startLine": 64,
+        "startChar": 3,
+        "endLine": 64,
+        "endChar": 16
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "752a2d2e_b407c7ad",
         "filename": "core/java/android/net/IpSecManager.java",
         "patchSetId": 16
@@ -36,6 +60,30 @@
       "writtenOn": "2017-04-21T00:33:47Z",
       "side": 1,
       "message": "Does this need to happen if a RE gets thrown ?",
+      "range": {
+        "startLine": 143,
+        "startChar": 12,
+        "endLine": 143,
+        "endChar": 32
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e8f84125_6215e08d",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "I\u0027m actually a little unclear on what the \"right\" behavior is. My thought is... the user might try to close something that *can\u0027t* be closed at the time, such as a UdpEncapsulationSocket... but might be close-able later. Sooo... we keep the closeguard \"open\" and let them try again later. But, looking at it again, if I do that, then I should probably not invalidate the SPI. What do you think?",
+      "parentUuid": "752a2d2e_b407c7ad",
       "range": {
         "startLine": 143,
         "startChar": 12,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "338c01a9_4cd9a235",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 531,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "I\u0027m not 100% sure if you\u0027re joking... but, we also want to ensure the parameter is nonzero, so if I use a bitmask I have to check for 0. I\u0027ll make the comment better. Also, I\u0027m not sure if we want to check that the port is not in the reserved range or not. What do you think about the reserved range? Should we pre-emptively prevent the user from picking anything \u003c 1024?",
+      "parentUuid": "c6142405_0bb338b4",
+      "range": {
+        "startLine": 531,
+        "startChar": 11,
+        "endLine": 531,
+        "endChar": 19
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f84bde2b_5ac1734e",
         "filename": "core/java/android/net/IpSecManager.java",
         "patchSetId": 16
@@ -82,6 +154,30 @@
       "writtenOn": "2017-04-21T00:33:47Z",
       "side": 1,
       "message": "So with current code, this is expected to fail for port\u003d0 right ?",
+      "range": {
+        "startLine": 558,
+        "startChar": 52,
+        "endLine": 558,
+        "endChar": 53
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3353a92a_ccb7148f",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 558,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "0 is a magic number (corresponds with the underlying bind() API) that will cause a port to be automatically chosen for the user. We just don\u0027t want them to call the overloaded method and then specify 0 explicitly.",
+      "parentUuid": "f84bde2b_5ac1734e",
       "range": {
         "startLine": 558,
         "startChar": 52,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "67e687c8_9f65ae47",
+        "filename": "core/java/android/net/IpSecUdpEncap.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "13da6307_928e40be",
+      "range": {
+        "startLine": 24,
+        "startChar": 4,
+        "endLine": 24,
+        "endChar": 10
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ec7a9416_5478fd6a",
         "filename": "core/java/android/net/IpSecUdpEncap.java",
         "patchSetId": 16
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "53050755_c810dd64",
+        "filename": "core/java/android/net/IpSecUdpEncap.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ec7a9416_5478fd6a",
+      "range": {
+        "startLine": 63,
+        "startChar": 8,
+        "endLine": 67,
+        "endChar": 9
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9dd22c64_8e1c6bd6",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 16
@@ -151,6 +295,30 @@
       "writtenOn": "2017-04-21T00:33:47Z",
       "side": 1,
       "message": "Just new RuntimeException(e) is enough I think. Stack trace will be informative enough.",
+      "range": {
+        "startLine": 75,
+        "startChar": 39,
+        "endLine": 75,
+        "endChar": 70
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "12648b4b_cf890e39",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9dd22c64_8e1c6bd6",
       "range": {
         "startLine": 75,
         "startChar": 39,

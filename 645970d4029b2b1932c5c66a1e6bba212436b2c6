@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "062227c4_c26b28cc",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "I think an alias is fine here. Actually though, I need to be consistent and stash a pointer to the UdpEncapRecord, so I\u0027ll fix that.",
+      "parentUuid": "f0e350cb_ea5db1cb",
+      "range": {
+        "startLine": 179,
+        "startChar": 11,
+        "endLine": 179,
+        "endChar": 24
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0e4a3b6c_33e5685f",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 17
@@ -36,6 +60,30 @@
       "writtenOn": "2017-04-21T05:05:30Z",
       "side": 1,
       "message": "Consider scoping this definition in the for loop.",
+      "range": {
+        "startLine": 203,
+        "startChar": 12,
+        "endLine": 203,
+        "endChar": 20
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bfcc7270_daf60945",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0e4a3b6c_33e5685f",
       "range": {
         "startLine": 203,
         "startChar": 12,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "f8ee3cf1_8b8b75bd",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "All access to the ManagedResource are called from within blocks that are synchronized on mLock. (or... at least that\u0027s supposed to be the case :-)  )",
+      "parentUuid": "19b67055_b32010c3",
+      "range": {
+        "startLine": 242,
+        "startChar": 7,
+        "endLine": 242,
+        "endChar": 51
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b09d88c4_d539a45a",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 17
@@ -82,6 +154,30 @@
       "writtenOn": "2017-04-21T05:05:30Z",
       "side": 1,
       "message": "twice, or more than one ? i.e should there be a codepath with \"mLockedByTransform \u003d false\" somewhere ?",
+      "range": {
+        "startLine": 291,
+        "startChar": 52,
+        "endLine": 291,
+        "endChar": 57
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "651fa3e5_beba60ac",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "It shouldn\u0027t be \"locked\" twice, ie, shouldn\u0027t ever be \"re-locked\". Sorry for the confusion. Done.",
+      "parentUuid": "b09d88c4_d539a45a",
       "range": {
         "startLine": 291,
         "startChar": 52,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "69e03a86_82436bc1",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "This falls into the \"all access to managed resources should only be within synchronized(mLock)\" category. Should be safe. I had originally done more fine-grained locking, but it was suggested I simplify on a more-or-less global lock since none of this code is on a critical path.",
+      "parentUuid": "626338ff_d0a7c6a4",
+      "range": {
+        "startLine": 301,
+        "startChar": 8,
+        "endLine": 301,
+        "endChar": 40
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f11586cf_50ae54f1",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 17
@@ -128,6 +248,30 @@
       "writtenOn": "2017-04-21T05:05:30Z",
       "side": 1,
       "message": "Avoid internal logic duplication and use isLockedByTransform()",
+      "range": {
+        "startLine": 312,
+        "startChar": 12,
+        "endLine": 312,
+        "endChar": 38
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4ed108dd_dd9b651c",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "In order to use that, I need to migrate the locking code into the base \"ManagedResource\" class. I\u0027ve been thinking about doing that. If you have time to discuss, the problem is:\nSPI locks and UdpSocket locks need to behave differently.\n\nSpiRecord locks should never be released, and they should never be locked twice.\n\nUdpSocketRecord locks should actually allow multiple people to \"hold\" them... it\u0027s more of a counting semaphore.\n\nTo move them to the base class I\u0027d have to create some abstraction and either loosen the logic or add more stuff... maybe you\u0027ve got some ideas?",
+      "parentUuid": "f11586cf_50ae54f1",
       "range": {
         "startLine": 312,
         "startChar": 12,
@@ -186,6 +330,54 @@
     },
     {
       "key": {
+        "uuid": "2a570adc_94dc67e9",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "Hahaha not sure why I didn\u0027t do that.",
+      "parentUuid": "9d23da56_573f93b6",
+      "range": {
+        "startLine": 341,
+        "startChar": 19,
+        "endLine": 341,
+        "endChar": 56
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f011302_6ca54ea4",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cc0b6546_d4ebfc1b",
+      "range": {
+        "startLine": 341,
+        "startChar": 36,
+        "endLine": 341,
+        "endChar": 37
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7c6b53df_e99532d9",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 17
@@ -197,6 +389,30 @@
       "writtenOn": "2017-04-21T05:05:30Z",
       "side": 1,
       "message": "So why put it there then ?",
+      "range": {
+        "startLine": 440,
+        "startChar": 4,
+        "endLine": 440,
+        "endChar": 69
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "120a2f5a_c37031db",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "Confusing comment... should never be called from within the system server thread context (as in... only call it from Binder). Fixing the badly-worded comment.",
+      "parentUuid": "7c6b53df_e99532d9",
       "range": {
         "startLine": 440,
         "startChar": 4,
@@ -232,6 +448,30 @@
     },
     {
       "key": {
+        "uuid": "8222360f_3686cace",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 447,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "79b00978_da8d8285",
+      "range": {
+        "startLine": 444,
+        "startChar": 12,
+        "endLine": 447,
+        "endChar": 18
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "14dcf3be_cb76b9b8",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 17
@@ -243,6 +483,30 @@
       "writtenOn": "2017-04-21T05:05:30Z",
       "side": 1,
       "message": "What is the purpose of this retry loop ? There seems to be no change in the arguments across iteration, and no sleeps either ? i.e if it fails one, what could make it not fail again the second time ?",
+      "range": {
+        "startLine": 484,
+        "startChar": 16,
+        "endLine": 484,
+        "endChar": 66
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a77b1cd8_e5c494d3",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 484,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "There is actually a method to this madness. Calling bind() with a port of 0 will cause the system to bind to a free port of its choosing. We then query the port via getsockname(), and then *forcibly* bind to that port, activating the SOCK_BINDPORT_LOCK. It\u0027s the alternative to randomly trying to bind to ports until one succeeds.\n\nSince this obviously needs a comment, I\u0027ll add one.",
+      "parentUuid": "14dcf3be_cb76b9b8",
       "range": {
         "startLine": 484,
         "startChar": 16,
@@ -278,6 +542,30 @@
     },
     {
       "key": {
+        "uuid": "b504cd77_542d7458",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "Oh! There was at some point, but yes, there totally should be... great catch.",
+      "parentUuid": "bc94bed9_206322a6",
+      "range": {
+        "startLine": 502,
+        "startChar": 12,
+        "endLine": 502,
+        "endChar": 13
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f0f39c91_5592735b",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 17
@@ -289,6 +577,30 @@
       "writtenOn": "2017-04-21T05:05:30Z",
       "side": 1,
       "message": "Is this a valid codepath ? It looks like this can only happen if the socket setup fails and line 513 does not return ? Shouldn\u0027t this codepath throw/return an error ?",
+      "range": {
+        "startLine": 521,
+        "startChar": 7,
+        "endLine": 533,
+        "endChar": 9
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eccd3f05_0b35b417",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 533,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-24T17:36:13Z",
+      "side": 1,
+      "message": "This codepath returns an error to the user. The IOException is just java boilerplate to hide a shouldn\u0027t-ever-happen error. But... this is getting cleaned up so hopefully it\u0027ll be easier to see what\u0027s going on.",
+      "parentUuid": "f0f39c91_5592735b",
       "range": {
         "startLine": 521,
         "startChar": 7,
