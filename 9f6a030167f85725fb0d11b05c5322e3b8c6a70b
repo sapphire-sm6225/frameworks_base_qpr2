@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eac65bd2_f4c3e017",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-25T00:32:12Z",
+      "side": 1,
+      "message": "I would use hex notation as you had before, to make it clear it is all 16 bits.",
+      "range": {
+        "startLine": 496,
+        "startChar": 32,
+        "endLine": 496,
+        "endChar": 37
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9d590e02_b18f0b01",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-25T00:32:12Z",
+      "side": 1,
+      "message": "Yeah, you never know really. I would remove this because it is kind of speculative :p",
+      "range": {
+        "startLine": 480,
+        "startChar": 13,
+        "endLine": 481,
+        "endChar": 60
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "31228159_82303835",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 495,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-25T00:32:12Z",
+      "side": 1,
+      "message": "They are, but they are lazily bound, which makes them not usable in a static context. And it turns out that to use something in a switch case statement, it needs to be known statically (because it ends up in the bytecode pretty much).",
+      "range": {
+        "startLine": 495,
+        "startChar": 38,
+        "endLine": 495,
+        "endChar": 66
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "12fbf564_cbf220bd",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-25T00:32:12Z",
+      "side": 1,
+      "message": "\"times to bind to a port\"",
+      "range": {
+        "startLine": 502,
+        "startChar": 68,
+        "endLine": 502,
+        "endChar": 69
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a73864b6_cba4890d",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 561,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-25T00:32:12Z",
+      "side": 1,
+      "message": "IT looks like the value you return above is static, so one alternative would be to:\n\n- create as a static final constant the IpSecUdpEncapResponse(RESOURCE_UNAVAILABLE, INVALID_RESOURCE_ID, 0, null) variable, you catch the IOException there and once only\n- here if you reach the first catch block of the bind block, simply return that constant \"failed\" IpSecUdpEncapResponse object.\n\nThis should remove most of the boilerplate.",
+      "range": {
+        "startLine": 555,
+        "startChar": 0,
+        "endLine": 561,
+        "endChar": 15
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
