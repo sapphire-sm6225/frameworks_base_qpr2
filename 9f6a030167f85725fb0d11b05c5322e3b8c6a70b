@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "94cb0824_ae17fa5d",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7be16b46_b800740f",
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "00279765_f4abc9af",
         "filename": "core/java/android/net/IpSecManager.java",
         "patchSetId": 20
@@ -89,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "b61a277e_bcb2d619",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done. As discussed, if we don\u0027t dup() things go sideways. The user is still able to close the underlying FD, which will result in an IOException when they release the resource (EHOLDINGITWRONG)",
+      "parentUuid": "6531008e_ea5de4a1",
+      "range": {
+        "startLine": 294,
+        "startChar": 62,
+        "endLine": 294,
+        "endChar": 78
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d683d89_2799af07",
         "filename": "core/java/android/net/IpSecManager.java",
         "patchSetId": 20
@@ -100,6 +142,30 @@
       "writtenOn": "2017-04-25T02:30:16Z",
       "side": 1,
       "message": "If the app then calls close() on the fd that they got from here, what happens? If the app then calls close() on the UdpEncapsulationSocket, will that fail to close the FD in the system server?",
+      "range": {
+        "startLine": 443,
+        "startChar": 19,
+        "endLine": 443,
+        "endChar": 42
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7aabfcdd_a4436936",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Comment from above: The user can close it... in which case they eventually get an IOException when we try to close it again. That\u0027s WAI.",
+      "parentUuid": "2d683d89_2799af07",
       "range": {
         "startLine": 443,
         "startChar": 19,
@@ -135,6 +201,30 @@
     },
     {
       "key": {
+        "uuid": "32caed9b_399904c5",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0b97fe50_7cebdc63",
+      "range": {
+        "startLine": 470,
+        "startChar": 0,
+        "endLine": 474,
+        "endChar": 13
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eac65bd2_f4c3e017",
         "filename": "core/java/android/net/IpSecManager.java",
         "patchSetId": 20
@@ -146,6 +236,30 @@
       "writtenOn": "2017-04-25T00:32:12Z",
       "side": 1,
       "message": "I would use hex notation as you had before, to make it clear it is all 16 bits.",
+      "range": {
+        "startLine": 496,
+        "startChar": 32,
+        "endLine": 496,
+        "endChar": 37
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "41d87ced_6607a639",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eac65bd2_f4c3e017",
       "range": {
         "startLine": 496,
         "startChar": 32,
@@ -181,6 +295,30 @@
     },
     {
       "key": {
+        "uuid": "119aec54_4da6f284",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 524,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "16b7fda3_b679ef1b",
+      "range": {
+        "startLine": 522,
+        "startChar": 0,
+        "endLine": 524,
+        "endChar": 83
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0be496bb_99ef1a80",
         "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
         "patchSetId": 20
@@ -192,6 +330,30 @@
       "writtenOn": "2017-04-25T02:30:16Z",
       "side": 1,
       "message": "Consider:\n\n    return (fileDescriptor \u003d\u003d null) 0 : Parcelable.CONTENTS_FILE_DESCRIPTOR;",
+      "range": {
+        "startLine": 46,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 17
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5966e397_2416085d",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0be496bb_99ef1a80",
       "range": {
         "startLine": 46,
         "startChar": 0,
@@ -227,6 +389,30 @@
     },
     {
       "key": {
+        "uuid": "3a0fe767_167cfa5b",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "It actually does... readParcelable/writeParcelable have null-management magic.",
+      "parentUuid": "e79d2a8e_5ce936b5",
+      "range": {
+        "startLine": 75,
+        "startChar": 43,
+        "endLine": 75,
+        "endChar": 86
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "89112a97_55fbfd38",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 20
@@ -238,6 +424,30 @@
       "writtenOn": "2017-04-25T03:53:49Z",
       "side": 1,
       "message": "Seems safer to keep this much lower - 10, perhaps?",
+      "range": {
+        "startLine": 66,
+        "startChar": 54,
+        "endLine": 66,
+        "endChar": 58
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b5bc5c29_c762d0e6",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "89112a97_55fbfd38",
       "range": {
         "startLine": 66,
         "startChar": 54,
@@ -273,6 +483,30 @@
     },
     {
       "key": {
+        "uuid": "d4200900_05adcd1f",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c6a15952_1550b42f",
+      "range": {
+        "startLine": 98,
+        "startChar": 49,
+        "endLine": 98,
+        "endChar": 50
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e6c51520_c6c68a2a",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 20
@@ -284,6 +518,30 @@
       "writtenOn": "2017-04-25T03:53:49Z",
       "side": 1,
       "message": "Can this be called by the system? Can it crash the system if releaseResources() throws an unchecked exception?",
+      "range": {
+        "startLine": 133,
+        "startChar": 26,
+        "endLine": 133,
+        "endChar": 33
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "210c8862_4c8d96fc",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "It is called by the system *only* in the case of binderDied(). Change made to binderDied() to catch all exceptions.",
+      "parentUuid": "e6c51520_c6c68a2a",
       "range": {
         "startLine": 133,
         "startChar": 26,
@@ -319,6 +577,30 @@
     },
     {
       "key": {
+        "uuid": "c88408a6_22501ebc",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done: note this block changes but isn\u0027t removed. mLockedByTransform represents the \"we\u0027ve passed ownership\". I changed the name, but again... the block stays the same.",
+      "parentUuid": "92fd3af1_48d57d1f",
+      "range": {
+        "startLine": 265,
+        "startChar": 0,
+        "endLine": 268,
+        "endChar": 38
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "716f4b95_42eafb87",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 20
@@ -330,6 +612,30 @@
       "writtenOn": "2017-04-25T03:53:49Z",
       "side": 1,
       "message": "This should take the lock.",
+      "range": {
+        "startLine": 296,
+        "startChar": 12,
+        "endLine": 296,
+        "endChar": 38
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a6d60c65_7c14700e",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Name fixed \u0026 behavior clarified.",
+      "parentUuid": "716f4b95_42eafb87",
       "range": {
         "startLine": 296,
         "startChar": 12,
@@ -365,6 +671,30 @@
     },
     {
       "key": {
+        "uuid": "063186f3_3cb85490",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done. This block is no longer needed (moved to the base class) and it now throws IllegalStateException. Huzzah!",
+      "parentUuid": "11749a20_a9110c8d",
+      "range": {
+        "startLine": 315,
+        "startChar": 26,
+        "endLine": 315,
+        "endChar": 41
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7983994d_6b97c297",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 20
@@ -388,6 +718,30 @@
     },
     {
       "key": {
+        "uuid": "ede0d9fc_5e1dc955",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7983994d_6b97c297",
+      "range": {
+        "startLine": 331,
+        "startChar": 20,
+        "endLine": 331,
+        "endChar": 36
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "adf0bc7f_714dd3a0",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 20
@@ -399,6 +753,30 @@
       "writtenOn": "2017-04-25T03:53:49Z",
       "side": 1,
       "message": "decTransformRefcount",
+      "range": {
+        "startLine": 335,
+        "startChar": 20,
+        "endLine": 335,
+        "endChar": 39
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9bed70d1_2f574983",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "adf0bc7f_714dd3a0",
       "range": {
         "startLine": 335,
         "startChar": 20,
@@ -458,6 +836,54 @@
     },
     {
       "key": {
+        "uuid": "fa0987ef_0628f564",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3aca5c70_e8a15c24",
+      "range": {
+        "startLine": 480,
+        "startChar": 13,
+        "endLine": 481,
+        "endChar": 60
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad4afc29_0923e7ce",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9d590e02_b18f0b01",
+      "range": {
+        "startLine": 480,
+        "startChar": 13,
+        "endLine": 481,
+        "endChar": 60
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "31228159_82303835",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 20
@@ -469,6 +895,30 @@
       "writtenOn": "2017-04-25T00:32:12Z",
       "side": 1,
       "message": "They are, but they are lazily bound, which makes them not usable in a static context. And it turns out that to use something in a switch case statement, it needs to be known statically (because it ends up in the bytecode pretty much).",
+      "range": {
+        "startLine": 495,
+        "startChar": 38,
+        "endLine": 495,
+        "endChar": 66
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cc86fc37_0e239cb8",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 495,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "31228159_82303835",
       "range": {
         "startLine": 495,
         "startChar": 38,
@@ -504,6 +954,30 @@
     },
     {
       "key": {
+        "uuid": "4e13ee39_0e0b15fb",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "12fbf564_cbf220bd",
+      "range": {
+        "startLine": 502,
+        "startChar": 68,
+        "endLine": 502,
+        "endChar": 69
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "72943437_ccfb85b4",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 20
@@ -515,6 +989,30 @@
       "writtenOn": "2017-04-25T03:53:49Z",
       "side": 1,
       "message": "Can this lock only be held around the operation on mUdpSocketRecords? Or can the whole method be synchronized?",
+      "range": {
+        "startLine": 517,
+        "startChar": 12,
+        "endLine": 517,
+        "endChar": 34
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "355cd244_bbba518d",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "72943437_ccfb85b4",
       "range": {
         "startLine": 517,
         "startChar": 12,
@@ -550,6 +1048,30 @@
     },
     {
       "key": {
+        "uuid": "6946f0a6_282fc286",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 541,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "I found it in apache commons... it takes a closeable... just wrote my own. It\u0027s 3 lines.",
+      "parentUuid": "03ad0e90_d82d2d74",
+      "range": {
+        "startLine": 541,
+        "startChar": 36,
+        "endLine": 541,
+        "endChar": 53
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a41ebf0e_0499c11d",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 20
@@ -561,6 +1083,30 @@
       "writtenOn": "2017-04-25T03:53:49Z",
       "side": 1,
       "message": "Can you instead add a static final IpSecUdpEncapResponse.INVALID_UDP_ENCAP_RESPONSE constant that we can return here without try/catch?",
+      "range": {
+        "startLine": 548,
+        "startChar": 0,
+        "endLine": 554,
+        "endChar": 47
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "836f2ab3_641213c4",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 554,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Made a new constructor that just takes the reason code. It achieves the objective.",
+      "parentUuid": "a41ebf0e_0499c11d",
       "range": {
         "startLine": 548,
         "startChar": 0,
@@ -596,6 +1142,30 @@
     },
     {
       "key": {
+        "uuid": "407c11da_a67b5f09",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 561,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a73864b6_cba4890d",
+      "range": {
+        "startLine": 555,
+        "startChar": 0,
+        "endLine": 561,
+        "endChar": 15
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0e6a72f2_dc38b727",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 20
@@ -607,6 +1177,30 @@
       "writtenOn": "2017-04-25T03:53:49Z",
       "side": 1,
       "message": "Make method synchronized and unindent?",
+      "range": {
+        "startLine": 589,
+        "startChar": 8,
+        "endLine": 589,
+        "endChar": 20
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aef04dda_7b62ef1d",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 589,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0e6a72f2_dc38b727",
       "range": {
         "startLine": 589,
         "startChar": 8,
@@ -711,6 +1305,30 @@
     },
     {
       "key": {
+        "uuid": "e84fd3b3_f56535df",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 622,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2111c3f4_614c4a0c",
+      "range": {
+        "startLine": 622,
+        "startChar": 44,
+        "endLine": 622,
+        "endChar": 69
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5b617bad_6932b8f4",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 20
@@ -722,6 +1340,30 @@
       "writtenOn": "2017-04-25T03:53:49Z",
       "side": 1,
       "message": "class lock?",
+      "range": {
+        "startLine": 667,
+        "startChar": 8,
+        "endLine": 667,
+        "endChar": 28
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6c2b935a_3fbdd541",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 667,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-04-25T20:44:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b617bad_6932b8f4",
       "range": {
         "startLine": 667,
         "startChar": 8,
