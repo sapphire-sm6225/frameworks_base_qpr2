@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "cf1dea15_278b50ce",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-25T00:12:52Z",
+      "side": 1,
+      "message": "Actually I don\u0027t know what are the effect of close, so not sure myself. Will check.",
+      "parentUuid": "e8f84125_6215e08d",
+      "range": {
+        "startLine": 143,
+        "startChar": 12,
+        "endLine": 143,
+        "endChar": 32
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c6142405_0bb338b4",
         "filename": "core/java/android/net/IpSecManager.java",
         "patchSetId": 16
@@ -143,6 +167,30 @@
     },
     {
       "key": {
+        "uuid": "157c693a_44fc9c38",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 531,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-25T00:12:52Z",
+      "side": 1,
+      "message": "For an app that hasn\u0027t access to the reserved range, checking the reserved range is good if it makes bind fails. Better fail earlier than later. That being said, I am not sure how to enforce that just for apps easily, so it might be easier to let the system returns the error naturally.\n\nGood point about port 0.\n\nSo port \u003c 1 and port \u003e 0xFFFF looks good to me.",
+      "parentUuid": "338c01a9_4cd9a235",
+      "range": {
+        "startLine": 531,
+        "startChar": 11,
+        "endLine": 531,
+        "endChar": 19
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f84bde2b_5ac1734e",
         "filename": "core/java/android/net/IpSecManager.java",
         "patchSetId": 16
@@ -178,6 +226,30 @@
       "side": 1,
       "message": "0 is a magic number (corresponds with the underlying bind() API) that will cause a port to be automatically chosen for the user. We just don\u0027t want them to call the overloaded method and then specify 0 explicitly.",
       "parentUuid": "f84bde2b_5ac1734e",
+      "range": {
+        "startLine": 558,
+        "startChar": 52,
+        "endLine": 558,
+        "endChar": 53
+      },
+      "revId": "78f41e112467cf9a7aa05a4345154fc684797d7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf563bb3_5d07eaa1",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 558,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-25T00:12:52Z",
+      "side": 1,
+      "message": "sounds good.",
+      "parentUuid": "3353a92a_ccb7148f",
       "range": {
         "startLine": 558,
         "startChar": 52,

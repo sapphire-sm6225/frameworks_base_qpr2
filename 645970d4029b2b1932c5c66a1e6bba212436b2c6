@@ -237,6 +237,30 @@
     },
     {
       "key": {
+        "uuid": "518e49e5_c99afcfa",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-25T00:12:52Z",
+      "side": 1,
+      "message": "sounds good.",
+      "parentUuid": "69e03a86_82436bc1",
+      "range": {
+        "startLine": 301,
+        "startChar": 8,
+        "endLine": 301,
+        "endChar": 40
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f11586cf_50ae54f1",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 17
@@ -272,6 +296,30 @@
       "side": 1,
       "message": "In order to use that, I need to migrate the locking code into the base \"ManagedResource\" class. I\u0027ve been thinking about doing that. If you have time to discuss, the problem is:\nSPI locks and UdpSocket locks need to behave differently.\n\nSpiRecord locks should never be released, and they should never be locked twice.\n\nUdpSocketRecord locks should actually allow multiple people to \"hold\" them... it\u0027s more of a counting semaphore.\n\nTo move them to the base class I\u0027d have to create some abstraction and either loosen the logic or add more stuff... maybe you\u0027ve got some ideas?",
       "parentUuid": "f11586cf_50ae54f1",
+      "range": {
+        "startLine": 312,
+        "startChar": 12,
+        "endLine": 312,
+        "endChar": 38
+      },
+      "revId": "645970d4029b2b1932c5c66a1e6bba212436b2c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5a922a55_d965dd50",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-25T00:12:52Z",
+      "side": 1,
+      "message": "hmm not sure exactly what the problem is, but wouldn\u0027t a pair of base abstract methods lock()/unlock() that are correctly overriden work ?",
+      "parentUuid": "4ed108dd_dd9b651c",
       "range": {
         "startLine": 312,
         "startChar": 12,
