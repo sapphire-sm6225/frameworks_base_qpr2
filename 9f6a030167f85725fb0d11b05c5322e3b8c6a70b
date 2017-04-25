@@ -2,6 +2,115 @@
   "comments": [
     {
       "key": {
+        "uuid": "7be16b46_b800740f",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-25T02:30:16Z",
+      "side": 1,
+      "message": "Delete this line.",
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "00279765_f4abc9af",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-25T02:30:16Z",
+      "side": 1,
+      "message": "Will this crash the app? That seems unfriendly.",
+      "range": {
+        "startLine": 127,
+        "startChar": 16,
+        "endLine": 127,
+        "endChar": 50
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6531008e_ea5de4a1",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-25T02:30:16Z",
+      "side": 1,
+      "message": "Please provide a better explanation of what can go wrong here. Are you saying that an app could call this method at the same time that it is calling close() on the fd that it is passing in? If so, then how does this dup() help? Will it throw if the fd it\u0027s trying to dup() is already closed?",
+      "range": {
+        "startLine": 294,
+        "startChar": 62,
+        "endLine": 294,
+        "endChar": 78
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d683d89_2799af07",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-25T02:30:16Z",
+      "side": 1,
+      "message": "If the app then calls close() on the fd that they got from here, what happens? If the app then calls close() on the UdpEncapsulationSocket, will that fail to close the FD in the system server?",
+      "range": {
+        "startLine": 443,
+        "startChar": 19,
+        "endLine": 443,
+        "endChar": 42
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0b97fe50_7cebdc63",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-25T02:30:16Z",
+      "side": 1,
+      "message": "Per in-person discussion, probably best to put this close before the other close, since the app might already have closed mFd.",
+      "range": {
+        "startLine": 470,
+        "startChar": 0,
+        "endLine": 474,
+        "endChar": 13
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eac65bd2_f4c3e017",
         "filename": "core/java/android/net/IpSecManager.java",
         "patchSetId": 20
@@ -18,6 +127,75 @@
         "startChar": 32,
         "endLine": 496,
         "endChar": 37
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16b7fda3_b679ef1b",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 524,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-25T02:30:16Z",
+      "side": 1,
+      "message": "There\u0027s not much point checking this here. Can you do it in the service instead?",
+      "range": {
+        "startLine": 522,
+        "startChar": 0,
+        "endLine": 524,
+        "endChar": 83
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0be496bb_99ef1a80",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-25T02:30:16Z",
+      "side": 1,
+      "message": "Consider:\n\n    return (fileDescriptor \u003d\u003d null) 0 : Parcelable.CONTENTS_FILE_DESCRIPTOR;",
+      "range": {
+        "startLine": 46,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 17
+      },
+      "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e79d2a8e_5ce936b5",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-25T02:30:16Z",
+      "side": 1,
+      "message": "Out of curiosity, does just \"null\" work here?",
+      "range": {
+        "startLine": 75,
+        "startChar": 43,
+        "endLine": 75,
+        "endChar": 86
       },
       "revId": "9f6a030167f85725fb0d11b05c5322e3b8c6a70b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
