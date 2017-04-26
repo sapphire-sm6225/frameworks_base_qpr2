@@ -1823,27 +1823,40 @@ public class WifiManager {
      * Starts a local only hotspot that applications can use to communicate between co-located
      * devices connected to the created WiFi hotspot.  The network created by this method will not
      * have Internet access.
-     *
+     * <p>
      * Each call to this method will register the caller for updates pertaining to their
      * LocalOnlyHotspot request.  If the LocalOnlyHotspot request is successful, the caller will be
-     * notified via the LocalOnlyHotspotCallback.onStarted method.  This method will supply the
-     * requestor with a LocalOnlyHotspotReservation that contains a WifiConfiguration with the SSID,
-     * security type and credentials needed to connect to the hotspot.  Communicating this
-     * information is up to the application.  If the Local Only Hotspot cannot be created, the
-     * callback's onFailed method will be called.  This will be called if there is an underlying
-     * issue with starting the hotspot or if there is an incompatible operating mode.  For example,
-     * if the user is currently using Wifi Tethering to provide an upstream to another device,
-     * LocalOnlyHotspot will not start due to an incompatible mode.
-     *
+     * notified via the {@link LocalOnlyHotspotCallback#onStarted(LocalOnlyHotspotReservation)}
+     * method.  This method will supply the requestor with a LocalOnlyHotspotReservation that
+     * contains a WifiConfiguration with the SSID, security type and credentials needed to connect
+     * to the hotspot.  Communicating this information is up to the application.  If the Local Only
+     * Hotspot cannot be created, the {@link LocalOnlyHotspotCallback#onFailed(int)} method will be
+     * called.  This will be called if there is an underlying issue with starting the hotspot or if
+     * there is an incompatible operating mode.  For example, if the user is currently using Wifi
+     * Tethering to provide an upstream to another device, LocalOnlyHotspot will not start due to
+     * an incompatible mode.
+     * <p>
+     * The possible error codes include: {@link LocalOnlyHotspotCallback#ERROR_NO_CHANNEL}, {@link
+     * LocalOnlyHotspotCallback#ERROR_GENERIC} and {@link
+     * LocalOnlyHotspotCallback#ERROR_INCOMPATIBLE_MODE}.
+     * <p>
      * Internally, requests will be tracked to prevent the hotspot from being torn down while apps
-     * are still using it.  The application will call stopLocalOnlyHotspot when it is finished.  If
+     * are still using it.  The {@link LocalOnlyHotspotReservation} object passed in the  {@link
+     * LocalOnlyHotspotCallback#onStarted(LocalOnlyHotspotReservation)} call should be closed when
+     * the Local Only Hotspot is no longer needed {@link LocalOnlyHotspotReservation#close()}. If
      * the application was the final user of the hotspot, it will be torn down completely.
      *
      * Applications should be aware that the user may also stop the local only hotspot through the
      * Settings UI; it is not guaranteed to stay up as long as there is a requesting application.
-     * The requestors will be notified of this case via the onStopped method in the callback.
+     * The requestors will be notified of this case via
+     * {@link LocalOnlyHotspotCallback#onStopped()}.
      * Applications should also be aware that this network will be shared with other applications.
      * Applications are responsible for protecting their data on this network (e.g., TLS).
+     *
+     * Applications need to have the following permissions to start the Local Only Hotspot: {@link
+     * android.Manifest.permission.CHANGE_WIFI_STATE} and {@link
+     * android.Manifest.permission.ACCESS_COARSE_LOCATION}.  Callers without the permissions will
+     * trigger a {@link java.lang.SecurityException}.
      *
      * @param callback LocalOnlyHotspotCallback for the application to receive updates about
      * operating status.
@@ -1915,12 +1928,19 @@ public class WifiManager {
     }
 
     /**
-     * Allow callers to watch LocalOnlyHotspot state changes.  The registered callers will receive
-     * the onStarted and onStopped callbacks.
-     *
+     * Allow callers to watch LocalOnlyHotspot state changes.  Callers will receive a
+     * {@link LocalOnlyHotspotSubscription} object as a parameter of the
+     * {@link LocalOnlyHotspotObserver#onRegistered(LocalOnlyHotspotSubscription)}. The registered
+     * callers will receive the {@link LocalOnlyHotspotObserver#onStarted(WifiConfiguration)} and
+     * {@link LocalOnlyHotspotSubscription#onStopped()} callbacks.
+     * <p>
+     * Applications should have the {@link android.Manifest.permission.ACCESS_COARSE_LOCATION}
+     * permission.  Callers without the permission will trigger a
+     * {@link java.lang.SecurityException}.
+     * <p>
      * @param observer LocalOnlyHotspotObserver callback.
      * @param handler Handler to use for callbacks
-     *
+     * <p>
      * @hide
      */
     public void watchLocalOnlyHotspot(LocalOnlyHotspotObserver observer,
