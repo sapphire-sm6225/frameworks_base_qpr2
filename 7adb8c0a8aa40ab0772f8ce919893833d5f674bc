@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f45f4e94_79e66604",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-04-27T12:26:13Z",
+      "side": 1,
+      "message": "I\u0027m going to assume this doesn\u0027t compile.",
+      "range": {
+        "startLine": 197,
+        "startChar": 12,
+        "endLine": 197,
+        "endChar": 19
+      },
+      "revId": "7adb8c0a8aa40ab0772f8ce919893833d5f674bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
