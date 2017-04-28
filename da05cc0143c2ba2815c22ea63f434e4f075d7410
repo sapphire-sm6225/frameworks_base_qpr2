@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "948d7f07_46751b15",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-04-28T01:49:34Z",
+      "side": 1,
+      "message": "I think this line is redundant?\nWe know that entry.iface !\u003d null and that it starts with CLATD_INTERFACE_PREFIX.\n\nIf entry.iface is allowed to change asynchronously we\u0027re in deep trouble already.",
+      "range": {
+        "startLine": 213,
+        "startChar": 12,
+        "endLine": 213,
+        "endChar": 105
+      },
+      "revId": "da05cc0143c2ba2815c22ea63f434e4f075d7410",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
