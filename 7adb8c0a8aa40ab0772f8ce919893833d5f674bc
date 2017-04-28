@@ -22,6 +22,30 @@
       "revId": "7adb8c0a8aa40ab0772f8ce919893833d5f674bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "63000205_e9095884",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-28T01:15:26Z",
+      "side": 1,
+      "message": "I think I hit \"dW\" with vim and didn\u0027t notice.\nYeah it does not compile.",
+      "parentUuid": "f45f4e94_79e66604",
+      "range": {
+        "startLine": 197,
+        "startChar": 12,
+        "endLine": 197,
+        "endChar": 19
+      },
+      "revId": "7adb8c0a8aa40ab0772f8ce919893833d5f674bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
