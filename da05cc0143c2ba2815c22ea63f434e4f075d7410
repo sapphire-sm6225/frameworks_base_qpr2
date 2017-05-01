@@ -22,6 +22,30 @@
       "revId": "da05cc0143c2ba2815c22ea63f434e4f075d7410",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "015b9245_9a1893d4",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-05-01T01:36:21Z",
+      "side": 1,
+      "message": "Removed.",
+      "parentUuid": "948d7f07_46751b15",
+      "range": {
+        "startLine": 213,
+        "startChar": 12,
+        "endLine": 213,
+        "endChar": 105
+      },
+      "revId": "da05cc0143c2ba2815c22ea63f434e4f075d7410",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
