@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0ecf262f_a8af236d",
+        "filename": "tests/net/java/android/net/nsd/NsdManagerTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-05-02T05:29:45Z",
+      "side": 1,
+      "message": "s/abotu/about",
+      "revId": "e6e42658140f88b98dbc6b7e2a4ab4bc0d2125c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
