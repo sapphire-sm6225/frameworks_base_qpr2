@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2bd5c9f5_b7f95dea",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-05-09T14:03:41Z",
+      "side": 1,
+      "message": "That\u0027s correct that now there are basically twice the number of combineValues() calls (ignoring the first loop block for all stacked iface pairs).\n\nI never imagined that combineValues() was not a cheap operation, but I just checked the code and now I am sad.\n\nIn practice I am not convinced this is a problem though, considering combineValues() only happens for a subset of entries which are ipv4 traffic on ipv6 only networks. Or more precisely, if this was a performance problem in practice, then since we already have one combineValues() call for all elements of that subset we would already know about it (see line 234).\n\nThree possibilities:\n\n1) move the combineValues() of line 224 out of the loop, but this requires to keep a map of all base ifaces that has been seen. In practice this would be a small maps, because there are only so many networks on a device. This is simple and easy to do, but uglify this method.\n\n2) fix combineValues so that it does not iterate through the whole NetworkStats thing, but instead make NetworkStats associative with a key so that combineValues() can be cheap. This is probably necessary to do at some point anyway.\n\n3) abandon.",
+      "parentUuid": "2f13aad5_71d7a553",
+      "range": {
+        "startLine": 224,
+        "startChar": 12,
+        "endLine": 224,
+        "endChar": 40
+      },
+      "revId": "aaa9046946ee33adafc4b35f5f8e9ca59203ce92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f423af59_e6d04fa7",
         "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
         "patchSetId": 9
