@@ -72,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "050e64b4_c674b250",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-05-09T14:25:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f423af59_e6d04fa7",
+      "range": {
+        "startLine": 226,
+        "startChar": 99,
+        "endLine": 226,
+        "endChar": 101
+      },
+      "revId": "aaa9046946ee33adafc4b35f5f8e9ca59203ce92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cf8c7120_ba942791",
         "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
         "patchSetId": 9
@@ -83,6 +107,30 @@
       "writtenOn": "2017-05-09T06:57:27Z",
       "side": 1,
       "message": "Long line",
+      "range": {
+        "startLine": 227,
+        "startChar": 92,
+        "endLine": 227,
+        "endChar": 103
+      },
+      "revId": "aaa9046946ee33adafc4b35f5f8e9ca59203ce92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d71ee816_89744bfb",
+        "filename": "core/java/com/android/internal/net/NetworkStatsFactory.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-05-09T14:25:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cf8c7120_ba942791",
       "range": {
         "startLine": 227,
         "startChar": 92,
