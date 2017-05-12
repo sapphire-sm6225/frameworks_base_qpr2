@@ -34,6 +34,24 @@
       "revId": "de3163b959d743a6e5bf888aea9ee29459b37527",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b0fb004_921dab17",
+        "filename": "telephony/java/com/android/ims/ImsReasonInfo.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-05-12T18:26:00Z",
+      "side": 1,
+      "message": "I would rather reuse the CODE_ACCESS_CLASS_BLOCKED end cause if possible, as long as it is not mapped to other, more general, access class blocking conditions that we do not want.\n\nThis bug is specifically tackling the case when the user makes a VT call and it receives an SSAC reject.",
+      "parentUuid": "8e8b19ee_5d7659c2",
+      "revId": "de3163b959d743a6e5bf888aea9ee29459b37527",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
