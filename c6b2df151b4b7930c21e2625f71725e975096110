@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d83278ba_4962e8d0",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-05-12T17:36:09Z",
+      "side": 1,
+      "message": "shouldn\u0027t this happen at the top of the method before we attempt to bind to the real service?",
+      "range": {
+        "startLine": 111,
+        "startChar": 6,
+        "endLine": 113,
+        "endChar": 9
+      },
+      "revId": "c6b2df151b4b7930c21e2625f71725e975096110",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e25d3a80_b310455a",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-05-12T17:36:09Z",
+      "side": 1,
+      "message": "@hide only makes sense for public fields/methods/classes.",
+      "range": {
+        "startLine": 308,
+        "startChar": 7,
+        "endLine": 308,
+        "endChar": 12
+      },
+      "revId": "c6b2df151b4b7930c21e2625f71725e975096110",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "181f5be0_8f111082",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-05-12T17:36:09Z",
+      "side": 1,
+      "message": "This should be moved to be next to the other member variables, close to line 209.",
+      "range": {
+        "startLine": 310,
+        "startChar": 0,
+        "endLine": 310,
+        "endChar": 35
+      },
+      "revId": "c6b2df151b4b7930c21e2625f71725e975096110",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4be282d3_177fd6f0",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-05-12T17:36:09Z",
+      "side": 1,
+      "message": "member variables use the mFoo format.",
+      "range": {
+        "startLine": 310,
+        "startChar": 26,
+        "endLine": 310,
+        "endChar": 34
+      },
+      "revId": "c6b2df151b4b7930c21e2625f71725e975096110",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "69170a79_5644e074",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-05-12T17:36:09Z",
+      "side": 1,
+      "message": "Add a @VisibleForTesting annotation here.",
+      "range": {
+        "startLine": 317,
+        "startChar": 4,
+        "endLine": 317,
+        "endChar": 10
+      },
+      "revId": "c6b2df151b4b7930c21e2625f71725e975096110",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d955dc8f_3447f263",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-05-12T17:36:09Z",
+      "side": 1,
+      "message": "Do you plan on calling this from tests, or only from the builder? If it\u0027s only from the builder, then this shouldn\u0027t be public.",
+      "range": {
+        "startLine": 317,
+        "startChar": 0,
+        "endLine": 317,
+        "endChar": 67
+      },
+      "revId": "c6b2df151b4b7930c21e2625f71725e975096110",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6507a4b6_5fedc704",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-05-12T17:36:09Z",
+      "side": 1,
+      "message": "I think it makes more sense to have Builder.setService rather than an overload of buildTransportModeTransform.",
+      "range": {
+        "startLine": 501,
+        "startChar": 1,
+        "endLine": 511,
+        "endChar": 9
+      },
+      "revId": "c6b2df151b4b7930c21e2625f71725e975096110",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
