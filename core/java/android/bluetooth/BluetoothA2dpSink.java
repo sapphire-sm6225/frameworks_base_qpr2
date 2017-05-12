@@ -98,10 +98,9 @@ public final class BluetoothA2dpSink implements BluetoothProfile {
     public static final int STATE_NOT_PLAYING   =  11;
 
     /**
-     * Intent used to broadcast the change in the Playing state of the A2DP Sink
-     * profile.
+     * Intent used to broadcast the change in the Audio Config.
      *
-     * <p>This intent will have 3 extras:
+     * <p>This intent will have 2 extras:
      * <ul>
      *   <li> {@link #EXTRA_AUDIO_CONFIG} - The audio configuration for the remote device. </li>
      *   <li> {@link BluetoothDevice#EXTRA_DEVICE} - The remote device. </li>
