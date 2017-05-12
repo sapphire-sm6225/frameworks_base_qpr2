@@ -52,6 +52,24 @@
       "revId": "de3163b959d743a6e5bf888aea9ee29459b37527",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "35b18724_f08e8f59",
+        "filename": "telephony/java/com/android/ims/ImsReasonInfo.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1135723
+      },
+      "writtenOn": "2017-05-12T18:33:13Z",
+      "side": 1,
+      "message": "Currently CODE_ACCESS_CLASS_BLOCKED is not being used. Whenever Modem gives SSAC_REJECT I can map it to CODE_ACCESS_CLASS_BLOCKED, so it will be used only wrt SSAC reject.",
+      "parentUuid": "9b0fb004_921dab17",
+      "revId": "de3163b959d743a6e5bf888aea9ee29459b37527",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
