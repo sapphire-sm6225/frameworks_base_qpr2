@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "27ec627d_8be9620f",
+        "filename": "telephony/java/com/android/ims/ImsReasonInfo.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2017-05-12T18:11:54Z",
+      "side": 1,
+      "message": "Brad,\n\nWe already have a cause called CODE_ACCESS_CLASS_BLOCKED\n\nIs this needed ?",
+      "revId": "de3163b959d743a6e5bf888aea9ee29459b37527",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
