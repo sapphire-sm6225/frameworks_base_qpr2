@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4eae7a0b_1808cbf0",
+        "filename": "tests/net/java/com/android/server/IpSecServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-05-15T22:03:22Z",
+      "side": 1,
+      "message": "It makes more sense to create a Mockito Mock of INetd instead of explicitly subclassing it.",
+      "range": {
+        "startLine": 51,
+        "startChar": 1,
+        "endLine": 79,
+        "endChar": 5
+      },
+      "revId": "9f32b2057137cf393a5357a631b5b87a8825ce4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
