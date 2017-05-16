@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "6bb38771_3bb894b1",
+        "filename": "core/java/android/net/IpSecConfig.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "I\u0027m on the fence, but I\u0027ve made the change.",
+      "parentUuid": "c6e92eda_be6fa586",
+      "range": {
+        "startLine": 57,
+        "startChar": 8,
+        "endLine": 57,
+        "endChar": 28
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284596ff_081f93c2",
         "filename": "core/java/android/net/IpSecManager.java",
         "patchSetId": 23
@@ -36,6 +60,30 @@
       "writtenOn": "2017-05-10T16:47:27Z",
       "side": 1,
       "message": "Nit: you could directly switch on result.status.",
+      "range": {
+        "startLine": 154,
+        "startChar": 0,
+        "endLine": 155,
+        "endChar": 33
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ac326a82_53aa69e4",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "I can, but it gets used 3 other times in the function, so I figured 4 uses -\u003e local variable.",
+      "parentUuid": "284596ff_081f93c2",
       "range": {
         "startLine": 154,
         "startChar": 0,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "fcb12ae3_802feb34",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "beb9a231_a0a1026b",
+      "range": {
+        "startLine": 294,
+        "startChar": 79,
+        "endLine": 294,
+        "endChar": 85
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bfd1c673_abbb7e73",
         "filename": "core/java/android/net/IpSecManager.java",
         "patchSetId": 23
@@ -82,6 +154,30 @@
       "writtenOn": "2017-05-10T16:47:27Z",
       "side": 1,
       "message": "Nit: rename to mPfd?",
+      "range": {
+        "startLine": 405,
+        "startChar": 43,
+        "endLine": 405,
+        "endChar": 46
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a06b0c47_2dc81a71",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bfd1c673_abbb7e73",
       "range": {
         "startLine": 405,
         "startChar": 43,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "e1122a61_c30d2d12",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 516,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d72e11a_1e09846f",
+      "range": {
+        "startLine": 516,
+        "startChar": 59,
+        "endLine": 516,
+        "endChar": 65
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "43755543_3acf51e1",
         "filename": "core/java/android/net/IpSecTransform.java",
         "patchSetId": 23
@@ -128,6 +248,30 @@
       "writtenOn": "2017-05-10T16:47:27Z",
       "side": 1,
       "message": "Nit: the linux UAPI constant ends in NON_IKE (note the extra underscore)",
+      "range": {
+        "startLine": 81,
+        "startChar": 28,
+        "endLine": 81,
+        "endChar": 49
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4a00c0b0_f5042a30",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "43755543_3acf51e1",
       "range": {
         "startLine": 81,
         "startChar": 28,
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "ca75fbd5_fc7cfff9",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "There\u0027s more to be done to address this. Basically, the port number exists in 2 places:\n1) the UdpEncapSocket() object.\n2) the ManagedResource object that keeps the UdpEncap Socket.\n\nBut... I think the right thing to do is to not call this from user code at all and instead to call it from IpSecService. I plan to tackle this whole thing in a separate (much more focused) CL.",
+      "parentUuid": "e9d7d280_2bd9b2c1",
+      "range": {
+        "startLine": 262,
+        "startChar": 0,
+        "endLine": 265,
+        "endChar": 61
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "976fc949_7fe282dd",
         "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
         "patchSetId": 23
@@ -186,6 +354,30 @@
     },
     {
       "key": {
+        "uuid": "06309800_0207de2b",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "976fc949_7fe282dd",
+      "range": {
+        "startLine": 36,
+        "startChar": 24,
+        "endLine": 36,
+        "endChar": 33
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e0aaa8dc_b41ee0cd",
         "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
         "patchSetId": 23
@@ -197,6 +389,30 @@
       "writtenOn": "2017-05-10T16:47:27Z",
       "side": 1,
       "message": "Do we have any tests anywhere that assert that this is reliable and doesn\u0027t cause leaks? If so, a TODO might be in order.",
+      "range": {
+        "startLine": 39,
+        "startChar": 64,
+        "endLine": 39,
+        "endChar": 65
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "872ebe9f_73b9dec0",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "The only \"test\" is that if this isn\u0027t done correctly we get exceptions in the log because AutoCloseable yells at us or the CTS test cleanup yells at us with a nice exception in the log. That\u0027s how I assert that this works. The absence of a nasty error is not validation of a solution, but it\u0027s a first-order approximation.",
+      "parentUuid": "e0aaa8dc_b41ee0cd",
       "range": {
         "startLine": 39,
         "startChar": 64,
@@ -255,6 +471,54 @@
     },
     {
       "key": {
+        "uuid": "b42edb55_113d24e4",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "919f5d08_c52c17d7",
+      "range": {
+        "startLine": 70,
+        "startChar": 61,
+        "endLine": 70,
+        "endChar": 68
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "01e63027_39a89288",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fce252d1_b5b92777",
+      "range": {
+        "startLine": 70,
+        "startChar": 80,
+        "endLine": 70,
+        "endChar": 87
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "150ecb48_282542cb",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 23
@@ -266,6 +530,30 @@
       "writtenOn": "2017-05-10T16:47:27Z",
       "side": 1,
       "message": "In the system server, Log.wtf just logs (and uploads a report ). Maybe throw IllegalStateException?",
+      "range": {
+        "startLine": 131,
+        "startChar": 16,
+        "endLine": 131,
+        "endChar": 76
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0628c7bd_c580f5a5",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "I thought that was against the spirit of \"don\u0027t crash the system server?\" LMK if you think this should be an IllegalStateException.",
+      "parentUuid": "150ecb48_282542cb",
       "range": {
         "startLine": 131,
         "startChar": 16,
@@ -301,6 +589,30 @@
     },
     {
       "key": {
+        "uuid": "159f1aae_5adf4bcf",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "It\u0027s safe here because the ref-counting functions never depend on anything that\u0027s locked by IpSecService.this: once something enters one of those functions it will always exit.\n\nThe downside to using atomic integer is small. It simply implies that that in the remove function I have to get the value. I can do that. Maybe that will alleviate the concern?",
+      "parentUuid": "54845733_2a2d88cc",
+      "range": {
+        "startLine": 152,
+        "startChar": 12,
+        "endLine": 152,
+        "endChar": 46
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "83cee76d_bcbfc427",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 23
@@ -312,6 +624,30 @@
       "writtenOn": "2017-05-10T16:47:27Z",
       "side": 1,
       "message": "Can these all be final? I don\u0027t see them ever change (other than the code that sets them to null in releaseResources, but that seems superfluous since nothing actually compares them with null).",
+      "range": {
+        "startLine": 198,
+        "startChar": 0,
+        "endLine": 200,
+        "endChar": 32
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5e25dec9_b2b672b9",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "83cee76d_bcbfc427",
       "range": {
         "startLine": 198,
         "startChar": 0,
@@ -347,6 +683,30 @@
     },
     {
       "key": {
+        "uuid": "09ebe376_142453f4",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "The code should never get nearly this far unless the socket record is owned. There was a bug elsewhere that meant that wasn\u0027t the case, but that\u0027s now fixed.",
+      "parentUuid": "a48b44e9_68b9df9a",
+      "range": {
+        "startLine": 219,
+        "startChar": 16,
+        "endLine": 219,
+        "endChar": 39
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dcf91d59_9dba4695",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 23
@@ -358,6 +718,30 @@
       "writtenOn": "2017-05-10T16:47:27Z",
       "side": 1,
       "message": "Should this be removeReference? Otherwise there are no calls to removeReference on the members of mSpis.",
+      "range": {
+        "startLine": 256,
+        "startChar": 33,
+        "endLine": 256,
+        "endChar": 45
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a0b81929_6dc036f5",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 256,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "Yes, it should. This is resulting in a resource leak in the IpSecService.",
+      "parentUuid": "dcf91d59_9dba4695",
       "range": {
         "startLine": 256,
         "startChar": 33,
@@ -393,6 +777,30 @@
     },
     {
       "key": {
+        "uuid": "ed251cb0_5d038bb6",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7bbede24_030e1e11",
+      "range": {
+        "startLine": 296,
+        "startChar": 70,
+        "endLine": 296,
+        "endChar": 98
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ea4129e8_0b776757",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 23
@@ -404,6 +812,30 @@
       "writtenOn": "2017-05-10T16:47:27Z",
       "side": 1,
       "message": "It\u0027s a bit strange to have the security check be in a getter method. Is it too much code duplication to have them in the methods that users can actually call?",
+      "range": {
+        "startLine": 316,
+        "startChar": 12,
+        "endLine": 316,
+        "endChar": 41
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "53ecf532_e0d0d74b",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "I no longer do this here. It was totally safe but not great style. Now, nobody can call \"get\" without having the ownership check applied.",
+      "parentUuid": "ea4129e8_0b776757",
       "range": {
         "startLine": 316,
         "startChar": 12,
@@ -439,6 +871,30 @@
     },
     {
       "key": {
+        "uuid": "253c0ad4_1b439328",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "This one is safe to convert. Done.",
+      "parentUuid": "8f4c2c0c_a9010427",
+      "range": {
+        "startLine": 323,
+        "startChar": 16,
+        "endLine": 323,
+        "endChar": 57
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ee6a3435_18cd9700",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 23
@@ -450,6 +906,30 @@
       "writtenOn": "2017-05-10T16:47:27Z",
       "side": 1,
       "message": "Might be worth clarifying that this checks ownership as well. Add a comment?",
+      "range": {
+        "startLine": 457,
+        "startChar": 8,
+        "endLine": 457,
+        "endChar": 25
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d4177cf5_57d55899",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 457,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "You had a few comments all around this area, and they all converge on the ManagedResourceArray solution: now getting access to a record requires an ownership check.",
+      "parentUuid": "ee6a3435_18cd9700",
       "range": {
         "startLine": 457,
         "startChar": 8,
@@ -485,6 +965,30 @@
     },
     {
       "key": {
+        "uuid": "5545350c_99dfa386",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d53f89c8_9ce5828f",
+      "range": {
+        "startLine": 493,
+        "startChar": 20,
+        "endLine": 493,
+        "endChar": 28
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5dca9bc9_b3120c99",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 23
@@ -508,6 +1012,30 @@
     },
     {
       "key": {
+        "uuid": "d7cbb919_33ae4724",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 495,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5dca9bc9_b3120c99",
+      "range": {
+        "startLine": 495,
+        "startChar": 22,
+        "endLine": 495,
+        "endChar": 23
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d28814b0_9e0bb7b9",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 23
@@ -519,6 +1047,30 @@
       "writtenOn": "2017-05-10T16:47:27Z",
       "side": 1,
       "message": "Use libcore.io.IoUtils#closeQuietly instead.",
+      "range": {
+        "startLine": 501,
+        "startChar": 0,
+        "endLine": 506,
+        "endChar": 5
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aab3a872_3c920384",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-05-16T02:06:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d28814b0_9e0bb7b9",
       "range": {
         "startLine": 501,
         "startChar": 0,
