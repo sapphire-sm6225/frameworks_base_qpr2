@@ -22,6 +22,7 @@ import static org.mockito.Mockito.any;
 import static org.mockito.Mockito.anyInt;
 
 import android.net.util.SharedLog;
+import android.os.Handler;
 import android.support.test.filters.SmallTest;
 import android.support.test.runner.AndroidJUnit4;
 
@@ -41,6 +42,7 @@ public class IpReachabilityMonitorTest {
 
     @Mock IpReachabilityMonitor.Callback mCallback;
     @Mock IpReachabilityMonitor.Dependencies mDependencies;
+    @Mock Handler mHandler;
     @Mock SharedLog mLog;
 
     @Before
@@ -49,7 +51,8 @@ public class IpReachabilityMonitorTest {
     }
 
     IpReachabilityMonitor makeMonitor() {
-        return new IpReachabilityMonitor("fake0", 1, mLog, mCallback, null, mDependencies);
+        return new IpReachabilityMonitor(
+                "fake0", 1, mHandler, mLog, mCallback, null, mDependencies);
     }
 
     @Test
