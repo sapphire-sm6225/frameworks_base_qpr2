@@ -198,6 +198,11 @@ public class NetdEventListenerService extends INetdEventListener.Stub {
         }
     }
 
+    @Override
+    public synchronized void onWakeupEvent(String prefix, int uid, int gid, long timestampNs) {
+        Log.d(TAG, String.format("onWakeupEvent() prefix: %s, uid: %d, gid: %d, ts: %d", prefix, uid, gid, timestampNs));
+    }
+
     public synchronized void flushStatistics(List<IpConnectivityEvent> events) {
         events.add(flushConnectStats());
         // TODO: migrate DnsEventBatch to IpConnectivityLogClass.DNSLatencies
