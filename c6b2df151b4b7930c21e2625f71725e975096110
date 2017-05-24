@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9e4f4f33_cb1f520e",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-05-24T22:31:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d83278ba_4962e8d0",
+      "range": {
+        "startLine": 111,
+        "startChar": 6,
+        "endLine": 113,
+        "endChar": 9
+      },
+      "revId": "c6b2df151b4b7930c21e2625f71725e975096110",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e25d3a80_b310455a",
         "filename": "core/java/android/net/IpSecTransform.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2017-05-12T17:36:09Z",
       "side": 1,
       "message": "@hide only makes sense for public fields/methods/classes.",
+      "range": {
+        "startLine": 308,
+        "startChar": 7,
+        "endLine": 308,
+        "endChar": 12
+      },
+      "revId": "c6b2df151b4b7930c21e2625f71725e975096110",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aab4cdd0_a8274909",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-05-24T22:31:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e25d3a80_b310455a",
       "range": {
         "startLine": 308,
         "startChar": 7,
@@ -94,6 +142,30 @@
     },
     {
       "key": {
+        "uuid": "7d106f94_f12006e7",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-05-24T22:31:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "181f5be0_8f111082",
+      "range": {
+        "startLine": 310,
+        "startChar": 0,
+        "endLine": 310,
+        "endChar": 35
+      },
+      "revId": "c6b2df151b4b7930c21e2625f71725e975096110",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "69170a79_5644e074",
         "filename": "core/java/android/net/IpSecTransform.java",
         "patchSetId": 1
@@ -128,6 +200,54 @@
       "writtenOn": "2017-05-12T17:36:09Z",
       "side": 1,
       "message": "Do you plan on calling this from tests, or only from the builder? If it\u0027s only from the builder, then this shouldn\u0027t be public.",
+      "range": {
+        "startLine": 317,
+        "startChar": 0,
+        "endLine": 317,
+        "endChar": 67
+      },
+      "revId": "c6b2df151b4b7930c21e2625f71725e975096110",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bdfe0364_334a9e5f",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-05-24T22:31:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "69170a79_5644e074",
+      "range": {
+        "startLine": 317,
+        "startChar": 4,
+        "endLine": 317,
+        "endChar": 10
+      },
+      "revId": "c6b2df151b4b7930c21e2625f71725e975096110",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "26b17201_4d0c700b",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-05-24T22:31:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d955dc8f_3447f263",
       "range": {
         "startLine": 317,
         "startChar": 0,

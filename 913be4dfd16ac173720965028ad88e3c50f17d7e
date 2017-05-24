@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1f8a2a02_5d0cf595",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-05-24T22:31:01Z",
+      "side": 1,
+      "message": "This test is for the reserveSecurityParameterIndex API. Underlying SPI allocation is done by mockito, functionality test does not help here.",
+      "parentUuid": "8d5bfb15_dee44a9c",
+      "range": {
+        "startLine": 135,
+        "startChar": 5,
+        "endLine": 135,
+        "endChar": 30
+      },
+      "revId": "913be4dfd16ac173720965028ad88e3c50f17d7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b0ac8dfe_27c00f42",
         "filename": "tests/net/java/android/net/IpSecManagerTest.java",
         "patchSetId": 7
@@ -36,6 +60,30 @@
       "writtenOn": "2017-05-24T18:44:09Z",
       "side": 1,
       "message": "It seems odd to have \u0027throws Exception\u0027 on the test. Is it required?",
+      "range": {
+        "startLine": 138,
+        "startChar": 31,
+        "endLine": 138,
+        "endChar": 47
+      },
+      "revId": "913be4dfd16ac173720965028ad88e3c50f17d7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "de125751_013baf61",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-05-24T22:31:01Z",
+      "side": 1,
+      "message": "Done. Changed the Exception exception to more specific exceptions.",
+      "parentUuid": "b0ac8dfe_27c00f42",
       "range": {
         "startLine": 138,
         "startChar": 31,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "74cd21d1_d68d2868",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-05-24T22:31:01Z",
+      "side": 1,
+      "message": "There are two addresses in the list, but only one of them is effective though.",
+      "parentUuid": "1d6dddba_ca260ccd",
+      "range": {
+        "startLine": 139,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 50
+      },
+      "revId": "913be4dfd16ac173720965028ad88e3c50f17d7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d3ed6cde_e001bd15",
         "filename": "tests/net/java/android/net/IpSecManagerTest.java",
         "patchSetId": 7
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "8b147589_1ff773b9",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-05-24T22:31:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d3ed6cde_e001bd15",
+      "range": {
+        "startLine": 142,
+        "startChar": 12,
+        "endLine": 142,
+        "endChar": 22
+      },
+      "revId": "913be4dfd16ac173720965028ad88e3c50f17d7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e4914782_c93288db",
         "filename": "tests/net/java/android/net/IpSecManagerTest.java",
         "patchSetId": 7
@@ -105,6 +201,30 @@
       "writtenOn": "2017-05-24T18:44:09Z",
       "side": 1,
       "message": "I wonder if trying to bind to a static port number will sometimes fail.\nShould we add a separate test for using a random port?",
+      "range": {
+        "startLine": 159,
+        "startChar": 4,
+        "endLine": 159,
+        "endChar": 111
+      },
+      "revId": "913be4dfd16ac173720965028ad88e3c50f17d7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8dcf9f1b_522568bb",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-05-24T22:31:01Z",
+      "side": 1,
+      "message": "This test is for the openUdpEncapsulationSocket API. Udp encap socket opening is done by mockito, functionality test does not help here.",
+      "parentUuid": "e4914782_c93288db",
       "range": {
         "startLine": 159,
         "startChar": 4,
