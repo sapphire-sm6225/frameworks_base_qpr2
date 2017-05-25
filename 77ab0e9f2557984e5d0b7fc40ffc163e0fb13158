@@ -141,6 +141,30 @@
     },
     {
       "key": {
+        "uuid": "8d350e43_ee0e7fbb",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-25T16:57:20Z",
+      "side": 1,
+      "message": "Configure compiler filter or the threshold?",
+      "parentUuid": "c70e0eb0_10b3ac12",
+      "range": {
+        "startLine": 276,
+        "startChar": 0,
+        "endLine": 282,
+        "endChar": 9
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "60a77f3d_1c91e047",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 2
@@ -152,6 +176,30 @@
       "writtenOn": "2017-05-25T16:26:03Z",
       "side": 1,
       "message": "Does this leave an app file image behind if it goes from speed-profile -\u003e quicken?",
+      "range": {
+        "startLine": 305,
+        "startChar": 0,
+        "endLine": 305,
+        "endChar": 62
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6dfd982a_7c43e5cc",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-25T16:57:20Z",
+      "side": 1,
+      "message": "Yes, it does and also the profile. I am planning to write another CL to delete them.",
+      "parentUuid": "60a77f3d_1c91e047",
       "range": {
         "startLine": 305,
         "startChar": 0,
