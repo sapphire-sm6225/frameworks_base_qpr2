@@ -22,6 +22,99 @@
       "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30ffdbc9_b7dbb8bb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1015378
+      },
+      "writtenOn": "2017-05-25T16:26:03Z",
+      "side": 1,
+      "message": "30 days seems long to me, maybe we could go down to 7 days?",
+      "parentUuid": "ca639fa2_521aba11",
+      "range": {
+        "startLine": 9,
+        "startChar": 51,
+        "endLine": 9,
+        "endChar": 58
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0a80e102_304b72bf",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1015378
+      },
+      "writtenOn": "2017-05-25T16:26:03Z",
+      "side": 1,
+      "message": "Can you use arithmetic to calculate the value? Otherwise its hard to gauge if its correct.",
+      "range": {
+        "startLine": 77,
+        "startChar": 73,
+        "endLine": 77,
+        "endChar": 84
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eb65ee37_33fa14f3",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1015378
+      },
+      "writtenOn": "2017-05-25T16:26:03Z",
+      "side": 1,
+      "message": "Extra space also.",
+      "range": {
+        "startLine": 77,
+        "startChar": 71,
+        "endLine": 77,
+        "endChar": 73
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "60a77f3d_1c91e047",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1015378
+      },
+      "writtenOn": "2017-05-25T16:26:03Z",
+      "side": 1,
+      "message": "Does this leave an app file image behind if it goes from speed-profile -\u003e quicken?",
+      "range": {
+        "startLine": 305,
+        "startChar": 0,
+        "endLine": 305,
+        "endChar": 62
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
