@@ -95,6 +95,52 @@
     },
     {
       "key": {
+        "uuid": "a53aef2f_9e9910d7",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-05-25T16:41:17Z",
+      "side": 1,
+      "message": "Nit: I\u0027d be less implementation specific and say UNOPTIMIZE.",
+      "range": {
+        "startLine": 77,
+        "startChar": 30,
+        "endLine": 77,
+        "endChar": 37
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c70e0eb0_10b3ac12",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-05-25T16:41:17Z",
+      "side": 1,
+      "message": "Do we want this to be configurable through a system property.",
+      "range": {
+        "startLine": 276,
+        "startChar": 0,
+        "endLine": 282,
+        "endChar": 9
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "60a77f3d_1c91e047",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 2
