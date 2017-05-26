@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "4f265d0b_7e860882",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-26T03:02:59Z",
+      "side": 1,
+      "message": "Will now read from sysProp",
+      "parentUuid": "30ffdbc9_b7dbb8bb",
+      "range": {
+        "startLine": 9,
+        "startChar": 51,
+        "endLine": 9,
+        "endChar": 58
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0a80e102_304b72bf",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 2
@@ -118,6 +142,78 @@
     },
     {
       "key": {
+        "uuid": "40fcb601_3c1bf359",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-26T03:02:59Z",
+      "side": 1,
+      "message": "Reading from sysprop",
+      "parentUuid": "0a80e102_304b72bf",
+      "range": {
+        "startLine": 77,
+        "startChar": 73,
+        "endLine": 77,
+        "endChar": 84
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fde4e1da_0d60ec0a",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-26T03:02:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eb65ee37_33fa14f3",
+      "range": {
+        "startLine": 77,
+        "startChar": 71,
+        "endLine": 77,
+        "endChar": 73
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5353cf1c_fa8d728e",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-26T03:02:59Z",
+      "side": 1,
+      "message": "What about DEOPTIMIZE?",
+      "parentUuid": "a53aef2f_9e9910d7",
+      "range": {
+        "startLine": 77,
+        "startChar": 30,
+        "endLine": 77,
+        "endChar": 37
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0173e8ab_55b4875b",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 2
@@ -129,6 +225,30 @@
       "writtenOn": "2017-05-25T17:12:37Z",
       "side": 1,
       "message": "We have to be careful here. Some processes may not run in foreground but be important. For example, I think gmscore never actually runs in foreground; or AndroidPlatformServices.",
+      "range": {
+        "startLine": 278,
+        "startChar": 49,
+        "endLine": 278,
+        "endChar": 89
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "62b48f02_6709c9af",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-26T03:02:59Z",
+      "side": 1,
+      "message": "Now I am also considering services in background, which are used by other apps.",
+      "parentUuid": "0173e8ab_55b4875b",
       "range": {
         "startLine": 278,
         "startChar": 49,
@@ -236,6 +356,30 @@
     },
     {
       "key": {
+        "uuid": "fea33193_10b70410",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-26T03:02:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9f98eb48_f21337b3",
+      "range": {
+        "startLine": 276,
+        "startChar": 0,
+        "endLine": 282,
+        "endChar": 9
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2c28e86e_5ed9594e",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 2
@@ -247,6 +391,30 @@
       "writtenOn": "2017-05-25T17:12:37Z",
       "side": 1,
       "message": "Restore unused packages to their install state to save space.\n\nWhat if the package is already with this filter? we don\u0027t really want to waste time forcing the compilation.",
+      "range": {
+        "startLine": 303,
+        "startChar": 14,
+        "endLine": 303,
+        "endChar": 58
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aa3908a2_f7936397",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-26T03:02:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2c28e86e_5ed9594e",
       "range": {
         "startLine": 303,
         "startChar": 14,
@@ -318,6 +486,30 @@
       "side": 1,
       "message": "shouldn\u0027t. Afair we unlink everything. Shubham, could you double check.",
       "parentUuid": "60a77f3d_1c91e047",
+      "range": {
+        "startLine": 305,
+        "startChar": 0,
+        "endLine": 305,
+        "endChar": 62
+      },
+      "revId": "77ab0e9f2557984e5d0b7fc40ffc163e0fb13158",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "935a0e07_d1b52b87",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-26T03:02:59Z",
+      "side": 1,
+      "message": "I checked it again. Force quickening doesn\u0027t remove image file.",
+      "parentUuid": "c1de8835_c87f8848",
       "range": {
         "startLine": 305,
         "startChar": 0,
