@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e5f3f61a_6421a2e3",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-31T22:29:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a9b59637_e0d8472b",
+      "range": {
+        "startLine": 86,
+        "startChar": 55,
+        "endLine": 86,
+        "endChar": 63
+      },
+      "revId": "51c798b9494b3fa2c968f6d012ba24979608d614",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cab8a488_ab5fd5ac",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 4
@@ -36,6 +60,30 @@
       "writtenOn": "2017-05-31T18:34:42Z",
       "side": 1,
       "message": "8 char indent, here and below.",
+      "range": {
+        "startLine": 87,
+        "startChar": 8,
+        "endLine": 87,
+        "endChar": 46
+      },
+      "revId": "51c798b9494b3fa2c968f6d012ba24979608d614",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "084d6de5_e0339124",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-31T22:29:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cab8a488_ab5fd5ac",
       "range": {
         "startLine": 87,
         "startChar": 8,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "27c799f9_5f890a95",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-31T22:29:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "84fafa5d_e8600135",
+      "range": {
+        "startLine": 286,
+        "startChar": 0,
+        "endLine": 288,
+        "endChar": 70
+      },
+      "revId": "51c798b9494b3fa2c968f6d012ba24979608d614",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "46b5f0dd_73fa9032",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 4
@@ -82,6 +154,30 @@
       "writtenOn": "2017-05-31T18:34:42Z",
       "side": 1,
       "message": "so, if the property isn\u0027t set.. isActive will always be false and we\u0027d consider unopting all apps ? am i reading that right, that seems wrong.",
+      "range": {
+        "startLine": 301,
+        "startChar": 13,
+        "endLine": 303,
+        "endChar": 61
+      },
+      "revId": "51c798b9494b3fa2c968f6d012ba24979608d614",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4617353c_db1f0ede",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-31T22:29:33Z",
+      "side": 1,
+      "message": "If the property is not set, the get method set it to Long.MAX_VALUE, makes the threshold infinite.",
+      "parentUuid": "46b5f0dd_73fa9032",
       "range": {
         "startLine": 301,
         "startChar": 13,
@@ -114,6 +210,30 @@
       "revId": "51c798b9494b3fa2c968f6d012ba24979608d614",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8446a477_306af73f",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-05-31T22:29:33Z",
+      "side": 1,
+      "message": "Idea here is to remove all the optimization done after installation like speed-profiling. and compiler filter for REASON_INSTALL is quicken. Do we want to downgrade the app beyond the install state?",
+      "parentUuid": "de0bae49_b65a7eda",
+      "range": {
+        "startLine": 322,
+        "startChar": 10,
+        "endLine": 322,
+        "endChar": 75
+      },
+      "revId": "51c798b9494b3fa2c968f6d012ba24979608d614",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     },
     {
       "key": {
