@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7f155cc3_462d1534",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-05-31T00:58:35Z",
+      "side": 1,
+      "message": "suggest rewording to \"Injected\"",
+      "range": {
+        "startLine": 213,
+        "startChar": 7,
+        "endLine": 213,
+        "endChar": 16
+      },
+      "revId": "3e8972c14686816c7b0b5324093ffc953854e440",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30b2e3d1_645cbc45",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-05-31T00:58:35Z",
+      "side": 1,
+      "message": "I believe the expected/unexpected value should go first with JUnit asserts.",
+      "range": {
+        "startLine": 145,
+        "startChar": 28,
+        "endLine": 145,
+        "endChar": 93
+      },
+      "revId": "3e8972c14686816c7b0b5324093ffc953854e440",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
