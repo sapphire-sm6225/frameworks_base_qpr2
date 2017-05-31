@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a9b59637_e0d8472b",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2017-05-31T18:34:42Z",
+      "side": 1,
+      "message": "typo.",
+      "range": {
+        "startLine": 86,
+        "startChar": 55,
+        "endLine": 86,
+        "endChar": 63
+      },
+      "revId": "51c798b9494b3fa2c968f6d012ba24979608d614",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cab8a488_ab5fd5ac",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2017-05-31T18:34:42Z",
+      "side": 1,
+      "message": "8 char indent, here and below.",
+      "range": {
+        "startLine": 87,
+        "startChar": 8,
+        "endLine": 87,
+        "endChar": 46
+      },
+      "revId": "51c798b9494b3fa2c968f6d012ba24979608d614",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "84fafa5d_e8600135",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2017-05-31T18:34:42Z",
+      "side": 1,
+      "message": "please extract this new logic into a separate method.",
+      "range": {
+        "startLine": 286,
+        "startChar": 0,
+        "endLine": 288,
+        "endChar": 70
+      },
+      "revId": "51c798b9494b3fa2c968f6d012ba24979608d614",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "46b5f0dd_73fa9032",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2017-05-31T18:34:42Z",
+      "side": 1,
+      "message": "so, if the property isn\u0027t set.. isActive will always be false and we\u0027d consider unopting all apps ? am i reading that right, that seems wrong.",
+      "range": {
+        "startLine": 301,
+        "startChar": 13,
+        "endLine": 303,
+        "endChar": 61
+      },
+      "revId": "51c798b9494b3fa2c968f6d012ba24979608d614",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "de0bae49_b65a7eda",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2017-05-31T18:34:42Z",
+      "side": 1,
+      "message": "I don\u0027t understand why REASON_INSTALL is being used here, mind adding some rationale in a comment ?",
+      "range": {
+        "startLine": 322,
+        "startChar": 10,
+        "endLine": 322,
+        "endChar": 75
+      },
+      "revId": "51c798b9494b3fa2c968f6d012ba24979608d614",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9a893de8_adddaae9",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2017-05-31T18:34:42Z",
+      "side": 1,
+      "message": "doesn\u0027t this make assumptions about what REASON_INSTALL is ? do we \u003csigh..\u003e need a new reason ?",
+      "range": {
+        "startLine": 369,
+        "startChar": 14,
+        "endLine": 369,
+        "endChar": 62
+      },
+      "revId": "51c798b9494b3fa2c968f6d012ba24979608d614",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b093eb12_77a433b3",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2017-05-31T18:34:42Z",
+      "side": 1,
+      "message": "this should be Long.parseLong.",
+      "range": {
+        "startLine": 488,
+        "startChar": 19,
+        "endLine": 488,
+        "endChar": 46
+      },
+      "revId": "51c798b9494b3fa2c968f6d012ba24979608d614",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
