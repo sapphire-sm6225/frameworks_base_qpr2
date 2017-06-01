@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "168e4e17_7e7b184d",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-06-01T16:09:30Z",
+      "side": 1,
+      "message": "You\u0027re right. Sorry.",
+      "parentUuid": "ac326a82_53aa69e4",
+      "range": {
+        "startLine": 154,
+        "startChar": 0,
+        "endLine": 155,
+        "endChar": 33
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "beb9a231_a0a1026b",
         "filename": "core/java/android/net/IpSecManager.java",
         "patchSetId": 23
@@ -378,6 +402,30 @@
     },
     {
       "key": {
+        "uuid": "069487b8_2aa371aa",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-06-01T16:09:30Z",
+      "side": 1,
+      "message": "I still see this.",
+      "parentUuid": "06309800_0207de2b",
+      "range": {
+        "startLine": 36,
+        "startChar": 24,
+        "endLine": 36,
+        "endChar": 33
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e0aaa8dc_b41ee0cd",
         "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
         "patchSetId": 23
@@ -413,6 +461,30 @@
       "side": 1,
       "message": "The only \"test\" is that if this isn\u0027t done correctly we get exceptions in the log because AutoCloseable yells at us or the CTS test cleanup yells at us with a nice exception in the log. That\u0027s how I assert that this works. The absence of a nasty error is not validation of a solution, but it\u0027s a first-order approximation.",
       "parentUuid": "e0aaa8dc_b41ee0cd",
+      "range": {
+        "startLine": 39,
+        "startChar": 64,
+        "endLine": 39,
+        "endChar": 65
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a5413a57_4d7f571b",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-06-01T16:09:30Z",
+      "side": 1,
+      "message": "Add a TODO to consider writing tests?",
+      "parentUuid": "872ebe9f_73b9dec0",
       "range": {
         "startLine": 39,
         "startChar": 64,
@@ -519,6 +591,30 @@
     },
     {
       "key": {
+        "uuid": "a3c81408_ff7ff7f2",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-06-01T16:09:30Z",
+      "side": 1,
+      "message": "Also still see this.",
+      "parentUuid": "01e63027_39a89288",
+      "range": {
+        "startLine": 70,
+        "startChar": 80,
+        "endLine": 70,
+        "endChar": 87
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "150ecb48_282542cb",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 23
@@ -554,6 +650,30 @@
       "side": 1,
       "message": "I thought that was against the spirit of \"don\u0027t crash the system server?\" LMK if you think this should be an IllegalStateException.",
       "parentUuid": "150ecb48_282542cb",
+      "range": {
+        "startLine": 131,
+        "startChar": 16,
+        "endLine": 131,
+        "endChar": 76
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "91351600_73566c27",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-06-01T16:09:30Z",
+      "side": 1,
+      "message": "I suppose it depends.\n\nIf this sort of error is really a programming error that should never ever happen, then when it does the crash gives you a clear signal that something has gone very wrong indeed. The cost of debugging a problem like can be very high, and the crash makes it much easier.\n\nOn the other hand, if this can happen due to run-time failures or complicated interaction thereof of run-time failures, then a wtf might be more appropriate.\n\nBut either way is fine.",
+      "parentUuid": "0628c7bd_c580f5a5",
       "range": {
         "startLine": 131,
         "startChar": 16,
@@ -695,6 +815,30 @@
       "side": 1,
       "message": "The code should never get nearly this far unless the socket record is owned. There was a bug elsewhere that meant that wasn\u0027t the case, but that\u0027s now fixed.",
       "parentUuid": "a48b44e9_68b9df9a",
+      "range": {
+        "startLine": 219,
+        "startChar": 16,
+        "endLine": 219,
+        "endChar": 39
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "97b90fec_3e56c8ea",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-06-01T16:09:30Z",
+      "side": 1,
+      "message": "Log.wtf, then?",
+      "parentUuid": "09ebe376_142453f4",
       "range": {
         "startLine": 219,
         "startChar": 16,
