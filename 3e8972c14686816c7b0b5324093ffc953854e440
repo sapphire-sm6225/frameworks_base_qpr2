@@ -2,6 +2,46 @@
   "comments": [
     {
       "key": {
+        "uuid": "c80d60a7_9dba5132",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-06-01T20:31:26Z",
+      "side": 1,
+      "message": "The changes in this file are duplicated across CLs. Please use a dependent change stack to rectify this. They should be in one CL or the other, not both.",
+      "revId": "3e8972c14686816c7b0b5324093ffc953854e440",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9424148f_24d6a964",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-06-01T20:31:26Z",
+      "side": 1,
+      "message": "comment to explain that this is injected for testing... but is it not possible to mock this function?",
+      "range": {
+        "startLine": 106,
+        "startChar": 0,
+        "endLine": 108,
+        "endChar": 9
+      },
+      "revId": "3e8972c14686816c7b0b5324093ffc953854e440",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7f155cc3_462d1534",
         "filename": "core/java/android/net/IpSecTransform.java",
         "patchSetId": 9
@@ -19,6 +59,47 @@
         "endLine": 213,
         "endChar": 16
       },
+      "revId": "3e8972c14686816c7b0b5324093ffc953854e440",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e90bfbc0_c847ea57",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-06-01T20:31:26Z",
+      "side": 1,
+      "message": "Suggest actually to update the comment to explain that this is for testing.",
+      "parentUuid": "7f155cc3_462d1534",
+      "range": {
+        "startLine": 213,
+        "startChar": 7,
+        "endLine": 213,
+        "endChar": 16
+      },
+      "revId": "3e8972c14686816c7b0b5324093ffc953854e440",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5126a757_d9e6ef22",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-06-01T20:31:26Z",
+      "side": 1,
+      "message": "This clearly hasn\u0027t been through a formatter. Please do that before getting code reviews. It doesn\u0027t have to be perfect, but it\u0027s far easier to read if formatted nicely.",
       "revId": "3e8972c14686816c7b0b5324093ffc953854e440",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
