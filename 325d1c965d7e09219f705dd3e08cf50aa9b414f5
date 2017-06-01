@@ -426,6 +426,30 @@
     },
     {
       "key": {
+        "uuid": "82dbf74b_8fafd972",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-06-01T18:22:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "069487b8_2aa371aa",
+      "range": {
+        "startLine": 36,
+        "startChar": 24,
+        "endLine": 36,
+        "endChar": 33
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e0aaa8dc_b41ee0cd",
         "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
         "patchSetId": 23
@@ -485,6 +509,30 @@
       "side": 1,
       "message": "Add a TODO to consider writing tests?",
       "parentUuid": "872ebe9f_73b9dec0",
+      "range": {
+        "startLine": 39,
+        "startChar": 64,
+        "endLine": 39,
+        "endChar": 65
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3963f7ee_b9d80ed0",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-06-01T18:22:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a5413a57_4d7f571b",
       "range": {
         "startLine": 39,
         "startChar": 64,
@@ -603,6 +651,30 @@
       "side": 1,
       "message": "Also still see this.",
       "parentUuid": "01e63027_39a89288",
+      "range": {
+        "startLine": 70,
+        "startChar": 80,
+        "endLine": 70,
+        "endChar": 87
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6c414412_898143c2",
+        "filename": "core/java/android/net/IpSecUdpEncapResponse.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-06-01T18:22:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3c81408_ff7ff7f2",
       "range": {
         "startLine": 70,
         "startChar": 80,
@@ -839,6 +911,30 @@
       "side": 1,
       "message": "Log.wtf, then?",
       "parentUuid": "09ebe376_142453f4",
+      "range": {
+        "startLine": 219,
+        "startChar": 16,
+        "endLine": 219,
+        "endChar": 39
+      },
+      "revId": "325d1c965d7e09219f705dd3e08cf50aa9b414f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "06a1e90f_2e1e1aa0",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-06-01T18:22:03Z",
+      "side": 1,
+      "message": "I don\u0027t think we should in this case. The \"inner\" code should be able to assume that stuff coming from the user is properly validated before it gets into places like this.",
+      "parentUuid": "97b90fec_3e56c8ea",
       "range": {
         "startLine": 219,
         "startChar": 16,

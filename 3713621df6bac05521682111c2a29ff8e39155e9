@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "65f08359_bd358054",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 39
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-06-01T18:22:03Z",
+      "side": 1,
+      "message": "Uniqueness is required as of today since it\u0027s used as a hash key.",
+      "parentUuid": "58940cf0_e4d454dd",
+      "range": {
+        "startLine": 103,
+        "startChar": 7,
+        "endLine": 103,
+        "endChar": 15
+      },
+      "revId": "3713621df6bac05521682111c2a29ff8e39155e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f56277e7_53e7e817",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 39
@@ -71,6 +95,30 @@
     },
     {
       "key": {
+        "uuid": "8f608daa_be7fb4b6",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 39
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-06-01T18:22:03Z",
+      "side": 1,
+      "message": "All access to all managed resources is always done within a synchronized(IpSecService.this) block either by making functions synchronized or in this one case, which I believe makes all this moot. I\u0027ve set up a meeting this evening to discuss. Maybe I\u0027m missing something?",
+      "parentUuid": "2d626145_8f6894f2",
+      "range": {
+        "startLine": 157,
+        "startChar": 12,
+        "endLine": 157,
+        "endChar": 46
+      },
+      "revId": "3713621df6bac05521682111c2a29ff8e39155e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "06e34a48_7f059add",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 39
@@ -94,6 +142,30 @@
     },
     {
       "key": {
+        "uuid": "2c94a794_3885908f",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 39
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-06-01T18:22:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "06e34a48_7f059add",
+      "range": {
+        "startLine": 357,
+        "startChar": 0,
+        "endLine": 374,
+        "endChar": 5
+      },
+      "revId": "3713621df6bac05521682111c2a29ff8e39155e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c8e0d6e6_09f725f2",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 39
@@ -105,6 +177,30 @@
       "writtenOn": "2017-06-01T16:09:30Z",
       "side": 1,
       "message": "Long line. Use // instead of /* */ ?",
+      "range": {
+        "startLine": 457,
+        "startChar": 100,
+        "endLine": 457,
+        "endChar": 102
+      },
+      "revId": "3713621df6bac05521682111c2a29ff8e39155e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8529b2fd_0552b5c3",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 39
+      },
+      "lineNbr": 457,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-06-01T18:22:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c8e0d6e6_09f725f2",
       "range": {
         "startLine": 457,
         "startChar": 100,
