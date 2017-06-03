@@ -42,6 +42,30 @@
     },
     {
       "key": {
+        "uuid": "d60df088_952b5047",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-03T01:49:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9424148f_24d6a964",
+      "range": {
+        "startLine": 106,
+        "startChar": 0,
+        "endLine": 108,
+        "endChar": 9
+      },
+      "revId": "3e8972c14686816c7b0b5324093ffc953854e440",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7f155cc3_462d1534",
         "filename": "core/java/android/net/IpSecTransform.java",
         "patchSetId": 9
@@ -89,6 +113,53 @@
     },
     {
       "key": {
+        "uuid": "7342e040_40724d6b",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-03T01:49:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e90bfbc0_c847ea57",
+      "range": {
+        "startLine": 213,
+        "startChar": 7,
+        "endLine": 213,
+        "endChar": 16
+      },
+      "revId": "3e8972c14686816c7b0b5324093ffc953854e440",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "67752d94_66a9bab4",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-03T01:49:06Z",
+      "side": 1,
+      "message": "Just notice that I\u0027m using this change for testing the builder. Not sure if I should remove this function and add other code to test it?",
+      "range": {
+        "startLine": 513,
+        "startChar": 0,
+        "endLine": 527,
+        "endChar": 9
+      },
+      "revId": "3e8972c14686816c7b0b5324093ffc953854e440",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5126a757_d9e6ef22",
         "filename": "tests/net/java/android/net/IpSecManagerTest.java",
         "patchSetId": 9
@@ -117,6 +188,30 @@
       "writtenOn": "2017-05-31T00:58:35Z",
       "side": 1,
       "message": "I believe the expected/unexpected value should go first with JUnit asserts.",
+      "range": {
+        "startLine": 145,
+        "startChar": 28,
+        "endLine": 145,
+        "endChar": 93
+      },
+      "revId": "3e8972c14686816c7b0b5324093ffc953854e440",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dcd81cd7_666c24ab",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-03T01:49:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "30b2e3d1_645cbc45",
       "range": {
         "startLine": 145,
         "startChar": 28,
