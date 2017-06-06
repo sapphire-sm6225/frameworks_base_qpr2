@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "db22deef_286ebe69",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-06T21:32:36Z",
+      "side": 1,
+      "message": "foreground",
+      "range": {
+        "startLine": 10,
+        "startChar": 3,
+        "endLine": 10,
+        "endChar": 12
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d84af4b7_9e51e6c7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-06T21:32:36Z",
+      "side": 1,
+      "message": "apk",
+      "range": {
+        "startLine": 17,
+        "startChar": 54,
+        "endLine": 17,
+        "endChar": 62
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7fd0fd49_846e0603",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-06T21:32:36Z",
+      "side": 1,
+      "message": "speed or speed-profile",
+      "range": {
+        "startLine": 23,
+        "startChar": 45,
+        "endLine": 23,
+        "endChar": 59
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8f6f2e9c_a35b2f6f",
+        "filename": "core/java/com/android/internal/os/ZygoteInit.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 516,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-06T21:32:36Z",
+      "side": 1,
+      "message": "How about calling this is_upgrade or is_downgrade?",
+      "range": {
+        "startLine": 516,
+        "startChar": 20,
+        "endLine": 516,
+        "endChar": 38
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffc35a0f_250ab361",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-06T21:32:36Z",
+      "side": 1,
+      "message": "nitpicking again, but how about downgrade?",
+      "range": {
+        "startLine": 89,
+        "startChar": 32,
+        "endLine": 89,
+        "endChar": 42
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "23ffc1c4_46bff918",
+        "filename": "services/core/java/com/android/server/pm/Installer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-06T21:32:36Z",
+      "side": 1,
+      "message": "As I mention in this other CL, I don\u0027t need you need this as deleteOdex takes care of it.",
+      "range": {
+        "startLine": 348,
+        "startChar": 0,
+        "endLine": 363,
+        "endChar": 5
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
