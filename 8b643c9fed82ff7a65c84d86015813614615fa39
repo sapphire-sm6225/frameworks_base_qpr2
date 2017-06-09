@@ -142,6 +142,30 @@
     },
     {
       "key": {
+        "uuid": "bfe738c9_f6054fe2",
+        "filename": "core/java/com/android/internal/os/ZygoteInit.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 516,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-09T01:15:34Z",
+      "side": 1,
+      "message": "I don\u0027t think the method name getDexOptNeeded is right if we want to downgrade. Having downgrade in the parameters looks like we want the method to do exactly opposite to what it was meant for.\nI will add another method to serve the purpose.",
+      "parentUuid": "7f2b559d_d79f9d5e",
+      "range": {
+        "startLine": 516,
+        "startChar": 20,
+        "endLine": 516,
+        "endChar": 38
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffc35a0f_250ab361",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 7
@@ -189,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "48b1e92b_32d26186",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-09T01:15:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c1108342_e7595ccd",
+      "range": {
+        "startLine": 89,
+        "startChar": 32,
+        "endLine": 89,
+        "endChar": 42
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7b1fe1fa_4406aba4",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 7
@@ -200,6 +248,30 @@
       "writtenOn": "2017-06-07T12:57:55Z",
       "side": 1,
       "message": "you should never access mPackages without a lock. This list should come from pm.getOptimizablePackages(). Which is essentially the pkgs argument.",
+      "range": {
+        "startLine": 289,
+        "startChar": 42,
+        "endLine": 289,
+        "endChar": 51
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f4f28831_68c0fff7",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-09T01:15:34Z",
+      "side": 1,
+      "message": "#removeOatFileArtifacts and others like to get the last usage information require Package object, that\u0027s why instead of using the pkgs list, I am also using this.",
+      "parentUuid": "7b1fe1fa_4406aba4",
       "range": {
         "startLine": 289,
         "startChar": 42,
@@ -235,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "006c5622_9d0180b8",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-09T01:15:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "972b5745_a14f3bee",
+      "range": {
+        "startLine": 311,
+        "startChar": 20,
+        "endLine": 311,
+        "endChar": 37
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3d6ded2e_e19c1257",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 7
@@ -246,6 +342,30 @@
       "writtenOn": "2017-06-07T12:57:55Z",
       "side": 1,
       "message": "you shouldn\u0027t need this.",
+      "range": {
+        "startLine": 324,
+        "startChar": 34,
+        "endLine": 324,
+        "endChar": 54
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "179f96bc_bcb9c1fc",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-09T01:15:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3d6ded2e_e19c1257",
       "range": {
         "startLine": 324,
         "startChar": 34,
@@ -281,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "9569c214_b0d57cc1",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-09T01:15:34Z",
+      "side": 1,
+      "message": "Reusing the above collection",
+      "parentUuid": "47b65e3d_5dafc18f",
+      "range": {
+        "startLine": 366,
+        "startChar": 30,
+        "endLine": 366,
+        "endChar": 39
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "88145862_44666bc2",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 7
@@ -292,6 +436,30 @@
       "writtenOn": "2017-06-07T12:57:55Z",
       "side": 1,
       "message": "I wouldn\u0027t make this an error. And also, bare in mind that it will be printed every time the job runs.",
+      "range": {
+        "startLine": 539,
+        "startChar": 12,
+        "endLine": 539,
+        "endChar": 22
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "baf3feb3_e20d3401",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 539,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-09T01:15:34Z",
+      "side": 1,
+      "message": "We can make this as warning. Otherwise, we wouldn\u0027t know why background downgrading doesn\u0027t work.",
+      "parentUuid": "88145862_44666bc2",
       "range": {
         "startLine": 539,
         "startChar": 12,
@@ -327,6 +495,30 @@
     },
     {
       "key": {
+        "uuid": "073d3c37_342a12b1",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 543,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-09T01:15:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c2b795fd_12910c0e",
+      "range": {
+        "startLine": 543,
+        "startChar": 50,
+        "endLine": 543,
+        "endChar": 70
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "23ffc1c4_46bff918",
         "filename": "services/core/java/com/android/server/pm/Installer.java",
         "patchSetId": 7
@@ -338,6 +530,30 @@
       "writtenOn": "2017-06-06T21:32:36Z",
       "side": 1,
       "message": "As I mention in this other CL, I don\u0027t need you need this as deleteOdex takes care of it.",
+      "range": {
+        "startLine": 348,
+        "startChar": 0,
+        "endLine": 363,
+        "endChar": 5
+      },
+      "revId": "8b643c9fed82ff7a65c84d86015813614615fa39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "677220a1_9e4ccc6c",
+        "filename": "services/core/java/com/android/server/pm/Installer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-09T01:15:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "23ffc1c4_46bff918",
       "range": {
         "startLine": 348,
         "startChar": 0,
