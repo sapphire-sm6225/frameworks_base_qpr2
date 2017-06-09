@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7de513ba_2998cad5",
+        "filename": "services/core/java/com/android/server/pm/Installer.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-09T12:49:16Z",
+      "side": 1,
+      "message": "Isn\u0027t that what getOatDir returns for a SystemApp?",
+      "range": {
+        "startLine": 337,
+        "startChar": 50,
+        "endLine": 337,
+        "endChar": 54
+      },
+      "revId": "aaf3e974bb7079ba30928231dc988936dcca8c52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
