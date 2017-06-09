@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "eecb90bc_6f8e274e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 11
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-09T19:23:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9f493d55_7834aece",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 3
+      },
+      "revId": "69066414163b20cfdb33b35727a8d4db579f2e8a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ea5298fb_f2e2fa03",
         "filename": "core/java/android/net/IpSecTransform.java",
         "patchSetId": 11
@@ -36,6 +60,30 @@
       "writtenOn": "2017-06-08T22:09:00Z",
       "side": 1,
       "message": "I asked once before... please don\u0027t do this. You\u0027re adding test-only paths for production code. It\u0027s not a *lot* of production code, but this is an indication that there needs to be another pattern.\n\nPlease see:\nhttps://android-review.googlesource.com/#/c/411594/",
+      "range": {
+        "startLine": 508,
+        "startChar": 8,
+        "endLine": 518,
+        "endChar": 9
+      },
+      "revId": "69066414163b20cfdb33b35727a8d4db579f2e8a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "64f2f3f8_99155e9a",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-09T19:23:57Z",
+      "side": 1,
+      "message": "Removed this part, and add another public function to return the built IpSecConfig from Builder.",
+      "parentUuid": "ea5298fb_f2e2fa03",
       "range": {
         "startLine": 508,
         "startChar": 8,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "52e4b131_86fadf5f",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-09T19:23:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b41534f1_8994f770",
+      "range": {
+        "startLine": 42,
+        "startChar": 0,
+        "endLine": 42,
+        "endChar": 11
+      },
+      "revId": "69066414163b20cfdb33b35727a8d4db579f2e8a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7ee79019_c151a37f",
         "filename": "tests/net/java/android/net/IpSecManagerTest.java",
         "patchSetId": 11
@@ -82,6 +154,30 @@
       "writtenOn": "2017-06-08T22:09:00Z",
       "side": 1,
       "message": "Remove this.",
+      "range": {
+        "startLine": 95,
+        "startChar": 0,
+        "endLine": 96,
+        "endChar": 80
+      },
+      "revId": "69066414163b20cfdb33b35727a8d4db579f2e8a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "813eba7a_a63f6352",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-09T19:23:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7ee79019_c151a37f",
       "range": {
         "startLine": 95,
         "startChar": 0,
@@ -117,6 +213,54 @@
     },
     {
       "key": {
+        "uuid": "eadba5e3_e4c9eca4",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-09T19:23:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a6dbb3c6_260560d2",
+      "range": {
+        "startLine": 135,
+        "startChar": 13,
+        "endLine": 135,
+        "endChar": 67
+      },
+      "revId": "69066414163b20cfdb33b35727a8d4db579f2e8a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8375eb0a_38e87669",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-09T19:23:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a6dbb3c6_260560d2",
+      "range": {
+        "startLine": 135,
+        "startChar": 13,
+        "endLine": 135,
+        "endChar": 67
+      },
+      "revId": "69066414163b20cfdb33b35727a8d4db579f2e8a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c07e83e8_3642735c",
         "filename": "tests/net/java/android/net/IpSecManagerTest.java",
         "patchSetId": 11
@@ -128,6 +272,30 @@
       "writtenOn": "2017-06-08T22:09:00Z",
       "side": 1,
       "message": "you should assert that the builder calls the mock service with a valid IpSecConfig, and verify that it sends the parameters correctly. You can use argumentcaptor:\nhttp://site.mockito.org/mockito/docs/current/org/mockito/ArgumentCaptor.html",
+      "range": {
+        "startLine": 194,
+        "startChar": 4,
+        "endLine": 198,
+        "endChar": 34
+      },
+      "revId": "69066414163b20cfdb33b35727a8d4db579f2e8a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "271c7b9d_42438bc4",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-09T19:23:57Z",
+      "side": 1,
+      "message": "Changed the code to validate the IpSecConfig from builder.",
+      "parentUuid": "c07e83e8_3642735c",
       "range": {
         "startLine": 194,
         "startChar": 4,
