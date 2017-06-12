@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0fc18c8_4c657943",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4410,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-06-12T20:50:31Z",
+      "side": 1,
+      "message": "\"for a particular Subscription ID\"",
+      "range": {
+        "startLine": 4410,
+        "startChar": 43,
+        "endLine": 4410,
+        "endChar": 64
+      },
+      "revId": "9387f5d303fc89082e640cae7f88ec1b3de23cb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7e332854_290c2240",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4412,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-06-12T20:50:31Z",
+      "side": 1,
+      "message": "Subscription ID",
+      "range": {
+        "startLine": 4412,
+        "startChar": 14,
+        "endLine": 4412,
+        "endChar": 19
+      },
+      "revId": "9387f5d303fc89082e640cae7f88ec1b3de23cb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2231948e_34af8886",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4413,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-06-12T20:50:31Z",
+      "side": 1,
+      "message": "Nit: Revise statement to \"true if IMS status is registered, false if the IMS status is not registered or a RemoteException occurred.\"",
+      "range": {
+        "startLine": 4413,
+        "startChar": 15,
+        "endLine": 4413,
+        "endChar": 65
+      },
+      "revId": "9387f5d303fc89082e640cae7f88ec1b3de23cb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
