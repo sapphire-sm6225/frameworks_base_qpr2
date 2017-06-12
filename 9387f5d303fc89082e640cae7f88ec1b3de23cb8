@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e2e7e7fa_afe8ed2c",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4410,
+      "author": {
+        "id": 1097598
+      },
+      "writtenOn": "2017-06-12T21:55:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0fc18c8_4c657943",
+      "range": {
+        "startLine": 4410,
+        "startChar": 43,
+        "endLine": 4410,
+        "endChar": 64
+      },
+      "revId": "9387f5d303fc89082e640cae7f88ec1b3de23cb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7e332854_290c2240",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "0ad42865_a5e49c1b",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4412,
+      "author": {
+        "id": 1097598
+      },
+      "writtenOn": "2017-06-12T21:55:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7e332854_290c2240",
+      "range": {
+        "startLine": 4412,
+        "startChar": 14,
+        "endLine": 4412,
+        "endChar": 19
+      },
+      "revId": "9387f5d303fc89082e640cae7f88ec1b3de23cb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2231948e_34af8886",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 1
@@ -59,6 +107,30 @@
       "writtenOn": "2017-06-12T20:50:31Z",
       "side": 1,
       "message": "Nit: Revise statement to \"true if IMS status is registered, false if the IMS status is not registered or a RemoteException occurred.\"",
+      "range": {
+        "startLine": 4413,
+        "startChar": 15,
+        "endLine": 4413,
+        "endChar": 65
+      },
+      "revId": "9387f5d303fc89082e640cae7f88ec1b3de23cb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d3470fec_e6fc3419",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4413,
+      "author": {
+        "id": 1097598
+      },
+      "writtenOn": "2017-06-12T21:55:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2231948e_34af8886",
       "range": {
         "startLine": 4413,
         "startChar": 15,
