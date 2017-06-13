@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "70d4dc92_332f5e4f",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1064,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-06-13T06:35:56Z",
+      "side": 1,
+      "message": "Per discussion, we probably want to head towards calling netd directly, but step by step.",
+      "range": {
+        "startLine": 1064,
+        "startChar": 12,
+        "endLine": 1064,
+        "endChar": 22
+      },
+      "revId": "419a7b144c68725782653eb1cfd132212b0b34bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "313eac42_eefd4a83",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1076,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-06-13T06:35:56Z",
+      "side": 1,
+      "message": "Might a better name be something like \"setAddrGenModeIfSupported\", since this will be setting the mode passed in from the provisioning configuration.",
+      "range": {
+        "startLine": 1076,
+        "startChar": 12,
+        "endLine": 1076,
+        "endChar": 42
+      },
+      "revId": "419a7b144c68725782653eb1cfd132212b0b34bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
