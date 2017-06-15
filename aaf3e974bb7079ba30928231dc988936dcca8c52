@@ -22,6 +22,30 @@
       "revId": "aaf3e974bb7079ba30928231dc988936dcca8c52",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c1499d39_a9b7cda2",
+        "filename": "services/core/java/com/android/server/pm/Installer.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-15T23:34:32Z",
+      "side": 1,
+      "message": "Didn\u0027t realize that.",
+      "parentUuid": "7de513ba_2998cad5",
+      "range": {
+        "startLine": 337,
+        "startChar": 50,
+        "endLine": 337,
+        "endChar": 54
+      },
+      "revId": "aaf3e974bb7079ba30928231dc988936dcca8c52",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
