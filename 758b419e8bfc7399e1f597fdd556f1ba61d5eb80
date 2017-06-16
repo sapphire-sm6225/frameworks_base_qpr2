@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "9c525ae2_7612c27f",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-16T08:22:57Z",
+      "side": 1,
+      "message": "My comment was only about the naming. Calling it \"Necessary\" sounds to me the device won\u0027t work if we don\u0027t do it.",
+      "parentUuid": "73585df1_c346c133",
+      "range": {
+        "startLine": 295,
+        "startChar": 16,
+        "endLine": 295,
+        "endChar": 36
+      },
+      "revId": "758b419e8bfc7399e1f597fdd556f1ba61d5eb80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "aea04857_3454774c",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 11
@@ -190,6 +214,30 @@
     },
     {
       "key": {
+        "uuid": "c584c6e0_d339ea55",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-16T08:22:57Z",
+      "side": 1,
+      "message": "I think this API looks clumsy if you need to pass force in the downgrade case, but not force in the upgrade case. Not having to force would be much better.",
+      "parentUuid": "10d5dc95_a1a42f3c",
+      "range": {
+        "startLine": 322,
+        "startChar": 20,
+        "endLine": 322,
+        "endChar": 40
+      },
+      "revId": "758b419e8bfc7399e1f597fdd556f1ba61d5eb80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0b49bb16_0526473c",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 11
@@ -225,6 +273,30 @@
       "side": 1,
       "message": "Yeah, the method calls getDexoptNeeded. It requires some work to call getDexoptNeeded method. That\u0027s why I put that method in there.",
       "parentUuid": "0b49bb16_0526473c",
+      "range": {
+        "startLine": 366,
+        "startChar": 20,
+        "endLine": 366,
+        "endChar": 44
+      },
+      "revId": "758b419e8bfc7399e1f597fdd556f1ba61d5eb80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1921c52a_2c2d5622",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-16T08:22:57Z",
+      "side": 1,
+      "message": "So how about not filtering here, but just rely on getDexOptNeeded further the line (in performDexOpt)?",
+      "parentUuid": "3199e8d5_4ad4cd16",
       "range": {
         "startLine": 366,
         "startChar": 20,
