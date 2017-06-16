@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "742a71b8_fe1db287",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1064,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-06-16T01:48:23Z",
+      "side": 1,
+      "message": "Will do in future change.",
+      "parentUuid": "58509e32_bc03c752",
+      "range": {
+        "startLine": 1064,
+        "startChar": 12,
+        "endLine": 1064,
+        "endChar": 22
+      },
+      "revId": "419a7b144c68725782653eb1cfd132212b0b34bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "313eac42_eefd4a83",
         "filename": "services/net/java/android/net/ip/IpManager.java",
         "patchSetId": 2
@@ -60,6 +84,30 @@
       "writtenOn": "2017-06-13T06:35:56Z",
       "side": 1,
       "message": "Might a better name be something like \"setAddrGenModeIfSupported\", since this will be setting the mode passed in from the provisioning configuration.",
+      "range": {
+        "startLine": 1076,
+        "startChar": 12,
+        "endLine": 1076,
+        "endChar": 42
+      },
+      "revId": "419a7b144c68725782653eb1cfd132212b0b34bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba5a21bb_12c46028",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1076,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-06-16T01:48:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "313eac42_eefd4a83",
       "range": {
         "startLine": 1076,
         "startChar": 12,
