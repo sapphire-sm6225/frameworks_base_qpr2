@@ -36,6 +36,11 @@ public class StructNlAttr {
     // Already aligned.
     public static final int NLA_HEADERLEN         = 4;
 
+    public static short makeNested(short type) {
+        final int NLA_F_NESTED = (1 << 15);
+        return (short) (type | NLA_F_NESTED);
+    }
+
     // Return a (length, type) object only, without consuming any bytes in
     // |byteBuffer| and without copying or interpreting any value bytes.
     // This is used for scanning over a packed set of struct nlattr's,
@@ -46,10 +51,10 @@ public class StructNlAttr {
         }
         final int baseOffset = byteBuffer.position();
 
-        final StructNlAttr struct = new StructNlAttr();
+        final StructNlAttr struct = new StructNlAttr(byteBuffer.order());
+        // TODO: Explicitly use nativeOrder when reading these fields.
         struct.nla_len = byteBuffer.getShort();
         struct.nla_type = byteBuffer.getShort();
-        struct.mByteOrder = byteBuffer.order();
 
         byteBuffer.position(baseOffset);
         if (struct.nla_len < NLA_HEADERLEN) {
@@ -78,13 +83,55 @@ public class StructNlAttr {
         return struct;
     }
 
+    public static void pack(ByteBuffer byteBuffer, short nla_type, byte value) {
+        final StructNlAttr nlattr = new StructNlAttr();
+        nlattr.nla_len = NLA_HEADERLEN + 1;
+        nlattr.nla_type = nla_type;
+        nlattr.mByte = value;
+        nlattr.pack(byteBuffer);
+    }
+
+    public static void pack(ByteBuffer byteBuffer, short nla_type, short value) {
+        pack(byteBuffer, nla_type, value, ByteOrder.nativeOrder());
+    }
+
+    public static void pack(
+            ByteBuffer byteBuffer, short nla_type, short value, ByteOrder byteOrder) {
+        final StructNlAttr nlattr = new StructNlAttr(byteOrder);
+        nlattr.nla_len = NLA_HEADERLEN + SizeOf.SHORT;
+        nlattr.nla_type = nla_type;
+        nlattr.mShort = value;
+        nlattr.pack(byteBuffer);
+    }
+
+    public static void pack(ByteBuffer byteBuffer, short nla_type, int value) {
+        pack(byteBuffer, nla_type, value, ByteOrder.nativeOrder());
+    }
+
+    public static void pack(
+            ByteBuffer byteBuffer, short nla_type, int value, ByteOrder byteOrder) {
+        final StructNlAttr nlattr = new StructNlAttr(byteOrder);
+        nlattr.nla_len = NLA_HEADERLEN + SizeOf.INT;
+        nlattr.nla_type = nla_type;
+        nlattr.mInt = value;
+        nlattr.pack(byteBuffer);
+    }
+
     public short nla_len;
     public short nla_type;
     public byte[] nla_value;
-    public ByteOrder mByteOrder;
+
+    private final ByteOrder mByteOrder;
+    private Byte mByte;
+    private Short mShort;
+    private Integer mInt;
 
     public StructNlAttr() {
-        mByteOrder = ByteOrder.nativeOrder();
+        this(ByteOrder.nativeOrder());
+    }
+
+    public StructNlAttr(ByteOrder byteOrder) {
+        mByteOrder = byteOrder;
     }
 
     public int getAlignedLength() {
@@ -117,10 +164,25 @@ public class StructNlAttr {
     }
 
     public void pack(ByteBuffer byteBuffer) {
+        final ByteOrder originalOrder = byteBuffer.order();
         final int originalPosition = byteBuffer.position();
+
+        byteBuffer.order(ByteOrder.nativeOrder());
         byteBuffer.putShort(nla_len);
         byteBuffer.putShort(nla_type);
-        byteBuffer.put(nla_value);
+
+        byteBuffer.order(mByteOrder);
+        if (nla_value != null) {
+            byteBuffer.put(nla_value);
+        } else if (mByte != null) {
+            byteBuffer.put(mByte);
+        } else if (mShort != null) {
+            byteBuffer.putShort(mShort);
+        } else if (mInt != null) {
+            byteBuffer.putInt(mInt);
+        }
+
+        byteBuffer.order(originalOrder);
         byteBuffer.position(originalPosition + getAlignedLength());
     }
 
