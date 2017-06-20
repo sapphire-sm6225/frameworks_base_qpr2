@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "dbf3ce33_754275df",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-20T20:39:28Z",
+      "side": 1,
+      "message": "Looks like there is some git issue.",
+      "parentUuid": "de78a680_7142885d",
+      "range": {
+        "startLine": 29,
+        "startChar": 58,
+        "endLine": 29,
+        "endChar": 0
+      },
+      "revId": "29722c5c090c0a41fe2799526f2c40e6229b6237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1e78ffd5_76b93664",
         "filename": "tests/net/java/android/net/IpSecManagerTest.java",
         "patchSetId": 14
@@ -45,6 +69,30 @@
       "revId": "29722c5c090c0a41fe2799526f2c40e6229b6237",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "264fbff8_e35c7805",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-20T20:39:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1e78ffd5_76b93664",
+      "range": {
+        "startLine": 88,
+        "startChar": 0,
+        "endLine": 88,
+        "endChar": 52
+      },
+      "revId": "29722c5c090c0a41fe2799526f2c40e6229b6237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -82,6 +130,54 @@
       "writtenOn": "2017-06-19T22:59:28Z",
       "side": 1,
       "message": "Generally speaking, all these members feel out of order. Can we give them some logical grouping? (e.g. put the mocks next to each other.) And some consistent naming? (e.g. mCM vs mMockIpSecService.)",
+      "range": {
+        "startLine": 45,
+        "startChar": 0,
+        "endLine": 89,
+        "endChar": 32
+      },
+      "revId": "29722c5c090c0a41fe2799526f2c40e6229b6237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "698c2f02_c0972663",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-20T20:39:28Z",
+      "side": 1,
+      "message": "Changed the visibility to private",
+      "parentUuid": "e2da0ce8_0beb87bf",
+      "range": {
+        "startLine": 84,
+        "startChar": 0,
+        "endLine": 89,
+        "endChar": 32
+      },
+      "revId": "29722c5c090c0a41fe2799526f2c40e6229b6237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0771dd3a_43bad2b2",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-20T20:39:28Z",
+      "side": 1,
+      "message": "Reordered the variables",
+      "parentUuid": "979b20c2_3f58c4f5",
       "range": {
         "startLine": 45,
         "startChar": 0,
@@ -140,6 +236,30 @@
     },
     {
       "key": {
+        "uuid": "8dd487d3_5eee3eb5",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-20T20:39:28Z",
+      "side": 1,
+      "message": "Looks like testIpSecTransformBuilder uses this variable too.",
+      "parentUuid": "afbdd675_d7c08d38",
+      "range": {
+        "startLine": 98,
+        "startChar": 7,
+        "endLine": 100,
+        "endChar": 38
+      },
+      "revId": "29722c5c090c0a41fe2799526f2c40e6229b6237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "59a8b83a_4b95bfbf",
         "filename": "tests/net/java/android/net/IpSecManagerTest.java",
         "patchSetId": 14
@@ -151,6 +271,30 @@
       "writtenOn": "2017-06-19T22:59:28Z",
       "side": 1,
       "message": "As we discussed, the reserveSecurityParameterIndex has three separate outcomes that we want to test. \n\n     * @return the reserved SecurityParameterIndex\n     * @throws ResourceUnavailableException indicating that too many SPIs are currently allocated\n     *     for this user\n     * @throws SpiUnavailableException indicating that a particular SPI cannot be reserved",
+      "range": {
+        "startLine": 122,
+        "startChar": 0,
+        "endLine": 122,
+        "endChar": 49
+      },
+      "revId": "29722c5c090c0a41fe2799526f2c40e6229b6237",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3c73c1ca_9ad94d3a",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-06-20T20:39:28Z",
+      "side": 1,
+      "message": "Added two tests for the exception case.",
+      "parentUuid": "59a8b83a_4b95bfbf",
       "range": {
         "startLine": 122,
         "startChar": 0,
