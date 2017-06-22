@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "611f8057_797210ed",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1036,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-06-22T04:40:30Z",
+      "side": 1,
+      "message": "Ack. Sorry for the noise.",
+      "parentUuid": "a8de39c0_af1941a5",
+      "range": {
+        "startLine": 1036,
+        "startChar": 20,
+        "endLine": 1036,
+        "endChar": 45
+      },
+      "revId": "ecc79b569dcc91e1137b5ce1aa9555847b1c8c6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "91c0a7c3_3294238e",
         "filename": "services/net/java/android/net/ip/IpManager.java",
         "patchSetId": 5
