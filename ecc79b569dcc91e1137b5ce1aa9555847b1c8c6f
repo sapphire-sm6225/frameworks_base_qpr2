@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a8de39c0_af1941a5",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1036,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-06-22T04:33:48Z",
+      "side": 1,
+      "message": "RemoteException does not implement rethrowAsParcelableException()",
+      "parentUuid": "a2134ebc_7a81c0bb",
+      "range": {
+        "startLine": 1036,
+        "startChar": 20,
+        "endLine": 1036,
+        "endChar": 45
+      },
+      "revId": "ecc79b569dcc91e1137b5ce1aa9555847b1c8c6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "91c0a7c3_3294238e",
         "filename": "services/net/java/android/net/ip/IpManager.java",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2017-06-16T08:06:04Z",
       "side": 1,
       "message": "I\u0027d prefer this to be:\n\n    public Builder withIPv6AddrGenMode(int addrGenMode) {\n\nto avoid code duplication and to make it clear that there can only be one addrgenmode and that we can\u0027t, for example, simultaneously have stable privacy and EUI-64.\n\nI\u0027m not sure what to do if a caller passes in an invalid mode. We could either throw here or let things run their course (and fail to provision). The latter is probably easiest to maintain because the former would need to be updated every time we support a new IPV6_ADDR_GEN_MODE.",
+      "range": {
+        "startLine": 325,
+        "startChar": 0,
+        "endLine": 328,
+        "endChar": 13
+      },
+      "revId": "ecc79b569dcc91e1137b5ce1aa9555847b1c8c6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0abe1698_74088eba",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-06-22T04:33:48Z",
+      "side": 1,
+      "message": "Erik suggested the current formulation to avoid requiring callers to import INetd to get IPV6_ADDR_GEN_MODE which is an implementation detail that typically does not escape IpManager. What do you think?",
+      "parentUuid": "91c0a7c3_3294238e",
       "range": {
         "startLine": 325,
         "startChar": 0,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "4cd2062e_cc33fd71",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1067,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-06-22T04:33:48Z",
+      "side": 1,
+      "message": "ServiceSpecificException is now caught below",
+      "parentUuid": "cf86ec6a_fdfc1be8",
+      "range": {
+        "startLine": 1067,
+        "startChar": 16,
+        "endLine": 1067,
+        "endChar": 23
+      },
+      "revId": "ecc79b569dcc91e1137b5ce1aa9555847b1c8c6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "854b5f59_57ea6954",
         "filename": "services/net/java/android/net/ip/IpManager.java",
         "patchSetId": 5
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "bc6e2ef3_9c87f37b",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1076,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-06-22T04:33:48Z",
+      "side": 1,
+      "message": "change is out to avoid writing \"\" to stable_secret with plans to support other modes in the future. I\u0027ll wait for the stable_secret change before submitting this one. I believe we can leave this code as-is for now?",
+      "parentUuid": "854b5f59_57ea6954",
+      "range": {
+        "startLine": 1076,
+        "startChar": 12,
+        "endLine": 1076,
+        "endChar": 41
+      },
+      "revId": "ecc79b569dcc91e1137b5ce1aa9555847b1c8c6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "83392e72_2f6f6d59",
         "filename": "services/net/java/android/net/ip/IpManager.java",
         "patchSetId": 5
@@ -105,6 +201,30 @@
       "writtenOn": "2017-06-16T08:06:04Z",
       "side": 1,
       "message": "Suggest changing this to:\n\n    } catch (IllegalStateException | RemoteException | ServiceSpecificException e) {\n        logError(...);\n        return false;\n    }",
+      "range": {
+        "startLine": 1078,
+        "startChar": 0,
+        "endLine": 1084,
+        "endChar": 9
+      },
+      "revId": "ecc79b569dcc91e1137b5ce1aa9555847b1c8c6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "512731cc_170b8508",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1084,
+      "author": {
+        "id": 1121773
+      },
+      "writtenOn": "2017-06-22T04:33:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "83392e72_2f6f6d59",
       "range": {
         "startLine": 1078,
         "startChar": 0,
