@@ -1,0 +1,182 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d18ea61_64739296",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-06-23T00:04:04Z",
+      "side": 1,
+      "message": "Just like in my other comment, I don\u0027t think these belong up here. They should be done in the tests that use them.",
+      "range": {
+        "startLine": 89,
+        "startChar": 0,
+        "endLine": 92,
+        "endChar": 66
+      },
+      "revId": "a9c83f3a3eb7a01e43789ee5019bd5d03274989e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f543d927_d6e86a0f",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-06-23T00:04:04Z",
+      "side": 1,
+      "message": "When we call these, we need the test to verify if releaseSecurityParameterIndex is called.",
+      "range": {
+        "startLine": 135,
+        "startChar": 0,
+        "endLine": 136,
+        "endChar": 25
+      },
+      "revId": "a9c83f3a3eb7a01e43789ee5019bd5d03274989e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "778cde0e_c21fd364",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-06-23T00:04:04Z",
+      "side": 1,
+      "message": "I think this error message could be something simpler, like \"ResourceUnavailableException was not thrown\".",
+      "revId": "a9c83f3a3eb7a01e43789ee5019bd5d03274989e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7f6bc444_18dfcec5",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-06-23T00:04:04Z",
+      "side": 1,
+      "message": "Does this need to be Assert.fail or can it just be fail?",
+      "range": {
+        "startLine": 153,
+        "startChar": 12,
+        "endLine": 153,
+        "endChar": 23
+      },
+      "revId": "a9c83f3a3eb7a01e43789ee5019bd5d03274989e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4c47c9e5_3c2b921d",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-06-23T00:04:04Z",
+      "side": 1,
+      "message": "minor nit: We \"build\" doesn\u0027t match what we are testing here. (openUdpEncapsulationSocket)",
+      "range": {
+        "startLine": 192,
+        "startChar": 16,
+        "endLine": 192,
+        "endChar": 44
+      },
+      "revId": "a9c83f3a3eb7a01e43789ee5019bd5d03274989e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d1e79b61_73749021",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-06-23T00:04:04Z",
+      "side": 1,
+      "message": "We\u0027re not actually checking that the config gets sent correctly to ipsecservice. Let\u0027s use an ArgumentCaptor here to get the config that is sent. You already have assertions below that can be used on the config.",
+      "range": {
+        "startLine": 216,
+        "startChar": 60,
+        "endLine": 216,
+        "endChar": 71
+      },
+      "revId": "a9c83f3a3eb7a01e43789ee5019bd5d03274989e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4465fd7a_40e9bc75",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-06-23T00:04:04Z",
+      "side": 1,
+      "message": "are these conditions we need to guard against?",
+      "range": {
+        "startLine": 221,
+        "startChar": 4,
+        "endLine": 222,
+        "endChar": 37
+      },
+      "revId": "a9c83f3a3eb7a01e43789ee5019bd5d03274989e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a8812a3e_c24b003d",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 258,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-06-23T00:04:04Z",
+      "side": 1,
+      "message": "whoops",
+      "range": {
+        "startLine": 257,
+        "startChar": 40,
+        "endLine": 258,
+        "endChar": 60
+      },
+      "revId": "a9c83f3a3eb7a01e43789ee5019bd5d03274989e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

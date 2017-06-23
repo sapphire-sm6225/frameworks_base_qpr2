@@ -237,6 +237,30 @@
     },
     {
       "key": {
+        "uuid": "5774ac72_02ab360c",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-06-23T00:04:04Z",
+      "side": 1,
+      "message": "I will once again wave go/totw/122 in the air and claim that the tests will be easier to understand if this line of code is in the tests that need it and not elsewhere.\n\nSome of the lines above this inject mock objects into the test, which makes sense for setUp, but this is setting a non-trivial behavior on a mock that affects test outcome. Same goes for reserveSecurityParameterIndex.",
+      "parentUuid": "6d3c1363_046b9247",
+      "range": {
+        "startLine": 115,
+        "startChar": 7,
+        "endLine": 116,
+        "endChar": 48
+      },
+      "revId": "2f1a61a7791bda9d870bc6c6a1a417749082ebb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d6898bcd_2a6c0fcd",
         "filename": "tests/net/java/android/net/IpSecManagerTest.java",
         "patchSetId": 18
@@ -425,6 +449,30 @@
     },
     {
       "key": {
+        "uuid": "6efafbaf_53ac2b3c",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-06-23T00:04:04Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "e0a31cc7_18d1d17f",
+      "range": {
+        "startLine": 154,
+        "startChar": 8,
+        "endLine": 156,
+        "endChar": 9
+      },
+      "revId": "2f1a61a7791bda9d870bc6c6a1a417749082ebb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d69e2600_b0ef017b",
         "filename": "tests/net/java/android/net/IpSecManagerTest.java",
         "patchSetId": 18
@@ -460,6 +508,30 @@
       "side": 1,
       "message": "Done. Added a case in the same test.",
       "parentUuid": "d69e2600_b0ef017b",
+      "range": {
+        "startLine": 178,
+        "startChar": 0,
+        "endLine": 178,
+        "endChar": 65
+      },
+      "revId": "2f1a61a7791bda9d870bc6c6a1a417749082ebb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10166c2e_b91f905e",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-06-23T00:04:04Z",
+      "side": 1,
+      "message": "testRequestAllocInvalidSpi() is a separate test. I think it\u0027s better to have a separate test for invalid port because of (1) keeping tests small and focused and (2) consistency.",
+      "parentUuid": "bc1b575e_2339e459",
       "range": {
         "startLine": 178,
         "startChar": 0,
