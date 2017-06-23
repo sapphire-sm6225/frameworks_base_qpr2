@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "45dd1116_17e3349f",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-23T09:27:10Z",
+      "side": 1,
+      "message": "Add a comment on the difference between \u0027pkgs\u0027 and \u0027packages\u0027.",
+      "range": {
+        "startLine": 277,
+        "startChar": 0,
+        "endLine": 280,
+        "endChar": 9
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da7ec344_6546a810",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-23T09:27:10Z",
+      "side": 1,
+      "message": "Add a comment that you do this check in the loop rather than before, because bg dexopt can increase the storage.",
+      "range": {
+        "startLine": 296,
+        "startChar": 0,
+        "endLine": 299,
+        "endChar": 85
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61e804dd_0df8ab1e",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-23T09:27:10Z",
+      "side": 1,
+      "message": "Can you assert here that the package is a system app?",
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9299214e_2fe1def1",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-23T09:27:10Z",
+      "side": 1,
+      "message": "indentation is off.",
+      "range": {
+        "startLine": 309,
+        "startChar": 0,
+        "endLine": 309,
+        "endChar": 34
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "72cc2336_0e1338a0",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-23T09:27:10Z",
+      "side": 1,
+      "message": "Should you return here? If you do, you\u0027re going to miss packages that would be nice to downgrade.",
+      "range": {
+        "startLine": 319,
+        "startChar": 0,
+        "endLine": 321,
+        "endChar": 17
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "abb7405b_8e9116e0",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2017-06-23T09:27:10Z",
+      "side": 1,
+      "message": "consider lowStorageThresholdforDowngreade, otherwise it\u0027s confusing to have the same name for different thresholds.",
+      "range": {
+        "startLine": 430,
+        "startChar": 47,
+        "endLine": 430,
+        "endChar": 66
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
