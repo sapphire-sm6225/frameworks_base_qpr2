@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a9f2a826_80761a80",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "45dd1116_17e3349f",
+      "range": {
+        "startLine": 277,
+        "startChar": 0,
+        "endLine": 280,
+        "endChar": 9
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "20a34ee5_5360ef27",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 17
@@ -36,6 +60,30 @@
       "writtenOn": "2017-06-23T09:40:41Z",
       "side": 1,
       "message": "unusedApps or downgradeableApps",
+      "range": {
+        "startLine": 281,
+        "startChar": 21,
+        "endLine": 281,
+        "endChar": 53
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "af038cb4_8f65691a",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "20a34ee5_5360ef27",
       "range": {
         "startLine": 281,
         "startChar": 21,
@@ -95,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "c687bd29_508c122b",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "Moved out of the loop. If placed inside the loop, it will oscillate.",
+      "parentUuid": "da7ec344_6546a810",
+      "range": {
+        "startLine": 296,
+        "startChar": 0,
+        "endLine": 299,
+        "endChar": 85
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "61e804dd_0df8ab1e",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 17
@@ -112,6 +184,24 @@
     },
     {
       "key": {
+        "uuid": "04f1d2c2_4169f905",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "I wanted to check if the app has oat directory or not. I don\u0027t want to do this for updatedsystemapps.\n\nThis is done in this way because we cannot downgrade beyond their preopt state.",
+      "parentUuid": "61e804dd_0df8ab1e",
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9299214e_2fe1def1",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 17
@@ -123,6 +213,30 @@
       "writtenOn": "2017-06-23T09:27:10Z",
       "side": 1,
       "message": "indentation is off.",
+      "range": {
+        "startLine": 309,
+        "startChar": 0,
+        "endLine": 309,
+        "endChar": 34
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da96eae0_a4a3ed16",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9299214e_2fe1def1",
       "range": {
         "startLine": 309,
         "startChar": 0,
@@ -182,6 +296,30 @@
     },
     {
       "key": {
+        "uuid": "fb1b2c5c_58735224",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "Made some changes around this. Now if abort_code is for low space, we will keep downgrading, but if it is for job scheduler, we abort entirely.",
+      "parentUuid": "72cc2336_0e1338a0",
+      "range": {
+        "startLine": 319,
+        "startChar": 0,
+        "endLine": 321,
+        "endChar": 17
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b61af49c_02df782b",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 17
@@ -193,6 +331,30 @@
       "writtenOn": "2017-06-23T09:40:41Z",
       "side": 1,
       "message": "optional: this is becoming to unweildy for a ternary operator, maybe use a regular if() statement ?",
+      "range": {
+        "startLine": 334,
+        "startChar": 12,
+        "endLine": 344,
+        "endChar": 39
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7055fc3f_f40c4394",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b61af49c_02df782b",
       "range": {
         "startLine": 334,
         "startChar": 12,
@@ -228,6 +390,30 @@
     },
     {
       "key": {
+        "uuid": "f77584c3_ab321f36",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9be0d511_c25e9993",
+      "range": {
+        "startLine": 355,
+        "startChar": 17,
+        "endLine": 355,
+        "endChar": 40
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "45fe3ddc_ab8ab914",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 17
@@ -239,6 +425,30 @@
       "writtenOn": "2017-06-23T09:40:41Z",
       "side": 1,
       "message": "Set\u003cString\u003e unusedApps",
+      "range": {
+        "startLine": 356,
+        "startChar": 24,
+        "endLine": 356,
+        "endChar": 57
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "217b3c46_40443ccb",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "45fe3ddc_ab8ab914",
       "range": {
         "startLine": 356,
         "startChar": 24,
@@ -268,6 +478,24 @@
     },
     {
       "key": {
+        "uuid": "a60ea75d_2e969892",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c6587c3f_5d572654",
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "466b46b1_b62cd249",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 17
@@ -279,6 +507,30 @@
       "writtenOn": "2017-06-23T09:40:41Z",
       "side": 1,
       "message": "isUnusedSinceTimeInMillis.\n\nThis change talks about \"unused apps\" everywhere, so match the naming to reflect that.",
+      "range": {
+        "startLine": 369,
+        "startChar": 22,
+        "endLine": 369,
+        "endChar": 30
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "546902bf_14474928",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "466b46b1_b62cd249",
       "range": {
         "startLine": 369,
         "startChar": 22,
@@ -308,6 +560,24 @@
     },
     {
       "key": {
+        "uuid": "bbd7bd6b_6584a261",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "83d63040_6c181d1a",
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8be694e4_0ffb0375",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 17
@@ -325,6 +595,24 @@
     },
     {
       "key": {
+        "uuid": "599fe90e_44a6df15",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8be694e4_0ffb0375",
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "abb7405b_8e9116e0",
         "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
         "patchSetId": 17
@@ -336,6 +624,30 @@
       "writtenOn": "2017-06-23T09:27:10Z",
       "side": 1,
       "message": "consider lowStorageThresholdforDowngreade, otherwise it\u0027s confusing to have the same name for different thresholds.",
+      "range": {
+        "startLine": 430,
+        "startChar": 47,
+        "endLine": 430,
+        "endChar": 66
+      },
+      "revId": "d60eb6c09b419e6d246b8c46d8a2c6eb48bdb635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b6a91848_ecf9faeb",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-06-25T23:28:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "abb7405b_8e9116e0",
       "range": {
         "startLine": 430,
         "startChar": 47,
