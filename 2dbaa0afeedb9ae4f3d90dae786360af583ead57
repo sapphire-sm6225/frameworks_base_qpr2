@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f1581576_9eb08360",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2017-06-26T23:49:12Z",
+      "side": 1,
+      "message": "Do you need this?",
+      "range": {
+        "startLine": 32,
+        "startChar": 18,
+        "endLine": 32,
+        "endChar": 24
+      },
+      "revId": "2dbaa0afeedb9ae4f3d90dae786360af583ead57",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "93d69a7c_69f7d6f9",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2017-06-26T23:49:12Z",
+      "side": 1,
+      "message": "Do not syncronize or use mPackages directly outside the PackageManagerService. You will need to add an API in the PackageManagerService to expose the details that you need.",
+      "range": {
+        "startLine": 279,
+        "startChar": 8,
+        "endLine": 282,
+        "endChar": 9
+      },
+      "revId": "2dbaa0afeedb9ae4f3d90dae786360af583ead57",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "afe1cfb7_06444a26",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2017-06-26T23:49:12Z",
+      "side": 1,
+      "message": "add a static constant for this.",
+      "range": {
+        "startLine": 289,
+        "startChar": 50,
+        "endLine": 289,
+        "endChar": 51
+      },
+      "revId": "2dbaa0afeedb9ae4f3d90dae786360af583ead57",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a2ad6a28_0c0e017f",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2017-06-26T23:49:12Z",
+      "side": 1,
+      "message": "Introduce the following TODO and boolean:\n\n// TODO(calin, shubham): is this the only signal we have for non updated system apps? Probably not, but it\u0027s the same logic that\u0027s getting used in PackageDexOptimizer, so for consistency we use the same.\nbool isNonUpdatedSystemApp \u003d pkg.canHaveOatDir();",
+      "range": {
+        "startLine": 311,
+        "startChar": 25,
+        "endLine": 311,
+        "endChar": 44
+      },
+      "revId": "2dbaa0afeedb9ae4f3d90dae786360af583ead57",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "92b3c54d_306193c3",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2017-06-26T23:49:12Z",
+      "side": 1,
+      "message": "I prefer you refactor this and check for OPTIMIZE_ABORT_NO_SPACE_LEFT in the begining, after the call to abortIdleOptimizations",
+      "range": {
+        "startLine": 324,
+        "startChar": 22,
+        "endLine": 324,
+        "endChar": 65
+      },
+      "revId": "2dbaa0afeedb9ae4f3d90dae786360af583ead57",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2aff8adb_65602e45",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2017-06-26T23:49:12Z",
+      "side": 1,
+      "message": "you only need the package name here, not the Package object.",
+      "range": {
+        "startLine": 379,
+        "startChar": 54,
+        "endLine": 379,
+        "endChar": 57
+      },
+      "revId": "2dbaa0afeedb9ae4f3d90dae786360af583ead57",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

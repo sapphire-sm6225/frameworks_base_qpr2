@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f8ada071_21262f31",
+        "filename": "services/core/java/com/android/server/pm/BackgroundDexOptService.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2017-06-26T23:49:12Z",
+      "side": 0,
+      "message": "why did you refactor this? (I don\u0027t really mind though)",
+      "range": {
+        "startLine": 288,
+        "startChar": 12,
+        "endLine": 296,
+        "endChar": 47
+      },
+      "revId": "41be35a1bd26cfdd57755fad2f1b4e968408b51f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
