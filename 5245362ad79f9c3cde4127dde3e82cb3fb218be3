@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bf8e0f12_3e21a19b",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2073,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-07-12T23:46:00Z",
+      "side": 1,
+      "message": "I think this should return true and call the callback saying OK (on another thread).  False should only be for unexpected errors, while no-gatekeeper-set means it\u0027s open to all.",
+      "range": {
+        "startLine": 2072,
+        "startChar": 7,
+        "endLine": 2073,
+        "endChar": 24
+      },
+      "revId": "5245362ad79f9c3cde4127dde3e82cb3fb218be3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "da877eaa_f9cc7169",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2079,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-07-12T23:46:00Z",
+      "side": 1,
+      "message": "Hmm - I\u0027m tempted to say we\u0027ll always call the callback - the installed app may have a bug, but here we can also call the callback on another thread and simplify the caller (only one code path + timer).",
+      "range": {
+        "startLine": 2078,
+        "startChar": 12,
+        "endLine": 2079,
+        "endChar": 25
+      },
+      "revId": "5245362ad79f9c3cde4127dde3e82cb3fb218be3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2bf539ae_6e542f8b",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2083,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-07-12T23:46:00Z",
+      "side": 1,
+      "message": "how will this service ever get released?",
+      "range": {
+        "startLine": 2083,
+        "startChar": 0,
+        "endLine": 2083,
+        "endChar": 77
+      },
+      "revId": "5245362ad79f9c3cde4127dde3e82cb3fb218be3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d8048953_49a20d44",
+        "filename": "telephony/java/com/android/internal/telephony/ICarrierFeatureCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-07-12T23:46:00Z",
+      "side": 1,
+      "message": "does the callback need the Uid?  Isn\u0027t that implied in who we call back?",
+      "range": {
+        "startLine": 20,
+        "startChar": 49,
+        "endLine": 20,
+        "endChar": 55
+      },
+      "revId": "5245362ad79f9c3cde4127dde3e82cb3fb218be3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
