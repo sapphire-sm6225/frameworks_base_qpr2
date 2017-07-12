@@ -91,6 +91,30 @@
       "revId": "5245362ad79f9c3cde4127dde3e82cb3fb218be3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a015e105_1ce473bd",
+        "filename": "telephony/java/com/android/internal/telephony/ICarrierFeatureCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-07-12T23:51:12Z",
+      "side": 1,
+      "message": "nevermind - I get it now.",
+      "parentUuid": "d8048953_49a20d44",
+      "range": {
+        "startLine": 20,
+        "startChar": 49,
+        "endLine": 20,
+        "endChar": 55
+      },
+      "revId": "5245362ad79f9c3cde4127dde3e82cb3fb218be3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
