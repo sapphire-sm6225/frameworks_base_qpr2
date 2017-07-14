@@ -1,0 +1,205 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e5c1ca7f_91e3650b",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-07-14T00:34:01Z",
+      "side": 1,
+      "message": "What CL did you base this one on? I don\u0027t think this import belongs in this CL, and it doesn\u0027t seem to be in use, either.",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 58
+      },
+      "revId": "d0362eceb988454ef0fab38fdc2f6e6da3bbba84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce9bbf8f_ca7c1884",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-07-14T00:34:01Z",
+      "side": 1,
+      "message": "I can\u0027t tell where this is used. Do we need it anymore?",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 43
+      },
+      "revId": "d0362eceb988454ef0fab38fdc2f6e6da3bbba84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0f0f2b10_8be4adce",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-07-14T00:34:01Z",
+      "side": 1,
+      "message": "EMAGICNUMBER - let\u0027s put this in a local variable so it can be referred to below.",
+      "range": {
+        "startLine": 80,
+        "startChar": 80,
+        "endLine": 80,
+        "endChar": 81
+      },
+      "revId": "d0362eceb988454ef0fab38fdc2f6e6da3bbba84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e2f243c3_a9ef708a",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-07-14T00:34:01Z",
+      "side": 1,
+      "message": "In this test it would be reasonable to expect specific values here.",
+      "range": {
+        "startLine": 82,
+        "startChar": 24,
+        "endLine": 82,
+        "endChar": 69
+      },
+      "revId": "d0362eceb988454ef0fab38fdc2f6e6da3bbba84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2196dba9_bfb66b91",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-07-14T00:34:01Z",
+      "side": 1,
+      "message": "times(1) is implied if you omit this argument.",
+      "range": {
+        "startLine": 92,
+        "startChar": 33,
+        "endLine": 92,
+        "endChar": 42
+      },
+      "revId": "d0362eceb988454ef0fab38fdc2f6e6da3bbba84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bafe510e_c49eca52",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-07-14T00:34:01Z",
+      "side": 1,
+      "message": "should verify that we got the expected resource ID.",
+      "range": {
+        "startLine": 92,
+        "startChar": 74,
+        "endLine": 92,
+        "endChar": 82
+      },
+      "revId": "d0362eceb988454ef0fab38fdc2f6e6da3bbba84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "83f3fff4_d770aafe",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-07-14T00:34:01Z",
+      "side": 1,
+      "message": "Remember to use assertNotEquals instead of assertTrue!",
+      "range": {
+        "startLine": 169,
+        "startChar": 0,
+        "endLine": 169,
+        "endChar": 52
+      },
+      "revId": "d0362eceb988454ef0fab38fdc2f6e6da3bbba84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4dcf15f8_e641ce2e",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-07-14T00:34:01Z",
+      "side": 1,
+      "message": "would be fine to assert \u003d\u003d TEST_UDP_ENCAP_PORT",
+      "range": {
+        "startLine": 192,
+        "startChar": 41,
+        "endLine": 192,
+        "endChar": 44
+      },
+      "revId": "d0362eceb988454ef0fab38fdc2f6e6da3bbba84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0d58f6b0_dd9388a4",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-07-14T00:34:01Z",
+      "side": 1,
+      "message": "Please add a TODO about adding the transform + builder tests.",
+      "revId": "d0362eceb988454ef0fab38fdc2f6e6da3bbba84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
