@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "54ee8f25_798448ef",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2017-07-20T20:29:46Z",
+      "side": 1,
+      "message": "can we use Merged-In: clause for tree huger?\n\nI vaguely recall that there were some problems with DO NOT MERGE and that it doesn\u0027t quite do what you expect it to to. I might be wrong since I can\u0027t find the reference now.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 13
+      },
+      "revId": "eb284c97a30a784f3208668c08e1e6af53a400b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "14f8dcf9_e9ebe375",
+        "filename": "services/core/java/com/android/server/pm/PackageDexOptimizer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 409,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2017-07-20T20:29:46Z",
+      "side": 1,
+      "message": "Since this is a cherry pick needed only because of the libcore change, wouldn\u0027t be easier just to pass false here and remove all the arguments you added?\n\nAlso, the line if too  long.",
+      "range": {
+        "startLine": 409,
+        "startChar": 90,
+        "endLine": 409,
+        "endChar": 99
+      },
+      "revId": "eb284c97a30a784f3208668c08e1e6af53a400b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
