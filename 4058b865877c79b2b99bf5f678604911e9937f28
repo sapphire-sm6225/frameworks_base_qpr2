@@ -84,6 +84,30 @@
     },
     {
       "key": {
+        "uuid": "01b2a954_841267d1",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 25
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1070023
+      },
+      "writtenOn": "2017-07-20T18:49:27Z",
+      "side": 1,
+      "message": "Looks like you\u0027re right, because of this line:\nhttps://cs.corp.google.com/android/frameworks/base/core/java/android/net/IpSecManager.java?l\u003d214\n\nBut I thought you were testing this condition:\nhttps://cs.corp.google.com/android/frameworks/base/core/java/android/net/IpSecManager.java?l\u003d237",
+      "parentUuid": "938c00da_7f0b7876",
+      "range": {
+        "startLine": 141,
+        "startChar": 17,
+        "endLine": 141,
+        "endChar": 58
+      },
+      "revId": "4058b865877c79b2b99bf5f678604911e9937f28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c766959d_60df55be",
         "filename": "tests/net/java/android/net/IpSecManagerTest.java",
         "patchSetId": 25
