@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "5b41cea0_9c5de71d",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 25
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-07-20T01:36:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0c6bf554_b7a7e1b1",
+      "revId": "4058b865877c79b2b99bf5f678604911e9937f28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "16dd61ae_cb589c79",
         "filename": "tests/net/java/android/net/IpSecManagerTest.java",
         "patchSetId": 25
@@ -42,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "938c00da_7f0b7876",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 25
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-07-20T01:36:13Z",
+      "side": 1,
+      "message": "The test passed. I think it\u0027s catching the right exception.",
+      "parentUuid": "16dd61ae_cb589c79",
+      "range": {
+        "startLine": 141,
+        "startChar": 17,
+        "endLine": 141,
+        "endChar": 58
+      },
+      "revId": "4058b865877c79b2b99bf5f678604911e9937f28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c766959d_60df55be",
         "filename": "tests/net/java/android/net/IpSecManagerTest.java",
         "patchSetId": 25
@@ -56,6 +98,24 @@
       "revId": "4058b865877c79b2b99bf5f678604911e9937f28",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0583e9b1_bda8b261",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 25
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1166304
+      },
+      "writtenOn": "2017-07-20T01:36:13Z",
+      "side": 1,
+      "message": "I think it can only catch the resource unavailable exception from the current API. Right now the API doesn\u0027t check the return port. Maybe we add a check in IpSecService/IpSecManager?",
+      "parentUuid": "c766959d_60df55be",
+      "revId": "4058b865877c79b2b99bf5f678604911e9937f28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
