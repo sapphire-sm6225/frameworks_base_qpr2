@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "a6c8d282_d252bf20",
+        "filename": "telephony/java/android/telephony/CarrierFeatureAuthCheck.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-07-20T22:15:32Z",
+      "side": 1,
+      "message": "Actually not needed as I see your callback has all the params so it can be reused (or simul-used)",
+      "parentUuid": "be84f613_61b97150",
+      "range": {
+        "startLine": 37,
+        "startChar": 23,
+        "endLine": 37,
+        "endChar": 94
+      },
+      "revId": "5d4e16f6dfcc59a5dd0d6758e4b2b9ec211c940e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "97804d68_e698b274",
         "filename": "telephony/java/android/telephony/CarrierFeatureCallback.java",
         "patchSetId": 4
@@ -110,6 +134,29 @@
         "startChar": 39,
         "endLine": 405,
         "endChar": 61
+      },
+      "revId": "5d4e16f6dfcc59a5dd0d6758e4b2b9ec211c940e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9abfb406_350bedca",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2061,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-07-20T22:15:32Z",
+      "side": 1,
+      "message": "I think this need to reach the phone process (PhoneInterfaceManager).  We probably want to check permissions to use this API and we only want the carrier app to be accessed from the system.",
+      "range": {
+        "startLine": 2061,
+        "startChar": 16,
+        "endLine": 2061,
+        "endChar": 48
       },
       "revId": "5d4e16f6dfcc59a5dd0d6758e4b2b9ec211c940e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
