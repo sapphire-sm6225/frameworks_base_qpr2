@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e5b3309e_c6eb7acc",
+        "filename": "tests/net/java/android/net/IpSecManagerTest.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-07-20T01:42:12Z",
+      "side": 1,
+      "message": "Can you try not to extend AndroidTestCase, instead use the @RunWith annotation and @Before/@Test/@After annotation. See TetheringTest for an example.\n\nAlso add @SmallTest to let go/apct pick up this test for continuous testing.",
+      "range": {
+        "startLine": 39,
+        "startChar": 30,
+        "endLine": 39,
+        "endChar": 53
+      },
+      "revId": "cff7cb0852f090f67d4bc1e3f65108b6cad63de0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
