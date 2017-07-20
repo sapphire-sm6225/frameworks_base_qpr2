@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1c9ba898_5ff7e7df",
+        "filename": "telephony/java/android/telephony/CarrierFeatureAuthCheck.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-07-20T22:04:41Z",
+      "side": 1,
+      "message": "?  I think the callback base class is something else..  Is this the Carrier Feature Auth Check base class?",
+      "range": {
+        "startLine": 26,
+        "startChar": 3,
+        "endLine": 26,
+        "endChar": 23
+      },
+      "revId": "5d4e16f6dfcc59a5dd0d6758e4b2b9ec211c940e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "be84f613_61b97150",
+        "filename": "telephony/java/android/telephony/CarrierFeatureAuthCheck.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-07-20T22:04:41Z",
+      "side": 1,
+      "message": "note that this callback should be unique to this request, or unspecified results result..",
+      "range": {
+        "startLine": 37,
+        "startChar": 23,
+        "endLine": 37,
+        "endChar": 94
+      },
+      "revId": "5d4e16f6dfcc59a5dd0d6758e4b2b9ec211c940e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "97804d68_e698b274",
+        "filename": "telephony/java/android/telephony/CarrierFeatureCallback.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-07-20T22:04:41Z",
+      "side": 1,
+      "message": "wants to use the feature?",
+      "range": {
+        "startLine": 33,
+        "startChar": 39,
+        "endLine": 33,
+        "endChar": 56
+      },
+      "revId": "5d4e16f6dfcc59a5dd0d6758e4b2b9ec211c940e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5295b7a_d208d916",
+        "filename": "telephony/java/android/telephony/CarrierFeatureCallback.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-07-20T22:04:41Z",
+      "side": 1,
+      "message": "better link to the enum",
+      "range": {
+        "startLine": 34,
+        "startChar": 68,
+        "endLine": 34,
+        "endChar": 84
+      },
+      "revId": "5d4e16f6dfcc59a5dd0d6758e4b2b9ec211c940e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9c4f04b7_9297ef8c",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2017-07-20T22:04:41Z",
+      "side": 1,
+      "message": "CARRIER_FEATURE_AUTHORIZATION_SERVICE?",
+      "range": {
+        "startLine": 405,
+        "startChar": 39,
+        "endLine": 405,
+        "endChar": 61
+      },
+      "revId": "5d4e16f6dfcc59a5dd0d6758e4b2b9ec211c940e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
