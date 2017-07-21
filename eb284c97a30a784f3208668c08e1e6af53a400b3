@@ -45,6 +45,30 @@
       "revId": "eb284c97a30a784f3208668c08e1e6af53a400b3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e8cd85f0_9e825cbd",
+        "filename": "services/core/java/com/android/server/pm/PackageDexOptimizer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 409,
+      "author": {
+        "id": 1084268
+      },
+      "writtenOn": "2017-07-21T22:52:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "14f8dcf9_e9ebe375",
+      "range": {
+        "startLine": 409,
+        "startChar": 90,
+        "endLine": 409,
+        "endChar": 99
+      },
+      "revId": "eb284c97a30a784f3208668c08e1e6af53a400b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
