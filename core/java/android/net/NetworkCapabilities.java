@@ -203,12 +203,23 @@ public final class NetworkCapabilities implements Parcelable {
      * network is connected.
      */
     private static final long MUTABLE_CAPABILITIES =
-            // TRUSTED can change when user explicitly connects to an untrusted network in Settings.
-            // http://b/18206275
+            // NET_CAPABILITY_TRUSTED can change when user explicitly connects to an untrusted
+            // network in Settings. http://b/18206275
             (1 << NET_CAPABILITY_TRUSTED) |
             (1 << NET_CAPABILITY_VALIDATED) |
             (1 << NET_CAPABILITY_CAPTIVE_PORTAL) |
-            (1 << NET_CAPABILITY_FOREGROUND);
+            (1 << NET_CAPABILITY_FOREGROUND) |
+            // NET_CAPABILITY_NOT_METERED can change for WiFi based on dhcp hints received after
+            // the WiFi NetworkAgent declares itself connected. http://b/63326103.
+            (1 << NET_CAPABILITY_NOT_METERED);
+
+    /**
+     * Exemptions for mutable capabilities that should be requestable by applications and are
+     * supported as such.
+     */
+    private static final long NON_REQUESTABLE_EXEMPTIONS =
+            (1 << NET_CAPABILITY_TRUSTED) |
+            (1 << NET_CAPABILITY_NOT_METERED);
 
     /**
      * Network capabilities that are not allowed in NetworkRequests. This exists because the
@@ -216,9 +227,12 @@ public final class NetworkCapabilities implements Parcelable {
      * capability's presence cannot be known in advance. If such a capability is requested, then we
      * can get into a cycle where the NetworkFactory endlessly churns out NetworkAgents that then
      * get immediately torn down because they do not have the requested capability.
+     * TODO: NetworkFactories should be stateful enough to ensure this cannot happen and remember
+     * from the previous round that they trully cannot satisfy a request, instead of bringing up
+     * a network whose capabilities will soon not satisfy the request.
      */
     private static final long NON_REQUESTABLE_CAPABILITIES =
-            MUTABLE_CAPABILITIES & ~(1 << NET_CAPABILITY_TRUSTED);
+            MUTABLE_CAPABILITIES & ~NON_REQUESTABLE_EXEMPTIONS;
 
     /**
      * Capabilities that are set by default when the object is constructed.
