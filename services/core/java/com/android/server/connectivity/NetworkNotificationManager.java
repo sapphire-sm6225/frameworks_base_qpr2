@@ -140,6 +140,17 @@ public class NetworkNotificationManager {
             extraInfo = null;
         }
 
+        // Clear any previous notification with lower priority, otherwise return. http://b/63676954.
+        // A new SIGN_IN notification with a new intent should override any existing one.
+        final int previousEventId = mNotificationTypeMap.get(id);
+        if (priority(previousEventId) > priority(eventId)) {
+            Slog.d(TAG, String.format(
+                    "ignoring notification %s for network %s with existing notification %s",
+                    notifyType, id, NotificationType.getFromId(previousEventId)));
+            return;
+        }
+        clearNotification(id);
+
         if (DBG) {
             Slog.d(TAG, String.format(
                     "showNotification tag=%s event=%s transport=%s extraInfo=%s highPrioriy=%s",
@@ -269,5 +280,20 @@ public class NetworkNotificationManager {
     static String nameOf(int eventId) {
         NotificationType t = NotificationType.getFromId(eventId);
         return (t != null) ? t.name() : "UNKNOWN";
+    }
+
+    private static int priority(int eventId) {
+        switch (eventId) {
+            case MetricsEvent.NOTIFICATION_NETWORK_SIGN_IN:
+                return 4;
+            case MetricsEvent.NOTIFICATION_NETWORK_NO_INTERNET:
+                return 3;
+            case MetricsEvent.NOTIFICATION_NETWORK_SWITCH:
+                return 2;
+            case MetricsEvent.NOTIFICATION_NETWORK_LOST_INTERNET:
+                return 1;
+            default:
+                return 0;
+        }
     }
 }
