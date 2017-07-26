@@ -397,6 +397,28 @@ public class WifiManager {
     public static final String WIFI_AP_STATE_CHANGED_ACTION =
         "android.net.wifi.WIFI_AP_STATE_CHANGED";
 
+    // [MC1][Connectivity][Wi-Fi][AsusSettings] Wifi hotspot user list (frameworks/base) +++
+    /**
+     * Wifi_Hotspot: This is update info from WifiApUserManager.
+     * @hide
+     */
+    public static final String WIFI_AP_USER_UPDATE_ACTION =
+        "android.net.wifi.WIFI_AP_USER_UPDATE_ACTION";
+
+    /**
+     * Wifi_Hotspot: This is query request from settings.
+     * @hide
+     */
+    public static final String WIFI_AP_UPDATE_REQUEST_ACTION =
+        "android.net.wifi.WIFI_AP_UPDATE_REQUEST_ACTION";
+
+    /**
+     * Wifi_Hotspot: This is ap user list from settings.
+     * @hide
+     */
+    public static final String EXTRA_WIFI_AP_USER_LIST = "user_list";
+    // [MC1][Connectivity][Wi-Fi][AsusSettings] Wifi hotspot user list (frameworks/base) ---
+
     /**
      * The lookup key for an int that indicates whether Wi-Fi AP is enabled,
      * disabled, enabling, disabling, or failed.  Retrieve it with

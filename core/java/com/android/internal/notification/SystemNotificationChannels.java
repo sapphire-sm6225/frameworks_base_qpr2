@@ -47,6 +47,7 @@ public class SystemNotificationChannels {
     public static String ALERTS = "ALERTS";
     public static String RETAIL_MODE = "RETAIL_MODE";
     public static String USB = "USB";
+    public static String HOTSPOT = "HOTSPOT";
     public static String FOREGROUND_SERVICE = "FOREGROUND_SERVICE";
     public static String HEAVY_WEIGHT_APP = "HEAVY_WEIGHT_APP";
     public static String SYSTEM_CHANGES = "SYSTEM_CHANGES";
@@ -176,6 +177,11 @@ public class SystemNotificationChannels {
                 context.getString(R.string.notification_channel_do_not_disturb),
                 NotificationManager.IMPORTANCE_LOW);
         channelsList.add(dndChanges);
+
+        NotificationChannel hotspotChanges = new NotificationChannel(HOTSPOT,
+                context.getString(R.string.notification_channel_network_status),
+                NotificationManager.IMPORTANCE_MIN);
+        channelsList.add(hotspotChanges);
 
         nm.createNotificationChannels(channelsList);
     }

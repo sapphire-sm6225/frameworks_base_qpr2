@@ -43,6 +43,8 @@ import static android.net.wifi.WifiManager.IFACE_IP_MODE_LOCAL_ONLY;
 import static android.net.wifi.WifiManager.IFACE_IP_MODE_TETHERED;
 import static android.net.wifi.WifiManager.IFACE_IP_MODE_UNSPECIFIED;
 import static android.net.wifi.WifiManager.WIFI_AP_STATE_DISABLED;
+import static android.net.wifi.WifiManager.WIFI_AP_USER_UPDATE_ACTION;
+import static android.net.wifi.WifiManager.EXTRA_WIFI_AP_USER_LIST;
 import static android.telephony.CarrierConfigManager.ACTION_CARRIER_CONFIG_CHANGED;
 
 import static com.android.server.ConnectivityService.SHORT_ARG;
@@ -188,6 +190,12 @@ public class Tethering extends BaseNetworkObserver {
     private InterfaceSet mCurrentUpstreamIfaceSet;
     private Notification.Builder mTetheredNotificationBuilder;
     private int mLastNotificationId;
+    private Handler mHandler;
+
+    private Notification.Builder mWifiTetheredNotificationBuilder;
+    private int mLastWifiTeteredNotificationId;
+    private int mWifiApUserCount = 0;
+    private boolean isWifiTethered = false;
 
     private boolean mRndisEnabled;       // track the RNDIS function enabled state
     // True iff. WiFi tethering should be started when soft AP is ready.
@@ -220,6 +228,7 @@ public class Tethering extends BaseNetworkObserver {
         mUpstreamNetworkMonitor = deps.getUpstreamNetworkMonitor(mContext, mTetherMasterSM, mLog,
                 TetherMasterSM.EVENT_UPSTREAM_CALLBACK);
         mForwardedDownstreams = new HashSet<>();
+        mHandler = new Handler();
 
         IntentFilter filter = new IntentFilter();
         filter.addAction(ACTION_CARRIER_CONFIG_CHANGED);
@@ -249,6 +258,7 @@ public class Tethering extends BaseNetworkObserver {
         filter.addAction(CONNECTIVITY_ACTION);
         filter.addAction(WifiManager.WIFI_AP_STATE_CHANGED_ACTION);
         filter.addAction(Intent.ACTION_CONFIGURATION_CHANGED);
+        filter.addAction(WIFI_AP_USER_UPDATE_ACTION);
         mContext.registerReceiver(mStateReceiver, filter, null, handler);
 
         filter = new IntentFilter();
@@ -600,6 +610,16 @@ public class Tethering extends BaseNetworkObserver {
                     "error", TextUtils.join(",", erroredList)));
         }
 
+        if (wifiTethered) {
+            isWifiTethered = true;
+            showWifiTetheredNotification();
+            registerSoftApCallback();
+        } else {
+            isWifiTethered = false;
+            clearWifiTetheredNotification();
+            unRegisterSoftApCallback();
+        }
+
         if (usbTethered) {
             if (wifiTethered || bluetoothTethered) {
                 showTetheredNotification(SystemMessage.NOTE_TETHER_GENERAL);
@@ -704,6 +724,118 @@ public class Tethering extends BaseNetworkObserver {
         }
     }
 
+    private void showWifiTetheredNotification() {
+        int icon = com.android.internal.R.drawable.asus_settings_ic_tethering_hotspot_notification;
+        String usercntst = "";
+        usercntst += mWifiApUserCount;
+
+        NotificationManager notificationManager =
+                (NotificationManager)mContext.getSystemService(Context.NOTIFICATION_SERVICE);
+        if (notificationManager == null) {
+            return;
+        }
+
+        if (mLastWifiTeteredNotificationId != 0) {
+            notificationManager.cancelAsUser(null, mLastWifiTeteredNotificationId,
+                    UserHandle.ALL);
+            mLastWifiTeteredNotificationId = 0;
+        }
+
+        Intent intent = new Intent();
+        intent.setClassName("com.android.settings", "com.android.settings.TetherSettings");
+        intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+
+        PendingIntent pi = PendingIntent.getActivityAsUser(mContext, 0, intent, 0,
+                null, UserHandle.CURRENT);
+
+        Resources r = Resources.getSystem();
+        CharSequence title = r.getText(com.android.internal.R.string.tethered_notification_title);
+        CharSequence message;
+        if( mWifiApUserCount > 0) {
+            message = mContext.getString(com.android.internal.R.string.wifi_tethered_notification_message , usercntst);
+        } else {
+            message = r.getText(com.android.internal.R.string.wifi_tethered_notification_message_nouser);
+        }
+
+        if (mWifiTetheredNotificationBuilder == null) {
+            mWifiTetheredNotificationBuilder = new Notification.Builder(mContext, SystemNotificationChannels.HOTSPOT);
+            mWifiTetheredNotificationBuilder.setWhen(0)
+                    .setOngoing(true)
+                    .setColor(mContext.getColor(com.android.internal.R.color.system_notification_accent_color))
+                    .setVisibility(Notification.VISIBILITY_PUBLIC)
+                    .setCategory(Notification.CATEGORY_STATUS);
+        }
+        mWifiTetheredNotificationBuilder.setSmallIcon(icon)
+                .setContentTitle(title)
+                .setContentText(message)
+                .setContentIntent(pi);
+        mLastWifiTeteredNotificationId = icon;
+
+        notificationManager.notifyAsUser(null, mLastWifiTeteredNotificationId,
+                mWifiTetheredNotificationBuilder.build(), UserHandle.ALL);
+    }
+
+    private void showWifiTetheredNotification(int wifiUserApCount) {
+        int icon = com.android.internal.R.drawable.asus_settings_ic_tethering_hotspot_notification;
+        String usercntst = "";
+        usercntst += wifiUserApCount;
+
+        NotificationManager notificationManager =
+                (NotificationManager)mContext.getSystemService(Context.NOTIFICATION_SERVICE);
+        if (notificationManager == null) {
+            return;
+        }
+
+        if (mLastWifiTeteredNotificationId != 0) {
+            notificationManager.cancelAsUser(null, mLastWifiTeteredNotificationId,
+                    UserHandle.ALL);
+            mLastWifiTeteredNotificationId = 0;
+        }
+
+        Intent intent = new Intent();
+        intent.setClassName("com.android.settings", "com.android.settings.TetherSettings");
+        intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+
+        PendingIntent pi = PendingIntent.getActivityAsUser(mContext, 0, intent, 0,
+                null, UserHandle.CURRENT);
+
+        Resources r = Resources.getSystem();
+        CharSequence title = r.getText(com.android.internal.R.string.tethered_notification_title);
+        CharSequence message;
+        if( wifiUserApCount > 0) {
+            message = mContext.getString(com.android.internal.R.string.wifi_tethered_notification_message , usercntst);
+        } else {
+            message = r.getText(com.android.internal.R.string.wifi_tethered_notification_message_nouser);
+        }
+
+        if (mWifiTetheredNotificationBuilder == null) {
+            mWifiTetheredNotificationBuilder = new Notification.Builder(mContext, SystemNotificationChannels.HOTSPOT);
+            mWifiTetheredNotificationBuilder.setWhen(0)
+                    .setOngoing(true)
+                    .setColor(mContext.getColor(com.android.internal.R.color.system_notification_accent_color))
+                    .setVisibility(Notification.VISIBILITY_PUBLIC)
+                    .setCategory(Notification.CATEGORY_STATUS);
+        }
+        mWifiTetheredNotificationBuilder.setSmallIcon(icon)
+                .setContentTitle(title)
+                .setContentText(message)
+                .setContentIntent(pi);
+        mLastWifiTeteredNotificationId = icon;
+
+        notificationManager.notifyAsUser(null, mLastWifiTeteredNotificationId,
+                mWifiTetheredNotificationBuilder.build(), UserHandle.ALL);
+    }
+
+    private void clearWifiTetheredNotification() {
+        NotificationManager notificationManager =
+            (NotificationManager)mContext.getSystemService(Context.NOTIFICATION_SERVICE);
+        if (notificationManager != null && mLastWifiTeteredNotificationId != 0) {
+            notificationManager.cancelAsUser(null, mLastWifiTeteredNotificationId,
+                    UserHandle.ALL);
+            mLastWifiTeteredNotificationId = 0;
+        }
+    }
+
     private class StateReceiver extends BroadcastReceiver {
         @Override
         public void onReceive(Context content, Intent intent) {
@@ -719,6 +851,11 @@ public class Tethering extends BaseNetworkObserver {
             } else if (action.equals(Intent.ACTION_CONFIGURATION_CHANGED)) {
                 mLog.log("OBSERVED configuration changed");
                 updateConfiguration();
+            } else if(action.equals(WIFI_AP_USER_UPDATE_ACTION)){
+                ArrayList<String> userList = intent.getStringArrayListExtra(EXTRA_WIFI_AP_USER_LIST);
+                mWifiApUserCount = (userList == null) ? 0 : userList.size();
+                if(isWifiTethered)
+                    showWifiTetheredNotification();
             }
         }
 
@@ -1855,5 +1992,24 @@ public class Tethering extends BaseNetworkObserver {
 
     private static String[] copy(String[] strarray) {
         return Arrays.copyOf(strarray, strarray.length);
+    }
+
+    private WifiManager.SoftApCallback mSoftApCallback = new WifiManager.SoftApCallback() {
+        @Override
+        public void onStateChanged(int state, int failureReason) {
+        }
+
+        @Override
+        public void onNumClientsChanged(int numClients) {
+            showWifiTetheredNotification(numClients);
+        }
+    };
+
+    private void registerSoftApCallback() {
+        getWifiManager().registerSoftApCallback(mSoftApCallback, mHandler);
+    }
+
+    private void unRegisterSoftApCallback() {
+        getWifiManager().unregisterSoftApCallback(mSoftApCallback);
     }
 }

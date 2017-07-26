@@ -606,6 +606,8 @@
     <protected-broadcast android:name="android.intent.action.DOCK_ACTIVE" />
 
     <protected-broadcast android:name="android.provider.action.DEFAULT_SMS_PACKAGE_CHANGED_INTERNAL" />
+    <protected-broadcast android:name="android.net.wifi.WIFI_AP_USER_UPDATE_ACTION" />
+    <protected-broadcast android:name="android.net.wifi.WIFI_AP_UPDATE_REQUEST_ACTION" />
 
     <!-- ====================================================================== -->
     <!--                          RUNTIME PERMISSIONS                           -->

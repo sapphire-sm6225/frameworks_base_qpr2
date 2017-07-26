@@ -2885,6 +2885,9 @@
     <!-- An interpolator which accelerates fast but decelerates extra slowly. -->
     <public type="interpolator" name="fast_out_extra_slow_in" id="0x10c001a"/>
 
+    <java-symbol type="string" name="wifi_tethered_notification_message" />
+    <java-symbol type="string" name="wifi_tethered_notification_message_nouser" />
+    <java-symbol type="drawable" name="asus_settings_ic_tethering_hotspot_notification" />
   <!-- ===============================================================
        Resources added in version Q of the platform
 
