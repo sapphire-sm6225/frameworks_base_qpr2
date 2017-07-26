@@ -71,6 +71,30 @@
     },
     {
       "key": {
+        "uuid": "0d7626b1_de2acb5e",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2083,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-07-26T20:19:57Z",
+      "side": 1,
+      "message": "oops. Added code to do this.",
+      "parentUuid": "2bf539ae_6e542f8b",
+      "range": {
+        "startLine": 2083,
+        "startChar": 0,
+        "endLine": 2083,
+        "endChar": 77
+      },
+      "revId": "5245362ad79f9c3cde4127dde3e82cb3fb218be3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d8048953_49a20d44",
         "filename": "telephony/java/com/android/internal/telephony/ICarrierFeatureCallback.aidl",
         "patchSetId": 2

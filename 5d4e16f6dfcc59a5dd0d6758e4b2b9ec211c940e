@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3301b77d_e4fd597e",
+        "filename": "telephony/java/android/telephony/CarrierFeatureAuthCheck.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-07-26T20:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1c9ba898_5ff7e7df",
+      "range": {
+        "startLine": 26,
+        "startChar": 3,
+        "endLine": 26,
+        "endChar": 23
+      },
+      "revId": "5d4e16f6dfcc59a5dd0d6758e4b2b9ec211c940e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "be84f613_61b97150",
         "filename": "telephony/java/android/telephony/CarrierFeatureAuthCheck.java",
         "patchSetId": 4
@@ -95,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "5efd36e6_993484f3",
+        "filename": "telephony/java/android/telephony/CarrierFeatureCallback.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-07-26T20:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "97804d68_e698b274",
+      "range": {
+        "startLine": 33,
+        "startChar": 39,
+        "endLine": 33,
+        "endChar": 56
+      },
+      "revId": "5d4e16f6dfcc59a5dd0d6758e4b2b9ec211c940e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e5295b7a_d208d916",
         "filename": "telephony/java/android/telephony/CarrierFeatureCallback.java",
         "patchSetId": 4
@@ -106,6 +154,30 @@
       "writtenOn": "2017-07-20T22:04:41Z",
       "side": 1,
       "message": "better link to the enum",
+      "range": {
+        "startLine": 34,
+        "startChar": 68,
+        "endLine": 34,
+        "endChar": 84
+      },
+      "revId": "5d4e16f6dfcc59a5dd0d6758e4b2b9ec211c940e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "90e04e82_44c32498",
+        "filename": "telephony/java/android/telephony/CarrierFeatureCallback.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-07-26T20:19:57Z",
+      "side": 1,
+      "message": "the intdefs are hidden and can\u0027t be linked to. There\u0027s auto-generating documentation for intdefs, but they\u0027re only in the internal branches. Supposed I\u0027ll add a TODO for that.",
+      "parentUuid": "e5295b7a_d208d916",
       "range": {
         "startLine": 34,
         "startChar": 68,
@@ -141,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "3a8b4836_8b88d87e",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-07-26T20:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9c4f04b7_9297ef8c",
+      "range": {
+        "startLine": 405,
+        "startChar": 39,
+        "endLine": 405,
+        "endChar": 61
+      },
+      "revId": "5d4e16f6dfcc59a5dd0d6758e4b2b9ec211c940e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "9abfb406_350bedca",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 4
@@ -152,6 +248,30 @@
       "writtenOn": "2017-07-20T22:15:32Z",
       "side": 1,
       "message": "I think this need to reach the phone process (PhoneInterfaceManager).  We probably want to check permissions to use this API and we only want the carrier app to be accessed from the system.",
+      "range": {
+        "startLine": 2061,
+        "startChar": 16,
+        "endLine": 2061,
+        "endChar": 48
+      },
+      "revId": "5d4e16f6dfcc59a5dd0d6758e4b2b9ec211c940e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a03db01b_1aa1bd37",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2061,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2017-07-26T20:19:57Z",
+      "side": 1,
+      "message": "Moved into PhoneInterfaceManager.",
+      "parentUuid": "9abfb406_350bedca",
       "range": {
         "startLine": 2061,
         "startChar": 16,
