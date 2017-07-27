@@ -179,7 +179,6 @@ public class NetworkMonitor extends StateMachine {
      * arg1 = one of: APP_RETURN_DISMISSED,
      *                APP_RETURN_UNWANTED,
      *                APP_RETURN_WANTED_AS_IS
-     * obj = mCaptivePortalLoggedInResponseToken as String
      */
     private static final int CMD_CAPTIVE_PORTAL_APP_FINISHED = BASE + 9;
 
@@ -591,6 +590,10 @@ public class NetworkMonitor extends StateMachine {
                                 notifyNetworkTested(NETWORK_TEST_RESULT_INVALID, null);
                             }
                             // TODO: Should teardown network.
+                            int networkId = mWifiManager.getConnectionInfo().getNetworkId();
+                            if(mUserDoesNotWant && networkId != -1){
+                                mWifiManager.forget(networkId, null);
+                            }
                             mUidResponsibleForReeval = 0;
                             transitionTo(mEvaluatingState);
                             break;
@@ -837,6 +840,7 @@ public class NetworkMonitor extends StateMachine {
             // CMD_LAUNCH_CAPTIVE_PORTAL_APP message when the user
             // touches the notification.
             if (mLaunchCaptivePortalAppBroadcastReceiver == null) {
+                sendMessage(obtainMessage(CMD_LAUNCH_CAPTIVE_PORTAL_APP, 0));
                 // Wait for result.
                 mLaunchCaptivePortalAppBroadcastReceiver = new CustomIntentReceiver(
                         ACTION_LAUNCH_CAPTIVE_PORTAL_APP, new Random().nextInt(),

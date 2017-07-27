@@ -22,9 +22,11 @@ import static android.net.captiveportal.CaptivePortalProbeSpec.HTTP_LOCATION_HEA
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.app.LoadedApk;
+import android.app.AlertDialog;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.content.Intent;
+import android.content.DialogInterface;
 import android.graphics.Bitmap;
 import android.net.CaptivePortal;
 import android.net.ConnectivityManager;
@@ -38,6 +40,7 @@ import android.net.captiveportal.CaptivePortalProbeSpec;
 import android.net.http.SslCertificate;
 import android.net.http.SslError;
 import android.net.wifi.WifiInfo;
+import android.net.wifi.WifiManager;
 import android.os.Build;
 import android.os.Bundle;
 import android.provider.Settings;
@@ -52,7 +55,9 @@ import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
 import android.webkit.CookieManager;
+import android.view.LayoutInflater;
 import android.webkit.SslErrorHandler;
+import android.webkit.WebBackForwardList;
 import android.webkit.WebChromeClient;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
@@ -103,6 +108,9 @@ public class CaptivePortalLoginActivity extends Activity {
     private SwipeRefreshLayout mSwipeRefreshLayout;
     // Ensures that done() happens once exactly, handling concurrent callers with atomic operations.
     private final AtomicBoolean isDone = new AtomicBoolean(false);
+    private WifiManager mWifiManager;
+    private AlertDialog dialog;
+    private int mHttpResponseCode = 500;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -149,6 +157,8 @@ public class CaptivePortalLoginActivity extends Activity {
             finishAndRemoveTask();
             return;
         }
+
+        mWifiManager = (WifiManager) getSystemService(Context.WIFI_SERVICE);
 
         // Also initializes proxy system properties.
         mNetwork = mNetwork.getPrivateDnsBypassingCopy();
@@ -223,6 +233,8 @@ public class CaptivePortalLoginActivity extends Activity {
             Log.d(TAG, String.format("Result %s for %s", result.name(), mUrl.toString()));
         }
         logMetricsEvent(result.metricsEvent);
+        if (dialog != null)
+            dialog.dismiss();
         switch (result) {
             case DISMISSED:
                 mCaptivePortal.reportCaptivePortalDismissed();
@@ -249,7 +261,8 @@ public class CaptivePortalLoginActivity extends Activity {
         if (myWebView.canGoBack() && mWebViewClient.allowBack()) {
             myWebView.goBack();
         } else {
-            super.onBackPressed();
+            //super.onBackPressed();
+            onCancelCaptivePortalLogin();
         }
     }
 
@@ -259,21 +272,19 @@ public class CaptivePortalLoginActivity extends Activity {
         final String action;
         final int id = item.getItemId();
         switch (id) {
-            case R.id.action_use_network:
-                result = Result.WANTED_AS_IS;
-                action = "USE_NETWORK";
-                break;
-            case R.id.action_do_not_use_network:
-                result = Result.UNWANTED;
-                action = "DO_NOT_USE_NETWORK";
+            case R.id.cancel_cpl:
+                if(mHttpResponseCode == 204)
+                    done(Result.DISMISSED);
+            else
+                onCancelCaptivePortalLogin();
                 break;
             default:
                 return super.onOptionsItemSelected(item);
         }
-        if (DBG) {
-            Log.d(TAG, String.format("onOptionsItemSelect %s for %s", action, mUrl.toString()));
-        }
-        done(result);
+        //if (DBG) {
+        //    Log.d(TAG, String.format("onOptionsItemSelect %s for %s", action, mUrl.toString()));
+        //}
+        //done(result);
         return true;
     }
 
@@ -287,6 +298,8 @@ public class CaptivePortalLoginActivity extends Activity {
             webview.setWebChromeClient(null);
             webview.destroy();
         }
+        if (dialog != null)
+            dialog.dismiss();
         if (mNetworkCallback != null) {
             // mNetworkCallback is not null if mUrl is not null.
             mCm.unregisterNetworkCallback(mNetworkCallback);
@@ -375,8 +388,11 @@ public class CaptivePortalLoginActivity extends Activity {
                 } finally {
                     if (urlConnection != null) urlConnection.disconnect();
                 }
+
+                Log.d(TAG, "httpResponseCode : " + httpResponseCode);
+                mHttpResponseCode = httpResponseCode;
                 if (isDismissed(httpResponseCode, locationHeader, mProbeSpec)) {
-                    done(Result.DISMISSED);
+                    //done(Result.DISMISSED);
                 }
             }
         }).start();
@@ -415,6 +431,7 @@ public class CaptivePortalLoginActivity extends Activity {
 
         @Override
         public void onPageStarted(WebView view, String urlString, Bitmap favicon) {
+            Log.d(TAG, "WebViewClient{onPageStarted} : mPagesLoaded : " + mPagesLoaded);
             if (urlString.contains(mBrowserBailOutToken)) {
                 mLaunchBrowser = true;
                 done(Result.WANTED_AS_IS);
@@ -441,6 +458,7 @@ public class CaptivePortalLoginActivity extends Activity {
 
         @Override
         public void onPageFinished(WebView view, String url) {
+            Log.d(TAG, "WebViewClient{onPageFinished} : mPagesLoaded : " + mPagesLoaded);
             mPagesLoaded++;
             getProgressBar().setVisibility(View.INVISIBLE);
             mSwipeRefreshLayout.setRefreshing(false);
@@ -554,9 +572,17 @@ public class CaptivePortalLoginActivity extends Activity {
 
         @Override
         public boolean shouldOverrideUrlLoading (WebView view, String url) {
-            if (url.startsWith("tel:")) {
-                startActivity(new Intent(Intent.ACTION_DIAL, Uri.parse(url)));
-                return true;
+            if (url == null) return false;
+            try {
+                if (url.startsWith("tel:")) {
+                    startActivity(new Intent(Intent.ACTION_DIAL, Uri.parse(url)));
+                    return true;
+                } else if (url.startsWith("sms:") || url.startsWith("weixin:")) {
+                    startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
+                    return true;
+                }
+            } catch (Exception e) {
+                return false;
             }
             if (url.contains(mCertificateOutToken) && mSslError != null) {
                 showSslAlertDialog(mSslErrorHandler, mSslError, mSslErrorTitle);
@@ -667,5 +693,31 @@ public class CaptivePortalLoginActivity extends Activity {
 
     private static Integer sslErrorMessage(SslError error) {
         return SSL_ERROR_MSGS.get(error.getPrimaryError(), R.string.ssl_error_unknown);
+    }
+
+    private void onCancelCaptivePortalLogin() {
+        LayoutInflater inflater = LayoutInflater.from(this);
+        final View captivePortalLeaveView = inflater.inflate(R.layout.dialog_captive_portal_leave, null);
+        AlertDialog.Builder builder = new AlertDialog.Builder(this);
+        if(dialog != null)
+            dialog.dismiss();
+        dialog = builder.create();
+        dialog.setTitle(getString(R.string.action_title, mWifiManager.getConnectionInfo().getSSID()));
+        dialog.setView(captivePortalLeaveView);
+        dialog.setButton(DialogInterface.BUTTON_NEGATIVE, getString(R.string.action_close), new DialogInterface.OnClickListener() {
+            @Override
+            public void onClick(DialogInterface dialog, int which) {
+                dialog.dismiss();
+            }
+        });
+        dialog.show();
+    }
+
+    public void onYesClick(View v) {
+        done(Result.WANTED_AS_IS);
+    }
+
+    public void onNoClick(View v) {
+        done(Result.UNWANTED);
     }
 }

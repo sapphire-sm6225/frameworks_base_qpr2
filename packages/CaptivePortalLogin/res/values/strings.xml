@@ -21,5 +21,8 @@
     <string name="ok">OK</string>
     <string name="page_info_address">Address:</string>
     <string name="page_info">Page info</string>
-
+    <string name="action_close">Close</string>
+    <string name="action_title">%s has no internet connection</string>
+    <string name="back">"Back To Wi-Fi"</string>
+    <string name="next">"Next"</string>
 </resources>
