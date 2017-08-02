@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "87e934ee_a00b5334",
+        "filename": "telephony/java/android/telephony/CarrierFeatureCallback.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2017-08-02T21:46:58Z",
+      "side": 1,
+      "message": "Might be worth mentioning the fact that a configuration issue could cause this to return false/true based on the carrier config option.",
+      "range": {
+        "startLine": 32,
+        "startChar": 7,
+        "endLine": 32,
+        "endChar": 40
+      },
+      "revId": "c3a6fb1d74ecbeb673013a471422b563218ec728",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
