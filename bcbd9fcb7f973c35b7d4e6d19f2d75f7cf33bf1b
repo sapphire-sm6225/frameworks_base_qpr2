@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eadd4a39_02570fd2",
+        "filename": "core/java/android/bluetooth/BluetoothHeadset.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2017-08-17T20:09:48Z",
+      "side": 1,
+      "message": "/** mService is used in multiple threads, we synchronize acces to it by using local final copy that will point to disconnected object and throw RemoteException, rather than be null and crash */",
+      "revId": "bcbd9fcb7f973c35b7d4e6d19f2d75f7cf33bf1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
