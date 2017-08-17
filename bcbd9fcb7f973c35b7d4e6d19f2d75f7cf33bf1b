@@ -16,6 +16,23 @@
       "revId": "bcbd9fcb7f973c35b7d4e6d19f2d75f7cf33bf1b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "692d1571_a2d3a159",
+        "filename": "core/java/android/bluetooth/BluetoothHeadset.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1138,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2017-08-17T21:23:47Z",
+      "side": 1,
+      "message": "Just remove this line, instead of this whole patch.",
+      "revId": "bcbd9fcb7f973c35b7d4e6d19f2d75f7cf33bf1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
