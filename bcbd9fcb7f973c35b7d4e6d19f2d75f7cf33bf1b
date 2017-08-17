@@ -33,6 +33,24 @@
       "revId": "bcbd9fcb7f973c35b7d4e6d19f2d75f7cf33bf1b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d925261_e96be09a",
+        "filename": "core/java/android/bluetooth/BluetoothHeadset.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1138,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2017-08-17T23:26:44Z",
+      "side": 1,
+      "message": "I agree that this will be a good idea if mService is not used in other means. However, in BluetoothHeadset, mService is also used as a boolean to indicate whether HeadsetService is bond to the App (See definition for mBluetoothStateChangeCallback). If we remove this line, we need some other means to indicate whether service is bond to this BluetoothHeadset object. \n\nMoreover, there is a slight performance gain when setting mService to null if we know that it will cause a RemoteException, since catching an exception is more expensive than checking a null reference in Java. However, I wouldn\u0027t state that this is my main cause of saving this line. The above one is more dominant.",
+      "parentUuid": "692d1571_a2d3a159",
+      "revId": "bcbd9fcb7f973c35b7d4e6d19f2d75f7cf33bf1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
