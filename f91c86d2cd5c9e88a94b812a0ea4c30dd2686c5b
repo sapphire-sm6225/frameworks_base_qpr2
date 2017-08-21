@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "44ea03a9_ac747c39",
+        "filename": "core/java/android/bluetooth/BluetoothA2dpSink.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1071489
+      },
+      "writtenOn": "2017-08-21T17:17:16Z",
+      "side": 1,
+      "message": "Why the change here? The new text is inconsistent with the rest of the\ndescription in this file.",
+      "range": {
+        "startLine": 101,
+        "startChar": 50,
+        "endLine": 101,
+        "endChar": 62
+      },
+      "revId": "f91c86d2cd5c9e88a94b812a0ea4c30dd2686c5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
