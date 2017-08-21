@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b22f1e6_8f675a9f",
+        "filename": "tests/net/java/android/net/nsd/NsdManagerTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-08-21T07:46:24Z",
+      "side": 1,
+      "message": "Do you also need to wait for any handler threads to process outstanding messages?",
+      "range": {
+        "startLine": 80,
+        "startChar": 8,
+        "endLine": 80,
+        "endChar": 9
+      },
+      "revId": "506eb4922ef2ab335410c4f8388721930ee9aab0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
