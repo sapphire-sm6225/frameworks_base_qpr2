@@ -22,6 +22,30 @@
       "revId": "f91c86d2cd5c9e88a94b812a0ea4c30dd2686c5b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b356a538_d0474d72",
+        "filename": "core/java/android/bluetooth/BluetoothA2dpSink.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1133565
+      },
+      "writtenOn": "2017-08-23T21:55:11Z",
+      "side": 1,
+      "message": "I noticed that the first line of documentation here is exactly the same as in \u0027ACTION_PLAYING_STATE_CHANGED\u0027. (likely a copy-paste error)\n\nAnd while the previous intent carries information about change in playing state, this intent carries information about change in Audio config on the remote device.",
+      "parentUuid": "44ea03a9_ac747c39",
+      "range": {
+        "startLine": 101,
+        "startChar": 50,
+        "endLine": 101,
+        "endChar": 62
+      },
+      "revId": "f91c86d2cd5c9e88a94b812a0ea4c30dd2686c5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
