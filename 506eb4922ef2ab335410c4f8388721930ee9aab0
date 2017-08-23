@@ -22,6 +22,30 @@
       "revId": "506eb4922ef2ab335410c4f8388721930ee9aab0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "264559b1_2662365a",
+        "filename": "tests/net/java/android/net/nsd/NsdManagerTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-08-23T00:52:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b22f1e6_8f675a9f",
+      "range": {
+        "startLine": 80,
+        "startChar": 8,
+        "endLine": 80,
+        "endChar": 9
+      },
+      "revId": "506eb4922ef2ab335410c4f8388721930ee9aab0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
