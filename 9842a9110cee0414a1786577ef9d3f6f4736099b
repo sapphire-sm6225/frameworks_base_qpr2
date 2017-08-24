@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "0ff5dbe2_cb64c029",
+        "filename": "core/java/android/bluetooth/BluetoothA2dpSink.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2017-08-24T00:37:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ec2c8a72_e646abcc",
+      "range": {
+        "startLine": 512,
+        "startChar": 11,
+        "endLine": 512,
+        "endChar": 12
+      },
+      "revId": "9842a9110cee0414a1786577ef9d3f6f4736099b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a4d4cdbf_b0fb0cd1",
         "filename": "core/java/android/bluetooth/BluetoothDevice.java",
         "patchSetId": 8
@@ -36,6 +60,30 @@
       "writtenOn": "2017-08-21T23:11:59Z",
       "side": 1,
       "message": "These changes seem unrelated and a matter of personal taste.",
+      "range": {
+        "startLine": 1513,
+        "startChar": 12,
+        "endLine": 1513,
+        "endChar": 13
+      },
+      "revId": "9842a9110cee0414a1786577ef9d3f6f4736099b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d7d3eb0e_627b2f98",
+        "filename": "core/java/android/bluetooth/BluetoothDevice.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1513,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2017-08-24T00:37:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a4d4cdbf_b0fb0cd1",
       "range": {
         "startLine": 1513,
         "startChar": 12,
