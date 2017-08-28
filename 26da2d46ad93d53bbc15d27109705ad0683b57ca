@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f4905759_1bae6652",
+        "filename": "core/java/android/bluetooth/BluetoothA2dp.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2017-08-28T17:30:27Z",
+      "side": 1,
+      "message": "no need for this check if you apply comment below",
+      "range": {
+        "startLine": 301,
+        "startChar": 16,
+        "endLine": 301,
+        "endChar": 35
+      },
+      "revId": "26da2d46ad93d53bbc15d27109705ad0683b57ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e825ed20_20266b7e",
+        "filename": "core/java/android/bluetooth/BluetoothA2dp.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2017-08-28T17:30:27Z",
+      "side": 1,
+      "message": "null check should be first line after assignment to final variable in all places:\n\n\nfinal IBluetoothA2dp service \u003d mService;\nif (service \u003d\u003d null) ...\n\nPlease fix all other instances",
+      "range": {
+        "startLine": 304,
+        "startChar": 12,
+        "endLine": 305,
+        "endChar": 25
+      },
+      "revId": "26da2d46ad93d53bbc15d27109705ad0683b57ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f497d778_94501c38",
+        "filename": "core/java/android/bluetooth/BluetoothA2dp.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2017-08-28T17:30:27Z",
+      "side": 1,
+      "message": "null check should be first line after assignment to final variable in all places:\n\n\nfinal IBluetoothA2dp service \u003d mService;\nif (service \u003d\u003d null) ...",
+      "range": {
+        "startLine": 344,
+        "startChar": 12,
+        "endLine": 345,
+        "endChar": 25
+      },
+      "revId": "26da2d46ad93d53bbc15d27109705ad0683b57ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
