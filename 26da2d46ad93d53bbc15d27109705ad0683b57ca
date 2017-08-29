@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "6b24ef01_4bdd5997",
+        "filename": "core/java/android/bluetooth/BluetoothA2dp.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2017-08-29T09:38:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f4905759_1bae6652",
+      "range": {
+        "startLine": 301,
+        "startChar": 16,
+        "endLine": 301,
+        "endChar": 35
+      },
+      "revId": "26da2d46ad93d53bbc15d27109705ad0683b57ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e825ed20_20266b7e",
         "filename": "core/java/android/bluetooth/BluetoothA2dp.java",
         "patchSetId": 13
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "5814e66b_fed31812",
+        "filename": "core/java/android/bluetooth/BluetoothA2dp.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2017-08-29T09:38:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e825ed20_20266b7e",
+      "range": {
+        "startLine": 304,
+        "startChar": 12,
+        "endLine": 305,
+        "endChar": 25
+      },
+      "revId": "26da2d46ad93d53bbc15d27109705ad0683b57ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f497d778_94501c38",
         "filename": "core/java/android/bluetooth/BluetoothA2dp.java",
         "patchSetId": 13
@@ -59,6 +107,30 @@
       "writtenOn": "2017-08-28T17:30:27Z",
       "side": 1,
       "message": "null check should be first line after assignment to final variable in all places:\n\n\nfinal IBluetoothA2dp service \u003d mService;\nif (service \u003d\u003d null) ...",
+      "range": {
+        "startLine": 344,
+        "startChar": 12,
+        "endLine": 345,
+        "endChar": 25
+      },
+      "revId": "26da2d46ad93d53bbc15d27109705ad0683b57ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ad23aa8_5d8a84d1",
+        "filename": "core/java/android/bluetooth/BluetoothA2dp.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2017-08-29T09:38:26Z",
+      "side": 1,
+      "message": "Fixed these issues in a separate CL 471358.",
+      "parentUuid": "f497d778_94501c38",
       "range": {
         "startLine": 344,
         "startChar": 12,
