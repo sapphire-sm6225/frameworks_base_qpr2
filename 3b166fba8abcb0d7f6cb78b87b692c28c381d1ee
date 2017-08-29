@@ -22,6 +22,30 @@
       "revId": "3b166fba8abcb0d7f6cb78b87b692c28c381d1ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a134d357_eb9ac265",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 615,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2017-08-29T20:12:05Z",
+      "side": 0,
+      "message": "I did move it to a separate patch in:\n\nhttps://android-review.googlesource.com/#/c/platform/frameworks/base/+/471337/\n\nThis was not the latest patch set.",
+      "parentUuid": "2a1b1d78_bd8e15e3",
+      "range": {
+        "startLine": 615,
+        "startChar": 11,
+        "endLine": 615,
+        "endChar": 44
+      },
+      "revId": "3b166fba8abcb0d7f6cb78b87b692c28c381d1ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
