@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2a1b1d78_bd8e15e3",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 615,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2017-08-29T09:54:40Z",
+      "side": 0,
+      "message": "I think we had discussion about removing this synchronization, and how dangerous it can be. Didn\u0027t we agree to leave it for now, and have separate patch for BluetoothAdapter that will remove those locks ?",
+      "range": {
+        "startLine": 615,
+        "startChar": 11,
+        "endLine": 615,
+        "endChar": 44
+      },
+      "revId": "3b166fba8abcb0d7f6cb78b87b692c28c381d1ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
