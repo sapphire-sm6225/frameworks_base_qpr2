@@ -571,6 +571,7 @@ public class IpManager extends StateMachine {
     private final INetd mNetd;
 
     private NetworkInterface mNetworkInterface;
+    private volatile boolean mShuttingDown = false;
 
     /**
      * Non-final member variables accessed only from within our StateMachine.
@@ -711,9 +712,9 @@ public class IpManager extends StateMachine {
 
     // Shut down this IpManager instance altogether.
     public void shutdown() {
+    	mShuttingDown = true;
         stop();
         mMultinetworkPolicyTracker.shutdown();
-        quit();
     }
 
     public static ProvisioningConfiguration.Builder buildProvisioningConfiguration() {
@@ -1342,6 +1343,10 @@ public class IpManager extends StateMachine {
             if (mStartTimeMillis > 0) {
                 recordMetric(IpManagerEvent.COMPLETE_LIFECYCLE);
                 mStartTimeMillis = 0;
+            }
+
+            if (mShuttingDown) {
+            	quit();
             }
         }
 
