@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "925af7c2_4b56b3b9",
+        "filename": "packages/CarrierDefaultApp/src/com/android/carrierdefaultapp/CaptivePortalLoginActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-09-08T02:18:31Z",
+      "side": 1,
+      "message": "For your information you can do Objects.toString(mUrl) which will print \"null\" for you for free.\n\nBut even better, if you are using String.format the %s interpolation mark will convert anything to Object and will handle null values for you automatically.\n\nSo this can simply be:\n\nString.format(\"Result success %b for %s\", success, mUrl);",
+      "range": {
+        "startLine": 174,
+        "startChar": 16,
+        "endLine": 174,
+        "endChar": 55
+      },
+      "revId": "fd11ce5fafeb599822f6a0b6a4071a8cf6ccc01a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
