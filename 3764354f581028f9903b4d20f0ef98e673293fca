@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b933caf0_6a130136",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1620,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-10-06T01:53:39Z",
+      "side": 1,
+      "message": "This can never be true since \u0027network\u0027 is a freshly created object and !\u003d,\u003d\u003d do pointer eq checks.\n\nDid you mean to use equals() ?",
+      "range": {
+        "startLine": 1620,
+        "startChar": 43,
+        "endLine": 1620,
+        "endChar": 63
+      },
+      "revId": "3764354f581028f9903b4d20f0ef98e673293fca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "faa39ae4_8592f8b5",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1621,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-10-06T01:53:39Z",
+      "side": 1,
+      "message": "Could you add previous and new netids in that error case ?\n\nWhat about wtf() ? is this something you would like to get notified about by analysts ?",
+      "range": {
+        "startLine": 1621,
+        "startChar": 24,
+        "endLine": 1621,
+        "endChar": 78
+      },
+      "revId": "3764354f581028f9903b4d20f0ef98e673293fca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
