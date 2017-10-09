@@ -9023,6 +9023,14 @@ public final class Settings {
          */
         public static final String DNS_TLS_DISABLED = "dns_tls_disabled";
 
+        /**
+         * A comma-separated list of IP addresses of DNS servers on which not to try
+         * opportunistic TLS (i.e. auto-upgrade).
+         *
+         * @hide
+         */
+        public static final String DNS_AUTO_TLS_BLACKLIST = "dns_auto_tls_blacklist";
+
         /** {@hide} */
         public static final String
                 BLUETOOTH_HEADSET_PRIORITY_PREFIX = "bluetooth_headset_priority_";

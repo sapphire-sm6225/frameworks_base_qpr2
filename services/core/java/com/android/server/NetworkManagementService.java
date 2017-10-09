@@ -1980,9 +1980,24 @@ public class NetworkManagementService extends INetworkManagementService.Stub
 
         final String[] domainStrs = domains == null ? new String[0] : domains.split(" ");
         final int[] params = { sampleValidity, successThreshold, minSamples, maxSamples };
-        final boolean useTls = Settings.Global.getInt(resolver,
+        boolean useTls = Settings.Global.getInt(resolver,
                 Settings.Global.DNS_TLS_DISABLED, 0) == 0;
         final String tlsHostname = "";
+        if (useTls && tlsHostname.isEmpty()) {
+            // Opportunistic TLS is enabled.  Disable opportunistic TLS if any of the server
+            // IPs are blacklisted.
+            final String blacklistSetting = Settings.Global.getString(resolver,
+                    Settings.Global.DNS_AUTO_TLS_BLACKLIST);
+            if (blacklistSetting != null) {
+                final List<String> blacklist = Arrays.asList(blacklistSetting.split(","));
+                for (String server : servers) {
+                    if (blacklist.contains(server)) {
+                        useTls = false;
+                        break;
+                    }
+                }
+            }
+        }
         final String[] tlsFingerprints = new String[0];
         try {
             mNetdService.setResolverConfiguration(netId, servers, domainStrs, params,
