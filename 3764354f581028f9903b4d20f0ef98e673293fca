@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e1cee79b_39027a00",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1620,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-11T06:49:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b933caf0_6a130136",
+      "range": {
+        "startLine": 1620,
+        "startChar": 43,
+        "endLine": 1620,
+        "endChar": 63
+      },
+      "revId": "3764354f581028f9903b4d20f0ef98e673293fca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "faa39ae4_8592f8b5",
         "filename": "services/net/java/android/net/ip/IpManager.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2017-10-06T01:53:39Z",
       "side": 1,
       "message": "Could you add previous and new netids in that error case ?\n\nWhat about wtf() ? is this something you would like to get notified about by analysts ?",
+      "range": {
+        "startLine": 1621,
+        "startChar": 24,
+        "endLine": 1621,
+        "endChar": 78
+      },
+      "revId": "3764354f581028f9903b4d20f0ef98e673293fca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4b7a975b_016a793c",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1621,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-11T06:49:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "faa39ae4_8592f8b5",
       "range": {
         "startLine": 1621,
         "startChar": 24,
