@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "8c705661_1307d760",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-11T10:55:21Z",
+      "side": 1,
+      "message": "Well, not passing anything at all results in mNetwork being null, since that\u0027s the current behaviour.\n\nMaybe whenever we get rid of the old (current) behaviour?",
+      "parentUuid": "d9cdaae7_f19ce205",
+      "range": {
+        "startLine": 353,
+        "startChar": 16,
+        "endLine": 353,
+        "endChar": 43
+      },
+      "revId": "ae7cb4ad7096a963f99cd8d43842653742681ed5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "06288684_e91d547f",
         "filename": "services/net/java/android/net/ip/IpManager.java",
         "patchSetId": 9
@@ -36,6 +60,30 @@
       "writtenOn": "2017-10-11T10:42:42Z",
       "side": 1,
       "message": "Throw if zero?",
+      "range": {
+        "startLine": 358,
+        "startChar": 16,
+        "endLine": 358,
+        "endChar": 55
+      },
+      "revId": "ae7cb4ad7096a963f99cd8d43842653742681ed5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c9ef95b0_2593ff60",
+        "filename": "services/net/java/android/net/ip/IpManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2017-10-11T10:55:21Z",
+      "side": 1,
+      "message": "Removed.",
+      "parentUuid": "06288684_e91d547f",
       "range": {
         "startLine": 358,
         "startChar": 16,
