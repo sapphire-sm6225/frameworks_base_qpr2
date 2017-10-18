@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4b45610b_014f2730",
+        "filename": "services/core/java/com/android/server/audio/VolumeControlPanel.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1043286
+      },
+      "writtenOn": "2017-10-18T08:45:15Z",
+      "side": 1,
+      "message": "volume control dialog is shown on phone only, not on tv. (this is a feature requirement at our side)\n\nremove this line or change extension flag to zero, dialog is shown on both screens as usual",
+      "range": {
+        "startLine": 208,
+        "startChar": 29,
+        "endLine": 208,
+        "endChar": 39
+      },
+      "revId": "e0e0a1d316691b263907d3a9db348a84a3c7cbbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
