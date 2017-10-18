@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ebda59e5_d8a546d2",
+        "filename": "telephony/java/android/telephony/DisconnectCause.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-10-18T18:36:46Z",
+      "side": 1,
+      "message": "Is this specific to emergency calls in all cases? If not, this should be described more generically.",
+      "range": {
+        "startLine": 278,
+        "startChar": 7,
+        "endLine": 278,
+        "endChar": 90
+      },
+      "revId": "e740e4a1561577c197282e8a2b52268302fa1c36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
