@@ -3907,6 +3907,12 @@ public class Editor {
 
         private void updateAssistMenuItem(Menu menu) {
             menu.removeItem(TextView.ID_ASSIST);
+
+            // No assist menu for password input type
+            if (mTextView.hasPasswordTransformationMethod()) {
+                return;
+            }
+
             final TextClassification textClassification =
                     getSelectionActionModeHelper().getTextClassification();
             if (canAssist()) {
