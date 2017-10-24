@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5168a67b_3d51cebf",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5578,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-10-24T06:33:22Z",
+      "side": 1,
+      "message": "Can this ever crash the system due to NPE?",
+      "range": {
+        "startLine": 5578,
+        "startChar": 15,
+        "endLine": 5578,
+        "endChar": 27
+      },
+      "revId": "0c865e914b073a6f2e94ac1044750380ef31c3fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4a90f1c0_5f3f91a1",
+        "filename": "services/core/java/com/android/server/connectivity/DefaultNetworkMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-10-24T06:33:22Z",
+      "side": 1,
+      "message": "I fear that this name will be confusing because it\u0027s too similar to NetworkMonitor. DefaultNetworkMetrics?",
+      "range": {
+        "startLine": 29,
+        "startChar": 13,
+        "endLine": 29,
+        "endChar": 34
+      },
+      "revId": "0c865e914b073a6f2e94ac1044750380ef31c3fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
