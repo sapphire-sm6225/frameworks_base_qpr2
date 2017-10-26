@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "60683756_d316964c",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/wifi/AccessPoint.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1161323
+      },
+      "writtenOn": "2017-10-26T14:17:36Z",
+      "side": 1,
+      "message": "Nit: needs spaces for Java style",
+      "range": {
+        "startLine": 180,
+        "startChar": 10,
+        "endLine": 180,
+        "endChar": 11
+      },
+      "revId": "b5ec91a7c039bba940fd48c1f2292484e58d7c78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
