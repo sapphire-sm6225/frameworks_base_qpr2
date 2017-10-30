@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "967b2dbb_a9f37532",
+        "filename": "packages/SettingsLib/tests/robotests/src/com/android/settingslib/bluetooth/CachedBluetoothDeviceTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2017-10-30T23:00:55Z",
+      "side": 0,
+      "message": "Instead of removing this test, please find an alternative profile so that we can still test the no HFP and no A2DP case.",
+      "range": {
+        "startLine": 54,
+        "startChar": 4,
+        "endLine": 54,
+        "endChar": 35
+      },
+      "revId": "45183fc5a79f0cf21fb3fa7e35b916fd75821267",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1aeb89dd_26a04110",
+        "filename": "packages/SettingsLib/tests/robotests/src/com/android/settingslib/bluetooth/CachedBluetoothDeviceTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2017-10-30T23:00:55Z",
+      "side": 0,
+      "message": "This reduces test coverage on  R.string.bluetooth_connected_no_headset_no_a2dp_battery_level resource.",
+      "range": {
+        "startLine": 147,
+        "startChar": 0,
+        "endLine": 149,
+        "endChar": 80
+      },
+      "revId": "45183fc5a79f0cf21fb3fa7e35b916fd75821267",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
