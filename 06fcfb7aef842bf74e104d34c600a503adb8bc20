@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f257504e_f6648c1e",
+        "filename": "packages/SettingsLib/tests/robotests/src/com/android/settingslib/bluetooth/CachedBluetoothDeviceTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2017-10-30T23:39:51Z",
+      "side": 1,
+      "message": "Hfp",
+      "range": {
+        "startLine": 88,
+        "startChar": 15,
+        "endLine": 88,
+        "endChar": 18
+      },
+      "revId": "06fcfb7aef842bf74e104d34c600a503adb8bc20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
