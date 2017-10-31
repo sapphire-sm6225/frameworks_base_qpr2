@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f37fa8b1_89773216",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 948,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2017-10-31T19:10:46Z",
+      "side": 1,
+      "message": "actually isUse is okay if you prefer it.",
+      "parentUuid": "62c3f0a2_3b700512",
+      "range": {
+        "startLine": 948,
+        "startChar": 19,
+        "endLine": 948,
+        "endChar": 43
+      },
+      "revId": "a157acd39f4af1ac6ed27717c81da51fa3fc1816",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6edbb81c_d6d6ac3c",
         "filename": "telephony/java/android/telephony/SignalStrength.java",
         "patchSetId": 1
