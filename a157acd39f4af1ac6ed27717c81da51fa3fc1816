@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "90709e30_aedacf39",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 948,
+      "author": {
+        "id": 1237921
+      },
+      "writtenOn": "2017-11-01T06:55:36Z",
+      "side": 1,
+      "message": "Okay. I updated it in patchset2.",
+      "parentUuid": "f37fa8b1_89773216",
+      "range": {
+        "startLine": 948,
+        "startChar": 19,
+        "endLine": 948,
+        "endChar": 43
+      },
+      "revId": "a157acd39f4af1ac6ed27717c81da51fa3fc1816",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6edbb81c_d6d6ac3c",
         "filename": "telephony/java/android/telephony/SignalStrength.java",
         "patchSetId": 1
@@ -72,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "5212f963_88c5cfdc",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1072,
+      "author": {
+        "id": 1237921
+      },
+      "writtenOn": "2017-11-01T06:55:36Z",
+      "side": 1,
+      "message": "Okay. I updated it in patchset2.",
+      "parentUuid": "6edbb81c_d6d6ac3c",
+      "range": {
+        "startLine": 1072,
+        "startChar": 52,
+        "endLine": 1072,
+        "endChar": 74
+      },
+      "revId": "a157acd39f4af1ac6ed27717c81da51fa3fc1816",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cc6bbd76_1bbcb128",
         "filename": "telephony/java/android/telephony/SignalStrength.java",
         "patchSetId": 1
@@ -83,6 +131,30 @@
       "writtenOn": "2017-10-30T22:36:10Z",
       "side": 1,
       "message": "use_rsrp_and_rssnr_for_lte_level",
+      "range": {
+        "startLine": 1073,
+        "startChar": 26,
+        "endLine": 1073,
+        "endChar": 52
+      },
+      "revId": "a157acd39f4af1ac6ed27717c81da51fa3fc1816",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "91505aca_f668804e",
+        "filename": "telephony/java/android/telephony/SignalStrength.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1073,
+      "author": {
+        "id": 1237921
+      },
+      "writtenOn": "2017-11-01T06:55:36Z",
+      "side": 1,
+      "message": "Okay. I updated it in patchset2.",
+      "parentUuid": "cc6bbd76_1bbcb128",
       "range": {
         "startLine": 1073,
         "startChar": 26,
