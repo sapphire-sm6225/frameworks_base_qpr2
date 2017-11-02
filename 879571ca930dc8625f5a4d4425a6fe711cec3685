@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2884e3d0_f910ae9a",
+        "filename": "services/core/jni/com_android_server_UsbDeviceManager.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2017-11-02T16:55:04Z",
+      "side": 1,
+      "message": "We don\u0027t want to close fd\u003d0, right?",
+      "range": {
+        "startLine": 134,
+        "startChar": 13,
+        "endLine": 134,
+        "endChar": 16
+      },
+      "revId": "879571ca930dc8625f5a4d4425a6fe711cec3685",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "48c6a4d1_207485a5",
+        "filename": "services/core/jni/com_android_server_UsbDeviceManager.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2017-11-02T16:55:04Z",
+      "side": 1,
+      "message": "I prefer to always use {\n\nIf you don\u0027t you might get: https://nakedsecurity.sophos.com/2014/02/24/anatomy-of-a-goto-fail-apples-ssl-bug-explained-plus-an-unofficial-patch/\n\n(same below)",
+      "revId": "879571ca930dc8625f5a4d4425a6fe711cec3685",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a36c445d_3c973fb5",
+        "filename": "services/core/jni/com_android_server_UsbDeviceManager.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2017-11-02T16:55:04Z",
+      "side": 1,
+      "message": "Can we split this into three:\n\ncloseEpollAndNotifyFdAndExit:\nclosenofityFdAndExit:\nexit:",
+      "range": {
+        "startLine": 180,
+        "startChar": 0,
+        "endLine": 180,
+        "endChar": 3
+      },
+      "revId": "879571ca930dc8625f5a4d4425a6fe711cec3685",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "38fc5e81_fa0280d3",
+        "filename": "services/usb/java/com/android/server/usb/UsbDeviceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 497,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2017-11-02T16:55:04Z",
+      "side": 1,
+      "message": "Please use all 100 chars width if possible",
+      "range": {
+        "startLine": 497,
+        "startChar": 53,
+        "endLine": 497,
+        "endChar": 54
+      },
+      "revId": "879571ca930dc8625f5a4d4425a6fe711cec3685",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e2b60bf9_deb098f7",
+        "filename": "services/usb/java/com/android/server/usb/UsbDeviceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2017-11-02T16:55:04Z",
+      "side": 1,
+      "message": "Is this line break necessary. We have 100 chars width",
+      "range": {
+        "startLine": 506,
+        "startChar": 79,
+        "endLine": 506,
+        "endChar": 80
+      },
+      "revId": "879571ca930dc8625f5a4d4425a6fe711cec3685",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1da4ac58_1882ee6e",
+        "filename": "services/usb/java/com/android/server/usb/UsbDeviceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2017-11-02T16:55:04Z",
+      "side": 1,
+      "message": "Is this line break necessary?",
+      "range": {
+        "startLine": 510,
+        "startChar": 74,
+        "endLine": 510,
+        "endChar": 75
+      },
+      "revId": "879571ca930dc8625f5a4d4425a6fe711cec3685",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
