@@ -37,4 +37,5 @@ interface INfcCardEmulation
     boolean setPreferredService(in ComponentName service);
     boolean unsetPreferredService();
     boolean supportsAidPrefixRegistration();
+    int getAvailableSizeOfAidRouting(int userHandle);
 }

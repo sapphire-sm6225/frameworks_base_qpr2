@@ -642,4 +642,22 @@ public final class CardEmulation {
         sService = adapter.getCardEmulationService();
     }
 
+    public int getAvailableSizeOfAidRouting() {
+        try {
+            return sService.getAvailableSizeOfAidRouting(UserHandle.myUserId());
+        } catch (RemoteException e) {
+            // Try one more time
+            recoverService();
+            if (sService == null) {
+                Log.e(TAG, "Failed to recover CardEmulationService.");
+                return 0;
+            }
+            try {
+                return sService.getAvailableSizeOfAidRouting(UserHandle.myUserId());
+            } catch (RemoteException ee) {
+                Log.e(TAG, "Failed to reach CardEmulationService.");
+                return 0;
+            }
+        }
+    }
 }
