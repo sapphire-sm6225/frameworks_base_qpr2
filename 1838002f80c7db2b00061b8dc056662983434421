@@ -22,6 +22,30 @@
       "revId": "1838002f80c7db2b00061b8dc056662983434421",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aa6beb69_34eb3e74",
+        "filename": "telephony/java/android/telephony/CellIdentityLte.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1224967
+      },
+      "writtenOn": "2017-11-13T17:12:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e69ea943_4eb0db22",
+      "range": {
+        "startLine": 130,
+        "startChar": 29,
+        "endLine": 130,
+        "endChar": 47
+      },
+      "revId": "1838002f80c7db2b00061b8dc056662983434421",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
