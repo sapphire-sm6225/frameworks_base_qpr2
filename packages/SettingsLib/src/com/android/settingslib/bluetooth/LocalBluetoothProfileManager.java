@@ -21,6 +21,7 @@ import android.bluetooth.BluetoothA2dpSink;
 import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothHeadset;
 import android.bluetooth.BluetoothHeadsetClient;
+import android.bluetooth.BluetoothHidDevice;
 import android.bluetooth.BluetoothHidHost;
 import android.bluetooth.BluetoothMap;
 import android.bluetooth.BluetoothMapClient;
@@ -84,6 +85,7 @@ public class LocalBluetoothProfileManager {
     private MapProfile mMapProfile;
     private MapClientProfile mMapClientProfile;
     private final HidProfile mHidProfile;
+    private HidDeviceProfile mHidDeviceProfile;
     private OppProfile mOppProfile;
     private final PanProfile mPanProfile;
     private PbapClientProfile mPbapClientProfile;
@@ -191,6 +193,19 @@ public class LocalBluetoothProfileManager {
             }
         } else if (mHeadsetProfile != null) {
             Log.w(TAG, "Warning: HEADSET profile was previously added but the UUID is now missing.");
+        }
+
+        // HID DEVICE
+        if (BluetoothUuid.isUuidPresent(uuids, BluetoothUuid.Hid)) {
+            if (mHidDeviceProfile == null) {
+                if (DEBUG) Log.d(TAG, "Adding local HID Device profile");
+                mHidDeviceProfile = new HidDeviceProfile(mContext, mLocalAdapter,
+                        mDeviceManager, this);
+                addProfile(mHidDeviceProfile, HidDeviceProfile.NAME,
+                        BluetoothHidDevice.ACTION_CONNECTION_STATE_CHANGED);
+            }
+        } else if (mHidDeviceProfile != null) {
+            Log.w(TAG, "Warning: HID Device profile was previously added but the UUID is now missing.");
         }
 
         // Headset HF
