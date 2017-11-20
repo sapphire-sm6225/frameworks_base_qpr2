@@ -29,3 +29,5 @@ option java_package android.app
 # The activity's onTopResumedActivityChanged(false) has been called.
 30065 wm_on_top_resumed_lost_called (Token|1|5),(Component Name|3),(Reason|3)
 
+# Broadcast receivers that executes for long time in LoadedApk/ActivityThread
+30089 receiver_long_processing (receiver|3),(intent|3),(time|2|3)

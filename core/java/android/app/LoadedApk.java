@@ -44,6 +44,7 @@ import android.os.IBinder;
 import android.os.Process;
 import android.os.RemoteException;
 import android.os.StrictMode;
+import android.os.SystemClock;
 import android.os.SystemProperties;
 import android.os.Trace;
 import android.os.UserHandle;
@@ -1705,7 +1706,13 @@ public final class LoadedApk {
                                 mContext.getAttributionSource());
                         setExtrasClassLoader(cl);
                         receiver.setPendingResult(this);
+                        final long start = SystemClock.uptimeMillis();
                         receiver.onReceive(mContext, intent);
+                        final long time = SystemClock.uptimeMillis() - start;
+                        if (Build.IS_DEBUGGABLE && time > 8000) {
+                            EventLogTags.writeReceiverLongProcessing(
+                                    receiver.toString(), intent.toString(), time);
+                        }
                     } catch (Exception e) {
                         if (mRegistered && ordered) {
                             if (ActivityThread.DEBUG_BROADCAST) Slog.i(ActivityThread.TAG,

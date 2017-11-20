@@ -4305,8 +4305,14 @@ public final class ActivityThread extends ClientTransactionHandler
 
             sCurrentBroadcastIntent.set(data.intent);
             receiver.setPendingResult(data);
+            final long start = SystemClock.uptimeMillis();
             receiver.onReceive(context.getReceiverRestrictedContext(),
                     data.intent);
+            final long time = SystemClock.uptimeMillis() - start;
+            if (Build.IS_DEBUGGABLE && time > 8000) {
+                EventLogTags.writeReceiverLongProcessing(
+                        receiver.toString(), data.intent.toString(), time);
+            }
         } catch (Exception e) {
             if (DEBUG_BROADCAST) Slog.i(TAG,
                     "Finishing failed broadcast to " + data.intent.getComponent());
