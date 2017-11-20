@@ -17,6 +17,7 @@
 
 package android.provider;
 
+import android.content.ComponentName;
 import android.content.ContentProvider;
 import android.content.ContentResolver;
 import android.content.ContentValues;
@@ -492,6 +493,18 @@ public class CallLog {
         public static final String LAST_MODIFIED = "last_modified";
 
         /**
+         * The component name of the {@code CallRedirectionService} which handled re-direction of
+         * this call.  Stored in the format returned by {@link ComponentName#flattenToString()}.
+         * This is represented as the package name, concatenated with a '/' and then the class name.
+         * Will be set to a non-null value if an app has changed the target {@link PhoneAccount} or
+         * phone number of an outgoing call.
+         * Will be {@code null} if no app has performed re-direction of this call.
+         * <P>Type: TEXT</P>
+         * @hide
+         */
+        public static final String REDIRECTION_COMPONENT_NAME = "redirection_component_name";
+
+        /**
          * If a successful call is made that is longer than this duration, update the phone number
          * in the ContactsProvider with the normalized version of the number, based on the user's
          * current country code.
@@ -525,7 +538,7 @@ public class CallLog {
             return addCall(ci, context, number, /* postDialDigits =*/ "", /* viaNumber =*/ "",
                     presentation, callType, features, accountHandle, start, duration,
                     dataUsage, /* addForAllUsers =*/ false, /* userToBeInsertedTo =*/ null,
-                    /* is_read =*/ false);
+                    /* is_read =*/ false, /* redirectionComponentName =*/ null);
         }
 
 
@@ -553,6 +566,10 @@ public class CallLog {
          * @param userToBeInsertedTo {@link UserHandle} of user that the call is going to be
          *                           inserted to. null if it is inserted to the current user. The
          *                           value is ignored if @{link addForAllUsers} is true.
+         * @param redirectionComponentName The {@link ComponentName} of the
+         *      {@code CallRedirectionService} which performed redirection for this call.  Pass in
+         *      {@code null} if no redirection was performed.
+         *
          * @result The URI of the call log entry belonging to the user that made or received this
          *        call.
          * {@hide}
@@ -560,10 +577,11 @@ public class CallLog {
         public static Uri addCall(CallerInfo ci, Context context, String number,
                 String postDialDigits, String viaNumber, int presentation, int callType,
                 int features, PhoneAccountHandle accountHandle, long start, int duration,
-                Long dataUsage, boolean addForAllUsers, UserHandle userToBeInsertedTo) {
+                Long dataUsage, boolean addForAllUsers, UserHandle userToBeInsertedTo,
+                ComponentName redirectionComponentName) {
             return addCall(ci, context, number, postDialDigits, viaNumber, presentation, callType,
                     features, accountHandle, start, duration, dataUsage, addForAllUsers,
-                    userToBeInsertedTo, /* is_read =*/ false);
+                    userToBeInsertedTo, /* is_read =*/ false, redirectionComponentName);
         }
 
         /**
@@ -594,6 +612,9 @@ public class CallLog {
          *                           value is ignored if @{link addForAllUsers} is true.
          * @param is_read Flag to show if the missed call log has been read by the user or not.
          *                Used for call log restore of missed calls.
+         * @param redirectionComponentName The {@link ComponentName} of the
+         *      {@code CallRedirectionService} which performed redirection for this call.  Pass in
+         *      {@code null} if no redirection was performed.
          *
          * @result The URI of the call log entry belonging to the user that made or received this
          *        call.  This could be of the shadow provider.  Do not return it to non-system apps,
@@ -604,7 +625,7 @@ public class CallLog {
                 String postDialDigits, String viaNumber, int presentation, int callType,
                 int features, PhoneAccountHandle accountHandle, long start, int duration,
                 Long dataUsage, boolean addForAllUsers, UserHandle userToBeInsertedTo,
-                boolean is_read) {
+                boolean is_read, ComponentName redirectionComponentName) {
             if (VERBOSE_LOG) {
                 Log.v(LOG_TAG, String.format("Add call: number=%s, user=%s, for all=%s",
                         number, userToBeInsertedTo, addForAllUsers));
@@ -656,6 +677,9 @@ public class CallLog {
                 accountId = accountHandle.getId();
             }
 
+            String redirectionComponentString = redirectionComponentName == null ? null
+                    : redirectionComponentName.flattenToString();
+
             ContentValues values = new ContentValues(6);
 
             values.put(NUMBER, number);
@@ -672,6 +696,7 @@ public class CallLog {
             values.put(PHONE_ACCOUNT_COMPONENT_NAME, accountComponentString);
             values.put(PHONE_ACCOUNT_ID, accountId);
             values.put(PHONE_ACCOUNT_ADDRESS, accountAddress);
+            values.put(REDIRECTION_COMPONENT_NAME, redirectionComponentString);
             values.put(NEW, Integer.valueOf(1));
             values.put(ADD_FOR_ALL_USERS, addForAllUsers ? 1 : 0);
 
