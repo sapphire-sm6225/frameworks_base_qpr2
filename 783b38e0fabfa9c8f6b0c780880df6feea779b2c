@@ -94,6 +94,30 @@
     },
     {
       "key": {
+        "uuid": "521159dc_b2e57a83",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-11-21T21:58:42Z",
+      "side": 1,
+      "message": "Oops never mind",
+      "parentUuid": "ff4f210e_3b35142e",
+      "range": {
+        "startLine": 188,
+        "startChar": 30,
+        "endLine": 188,
+        "endChar": 72
+      },
+      "revId": "783b38e0fabfa9c8f6b0c780880df6feea779b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a4d11e7_6d97c3fa",
         "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
         "patchSetId": 1
