@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1bbe19c1_3907bbf5",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-11-21T21:43:18Z",
+      "side": 1,
+      "message": "nit: \"query it from the modem.\"",
+      "range": {
+        "startLine": 153,
+        "startChar": 14,
+        "endLine": 153,
+        "endChar": 36
+      },
+      "revId": "783b38e0fabfa9c8f6b0c780880df6feea779b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "18114cb4_0dd935a8",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-11-21T21:43:18Z",
+      "side": 1,
+      "message": "Looks like this class is missing synchronization, please add",
+      "range": {
+        "startLine": 163,
+        "startChar": 24,
+        "endLine": 163,
+        "endChar": 37
+      },
+      "revId": "783b38e0fabfa9c8f6b0c780880df6feea779b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9cba5025_4bf0f582",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-11-21T21:43:18Z",
+      "side": 1,
+      "message": "These should be synchronized on a lock",
+      "range": {
+        "startLine": 165,
+        "startChar": 8,
+        "endLine": 166,
+        "endChar": 87
+      },
+      "revId": "783b38e0fabfa9c8f6b0c780880df6feea779b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a4d11e7_6d97c3fa",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 259,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-11-21T21:43:18Z",
+      "side": 1,
+      "message": "\"Wrapper function\"",
+      "range": {
+        "startLine": 259,
+        "startChar": 11,
+        "endLine": 259,
+        "endChar": 18
+      },
+      "revId": "783b38e0fabfa9c8f6b0c780880df6feea779b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e25518aa_3bbe085e",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-11-21T21:43:18Z",
+      "side": 1,
+      "message": "The methods that call the ImsConfigImpl should be synchronized on a lock.",
+      "range": {
+        "startLine": 264,
+        "startChar": 35,
+        "endLine": 264,
+        "endChar": 50
+      },
+      "revId": "783b38e0fabfa9c8f6b0c780880df6feea779b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c251e917_1aea8c63",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-11-21T21:43:18Z",
+      "side": 1,
+      "message": "No need to do pre-caching of these settings.",
+      "range": {
+        "startLine": 301,
+        "startChar": 8,
+        "endLine": 310,
+        "endChar": 9
+      },
+      "revId": "783b38e0fabfa9c8f6b0c780880df6feea779b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "63e75784_e1421d42",
+        "filename": "telephony/java/com/android/ims/internal/IImsConfig.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-11-21T21:43:18Z",
+      "side": 1,
+      "message": "Hmm i thought we were not going to do a pre-cache... There is no way to know which ImsManager will start and initialize first.",
+      "range": {
+        "startLine": 130,
+        "startChar": 17,
+        "endLine": 130,
+        "endChar": 32
+      },
+      "revId": "783b38e0fabfa9c8f6b0c780880df6feea779b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
