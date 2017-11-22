@@ -284,6 +284,30 @@
     },
     {
       "key": {
+        "uuid": "343601ce_e14693ca",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-11-22T16:47:06Z",
+      "side": 1,
+      "message": "Oops you are right, I was confusing this get method with the other getProvisionedValue method. The get/setFeatureValue methods do not need locks.",
+      "parentUuid": "f9d10af3_6ecdf00d",
+      "range": {
+        "startLine": 264,
+        "startChar": 35,
+        "endLine": 264,
+        "endChar": 50
+      },
+      "revId": "783b38e0fabfa9c8f6b0c780880df6feea779b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c251e917_1aea8c63",
         "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
         "patchSetId": 1
