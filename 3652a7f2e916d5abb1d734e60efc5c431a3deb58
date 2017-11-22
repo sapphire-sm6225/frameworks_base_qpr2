@@ -165,6 +165,30 @@
     },
     {
       "key": {
+        "uuid": "3fc79c1f_2260ee04",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1127148
+      },
+      "writtenOn": "2017-11-22T22:58:33Z",
+      "side": 1,
+      "message": "Ah, I see. Thanks for the clarification! Please correct me if I\u0027m wrong; to rephrase my understanding: When AOSP Frameworks in Phone process (among other processes) stops having a reference to the ImsConfig Binder, the GC will be correctly able to clear the ImsCongigImplBase\u0027s child class object (implemented by vendor IMS Service).\n\nIs it safe to assume that when Frameworks (and other processes) no longer needs a reference to an ImsConfig Binder, the corresponding IMS Service (implemented by vendor) will already have been unbound from, and subsequently killed?",
+      "parentUuid": "39e9a929_bdbdd588",
+      "range": {
+        "startLine": 304,
+        "startChar": 16,
+        "endLine": 304,
+        "endChar": 27
+      },
+      "revId": "3652a7f2e916d5abb1d734e60efc5c431a3deb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "684da4dc_4f537739",
         "filename": "telephony/java/com/android/ims/ImsConfig.java",
         "patchSetId": 2
