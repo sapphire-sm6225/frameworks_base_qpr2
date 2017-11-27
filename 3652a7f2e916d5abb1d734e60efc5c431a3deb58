@@ -261,6 +261,30 @@
     },
     {
       "key": {
+        "uuid": "4882cc1d_6963e7d6",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-11-27T23:24:47Z",
+      "side": 1,
+      "message": "In the single SIM case, this is what will happen.\n\nIn the MSIM (DSDA) case, we can actually have the case where a carrier ImsService is being used on one slot and the vendor ImsService is being used on the other. If we switch from carrier-\u003evendor ImsService, we need to clean up all of the associated classes from the carrier ImsService when we bring up the vendor ImsService on the other slot.",
+      "parentUuid": "3fc79c1f_2260ee04",
+      "range": {
+        "startLine": 304,
+        "startChar": 16,
+        "endLine": 304,
+        "endChar": 27
+      },
+      "revId": "3652a7f2e916d5abb1d734e60efc5c431a3deb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "684da4dc_4f537739",
         "filename": "telephony/java/com/android/ims/ImsConfig.java",
         "patchSetId": 2
