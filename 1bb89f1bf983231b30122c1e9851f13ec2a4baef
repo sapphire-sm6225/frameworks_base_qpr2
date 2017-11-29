@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a19fea00_4e57e933",
+        "filename": "telephony/java/com/android/ims/ImsConfig.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 629,
+      "author": {
+        "id": 1131078
+      },
+      "writtenOn": "2017-11-29T11:25:27Z",
+      "side": 1,
+      "message": "Who is the client for this broadcast event and who listens to this, I see that the corresponding listener code in Phone.Java is also removed.",
+      "range": {
+        "startLine": 629,
+        "startChar": 9,
+        "endLine": 629,
+        "endChar": 0
+      },
+      "revId": "1bb89f1bf983231b30122c1e9851f13ec2a4baef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
