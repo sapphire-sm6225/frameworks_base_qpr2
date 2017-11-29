@@ -22,6 +22,30 @@
       "revId": "1bb89f1bf983231b30122c1e9851f13ec2a4baef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e82eafcf_3ff29d47",
+        "filename": "telephony/java/com/android/ims/ImsConfig.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 629,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-11-29T17:36:55Z",
+      "side": 1,
+      "message": "We receive this intent in our RCS presence code as well.",
+      "parentUuid": "a19fea00_4e57e933",
+      "range": {
+        "startLine": 629,
+        "startChar": 9,
+        "endLine": 629,
+        "endChar": 0
+      },
+      "revId": "1bb89f1bf983231b30122c1e9851f13ec2a4baef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
