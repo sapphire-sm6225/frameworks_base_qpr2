@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "2fb7cf88_627b1dea",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1127148
+      },
+      "writtenOn": "2017-11-30T23:21:17Z",
+      "side": 1,
+      "message": "We are still discussing internally with the Modem team. An \u0027onProvisioningValueChanged\u0027 callback may be required, as Brad has mentioned.",
+      "parentUuid": "d10cf7ec_a957310b",
+      "range": {
+        "startLine": 153,
+        "startChar": 31,
+        "endLine": 154,
+        "endChar": 34
+      },
+      "revId": "3652a7f2e916d5abb1d734e60efc5c431a3deb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a52bbf47_21fa367a",
         "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
         "patchSetId": 2
