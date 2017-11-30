@@ -4711,7 +4711,8 @@ public class TelephonyManager {
      *   {@link android.Manifest.permission#MODIFY_PHONE_STATE MODIFY_PHONE_STATE}
      * Or the calling app has carrier privileges. @see #hasCarrierPrivileges
      *
-     * @hide
+     * @param subId the id of the subscription to automatically select the network for.
+     *
      * TODO: Add an overload that takes no args.
      */
     public void setNetworkSelectionModeAutomatic(int subId) {
@@ -4767,7 +4768,6 @@ public class TelephonyManager {
      * @param request Contains all the RAT with bands/channels that need to be scanned.
      * @param callback Returns network scan results or errors.
      * @return A NetworkScan obj which contains a callback which can stop the scan.
-     * @hide
      */
     public NetworkScan requestNetworkScan(
             NetworkScanRequest request, TelephonyScanManager.NetworkScanCallback callback) {
@@ -4787,15 +4787,20 @@ public class TelephonyManager {
      *   {@link android.Manifest.permission#MODIFY_PHONE_STATE MODIFY_PHONE_STATE}
      * Or the calling app has carrier privileges. @see #hasCarrierPrivileges
      *
-     * @hide
+     * @param subId the id of the subscription to manually select the network for.
+     * @param operatorNumeric the PLMN of the network to slect.
+     * @param persistSelection whether to save the selected network for future selection.
+     * @return true on success; false on any failure.
+     *
      * TODO: Add an overload that takes no args.
      */
-    public boolean setNetworkSelectionModeManual(int subId, OperatorInfo operator,
+    public boolean setNetworkSelectionModeManual(int subId, String operatorNumeric,
             boolean persistSelection) {
         try {
             ITelephony telephony = getITelephony();
             if (telephony != null)
-                return telephony.setNetworkSelectionModeManual(subId, operator, persistSelection);
+                return telephony.setNetworkSelectionModeManual(
+                        subId, operatorNumeric, persistSelection);
         } catch (RemoteException ex) {
             Rlog.e(TAG, "setNetworkSelectionModeManual RemoteException", ex);
         } catch (NullPointerException ex) {
@@ -4815,7 +4820,6 @@ public class TelephonyManager {
      * @param subId the id of the subscription to set the preferred network type for.
      * @param networkType the preferred network type, defined in RILConstants.java.
      * @return true on success; false on any failure.
-     * @hide
      */
     public boolean setPreferredNetworkType(int subId, int networkType) {
         try {
