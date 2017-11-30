@@ -401,6 +401,30 @@
       "revId": "3652a7f2e916d5abb1d734e60efc5c431a3deb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d8f44959_e58afb78",
+        "filename": "telephony/java/com/android/ims/ImsConfig.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 625,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-11-30T23:56:13Z",
+      "side": 1,
+      "message": "Are you planning on moving this?",
+      "parentUuid": "684da4dc_4f537739",
+      "range": {
+        "startLine": 625,
+        "startChar": 62,
+        "endLine": 625,
+        "endChar": 87
+      },
+      "revId": "3652a7f2e916d5abb1d734e60efc5c431a3deb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
