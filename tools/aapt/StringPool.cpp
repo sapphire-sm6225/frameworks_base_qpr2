@@ -13,7 +13,7 @@
 #include "ResourceTable.h"
 
 // SSIZE: mingw does not have signed size_t == ssize_t.
-#if !defined(_WIN32)
+#if !defined(_WIN32) || defined(__clang__)
 #  define SSIZE(x) x
 #else
 #  define SSIZE(x) (signed size_t)x
