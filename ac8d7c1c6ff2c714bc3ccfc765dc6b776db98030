@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cae36e9a_ddd6da6c",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-12-01T23:43:17Z",
+      "side": 1,
+      "message": "Shouldn\u0027t mention modem here, doesn\u0027t need to be modem configs only.\n\nPerhaps the following:\n\"Updates provisioning value and notifies the framework of the change. Doesn\u0027t call #setProvisionedValue and assumes the result succeeded.\"\n\n\nSame below.",
+      "range": {
+        "startLine": 161,
+        "startChar": 56,
+        "endLine": 161,
+        "endChar": 61
+      },
+      "revId": "ac8d7c1c6ff2c714bc3ccfc765dc6b776db98030",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "417e8617_963c12cc",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-12-01T23:43:17Z",
+      "side": 1,
+      "message": "it\u0027s not obvious that these values are cached (we don\u0027t say that anywhere else in this file).\n\nI would just call it \"updateProvisionedValue\"",
+      "range": {
+        "startLine": 167,
+        "startChar": 22,
+        "endLine": 167,
+        "endChar": 39
+      },
+      "revId": "ac8d7c1c6ff2c714bc3ccfc765dc6b776db98030",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffc173c4_78491eca",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-12-01T23:43:17Z",
+      "side": 1,
+      "message": "private",
+      "range": {
+        "startLine": 195,
+        "startChar": 11,
+        "endLine": 195,
+        "endChar": 17
+      },
+      "revId": "ac8d7c1c6ff2c714bc3ccfc765dc6b776db98030",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bee43885_fcc3ffbf",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-12-01T23:43:17Z",
+      "side": 1,
+      "message": "nit: \u003e 100 char",
+      "range": {
+        "startLine": 368,
+        "startChar": 98,
+        "endLine": 368,
+        "endChar": 101
+      },
+      "revId": "ac8d7c1c6ff2c714bc3ccfc765dc6b776db98030",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
