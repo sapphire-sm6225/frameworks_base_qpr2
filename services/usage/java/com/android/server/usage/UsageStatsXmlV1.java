@@ -79,10 +79,16 @@ final class UsageStatsXmlV1 {
         final UsageStats stats = statsOut.getOrCreateUsageStats(pkg);
 
         // Apply the offset to the beginTime to find the absolute time.
-        stats.mLastTimeUsed = statsOut.beginTime + XmlUtils.readLongAttribute(
-                parser, LAST_TIME_ACTIVE_ATTR);
         stats.mTotalTimeInForeground = XmlUtils.readLongAttribute(parser, TOTAL_TIME_ACTIVE_ATTR);
         stats.mLastEvent = XmlUtils.readIntAttribute(parser, LAST_EVENT_ATTR);
+        // SYSTEM_INTERACTION event's mLastTimeUsed should always be 0L
+        // you can refer to IntervalStats.java#update
+        long lastTimeActive = XmlUtils.readLongAttribute(parser, LAST_TIME_ACTIVE_ATTR);
+        if (lastTimeActive < 0L) {
+            stats.mLastTimeUsed = 0L;
+        } else {
+            stats.mLastTimeUsed = statsOut.beginTime + lastTimeActive;
+        }
         int eventCode;
         while ((eventCode = parser.next()) != XmlPullParser.END_DOCUMENT) {
             final String tag = parser.getName();
