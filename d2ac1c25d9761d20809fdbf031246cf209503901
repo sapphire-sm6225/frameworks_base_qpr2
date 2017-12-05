@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f64cd303_28d69ebf",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-12-05T00:11:35Z",
+      "side": 1,
+      "message": "How about:\n\"The IImsConfig AIDL interface is called by ImsConfig, which may exist in many other processes. ImsConfigImpl access to the configuration parameters may be arbitrarily slow, especially in during initialization, or times when a lot of configuration parameters are being set/get (such as during boot up or SIM card change). By providing a cache in ImsConfigStub, we can speed up access to these configuration parameters, so a query to the ImsConfigImpl does not have to be performed every time.\"",
+      "range": {
+        "startLine": 46,
+        "startChar": 3,
+        "endLine": 47,
+        "endChar": 67
+      },
+      "revId": "d2ac1c25d9761d20809fdbf031246cf209503901",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3cdefe86_973246d1",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-12-05T00:11:35Z",
+      "side": 1,
+      "message": "\"Implements the IImsConfig AIDL interface, which is called by potentially many processes in order to get/set configuration parameters.\"",
+      "range": {
+        "startLine": 188,
+        "startChar": 7,
+        "endLine": 188,
+        "endChar": 44
+      },
+      "revId": "d2ac1c25d9761d20809fdbf031246cf209503901",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d82a228e_5b6a72bf",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-12-05T00:11:35Z",
+      "side": 1,
+      "message": "\"vendor implementation of ImsConfigImplBase API\"",
+      "range": {
+        "startLine": 192,
+        "startChar": 64,
+        "endLine": 192,
+        "endChar": 94
+      },
+      "revId": "d2ac1c25d9761d20809fdbf031246cf209503901",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e190be1d_0de8bdb4",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-12-05T00:11:35Z",
+      "side": 1,
+      "message": "\"value if the set succeeds\"",
+      "range": {
+        "startLine": 193,
+        "startChar": 28,
+        "endLine": 193,
+        "endChar": 33
+      },
+      "revId": "d2ac1c25d9761d20809fdbf031246cf209503901",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
