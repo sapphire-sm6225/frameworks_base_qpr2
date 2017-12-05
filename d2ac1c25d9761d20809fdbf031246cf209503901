@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f65653fe_39b5f15a",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2017-12-05T01:14:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f64cd303_28d69ebf",
+      "range": {
+        "startLine": 46,
+        "startChar": 3,
+        "endLine": 47,
+        "endChar": 67
+      },
+      "revId": "d2ac1c25d9761d20809fdbf031246cf209503901",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3cdefe86_973246d1",
         "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
         "patchSetId": 7
@@ -36,6 +60,30 @@
       "writtenOn": "2017-12-05T00:11:35Z",
       "side": 1,
       "message": "\"Implements the IImsConfig AIDL interface, which is called by potentially many processes in order to get/set configuration parameters.\"",
+      "range": {
+        "startLine": 188,
+        "startChar": 7,
+        "endLine": 188,
+        "endChar": 44
+      },
+      "revId": "d2ac1c25d9761d20809fdbf031246cf209503901",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a941cd95_f5955ff8",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2017-12-05T01:14:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3cdefe86_973246d1",
       "range": {
         "startLine": 188,
         "startChar": 7,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "4d5bed0f_a7c3071c",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2017-12-05T01:14:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d82a228e_5b6a72bf",
+      "range": {
+        "startLine": 192,
+        "startChar": 64,
+        "endLine": 192,
+        "endChar": 94
+      },
+      "revId": "d2ac1c25d9761d20809fdbf031246cf209503901",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e190be1d_0de8bdb4",
         "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
         "patchSetId": 7
@@ -82,6 +154,30 @@
       "writtenOn": "2017-12-05T00:11:35Z",
       "side": 1,
       "message": "\"value if the set succeeds\"",
+      "range": {
+        "startLine": 193,
+        "startChar": 28,
+        "endLine": 193,
+        "endChar": 33
+      },
+      "revId": "d2ac1c25d9761d20809fdbf031246cf209503901",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e33c3fc1_4a373539",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2017-12-05T01:14:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e190be1d_0de8bdb4",
       "range": {
         "startLine": 193,
         "startChar": 28,
