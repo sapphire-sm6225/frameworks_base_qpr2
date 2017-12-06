@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "26f10e04_a543e04c",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-12-06T00:27:02Z",
+      "side": 1,
+      "message": "nit: \"especially during initialization\"",
+      "range": {
+        "startLine": 47,
+        "startChar": 81,
+        "endLine": 48,
+        "endChar": 24
+      },
+      "revId": "4e585dc7c163a2e8f405cab90960a641ec6a05c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7743d144_aaa2f455",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-12-06T00:27:02Z",
+      "side": 1,
+      "message": "Hmm if {get/set}ProvisionedValue is called and the thread  waits for another operation on another thread, that operation on the other thread can not call notifyProvisionedValueChanged, or it will cause a deadlock.\n\nI am not sure if this will ever be an issue, but if it is we will have to be more clever and not lock on the entire methods.\n\nLooks okay for now though",
+      "range": {
+        "startLine": 176,
+        "startChar": 23,
+        "endLine": 176,
+        "endChar": 40
+      },
+      "revId": "4e585dc7c163a2e8f405cab90960a641ec6a05c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
