@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "332404b1_4e70a933",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2017-12-06T02:41:16Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "26f10e04_a543e04c",
+      "range": {
+        "startLine": 47,
+        "startChar": 81,
+        "endLine": 48,
+        "endChar": 24
+      },
+      "revId": "4e585dc7c163a2e8f405cab90960a641ec6a05c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7743d144_aaa2f455",
         "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
         "patchSetId": 8
@@ -36,6 +60,30 @@
       "writtenOn": "2017-12-06T00:27:02Z",
       "side": 1,
       "message": "Hmm if {get/set}ProvisionedValue is called and the thread  waits for another operation on another thread, that operation on the other thread can not call notifyProvisionedValueChanged, or it will cause a deadlock.\n\nI am not sure if this will ever be an issue, but if it is we will have to be more clever and not lock on the entire methods.\n\nLooks okay for now though",
+      "range": {
+        "startLine": 176,
+        "startChar": 23,
+        "endLine": 176,
+        "endChar": 40
+      },
+      "revId": "4e585dc7c163a2e8f405cab90960a641ec6a05c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b94ebe4c_86ecf5e1",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2017-12-06T02:41:16Z",
+      "side": 1,
+      "message": "I see your concern.\nIt actually might be a problem. If we call setProvisionedValue into modem, and modem in the same blocking binder call, calls notifyProvisionedValueChanged (I hope they don\u0027t, but let\u0027s not assume it), seems to me notifyProvisionedValueChanged will happen in a different thread from its original caller, thus has a deadlock... hmm...\n\nA cleaner way is, we have a separate lock just for the caches. And to avoid race condition (get / set called parallelly, get returned oldValue but written into cache ventually), we can have get API only write into cache if it\u0027s not in cache already. Pseudo code:\n\nsetProvisionedValue(key, value){\nmodem.set(key, value);\nsynchronized(lock) {\nupdateCache(key, value);\n}\n}\n\ngetProvisionedValue(key){\nvalue \u003d modem.get(key);\nsynchronized(lock) {\nif (!cache.contains(key))\n    updateCache(value);\n}\n}",
+      "parentUuid": "7743d144_aaa2f455",
       "range": {
         "startLine": 176,
         "startChar": 23,
