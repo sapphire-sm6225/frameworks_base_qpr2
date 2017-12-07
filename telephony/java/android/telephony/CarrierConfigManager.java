@@ -164,6 +164,42 @@ public class CarrierConfigManager {
             KEY_HIDE_CARRIER_NETWORK_SETTINGS_BOOL = "hide_carrier_network_settings_bool";
 
     /**
+     * Flag indicating whether to show all duplicate operators in the available network list.
+     *
+     * If {@code true}, show all operators without merge.
+     * If {@code false}, merge the duplicate operators in the available network list, and the RAT
+     * icons will not be shown even though {@link #KEY_SHOW_RAT_IN_AVAILABLE_NETWORK_LIST_BOOL}
+     * is true.
+     *
+     * @hide
+     */
+    public static final String KEY_SHOW_ALL_DUPLICATE_OPERATORS_IN_AVAILABLE_NETWORK_LIST_BOOL =
+            "show_all_duplicate_operators_in_available_network_list_bool";
+
+    /**
+     * Flag indicating whether to show the accessibility icons like HOME/FORBIDDEN in the
+     * available network list.
+     *
+     * If {@code true}, show accessibility icons base on current operator network state.
+     * If {@code false}, not shown.
+     *
+     * @hide
+     */
+    public static final String KEY_SHOW_ACCESSIBILITY_IN_AVAILABLE_NETWORK_LIST_BOOL =
+            "show_accessibility_in_available_network_list_bool";
+
+    /**
+     * Flag indicating whether to show the RAT icons in the available network list.
+     *
+     * If {@code true}, show RAT icons base on current operator RAT.
+     * If {@code false}, not shown.
+     *
+     * @hide
+     */
+    public static final String KEY_SHOW_RAT_IN_AVAILABLE_NETWORK_LIST_BOOL =
+            "show_rat_in_available_network_list_bool";
+
+    /**
      * Control whether users receive a simplified network settings UI and improved network
      * selection.
      */
@@ -1844,6 +1880,9 @@ public class CarrierConfigManager {
                 });
         sDefaults.putStringArray(KEY_GSM_ROAMING_NETWORKS_STRING_ARRAY, null);
         sDefaults.putStringArray(KEY_GSM_NONROAMING_NETWORKS_STRING_ARRAY, null);
+        sDefaults.putBoolean(KEY_SHOW_ALL_DUPLICATE_OPERATORS_IN_AVAILABLE_NETWORK_LIST_BOOL, false);
+        sDefaults.putBoolean(KEY_SHOW_ACCESSIBILITY_IN_AVAILABLE_NETWORK_LIST_BOOL, false);
+        sDefaults.putBoolean(KEY_SHOW_RAT_IN_AVAILABLE_NETWORK_LIST_BOOL, false);
         sDefaults.putString(KEY_CONFIG_IMS_PACKAGE_OVERRIDE_STRING, null);
         sDefaults.putStringArray(KEY_CDMA_ROAMING_NETWORKS_STRING_ARRAY, null);
         sDefaults.putStringArray(KEY_CDMA_NONROAMING_NETWORKS_STRING_ARRAY, null);

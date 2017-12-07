@@ -18,6 +18,8 @@ package com.android.internal.telephony;
 
 import android.os.Parcel;
 import android.os.Parcelable;
+import android.telephony.ServiceState;
+import android.util.SparseArray;
 
 /**
  * {@hide}
@@ -30,12 +32,52 @@ public class OperatorInfo implements Parcelable {
         FORBIDDEN;
     }
 
+    public enum Rat {
+        TYPE_2G,
+        TYPE_3G,
+        TYPE_LTE,
+        UNDEFINED,
+    }
+
     private String mOperatorAlphaLong;
     private String mOperatorAlphaShort;
     private String mOperatorNumeric;
 
     private State mState = State.UNKNOWN;
+    private boolean mIsHome;
+    private int mRilRat = ServiceState.RIL_RADIO_TECHNOLOGY_UNKNOWN;
 
+    // Stores the mapping of {@code ServiceState#RIL_RADIO_TECHNOLOGY_*}
+    // to {@code Rat#*}
+    private static final SparseArray<Rat> RADIO_TECH_RAT_MAP = new SparseArray<Rat>(19);
+    static{
+        // 2G
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_GSM, Rat.TYPE_2G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_GPRS, Rat.TYPE_2G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_EDGE, Rat.TYPE_2G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_1xRTT, Rat.TYPE_2G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_IS95A, Rat.TYPE_2G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_IS95B, Rat.TYPE_2G);
+
+        // 3G
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_UMTS, Rat.TYPE_3G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_EVDO_0, Rat.TYPE_3G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_EVDO_A, Rat.TYPE_3G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_HSDPA, Rat.TYPE_3G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_HSUPA, Rat.TYPE_3G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_HSPA, Rat.TYPE_3G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_EVDO_B, Rat.TYPE_3G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_EHRPD, Rat.TYPE_3G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_HSPAP, Rat.TYPE_3G);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_TD_SCDMA, Rat.TYPE_3G);
+
+        // LTE
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_LTE, Rat.TYPE_LTE);
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_LTE_CA, Rat.TYPE_LTE);
+
+        // UNDEFINED
+        RADIO_TECH_RAT_MAP.put(ServiceState.RIL_RADIO_TECHNOLOGY_UNKNOWN, Rat.UNDEFINED);
+    }
 
     public String
     getOperatorAlphaLong() {
@@ -52,36 +94,91 @@ public class OperatorInfo implements Parcelable {
         return mOperatorNumeric;
     }
 
+    /**
+     * Get current rilRat
+     * @see {@code ServiceState#RIL_RADIO_TECHNOLOGY_*}
+     *
+     * @return rilRat
+     */
+    public int
+    getRilRat() {
+        return mRilRat;
+    }
+
     public State
     getState() {
         return mState;
     }
 
-    OperatorInfo(String operatorAlphaLong,
-                String operatorAlphaShort,
-                String operatorNumeric,
-                State state) {
-
-        mOperatorAlphaLong = operatorAlphaLong;
-        mOperatorAlphaShort = operatorAlphaShort;
-        mOperatorNumeric = operatorNumeric;
-
-        mState = state;
+    /**
+     * Returns true if the operator is the current network.
+     */
+    public boolean
+    isCurrent() {
+        return mState == State.CURRENT;
     }
 
+    /**
+     * Returns true if the operator is forbidden.
+     */
+    public boolean
+    isForbidden() {
+        return mState == State.FORBIDDEN;
+    }
+
+    /**
+     * Returns true if the operator is in home network.
+     */
+    public boolean
+    isHome() {
+        return mIsHome;
+    }
 
     public OperatorInfo(String operatorAlphaLong,
                 String operatorAlphaShort,
                 String operatorNumeric,
-                String stateString) {
+                State state,
+                int rat,
+                boolean home) {
+        mOperatorAlphaLong = operatorAlphaLong;
+        mOperatorAlphaShort = operatorAlphaShort;
+        mOperatorNumeric = operatorNumeric;
+        mState = state;
+        mRilRat = rat;
+        mIsHome = home;
+    }
+
+    public OperatorInfo(String operatorAlphaLong,
+                String operatorAlphaShort,
+                String operatorNumeric,
+                String stateString,
+                int rat,
+                boolean isHome) {
         this (operatorAlphaLong, operatorAlphaShort,
-                operatorNumeric, rilStateToState(stateString));
+                operatorNumeric, rilStateToState(stateString), rat, isHome);
+    }
+
+    public OperatorInfo(String operatorAlphaLong,
+                        String operatorAlphaShort,
+                        String operatorNumeric,
+                        String stateString) {
+        this (operatorAlphaLong, operatorAlphaShort,
+                operatorNumeric, rilStateToState(stateString),
+                ServiceState.RIL_RADIO_TECHNOLOGY_UNKNOWN, false);
     }
 
     public OperatorInfo(String operatorAlphaLong,
             String operatorAlphaShort,
             String operatorNumeric) {
-        this(operatorAlphaLong, operatorAlphaShort, operatorNumeric, State.UNKNOWN);
+        this(operatorAlphaLong, operatorAlphaShort, operatorNumeric, State.UNKNOWN,
+                ServiceState.RIL_RADIO_TECHNOLOGY_UNKNOWN, false);
+    }
+
+    public OperatorInfo(String operatorAlphaLong,
+                        String operatorAlphaShort,
+                        String operatorNumeric,
+                        int rilRat) {
+        this(operatorAlphaLong, operatorAlphaShort, operatorNumeric, State.UNKNOWN, rilRat, false);
     }
 
     /**
@@ -102,13 +199,25 @@ public class OperatorInfo implements Parcelable {
         }
     }
 
+    /**
+     * Convert rilRat to Rat.
+     * @param rilRat the rat information of operator, valid values as defined by
+     *        {@code ServiceState#RIL_RADIO_TECHNOLOGY_*}
+     *
+     * @return {@code Rat}
+     */
+    public static Rat rilRatToRat(int rilRat) {
+        return RADIO_TECH_RAT_MAP.get(rilRat, Rat.UNDEFINED);
+    }
 
     @Override
     public String toString() {
         return "OperatorInfo " + mOperatorAlphaLong
                 + "/" + mOperatorAlphaShort
                 + "/" + mOperatorNumeric
-                + "/" + mState;
+                + "/" + mState
+                + "/" + mRilRat
+                + "/" + mIsHome;
     }
 
     /**
@@ -134,6 +243,8 @@ public class OperatorInfo implements Parcelable {
         dest.writeString(mOperatorAlphaShort);
         dest.writeString(mOperatorNumeric);
         dest.writeSerializable(mState);
+        dest.writeInt(mRilRat);
+        dest.writeBoolean(mIsHome);
     }
 
     /**
@@ -148,7 +259,9 @@ public class OperatorInfo implements Parcelable {
                         in.readString(), /*operatorAlphaLong*/
                         in.readString(), /*operatorAlphaShort*/
                         in.readString(), /*operatorNumeric*/
-                        (State) in.readSerializable()); /*state*/
+                        (State) in.readSerializable(), /*state*/
+                        in.readInt(),    /*rat*/
+                        in.readBoolean());  /*isHome*/
                 return opInfo;
             }
 
