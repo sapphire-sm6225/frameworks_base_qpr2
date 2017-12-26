@@ -17743,6 +17743,17 @@ public class PackageManagerService extends IPackageManager.Stub
                 return;
             }
 
+            // fail fast if new apk has no dex files
+            if (oldPackage.isSystemApp() && (policyFlags & PackageParser.PARSE_ENFORCE_CODE) != 0) {
+                try {
+                    assertCodePolicy(pkg);
+                } catch (PackageManagerException e) {
+                    res.setError(PackageManager.INSTALL_FAILED_INVALID_APK,
+                            "New package has no code ");
+                    return;
+                }
+            }
+
             // In case of rollback, remember per-user/profile install state
             allUsers = sUserManager.getUserIds();
             installedUsers = ps.queryInstalledUsers(allUsers, true);
