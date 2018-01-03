@@ -47,4 +47,8 @@ interface ISecureElementService {
     boolean[] isNFCEventAllowed(String reader, in byte[] aid,
             in String[] packageNames);
 
+    /**
+     * Factory Resets all the Secure Elements on the device.
+     */
+    void factoryReset();
 }
