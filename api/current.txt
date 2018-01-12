@@ -40735,6 +40735,7 @@ package android.telephony {
     method public int getSimState();
     method public int getSimState(int);
     method public java.lang.String getSubscriberId();
+    method public android.telephony.UiccSlotInfo[] getUiccSlotsInfo();
     method public java.lang.String getVisualVoicemailPackageName();
     method public java.lang.String getVoiceMailAlphaTag();
     method public java.lang.String getVoiceMailNumber();
@@ -40775,6 +40776,7 @@ package android.telephony {
     method public boolean setVoiceMailNumber(java.lang.String, java.lang.String);
     method public deprecated void setVoicemailRingtoneUri(android.telecom.PhoneAccountHandle, android.net.Uri);
     method public deprecated void setVoicemailVibrationEnabled(android.telecom.PhoneAccountHandle, boolean);
+    method public void switchSlots(int[]);
     field public static final java.lang.String ACTION_CONFIGURE_VOICEMAIL = "android.telephony.action.CONFIGURE_VOICEMAIL";
     field public static final java.lang.String ACTION_PHONE_STATE_CHANGED = "android.intent.action.PHONE_STATE";
     field public static final java.lang.String ACTION_RESPOND_VIA_MESSAGE = "android.intent.action.RESPOND_VIA_MESSAGE";
@@ -40865,6 +40867,41 @@ package android.telephony {
     method public void onComplete();
     method public void onError(int);
     method public void onResults(java.util.List<android.telephony.CellInfo>);
+  }
+
+  public class UiccSlotInfo implements android.os.Parcelable {
+    method public int describeContents();
+    method public int getCardId();
+    method public int getCardStateInfo();
+    method public boolean getIsActive();
+    method public boolean getIsEuicc();
+    method public void writeToParcel(android.os.Parcel, int);
+    field public static final int CARD_STATE_INFO_ABSENT = 1; // 0x1
+    field public static final int CARD_STATE_INFO_ERROR = 3; // 0x3
+    field public static final int CARD_STATE_INFO_PRESENT = 2; // 0x2
+    field public static final int CARD_STATE_INFO_RESTRICTED = 4; // 0x4
+    field public static final android.os.Parcelable.Creator<android.telephony.UiccSlotInfo> CREATOR;
+    field public final int cardId;
+    field public final int cardStateInfo;
+    field public final boolean isActive;
+    field public final boolean isEuicc;
+  }
+
+  public static final class UiccSlotInfo.Builder {
+    ctor public UiccSlotInfo.Builder();
+    ctor public UiccSlotInfo.Builder(android.telephony.UiccSlotInfo);
+    method public android.telephony.UiccSlotInfo build();
+    method public android.telephony.UiccSlotInfo.Builder setCardId(int);
+    method public android.telephony.UiccSlotInfo.Builder setCardState(int);
+    method public android.telephony.UiccSlotInfo.Builder setIsActive(boolean);
+    method public android.telephony.UiccSlotInfo.Builder setIsEuicc(boolean);
+    field public int cardId;
+    field public int cardState;
+    field public boolean isActive;
+    field public boolean isEuicc;
+  }
+
+  public static abstract class UiccSlotInfo.CardStateInfo implements java.lang.annotation.Annotation {
   }
 
   public abstract class VisualVoicemailService extends android.app.Service {
