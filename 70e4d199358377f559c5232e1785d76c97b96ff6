@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "30994a7e_cda9f2c2",
+        "filename": "services/core/java/com/android/server/pm/SELinuxMMAC.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1060678
+      },
+      "writtenOn": "2018-01-18T18:13:41Z",
+      "side": 1,
+      "message": "actually ... aren\u0027t we guaranteed that the file will be the new name? this is out on the system partition [as opposed to the vendor partition], so, there shouldn\u0027t be any need to maintain the old name.",
+      "range": {
+        "startLine": 81,
+        "startChar": 0,
+        "endLine": 83,
+        "endChar": 63
+      },
+      "revId": "70e4d199358377f559c5232e1785d76c97b96ff6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
