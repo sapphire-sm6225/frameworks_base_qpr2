@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "26eb8b3a_1ca9ae81",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5839,
+      "author": {
+        "id": 1045544
+      },
+      "writtenOn": "2018-01-18T13:04:38Z",
+      "side": 0,
+      "message": "It seems to me that we want this to stay here because it has a side effect of checking if the caller has USES_ENCRYPTED_STORAGE as early as possible.\n\nBefore this change the caller would get a SecurityException if they tried to call with the wrong permissions. Afterwards they might just get ENCRYPTION_STATUS_UNSUPPORTED back instead.",
+      "range": {
+        "startLine": 5838,
+        "startChar": 0,
+        "endLine": 5839,
+        "endChar": 60
+      },
+      "revId": "b3c2efc6156cb86ae1f8958ee89a8ac404b190df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
