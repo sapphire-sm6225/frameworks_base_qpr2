@@ -22,6 +22,30 @@
       "revId": "b3c2efc6156cb86ae1f8958ee89a8ac404b190df",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e944001b_6e39a9f6",
+        "filename": "services/devicepolicy/java/com/android/server/devicepolicy/DevicePolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5839,
+      "author": {
+        "id": 1059418
+      },
+      "writtenOn": "2018-01-18T23:02:38Z",
+      "side": 0,
+      "message": "+1. Device admin is not supposed to call this method if getStorageEncryptionStatus is ENCRYPTION_STATUS_UNSUPPORTED. So optimizing for this case is not needed.",
+      "parentUuid": "26eb8b3a_1ca9ae81",
+      "range": {
+        "startLine": 5838,
+        "startChar": 0,
+        "endLine": 5839,
+        "endChar": 60
+      },
+      "revId": "b3c2efc6156cb86ae1f8958ee89a8ac404b190df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
