@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4fbc062e_76a7ce2b",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6632,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-19T17:42:19Z",
+      "side": 1,
+      "message": "Might be worth adding:\nThe Android carrier ID is an Android platform-wide identifier for a carrier.\n\nAlso, rather than mentioning the carrier_list.textpb file, it would be helpful to link to a public URL for this file.  You can mention that AOSP maintains carrier ID assignments in that file.",
+      "range": {
+        "startLine": 6632,
+        "startChar": 75,
+        "endLine": 6632,
+        "endChar": 76
+      },
+      "revId": "42159b406a894a9eec1d0d6d516ca9dcb73a1b58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "353ad6ad_ee5fced6",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6635,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-01-19T17:42:19Z",
+      "side": 1,
+      "message": "use the carrier id as an Android platform-wide identifier for carriers.",
+      "range": {
+        "startLine": 6634,
+        "startChar": 80,
+        "endLine": 6635,
+        "endChar": 56
+      },
+      "revId": "42159b406a894a9eec1d0d6d516ca9dcb73a1b58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
