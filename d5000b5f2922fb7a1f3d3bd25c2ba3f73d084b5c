@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "424c4a25_09510cb3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1018371
+      },
+      "writtenOn": "2018-01-19T00:37:56Z",
+      "side": 1,
+      "message": "I don\u0027t know details about what \u003cUCP\u003e[Power] actually means, but\nit looks natural to handle \"Power\" command as a toggle command.\n\nCould you explain why this should be handled as only power \"ON\" command?\nWhy the connected device send \"Power toggle\" command for One Touch Play?\nDoesn\u0027t the connected device have to check the TV\u0027s power status before sending the toggle command?",
+      "range": {
+        "startLine": 12,
+        "startChar": 26,
+        "endLine": 12,
+        "endChar": 56
+      },
+      "revId": "d5000b5f2922fb7a1f3d3bd25c2ba3f73d084b5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
