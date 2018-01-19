@@ -685,7 +685,29 @@ public final class IpSecManager {
             mLocalAddress = localAddress;
             mRemoteAddress = remoteAddress;
             mUnderlyingNetwork = underlyingNetwork;
-            // TODO: Call IpSecService
+
+            try {
+                IpSecTunnelInterfaceResponse result =
+                        mService.createTunnelInterface(localAddress,
+                                                       remoteAddress,
+                                                       underlyingNetwork,
+                                                       new Binder());
+                switch (result.status) {
+                    case Status.OK:
+                        break;
+                    case Status.RESOURCE_UNAVAILABLE:
+                        throw new ResourceUnavailableException(
+                                "No more tunnel interfaces may be allocated by this requester.");
+                    default:
+                        throw new RuntimeException(
+                                "Unknown status returned by IpSecService: " + result.status);
+                }
+                mResourceId = result.resourceId;
+                mInterfaceName = result.interfaceName;
+            } catch (RemoteException e) {
+                throw e.rethrowFromSystemServer();
+            }
+            mCloseGuard.open("constructor");
         }
 
         /**
@@ -697,12 +719,12 @@ public final class IpSecManager {
          */
         @Override
         public void close() {
-            // try {
-            // TODO: Call IpSecService
-            mResourceId = INVALID_RESOURCE_ID;
-            // } catch (RemoteException e) {
-            //    throw e.rethrowFromSystemServer();
-            // }
+            try {
+                mService.deleteTunnelInterface(mResourceId);
+                mResourceId = INVALID_RESOURCE_ID;
+            } catch (RemoteException e) {
+                throw e.rethrowFromSystemServer();
+            }
             mCloseGuard.close();
         }
 
@@ -719,18 +741,23 @@ public final class IpSecManager {
     /**
      * Create a new IpSecTunnelInterface as a local endpoint for tunneled IPsec traffic.
      *
+     * <p>An application that creates tunnels is responsible for cleaning up the tunnel when the
+     * underlying network goes away, and the onLost() callback is received.
+     *
      * @param localAddress The local addres of the tunnel
      * @param remoteAddress The local addres of the tunnel
-     * @param underlyingNetwork the {@link Network} that will carry traffic for this tunnel.
-     *        This network should almost certainly be a network such as WiFi with an L2 address.
+     * @param underlyingNetwork the {@link Network} that will carry traffic for this tunnel. This
+     *     network should almost certainly be a network such as WiFi with an L2 address.
      * @return a new {@link IpSecManager#IpSecTunnelInterface} with the specified properties
      * @throws IOException indicating that the socket could not be opened or bound
      * @throws ResourceUnavailableException indicating that too many encapsulation sockets are open
      * @hide
      */
     @SystemApi
-    public IpSecTunnelInterface createIpSecTunnelInterface(@NonNull InetAddress localAddress,
-            @NonNull InetAddress remoteAddress, @NonNull Network underlyingNetwork)
+    public IpSecTunnelInterface createIpSecTunnelInterface(
+            @NonNull InetAddress localAddress,
+            @NonNull InetAddress remoteAddress,
+            @NonNull Network underlyingNetwork)
             throws ResourceUnavailableException, IOException {
         return new IpSecTunnelInterface(mService, localAddress, remoteAddress, underlyingNetwork);
     }
@@ -750,7 +777,7 @@ public final class IpSecManager {
     @SystemApi
     void applyTunnelModeTransform(IpSecTunnelInterface tunnel, int direction,
             IpSecTransform transform) throws IOException {
-        // TODO: call IpSecService
+        mService.applyTunnelModeTransform(tunnel.mResourceId, direction, transform.mResourceId);
     }
     /**
      * Construct an instance of IpSecManager within an application context.
