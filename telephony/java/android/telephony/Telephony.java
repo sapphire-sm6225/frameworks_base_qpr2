@@ -1135,6 +1135,14 @@ public final class Telephony {
                           "android.provider.action.EXTERNAL_PROVIDER_CHANGE";
 
             /**
+             * Broadcast Action: A "secret code" has been entered in the dialer. Secret codes are
+             * of the form {@code *#*#<code>#*#*}. The intent will have the data URI:
+             *
+             * {@code android_secret_code://<code>}
+             */
+            public static final String SECRET_CODE_ACTION = "android.provider.Telephony.SECRET_CODE";
+
+            /**
              * Read the PDUs out of an {@link #SMS_RECEIVED_ACTION} or a
              * {@link #DATA_SMS_RECEIVED_ACTION} intent.
              *
