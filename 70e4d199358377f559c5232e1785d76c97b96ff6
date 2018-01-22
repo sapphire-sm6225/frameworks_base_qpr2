@@ -70,6 +70,30 @@
       "revId": "70e4d199358377f559c5232e1785d76c97b96ff6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2fc1e87f_7553f554",
+        "filename": "services/core/java/com/android/server/pm/SELinuxMMAC.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1080813
+      },
+      "writtenOn": "2018-01-22T02:59:14Z",
+      "side": 1,
+      "message": ":)",
+      "parentUuid": "d8236751_f7bc850a",
+      "range": {
+        "startLine": 81,
+        "startChar": 0,
+        "endLine": 83,
+        "endChar": 63
+      },
+      "revId": "70e4d199358377f559c5232e1785d76c97b96ff6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
