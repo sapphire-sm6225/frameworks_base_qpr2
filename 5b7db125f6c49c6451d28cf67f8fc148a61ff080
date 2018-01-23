@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "eeda3e97_b4685e20",
+        "filename": "core/java/android/bluetooth/BluetoothSocket.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 685,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2018-01-23T18:10:08Z",
+      "side": 1,
+      "message": "I would prefer we don\u0027t submit that, we already discussed all the connection management some time ago.\n\nIf you absolutely must have such method, please check permission and restrict it to system user only, so only SL4A can access it, plus add a comment explaining it will be removed once we have a proper API for such things in place.",
+      "range": {
+        "startLine": 685,
+        "startChar": 4,
+        "endLine": 685,
+        "endChar": 75
+      },
+      "revId": "5b7db125f6c49c6451d28cf67f8fc148a61ff080",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "72cc9521_07beb5ad",
         "filename": "core/java/android/bluetooth/BluetoothSocket.java",
         "patchSetId": 1
