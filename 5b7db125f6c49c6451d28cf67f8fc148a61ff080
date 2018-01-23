@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "72cc9521_07beb5ad",
+        "filename": "core/java/android/bluetooth/BluetoothSocket.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 686,
+      "author": {
+        "id": 1220282
+      },
+      "writtenOn": "2018-01-23T17:18:50Z",
+      "side": 1,
+      "message": "nit: always use braces.\nhttps://google.github.io/styleguide/javaguide.html#s4.1.1-braces-always-used",
+      "range": {
+        "startLine": 686,
+        "startChar": 29,
+        "endLine": 686,
+        "endChar": 50
+      },
+      "revId": "5b7db125f6c49c6451d28cf67f8fc148a61ff080",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
