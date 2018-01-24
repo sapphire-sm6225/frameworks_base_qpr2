@@ -3650,6 +3650,7 @@ public class ConnectivityServiceTest {
         final TestNetworkCallback genericNetworkCallback = new TestNetworkCallback();
         final TestNetworkCallback wifiNetworkCallback = new TestNetworkCallback();
         final TestNetworkCallback vpnNetworkCallback = new TestNetworkCallback();
+        final TestNetworkCallback defaultNetworkCallback = new TestNetworkCallback();
         final NetworkRequest genericRequest = new NetworkRequest.Builder().build();
         final NetworkRequest wifiRequest = new NetworkRequest.Builder()
                 .addTransportType(TRANSPORT_WIFI).build();
@@ -3658,6 +3659,7 @@ public class ConnectivityServiceTest {
         mCm.registerNetworkCallback(genericRequest, genericNetworkCallback);
         mCm.registerNetworkCallback(wifiRequest, wifiNetworkCallback);
         mCm.registerNetworkCallback(vpnNetworkRequest, vpnNetworkCallback);
+        mCm.registerDefaultNetworkCallback(defaultNetworkCallback);
 
         mWiFiNetworkAgent = new MockNetworkAgent(TRANSPORT_WIFI);
         mWiFiNetworkAgent.connect(false);
@@ -3665,6 +3667,7 @@ public class ConnectivityServiceTest {
         genericNetworkCallback.expectAvailableCallbacksUnvalidated(mWiFiNetworkAgent);
         wifiNetworkCallback.expectAvailableCallbacksUnvalidated(mWiFiNetworkAgent);
         vpnNetworkCallback.assertNoCallback();
+        defaultNetworkCallback.expectAvailableCallbacksUnvalidated(mWiFiNetworkAgent);
 
         // TODO : check callbacks agree with the return value of mCm.getActiveNetwork().
         // Right now this is not possible because establish() is not adequately instrumented
@@ -3679,10 +3682,12 @@ public class ConnectivityServiceTest {
         genericNetworkCallback.expectAvailableCallbacksUnvalidated(vpnNetworkAgent);
         wifiNetworkCallback.assertNoCallback();
         vpnNetworkCallback.expectAvailableCallbacksUnvalidated(vpnNetworkAgent);
+        defaultNetworkCallback.expectAvailableCallbacksUnvalidated(vpnNetworkAgent);
 
         genericNetworkCallback.expectCallback(CallbackState.NETWORK_CAPABILITIES, vpnNetworkAgent);
         vpnNetworkCallback.expectCapabilitiesLike(
                 nc -> nc.appliesToUid(uid) && !nc.appliesToUid(uid + 1), vpnNetworkAgent);
+        defaultNetworkCallback.expectCallback(CallbackState.NETWORK_CAPABILITIES, vpnNetworkAgent);
 
         ranges.clear();
         vpnNetworkAgent.setUids(ranges);
@@ -3690,6 +3695,8 @@ public class ConnectivityServiceTest {
         genericNetworkCallback.expectCallback(CallbackState.LOST, vpnNetworkAgent);
         wifiNetworkCallback.assertNoCallback();
         vpnNetworkCallback.expectCallback(CallbackState.LOST, vpnNetworkAgent);
+        defaultNetworkCallback.expectCallback(CallbackState.NETWORK_CAPABILITIES, vpnNetworkAgent);
+        defaultNetworkCallback.expectAvailableCallbacksUnvalidated(mWiFiNetworkAgent);
 
         ranges.add(new UidRange(uid, uid));
         vpnNetworkAgent.setUids(ranges);
@@ -3697,6 +3704,7 @@ public class ConnectivityServiceTest {
         genericNetworkCallback.expectAvailableCallbacksValidated(vpnNetworkAgent);
         wifiNetworkCallback.assertNoCallback();
         vpnNetworkCallback.expectAvailableCallbacksValidated(vpnNetworkAgent);
+        defaultNetworkCallback.expectAvailableCallbacksUnvalidated(vpnNetworkAgent);
 
         mWiFiNetworkAgent.disconnect();
 
@@ -3709,6 +3717,7 @@ public class ConnectivityServiceTest {
         genericNetworkCallback.expectCallback(CallbackState.LOST, vpnNetworkAgent);
         wifiNetworkCallback.assertNoCallback();
         vpnNetworkCallback.expectCallback(CallbackState.LOST, vpnNetworkAgent);
+        defaultNetworkCallback.expectCallback(CallbackState.LOST, vpnNetworkAgent);
 
         mCm.unregisterNetworkCallback(genericNetworkCallback);
         mCm.unregisterNetworkCallback(wifiNetworkCallback);
