@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b0b4e384_362e21cd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1152864
+      },
+      "writtenOn": "2018-01-29T19:09:14Z",
+      "side": 1,
+      "message": "What are the reasons to add this tag? Note: the @hide tag is more restrictive than @SystemApi.",
+      "range": {
+        "startLine": 7,
+        "startChar": 23,
+        "endLine": 7,
+        "endChar": 55
+      },
+      "revId": "9f20212f57fe61faa12306db1a356a3a1ce80357",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
