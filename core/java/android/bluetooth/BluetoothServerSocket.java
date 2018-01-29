@@ -16,6 +16,7 @@
 
 package android.bluetooth;
 
+import android.annotation.SystemApi;
 import android.os.Handler;
 import android.os.ParcelUuid;
 import android.util.Log;
@@ -208,6 +209,7 @@ public final class BluetoothServerSocket implements Closeable {
      * @return the assigned PSM or LE_PSM value depending on transport
      * @hide
      */
+    @SystemApi
     public int getPsm() {
         return mChannel;
     }
