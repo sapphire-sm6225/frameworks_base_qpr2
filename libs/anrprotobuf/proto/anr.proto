@@ -1,0 +1,52 @@
+//
+// Copyright (C) 2018 The Android Open Source Project
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//      http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+//
+
+syntax = "proto2";
+
+option java_package = "com.android.internal.os.anr";
+
+option optimize_for = LITE_RUNTIME;
+
+package android.anr.proto;
+
+// TODO: String table for dedupe? Complicates parallel collection of stacks.
+
+message ObjectIdentifier {
+  optional int32 hash = 1;
+  optional string type = 2;
+}
+
+message StackFrame {
+  optional string method = 1;
+  optional int32 line = 2;
+  optional string source = 3;
+  optional bool native = 4;
+  optional ObjectIdentifier wait_on = 5;
+  optional ObjectIdentifier blocked_on = 6;
+  repeated ObjectIdentifier locked = 7;
+  // TODO: Implement "sleep on?"
+}
+
+message Thread {
+  optional uint32 tid = 1;
+  optional string name = 2;
+  repeated StackFrame stack = 3;
+}
+
+message Process {
+  optional string name = 1;
+  repeated Thread threads = 2;
+}
