@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "b259b1e1_ce3fb665",
+        "filename": "core/java/android/se/omapi/Session.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2018-02-02T01:29:52Z",
+      "side": 1,
+      "message": "I noticed that I forgot to put \u0027+\u0027.\n\n            } catch (ServiceSpecificException e) {\n                if (e.errorCode \u003d\u003d SEService.IO_ERROR) {\n                    throw new IOException(e.getMessage());\n                } else if (e.errorCode \u003d\u003d SEService.NO_SUCH_ELEMENT_ERROR) {\n                    throw new NoSuchElementException(e.getMessage());\n -              } else {\n -                  throw new IllegalStateException(e.getMessage());\n                }\n +              throw new IllegalStateException(e.getMessage());\n            } catch (RemoteException e) {\n\nSo, my expectation was like this;\n\n            } catch (ServiceSpecificException e) {\n                if (e.errorCode \u003d\u003d SEService.IO_ERROR) {\n                    throw new IOException(e.getMessage());\n                } else if (e.errorCode \u003d\u003d SEService.NO_SUCH_ELEMENT_ERROR) {\n                    throw new NoSuchElementException(e.getMessage());\n                }\n                throw new IllegalStateException(e.getMessage());\n            } catch (RemoteException e) {\n\nit is a trivial thing anyway, of course it is okay go with the present code.",
+      "parentUuid": "afce6e31_f40abdb6",
+      "range": {
+        "startLine": 216,
+        "startChar": 16,
+        "endLine": 216,
+        "endChar": 24
+      },
+      "revId": "816a05340083d867804671f473d329bf7eed762a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eadd66aa_4ae17284",
         "filename": "core/java/android/se/omapi/Session.java",
         "patchSetId": 1
