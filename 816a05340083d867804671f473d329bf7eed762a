@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c1897d5a_736d72a5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-02-02T01:25:19Z",
+      "side": 1,
+      "message": "Yes I was receiving the exceptions. :)",
+      "parentUuid": "4ee0b6df_380dceba",
+      "range": {
+        "startLine": 14,
+        "startChar": 6,
+        "endLine": 14,
+        "endChar": 48
+      },
+      "revId": "816a05340083d867804671f473d329bf7eed762a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6396c105_cd548c35",
         "filename": "core/java/android/se/omapi/Session.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2018-02-02T01:16:35Z",
       "side": 1,
       "message": "We can simplify the code structure a little more.\n\n            } catch (ServiceSpecificException e) {\n                if (e.errorCode \u003d\u003d SEService.IO_ERROR) {\n                    throw new IOException(e.getMessage());\n                } else if (e.errorCode \u003d\u003d SEService.NO_SUCH_ELEMENT_ERROR) {\n                    throw new NoSuchElementException(e.getMessage());\n -              } else {\n -                  throw new IllegalStateException(e.getMessage());\n                }\n                throw new IllegalStateException(e.getMessage());\n            } catch (RemoteException e) {",
+      "range": {
+        "startLine": 216,
+        "startChar": 16,
+        "endLine": 216,
+        "endChar": 24
+      },
+      "revId": "816a05340083d867804671f473d329bf7eed762a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "afce6e31_f40abdb6",
+        "filename": "core/java/android/se/omapi/Session.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1041663
+      },
+      "writtenOn": "2018-02-02T01:25:19Z",
+      "side": 1,
+      "message": "if (e.errorCode \u003d\u003d SEService.IO_ERROR) {\n     throw new IOException(e.getMessage());\n} else if (e.errorCode \u003d\u003d SEService.NO_SUCH_ELEMENT_ERROR) {\n     throw new NoSuchElementException(e.getMessage());\n}\nThis wouldn\u0027t compile because you aren\u0027t returning anything if service specific specification was thrown but didn\u0027t match any error codes.\n\nif (e.errorCode \u003d\u003d SEService.IO_ERROR) {\n     throw new IOException(e.getMessage());\n} else {\n     throw new NoSuchElementException(e.getMessage());\n} \nI specifically wanted to check which error codes were thrown, in case there are new additions in the future, any other error code shouldn\u0027t get passed as a NoSuchElementException or IOException",
+      "parentUuid": "6396c105_cd548c35",
       "range": {
         "startLine": 216,
         "startChar": 16,
