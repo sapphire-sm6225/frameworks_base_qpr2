@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4ee0b6df_380dceba",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2018-02-02T01:16:35Z",
+      "side": 1,
+      "message": "You could successfully receive ServiceSpecificException thrown from SecureElement application, right? If so, there is something wrong in my test build :p",
+      "range": {
+        "startLine": 14,
+        "startChar": 6,
+        "endLine": 14,
+        "endChar": 48
+      },
+      "revId": "816a05340083d867804671f473d329bf7eed762a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6396c105_cd548c35",
+        "filename": "core/java/android/se/omapi/Session.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2018-02-02T01:16:35Z",
+      "side": 1,
+      "message": "We can simplify the code structure a little more.\n\n            } catch (ServiceSpecificException e) {\n                if (e.errorCode \u003d\u003d SEService.IO_ERROR) {\n                    throw new IOException(e.getMessage());\n                } else if (e.errorCode \u003d\u003d SEService.NO_SUCH_ELEMENT_ERROR) {\n                    throw new NoSuchElementException(e.getMessage());\n -              } else {\n -                  throw new IllegalStateException(e.getMessage());\n                }\n                throw new IllegalStateException(e.getMessage());\n            } catch (RemoteException e) {",
+      "range": {
+        "startLine": 216,
+        "startChar": 16,
+        "endLine": 216,
+        "endChar": 24
+      },
+      "revId": "816a05340083d867804671f473d329bf7eed762a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eadd66aa_4ae17284",
+        "filename": "core/java/android/se/omapi/Session.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2018-02-02T01:16:35Z",
+      "side": 1,
+      "message": "We can simplify the code structure a little more.\n\n            } catch (ServiceSpecificException e) {\n                if (e.errorCode \u003d\u003d SEService.IO_ERROR) {\n                    throw new IOException(e.getMessage());\n                } else if (e.errorCode \u003d\u003d SEService.NO_SUCH_ELEMENT_ERROR) {\n                    throw new NoSuchElementException(e.getMessage());\n -              } else {\n -                  throw new IllegalStateException(e.getMessage());\n                }\n                throw new IllegalStateException(e.getMessage());\n            } catch (RemoteException e) {",
+      "range": {
+        "startLine": 328,
+        "startChar": 16,
+        "endLine": 328,
+        "endChar": 24
+      },
+      "revId": "816a05340083d867804671f473d329bf7eed762a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
