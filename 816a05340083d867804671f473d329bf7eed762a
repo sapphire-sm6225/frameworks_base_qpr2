@@ -120,6 +120,29 @@
     },
     {
       "key": {
+        "uuid": "c32dac4c_b6ce3794",
+        "filename": "core/java/android/se/omapi/Session.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2018-02-02T05:34:44Z",
+      "side": 1,
+      "message": "This is not related to ServiceSpecificException,\nbut let me put my question regarding how to handle the following requirement.\n\n    6.2.7 Class: Session\n    (f) Method: Channel openBasicChannel(byte[] aid, byte P2)\n    ...\n    It is recommended for the UICC to reject the opening of the basic channel\n    to a specific applet, by always answering null to such a request.\n\nI found this code which checks if the target secure element is \"SIM\" in the API layer\nthough I thought that such things related to the specific secure element type\nshould be implemented in the specific SE HAL.\n\nI will upload a commit with the following change if it is suitable fro your design.\n\n      public @Nullable Channel openBasicChannel(byte[] aid, byte p2) throws IOException {\n +\n +        if (mReader.getName().startsWith(\"SIM\")) {\n +            Log.e(TAG, \"Reject the opening of the basic channel to \" + mReader.getName());\n +            return null;\n +        }\n +\n          if (!mService.isConnected()) {\n              throw new IllegalStateException(\"service not connected to system\");\n          }",
+      "range": {
+        "startLine": 305,
+        "startChar": 31,
+        "endLine": 305,
+        "endChar": 48
+      },
+      "revId": "816a05340083d867804671f473d329bf7eed762a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eadd66aa_4ae17284",
         "filename": "core/java/android/se/omapi/Session.java",
         "patchSetId": 1
