@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bc7782e0_a7833a1b",
+        "filename": "core/java/android/bluetooth/BluetoothSocket.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 685,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2018-02-03T00:21:52Z",
+      "side": 1,
+      "message": "on second though, I would recommend this function to be:\nmaxOutTxDataLength() with no parameters.\n\nNo java app know about size of buffers in controller, and their size should be used to decide what value should be used here. Therefore I suggest stack internally picking proper value.",
+      "range": {
+        "startLine": 685,
+        "startChar": 16,
+        "endLine": 685,
+        "endChar": 33
+      },
+      "revId": "f6460df0208ead57f4d5c5dc7b87090b0c6b0137",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
