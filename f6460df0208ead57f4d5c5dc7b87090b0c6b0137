@@ -22,6 +22,29 @@
       "revId": "f6460df0208ead57f4d5c5dc7b87090b0c6b0137",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4b48654d_4c5c09b5",
+        "filename": "core/java/android/bluetooth/BluetoothSocket.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 685,
+      "author": {
+        "id": 1058798
+      },
+      "writtenOn": "2018-02-03T01:04:25Z",
+      "side": 1,
+      "message": "\"requestMaximumTxDataLength()\" leave a note to indicate this is for testing only at the moment.",
+      "range": {
+        "startLine": 685,
+        "startChar": 16,
+        "endLine": 685,
+        "endChar": 33
+      },
+      "revId": "f6460df0208ead57f4d5c5dc7b87090b0c6b0137",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
