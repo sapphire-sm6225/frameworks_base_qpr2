@@ -93,6 +93,30 @@
       "revId": "f6460df0208ead57f4d5c5dc7b87090b0c6b0137",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "397abe59_1a62e6d9",
+        "filename": "core/java/android/bluetooth/BluetoothSocket.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 685,
+      "author": {
+        "id": 1152864
+      },
+      "writtenOn": "2018-02-05T18:48:17Z",
+      "side": 1,
+      "message": "Done. Not 100% sure of your comment but the lower layer in system/bt is using this particular CL.",
+      "parentUuid": "067caf25_444723fd",
+      "range": {
+        "startLine": 685,
+        "startChar": 16,
+        "endLine": 685,
+        "endChar": 33
+      },
+      "revId": "f6460df0208ead57f4d5c5dc7b87090b0c6b0137",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
