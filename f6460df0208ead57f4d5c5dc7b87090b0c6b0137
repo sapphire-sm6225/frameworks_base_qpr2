@@ -69,6 +69,30 @@
       "revId": "f6460df0208ead57f4d5c5dc7b87090b0c6b0137",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "067caf25_444723fd",
+        "filename": "core/java/android/bluetooth/BluetoothSocket.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 685,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2018-02-05T16:37:03Z",
+      "side": 1,
+      "message": "Stanley, you might need this one to implement it properly on lower layers:\nhttps://android-review.googlesource.com/#/c/platform/system/bt/+/607516/",
+      "parentUuid": "4b48654d_4c5c09b5",
+      "range": {
+        "startLine": 685,
+        "startChar": 16,
+        "endLine": 685,
+        "endChar": 33
+      },
+      "revId": "f6460df0208ead57f4d5c5dc7b87090b0c6b0137",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
