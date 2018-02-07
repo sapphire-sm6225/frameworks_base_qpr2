@@ -253,12 +253,12 @@ public class NetdEventListenerService extends INetdEventListener.Stub {
     }
 
     @Override
-    public synchronized void onTcpSocketStatsEvent(int[] networkIds,
-            int[] sentPackets, int[] lostPackets, int[] rttsUs, int[] sentAckDiffsMs) {
+    public synchronized void onTcpSocketStatsEvent(int[] networkIds, int[] nSockets,
+            long[] sentPackets, long[] lostPackets, long[] rttsUs, long[] lastSentTimesMs) {
         if (networkIds.length != sentPackets.length
                 || networkIds.length != lostPackets.length
                 || networkIds.length != rttsUs.length
-                || networkIds.length != sentAckDiffsMs.length) {
+                || networkIds.length != lastSentTimesMs.length) {
             Log.e(TAG, "Mismatched lengths of TCP socket stats data arrays");
             return;
         }
@@ -266,12 +266,13 @@ public class NetdEventListenerService extends INetdEventListener.Stub {
         long timestamp = System.currentTimeMillis();
         for (int i = 0; i < networkIds.length; i++) {
             int netId = networkIds[i];
-            int sent = sentPackets[i];
-            int lost = lostPackets[i];
-            int rttUs = rttsUs[i];
-            int sentAckDiffMs = sentAckDiffsMs[i];
+            int nSocket = nSockets[i];
+            long sent = sentPackets[i];
+            long lost = lostPackets[i];
+            long rttUs = rttsUs[i];
+            long lastSentMs = lastSentTimesMs[i];
             getMetricsForNetwork(timestamp, netId)
-                    .addTcpStatsResult(sent, lost, rttUs, sentAckDiffMs);
+                    .addTcpStatsResult(nSocket, sent, lost, rttUs, lastSentMs);
         }
     }
 

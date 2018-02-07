@@ -69,6 +69,8 @@ public class NetworkMetrics {
         Summary s = pendingSummary;
         pendingSummary = null;
         if (s != null) {
+            s.tcpLossRate.subtract(summary.tcpLossRate);
+            // s.tcpLossRate is now the diff of lost/sent counters w.r.t the previous snapshot.
             summary.merge(s);
         }
         return s;
@@ -97,10 +99,18 @@ public class NetworkMetrics {
     }
 
     /** Accumulate a single netd sock_diag poll result reported by netd. */
-    public void addTcpStatsResult(int sent, int lost, int rttUs, int sentAckDiffMs) {
+    public void addTcpStatsResult(int nSockets, long sent, long lost, long rttUs, long lastSentMs) {
+        if (nSockets == 0) {
+            return;
+        }
+        // sock_diag counters are absolute totals: reset and replace previous counter values
+        pendingSummary.tcpLossRate.reset();
+        // sock_diag rttUs is already smoothed by kernel: reset and replace previous value.
+        pendingSummary.tcpLossRate.reset();
+
         pendingSummary.tcpLossRate.count(lost, sent);
-        pendingSummary.roundTripTimeUs.count(rttUs);
-        pendingSummary.sentAckTimeDiffenceMs.count(sentAckDiffMs);
+        pendingSummary.roundTripTimeUs.count(rttUs, nSockets);
+        pendingSummary.sentAckTimeDiffenceMs.count(lastSentMs, nSockets);
     }
 
     /** Represents running sums for dns and connect average error counts and average latencies. */
@@ -121,7 +131,7 @@ public class NetworkMetrics {
         // TCP averaged microsecond round-trip-time stats collected from Netlink sock_diag.
         public final Metrics roundTripTimeUs = new Metrics();
         // TCP stats collected from Netlink sock_diag that averages millisecond per-socket
-        // differences between last packet sent timestamp and last ack received timestamp.
+        // durations since the last packet sent when an ack is expected to comeback.
         public final Metrics sentAckTimeDiffenceMs = new Metrics();
 
         public Summary(int netId, long transports) {
@@ -162,7 +172,13 @@ public class NetworkMetrics {
     static class Metrics {
         public double sum;
         public double max = Double.MIN_VALUE;
-        public int count;
+        public long count;
+
+        void reset() {
+            sum = 0;
+            max = Double.MIN_VALUE;
+            count = 0;
+        }
 
         void merge(Metrics that) {
             this.count += that.count;
@@ -170,11 +186,16 @@ public class NetworkMetrics {
             this.max = Math.max(this.max, that.max);
         }
 
+        void subtract(Metrics reference) {
+            this.count -= reference.count;
+            this.sum -= reference.sum;
+        }
+
         void count(double value) {
             count(value, 1);
         }
 
-        void count(double value, int subcount) {
+        void count(double value, long subcount) {
             count += subcount;
             sum += value;
             max = Math.max(max, value);
