@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a00e147b_d26e327b",
+        "filename": "telephony/java/android/telephony/MbmsDownloadSession.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-02-21T01:09:58Z",
+      "side": 1,
+      "message": "private, but changed for consistency",
+      "parentUuid": "77665e22_5e27852c",
+      "range": {
+        "startLine": 239,
+        "startChar": 41,
+        "endLine": 239,
+        "endChar": 49
+      },
+      "revId": "d8bad260faa8dda7bcf3c4c288a5f418adf2604a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "537511dd_448d13ef",
         "filename": "telephony/java/android/telephony/MbmsStreamingSession.java",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2018-02-20T21:00:51Z",
       "side": 1,
       "message": "nit:reorder",
+      "range": {
+        "startLine": 92,
+        "startChar": 49,
+        "endLine": 92,
+        "endChar": 57
+      },
+      "revId": "d8bad260faa8dda7bcf3c4c288a5f418adf2604a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fe5862b7_39ed5d28",
+        "filename": "telephony/java/android/telephony/MbmsStreamingSession.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-02-21T01:09:58Z",
+      "side": 1,
+      "message": "private, but changed for consistency",
+      "parentUuid": "537511dd_448d13ef",
       "range": {
         "startLine": 92,
         "startChar": 49,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "70b78d34_a80f6dd1",
+        "filename": "telephony/java/android/telephony/MbmsStreamingSession.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-02-21T01:09:58Z",
+      "side": 1,
+      "message": "yup",
+      "parentUuid": "ee62eb26_6a826545",
+      "range": {
+        "startLine": 123,
+        "startChar": 41,
+        "endLine": 123,
+        "endChar": 49
+      },
+      "revId": "d8bad260faa8dda7bcf3c4c288a5f418adf2604a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e11a6bbf_0895662b",
         "filename": "telephony/java/android/telephony/mbms/DownloadRequest.java",
         "patchSetId": 2
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "60239046_5594b71f",
+        "filename": "telephony/java/android/telephony/mbms/DownloadRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-02-21T01:09:58Z",
+      "side": 1,
+      "message": "That gets checked when the client app calls download() -- validity also depends on it being in the same FS as the temp file root, and we don\u0027t want to make it a hard requirement that that gets set before download() gets called.",
+      "parentUuid": "e11a6bbf_0895662b",
+      "range": {
+        "startLine": 161,
+        "startChar": 41,
+        "endLine": 161,
+        "endChar": 64
+      },
+      "revId": "d8bad260faa8dda7bcf3c4c288a5f418adf2604a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "66d00f3f_11b3f3d9",
         "filename": "telephony/java/android/telephony/mbms/InternalDownloadStateCallback.java",
         "patchSetId": 2
@@ -105,6 +201,30 @@
       "writtenOn": "2018-02-20T21:00:51Z",
       "side": 1,
       "message": "nit: change order",
+      "range": {
+        "startLine": 32,
+        "startChar": 76,
+        "endLine": 32,
+        "endChar": 84
+      },
+      "revId": "d8bad260faa8dda7bcf3c4c288a5f418adf2604a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "493eb01d_ee97ff92",
+        "filename": "telephony/java/android/telephony/mbms/InternalDownloadStateCallback.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2018-02-21T01:09:58Z",
+      "side": 1,
+      "message": "it\u0027s @hide",
+      "parentUuid": "66d00f3f_11b3f3d9",
       "range": {
         "startLine": 32,
         "startChar": 76,
