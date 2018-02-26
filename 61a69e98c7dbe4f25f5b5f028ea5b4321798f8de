@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0440f272_4a4e53c1",
+        "filename": "core/java/android/net/IpPrefix.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-26T10:35:28Z",
+      "side": 1,
+      "message": "Also say that this returns true if the prefixes are the same?",
+      "range": {
+        "startLine": 191,
+        "startChar": 80,
+        "endLine": 191,
+        "endChar": 81
+      },
+      "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a2b39f50_f4e36568",
+        "filename": "core/java/android/net/IpPrefix.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-26T10:35:28Z",
+      "side": 1,
+      "message": "Consider Integer.compare, though I\u0027m not sure it would improve readability. I suppose you could do something like:\n\n    if (p1len !\u003d p2len) {\n        return Integer.compare(p1len, p2len);\n    }\n\nbut it might not be better.",
+      "range": {
+        "startLine": 256,
+        "startChar": 0,
+        "endLine": 257,
+        "endChar": 44
+      },
+      "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8c8f619f_6fb33d57",
+        "filename": "core/java/android/net/IpPrefix.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-26T10:35:28Z",
+      "side": 1,
+      "message": "If the prefixes are a different length, then they\u0027re different address families (e.g., IPv4 vs. IPv6) and we should not compare the contents at all. Maybe add a check at the top of the function?",
+      "range": {
+        "startLine": 260,
+        "startChar": 32,
+        "endLine": 260,
+        "endChar": 78
+      },
+      "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7194d560_9430f2e8",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 866,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-26T10:35:28Z",
+      "side": 1,
+      "message": "Nit: I\u0027d prefer if this was lowercase, since it\u0027s lowercase in the actual name (IPv4).",
+      "range": {
+        "startLine": 866,
+        "startChar": 28,
+        "endLine": 866,
+        "endChar": 29
+      },
+      "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7b346fb2_1596e9f5",
+        "filename": "tests/net/java/android/net/IpPrefixTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-26T10:35:28Z",
+      "side": 1,
+      "message": "Nit: while correct, I\u0027m not sure if this is a good example? I think it would equally be true that \"1.2.3.4/8\" contains \"1.254.12.9/8\". Not sure what to do about this. Perhaps nothing. Perhaps add that as example as well?",
+      "range": {
+        "startLine": 261,
+        "startChar": 8,
+        "endLine": 261,
+        "endChar": 88
+      },
+      "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "07e15c06_fa9f9be5",
+        "filename": "tests/net/java/android/net/IpPrefixTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-02-26T10:35:28Z",
+      "side": 1,
+      "message": "Fix long lines.",
+      "range": {
+        "startLine": 279,
+        "startChar": 76,
+        "endLine": 279,
+        "endChar": 120
+      },
+      "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
