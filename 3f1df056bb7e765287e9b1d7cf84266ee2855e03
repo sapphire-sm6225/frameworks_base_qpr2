@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "98889547_3893e1f4",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 994,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2018-03-01T20:19:15Z",
+      "side": 1,
+      "message": "nit: I think it would be more precise to say that this boolean controls whether to always use #KEY_CARRIER_NAME_STRING from the carrier app, even if the SPN is otherwise available. Otherwise the key is still used, but only if the SPN is unavailable.",
+      "revId": "3f1df056bb7e765287e9b1d7cf84266ee2855e03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
