@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b7b80cc7_425faffc",
+        "filename": "core/java/android/net/IpPrefix.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-01T03:44:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0440f272_4a4e53c1",
+      "range": {
+        "startLine": 191,
+        "startChar": 80,
+        "endLine": 191,
+        "endChar": 81
+      },
+      "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a2b39f50_f4e36568",
         "filename": "core/java/android/net/IpPrefix.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4e33dce8_6fec87d5",
+        "filename": "core/java/android/net/IpPrefix.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-01T03:44:34Z",
+      "side": 1,
+      "message": "Hmmm. The if makes me prefer the current version.",
+      "parentUuid": "a2b39f50_f4e36568",
+      "range": {
+        "startLine": 256,
+        "startChar": 0,
+        "endLine": 257,
+        "endChar": 44
+      },
+      "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "888e6cc5_244ddf14",
+        "filename": "core/java/android/net/IpPrefix.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-01T03:44:34Z",
+      "side": 1,
+      "message": "Not accurate : 0.0.0.0/8 has a different length from 0.0.0.0/16 (8 vs 16). That being said the spirit of the comment is sound, and comparing length of v4 vs v6 prefixes does not make sense so we should indeed add a check at the top of the function. Done and made it so IPv4 prefixes are always \u003c IPv6 prefixes.",
+      "parentUuid": "8c8f619f_6fb33d57",
+      "range": {
+        "startLine": 260,
+        "startChar": 32,
+        "endLine": 260,
+        "endChar": 78
+      },
+      "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7194d560_9430f2e8",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 1
@@ -91,6 +163,30 @@
       "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "794e4025_854a9458",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 866,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-01T03:44:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7194d560_9430f2e8",
+      "range": {
+        "startLine": 866,
+        "startChar": 28,
+        "endLine": 866,
+        "endChar": 29
+      },
+      "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "11c6bb5d_83be5c0b",
+        "filename": "tests/net/java/android/net/IpPrefixTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-01T03:44:34Z",
+      "side": 1,
+      "message": "Done by adding that example.",
+      "parentUuid": "7b346fb2_1596e9f5",
+      "range": {
+        "startLine": 261,
+        "startChar": 8,
+        "endLine": 261,
+        "endChar": 88
+      },
+      "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "07e15c06_fa9f9be5",
         "filename": "tests/net/java/android/net/IpPrefixTest.java",
         "patchSetId": 1
@@ -137,6 +257,30 @@
       "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e6d130c6_e1f47a41",
+        "filename": "tests/net/java/android/net/IpPrefixTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-01T03:44:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "07e15c06_fa9f9be5",
+      "range": {
+        "startLine": 279,
+        "startChar": 76,
+        "endLine": 279,
+        "endChar": 120
+      },
+      "revId": "61a69e98c7dbe4f25f5b5f028ea5b4321798f8de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
