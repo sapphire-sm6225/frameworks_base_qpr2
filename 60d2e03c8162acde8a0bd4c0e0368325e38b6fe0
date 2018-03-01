@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "25d3169b_a1e4ced4",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2018-03-01T07:21:54Z",
+      "side": 1,
+      "message": "Couldn\u0027t we make the function throw an IllegalArgumentException if one of the prefixes is IPv6?",
+      "range": {
+        "startLine": 422,
+        "startChar": 0,
+        "endLine": 423,
+        "endChar": 59
+      },
+      "revId": "60d2e03c8162acde8a0bd4c0e0368325e38b6fe0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
