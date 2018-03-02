@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "8ba9665f_06a23b4b",
+        "filename": "tests/net/java/android/net/ip/IpManagerTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-03-02T14:13:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2c6f7685_805403e4",
+      "range": {
+        "startLine": 98,
+        "startChar": 4,
+        "endLine": 98,
+        "endChar": 19
+      },
+      "revId": "ea3243ed922bcba3a7af6f9b898760c91fbe6e05",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bef237b3_844bafff",
         "filename": "tests/net/java/android/net/ip/IpManagerTest.java",
         "patchSetId": 3
@@ -36,6 +60,30 @@
       "writtenOn": "2018-03-02T13:29:14Z",
       "side": 1,
       "message": "Very optional and subject to your taste but for local readability (and possible future extensibility) I\u0027d favor passing the members as arguments to this function.",
+      "range": {
+        "startLine": 122,
+        "startChar": 34,
+        "endLine": 122,
+        "endChar": 50
+      },
+      "revId": "ea3243ed922bcba3a7af6f9b898760c91fbe6e05",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "47d03e93_cc5c36a7",
+        "filename": "tests/net/java/android/net/ip/IpManagerTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-03-02T14:13:46Z",
+      "side": 1,
+      "message": "A few thoughts.\n\n(1) If we add more dependencies it might start to get unwieldy.\n\n(2) As of right now, calling this captures a reference to these variables at the time the call is made (i.e. basically the same).\n\n(3) Currently the function call is short (and doesn\u0027t yet cause any wrapping :-).",
+      "parentUuid": "bef237b3_844bafff",
       "range": {
         "startLine": 122,
         "startChar": 34,
@@ -68,6 +116,30 @@
       "revId": "ea3243ed922bcba3a7af6f9b898760c91fbe6e05",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9bb85ab5_18df5e2f",
+        "filename": "tests/net/java/android/net/ip/IpManagerTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-03-02T14:13:46Z",
+      "side": 1,
+      "message": "Very much so!",
+      "parentUuid": "45dd518d_b7ecd188",
+      "range": {
+        "startLine": 168,
+        "startChar": 11,
+        "endLine": 168,
+        "endChar": 17
+      },
+      "revId": "ea3243ed922bcba3a7af6f9b898760c91fbe6e05",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
