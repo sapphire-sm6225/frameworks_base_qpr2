@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2c6f7685_805403e4",
+        "filename": "tests/net/java/android/net/ip/IpManagerTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-02T13:29:14Z",
+      "side": 1,
+      "message": "private ?",
+      "range": {
+        "startLine": 98,
+        "startChar": 4,
+        "endLine": 98,
+        "endChar": 19
+      },
+      "revId": "ea3243ed922bcba3a7af6f9b898760c91fbe6e05",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bef237b3_844bafff",
+        "filename": "tests/net/java/android/net/ip/IpManagerTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-02T13:29:14Z",
+      "side": 1,
+      "message": "Very optional and subject to your taste but for local readability (and possible future extensibility) I\u0027d favor passing the members as arguments to this function.",
+      "range": {
+        "startLine": 122,
+        "startChar": 34,
+        "endLine": 122,
+        "endChar": 50
+      },
+      "revId": "ea3243ed922bcba3a7af6f9b898760c91fbe6e05",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "45dd518d_b7ecd188",
+        "filename": "tests/net/java/android/net/ip/IpManagerTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-02T13:29:14Z",
+      "side": 1,
+      "message": "Forgot to uncomment ?",
+      "range": {
+        "startLine": 168,
+        "startChar": 11,
+        "endLine": 168,
+        "endChar": 17
+      },
+      "revId": "ea3243ed922bcba3a7af6f9b898760c91fbe6e05",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
