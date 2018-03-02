@@ -22,6 +22,30 @@
       "revId": "60d2e03c8162acde8a0bd4c0e0368325e38b6fe0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "290c8e35_fe1ec5d2",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-03-02T07:33:11Z",
+      "side": 1,
+      "message": "Difficult to be sure what the right call is. An exception in the system server is rarely a good idea. Lorenzo pointed out that as is, this is only called by code that is guaranteed to never get this wrong, and the name of the methods are extremely explicit and frankly difficult to get wrong.\n\nAdded a wtf as a tradeoff. At least that means if it ever happens in the field we\u0027ll see logs bubbling up.",
+      "parentUuid": "25d3169b_a1e4ced4",
+      "range": {
+        "startLine": 422,
+        "startChar": 0,
+        "endLine": 423,
+        "endChar": 59
+      },
+      "revId": "60d2e03c8162acde8a0bd4c0e0368325e38b6fe0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
