@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "410cf6d7_8264a7df",
+        "filename": "services/net/java/android/net/ip/IpClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 622,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-03-05T06:22:21Z",
+      "side": 1,
+      "message": "I wonder if we should throw if the caller passes in null? An exception with a clear stack trace might be easier to diagnose than an asynchronous failure message.",
+      "range": {
+        "startLine": 622,
+        "startChar": 23,
+        "endLine": 622,
+        "endChar": 31
+      },
+      "revId": "c50351c6ca3478be23580c2e2f66b69e98ea44de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "80ba307f_7cf1de72",
+        "filename": "services/net/java/android/net/ip/IpClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 624,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-03-05T06:22:21Z",
+      "side": 1,
+      "message": "ISTM that it\u0027s not possible to write correct code without passing in a valid callback. So we probably shouldn\u0027t be encouraging callers to pass in null here. If there are no current callers that pass in null, consider just using Preconditions.checkNotNull here to ensure that we never have a null callback.",
+      "range": {
+        "startLine": 624,
+        "startChar": 47,
+        "endLine": 624,
+        "endChar": 93
+      },
+      "revId": "c50351c6ca3478be23580c2e2f66b69e98ea44de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a3fc942a_41447222",
         "filename": "tests/net/java/android/net/ip/IpManagerTest.java",
         "patchSetId": 4
