@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "fd72304b_c9f75d8f",
+        "filename": "services/net/java/android/net/ip/IpClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 622,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-03-05T10:31:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "410cf6d7_8264a7df",
+      "range": {
+        "startLine": 622,
+        "startChar": 23,
+        "endLine": 622,
+        "endChar": 31
+      },
+      "revId": "c50351c6ca3478be23580c2e2f66b69e98ea44de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "80ba307f_7cf1de72",
         "filename": "services/net/java/android/net/ip/IpClient.java",
         "patchSetId": 4
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "d8550064_e2d37581",
+        "filename": "services/net/java/android/net/ip/IpClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 624,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-03-05T10:31:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "80ba307f_7cf1de72",
+      "range": {
+        "startLine": 624,
+        "startChar": 47,
+        "endLine": 624,
+        "endChar": 93
+      },
+      "revId": "c50351c6ca3478be23580c2e2f66b69e98ea44de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a3fc942a_41447222",
         "filename": "tests/net/java/android/net/ip/IpManagerTest.java",
         "patchSetId": 4
@@ -68,6 +116,30 @@
       "revId": "c50351c6ca3478be23580c2e2f66b69e98ea44de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6b823dfb_a58fd9f6",
+        "filename": "tests/net/java/android/net/ip/IpManagerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-03-05T10:31:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3fc942a_41447222",
+      "range": {
+        "startLine": 122,
+        "startChar": 0,
+        "endLine": 133,
+        "endChar": 5
+      },
+      "revId": "c50351c6ca3478be23580c2e2f66b69e98ea44de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
