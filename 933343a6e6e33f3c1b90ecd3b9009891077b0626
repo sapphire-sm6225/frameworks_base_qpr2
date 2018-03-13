@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7d5a7e20_907a1a7f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-03-13T21:22:20Z",
+      "side": 1,
+      "message": "Bug: 74613795",
+      "revId": "933343a6e6e33f3c1b90ecd3b9009891077b0626",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
