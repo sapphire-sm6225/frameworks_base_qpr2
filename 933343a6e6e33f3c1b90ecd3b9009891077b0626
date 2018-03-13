@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7802175b_4e0c48c6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-03-13T23:37:14Z",
+      "side": 1,
+      "message": "Also why does an app need to know these information?",
+      "parentUuid": "10073ed8_2257a361",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 34,
+        "endChar": 48
+      },
+      "revId": "933343a6e6e33f3c1b90ecd3b9009891077b0626",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7d5a7e20_907a1a7f",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
