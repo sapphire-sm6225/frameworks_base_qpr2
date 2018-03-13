@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "10073ed8_2257a361",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-03-13T23:31:39Z",
+      "side": 1,
+      "message": "are you sure this is 1:1? It seems like one manufacturer may have many MCs",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 34,
+        "endChar": 48
+      },
+      "revId": "933343a6e6e33f3c1b90ecd3b9009891077b0626",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7d5a7e20_907a1a7f",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
