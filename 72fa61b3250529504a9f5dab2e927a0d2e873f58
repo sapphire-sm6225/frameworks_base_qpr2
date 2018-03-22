@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "af7d3906_84d66f7a",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-03-22T22:01:04Z",
+      "side": 0,
+      "message": "Don\u0027t delete blank lines in the imports. I know that the formatter does, but the presubmit hooks may make noise if these are removed.",
+      "revId": "72fa61b3250529504a9f5dab2e927a0d2e873f58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "68f278df_69b00ac1",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-03-22T22:01:04Z",
+      "side": 0,
+      "message": "Try to make sure things that aren\u0027t relevant to this commit don\u0027t get reformatted.\n\nContext: reformatting code affects git blame, which means it\u0027s hard to tell who made the last changes on any given line. Since sometimes that\u0027s super helpful in figuring out why things were changed, we try to keep that as clean as possible.\n\nAfter running the formatter, you can check the git diff, and revert things from there as needed.",
+      "range": {
+        "startLine": 309,
+        "startChar": 12,
+        "endLine": 309,
+        "endChar": 16
+      },
+      "revId": "72fa61b3250529504a9f5dab2e927a0d2e873f58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bf6495cc_f0a6d6f7",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-03-22T22:01:04Z",
+      "side": 0,
+      "message": "Don\u0027t reformat",
+      "range": {
+        "startLine": 317,
+        "startChar": 12,
+        "endLine": 317,
+        "endChar": 16
+      },
+      "revId": "72fa61b3250529504a9f5dab2e927a0d2e873f58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

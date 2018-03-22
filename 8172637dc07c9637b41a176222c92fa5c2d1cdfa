@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "64881d18_61e77785",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-03-22T22:01:04Z",
+      "side": 1,
+      "message": "Generally, the format for a commit message is (with spaces):\n\n\u003e [COMMIT TITLE]\n\u003e \n\u003e [MESSAGE BODY]\n\u003e \n\u003e Bug: [BUG]\n\u003e Test: [TEST]\n\nThis allows the Gerrit system to separate just the title, so we don\u0027t get everything at the top :)",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 13
+      },
+      "revId": "8172637dc07c9637b41a176222c92fa5c2d1cdfa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ec2162ee_c17c1ed3",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-03-22T22:01:04Z",
+      "side": 1,
+      "message": "Let\u0027s actually get rid of this as well; I don\u0027t think it\u0027s particularly useful outside the context of UDP-encap exemptions (but keep the call to the verifyTransformNetdCalls() function)",
+      "range": {
+        "startLine": 328,
+        "startChar": 0,
+        "endLine": 349,
+        "endChar": 70
+      },
+      "revId": "8172637dc07c9637b41a176222c92fa5c2d1cdfa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bda619cc_ddd729d7",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-03-22T22:01:04Z",
+      "side": 1,
+      "message": "Try to make sure things that aren\u0027t relevant to this commit don\u0027t get reformatted.",
+      "range": {
+        "startLine": 432,
+        "startChar": 0,
+        "endLine": 432,
+        "endChar": 90
+      },
+      "revId": "8172637dc07c9637b41a176222c92fa5c2d1cdfa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
