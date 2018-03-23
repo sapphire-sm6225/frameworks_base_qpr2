@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1d3de88a_fdc77514",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-03-23T00:18:05Z",
+      "side": 1,
+      "message": "A description would be nice here :)",
+      "revId": "a557dd2640cec52d8996f6bbb69d72e7852c81d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
