@@ -16,6 +16,24 @@
       "revId": "a557dd2640cec52d8996f6bbb69d72e7852c81d3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2f23235f_db58ff41",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-03-23T00:19:40Z",
+      "side": 1,
+      "message": "Something along the lines of \"This commit adds tests to ensure that IpSecService properly handles UDP-encapsulation transforms correctly.\" would probably be enough",
+      "parentUuid": "1d3de88a_fdc77514",
+      "revId": "a557dd2640cec52d8996f6bbb69d72e7852c81d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
