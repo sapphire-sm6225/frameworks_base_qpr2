@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1651e70d_d49f10d9",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-03-25T09:38:14Z",
+      "side": 1,
+      "message": "nit: please make the name more specific to explain what is being checked. Also, this sounds like NetD is being called multiple times, which it isn\u0027t.",
+      "range": {
+        "startLine": 242,
+        "startChar": 17,
+        "endLine": 242,
+        "endChar": 41
+      },
+      "revId": "9be1cfd0f1ebca801cc546ba0d1bf3fd49b325b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9adf846b_6f316f37",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 248,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-03-25T09:38:14Z",
+      "side": 1,
+      "message": "it\u0027s not fair, but since you touched this... can you assert that this is called the correct number of times?",
+      "range": {
+        "startLine": 248,
+        "startChar": 7,
+        "endLine": 248,
+        "endChar": 25
+      },
+      "revId": "9be1cfd0f1ebca801cc546ba0d1bf3fd49b325b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d3f543e8_29021fbf",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-03-25T09:38:14Z",
+      "side": 1,
+      "message": "this should be testCreateTransportModeTransform... (since it\u0027s the only aspect we are testing).",
+      "range": {
+        "startLine": 300,
+        "startChar": 16,
+        "endLine": 300,
+        "endChar": 51
+      },
+      "revId": "9be1cfd0f1ebca801cc546ba0d1bf3fd49b325b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1ab03119_dd5ad50e",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-03-25T09:38:14Z",
+      "side": 1,
+      "message": "suggest an easier-to-read local variable name. This is too similar to the class name. Suggest \u0027config\u0027 or \u0027cfg\u0027 or even just \u0027c\u0027. I\u0027m looking down and seeing that someone (possibly me) set a bad precedent; sorry.",
+      "range": {
+        "startLine": 304,
+        "startChar": 8,
+        "endLine": 304,
+        "endChar": 19
+      },
+      "revId": "9be1cfd0f1ebca801cc546ba0d1bf3fd49b325b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
