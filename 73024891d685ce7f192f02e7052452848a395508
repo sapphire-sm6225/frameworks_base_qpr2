@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "24448b67_f364ccb4",
+        "filename": "media/java/android/media/SRTRenderer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-03-25T09:18:18Z",
+      "side": 1,
+      "message": "nit: line length.",
+      "range": {
+        "startLine": 113,
+        "startChar": 100,
+        "endLine": 113,
+        "endChar": 101
+      },
+      "revId": "73024891d685ce7f192f02e7052452848a395508",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
