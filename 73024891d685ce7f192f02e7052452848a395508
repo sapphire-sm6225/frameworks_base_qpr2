@@ -22,6 +22,29 @@
       "revId": "73024891d685ce7f192f02e7052452848a395508",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2458c245_9edad3f7",
+        "filename": "media/java/android/media/SRTRenderer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2018-03-25T13:22:57Z",
+      "side": 1,
+      "message": "You can also do\n        try (\n            Reader r \u003d new InputStreamReader(new ByteArrayInputStream(data), \"UTF-8\");\n            BufferedReader br \u003d new BufferedReader(r);\n        ) { /* code */ }",
+      "range": {
+        "startLine": 112,
+        "startChar": 0,
+        "endLine": 113,
+        "endChar": 101
+      },
+      "revId": "73024891d685ce7f192f02e7052452848a395508",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
