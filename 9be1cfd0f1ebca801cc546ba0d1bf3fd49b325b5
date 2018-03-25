@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "b6f2d125_9c9c30bc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-03-25T09:39:27Z",
+      "side": 1,
+      "message": "nit: commit line length.",
+      "range": {
+        "startLine": 9,
+        "startChar": 66,
+        "endLine": 9,
+        "endChar": 107
+      },
+      "revId": "9be1cfd0f1ebca801cc546ba0d1bf3fd49b325b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fff06dd8_c0eba349",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-03-25T09:39:27Z",
+      "side": 1,
+      "message": "Better if you can name the tests and/or the command to run them. The \"verified on taimen\" part is good.",
+      "range": {
+        "startLine": 12,
+        "startChar": 6,
+        "endLine": 12,
+        "endChar": 51
+      },
+      "revId": "9be1cfd0f1ebca801cc546ba0d1bf3fd49b325b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1651e70d_d49f10d9",
         "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
         "patchSetId": 4
