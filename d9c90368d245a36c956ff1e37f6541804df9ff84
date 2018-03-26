@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fc9871bb_13026c18",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2018-03-26T19:34:05Z",
+      "side": 1,
+      "message": "Just a word of advice: patchsets are a gerrit thing, but once this change is committed to git there\u0027s no record of the patchsets so this just becomes noise.\n\nSo, it\u0027s best to comment patchset difference in gerrit rather than the commit message.",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 8
+      },
+      "revId": "d9c90368d245a36c956ff1e37f6541804df9ff84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b84e4cc0_10a109b0",
+        "filename": "media/java/android/media/SRTRenderer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2018-03-26T19:34:05Z",
+      "side": 1,
+      "message": "I suspect the reason nobody has bothered with this is that there\u0027s no actual resources like file descriptors being held here: ByteArrayInputStream is just memory. Whether you close() or don\u0027t, it\u0027ll all be collected by the garbage collector so there\u0027s no leak (which is what try-with-resources is usually used to avoid).\n\nIt\u0027ll likely introduce two close() calls - one for rd and one for br, one of which is definitely unnecessary even if we conclude we need one at all.\n\nI\u0027m not against it, though and I don\u0027t like to discourage contributions from outside. We\u0027ll see if it compiles and let\u0027s take it from there. (Perhaps you can update the commit comment like I\u0027ve suggested).",
+      "range": {
+        "startLine": 113,
+        "startChar": 16,
+        "endLine": 113,
+        "endChar": 30
+      },
+      "revId": "d9c90368d245a36c956ff1e37f6541804df9ff84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
