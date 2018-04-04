@@ -63,6 +63,24 @@
       "revId": "933343a6e6e33f3c1b90ecd3b9009891077b0626",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9c45bc8b_6bd7afcc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1286733
+      },
+      "writtenOn": "2018-04-04T16:38:52Z",
+      "side": 1,
+      "message": "Updated commit message.",
+      "parentUuid": "7d5a7e20_907a1a7f",
+      "revId": "933343a6e6e33f3c1b90ecd3b9009891077b0626",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
