@@ -703,10 +703,12 @@ public class OffloadControllerTest {
         // Clear invocation history, especially the getForwardedStats() calls
         // that happen with setUpstreamParameters().
         clearInvocations(mHardware);
+        verifyNoMoreInteractions(mHardware);
 
         OffloadHardwareInterface.ControlCallback callback = mControlCallbackCaptor.getValue();
         callback.onSupportAvailable();
 
+        verify(mHardware, times(1)).initOffloadConfig();
         // Verify forwarded stats behaviour.
         verify(mHardware, times(1)).getForwardedStats(eq(RMNET0));
         verify(mHardware, times(1)).getForwardedStats(eq(WLAN0));

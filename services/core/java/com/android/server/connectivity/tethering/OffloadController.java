@@ -181,6 +181,18 @@ public class OffloadController {
                         if (!started()) return;
                         mLog.log("onSupportAvailable");
 
+                        // [0] "If offload is desired, the client must reprogram
+                        // the hardware management process" means the hardware
+                        // configuration HAL must be re-initialized.
+                        mConfigInitialized = mHwInterface.initOffloadConfig();
+                        if (!mConfigInitialized) {
+                            mLog.w("tethering offload config failed re-initialization");
+                            // Nothing else we can really do in a franken-state
+                            // with the control HAL initialized but the config
+                            stop();
+                            return;
+                        }
+
                         // [1] Poll for statistics and trigger a sweep of stats
                         // by observers. We need to do this to ensure that any
                         // limits set take into account any software tethering
