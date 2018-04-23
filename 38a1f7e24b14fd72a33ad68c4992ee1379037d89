@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "686d1d57_8b40961d",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerShellCommand.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 939,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2018-04-23T15:30:39Z",
+      "side": 1,
+      "message": "In Android usually: AsyncTask.execute",
+      "range": {
+        "startLine": 939,
+        "startChar": 8,
+        "endLine": 939,
+        "endChar": 24
+      },
+      "revId": "38a1f7e24b14fd72a33ad68c4992ee1379037d89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "16c65332_19a6d610",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerShellCommand.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 941,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2018-04-23T15:30:39Z",
+      "side": 1,
+      "message": "For the install path we had a similar issue. We fixed it in PackageInstallerSession by always calling back on the main thread (https://android.googlesource.com/platform/frameworks/base/+/32242a06e88801d9a0a7c903fcca6525d2c0f522). It would be nice do the same here. Of course there is no session for uninstallation, but I think we can go via the handler in PackageInstallerService",
+      "range": {
+        "startLine": 941,
+        "startChar": 49,
+        "endLine": 941,
+        "endChar": 58
+      },
+      "revId": "38a1f7e24b14fd72a33ad68c4992ee1379037d89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "399d527c_0a688d9e",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerShellCommand.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 953,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2018-04-23T15:30:39Z",
+      "side": 1,
+      "message": "I you swallow an exception, please log it as this might hide more serious issues.",
+      "range": {
+        "startLine": 953,
+        "startChar": 16,
+        "endLine": 953,
+        "endChar": 17
+      },
+      "revId": "38a1f7e24b14fd72a33ad68c4992ee1379037d89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
