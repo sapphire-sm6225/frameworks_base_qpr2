@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "41c7611e_47e375d6",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerShellCommand.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 939,
+      "author": {
+        "id": 1102879
+      },
+      "writtenOn": "2018-04-25T06:37:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "686d1d57_8b40961d",
+      "range": {
+        "startLine": 939,
+        "startChar": 8,
+        "endLine": 939,
+        "endChar": 24
+      },
+      "revId": "38a1f7e24b14fd72a33ad68c4992ee1379037d89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "16c65332_19a6d610",
         "filename": "services/core/java/com/android/server/pm/PackageManagerShellCommand.java",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "75a66736_46927e36",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerShellCommand.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 941,
+      "author": {
+        "id": 1102879
+      },
+      "writtenOn": "2018-04-25T06:37:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "16c65332_19a6d610",
+      "range": {
+        "startLine": 941,
+        "startChar": 49,
+        "endLine": 941,
+        "endChar": 58
+      },
+      "revId": "38a1f7e24b14fd72a33ad68c4992ee1379037d89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "399d527c_0a688d9e",
         "filename": "services/core/java/com/android/server/pm/PackageManagerShellCommand.java",
         "patchSetId": 1
@@ -68,6 +116,30 @@
       "revId": "38a1f7e24b14fd72a33ad68c4992ee1379037d89",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f812d481_4b169ca8",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerShellCommand.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 953,
+      "author": {
+        "id": 1102879
+      },
+      "writtenOn": "2018-04-25T06:37:34Z",
+      "side": 1,
+      "message": "Thanks for all the comments!\n\nI\u0027ve uploaded a new patchset, tired of writing AsyncTask or new thread code, just replaced the queue implementation inside the PackageManagerShellCommand$LocalIntentReceiver class",
+      "parentUuid": "399d527c_0a688d9e",
+      "range": {
+        "startLine": 953,
+        "startChar": 16,
+        "endLine": 953,
+        "endChar": 17
+      },
+      "revId": "38a1f7e24b14fd72a33ad68c4992ee1379037d89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
