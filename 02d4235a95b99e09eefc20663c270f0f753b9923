@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f06dc43f_e7703cd8",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1190,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-05-22T23:44:19Z",
+      "side": 1,
+      "message": "new line (same below)",
+      "range": {
+        "startLine": 1190,
+        "startChar": 98,
+        "endLine": 1190,
+        "endChar": 108
+      },
+      "revId": "02d4235a95b99e09eefc20663c270f0f753b9923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d71ba6a8_99071206",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1193,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-05-22T23:44:19Z",
+      "side": 1,
+      "message": "we can use getSubId()",
+      "range": {
+        "startLine": 1193,
+        "startChar": 37,
+        "endLine": 1193,
+        "endChar": 49
+      },
+      "revId": "02d4235a95b99e09eefc20663c270f0f753b9923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a06230c_86195b72",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1201,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-05-22T23:44:19Z",
+      "side": 1,
+      "message": "how about we have this take a subscriptionid (subId) and convert that into phoneid\n\npublic String getTypeAllocationCode(int subId) {\n    int phoneId \u003d SubscriptionManager.getPhoneId(subId);\n    // do things with phoneId\n    return things;\n}\n\nTypically we\u0027d like user APIs to use the subId unless it\u0027s explicitly important which physical slot is being involved.",
+      "range": {
+        "startLine": 1201,
+        "startChar": 44,
+        "endLine": 1201,
+        "endChar": 53
+      },
+      "revId": "02d4235a95b99e09eefc20663c270f0f753b9923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6dab9426_a57063e3",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1253,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-05-22T23:44:19Z",
+      "side": 1,
+      "message": "same as above, let\u0027s use subId and phoneId",
+      "range": {
+        "startLine": 1245,
+        "startChar": 35,
+        "endLine": 1253,
+        "endChar": 53
+      },
+      "revId": "02d4235a95b99e09eefc20663c270f0f753b9923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
