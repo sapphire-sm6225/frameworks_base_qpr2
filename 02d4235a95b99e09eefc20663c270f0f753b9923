@@ -71,6 +71,30 @@
     },
     {
       "key": {
+        "uuid": "fcbf14b3_89df88c8",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1201,
+      "author": {
+        "id": 1286733
+      },
+      "writtenOn": "2018-06-01T09:35:03Z",
+      "side": 1,
+      "message": "After making these changes and running the CTS telephony tests the following issues emerged:\n\nIf the SIM is not inserted in the device then `null` is returned when calling `getTypeAllocationCode` however `getImei` returns the device\u0027s default slot IMEI. This means that `getTypeAllocationCode` and `getImei` contradict each other in this case as `getTypeAllocationCode` is a substring of `getImei`. Using slotIndex allows the default slot\u0027s IMEI/Type Allocation Code to be returned while using subId/phoneId does not. \n\nI think that the physical slot(slotIndex) is important when calling `getTypeAllocationCode` and `getImei` as dual SIM devices may have different IMEIs per slot .e.g OnePlus 3T. This follows the existing `TelephonyManager.getImei()` method.",
+      "parentUuid": "3a06230c_86195b72",
+      "range": {
+        "startLine": 1201,
+        "startChar": 44,
+        "endLine": 1201,
+        "endChar": 53
+      },
+      "revId": "02d4235a95b99e09eefc20663c270f0f753b9923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6dab9426_a57063e3",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 3
