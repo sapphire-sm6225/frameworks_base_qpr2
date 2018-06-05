@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "093cf15a_3eea3d72",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1190,
+      "author": {
+        "id": 1286733
+      },
+      "writtenOn": "2018-06-05T08:48:24Z",
+      "side": 1,
+      "message": "Addressed in patch set 5.",
+      "parentUuid": "f06dc43f_e7703cd8",
+      "range": {
+        "startLine": 1190,
+        "startChar": 98,
+        "endLine": 1190,
+        "endChar": 108
+      },
+      "revId": "02d4235a95b99e09eefc20663c270f0f753b9923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d71ba6a8_99071206",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 3
