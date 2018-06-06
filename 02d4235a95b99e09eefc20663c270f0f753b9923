@@ -143,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "9a2eae9a_b7166772",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1201,
+      "author": {
+        "id": 1286733
+      },
+      "writtenOn": "2018-06-06T16:56:41Z",
+      "side": 1,
+      "message": "Changes implemented in patch set 6.",
+      "parentUuid": "58dc659a_ef7bf012",
+      "range": {
+        "startLine": 1201,
+        "startChar": 44,
+        "endLine": 1201,
+        "endChar": 53
+      },
+      "revId": "02d4235a95b99e09eefc20663c270f0f753b9923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6dab9426_a57063e3",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 3
