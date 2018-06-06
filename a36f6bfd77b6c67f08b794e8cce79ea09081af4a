@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "24c5b260_7de2f8ff",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1194,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-06-06T22:05:25Z",
+      "side": 1,
+      "message": "getPhoneId",
+      "range": {
+        "startLine": 1194,
+        "startChar": 37,
+        "endLine": 1194,
+        "endChar": 49
+      },
+      "revId": "a36f6bfd77b6c67f08b794e8cce79ea09081af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "abf34a6f_19f9d402",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1201,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-06-06T22:05:25Z",
+      "side": 1,
+      "message": "one last thing, can we make this phoneId, since thats how the ITelephony call works?",
+      "range": {
+        "startLine": 1201,
+        "startChar": 14,
+        "endLine": 1201,
+        "endChar": 23
+      },
+      "revId": "a36f6bfd77b6c67f08b794e8cce79ea09081af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd4cfd2d_2860155b",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1248,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-06-06T22:05:25Z",
+      "side": 1,
+      "message": "getPhoneId",
+      "range": {
+        "startLine": 1248,
+        "startChar": 35,
+        "endLine": 1248,
+        "endChar": 47
+      },
+      "revId": "a36f6bfd77b6c67f08b794e8cce79ea09081af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8e126de7_592ce414",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1255,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-06-06T22:05:25Z",
+      "side": 1,
+      "message": "same",
+      "range": {
+        "startLine": 1255,
+        "startChar": 14,
+        "endLine": 1255,
+        "endChar": 23
+      },
+      "revId": "a36f6bfd77b6c67f08b794e8cce79ea09081af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
