@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b956791a_7d949bb3",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1194,
+      "author": {
+        "id": 1286733
+      },
+      "writtenOn": "2018-06-07T13:49:48Z",
+      "side": 1,
+      "message": "I don\u0027t think `getPhoneId` can be used to replace `getSlotIndex`. I have confirmed using `getPhoneId` produces the same issues discussed here: https://android-review.googlesource.com/c/platform/frameworks/base/+/638581/3/telephony/java/android/telephony/TelephonyManager.java#1201. \n\nUsing `getSlotIndex` is necessary in order to obtain the Type Allocation Code/IMEI and Manufacturer Code/MEID.",
+      "parentUuid": "24c5b260_7de2f8ff",
+      "range": {
+        "startLine": 1194,
+        "startChar": 37,
+        "endLine": 1194,
+        "endChar": 49
+      },
+      "revId": "a36f6bfd77b6c67f08b794e8cce79ea09081af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "abf34a6f_19f9d402",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 6
@@ -45,6 +69,30 @@
       "revId": "a36f6bfd77b6c67f08b794e8cce79ea09081af4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bd5aaedb_34e22c03",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1201,
+      "author": {
+        "id": 1286733
+      },
+      "writtenOn": "2018-06-07T13:49:48Z",
+      "side": 1,
+      "message": "Same as above.",
+      "parentUuid": "abf34a6f_19f9d402",
+      "range": {
+        "startLine": 1201,
+        "startChar": 14,
+        "endLine": 1201,
+        "endChar": 23
+      },
+      "revId": "a36f6bfd77b6c67f08b794e8cce79ea09081af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "6ccd26e1_57a6f54e",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1248,
+      "author": {
+        "id": 1286733
+      },
+      "writtenOn": "2018-06-07T13:49:48Z",
+      "side": 1,
+      "message": "Same as above.",
+      "parentUuid": "fd4cfd2d_2860155b",
+      "range": {
+        "startLine": 1248,
+        "startChar": 35,
+        "endLine": 1248,
+        "endChar": 47
+      },
+      "revId": "a36f6bfd77b6c67f08b794e8cce79ea09081af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8e126de7_592ce414",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 6
@@ -91,6 +163,30 @@
       "revId": "a36f6bfd77b6c67f08b794e8cce79ea09081af4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f6fd186_1c8ff461",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1255,
+      "author": {
+        "id": 1286733
+      },
+      "writtenOn": "2018-06-07T13:49:48Z",
+      "side": 1,
+      "message": "Same as above.",
+      "parentUuid": "8e126de7_592ce414",
+      "range": {
+        "startLine": 1255,
+        "startChar": 14,
+        "endLine": 1255,
+        "endChar": 23
+      },
+      "revId": "a36f6bfd77b6c67f08b794e8cce79ea09081af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
