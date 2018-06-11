@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "165e0583_58d64ac4",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1751,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-06-11T08:50:05Z",
+      "side": 0,
+      "message": "In the new code (but not in the old code) this could result in a PROXY_CHANGE_ACTION broadcast being sent, and lodging itself into mInitialBroadcast. I don\u0027t know if this is correct. But I suspect we wanted mInitialBroadcast to be a CONNECTIVITY_ACTION.\n\nThat said, given that CONNECTIVITY_ACTION no longer goes to manifest receivers, maybe this whole concept is a no-op and can be deleted?\n\nFor now the safer thing would be to change the code location but not the threading model.",
+      "range": {
+        "startLine": 1751,
+        "startChar": 22,
+        "endLine": 1751,
+        "endChar": 37
+      },
+      "revId": "a301d298220f7d636a2c881efcc339243b3db6fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
