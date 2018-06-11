@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b74573f_45d7e402",
+        "filename": "services/core/java/com/android/server/connectivity/ProxyTracker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-06-11T04:29:44Z",
+      "side": 1,
+      "message": "I believe the code is the same as before, but this seems rather tricky to read.  Is there a more clear way to write this?\n\n(I expect changing mDefaultProxyDisabled to mDefaultProxyEnabled is too much change?)",
+      "range": {
+        "startLine": 303,
+        "startChar": 29,
+        "endLine": 303,
+        "endChar": 49
+      },
+      "revId": "36500aeb81b2d8b2c5b3bf5961ce21891284bbfb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
