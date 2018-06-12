@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d4cde1c_320cf43f",
+        "filename": "services/core/java/com/android/server/connectivity/ProxyTracker.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-06-12T09:14:07Z",
+      "side": 1,
+      "message": "Not for this CL, since you\u0027re just moving code around, but generally I\u0027ve found that edge-triggered code like this is very error-prone.\n\nI think it would be more reliable to keep the derived state (in this case, the proxy that is currently in use) in a member:\n\n    ProxyInfo mCurrentProxy;\n\nand then have an idempotent update function that looks at all the inputs to the derived state (in this case, mDefaultProxy and mGlobalProxy) and diffs/updates/broadcasts the current state in one function:\n\n    void updateCurrentProxy() {\n        synchronized (mProxyLock) {\n            ProxyInfo oldProxy \u003d mCurrentProxy;\n\n            if (mGlobalProxy !\u003d null) {\n                mCurrentProxy \u003d globalProxy;\n            } else if (mDefaultProxy !\u003d null) {\n                mCurrentProxy \u003d mDefaultProxy;\n            } else {\n                mCurrentProxy \u003d null;\n            }\n\n            if (!proxyInfoEqual(mCurrentProxy, oldProxy)) {\n                sendProxyBroadcast(mCurrentProxy);\n            }\n        }\n    }",
+      "range": {
+        "startLine": 327,
+        "startChar": 0,
+        "endLine": 328,
+        "endChar": 71
+      },
+      "revId": "f2d38025aa456bb95bea1372bbf92d527523ea99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
