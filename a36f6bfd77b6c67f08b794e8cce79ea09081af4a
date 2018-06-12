@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "5e5c6161_a31490e3",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1194,
+      "author": {
+        "id": 1286733
+      },
+      "writtenOn": "2018-06-12T16:25:56Z",
+      "side": 1,
+      "message": "In the latest patch set I have introduced a new method `getPhoneIdOrDefault`. This method returns the `phoneId` if it\u0027s valid otherwise it returns the default `phoneId`(SubscriptionManager.DEFAULT_PHONE_INDEX).\n\n`getTypeAllocationCode` and `getManufacturerCode` now use `phoneId` via the `getPhoneIdOrDefault` method.",
+      "parentUuid": "bc4cb36a_5714bdf4",
+      "range": {
+        "startLine": 1194,
+        "startChar": 37,
+        "endLine": 1194,
+        "endChar": 49
+      },
+      "revId": "a36f6bfd77b6c67f08b794e8cce79ea09081af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "abf34a6f_19f9d402",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 6
