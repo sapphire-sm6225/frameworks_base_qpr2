@@ -121,6 +121,30 @@
     },
     {
       "key": {
+        "uuid": "c8cf9837_482dfbfb",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1194,
+      "author": {
+        "id": 1286733
+      },
+      "writtenOn": "2018-06-13T17:06:19Z",
+      "side": 1,
+      "message": "Hi Jordan, no worries. Before reverting to the old patch set I\u0027d like to confirm that I should also revert the `PhoneInterfaceManager` patch too in order to revert the methods to also use `slotIndex` instead of `phoneId`? https://android-review.googlesource.com/c/platform/packages/services/Telephony/+/638582\n\nAlso I believe there is no need to implement `getSlotIdOrDefault` as the existing method `getSlotIndex` already returns the default `slotIndex` so this works with no SIM inserted.",
+      "parentUuid": "42637c98_afe49cb1",
+      "range": {
+        "startLine": 1194,
+        "startChar": 37,
+        "endLine": 1194,
+        "endChar": 49
+      },
+      "revId": "a36f6bfd77b6c67f08b794e8cce79ea09081af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "abf34a6f_19f9d402",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 6
