@@ -97,6 +97,30 @@
     },
     {
       "key": {
+        "uuid": "42637c98_afe49cb1",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1194,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-06-13T00:10:07Z",
+      "side": 1,
+      "message": "Hey David, sorry for all the churn here. My team wants to think more carefully about how we consolidate slotid v phoneid in the future. We think that for now this API can just work the same way as getMeid/getImei. How about we revert back to the old patch set, except for we can add a function like getSlotIdOrDefault so that the APIs work even without a sim inserted?\n\nWe will deal with the confusing cases with phoneid vs slotid separately from this CL.",
+      "parentUuid": "5e5c6161_a31490e3",
+      "range": {
+        "startLine": 1194,
+        "startChar": 37,
+        "endLine": 1194,
+        "endChar": 49
+      },
+      "revId": "a36f6bfd77b6c67f08b794e8cce79ea09081af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "abf34a6f_19f9d402",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 6
