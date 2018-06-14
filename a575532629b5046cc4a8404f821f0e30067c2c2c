@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d5e0b720_7fe0f3f8",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1203,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-06-14T20:41:36Z",
+      "side": 1,
+      "message": "From an API standpoint, we can\u0027t expose a public method that relies on phoneId.  That\u0027s an internal telephony concern.  We should use slotIndex.",
+      "range": {
+        "startLine": 1201,
+        "startChar": 5,
+        "endLine": 1203,
+        "endChar": 54
+      },
+      "revId": "a575532629b5046cc4a8404f821f0e30067c2c2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a5efd346_891a65eb",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1257,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-06-14T20:41:36Z",
+      "side": 1,
+      "message": "From an API standpoint, we can\u0027t expose a public method that relies on phoneId.  That\u0027s an internal telephony concern.  We should use slotIndex.",
+      "range": {
+        "startLine": 1257,
+        "startChar": 5,
+        "endLine": 1257,
+        "endChar": 52
+      },
+      "revId": "a575532629b5046cc4a8404f821f0e30067c2c2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
