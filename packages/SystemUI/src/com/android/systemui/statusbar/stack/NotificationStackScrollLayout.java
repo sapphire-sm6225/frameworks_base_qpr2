@@ -1229,8 +1229,15 @@ public class NotificationStackScrollLayout extends ViewGroup
      *         the IME.
      */
     private int targetScrollForView(ExpandableView v, int positionInLinearLayout) {
-        return positionInLinearLayout + v.getIntrinsicHeight() +
+        int result = positionInLinearLayout + v.getIntrinsicHeight() +
                 getImeInset() - getHeight() + getTopPadding();
+        if (v instanceof ExpandableNotificationRow) {
+            ExpandableNotificationRow row = (ExpandableNotificationRow) v;
+            if (row.isPinned()) {
+                result -= getTopPadding();
+            }
+        }
+        return result;
     }
 
     @Override
