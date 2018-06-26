@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "49d03d18_05e0dfae",
+        "filename": "telephony/java/android/telephony/LocationAccessPolicy.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1003338
+      },
+      "writtenOn": "2018-06-26T16:38:39Z",
+      "side": 1,
+      "message": "I am working on a change that will allow an instrumentation test to call APIs with the shell UID permission state - an improved version of UiAutomation.executeShellCommand. If you need access state gated by this from instrumentation tests you need to add a signature permission and give it to the shell. Otherwise, we can keep the explicit UID check.",
+      "range": {
+        "startLine": 61,
+        "startChar": 41,
+        "endLine": 61,
+        "endChar": 96
+      },
+      "revId": "df1375f597a9f03b0a1692c3b637ae9fec3bafc5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
