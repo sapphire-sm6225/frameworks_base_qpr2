@@ -129,6 +129,6 @@ public final class TimeDetectorService extends ITimeDetectorService.Stub {
     }
 
     private void enforceSetTimePermission() {
-        mContext.enforceCallingPermission(android.Manifest.permission.SET_TIME, "set time");
+        mContext.enforceCallingOrSelfPermission(android.Manifest.permission.SET_TIME, "set time");
     }
 }

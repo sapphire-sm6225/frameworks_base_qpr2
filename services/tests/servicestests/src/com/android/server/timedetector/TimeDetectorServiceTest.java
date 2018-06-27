@@ -65,26 +65,26 @@ public class TimeDetectorServiceTest {
     @Test(expected=SecurityException.class)
     public void testStubbedCall_withoutPermission() {
         doThrow(new SecurityException("Mock"))
-                .when(mMockContext).enforceCallingPermission(anyString(), any());
+                .when(mMockContext).enforceCallingOrSelfPermission(anyString(), any());
         TimeSignal timeSignal = createNitzTimeSignal();
 
         try {
             mTimeDetectorService.suggestTime(timeSignal);
         } finally {
-            verify(mMockContext).enforceCallingPermission(
+            verify(mMockContext).enforceCallingOrSelfPermission(
                     eq(android.Manifest.permission.SET_TIME), anyString());
         }
     }
 
     @Test
     public void testSuggestTime() {
-        doNothing().when(mMockContext).enforceCallingPermission(anyString(), any());
+        doNothing().when(mMockContext).enforceCallingOrSelfPermission(anyString(), any());
 
         TimeSignal timeSignal = createNitzTimeSignal();
         mTimeDetectorService.suggestTime(timeSignal);
 
-        verify(mMockContext)
-                .enforceCallingPermission(eq(android.Manifest.permission.SET_TIME), anyString());
+        verify(mMockContext).enforceCallingOrSelfPermission(
+                eq(android.Manifest.permission.SET_TIME), anyString());
         mStubbedTimeDetectorStrategy.verifySuggestTimeCalled(timeSignal);
     }
 
