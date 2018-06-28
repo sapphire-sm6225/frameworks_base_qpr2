@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "effadfa8_5ffeacb8",
+        "filename": "services/core/java/com/android/server/connectivity/ProxyTracker.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-06-28T02:41:14Z",
+      "side": 1,
+      "message": "Can this ever happen ? \"\".split(\":\") is a one-element array with an empty String.\nTextUtils.split() might make more sense.",
+      "range": {
+        "startLine": 182,
+        "startChar": 12,
+        "endLine": 182,
+        "endChar": 35
+      },
+      "revId": "18f7059582f1e5d0ddf12fed7803294f65e6adfc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
