@@ -346,6 +346,15 @@ public class TrafficStats {
     }
 
     /**
+     * Tag the given {@link FileDescriptor} socket with the provided tag and the caller's uid.
+     * @hide
+     */
+    public static void tagFileDescriptor(FileDescriptor fd, int tag) throws IOException {
+        // netd tags as caller's UID with uid -1
+        NetworkManagementSocketTagger.tagSocketFd(fd, tag, -1 /* uid */);
+    }
+
+    /**
      * Remove any statistics parameters from the given {@link FileDescriptor}
      * socket.
      */

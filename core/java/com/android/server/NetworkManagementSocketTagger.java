@@ -81,7 +81,7 @@ public final class NetworkManagementSocketTagger extends SocketTagger {
         tagSocketFd(fd, options.statsTag, options.statsUid);
     }
 
-    private void tagSocketFd(FileDescriptor fd, int tag, int uid) {
+    public static void tagSocketFd(FileDescriptor fd, int tag, int uid) {
         if (tag == -1 && uid == -1) return;
 
         if (SystemProperties.getBoolean(PROP_QTAGUID_ENABLED, false)) {
