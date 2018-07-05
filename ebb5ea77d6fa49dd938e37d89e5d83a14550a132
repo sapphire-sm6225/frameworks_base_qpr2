@@ -1,0 +1,211 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6ba2a124_92a2558e",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-07-05T06:11:11Z",
+      "side": 1,
+      "message": "Why \"upstream\"? This is just one link. linkMtu?",
+      "range": {
+        "startLine": 47,
+        "startChar": 21,
+        "endLine": 47,
+        "endChar": 29
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0c60ac06_a95d2f21",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-07-05T06:11:11Z",
+      "side": 1,
+      "message": "The name inetAddr is a bit vague. All of these are inet addresses. Does this represent the server address? If so, maybe call it serverAddr?\n\nYou could also have the server address be a LinkAddress, which would express both the on-link prefix and the server address. That would prevent misconfiguration. However, it would not allow having a server that is not connected to the link it is handing out addresses to. (Not sure if we ever plan to do that - it seems unlikely.)",
+      "range": {
+        "startLine": 62,
+        "startChar": 25,
+        "endLine": 62,
+        "endChar": 34
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6c781992_eadbeb90",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-07-05T06:11:11Z",
+      "side": 1,
+      "message": "Can\u0027t you just do:\n\n    return onlinkPrefix.getAdddress();\n\n?",
+      "range": {
+        "startLine": 72,
+        "startChar": 0,
+        "endLine": 73,
+        "endChar": 49
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6a616df1_db7a6a84",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-07-05T06:11:11Z",
+      "side": 1,
+      "message": "Consider moving these and their tests into NetworkUtils.",
+      "range": {
+        "startLine": 71,
+        "startChar": 0,
+        "endLine": 81,
+        "endChar": 0
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1a71f086_90e00d98",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-07-05T06:11:11Z",
+      "side": 1,
+      "message": "Consider using Preconditions.checkNotNull.",
+      "range": {
+        "startLine": 127,
+        "startChar": 0,
+        "endLine": 129,
+        "endChar": 13
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ebb1509e_1dfc7199",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-07-05T06:11:11Z",
+      "side": 1,
+      "message": "The MTU depends on the interface. Is the caller responsible for ensuring that they pass in the correct value for the interface that these parameters are specific to?\n\nDo you also want to support an MTU that is not set? Maybe use 0 for that?",
+      "range": {
+        "startLine": 151,
+        "startChar": 60,
+        "endLine": 151,
+        "endChar": 72
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ad943d90_867c2447",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-07-05T06:11:11Z",
+      "side": 1,
+      "message": "It seems strange to support /2 and not /1. :-)",
+      "range": {
+        "startLine": 157,
+        "startChar": 47,
+        "endLine": 157,
+        "endChar": 50
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cfd2fd52_f5db119b",
+        "filename": "tests/net/java/android/net/dhcp/DhcpServingParamsTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-07-05T06:11:11Z",
+      "side": 1,
+      "message": "assertGreater(infiniteLeaseTime, 0);",
+      "range": {
+        "startLine": 105,
+        "startChar": 4,
+        "endLine": 105,
+        "endChar": 5
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "41a582a7_079702d6",
+        "filename": "tests/net/java/android/net/dhcp/DhcpServingParamsTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-07-05T06:11:11Z",
+      "side": 1,
+      "message": "Suggest adding more testcases here. That might be another reason to make this a static function inside NetworkUtils.",
+      "range": {
+        "startLine": 149,
+        "startChar": 8,
+        "endLine": 149,
+        "endChar": 40
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
