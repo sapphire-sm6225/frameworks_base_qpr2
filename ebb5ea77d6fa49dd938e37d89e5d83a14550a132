@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "5cd94540_8cfa0d4d",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-23T08:38:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ba2a124_92a2558e",
+      "range": {
+        "startLine": 47,
+        "startChar": 21,
+        "endLine": 47,
+        "endChar": 29
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0c60ac06_a95d2f21",
         "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
         "patchSetId": 4
@@ -94,6 +118,30 @@
     },
     {
       "key": {
+        "uuid": "3b44d28d_23295c86",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-23T08:38:03Z",
+      "side": 1,
+      "message": "This actually returns 255.255.240.0 for a /20 (e.g. the prefix mask, not the masked prefix address). I could not find another method in IpPrefix to return that.",
+      "parentUuid": "6c781992_eadbeb90",
+      "range": {
+        "startLine": 72,
+        "startChar": 0,
+        "endLine": 73,
+        "endChar": 49
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6a616df1_db7a6a84",
         "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
         "patchSetId": 4
@@ -117,6 +165,30 @@
     },
     {
       "key": {
+        "uuid": "ec816a5a_4cdbedb3",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-23T08:38:03Z",
+      "side": 1,
+      "message": "Done - keeping a proxy here to keep code shorter/cleaner",
+      "parentUuid": "6a616df1_db7a6a84",
+      "range": {
+        "startLine": 71,
+        "startChar": 0,
+        "endLine": 81,
+        "endChar": 0
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1a71f086_90e00d98",
         "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
         "patchSetId": 4
@@ -128,6 +200,30 @@
       "writtenOn": "2018-07-05T06:11:11Z",
       "side": 1,
       "message": "Consider using Preconditions.checkNotNull.",
+      "range": {
+        "startLine": 127,
+        "startChar": 0,
+        "endLine": 129,
+        "endChar": 13
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c9e93cc3_407a3116",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-23T08:38:03Z",
+      "side": 1,
+      "message": "I\u0027m throwing a checked exception if parameters are invalid - unless a NullPointerException would be more appropriate ?",
+      "parentUuid": "1a71f086_90e00d98",
       "range": {
         "startLine": 127,
         "startChar": 0,
@@ -163,6 +259,30 @@
     },
     {
       "key": {
+        "uuid": "f2326467_ef6574be",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-23T08:38:03Z",
+      "side": 1,
+      "message": "DhcpLeaseRepository considers those as un-assignable so I don\u0027t think we need to explicitly add them here",
+      "parentUuid": "51cb2f6d_aff8024c",
+      "range": {
+        "startLine": 146,
+        "startChar": 35,
+        "endLine": 146,
+        "endChar": 36
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ebb1509e_1dfc7199",
         "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
         "patchSetId": 4
@@ -183,6 +303,30 @@
       "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3ac33fcd_a791e1cd",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-23T08:38:03Z",
+      "side": 1,
+      "message": "Yes the caller is responsible for giving the MTU that should be used with the specified interface.\nAdded support for MTU_UNSET.",
+      "parentUuid": "ebb1509e_1dfc7199",
+      "range": {
+        "startLine": 151,
+        "startChar": 60,
+        "endLine": 151,
+        "endChar": 72
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -209,6 +353,30 @@
     },
     {
       "key": {
+        "uuid": "416c71e5_5dd07abb",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-23T08:38:03Z",
+      "side": 1,
+      "message": "Changed to /16: clients should not need more, and this would still be manageable if some rogue client requests all the IPs.",
+      "parentUuid": "ad943d90_867c2447",
+      "range": {
+        "startLine": 157,
+        "startChar": 47,
+        "endLine": 157,
+        "endChar": 50
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ca9b3db1_243d2f52",
         "filename": "services/net/java/android/net/util/NetworkConstants.java",
         "patchSetId": 4
@@ -229,6 +397,30 @@
       "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0fca9a9e_68c598dc",
+        "filename": "services/net/java/android/net/util/NetworkConstants.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-23T08:38:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ca9b3db1_243d2f52",
+      "range": {
+        "startLine": 80,
+        "startChar": 11,
+        "endLine": 80,
+        "endChar": 14
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -255,6 +447,30 @@
     },
     {
       "key": {
+        "uuid": "48a8ecf6_af0460bb",
+        "filename": "tests/net/java/android/net/dhcp/DhcpServingParamsTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-23T08:38:03Z",
+      "side": 1,
+      "message": "Done - (with params.dhcpLeaseTimeSecs \u003e 0 otherwise my linter highlights as always true).",
+      "parentUuid": "cfd2fd52_f5db119b",
+      "range": {
+        "startLine": 105,
+        "startChar": 4,
+        "endLine": 105,
+        "endChar": 5
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "41a582a7_079702d6",
         "filename": "tests/net/java/android/net/dhcp/DhcpServingParamsTest.java",
         "patchSetId": 4
@@ -275,6 +491,30 @@
       "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "439529fe_e346cd27",
+        "filename": "tests/net/java/android/net/dhcp/DhcpServingParamsTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-07-23T08:38:03Z",
+      "side": 1,
+      "message": "Done in NetworkUtilsTest",
+      "parentUuid": "41a582a7_079702d6",
+      "range": {
+        "startLine": 149,
+        "startChar": 8,
+        "endLine": 149,
+        "endChar": 40
+      },
+      "revId": "ebb5ea77d6fa49dd938e37d89e5d83a14550a132",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
