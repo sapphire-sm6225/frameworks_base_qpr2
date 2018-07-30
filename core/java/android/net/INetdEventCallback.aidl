@@ -40,6 +40,17 @@ oneway interface INetdEventCallback {
             int uid);
 
     /**
+     * Represents adding or removing a DNS64 prefix.
+     * This method must not block or perform long-running operations.
+     *
+     * @param netId the ID of the network the prefix was performed on.
+     * @param @param added 1 if the DNS64 prefix was added, or 0 if the DNS64 prefix was removed.
+     * @param prefixString the DNS64 prefix was performed on as a string literal.
+     * @param prefixLength the prefix length associated with this DNS64 prefix.
+     */
+    void onDns64PrefixEvent(int netId, boolean added, String prefixString, int prefixLength);
+
+    /**
      * Represents a private DNS validation success or failure.
      * This method must not block or perform long-running operations.
      *
