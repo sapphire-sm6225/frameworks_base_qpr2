@@ -142,7 +142,10 @@ public abstract class AttestationUtils {
                     break;
                 }
                 case ID_TYPE_MEID: {
-                    final String meid = telephonyService.getDeviceId();
+                    String meid = telephonyService.getDeviceId();
+                    if (isWifiOnly(context)){
+                        meid = telephonyService.getMeid(0);
+                    }
                     if (meid == null) {
                         throw new DeviceIdAttestationException("Unable to retrieve MEID");
                     }
@@ -190,5 +193,14 @@ public abstract class AttestationUtils {
         } catch (Exception e) {
             throw new DeviceIdAttestationException("Unable to construct certificate chain", e);
         }
+    }
+    private static boolean isWifiOnly(Context context) {
+        TelephonyManager telephony = (TelephonyManager) context.getSystemService(Context.TELEPHONY_SERVICE);
+        boolean isWifiOnly = false;
+        if(telephony != null)
+        {
+            isWifiOnly =  !telephony.isVoiceCapable() && !telephony.isSmsCapable();
+        }
+        return isWifiOnly;
     }
 }
