@@ -4786,19 +4786,25 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
         final long startTime = mStatLogger.getTime();
 
         mContext.enforceCallingOrSelfPermission(MANAGE_NETWORK_POLICY, TAG);
-        final boolean ret = isUidNetworkingBlockedInternal(uid, isNetworkMetered);
+        final int uidRules;
+        final boolean isBackgroundRestricted;
+        synchronized (mUidRulesFirstLock) {
+            uidRules = mUidRules.get(uid, RULE_NONE);
+            isBackgroundRestricted = mRestrictBackground;
+        }
+        final boolean ret = isUidNetworkingBlockedInternal(uid, uidRules, isNetworkMetered,
+                isBackgroundRestricted);
 
         mStatLogger.logDurationStat(Stats.IS_UID_NETWORKING_BLOCKED, startTime);
 
         return ret;
     }
 
-    private boolean isUidNetworkingBlockedInternal(int uid, boolean isNetworkMetered) {
-        final int uidRules;
-        final boolean isBackgroundRestricted;
-        synchronized (mUidRulesFirstLock) {
-            uidRules = mUidRules.get(uid, RULE_NONE);
-            isBackgroundRestricted = mRestrictBackground;
+    private boolean isUidNetworkingBlockedInternal(int uid, int uidRules, boolean isNetworkMetered,
+            boolean isBackgroundRestricted) {
+        // Networks are never blocked for system components
+        if (Process.isCoreUid(uid)) {
+            return false;
         }
         if (hasRule(uidRules, RULE_REJECT_ALL)) {
             mLogger.networkBlocked(uid, NTWK_BLOCKED_POWER);
@@ -4867,15 +4873,41 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
         public boolean isUidNetworkingBlocked(int uid, String ifname) {
             final long startTime = mStatLogger.getTime();
 
+            final int uidRules;
+            final boolean isBackgroundRestricted;
+            synchronized (mUidRulesFirstLock) {
+                uidRules = mUidRules.get(uid, RULE_NONE);
+                isBackgroundRestricted = mRestrictBackground;
+            }
             final boolean isNetworkMetered;
             synchronized (mNetworkPoliciesSecondLock) {
                 isNetworkMetered = mMeteredIfaces.contains(ifname);
             }
-            final boolean ret = isUidNetworkingBlockedInternal(uid, isNetworkMetered);
+            final boolean ret = isUidNetworkingBlockedInternal(uid, uidRules, isNetworkMetered,
+                    isBackgroundRestricted);
 
             mStatLogger.logDurationStat(Stats.IS_UID_NETWORKING_BLOCKED, startTime);
 
             return ret;
+        }
+
+        /**
+         * Figure out if networking is blocked for a given set of conditions.
+         *
+         * This is useful when conditions are stale copies.
+         *
+         * @param uid The target uid.
+         * @param uidRules The uid rules which are obtained from NetworkPolicyManagerService.
+         * @param isNetworkMetered True if the network is metered.
+         * @param isBackgroundRestricted True if data saver is enabled.
+         *
+         * @return true if networking is blocked for the UID under the specified conditions.
+         */
+        @Override
+        public boolean isUidNetworkingBlocked(int uid, int uidRules, boolean isNetworkMetered,
+                boolean isBackgroundRestricted) {
+            return isUidNetworkingBlockedInternal(uid, uidRules, isNetworkMetered,
+                    isBackgroundRestricted);
         }
 
         @Override
