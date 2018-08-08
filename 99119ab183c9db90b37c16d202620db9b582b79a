@@ -1,0 +1,257 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9c7c8929_34ce0a57",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-08-08T10:32:20Z",
+      "side": 1,
+      "message": "Sorry to notice only now, but shouldn\u0027t this (and its friends) create an Inet4Address instead ? What\u0027s the point of having the concrete implementation return a less specific type – anyone who wants a plain InetAddress, well an Inet4Address is one so they also got what they want.",
+      "range": {
+        "startLine": 158,
+        "startChar": 30,
+        "endLine": 158,
+        "endChar": 50
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "916463a2_764c0716",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-08-08T10:32:20Z",
+      "side": 1,
+      "message": "Anything wrong with java.lang.IllegalArgumentException ?",
+      "range": {
+        "startLine": 64,
+        "startChar": 24,
+        "endLine": 64,
+        "endChar": 49
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "809a19e9_06ae1e5e",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-08-08T10:32:20Z",
+      "side": 1,
+      "message": "Suggest adding a comment that these objects always come from the builder and they are unmodifiable",
+      "range": {
+        "startLine": 76,
+        "startChar": 26,
+        "endLine": 76,
+        "endChar": 36
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "692312fc_4cc72bde",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-08-08T10:32:20Z",
+      "side": 1,
+      "message": "Style : space after cast",
+      "range": {
+        "startLine": 84,
+        "startChar": 28,
+        "endLine": 84,
+        "endChar": 29
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "10b65a43_267c6999",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-08-08T10:32:20Z",
+      "side": 1,
+      "message": "space",
+      "range": {
+        "startLine": 211,
+        "startChar": 35,
+        "endLine": 211,
+        "endChar": 37
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1fe82db0_e0882c81",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-08-08T10:32:20Z",
+      "side": 1,
+      "message": "Do these tests before doing all the Set\u003c\u003e work above",
+      "range": {
+        "startLine": 215,
+        "startChar": 16,
+        "endLine": 215,
+        "endChar": 33
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c20ed168_5b805f8d",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-08-08T10:32:20Z",
+      "side": 1,
+      "message": "Though this is necessary I find it slightly strange to do it here. I\u0027d suggest doing it in the various set() methods, so that clients can\u0027t modify the lists they give you after they\u0027ve done so.\nAlternatively do it in the constructor, which at least is at the top of the file and the first place I\u0027d search for this.",
+      "range": {
+        "startLine": 235,
+        "startChar": 20,
+        "endLine": 235,
+        "endChar": 77
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c3fe4668_a16703d3",
+        "filename": "tests/net/java/android/net/NetworkUtilsTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-08-08T10:32:20Z",
+      "side": 1,
+      "message": "Style : spaces around operators",
+      "range": {
+        "startLine": 279,
+        "startChar": 18,
+        "endLine": 279,
+        "endChar": 19
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "87702e2c_1861952e",
+        "filename": "tests/net/java/android/net/dhcp/DhcpServingParamsTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-08-08T10:32:20Z",
+      "side": 1,
+      "message": "Also mutate some of the passed stuff and check it doesn\u0027t impact the object. Both between the call to set() and the call to build() [unless you disagree with my comment about that] and between the call to build() and the check.",
+      "range": {
+        "startLine": 82,
+        "startChar": 2,
+        "endLine": 82,
+        "endChar": 5
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "95e8ab93_f3d0418f",
+        "filename": "tests/net/java/android/net/dhcp/DhcpServingParamsTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-08-08T10:32:20Z",
+      "side": 1,
+      "message": "136 years is the new infinite",
+      "range": {
+        "startLine": 97,
+        "startChar": 19,
+        "endLine": 97,
+        "endChar": 27
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9beab6dd_8012b761",
+        "filename": "tests/net/java/android/net/dhcp/DhcpServingParamsTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-08-08T10:32:20Z",
+      "side": 1,
+      "message": "So, yeah, it\u0027s a commonly used helper method, so... @NonNull. Yeah I know. Knock yourself out and turn the verbosity up to 11. Also hope dearly that I don\u0027t start asking for `final` soon, \u0027cause that\u0027s where all the cool kids are nowadays.\n\nEagerly waiting for Kotlin here... ;_;",
+      "range": {
+        "startLine": 142,
+        "startChar": 43,
+        "endLine": 142,
+        "endChar": 46
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
