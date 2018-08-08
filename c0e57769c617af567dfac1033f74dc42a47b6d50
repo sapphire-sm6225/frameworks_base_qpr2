@@ -39,6 +39,23 @@
       "revId": "c0e57769c617af567dfac1033f74dc42a47b6d50",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "04516920_8aedf9c4",
+        "filename": "tools/genprotos.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2018-08-08T16:31:47Z",
+      "side": 1,
+      "message": "70221552",
+      "revId": "c0e57769c617af567dfac1033f74dc42a47b6d50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
