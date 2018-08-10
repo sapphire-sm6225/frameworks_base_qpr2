@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "622ee021_8cc15797",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-08-10T07:35:26Z",
+      "side": 1,
+      "message": "Thanks, that was the intention but I missed it: corrected.",
+      "parentUuid": "9c7c8929_34ce0a57",
+      "range": {
+        "startLine": 158,
+        "startChar": 30,
+        "endLine": 158,
+        "endChar": 50
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "916463a2_764c0716",
         "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
         "patchSetId": 10
@@ -45,6 +69,30 @@
       "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bbc29009_f7645cc9",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-08-10T07:35:26Z",
+      "side": 1,
+      "message": "I considered it but I would like the exception to be checked, and IllegalArgumentException is unchecked. It makes it more obvious for clients that this class is doing the argument validation for them.",
+      "parentUuid": "916463a2_764c0716",
+      "range": {
+        "startLine": 64,
+        "startChar": 24,
+        "endLine": 64,
+        "endChar": 49
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "214f3e75_a4774ba9",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-08-10T07:35:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "809a19e9_06ae1e5e",
+      "range": {
+        "startLine": 76,
+        "startChar": 26,
+        "endLine": 76,
+        "endChar": 36
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "692312fc_4cc72bde",
         "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
         "patchSetId": 10
@@ -91,6 +163,30 @@
       "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5ca9627c_153dc9c1",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-08-10T07:35:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "692312fc_4cc72bde",
+      "range": {
+        "startLine": 84,
+        "startChar": 28,
+        "endLine": 84,
+        "endChar": 29
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "69cfd703_caf4e072",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-08-10T07:35:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "10b65a43_267c6999",
+      "range": {
+        "startLine": 211,
+        "startChar": 35,
+        "endLine": 211,
+        "endChar": 37
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1fe82db0_e0882c81",
         "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
         "patchSetId": 10
@@ -137,6 +257,30 @@
       "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "449ac3b4_bd4a76a0",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-08-10T07:35:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1fe82db0_e0882c81",
+      "range": {
+        "startLine": 215,
+        "startChar": 16,
+        "endLine": 215,
+        "endChar": 33
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -186,6 +330,30 @@
     },
     {
       "key": {
+        "uuid": "12b6353b_2c015c56",
+        "filename": "tests/net/java/android/net/NetworkUtilsTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-08-10T07:35:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c3fe4668_a16703d3",
+      "range": {
+        "startLine": 279,
+        "startChar": 18,
+        "endLine": 279,
+        "endChar": 19
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "87702e2c_1861952e",
         "filename": "tests/net/java/android/net/dhcp/DhcpServingParamsTest.java",
         "patchSetId": 10
@@ -209,6 +377,30 @@
     },
     {
       "key": {
+        "uuid": "5df46839_24596f53",
+        "filename": "tests/net/java/android/net/dhcp/DhcpServingParamsTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-08-10T07:35:26Z",
+      "side": 1,
+      "message": "I think testing for immutability by modifying the source sets is a good idea (added). I\u0027m not providing this guarantee before .build() is called, so only testing by modifying the sets after the build().\n(setDnsServers() had an extra call to Collections.unmodifiableSet() which was neither useful nor consistent with the other setters, I removed it).",
+      "parentUuid": "87702e2c_1861952e",
+      "range": {
+        "startLine": 82,
+        "startChar": 2,
+        "endLine": 82,
+        "endChar": 5
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "95e8ab93_f3d0418f",
         "filename": "tests/net/java/android/net/dhcp/DhcpServingParamsTest.java",
         "patchSetId": 10
@@ -220,6 +412,30 @@
       "writtenOn": "2018-08-08T10:32:20Z",
       "side": 1,
       "message": "136 years is the new infinite",
+      "range": {
+        "startLine": 97,
+        "startChar": 19,
+        "endLine": 97,
+        "endChar": 27
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4632374f_8b11df8d",
+        "filename": "tests/net/java/android/net/dhcp/DhcpServingParamsTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-08-10T07:35:26Z",
+      "side": 1,
+      "message": "As defined by RFC2131 in 1997: only 115 years left until infinity :-)",
+      "parentUuid": "95e8ab93_f3d0418f",
       "range": {
         "startLine": 97,
         "startChar": 19,
@@ -252,6 +468,30 @@
       "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d1d85fb6_a094fb86",
+        "filename": "tests/net/java/android/net/dhcp/DhcpServingParamsTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-08-10T07:35:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9beab6dd_8012b761",
+      "range": {
+        "startLine": 142,
+        "startChar": 43,
+        "endLine": 142,
+        "endChar": 46
+      },
+      "revId": "99119ab183c9db90b37c16d202620db9b582b79a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
