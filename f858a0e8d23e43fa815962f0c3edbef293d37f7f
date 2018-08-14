@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3e7130b3_fec6a778",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1305,
+      "author": {
+        "id": 1353077
+      },
+      "writtenOn": "2018-08-14T18:45:09Z",
+      "side": 1,
+      "message": "Does `@SystemApi` need to be removed now?",
+      "revId": "f858a0e8d23e43fa815962f0c3edbef293d37f7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
