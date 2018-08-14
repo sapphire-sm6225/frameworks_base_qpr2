@@ -16,6 +16,24 @@
       "revId": "f858a0e8d23e43fa815962f0c3edbef293d37f7f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d38c497e_30836e4c",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1305,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-08-14T20:15:31Z",
+      "side": 1,
+      "message": "Its still technically something in the @SystemAPI, so we wouldn\u0027t want to remove it from there and break any apps still relying on the system API version.",
+      "parentUuid": "3e7130b3_fec6a778",
+      "revId": "f858a0e8d23e43fa815962f0c3edbef293d37f7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
