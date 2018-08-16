@@ -42,7 +42,8 @@ public class VpnProfile implements Cloneable, Parcelable {
     public static final int TYPE_IPSEC_XAUTH_PSK = 3;
     public static final int TYPE_IPSEC_XAUTH_RSA = 4;
     public static final int TYPE_IPSEC_HYBRID_RSA = 5;
-    public static final int TYPE_MAX = 5;
+    public static final int TYPE_IKEV2_IPSEC = 6;
+    public static final int TYPE_MAX = TYPE_IKEV2_IPSEC;
 
     // Entity fields.
     public final String key;           // -1
