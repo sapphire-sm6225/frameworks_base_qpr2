@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "60adcf16_18fbf87a",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-08-22T20:30:30Z",
+      "side": 1,
+      "message": "If you can @link to the class where the error codes are, that would be helpful here.  Otherwise looks good.",
+      "range": {
+        "startLine": 149,
+        "startChar": 7,
+        "endLine": 150,
+        "endChar": 38
+      },
+      "revId": "c63434b3b4ec9e07f4b49dff6ace814d230f326a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
