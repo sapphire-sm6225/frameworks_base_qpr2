@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ec066dc4_57d49807",
+        "filename": "services/net/java/android/net/dhcp/DhcpServingParams.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-08-23T08:12:12Z",
+      "side": 1,
+      "message": "\"instantiate\"?",
+      "range": {
+        "startLine": 39,
+        "startChar": 72,
+        "endLine": 39,
+        "endChar": 83
+      },
+      "revId": "9919bfb40c00ff262b7ac2652a6b9b28f3b44d18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "864dc783_7a4d8a7c",
+        "filename": "services/net/java/android/net/util/NetworkConstants.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-08-23T08:12:12Z",
+      "side": 1,
+      "message": "Thanks \u003d)",
+      "range": {
+        "startLine": 80,
+        "startChar": 14,
+        "endLine": 80,
+        "endChar": 15
+      },
+      "revId": "9919bfb40c00ff262b7ac2652a6b9b28f3b44d18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
