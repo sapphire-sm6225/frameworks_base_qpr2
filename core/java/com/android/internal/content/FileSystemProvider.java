@@ -374,8 +374,10 @@ public abstract class FileSystemProvider extends DocumentsProvider {
         final File parent = getFileForDocId(parentDocumentId);
         final MatrixCursor result = new DirectoryCursor(
                 resolveProjection(projection), parentDocumentId, parent);
-        for (File file : parent.listFiles()) {
-            includeFile(result, null, file);
+        if (parent.exists()) {
+            for (File file : parent.listFiles()) {
+                includeFile(result, null, file);
+            }
         }
         return result;
     }
