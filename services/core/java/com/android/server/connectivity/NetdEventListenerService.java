@@ -213,6 +213,8 @@ public class NetdEventListenerService extends INetdEventListener.Stub {
         }
     }
 
+    // do nothing
+
     @Override
     // Called concurrently by multiple binder threads.
     // This method must not block or perform long-running operations.

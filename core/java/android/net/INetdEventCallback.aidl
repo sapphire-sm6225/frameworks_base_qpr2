@@ -39,6 +39,8 @@ oneway interface INetdEventCallback {
     void onDnsEvent(String hostname, in String[] ipAddresses, int ipAddressesCount, long timestamp,
             int uid);
 
+    /* do nothing */
+
     /**
      * Represents a private DNS validation success or failure.
      * This method must not block or perform long-running operations.

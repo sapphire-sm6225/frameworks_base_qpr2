@@ -41,4 +41,6 @@ public class BaseNetdEventCallback extends INetdEventCallback.Stub {
     public void onConnectEvent(String ipAddr, int port, long timestamp, int uid) {
         // default no-op
     }
+
+    // do nothing
 }
