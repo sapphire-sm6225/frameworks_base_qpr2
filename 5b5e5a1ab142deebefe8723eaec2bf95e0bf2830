@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c81994c2_785cd1c1",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-04T06:58:47Z",
+      "side": 1,
+      "message": "Space and capital, also ideally a test to make sure that stays true",
+      "range": {
+        "startLine": 163,
+        "startChar": 6,
+        "endLine": 163,
+        "endChar": 7
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a615cc9e_adcb1972",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1140,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-04T06:58:47Z",
+      "side": 1,
+      "message": "At least \"true /* add */\". Better yet, define MODIFY_ROUTE_MODE_ADD \u003d true and MODIFY_ROUTE_MODE_REMOVE \u003d false. Ideally it would be an enum, but in the framework we tend to avoid them when they have only slim benefits like here.",
+      "range": {
+        "startLine": 1140,
+        "startChar": 20,
+        "endLine": 1140,
+        "endChar": 24
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "88875b7c_35677b18",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1153,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-04T06:58:47Z",
+      "side": 1,
+      "message": "final and no initialize. That forces you to define a default: below where you\u0027ll set this to the empty string.",
+      "range": {
+        "startLine": 1153,
+        "startChar": 8,
+        "endLine": 1153,
+        "endChar": 14
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cc87f945_81d76cb7",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2477,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-04T06:58:47Z",
+      "side": 1,
+      "message": "As above. At your option you may either reuse the same constant as above (and name it something that works for both) or define a separate one.",
+      "range": {
+        "startLine": 2477,
+        "startChar": 33,
+        "endLine": 2477,
+        "endChar": 37
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "35f143f3_6dbdc08e",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2505,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-04T06:58:47Z",
+      "side": 1,
+      "message": "Likewise : final, and \"else\" below.",
+      "range": {
+        "startLine": 2505,
+        "startChar": 8,
+        "endLine": 2505,
+        "endChar": 14
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c922872f_3aa17cd3",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2545,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-04T06:58:47Z",
+      "side": 1,
+      "message": "Here is the place I meant in a comment on the previous change. setPermissionForNetwork(PERMISSION_NONE) is functionally equivalent to clearPermissionForNetwork() if I\u0027m not mistaken, therefore you can just remove this test, always call setPermission, and remove the clear call from the binder interface.",
+      "range": {
+        "startLine": 2545,
+        "startChar": 29,
+        "endLine": 2545,
+        "endChar": 59
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cd48dcb1_167ac249",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2610,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-04T06:58:47Z",
+      "side": 1,
+      "message": "See comments above that also apply here",
+      "range": {
+        "startLine": 2610,
+        "startChar": 33,
+        "endLine": 2610,
+        "endChar": 37
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
