@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "0229578f_ff5cfe22",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-09-04T11:57:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c81994c2_785cd1c1",
+      "range": {
+        "startLine": 163,
+        "startChar": 6,
+        "endLine": 163,
+        "endChar": 7
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a615cc9e_adcb1972",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 3
@@ -45,6 +69,30 @@
       "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6b584c34_ccc57385",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1140,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-09-04T11:57:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a615cc9e_adcb1972",
+      "range": {
+        "startLine": 1140,
+        "startChar": 20,
+        "endLine": 1140,
+        "endChar": 24
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "74ccc1c0_2f891c55",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1153,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-09-04T11:57:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "88875b7c_35677b18",
+      "range": {
+        "startLine": 1153,
+        "startChar": 8,
+        "endLine": 1153,
+        "endChar": 14
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cc87f945_81d76cb7",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 3
@@ -91,6 +163,30 @@
       "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2253652e_012d0600",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2477,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-09-04T11:57:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cc87f945_81d76cb7",
+      "range": {
+        "startLine": 2477,
+        "startChar": 33,
+        "endLine": 2477,
+        "endChar": 37
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "cebd9838_80318159",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2505,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-09-04T11:57:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "35f143f3_6dbdc08e",
+      "range": {
+        "startLine": 2505,
+        "startChar": 8,
+        "endLine": 2505,
+        "endChar": 14
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c922872f_3aa17cd3",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 3
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "a412a7e4_1a0fc97c",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2545,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-09-04T11:57:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c922872f_3aa17cd3",
+      "range": {
+        "startLine": 2545,
+        "startChar": 29,
+        "endLine": 2545,
+        "endChar": 59
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cd48dcb1_167ac249",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 3
@@ -160,6 +304,30 @@
       "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "28b45675_11fa147d",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2610,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-09-04T11:57:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd48dcb1_167ac249",
+      "range": {
+        "startLine": 2610,
+        "startChar": 33,
+        "endLine": 2610,
+        "endChar": 37
+      },
+      "revId": "5b5e5a1ab142deebefe8723eaec2bf95e0bf2830",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
