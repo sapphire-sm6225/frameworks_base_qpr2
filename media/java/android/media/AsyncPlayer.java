@@ -249,7 +249,6 @@ public class AsyncPlayer {
      *
      * @hide
      */
-    @UnsupportedAppUsage
     public void setUsesWakeLock(Context context) {
         if (mWakeLock != null || mThread != null) {
             // if either of these has happened, we've already played something.

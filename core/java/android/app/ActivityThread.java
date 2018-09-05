@@ -6682,7 +6682,6 @@ public final class ActivityThread extends ClientTransactionHandler {
         return thread;
     }
 
-    @UnsupportedAppUsage
     public final void installSystemProviders(List<ProviderInfo> providers) {
         if (providers != null) {
             installContentProviders(mInitialApplication, providers);

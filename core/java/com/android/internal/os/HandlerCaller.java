@@ -197,7 +197,6 @@ public class HandlerCaller {
         return mH.obtainMessage(what, 0, 0, args);
     }
     
-    @UnsupportedAppUsage
     public Message obtainMessageOOO(int what, Object arg1, Object arg2, Object arg3) {
         SomeArgs args = SomeArgs.obtain();
         args.arg1 = arg1;

@@ -352,7 +352,6 @@ public class NetworkInfo implements Parcelable {
      * @hide
      */
     @Deprecated
-    @UnsupportedAppUsage
     public void setFailover(boolean isFailover) {
         synchronized (this) {
             mIsFailover = isFailover;

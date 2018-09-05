@@ -13218,7 +13218,6 @@ public final class Settings {
          *            cleared (the bookmark is not removed).
          * @return The unique content URL for the new bookmark entry.
          */
-        @UnsupportedAppUsage
         public static Uri add(ContentResolver cr,
                                            Intent intent,
                                            String title,

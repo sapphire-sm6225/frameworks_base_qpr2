@@ -61,7 +61,6 @@ public final class SurfaceSession {
      * Unlike destroy(), after this call any surfaces that were created
      * from the session will no longer work.
      */
-    @UnsupportedAppUsage
     public void kill() {
         nativeKill(mNativeClient);
     }

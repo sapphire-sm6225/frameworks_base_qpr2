@@ -1197,7 +1197,6 @@ public class ServiceState implements Parcelable {
      * @param m intent notifier Bundle
      * @hide
      */
-    @UnsupportedAppUsage
     public void fillInNotifierBundle(Bundle m) {
         m.putInt("voiceRegState", mVoiceRegState);
         m.putInt("dataRegState", mDataRegState);

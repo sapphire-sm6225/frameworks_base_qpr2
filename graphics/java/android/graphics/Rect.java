@@ -202,7 +202,6 @@ public final class Rect implements Parcelable {
      * Print short representation to given writer.
      * @hide
      */
-    @UnsupportedAppUsage
     public void printShortString(PrintWriter pw) {
         pw.print('['); pw.print(left); pw.print(',');
         pw.print(top); pw.print("]["); pw.print(right);

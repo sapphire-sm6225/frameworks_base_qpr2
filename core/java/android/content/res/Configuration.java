@@ -1210,7 +1210,6 @@ public final class Configuration implements Parcelable, Comparable<Configuration
     }
 
     /** {@hide} */
-    @UnsupportedAppUsage
     @Deprecated public void makeDefault() {
         setToDefaults();
     }

@@ -4981,7 +4981,6 @@ public class BatteryStatsImpl extends BatteryStats {
         }
     }
 
-    @UnsupportedAppUsage
     public void noteScreenBrightnessLocked(int brightness) {
         // Bin the brightness.
         int bin = brightness / (256/NUM_SCREEN_BRIGHTNESS_BINS);
@@ -5005,7 +5004,6 @@ public class BatteryStatsImpl extends BatteryStats {
         }
     }
 
-    @UnsupportedAppUsage
     public void noteUserActivityLocked(int uid, int event) {
         if (mOnBatteryInternal) {
             uid = mapUid(uid);
@@ -5242,7 +5240,6 @@ public class BatteryStatsImpl extends BatteryStats {
         }
     }
 
-    @UnsupportedAppUsage
     public void notePhoneOnLocked() {
         if (!mPhoneOn) {
             final long elapsedRealtime = mClocks.elapsedRealtime();
@@ -5256,7 +5253,6 @@ public class BatteryStatsImpl extends BatteryStats {
         }
     }
 
-    @UnsupportedAppUsage
     public void notePhoneOffLocked() {
         if (mPhoneOn) {
             final long elapsedRealtime = mClocks.elapsedRealtime();
@@ -5426,14 +5422,12 @@ public class BatteryStatsImpl extends BatteryStats {
         updateAllPhoneStateLocked(state, simState, mPhoneSignalStrengthBinRaw);
     }
 
-    @UnsupportedAppUsage
     public void notePhoneSignalStrengthLocked(SignalStrength signalStrength) {
         // Bin the strength.
         int bin = signalStrength.getLevel();
         updateAllPhoneStateLocked(mPhoneServiceStateRaw, mPhoneSimStateRaw, bin);
     }
 
-    @UnsupportedAppUsage
     public void notePhoneDataConnectionStateLocked(int dataType, boolean hasData) {
         // BatteryStats uses 0 to represent no network type.
         // Telephony does not have a concept of no network type, and uses 0 to represent unknown.
@@ -5492,7 +5486,6 @@ public class BatteryStatsImpl extends BatteryStats {
         }
     }
 
-    @UnsupportedAppUsage
     public void noteAudioOnLocked(int uid) {
         uid = mapUid(uid);
         final long elapsedRealtime = mClocks.elapsedRealtime();
@@ -5508,7 +5501,6 @@ public class BatteryStatsImpl extends BatteryStats {
         getUidStatsLocked(uid).noteAudioTurnedOnLocked(elapsedRealtime);
     }
 
-    @UnsupportedAppUsage
     public void noteAudioOffLocked(int uid) {
         if (mAudioOnNesting == 0) {
             return;
@@ -5526,7 +5518,6 @@ public class BatteryStatsImpl extends BatteryStats {
         getUidStatsLocked(uid).noteAudioTurnedOffLocked(elapsedRealtime);
     }
 
-    @UnsupportedAppUsage
     public void noteVideoOnLocked(int uid) {
         uid = mapUid(uid);
         final long elapsedRealtime = mClocks.elapsedRealtime();
@@ -5542,7 +5533,6 @@ public class BatteryStatsImpl extends BatteryStats {
         getUidStatsLocked(uid).noteVideoTurnedOnLocked(elapsedRealtime);
     }
 
-    @UnsupportedAppUsage
     public void noteVideoOffLocked(int uid) {
         if (mVideoOnNesting == 0) {
             return;
@@ -9368,12 +9358,10 @@ public class BatteryStatsImpl extends BatteryStats {
                 }
             }
 
-            @UnsupportedAppUsage
             public void addForegroundTimeLocked(long ttime) {
                 mForegroundTime += ttime;
             }
 
-            @UnsupportedAppUsage
             public void incStartsLocked() {
                 mStarts++;
             }
@@ -9729,7 +9717,6 @@ public class BatteryStatsImpl extends BatteryStats {
                     return mStartTime + batteryUptime - mRunningSince;
                 }
 
-                @UnsupportedAppUsage
                 public void startLaunchedLocked() {
                     if (!mLaunched) {
                         mLaunches++;
@@ -9738,7 +9725,6 @@ public class BatteryStatsImpl extends BatteryStats {
                     }
                 }
 
-                @UnsupportedAppUsage
                 public void stopLaunchedLocked() {
                     if (mLaunched) {
                         long time = mBsi.getBatteryUptimeLocked() - mLaunchedSince;
@@ -9751,7 +9737,6 @@ public class BatteryStatsImpl extends BatteryStats {
                     }
                 }
 
-                @UnsupportedAppUsage
                 public void startRunningLocked() {
                     if (!mRunning) {
                         mStarts++;
@@ -9760,7 +9745,6 @@ public class BatteryStatsImpl extends BatteryStats {
                     }
                 }
 
-                @UnsupportedAppUsage
                 public void stopRunningLocked() {
                     if (mRunning) {
                         long time = mBsi.getBatteryUptimeLocked() - mRunningSince;
@@ -9773,7 +9757,6 @@ public class BatteryStatsImpl extends BatteryStats {
                     }
                 }
 
-                @UnsupportedAppUsage
                 public BatteryStatsImpl getBatteryStats() {
                     return mBsi;
                 }
@@ -12819,7 +12802,6 @@ public class BatteryStatsImpl extends BatteryStats {
         return computeBatteryUptime(getBatteryUptimeLocked(), STATS_CURRENT);
     }
 
-    @UnsupportedAppUsage
     public long getAwakeTimePlugged() {
         return (mClocks.uptimeMillis() * 1000) - getAwakeTimeBattery();
     }
@@ -13285,7 +13267,6 @@ public class BatteryStatsImpl extends BatteryStats {
     /**
      * Remove the statistics object for a particular uid.
      */
-    @UnsupportedAppUsage
     public void removeUidStatsLocked(int uid) {
         mUidStats.remove(uid);
         mPendingRemovedUids.add(new UidToRemove(uid, mClocks.elapsedRealtime()));
@@ -13295,7 +13276,6 @@ public class BatteryStatsImpl extends BatteryStats {
      * Retrieve the statistics object for a particular process, creating
      * if needed.
      */
-    @UnsupportedAppUsage
     public Uid.Proc getProcessStatsLocked(int uid, String name) {
         uid = mapUid(uid);
         Uid u = getUidStatsLocked(uid);
@@ -13306,7 +13286,6 @@ public class BatteryStatsImpl extends BatteryStats {
      * Retrieve the statistics object for a particular process, creating
      * if needed.
      */
-    @UnsupportedAppUsage
     public Uid.Pkg getPackageStatsLocked(int uid, String pkg) {
         uid = mapUid(uid);
         Uid u = getUidStatsLocked(uid);
@@ -13317,7 +13296,6 @@ public class BatteryStatsImpl extends BatteryStats {
      * Retrieve the statistics object for a particular service, creating
      * if needed.
      */
-    @UnsupportedAppUsage
     public Uid.Pkg.Serv getServiceStatsLocked(int uid, String pkg, String name) {
         uid = mapUid(uid);
         Uid u = getUidStatsLocked(uid);
@@ -13600,7 +13578,6 @@ public class BatteryStatsImpl extends BatteryStats {
         }
     }
 
-    @UnsupportedAppUsage
     public void readLocked() {
         if (mDailyFile != null) {
             readDailyStatsLocked();

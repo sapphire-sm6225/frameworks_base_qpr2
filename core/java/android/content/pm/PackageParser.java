@@ -553,7 +553,6 @@ public class PackageParser {
         mMetrics.setToDefaults();
     }
 
-    @UnsupportedAppUsage
     public void setSeparateProcesses(String[] procs) {
         mSeparateProcesses = procs;
     }
@@ -7292,9 +7291,7 @@ public class PackageParser {
     public final static class Permission extends Component<IntentInfo> implements Parcelable {
         @UnsupportedAppUsage
         public final PermissionInfo info;
-        @UnsupportedAppUsage
         public boolean tree;
-        @UnsupportedAppUsage
         public PermissionGroup group;
 
         public Permission(Package _owner) {
@@ -7302,7 +7299,6 @@ public class PackageParser {
             info = new PermissionInfo();
         }
 
-        @UnsupportedAppUsage
         public Permission(Package _owner, PermissionInfo _info) {
             super(_owner);
             info = _info;
@@ -7578,7 +7574,6 @@ public class PackageParser {
         return pi;
     }
 
-    @UnsupportedAppUsage
     public static final PermissionGroupInfo generatePermissionGroupInfo(
             PermissionGroup pg, int flags) {
         if (pg == null) return null;
@@ -7798,7 +7793,6 @@ public class PackageParser {
             syncable = false;
         }
 
-        @UnsupportedAppUsage
         public Provider(Provider existingProvider) {
             super(existingProvider);
             this.info = existingProvider.info;
@@ -8075,7 +8069,6 @@ public class PackageParser {
     /**
      * @hide
      */
-    @UnsupportedAppUsage
     public static void setCompatibilityModeEnabled(boolean compatibilityModeEnabled) {
         sCompatibilityModeEnabled = compatibilityModeEnabled;
     }

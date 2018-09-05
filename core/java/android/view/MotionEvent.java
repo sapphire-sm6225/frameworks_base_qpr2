@@ -2041,7 +2041,6 @@ public final class MotionEvent extends InputEvent implements Parcelable {
      * @hide
      */
     @Override
-    @UnsupportedAppUsage
     public final long getEventTimeNano() {
         return nativeGetEventTimeNanos(mNativePtr, HISTORY_CURRENT);
     }
