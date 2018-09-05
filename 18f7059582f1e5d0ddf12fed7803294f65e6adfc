@@ -22,6 +22,30 @@
       "revId": "18f7059582f1e5d0ddf12fed7803294f65e6adfc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "840368fd_2f232695",
+        "filename": "services/core/java/com/android/server/connectivity/ProxyTracker.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-09-05T01:42:33Z",
+      "side": 1,
+      "message": "While a relevant comment on this specific logic, this patch is only moving code. I\u0027d like to abstain making any changes that may end up containing any mistake that wasn\u0027t already there.",
+      "parentUuid": "effadfa8_5ffeacb8",
+      "range": {
+        "startLine": 182,
+        "startChar": 12,
+        "endLine": 182,
+        "endChar": 35
+      },
+      "revId": "18f7059582f1e5d0ddf12fed7803294f65e6adfc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
