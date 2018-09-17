@@ -22,6 +22,30 @@
       "revId": "61e5eb7aef68c8d4f42030ce4ebfa463af91c49b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "35776730_3423218a",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1239,
+      "author": {
+        "id": 1203210
+      },
+      "writtenOn": "2018-09-17T15:00:57Z",
+      "side": 1,
+      "message": "Yeah, not restricting it to nullability was deliberate. You could imagine a future where might want to e.g. add @ReadOnly to a java.util.List if we want to to be converted to kotlin.List instead of kotlin.MutableList. (I\u0027m not saying we will want to do that, it\u0027s just an example.) I don\u0027t think we\u0027d want to create a separate target for those. (We could, optionally, put the annotated stubs in different subtrees but include them in the same target: that could be done just by moving things around in libcore, we wouldn\u0027t have to change this.)\n\nI can\u0027t think of any examples that wouldn\u0027t be categorized by your \u0027code contracts\u0027 concept. However, that\u0027s a pretty bulky name.\n\nPractically speaking, the target exists for example one purpose, which is to be referenced here in the SDK build, so this seemed like a sensible name to me.\n\nObviously, the other class of annotation we anticipate in the immediate future is the core platform one, which is non-SDK, so the distinction seems good to me.\n\nOpen to other suggestions...",
+      "parentUuid": "123a1b51_968e3c78",
+      "range": {
+        "startLine": 1239,
+        "startChar": 26,
+        "endLine": 1239,
+        "endChar": 29
+      },
+      "revId": "61e5eb7aef68c8d4f42030ce4ebfa463af91c49b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
