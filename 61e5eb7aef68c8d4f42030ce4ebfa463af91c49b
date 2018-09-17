@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "123a1b51_968e3c78",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1239,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2018-09-17T14:54:18Z",
+      "side": 1,
+      "message": "sdk implies the other might be \"non-sdk\". You\u0027re not mentioning nullability / code contracts or however else you might categorize the existing annotations.\n\nEasy enough to change if we need to, just wondering out-loud what the ontology/categories you\u0027re going for might be. Naming is hard.",
+      "range": {
+        "startLine": 1239,
+        "startChar": 26,
+        "endLine": 1239,
+        "endChar": 29
+      },
+      "revId": "61e5eb7aef68c8d4f42030ce4ebfa463af91c49b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
