@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "76254867_7ab39ed3",
+        "filename": "libs/androidfw/LoadedArsc.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1060678
+      },
+      "writtenOn": "2018-09-24T20:48:13Z",
+      "side": 1,
+      "message": "does this have to be done here? or, can we just wait until the first call to ++ which will take care of this for us?",
+      "range": {
+        "startLine": 211,
+        "startChar": 0,
+        "endLine": 214,
+        "endChar": 0
+      },
+      "revId": "4774f5aeb4bdcdbdd514024e300dde6e97d23cc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b2fd55d3_e20f478c",
+        "filename": "libs/androidfw/LoadedArsc.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1060678
+      },
+      "writtenOn": "2018-09-24T20:48:13Z",
+      "side": 1,
+      "message": "won\u0027t this de-reference resource_ids_[resource_ids_.size()+1] ?",
+      "range": {
+        "startLine": 224,
+        "startChar": 38,
+        "endLine": 224,
+        "endChar": 48
+      },
+      "revId": "4774f5aeb4bdcdbdd514024e300dde6e97d23cc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
