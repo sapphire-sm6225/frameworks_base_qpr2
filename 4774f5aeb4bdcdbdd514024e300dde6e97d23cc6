@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "42850816_68f0f55e",
+        "filename": "libs/androidfw/LoadedArsc.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-25T12:05:34Z",
+      "side": 1,
+      "message": "\u003edoes this have to be done here?\nYes. (Technically this can be part of operator* on the first call, but the added book-keeping isn\u0027t worth the increase in code complexity.)\n\nMaybe you\u0027re thinking of Java iterators? Newly created Java iterators require the caller to invoke next() to get the first value. STL iterators work the other way around: dereferencing a newly created iterator shall produce the first value.",
+      "parentUuid": "76254867_7ab39ed3",
+      "range": {
+        "startLine": 211,
+        "startChar": 0,
+        "endLine": 214,
+        "endChar": 0
+      },
+      "revId": "4774f5aeb4bdcdbdd514024e300dde6e97d23cc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b2fd55d3_e20f478c",
         "filename": "libs/androidfw/LoadedArsc.cpp",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "4774f5aeb4bdcdbdd514024e300dde6e97d23cc6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4c83aafd_99d1d840",
+        "filename": "libs/androidfw/LoadedArsc.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1006469
+      },
+      "writtenOn": "2018-09-25T12:05:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b2fd55d3_e20f478c",
+      "range": {
+        "startLine": 224,
+        "startChar": 38,
+        "endLine": 224,
+        "endChar": 48
+      },
+      "revId": "4774f5aeb4bdcdbdd514024e300dde6e97d23cc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
