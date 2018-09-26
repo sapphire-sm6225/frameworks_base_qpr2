@@ -245,6 +245,22 @@ public class NetworkPolicyManager {
         }
     }
 
+    public void setCarrierRestrictBackground(boolean carrierRestrictBackground) {
+        try {
+            mService.setCarrierRestrictBackground(carrierRestrictBackground);
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
+    public boolean getCarrierRestrictBackground() {
+        try {
+            return mService.getCarrierRestrictBackground();
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
     /**
      * Resets network policy settings back to factory defaults.
      *
@@ -379,5 +395,6 @@ public class NetworkPolicyManager {
         @Override public void onRestrictBackgroundChanged(boolean restrictBackground) { }
         @Override public void onUidPoliciesChanged(int uid, int uidPolicies) { }
         @Override public void onSubscriptionOverride(int subId, int overrideMask, int overrideValue) { }
+        @Override public void onCarrierRestrictBackgroundChanged(boolean restrictBackground) { }
     }
 }

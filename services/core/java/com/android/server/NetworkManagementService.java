@@ -257,6 +257,9 @@ public class NetworkManagementService extends INetworkManagementService.Stub
     private final Object mQuotaLock = new Object();
     private final Object mRulesLock = new Object();
 
+    /** Carrier restrict background lock. */
+    private Object mCarrierRestrictLock = new Object();
+
     /** Set of interfaces with active quotas. */
     @GuardedBy("mQuotaLock")
     private HashMap<String, Long> mActiveQuotas = Maps.newHashMap();
@@ -299,6 +302,9 @@ public class NetworkManagementService extends INetworkManagementService.Stub
 
     @GuardedBy("mQuotaLock")
     private volatile boolean mDataSaverMode;
+
+    @GuardedBy("mCarrierRestrictLock")
+    private volatile boolean mCarrierRestrictBackground = false;
 
     private final Object mIdleTimerLock = new Object();
     /** Set of interfaces with active idle timers. */
@@ -1748,6 +1754,33 @@ public class NetworkManagementService extends INetworkManagementService.Stub
         }
     }
 
+    private void setUidOnCarrierRestrictBackground(int uid, boolean enable) {
+        mContext.enforceCallingOrSelfPermission(CONNECTIVITY_INTERNAL, TAG);
+
+        // silently discard when control disabled
+        // TODO: eventually migrate to be always enabled
+        if (!mBandwidthControlEnabled) return;
+
+        final String chain = "restrictapps";
+        final String suffix = enable ? "add" : "remove";
+
+        Slog.d(TAG, "setUidOnCarrierRestrictBackground suffix[" + suffix + "]");
+
+        Trace.traceBegin(Trace.TRACE_TAG_NETWORK, "inetd bandwidth");
+        try {
+            mConnector.execute("bandwidth", suffix + chain, uid);
+        } catch (NativeDaemonConnectorException e) {
+            throw e.rethrowAsParcelableException();
+        } finally {
+            Trace.traceEnd(Trace.TRACE_TAG_NETWORK);
+        }
+    }
+
+    @Override
+    public void setUidCarrierRestrictBackground(int uid, boolean enable) {
+        setUidOnCarrierRestrictBackground(uid, enable);
+    }
+
     @Override
     public void setUidMeteredNetworkBlacklist(int uid, boolean enable) {
         setUidOnMeteredNetworkList(uid, true, enable);
@@ -1779,6 +1812,36 @@ public class NetworkManagementService extends INetworkManagementService.Stub
                 return changed;
             } catch (RemoteException e) {
                 Log.w(TAG, "setDataSaverMode(" + enable + "): netd command failed", e);
+                return false;
+            } finally {
+                Trace.traceEnd(Trace.TRACE_TAG_NETWORK);
+            }
+        }
+    }
+
+    @Override
+    public boolean setCarrierRestrictBackgroundEnabled(boolean enable) {
+        if (DBG) Log.d(TAG, "setCarrierRestrictBackgroundEnabled: " + enable);
+        synchronized (mCarrierRestrictLock) {
+            if (mCarrierRestrictBackground == enable) {
+                Log.w(TAG, "setCarrierRestrictBackgroundEnabled(): already " +
+                        mCarrierRestrictBackground );
+                return true;
+            }
+            Trace.traceBegin(Trace.TRACE_TAG_NETWORK, "bandwidthCarrierRestrictBackground");
+            try {
+                final boolean changed =
+                        mNetdService.bandwidthEnableCarrierRestrictBackground(enable);
+                if (changed) {
+                    mCarrierRestrictBackground = enable;
+                } else {
+                    Log.w(TAG, "setCarrierRestrictBackgroundEnabled(" + enable +
+                            "): netd command silently failed");
+                }
+                return changed;
+            } catch (RemoteException e) {
+                Log.w(TAG, "setCarrierRestrictBackgroundEnabled(" + enable +
+                        "): netd command failed", e);
                 return false;
             } finally {
                 Trace.traceEnd(Trace.TRACE_TAG_NETWORK);

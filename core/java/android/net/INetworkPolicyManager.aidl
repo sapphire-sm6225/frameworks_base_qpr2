@@ -51,6 +51,10 @@ interface INetworkPolicyManager {
     void setRestrictBackground(boolean restrictBackground);
     boolean getRestrictBackground();
 
+    /** Control if carrier restrict background data is restricted system-wide. */
+    void setCarrierRestrictBackground(boolean carrieRestrictBackground);
+    boolean getCarrierRestrictBackground();
+
     /** Callback used to change internal state on tethering */
     void onTetheringChanged(String iface, boolean tethering);
 

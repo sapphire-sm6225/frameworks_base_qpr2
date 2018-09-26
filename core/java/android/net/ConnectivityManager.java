@@ -3828,6 +3828,19 @@ public class ConnectivityManager {
     public static final String ACTION_RESTRICT_BACKGROUND_CHANGED =
             "android.net.conn.RESTRICT_BACKGROUND_CHANGED";
 
+    /**
+     * A change in the background metered network activity carrier restriction has occurred.
+     * <p>
+     * Applications should call {@link #getCarrierRestrictBackgroundStatus()} to check if the
+     * restriction applies to them.
+     * <p>
+     * This is only sent to registered receivers, not manifest receivers.
+     * @hide
+     */
+    @SdkConstant(SdkConstantType.BROADCAST_INTENT_ACTION)
+    public static final String ACTION_CARRIER_RESTRICT_BACKGROUND_CHANGED =
+            "android.net.conn.CARRIER_RESTRICT_BACKGROUND_CHANGED";
+
     /** @hide */
     @Retention(RetentionPolicy.SOURCE)
     @IntDef(flag = false, value = {

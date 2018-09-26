@@ -315,6 +315,13 @@ interface INetworkManagementService
     void setUidCleartextNetworkPolicy(int uid, int policy);
 
     /**
+     * Control network activity of a background UID over interfaces with carrier restrict.
+     */
+    boolean setCarrierRestrictBackgroundEnabled(boolean enable);
+    void setUidCarrierRestrictBackground(int uid, boolean enable);
+
+
+    /**
      * Return status of bandwidth control module.
      */
     boolean isBandwidthControlEnabled();

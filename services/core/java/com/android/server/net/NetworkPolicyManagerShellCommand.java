@@ -80,6 +80,8 @@ class NetworkPolicyManagerShellCommand extends ShellCommand {
         pw.println("    Adds a UID to the blacklist for restrict background usage.");
         pw.println("  get restrict-background");
         pw.println("    Gets the global restrict background usage status.");
+        pw.println("  get carrier-restrict-background");
+        pw.println("    Gets the global restrict background usage status.");
         pw.println("  list wifi-networks [true|false]");
         pw.println("    Lists all saved wifi networks and whether they are metered or not.");
         pw.println("    If a boolean argument is passed, filters just the metered (or unmetered)");
@@ -98,6 +100,8 @@ class NetworkPolicyManagerShellCommand extends ShellCommand {
         pw.println("    Sets the global restrict background usage status.");
         pw.println("  set sub-plan-owner subId [packageName]");
         pw.println("    Sets the data plan owner package for subId.");
+        pw.println("  set carrier-restrict-background BOOLEAN");
+        pw.println("    Sets the global carrier restrict background usage status.");
     }
 
     private int runGet() throws RemoteException {
@@ -110,6 +114,8 @@ class NetworkPolicyManagerShellCommand extends ShellCommand {
         switch(type) {
             case "restrict-background":
                 return getRestrictBackground();
+            case "carrier-restrict-background":
+                return getCarrierRestrictBackground();
         }
         pw.println("Error: unknown get type '" + type + "'");
         return -1;
@@ -129,6 +135,8 @@ class NetworkPolicyManagerShellCommand extends ShellCommand {
                 return setRestrictBackground();
             case "sub-plan-owner":
                 return setSubPlanOwner();
+            case "carrier-restrict-background":
+                return setCarrierRestrictBackground();
         }
         pw.println("Error: unknown set type '" + type + "'");
         return -1;
@@ -234,6 +242,22 @@ class NetworkPolicyManagerShellCommand extends ShellCommand {
         final int subId = Integer.parseInt(getNextArgRequired());
         final String packageName = getNextArg();
         mInterface.setSubscriptionPlansOwner(subId, packageName);
+        return 0;
+    }
+
+    private int getCarrierRestrictBackground() throws RemoteException {
+        final PrintWriter pw = getOutPrintWriter();
+        pw.print("Carrier restrict background status: ");
+        pw.println(mInterface.getCarrierRestrictBackground() ? "enabled" : "disabled");
+        return 0;
+    }
+
+    private int setCarrierRestrictBackground() throws RemoteException {
+        final int enabled = getNextBooleanArg();
+        if (enabled < 0) {
+            return enabled;
+        }
+        mInterface.setCarrierRestrictBackground(enabled > 0);
         return 0;
     }
 

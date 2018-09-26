@@ -119,6 +119,8 @@ import android.app.ActivityManagerInternal;
 import android.app.AppGlobals;
 import android.app.AppOpsManager;
 import android.app.IActivityManager;
+import android.app.INotificationManager;
+import android.app.IProcessObserver;
 import android.app.IUidObserver;
 import android.app.Notification;
 import android.app.NotificationManager;
@@ -386,6 +388,7 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
     private static final int MSG_SUBSCRIPTION_OVERRIDE = 16;
     private static final int MSG_METERED_RESTRICTED_PACKAGES_CHANGED = 17;
     private static final int MSG_SET_NETWORK_TEMPLATE_ENABLED = 18;
+    private static final int MSG_CARRIER_RESTRICT_BACKGROUND_CHANGED = 20;
 
     private static final int UID_MSG_STATE_CHANGED = 100;
     private static final int UID_MSG_GONE = 101;
@@ -413,6 +416,9 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
 
     // Denotes the status of restrict background read from disk.
     private boolean mLoadedRestrictBackground;
+
+    // Store the status of carrier restrict background.
+    private boolean mCarrierRestrictBackground = false;
 
     // See main javadoc for instructions on how to use these locks.
     final Object mUidRulesFirstLock = new Object();
@@ -544,6 +550,8 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
 
     private final ServiceThread mUidEventThread;
 
+    private final Handler mActivityMonitorHandler;
+
     @GuardedBy("allLocks")
     private final AtomicFile mPolicyFile;
 
@@ -620,6 +628,19 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
         // Expose private service for system components to use.
         LocalServices.addService(NetworkPolicyManagerInternal.class,
                 new NetworkPolicyManagerInternalImpl());
+
+        HandlerThread monitorthread = new HandlerThread(TAG);
+        monitorthread.start();
+        mActivityMonitorHandler = new Handler(monitorthread.getLooper(), mMonitorHandlerCallback);
+
+        if (mProcessObserver != null) {
+            try {
+                mActivityManager.registerProcessObserver(mProcessObserver);
+            } catch (RemoteException e) {
+                Log.e(TAG, "registerProcessObserver failed");
+                e.printStackTrace();
+            }
+        }
     }
 
     public void bindConnectivityManager(IConnectivityManager connManager) {
@@ -3258,6 +3279,8 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
 
                 fout.print("System ready: "); fout.println(mSystemReady);
                 fout.print("Restrict background: "); fout.println(mRestrictBackground);
+                fout.print("Carrier Restrict background: ");
+                fout.println(mCarrierRestrictBackground);
                 fout.print("Restrict power: "); fout.println(mRestrictPower);
                 fout.print("Device idle: "); fout.println(mDeviceIdleMode);
                 fout.print("Metered ifaces: "); fout.println(String.valueOf(mMeteredIfaces));
@@ -4252,6 +4275,16 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
         }
     }
 
+    private void dispatchCarrierRestrictBackgroundChanged(INetworkPolicyListener listener,
+            boolean restrictBackground) {
+        if (listener != null) {
+            try {
+                listener.onCarrierRestrictBackgroundChanged(restrictBackground);
+            } catch (RemoteException ignored) {
+            }
+        }
+    }
+
     private void dispatchUidPoliciesChanged(INetworkPolicyListener listener, int uid,
             int uidPolicies) {
         if (listener != null) {
@@ -4322,6 +4355,22 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
                     mListeners.finishBroadcast();
                     final Intent intent =
                             new Intent(ConnectivityManager.ACTION_RESTRICT_BACKGROUND_CHANGED);
+                    intent.setFlags(Intent.FLAG_RECEIVER_REGISTERED_ONLY);
+                    mContext.sendBroadcastAsUser(intent, UserHandle.ALL);
+                    return true;
+                }
+                case MSG_CARRIER_RESTRICT_BACKGROUND_CHANGED: {
+                    if (LOGV) Slog.d(TAG, "Receive MSG_CARRIER_RESTRICT_BACKGROUND_CHANGED");
+                    final boolean restrictBackground = msg.arg1 != 0;
+                    final int length = mListeners.beginBroadcast();
+                    for (int i = 0; i < length; i++) {
+                        final INetworkPolicyListener listener =
+                                mListeners.getBroadcastItem(i);
+                        dispatchCarrierRestrictBackgroundChanged(listener, restrictBackground);
+                    }
+                    mListeners.finishBroadcast();
+                    final Intent intent = new Intent(
+                            ConnectivityManager.ACTION_CARRIER_RESTRICT_BACKGROUND_CHANGED);
                     intent.setFlags(Intent.FLAG_RECEIVER_REGISTERED_ONLY);
                     mContext.sendBroadcastAsUser(intent, UserHandle.ALL);
                     return true;
@@ -5099,4 +5148,210 @@ public class NetworkPolicyManagerService extends INetworkPolicyManager.Stub {
             return mId;
         }
     }
+
+    // add observer to check the timing of foreground app changed
+    private IProcessObserver.Stub mProcessObserver = new IProcessObserver.Stub() {
+
+        @Override
+        public void onForegroundActivitiesChanged(int pid, int uid,
+                boolean foregroundActivities) {
+            requestForegroundActivitiesChanged(pid, uid, foregroundActivities);
+        }
+
+        @Override
+        public void onProcessDied(int pid, int uid) {
+            requestProcessDied(pid, uid);
+        }
+    };
+
+    private static final int MSG_FOREGROUND_ACTIVITIES_CHANGED = 1;
+    private static final int MSG_PROCESS_DIED = 2;
+
+    private void requestForegroundActivitiesChanged(int pid, int uid,
+            boolean foregroundActivities) {
+        Message msg = mActivityMonitorHandler.obtainMessage(
+                MSG_FOREGROUND_ACTIVITIES_CHANGED, pid, uid,
+                        Boolean.valueOf(foregroundActivities));
+        mActivityMonitorHandler.sendMessage(msg);
+    }
+
+    private void requestProcessDied(int pid, int uid) {
+        Message msg = mActivityMonitorHandler.obtainMessage(MSG_PROCESS_DIED, pid, uid);
+        mActivityMonitorHandler.sendMessage(msg);
+    }
+
+    private final Handler.Callback mMonitorHandlerCallback = new Handler.Callback() {
+        @Override
+        public boolean handleMessage(Message msg) {
+            switch (msg.what) {
+                case MSG_FOREGROUND_ACTIVITIES_CHANGED: {
+                    handleForegroundActivitiesChanged(msg.arg1, msg.arg2,
+                            (Boolean) msg.obj);
+                    return true;
+                }
+                case MSG_PROCESS_DIED: {
+                    handleProcessDied(msg.arg1, msg.arg2);
+                    return true;
+                }
+                default: {
+                    return false;
+                }
+            }
+        }
+    };
+
+    private final SparseArray<SparseBooleanArray> mForegroundUidPids =
+            new SparseArray<SparseBooleanArray>();
+
+    private void handleForegroundActivitiesChanged(int pid, int uid,
+                boolean foregroundActivities) {
+        boolean uidToBackground = false;
+        SparseBooleanArray foregroundPids = mForegroundUidPids.get(uid,
+                new SparseBooleanArray());
+        if (foregroundActivities) {
+           foregroundPids.put(pid, true);
+        } else {
+           foregroundPids.delete(pid);
+        }
+        if (foregroundPids.size() == 0) {
+            mForegroundUidPids.delete(uid);
+            uidToBackground = true;
+        } else {
+            mForegroundUidPids.put(uid, foregroundPids);
+        }
+
+        boolean res = isForegroundCarrierRestrictBackground(uid, !uidToBackground);
+        if (res && getCarrierRestrictBackground()) {
+            setActivityCarrierRestrictBackground(uid, !uidToBackground);
+        }
+    }
+
+    private void handleProcessDied(int pid, int uid) {
+        if (LOGV) Slog.d(TAG, "onProcessDied() uid:" + uid);
+        handleForegroundActivitiesChanged(pid, uid, false);
+    }
+
+    final Object mUidForegroundLock = new Object();
+
+    private void updateRulesForCarrierRestrictBackgroundUL() {
+        Trace.traceBegin(Trace.TRACE_TAG_NETWORK, "updateRulesForRestrictBackgroundUL");
+        synchronized (mUidForegroundLock) {
+            try {
+                for (int i = 0; i < mUidForeground.size(); i++) {
+                    if (LOGV) Slog.d(TAG, "CRBD m uid:" + mUidForeground.keyAt(i));
+                    updateRulesForForegroundRestrictionsUL(mUidForeground.keyAt(i));
+                }
+            } finally {
+                Trace.traceEnd(Trace.TRACE_TAG_NETWORK);
+            }
+        }
+    }
+
+    private void updateRulesForForegroundRestrictionsUL(int uid) {
+        if (LOGV) Slog.d(TAG, "updateRulesForForegroundRestrictionsUL[" + uid + "]");
+        if (Trace.isTagEnabled(Trace.TRACE_TAG_NETWORK)) {
+            Trace.traceBegin(Trace.TRACE_TAG_NETWORK,
+                    "updateRulesForForegroundRestrictionsUL: " + uid);
+        }
+        try {
+            updateRulesForCarrierRestrictBackgroundULInner(uid);
+        } finally {
+            Trace.traceEnd(Trace.TRACE_TAG_NETWORK);
+        }
+    }
+
+    private void updateRulesForCarrierRestrictBackgroundULInner(int uid) {
+        if (LOGV) Slog.d(TAG, "updateRulesForCarrierRestrictBackgroundULInner() uid:" + uid);
+        if (getCarrierRestrictBackground()) {
+            setActivityCarrierRestrictBackground(uid, true);
+        } else {
+            setActivityCarrierRestrictBackground(uid, false);
+        }
+    }
+
+    @GuardedBy("mUidForegroundLock")
+    final SparseBooleanArray mUidForeground = new SparseBooleanArray();
+
+    private boolean isForegroundCarrierRestrictBackground(int uid, boolean enable) {
+        if (LOGV) Slog.v(TAG, "isForegroundCarrierRestrictBackground " + uid + ": " + enable);
+        boolean isFore = mUidForeground.get(uid, false);
+        synchronized (mUidForegroundLock) {
+            if (enable) {
+                if (isFore) {
+                    if (LOGV) Slog.v(TAG, "CRBD Already foreground " + uid + ": " + enable);
+                    return false;
+                }
+                if (LOGV) Slog.v(TAG, "CRBD put " + uid + ": " + enable);
+                mUidForeground.put(uid, true);
+            } else {
+                if (!isFore) {
+                    if (LOGV) Slog.v(TAG, "CRBD not foreground " + uid + ": " + enable);
+                    return false;
+                }
+                if (LOGV) Slog.v(TAG, "CRBD del " + uid + ": " + enable);
+                mUidForeground.delete(uid);
+            }
+        }
+        return true;
+    }
+
+    private void setActivityCarrierRestrictBackground(int uid, boolean enable) {
+        if (LOGV) Slog.v(TAG, "setActivityCarrierRestrictBackground " + uid + ": " + enable);
+        try {
+            mNetworkManager.setUidCarrierRestrictBackground(uid, enable);
+        } catch (IllegalStateException e) {
+            Log.wtf(TAG, "problem setting carrier restrict (" + enable + ") rules for "
+                    + uid, e);
+        } catch (RemoteException e) {
+            // ignored; service lives in system_server
+        }
+    }
+
+    @Override
+    public void setCarrierRestrictBackground(boolean carrierRestrictBackground) {
+        Trace.traceBegin(Trace.TRACE_TAG_NETWORK, "setCarrierRestrictBackground");
+        try {
+            mContext.enforceCallingOrSelfPermission(MANAGE_NETWORK_POLICY, TAG);
+            final long token = Binder.clearCallingIdentity();
+            try {
+                if (carrierRestrictBackground == mCarrierRestrictBackground) {
+                    // Ideally, UI should never allow this scenario...
+                    if (LOGV) Slog.w(TAG, "setCarrierRestrictBackground: already "
+                             + carrierRestrictBackground);
+                    return;
+                }
+                setCarrierRestrictBackgroundUL(carrierRestrictBackground);
+
+            } finally {
+                Binder.restoreCallingIdentity(token);
+            }
+
+            mHandler.obtainMessage(MSG_CARRIER_RESTRICT_BACKGROUND_CHANGED,
+                carrierRestrictBackground ? 1 : 0, 0).sendToTarget();
+        } finally {
+            Trace.traceEnd(Trace.TRACE_TAG_NETWORK);
+        }
+    }
+
+    public boolean getCarrierRestrictBackground() {
+        return mCarrierRestrictBackground;
+    }
+
+    private void setCarrierRestrictBackgroundUL(boolean carrierRestrictBackground) {
+        if (LOGV) Slog.d(TAG, "setCarrierRestrictBackgroundUL(): " + carrierRestrictBackground);
+        final boolean oldCarrierRestrictBackground = mCarrierRestrictBackground;
+        mCarrierRestrictBackground = carrierRestrictBackground;
+        updateRulesForCarrierRestrictBackgroundUL();
+        try {
+            if (!mNetworkManager.setCarrierRestrictBackgroundEnabled(mCarrierRestrictBackground)) {
+                Slog.e(TAG, "Could not change Carrier restrict Mode on NMS to " +
+                        mCarrierRestrictBackground);
+                mCarrierRestrictBackground = oldCarrierRestrictBackground;
+                return;
+            }
+        } catch (RemoteException e) {
+            // ignored; service lives in system_server
+        }
+    }
+
 }

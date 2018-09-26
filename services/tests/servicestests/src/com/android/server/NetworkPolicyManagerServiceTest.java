@@ -251,6 +251,7 @@ public class NetworkPolicyManagerServiceTest {
      * ACTION_RESTRICT_BACKGROUND_CHANGED is broadcasted. This is for capturing that broadcast.
      */
     private FutureIntent mFutureIntent;
+    private FutureIntent mCarrierFutureIntent;
 
     private long mStartTime;
     private long mElapsedRealtime;
@@ -367,6 +368,7 @@ public class NetworkPolicyManagerServiceTest {
                 eq(ActivityManager.PROCESS_STATE_UNKNOWN), isNull(String.class));
 
         mFutureIntent = newRestrictBackgroundChangedFuture();
+        mCarrierFutureIntent = newCarrierRestrictBackgroundChangedFuture();
         mService = new NetworkPolicyManagerService(mServiceContext, mActivityManager,
                 mNetworkManager, mIpm, mClock, mPolicyDir, true);
         mService.bindConnectivityManager(mConnManager);
@@ -405,6 +407,7 @@ public class NetworkPolicyManagerServiceTest {
                 .thenReturn(buildApplicationInfo(PKG_NAME_C));
         when(mNetworkManager.isBandwidthControlEnabled()).thenReturn(true);
         when(mNetworkManager.setDataSaverModeEnabled(anyBoolean())).thenReturn(true);
+        when(mNetworkManager.setCarrierRestrictBackgroundEnabled(anyBoolean())).thenReturn(true);
         doNothing().when(mConnectivityManager)
                 .registerNetworkCallback(any(), mNetworkCallbackCaptor.capture());
 
@@ -463,6 +466,24 @@ public class NetworkPolicyManagerServiceTest {
         final FutureIntent futureIntent = newRestrictBackgroundChangedFuture();
         setRestrictBackground(false);
         assertRestrictBackgroundChangedReceived(futureIntent, null);
+    }
+
+    @Test
+    public void testTurnCarrierRestrictBackgroundOn() throws Exception {
+        assertCarrierRestrictBackgroundOff(); // Sanity check.
+        final FutureIntent futureIntent = newCarrierRestrictBackgroundChangedFuture();
+        setCarrierRestrictBackground(true);
+        assertCarrierRestrictBackgroundChangedReceived(futureIntent, null);
+    }
+
+    @Test
+    public void testTurnCarrierRestrictBackgroundOff() throws Exception {
+        setCarrierRestrictBackground(true);
+        assertCarrierRestrictBackgroundOn();
+        assertCarrierRestrictBackgroundChangedReceived(mCarrierFutureIntent, null);
+        final FutureIntent futureIntent = newCarrierRestrictBackgroundChangedFuture();
+        setCarrierRestrictBackground(false);
+        assertCarrierRestrictBackgroundChangedReceived(futureIntent, null);
     }
 
     /**
@@ -1815,9 +1836,33 @@ public class NetworkPolicyManagerServiceTest {
                 .nextBroadcastIntent(ConnectivityManager.ACTION_RESTRICT_BACKGROUND_CHANGED);
     }
 
+    private void assertCarrierRestrictBackgroundOn() throws Exception {
+        assertTrue("carrierRestrictBackground should be set",
+                mService.getCarrierRestrictBackground());
+    }
+
+    private void assertCarrierRestrictBackgroundOff() throws Exception {
+        assertFalse("carrierRestrictBackground should not be set",
+                mService.getCarrierRestrictBackground());
+    }
+
+    private FutureIntent newCarrierRestrictBackgroundChangedFuture() {
+        return mServiceContext
+                .nextBroadcastIntent(ConnectivityManager
+                .ACTION_CARRIER_RESTRICT_BACKGROUND_CHANGED);
+    }
+
     private void assertRestrictBackgroundChangedReceived(Future<Intent> future,
             String expectedPackage) throws Exception {
         final String action = ConnectivityManager.ACTION_RESTRICT_BACKGROUND_CHANGED;
+        final Intent intent = future.get(5, TimeUnit.SECONDS);
+        assertNotNull("Didn't get a " + action + "intent in 5 seconds");
+        assertEquals("Wrong package on " + action + " intent", expectedPackage, intent.getPackage());
+    }
+
+    private void assertCarrierRestrictBackgroundChangedReceived(Future<Intent> future,
+            String expectedPackage) throws Exception {
+        final String action = ConnectivityManager.ACTION_CARRIER_RESTRICT_BACKGROUND_CHANGED;
         final Intent intent = future.get(5, TimeUnit.SECONDS);
         assertNotNull("Didn't get a " + action + "intent in 5 seconds");
         assertEquals("Wrong package on " + action + " intent", expectedPackage, intent.getPackage());
@@ -1870,6 +1915,13 @@ public class NetworkPolicyManagerServiceTest {
         mService.setRestrictBackground(flag);
         // Sanity check.
         assertEquals("restrictBackground not set", flag, mService.getRestrictBackground());
+    }
+
+    private void setCarrierRestrictBackground(boolean flag) throws Exception {
+        mService.setCarrierRestrictBackground(flag);
+        // Sanity check.
+        assertEquals("carrierRestrictBackground not set", flag,
+                mService.getCarrierRestrictBackground());
     }
 
     /**
