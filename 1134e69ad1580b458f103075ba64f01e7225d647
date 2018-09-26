@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7fb3828a_554e046f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4731,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-09-26T10:12:50Z",
+      "side": 1,
+      "message": "Per comment in other file: it should be possible to address this TODO now that permission strings are AIDL constants. Just import INetd here and use the constants from there.",
+      "range": {
+        "startLine": 4731,
+        "startChar": 8,
+        "endLine": 4731,
+        "endChar": 70
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "afe2fb34_a7bc726c",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-09-26T10:12:50Z",
+      "side": 1,
+      "message": "Can this be an AIDL constant in INetd.aidl?",
+      "range": {
+        "startLine": 162,
+        "startChar": 0,
+        "endLine": 164,
+        "endChar": 47
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "158b0923_be350be5",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-09-26T10:12:50Z",
+      "side": 1,
+      "message": "Can we remove these and just have ConnectivityService get the values from INetd.aidl directly? Eventually we\u0027ll want ConnectivityService to talk to netd directly anyway, without going through NetworkManagementService.",
+      "range": {
+        "startLine": 172,
+        "startChar": 0,
+        "endLine": 185,
+        "endChar": 68
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7627f37a_5f0cfa9d",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1171,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-09-26T10:12:50Z",
+      "side": 1,
+      "message": "Because these are literal strings in two different git projects, they should probably be made into AIDL constants in INetd.aidl. The easiest is to make them string constants and pass them in as the nexthop like we\u0027re already doing.\n\n(True story: in a past release we created a security vulnerability by *not* making these constants, changing the constants in both projects, and then only cherry-picking one of those changes to the release branch.)",
+      "range": {
+        "startLine": 1167,
+        "startChar": 0,
+        "endLine": 1171,
+        "endChar": 22
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "80cb637d_266cd522",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1976,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-09-26T10:12:50Z",
+      "side": 1,
+      "message": "Nit: if the set of UID ranges is too large (thousands or tens of thousands), we might get an exception. We probably don\u0027t need to worry about that.",
+      "range": {
+        "startLine": 1976,
+        "startChar": 25,
+        "endLine": 1976,
+        "endChar": 44
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8bf006de_277b1f6e",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2512,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-09-26T10:12:50Z",
+      "side": 1,
+      "message": "I think you can just use la.toString() here.",
+      "range": {
+        "startLine": 2512,
+        "startChar": 27,
+        "endLine": 2512,
+        "endChar": 89
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "552d6a43_38fa5395",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2612,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-09-26T10:12:50Z",
+      "side": 1,
+      "message": "For methods like these that only have one caller (ConnectivityService), it seems like the best thing to do would be to simply delete them and have ConnectivityService call into INetd directly.",
+      "range": {
+        "startLine": 2527,
+        "startChar": 0,
+        "endLine": 2612,
+        "endChar": 5
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
