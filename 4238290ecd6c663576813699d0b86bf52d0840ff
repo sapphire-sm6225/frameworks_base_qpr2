@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fb88fc38_143c2a2c",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 961,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-09-28T01:28:48Z",
+      "side": 1,
+      "message": "Does passing a simple FileDescriptor through binder work, or do you need a ParcelFileDescriptor?",
+      "range": {
+        "startLine": 961,
+        "startChar": 30,
+        "endLine": 961,
+        "endChar": 44
+      },
+      "revId": "4238290ecd6c663576813699d0b86bf52d0840ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "847ecd22_66271ff1",
+        "filename": "services/core/jni/com_android_server_net_NetworkStatsService.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-09-28T01:28:48Z",
+      "side": 1,
+      "message": "Is this actually necessary? It seems that most code that calls jniGetFDFromFileDescriptor just checks the return value is not -1. We could do the same and just return -1.",
+      "revId": "4238290ecd6c663576813699d0b86bf52d0840ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
