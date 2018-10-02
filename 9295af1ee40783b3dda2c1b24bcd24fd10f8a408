@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5984f4d9_ee477cf0",
+        "filename": "core/java/android/content/pm/IPackageManager.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 480,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2018-10-02T15:13:04Z",
+      "side": 1,
+      "message": "I find this to be a strange name, considering the name and derivation in the libcore CL, and the change to the meaning of classLoadersNames.",
+      "range": {
+        "startLine": 480,
+        "startChar": 14,
+        "endLine": 480,
+        "endChar": 88
+      },
+      "revId": "9295af1ee40783b3dda2c1b24bcd24fd10f8a408",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
