@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b54ffaa6_8d1fdaa7",
+        "filename": "core/java/com/android/server/NetworkManagementSocketTagger.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-10-03T01:41:40Z",
+      "side": 1,
+      "message": "Where is this dup() closed? Should probably assign to a local variable and explicitly close it when done.\n\nSuggest asking jmgao@ for advice on how to use ParcelFileDescriptor because his fdsan code broke at least one usage we had of it.",
+      "range": {
+        "startLine": 114,
+        "startChar": 78,
+        "endLine": 114,
+        "endChar": 85
+      },
+      "revId": "19aff35be0926c3700d08f295f580a87e4db58f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "efe9795b_c33ee617",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 962,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-10-03T01:41:40Z",
+      "side": 1,
+      "message": "Why \"ToUid\"? This also applies the tag, right? Can this just be called tagSocket?",
+      "range": {
+        "startLine": 962,
+        "startChar": 15,
+        "endLine": 962,
+        "endChar": 29
+      },
+      "revId": "19aff35be0926c3700d08f295f580a87e4db58f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2dffc688_98823335",
+        "filename": "services/core/jni/com_android_server_net_NetworkStatsService.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-10-03T01:41:40Z",
+      "side": 1,
+      "message": "Can jniGetFDFromFileDescriptor throw? I would expect it to just return -1. If that\u0027s what it does, I would just delete this code.",
+      "range": {
+        "startLine": 220,
+        "startChar": 0,
+        "endLine": 223,
+        "endChar": 3
+      },
+      "revId": "19aff35be0926c3700d08f295f580a87e4db58f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
