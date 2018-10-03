@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "019760ec_34b76c6e",
+        "filename": "core/java/com/android/server/NetworkManagementSocketTagger.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2018-10-03T22:39:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b54ffaa6_8d1fdaa7",
+      "range": {
+        "startLine": 114,
+        "startChar": 78,
+        "endLine": 114,
+        "endChar": 85
+      },
+      "revId": "19aff35be0926c3700d08f295f580a87e4db58f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "efe9795b_c33ee617",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "7bc30188_269f66c1",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 962,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2018-10-03T22:39:37Z",
+      "side": 1,
+      "message": "I choose this name because we only call into this method when the socket get tagged to a new uid other than the owner uid. But tagSocket is also fine to me.",
+      "parentUuid": "efe9795b_c33ee617",
+      "range": {
+        "startLine": 962,
+        "startChar": 15,
+        "endLine": 962,
+        "endChar": 29
+      },
+      "revId": "19aff35be0926c3700d08f295f580a87e4db58f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2dffc688_98823335",
         "filename": "services/core/jni/com_android_server_net_NetworkStatsService.cpp",
         "patchSetId": 2
@@ -68,6 +116,30 @@
       "revId": "19aff35be0926c3700d08f295f580a87e4db58f4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9f38e738_f0f6b5fc",
+        "filename": "services/core/jni/com_android_server_net_NetworkStatsService.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2018-10-03T22:39:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2dffc688_98823335",
+      "range": {
+        "startLine": 220,
+        "startChar": 0,
+        "endLine": 223,
+        "endChar": 3
+      },
+      "revId": "19aff35be0926c3700d08f295f580a87e4db58f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
