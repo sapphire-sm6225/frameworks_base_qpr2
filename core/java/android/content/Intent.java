@@ -3914,8 +3914,7 @@ public class Intent implements Parcelable, Cloneable {
      * {@code true} if registration indicates roaming, {@code false} otherwise
      * @hide
      * @removed
-     * @deprecated Use
-     * {@link android.provider.Telephony.ServiceStateTable#IS_DATA_ROAMING_FROM_REGISTRATION}.
+     * @deprecated
      */
     @Deprecated
     @SystemApi
