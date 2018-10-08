@@ -22,6 +22,30 @@
       "revId": "60778f91b60aa6d9ad91840d86b4481b416c8746",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a44779db_8ee47235",
+        "filename": "services/core/java/com/android/server/connectivity/ProxyTracker.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2018-10-08T03:36:53Z",
+      "side": 1,
+      "message": "I\u0027ve saw that in PT13, please ignore this comment.",
+      "parentUuid": "fe863056_e68fc465",
+      "range": {
+        "startLine": 322,
+        "startChar": 12,
+        "endLine": 323,
+        "endChar": 49
+      },
+      "revId": "60778f91b60aa6d9ad91840d86b4481b416c8746",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
