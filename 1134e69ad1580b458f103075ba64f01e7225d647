@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2df620cc_f475a79f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4731,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-10-09T03:32:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7fb3828a_554e046f",
+      "range": {
+        "startLine": 4731,
+        "startChar": 8,
+        "endLine": 4731,
+        "endChar": 70
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "afe2fb34_a7bc726c",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c9edbe1e_18fbe2a1",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-10-09T03:32:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "afe2fb34_a7bc726c",
+      "range": {
+        "startLine": 162,
+        "startChar": 0,
+        "endLine": 164,
+        "endChar": 47
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "b72dc0c8_f9d5ef57",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-10-09T03:32:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "158b0923_be350be5",
+      "range": {
+        "startLine": 172,
+        "startChar": 0,
+        "endLine": 185,
+        "endChar": 68
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7627f37a_5f0cfa9d",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 4
@@ -91,6 +163,30 @@
       "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a51adfd7_e55a155c",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1171,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-10-09T03:32:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7627f37a_5f0cfa9d",
+      "range": {
+        "startLine": 1167,
+        "startChar": 0,
+        "endLine": 1171,
+        "endChar": 22
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "3ec906a5_dcd3f8fe",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1976,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-10-09T03:32:03Z",
+      "side": 1,
+      "message": "got it.",
+      "parentUuid": "80cb637d_266cd522",
+      "range": {
+        "startLine": 1976,
+        "startChar": 25,
+        "endLine": 1976,
+        "endChar": 44
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8bf006de_277b1f6e",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 4
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "ffd71c2c_3a46e68e",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2512,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-10-09T03:32:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8bf006de_277b1f6e",
+      "range": {
+        "startLine": 2512,
+        "startChar": 27,
+        "endLine": 2512,
+        "endChar": 89
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "552d6a43_38fa5395",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 4
@@ -160,6 +304,30 @@
       "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f30eb7e3_92949f31",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2612,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-10-09T03:32:03Z",
+      "side": 1,
+      "message": "Maybe in other CL? I think we should discuss this part.",
+      "parentUuid": "552d6a43_38fa5395",
+      "range": {
+        "startLine": 2527,
+        "startChar": 0,
+        "endLine": 2612,
+        "endChar": 5
+      },
+      "revId": "1134e69ad1580b458f103075ba64f01e7225d647",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
