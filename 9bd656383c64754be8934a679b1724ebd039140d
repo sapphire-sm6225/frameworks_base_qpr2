@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fc455944_56fcaf27",
+        "filename": "core/java/android/net/INetworkStatsService.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-10-10T01:41:04Z",
+      "side": 1,
+      "message": "Tag a socket, checking if the calling process...",
+      "range": {
+        "startLine": 82,
+        "startChar": 4,
+        "endLine": 82,
+        "endChar": 75
+      },
+      "revId": "9bd656383c64754be8934a679b1724ebd039140d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "874993d6_336b52a8",
+        "filename": "core/java/com/android/server/NetworkManagementSocketTagger.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-10-10T01:41:04Z",
+      "side": 1,
+      "message": "If this operation throws, do we leak the filedescriptor? Can we put add a finally clause that does a closeQuietly() or something on the pfd?\n\nOr perhaps we can use a try-with-resources, like so?\n\n   try (ParcelFileDescriptor pfd \u003d ParcelFileDescriptor.dup(fd)) {\n\nHowever, I don\u0027t know what happens if the dup throws. https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html might explain that.",
+      "range": {
+        "startLine": 114,
+        "startChar": 20,
+        "endLine": 114,
+        "endChar": 73
+      },
+      "revId": "9bd656383c64754be8934a679b1724ebd039140d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
