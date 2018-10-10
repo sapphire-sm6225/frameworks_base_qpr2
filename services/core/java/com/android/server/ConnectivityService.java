@@ -127,6 +127,7 @@ import android.util.Slog;
 import android.util.SparseArray;
 import android.util.SparseBooleanArray;
 import android.util.SparseIntArray;
+import android.util.StatsLog;
 import android.util.Xml;
 
 import com.android.internal.R;
@@ -139,6 +140,7 @@ import com.android.internal.net.VpnInfo;
 import com.android.internal.net.VpnProfile;
 import com.android.internal.util.ArrayUtils;
 import com.android.internal.util.AsyncChannel;
+import com.android.internal.util.BitUtils;
 import com.android.internal.util.DumpUtils;
 import com.android.internal.util.IndentingPrintWriter;
 import com.android.internal.util.MessageUtils;
@@ -617,6 +619,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
             if ((list.size() == 1) || isDefaultNetwork) {
                 maybeLogBroadcast(nai, DetailedState.CONNECTED, type, isDefaultNetwork);
                 sendLegacyNetworkBroadcast(nai, DetailedState.CONNECTED, type);
+                noteNetworkCapacitiesChanged(nai.networkCapabilities);
             }
         }
 
@@ -639,6 +642,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
             if (wasFirstNetwork || wasDefault) {
                 maybeLogBroadcast(nai, state, type, wasDefault);
                 sendLegacyNetworkBroadcast(nai, state, type);
+                noteNetworkCapacitiesChanged(nai.networkCapabilities);
             }
 
             if (!list.isEmpty() && wasFirstNetwork) {
@@ -647,6 +651,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 final NetworkAgentInfo replacement = list.get(0);
                 maybeLogBroadcast(replacement, state, type, isDefaultNetwork(replacement));
                 sendLegacyNetworkBroadcast(replacement, state, type);
+                noteNetworkCapacitiesChanged(replacement.networkCapabilities);
             }
         }
 
@@ -670,6 +675,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 if (isFirst || contains && isDefault) {
                     maybeLogBroadcast(nai, state, type, isDefault);
                     sendLegacyNetworkBroadcast(nai, state, type);
+                    noteNetworkCapacitiesChanged(nai.networkCapabilities);
                 }
             }
         }
@@ -1184,6 +1190,17 @@ public class ConnectivityService extends IConnectivityManager.Stub
         maybeLogBlockedNetworkInfo(state.networkInfo, uid);
         return state.networkInfo;
     }
+
+    /**
+     * Return network capabilities for the active (i.e., connected) network interface.
+     */
+    public NetworkCapabilities getNetworkCapabilitiesUnfiltered() {
+        enforceAccessPermission();
+        final int uid = Binder.getCallingUid();
+        NetworkState state = getUnfilteredActiveNetworkState(uid);
+        return state.networkCapabilities;
+    }
+
 
     @Override
     public Network getActiveNetwork() {
@@ -1742,6 +1759,9 @@ public class ConnectivityService extends IConnectivityManager.Stub
         mContext.enforceCallingOrSelfPermission(KeepaliveTracker.PERMISSION, "ConnectivityService");
     }
 
+    /**
+     * Sends connected broadcast about the connected network info and capabilities.
+     */
     // Public because it's used by mLockdownTracker.
     public void sendConnectedBroadcast(NetworkInfo info) {
         enforceConnectivityInternalPermission();
@@ -1796,6 +1816,15 @@ public class ConnectivityService extends IConnectivityManager.Stub
         }
     }
 
+    private void noteNetworkCapacitiesChanged(NetworkCapabilities netCapabilities) {
+          StatsLog.write(StatsLog.DEVICE_CONNECTIVITY_STATE_CHANGED,
+              BitUtils.packBits(netCapabilities.getCapabilities()),
+              BitUtils.packBits(netCapabilities.getTransportTypes()),
+              netCapabilities.getLinkUpstreamBandwidthKbps(),
+              netCapabilities.getLinkDownstreamBandwidthKbps(),
+              netCapabilities.getSignalStrength());
+    }
+
     private void sendStickyBroadcast(Intent intent) {
         synchronized (this) {
             if (!mSystemReady) {
@@ -1826,6 +1855,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
                             ni.getState().toString());
                 } catch (RemoteException e) {
                 }
+
                 intent.addFlags(Intent.FLAG_RECEIVER_VISIBLE_TO_INSTANT_APPS);
             }
             try {
