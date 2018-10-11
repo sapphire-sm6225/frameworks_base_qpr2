@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "94aea298_c3b24325",
+        "filename": "core/java/android/net/INetworkStatsService.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2018-10-11T22:17:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc455944_56fcaf27",
+      "range": {
+        "startLine": 82,
+        "startChar": 4,
+        "endLine": 82,
+        "endChar": 75
+      },
+      "revId": "9bd656383c64754be8934a679b1724ebd039140d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "874993d6_336b52a8",
         "filename": "core/java/com/android/server/NetworkManagementSocketTagger.java",
         "patchSetId": 3
@@ -45,6 +69,30 @@
       "revId": "9bd656383c64754be8934a679b1724ebd039140d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "66bf787c_16905873",
+        "filename": "core/java/com/android/server/NetworkManagementSocketTagger.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2018-10-11T22:17:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "874993d6_336b52a8",
+      "range": {
+        "startLine": 114,
+        "startChar": 20,
+        "endLine": 114,
+        "endChar": 73
+      },
+      "revId": "9bd656383c64754be8934a679b1724ebd039140d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
