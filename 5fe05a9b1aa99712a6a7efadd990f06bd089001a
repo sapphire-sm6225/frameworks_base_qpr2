@@ -1,0 +1,101 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "646239b2_70becc3b",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/OperatorNameView.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2018-10-11T16:01:13Z",
+      "side": 1,
+      "message": "Please use the new system service notation:\n  getContext().getSystemService(CarrierConfigManager.class)",
+      "range": {
+        "startLine": 141,
+        "startChar": 47,
+        "endLine": 142,
+        "endChar": 66
+      },
+      "revId": "5fe05a9b1aa99712a6a7efadd990f06bd089001a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eda57cce_c76c8778",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/OperatorNameView.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2018-10-11T16:01:13Z",
+      "side": 1,
+      "message": "Can you cache this value in a member? SubscriptionManager.getDefaultDataSubscriptionId() will make a binder call.\n\nupdateText() isn\u0027t called very often but happens when airplane mode changes and may hang the UI.",
+      "revId": "5fe05a9b1aa99712a6a7efadd990f06bd089001a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2b24c2e1_20b455bc",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/OperatorNameView.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2018-10-11T16:01:13Z",
+      "side": 1,
+      "message": "hum, same here. Is there a way of avoiding this binder call?\nMaybe you should move this logic to an async task - and apply the text after it returns.",
+      "revId": "5fe05a9b1aa99712a6a7efadd990f06bd089001a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "af767196_254c5018",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CollapsedStatusBarFragment.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2018-10-11T16:01:13Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 81,
+        "startChar": 4,
+        "endLine": 81,
+        "endChar": 12
+      },
+      "revId": "5fe05a9b1aa99712a6a7efadd990f06bd089001a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e696d86c_f5f50ad7",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CollapsedStatusBarFragment.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2018-10-11T16:01:13Z",
+      "side": 1,
+      "message": "This only runs when the view is created or the carrier changes, not very concerned about us ANRing.",
+      "revId": "5fe05a9b1aa99712a6a7efadd990f06bd089001a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
