@@ -42,6 +42,24 @@
     },
     {
       "key": {
+        "uuid": "1f63a8b4_3a48d4de",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/OperatorNameView.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1137789
+      },
+      "writtenOn": "2018-10-12T16:47:40Z",
+      "side": 1,
+      "message": "Thanks Lucas, very good comment. As updateText() is called every time on _ onRefreshCarrierInfo. I believe your other suggest was better i.e. Async task.",
+      "parentUuid": "eda57cce_c76c8778",
+      "revId": "5fe05a9b1aa99712a6a7efadd990f06bd089001a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2b24c2e1_20b455bc",
         "filename": "packages/SystemUI/src/com/android/systemui/statusbar/OperatorNameView.java",
         "patchSetId": 2
