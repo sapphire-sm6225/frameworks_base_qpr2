@@ -69,6 +69,30 @@
       "revId": "89371d54b3aae9f180ddde8c8286812f1fe2b90d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6c87c0ed_5426752d",
+        "filename": "services/core/jni/com_android_server_net_NetworkStatsService.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2018-10-12T19:10:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "badabd5f_737033bf",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 27
+      },
+      "revId": "89371d54b3aae9f180ddde8c8286812f1fe2b90d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
