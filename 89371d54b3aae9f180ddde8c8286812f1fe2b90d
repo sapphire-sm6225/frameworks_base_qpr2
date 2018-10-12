@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b5b3825f_e74c6fe4",
+        "filename": "core/java/com/android/server/NetworkManagementSocketTagger.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-10-12T01:47:43Z",
+      "side": 1,
+      "message": "Can you confirm that if dup() throws, this code will catch the exception and not crash?",
+      "range": {
+        "startLine": 112,
+        "startChar": 48,
+        "endLine": 112,
+        "endChar": 76
+      },
+      "revId": "89371d54b3aae9f180ddde8c8286812f1fe2b90d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
