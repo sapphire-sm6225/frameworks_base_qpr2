@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5705577a_55b4904c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-10-13T08:28:11Z",
+      "side": 1,
+      "message": "block",
+      "range": {
+        "startLine": 16,
+        "startChar": 32,
+        "endLine": 16,
+        "endChar": 39
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a467e024_041a0056",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-10-13T08:28:11Z",
+      "side": 1,
+      "message": "but",
+      "range": {
+        "startLine": 18,
+        "startChar": 43,
+        "endLine": 18,
+        "endChar": 46
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f6f29d4b_77b55296",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-10-13T08:28:11Z",
+      "side": 1,
+      "message": "What does \"not allowed\" mean here?",
+      "range": {
+        "startLine": 19,
+        "startChar": 12,
+        "endLine": 19,
+        "endChar": 23
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1fca025c_ce04befc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-10-13T08:28:11Z",
+      "side": 1,
+      "message": "processed",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 7
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4c084d5d_e64aee1a",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 608,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-10-13T08:28:11Z",
+      "side": 1,
+      "message": "Capital letter: PROVISIONING_RECHECK_ALARM",
+      "range": {
+        "startLine": 608,
+        "startChar": 64,
+        "endLine": 608,
+        "endChar": 90
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1ef3cb08_c0f655d3",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-10-13T08:28:11Z",
+      "side": 1,
+      "message": "Why do you need this one? Inside the ConnectivityService, it uses NetworkCapabilities.TRANSPORT_CELLULAR as needed.",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 37,
+        "endChar": 65
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "13a7a2b1_2f522e61",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 915,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-10-13T08:28:11Z",
+      "side": 1,
+      "message": "Do you need this log and have it as a warning level log?",
+      "range": {
+        "startLine": 915,
+        "startChar": 16,
+        "endLine": 915,
+        "endChar": 73
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "af2f244d_ba3923c0",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/TetheringDependencies.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-10-13T08:28:11Z",
+      "side": 1,
+      "message": "Is this necessary? You could have the logic from ConnectivitySevice interface. Or any plan to have different implementation somewhere that isCellularDefaultInternet() will not be true when default network is cellular?",
+      "range": {
+        "startLine": 68,
+        "startChar": 3,
+        "endLine": 70,
+        "endChar": 5
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
