@@ -93,6 +93,54 @@
       "revId": "89371d54b3aae9f180ddde8c8286812f1fe2b90d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "246a0e30_3fae4f4e",
+        "filename": "services/core/jni/com_android_server_net_NetworkStatsService.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1270047
+      },
+      "writtenOn": "2018-10-13T01:21:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6c87c0ed_5426752d",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 27
+      },
+      "revId": "89371d54b3aae9f180ddde8c8286812f1fe2b90d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "435bc46d_fbb0fdc9",
+        "filename": "services/core/jni/com_android_server_net_NetworkStatsService.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1270047
+      },
+      "writtenOn": "2018-10-13T01:21:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6c87c0ed_5426752d",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 27
+      },
+      "revId": "89371d54b3aae9f180ddde8c8286812f1fe2b90d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
