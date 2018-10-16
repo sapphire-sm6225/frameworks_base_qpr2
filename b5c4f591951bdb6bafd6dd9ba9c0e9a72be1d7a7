@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b6fca4c7_e2dea5ee",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/policy/WifiSignalController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1122613
+      },
+      "writtenOn": "2018-10-16T15:36:51Z",
+      "side": 1,
+      "message": "This class is an application level singleton in systemui. If WifiManager is not available upon startup, it will not be obtained again once available. With this patch, does the wifi icon in the status bar and the wifi tile in quick settings stay up to date?",
+      "revId": "b5c4f591951bdb6bafd6dd9ba9c0e9a72be1d7a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
