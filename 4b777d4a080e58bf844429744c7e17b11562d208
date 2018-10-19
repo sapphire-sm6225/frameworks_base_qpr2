@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "af0d9d7a_00a773f8",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-19T10:36:53Z",
+      "side": 1,
+      "message": "I don\u0027t want to have both a DBG and a DEBUG boolean in this class, that\u0027s way too confusing. Can we name it something else ? VDBG is for Log.VERBOSE, so what about DDBG for Log.DEBUG ?\n\nAlternatively you may rename the DBG boolean to something else, like VERBOSE or something.",
+      "range": {
+        "startLine": 215,
+        "startChar": 33,
+        "endLine": 215,
+        "endChar": 38
+      },
+      "revId": "4b777d4a080e58bf844429744c7e17b11562d208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "416fa5df_43ae74ac",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5055,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-19T10:36:53Z",
+      "side": 1,
+      "message": "This looks terribly ad-hoc. I don\u0027t see any obvious reason to do this ; if you\u0027re concerned about log spam, then why still do it when isRequest() ?",
+      "range": {
+        "startLine": 5055,
+        "startChar": 34,
+        "endLine": 5055,
+        "endChar": 57
+      },
+      "revId": "4b777d4a080e58bf844429744c7e17b11562d208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
