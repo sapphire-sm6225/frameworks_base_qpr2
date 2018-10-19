@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4147a608_7b5c0184",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/OperatorNameView.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2018-10-19T09:58:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "646239b2_70becc3b",
+      "range": {
+        "startLine": 141,
+        "startChar": 47,
+        "endLine": 142,
+        "endChar": 66
+      },
+      "revId": "5fe05a9b1aa99712a6a7efadd990f06bd089001a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eda57cce_c76c8778",
         "filename": "packages/SystemUI/src/com/android/systemui/statusbar/OperatorNameView.java",
         "patchSetId": 2
@@ -60,6 +84,24 @@
     },
     {
       "key": {
+        "uuid": "c3740f95_f7af3bc5",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/OperatorNameView.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2018-10-19T09:58:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1f63a8b4_3a48d4de",
+      "revId": "5fe05a9b1aa99712a6a7efadd990f06bd089001a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2b24c2e1_20b455bc",
         "filename": "packages/SystemUI/src/com/android/systemui/statusbar/OperatorNameView.java",
         "patchSetId": 2
@@ -74,6 +116,24 @@
       "revId": "5fe05a9b1aa99712a6a7efadd990f06bd089001a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "57c31730_39561410",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/OperatorNameView.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2018-10-19T09:58:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2b24c2e1_20b455bc",
+      "revId": "5fe05a9b1aa99712a6a7efadd990f06bd089001a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -97,6 +157,30 @@
       "revId": "5fe05a9b1aa99712a6a7efadd990f06bd089001a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c7e84b7_9ef7c388",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CollapsedStatusBarFragment.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2018-10-19T09:58:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af767196_254c5018",
+      "range": {
+        "startLine": 81,
+        "startChar": 4,
+        "endLine": 81,
+        "endChar": 12
+      },
+      "revId": "5fe05a9b1aa99712a6a7efadd990f06bd089001a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
