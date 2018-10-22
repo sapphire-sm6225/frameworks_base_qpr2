@@ -189,6 +189,30 @@
       "revId": "4b777d4a080e58bf844429744c7e17b11562d208",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8161a748_a8302d14",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5055,
+      "author": {
+        "id": 1159753
+      },
+      "writtenOn": "2018-10-22T10:44:08Z",
+      "side": 1,
+      "message": "We are interested in the log of ON_AVAILABLE case.\nThe specific test case we benefit from having this log is TS36.523-1_TC10.4.2(3GPP).\n--log--\n05-21 19:16:40.413 D/ConnectivityService( 1690): sending notification CALLBACK_AVAILABLE for NetworkRequest [ TRACK_DEFAULT id\u003d3413, [ Capabilities: INTERNET\u0026NOT_RESTRICTED\u0026TRUSTED Unwanted:  Uid: 10146] ] \n--\nWhen enabled, the log is printed whenever network connection,disconnection,WiFi/Cellular switching,etc... From actual log we can see the percentage is about LISTEN(80%) and Others(20%).\n--NetworkRequest.java--\nALL Type: NONE,LISTEN,TRACK_DEFAULT,REQUEST,BACKGROUND_REQUEST\nisRequest Type: TRACK_DEFAULT,REQUEST,BACKGROUND_REQUEST\n--\nWe think it is reasonable to use isRequest() to reduce log while it still can provide helpful information.\nIf you don\u0027t agree, we have to remove the log because LISTEN log is too much.",
+      "parentUuid": "3bb58113_1095d165",
+      "range": {
+        "startLine": 5055,
+        "startChar": 34,
+        "endLine": 5055,
+        "endChar": 57
+      },
+      "revId": "4b777d4a080e58bf844429744c7e17b11562d208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
