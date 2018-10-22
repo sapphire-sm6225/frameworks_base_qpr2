@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dda9c52a_641ff611",
+        "filename": "telephony/java/android/telephony/ims/ImsCallForwardInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-10-22T20:56:53Z",
+      "side": 1,
+      "message": "I presume this is something defined in the spec?",
+      "range": {
+        "startLine": 111,
+        "startChar": 53,
+        "endLine": 111,
+        "endChar": 58
+      },
+      "revId": "df16632d7687e18356a2b82bab7809aaee6fd8fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "83052908_bee7748a",
+        "filename": "telephony/java/android/telephony/ims/ImsCallForwardInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-10-22T20:56:53Z",
+      "side": 1,
+      "message": "E.184 international format?",
+      "range": {
+        "startLine": 113,
+        "startChar": 57,
+        "endLine": 113,
+        "endChar": 76
+      },
+      "revId": "df16632d7687e18356a2b82bab7809aaee6fd8fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "54865333_2d2013c4",
+        "filename": "telephony/java/android/telephony/ims/ImsCallForwardInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-10-22T20:56:53Z",
+      "side": 1,
+      "message": "should this just be\nSERVICE_CLASS_DATA_CIRCUIT_SYNC | SERVICE_CLASS_DATA_CIRCUIT_ASYNC | SERVICE_CLASS_PACKET_ACCESS | SERVICE_CLASS_PAD  \n?",
+      "range": {
+        "startLine": 141,
+        "startChar": 48,
+        "endLine": 141,
+        "endChar": 58
+      },
+      "revId": "df16632d7687e18356a2b82bab7809aaee6fd8fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2fe3e1a7_cb5b78b7",
+        "filename": "telephony/java/android/telephony/ims/ImsCallForwardInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-10-22T20:56:53Z",
+      "side": 1,
+      "message": "@NonNull ?",
+      "range": {
+        "startLine": 212,
+        "startChar": 73,
+        "endLine": 212,
+        "endChar": 74
+      },
+      "revId": "df16632d7687e18356a2b82bab7809aaee6fd8fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
