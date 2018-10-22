@@ -91,6 +91,121 @@
       "revId": "df16632d7687e18356a2b82bab7809aaee6fd8fa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "02ec18f2_ce052259",
+        "filename": "telephony/java/android/telephony/ims/ImsSsData.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-10-22T21:03:26Z",
+      "side": 1,
+      "message": "The comments in the other class were nicer.  Same observations apply here.\nActually, can\u0027t we put this in a common spot somewhere?",
+      "range": {
+        "startLine": 85,
+        "startChar": 4,
+        "endLine": 93,
+        "endChar": 57
+      },
+      "revId": "df16632d7687e18356a2b82bab7809aaee6fd8fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3a93095e_b9b81b74",
+        "filename": "telephony/java/android/telephony/ims/ImsSsInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-10-22T21:03:26Z",
+      "side": 1,
+      "message": "Put this into the javadoc comments for each below.  Spec references are awesome to have in the API docs.",
+      "range": {
+        "startLine": 92,
+        "startChar": 6,
+        "endLine": 92,
+        "endChar": 33
+      },
+      "revId": "df16632d7687e18356a2b82bab7809aaee6fd8fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a9ee47fa_da3b31da",
+        "filename": "telephony/java/android/telephony/ims/ImsSsInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-10-22T21:03:26Z",
+      "side": 1,
+      "message": "E.164?",
+      "range": {
+        "startLine": 169,
+        "startChar": 39,
+        "endLine": 169,
+        "endChar": 52
+      },
+      "revId": "df16632d7687e18356a2b82bab7809aaee6fd8fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "48ca3e5f_b4273a70",
+        "filename": "telephony/java/android/telephony/ims/ImsSsInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-10-22T21:03:26Z",
+      "side": 1,
+      "message": "Add @Nullable annotation",
+      "range": {
+        "startLine": 171,
+        "startChar": 60,
+        "endLine": 171,
+        "endChar": 62
+      },
+      "revId": "df16632d7687e18356a2b82bab7809aaee6fd8fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3106a829_fa07c4f4",
+        "filename": "telephony/java/android/telephony/ims/ImsSsInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-10-22T21:03:26Z",
+      "side": 1,
+      "message": "@intdef?",
+      "range": {
+        "startLine": 279,
+        "startChar": 11,
+        "endLine": 279,
+        "endChar": 14
+      },
+      "revId": "df16632d7687e18356a2b82bab7809aaee6fd8fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
