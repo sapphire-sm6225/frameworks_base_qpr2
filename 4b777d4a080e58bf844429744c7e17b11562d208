@@ -93,6 +93,30 @@
       "revId": "4b777d4a080e58bf844429744c7e17b11562d208",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8c17b1b5_f167baea",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5055,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-22T02:04:38Z",
+      "side": 1,
+      "message": "If \"it\u0027s too much\", then why do you still need it when it\u0027s a request ?\n\nYes this expression happens to be used twice but for clear reasons in those places : both in l.2788 and in l.2801, there is an important difference between requests that are isRequest() and those that aren\u0027t that matter for logging : requests that are isRequest() will keep a network up, while others won\u0027t. Therefore it\u0027s only important to know when looking at the logs when the released request isRequest(). It\u0027s not just removing some logs randomly.\n\nI don\u0027t see that those reasons have a mirror here. I have no idea why anyone would need to see in the logs traces of notifications only when isRequest() and not for listens.\nEither you have a good reason to need specifically for isRequest()s, or you don\u0027t need the log, or you need them all and you need another way of reducing spam.",
+      "parentUuid": "25c389f6_a2c2f8fe",
+      "range": {
+        "startLine": 5055,
+        "startChar": 34,
+        "endLine": 5055,
+        "endChar": 57
+      },
+      "revId": "4b777d4a080e58bf844429744c7e17b11562d208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
