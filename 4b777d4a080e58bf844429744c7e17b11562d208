@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "aa30bb0f_250cd91d",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1159753
+      },
+      "writtenOn": "2018-10-22T07:01:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4ea1a26f_1d9e2458",
+      "range": {
+        "startLine": 215,
+        "startChar": 33,
+        "endLine": 215,
+        "endChar": 38
+      },
+      "revId": "4b777d4a080e58bf844429744c7e17b11562d208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "416fa5df_43ae74ac",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 1
@@ -117,6 +141,30 @@
       "revId": "4b777d4a080e58bf844429744c7e17b11562d208",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "54b387f8_17fb19b5",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5055,
+      "author": {
+        "id": 1159753
+      },
+      "writtenOn": "2018-10-22T07:01:23Z",
+      "side": 1,
+      "message": "We enable the log here to trace network state change and notifications more intuitively, but it results in too much log in LISTEN case, so we reduced log to isRequest() only. if the reason is not good enough, we can remove this log for now.",
+      "parentUuid": "8c17b1b5_f167baea",
+      "range": {
+        "startLine": 5055,
+        "startChar": 34,
+        "endLine": 5055,
+        "endChar": 57
+      },
+      "revId": "4b777d4a080e58bf844429744c7e17b11562d208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
