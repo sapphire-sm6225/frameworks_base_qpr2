@@ -16,6 +16,24 @@
       "revId": "b5c4f591951bdb6bafd6dd9ba9c0e9a72be1d7a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ad7d8acb_4a6d265a",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/policy/WifiSignalController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1099550
+      },
+      "writtenOn": "2018-10-23T12:56:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b6fca4c7_e2dea5ee",
+      "revId": "b5c4f591951bdb6bafd6dd9ba9c0e9a72be1d7a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
