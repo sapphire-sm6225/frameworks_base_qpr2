@@ -1099,7 +1099,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         synchronized (mVpns) {
             if (!mLockdownEnabled) {
                 int user = UserHandle.getUserId(uid);
-                Vpn vpn = mVpns.get(user);
+                final Vpn vpn = mVpns.get(user);
                 if (vpn != null && vpn.appliesToUid(uid)) {
                     return vpn.getUnderlyingNetworks();
                 }
@@ -1368,7 +1368,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
         synchronized (mVpns) {
             if (!mLockdownEnabled) {
-                Vpn vpn = mVpns.get(userId);
+                final Vpn vpn = mVpns.get(userId);
                 if (vpn != null) {
                     Network[] networks = vpn.getUnderlyingNetworks();
                     if (networks != null) {
@@ -3676,7 +3676,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
         synchronized (mVpns) {
             throwIfLockdownEnabled();
-            Vpn vpn = mVpns.get(userId);
+            final Vpn vpn = mVpns.get(userId);
             if (vpn != null) {
                 return vpn.prepare(oldPackage, newPackage);
             } else {
@@ -3703,7 +3703,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         enforceCrossUserPermission(userId);
 
         synchronized (mVpns) {
-            Vpn vpn = mVpns.get(userId);
+            final Vpn vpn = mVpns.get(userId);
             if (vpn != null) {
                 vpn.setPackageAuthorization(packageName, authorized);
             }
@@ -3719,10 +3719,11 @@ public class ConnectivityService extends IConnectivityManager.Stub
      */
     @Override
     public ParcelFileDescriptor establishVpn(VpnConfig config) {
-        int user = UserHandle.getUserId(Binder.getCallingUid());
+        final int user = UserHandle.getUserId(Binder.getCallingUid());
         synchronized (mVpns) {
             throwIfLockdownEnabled();
-            return mVpns.get(user).establish(config);
+            final Vpn vpn = mVpns.get(user);
+            return vpn != null ? vpn.establish(config) : null;
         }
     }
 
@@ -3739,7 +3740,10 @@ public class ConnectivityService extends IConnectivityManager.Stub
         }
         synchronized (mVpns) {
             throwIfLockdownEnabled();
-            mVpns.get(user).startLegacyVpn(profile, mKeyStore, egress);
+            final Vpn vpn = mVpns.get(user);
+            if (vpn != null) {
+                vpn.startLegacyVpn(profile, mKeyStore, egress);
+            }
         }
     }
 
@@ -3753,7 +3757,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
         enforceCrossUserPermission(userId);
 
         synchronized (mVpns) {
-            return mVpns.get(userId).getLegacyVpnInfo();
+            final Vpn vpn = mVpns.get(userId);
+            return vpn != null ? mVpns.get(userId).getLegacyVpnInfo() : null;
         }
     }
 
@@ -3817,12 +3822,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
     public VpnConfig getVpnConfig(int userId) {
         enforceCrossUserPermission(userId);
         synchronized (mVpns) {
-            Vpn vpn = mVpns.get(userId);
-            if (vpn != null) {
-                return vpn.getVpnConfig();
-            } else {
-                return null;
-            }
+            final Vpn vpn = mVpns.get(userId);
+            return vpn != null ? vpn.getVpnConfig() : null;
         }
     }
 
@@ -3862,7 +3863,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
                     Slog.e(TAG, "Lockdown VPN configured but cannot be read from keystore");
                     return false;
                 }
-                String profileName = new String(profileTag);
+                final String profileName = new String(profileTag);
                 final VpnProfile profile = VpnProfile.decode(
                         profileName, mKeyStore.get(Credentials.VPN + profileName));
                 if (profile == null) {
@@ -3870,8 +3871,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
                     setLockdownTracker(null);
                     return true;
                 }
-                int user = UserHandle.getUserId(Binder.getCallingUid());
-                Vpn vpn = mVpns.get(user);
+                final int user = UserHandle.getUserId(Binder.getCallingUid());
+                final Vpn vpn = mVpns.get(user);
                 if (vpn == null) {
                     Slog.w(TAG, "VPN for user " + user + " not ready yet. Skipping lockdown");
                     return false;
@@ -3922,11 +3923,11 @@ public class ConnectivityService extends IConnectivityManager.Stub
      */
     private boolean startAlwaysOnVpn(int userId) {
         synchronized (mVpns) {
-            Vpn vpn = mVpns.get(userId);
+            final Vpn vpn = mVpns.get(userId);
             if (vpn == null) {
-                // Shouldn't happen as all code paths that point here should have checked the Vpn
-                // exists already.
-                Slog.wtf(TAG, "User " + userId + " has no Vpn configuration");
+                // Entirely unlikely, but it's technically possible the user has been removed
+                // since the userId has been obtained.
+                Slog.w(TAG, "User " + userId + " has no Vpn configuration");
                 return false;
             }
 
@@ -3940,7 +3941,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         enforceCrossUserPermission(userId);
 
         synchronized (mVpns) {
-            Vpn vpn = mVpns.get(userId);
+            final Vpn vpn = mVpns.get(userId);
             if (vpn == null) {
                 Slog.w(TAG, "User " + userId + " has no Vpn configuration");
                 return false;
@@ -3960,7 +3961,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 return false;
             }
 
-            Vpn vpn = mVpns.get(userId);
+            final Vpn vpn = mVpns.get(userId);
             if (vpn == null) {
                 Slog.w(TAG, "User " + userId + " has no Vpn configuration");
                 return false;
@@ -3982,7 +3983,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         enforceCrossUserPermission(userId);
 
         synchronized (mVpns) {
-            Vpn vpn = mVpns.get(userId);
+            final Vpn vpn = mVpns.get(userId);
             if (vpn == null) {
                 Slog.w(TAG, "User " + userId + " has no Vpn configuration");
                 return null;
@@ -4128,13 +4129,12 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
     private void onUserStart(int userId) {
         synchronized (mVpns) {
-            Vpn userVpn = mVpns.get(userId);
+            final Vpn userVpn = mVpns.get(userId);
             if (userVpn != null) {
                 loge("Starting user already has a VPN");
                 return;
             }
-            userVpn = new Vpn(mHandler.getLooper(), mContext, mNMS, userId);
-            mVpns.put(userId, userVpn);
+            mVpns.put(userId, new Vpn(mHandler.getLooper(), mContext, mNMS, userId));
             if (mUserManager.getUserInfo(userId).isPrimary() && LockdownVpnTracker.isEnabled()) {
                 updateLockdownVpn();
             }
@@ -4143,7 +4143,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
     private void onUserStop(int userId) {
         synchronized (mVpns) {
-            Vpn userVpn = mVpns.get(userId);
+            final Vpn userVpn = mVpns.get(userId);
             if (userVpn == null) {
                 loge("Stopped user has no VPN");
                 return;
@@ -4157,7 +4157,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         synchronized (mVpns) {
             final int vpnsSize = mVpns.size();
             for (int i = 0; i < vpnsSize; i++) {
-                Vpn vpn = mVpns.valueAt(i);
+                final Vpn vpn = mVpns.valueAt(i);
                 vpn.onUserAdded(userId);
             }
         }
@@ -4167,7 +4167,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         synchronized (mVpns) {
             final int vpnsSize = mVpns.size();
             for (int i = 0; i < vpnsSize; i++) {
-                Vpn vpn = mVpns.valueAt(i);
+                final Vpn vpn = mVpns.valueAt(i);
                 vpn.onUserRemoved(userId);
             }
         }
@@ -5901,7 +5901,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
         int user = UserHandle.getUserId(Binder.getCallingUid());
         synchronized (mVpns) {
             throwIfLockdownEnabled();
-            return mVpns.get(user).addAddress(address, prefixLength);
+            final Vpn vpn = mVpns.get(user);
+            return vpn != null ? vpn.addAddress(address, prefixLength) : false;
         }
     }
 
@@ -5910,7 +5911,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
         int user = UserHandle.getUserId(Binder.getCallingUid());
         synchronized (mVpns) {
             throwIfLockdownEnabled();
-            return mVpns.get(user).removeAddress(address, prefixLength);
+            final Vpn vpn = mVpns.get(user);
+            return vpn != null ? vpn.removeAddress(address, prefixLength) : false;
         }
     }
 
@@ -5920,7 +5922,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
         final boolean success;
         synchronized (mVpns) {
             throwIfLockdownEnabled();
-            success = mVpns.get(user).setUnderlyingNetworks(networks);
+            final Vpn vpn = mVpns.get(user);
+            success = vpn != null ? vpn.setUnderlyingNetworks(networks) : false;
         }
         if (success) {
             mHandler.post(() -> notifyIfacesChangedForNetworkStats());
