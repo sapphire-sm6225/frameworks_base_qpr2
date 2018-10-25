@@ -213,6 +213,30 @@
       "revId": "4b777d4a080e58bf844429744c7e17b11562d208",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "739cd6d6_ab3dd630",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5055,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-10-25T07:31:54Z",
+      "side": 1,
+      "message": "I appreciate and share your concern about the amount of log. My concern here is about the relevance of this particular test in relationship to this log. I fear you are voiding the very usefulness of this log by adding an irrelevant way of reducing the number of logs. That is where I\u0027m coming from.\n\n\nNow more specifically :\nIf it\u0027s only ON_AVAILABLE that you are interested in, why put this here instead of in line 5034 ? Or, you may consider adding a log to the callers of this function : either notifyNetworkAvailable if that suits your need, or its callers : processListenRequests and/or rematchNetworksAndRequests.\n\nAnd more to the point, this is to satisfy a 3GPP conformance test ? Why not add a unit test instead then, and save yourself the burden of continued manual testing ?",
+      "parentUuid": "8161a748_a8302d14",
+      "range": {
+        "startLine": 5055,
+        "startChar": 34,
+        "endLine": 5055,
+        "endChar": 57
+      },
+      "revId": "4b777d4a080e58bf844429744c7e17b11562d208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
