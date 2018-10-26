@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f445d8b3_45a045ad",
+        "filename": "media/java/android/media/RingtoneManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 803,
+      "author": {
+        "id": 1352498
+      },
+      "writtenOn": "2018-10-26T08:29:10Z",
+      "side": 0,
+      "message": "revert the change of this line",
+      "range": {
+        "startLine": 803,
+        "startChar": 6,
+        "endLine": 803,
+        "endChar": 7
+      },
+      "revId": "1b59a1673a676b5b2a5d36034bce791061723a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6dd8354b_2c3524f1",
+        "filename": "media/java/android/media/RingtoneManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 827,
+      "author": {
+        "id": 1352498
+      },
+      "writtenOn": "2018-10-26T08:29:10Z",
+      "side": 0,
+      "message": "revert the change of this line",
+      "range": {
+        "startLine": 827,
+        "startChar": 0,
+        "endLine": 827,
+        "endChar": 4
+      },
+      "revId": "1b59a1673a676b5b2a5d36034bce791061723a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a6d5634a_f0e2ee25",
+        "filename": "media/java/android/media/RingtoneManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 830,
+      "author": {
+        "id": 1352498
+      },
+      "writtenOn": "2018-10-26T08:29:10Z",
+      "side": 0,
+      "message": "revert the change of this line",
+      "revId": "1b59a1673a676b5b2a5d36034bce791061723a90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
