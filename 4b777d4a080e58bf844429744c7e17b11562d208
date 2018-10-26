@@ -285,6 +285,30 @@
       "revId": "4b777d4a080e58bf844429744c7e17b11562d208",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7f674603_6cef680c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5055,
+      "author": {
+        "id": 1159753
+      },
+      "writtenOn": "2018-10-26T02:56:25Z",
+      "side": 1,
+      "message": "xiexie！",
+      "parentUuid": "ac2ab016_684db4fc",
+      "range": {
+        "startLine": 5055,
+        "startChar": 34,
+        "endLine": 5055,
+        "endChar": 57
+      },
+      "revId": "4b777d4a080e58bf844429744c7e17b11562d208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
