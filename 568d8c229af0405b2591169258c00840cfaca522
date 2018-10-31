@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "0746d752_4108e523",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2018-10-31T03:53:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5705577a_55b4904c",
+      "range": {
+        "startLine": 16,
+        "startChar": 32,
+        "endLine": 16,
+        "endChar": 39
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a467e024_041a0056",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -71,6 +95,30 @@
     },
     {
       "key": {
+        "uuid": "2ff7297a_aadbafa0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2018-10-31T03:53:52Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "f6f29d4b_77b55296",
+      "range": {
+        "startLine": 19,
+        "startChar": 12,
+        "endLine": 19,
+        "endChar": 23
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1fca025c_ce04befc",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -91,6 +139,30 @@
       "revId": "568d8c229af0405b2591169258c00840cfaca522",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9add322a_8e24c94e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2018-10-31T03:53:52Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1fca025c_ce04befc",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 7
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +189,30 @@
     },
     {
       "key": {
+        "uuid": "d67c2c33_a3d7077d",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 608,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2018-10-31T03:53:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4c084d5d_e64aee1a",
+      "range": {
+        "startLine": 608,
+        "startChar": 64,
+        "endLine": 608,
+        "endChar": 90
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1ef3cb08_c0f655d3",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 5
@@ -137,6 +233,30 @@
       "revId": "568d8c229af0405b2591169258c00840cfaca522",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d0ba1932_41a2811f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2018-10-31T03:53:52Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1ef3cb08_c0f655d3",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 37,
+        "endChar": 65
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +283,30 @@
     },
     {
       "key": {
+        "uuid": "f346f6ec_15a95c87",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 915,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2018-10-31T03:53:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "13a7a2b1_2f522e61",
+      "range": {
+        "startLine": 915,
+        "startChar": 16,
+        "endLine": 915,
+        "endChar": 73
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "af2f244d_ba3923c0",
         "filename": "services/core/java/com/android/server/connectivity/tethering/TetheringDependencies.java",
         "patchSetId": 5
@@ -174,6 +318,30 @@
       "writtenOn": "2018-10-13T08:28:11Z",
       "side": 1,
       "message": "Is this necessary? You could have the logic from ConnectivitySevice interface. Or any plan to have different implementation somewhere that isCellularDefaultInternet() will not be true when default network is cellular?",
+      "range": {
+        "startLine": 68,
+        "startChar": 3,
+        "endLine": 70,
+        "endChar": 5
+      },
+      "revId": "568d8c229af0405b2591169258c00840cfaca522",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bbff72f1_d2d5a59f",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/TetheringDependencies.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2018-10-31T03:53:52Z",
+      "side": 1,
+      "message": "I want to query physical default network which means don\u0027t affect by VPN. Currently seems no API can satisfy this.",
+      "parentUuid": "af2f244d_ba3923c0",
       "range": {
         "startLine": 68,
         "startChar": 3,
