@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "137b5d8d_e46a4ff9",
+        "filename": "core/java/android/provider/CallLog.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 673,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-11-05T19:24:03Z",
+      "side": 1,
+      "message": "minor: space",
+      "range": {
+        "startLine": 673,
+        "startChar": 41,
+        "endLine": 673,
+        "endChar": 43
+      },
+      "revId": "6175d3342b42a479296a1aef8f905e8f3e1f149f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b16c6377_b9d8e76d",
+        "filename": "core/java/android/provider/CallLog.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 674,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-11-05T19:24:03Z",
+      "side": 1,
+      "message": "minor: space",
+      "range": {
+        "startLine": 674,
+        "startChar": 20,
+        "endLine": 674,
+        "endChar": 22
+      },
+      "revId": "6175d3342b42a479296a1aef8f905e8f3e1f149f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
