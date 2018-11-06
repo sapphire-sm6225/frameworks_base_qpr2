@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "278966ad_6d3a8762",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CollapsedStatusBarFragment.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1146169
+      },
+      "writtenOn": "2018-11-06T17:43:25Z",
+      "side": 1,
+      "message": "Isn\u0027t this handled by disable() and adjustDisableFlags() already?",
+      "revId": "a18ef1c92cc824b8353fd1f51fae526788b59ebd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
