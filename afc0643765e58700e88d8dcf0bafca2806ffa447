@@ -566,6 +566,30 @@
     },
     {
       "key": {
+        "uuid": "80ff881f_3263c7f1",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-11-07T09:03:53Z",
+      "side": 1,
+      "message": "Fair enough.",
+      "parentUuid": "2f519206_f61f6000",
+      "range": {
+        "startLine": 105,
+        "startChar": 20,
+        "endLine": 105,
+        "endChar": 37
+      },
+      "revId": "afc0643765e58700e88d8dcf0bafca2806ffa447",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "39aa258a_746cb0ee",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 9
@@ -610,6 +634,30 @@
       "revId": "afc0643765e58700e88d8dcf0bafca2806ffa447",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ac2d922d_c9af808d",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-11-07T09:03:53Z",
+      "side": 1,
+      "message": "Sure",
+      "parentUuid": "cdefe2b4_2e38f683",
+      "range": {
+        "startLine": 106,
+        "startChar": 20,
+        "endLine": 106,
+        "endChar": 34
+      },
+      "revId": "afc0643765e58700e88d8dcf0bafca2806ffa447",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -2258,6 +2306,30 @@
     },
     {
       "key": {
+        "uuid": "7059b0f4_48f2ebab",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-11-07T09:03:53Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "a876569f_3f4a2d78",
+      "range": {
+        "startLine": 98,
+        "startChar": 20,
+        "endLine": 98,
+        "endChar": 37
+      },
+      "revId": "afc0643765e58700e88d8dcf0bafca2806ffa447",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c2a4acf8_84a05045",
         "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
         "patchSetId": 9
@@ -2293,6 +2365,30 @@
       "side": 1,
       "message": "No, this log shows that mobile network is released due to entitlement fail.\nHow about change to \"releaseMobileNetworkRequest() due to lack of permission\"",
       "parentUuid": "c2a4acf8_84a05045",
+      "range": {
+        "startLine": 172,
+        "startChar": 61,
+        "endLine": 172,
+        "endChar": 74
+      },
+      "revId": "afc0643765e58700e88d8dcf0bafca2806ffa447",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7d71c126_f011d04f",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-11-07T09:03:53Z",
+      "side": 1,
+      "message": "Ah I see, thanks.\nThen let\u0027s move the log in line 175 out of the if (null) and adjust this message.",
+      "parentUuid": "1d72eab5_3a7eff34",
       "range": {
         "startLine": 172,
         "startChar": 61,
