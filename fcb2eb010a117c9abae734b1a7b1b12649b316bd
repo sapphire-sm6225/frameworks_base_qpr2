@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "86f0e3e7_b80c0f63",
+        "filename": "core/java/android/provider/CallLog.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 633,
+      "author": {
+        "id": 1313092
+      },
+      "writtenOn": "2018-11-08T08:42:37Z",
+      "side": 1,
+      "message": "I think it could be nice if we can do another change to keep the consistent order: value then parameter name. Currently the new parameters follow this order, for instance, \"null /*callScreeningAppName*/\" but the old parameters are opposite, for example, \"/*addForAllUsers \u003d*/ false\".",
+      "revId": "fcb2eb010a117c9abae734b1a7b1b12649b316bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
