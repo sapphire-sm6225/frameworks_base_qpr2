@@ -5624,7 +5624,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
             try {
                 // This should never fail.  Specifying an already in use NetID will cause failure.
-                if (networkAgent.isVPN()) {
+                if (networkAgent.isVPN() || networkAgent.isTestNetwork()) {
                     mNMS.createVirtualNetwork(networkAgent.network.netId,
                             !networkAgent.linkProperties.getDnsServers().isEmpty(),
                             (networkAgent.networkMisc == null ||
