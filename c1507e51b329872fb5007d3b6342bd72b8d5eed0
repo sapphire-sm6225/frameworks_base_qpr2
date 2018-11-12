@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "45eaf19c_2f71ecdd",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5302,
+      "author": {
+        "id": 1351305
+      },
+      "writtenOn": "2018-11-12T19:32:14Z",
+      "side": 1,
+      "message": "Perhaps should split by spaces now. The array holds properties, which has indexes match phoneId.",
+      "range": {
+        "startLine": 5302,
+        "startChar": 12,
+        "endLine": 5302,
+        "endChar": 32
+      },
+      "revId": "c1507e51b329872fb5007d3b6342bd72b8d5eed0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "83c8f12b_d4b3be2a",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5322,
+      "author": {
+        "id": 1351305
+      },
+      "writtenOn": "2018-11-12T19:32:14Z",
+      "side": 1,
+      "message": "And this line put \",\" back in. Don\u0027t think it would help exclude \",\" values.",
+      "range": {
+        "startLine": 5322,
+        "startChar": 16,
+        "endLine": 5322,
+        "endChar": 46
+      },
+      "revId": "c1507e51b329872fb5007d3b6342bd72b8d5eed0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
