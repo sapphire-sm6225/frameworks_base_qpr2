@@ -54,7 +54,7 @@ class ViewCompilerXmlVisitor : public XMLVisitor {
   }
 
   bool VisitEnter(const XMLElement& element, const XMLAttribute* /*firstAttribute*/) override {
-    builder_->StartView(element.Name());
+    builder_->StartView(element.Name(), /*is_viewgroup=*/!element.NoChildren());
     return true;
   }
 
