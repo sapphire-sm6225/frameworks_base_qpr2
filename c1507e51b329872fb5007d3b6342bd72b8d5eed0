@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "6204e48a_245c9165",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5302,
+      "author": {
+        "id": 1301463
+      },
+      "writtenOn": "2018-11-13T06:03:46Z",
+      "side": 1,
+      "message": "The mess code is from network that contains “,”, we have to replace splitting sign “,” with other sign “ “ to avoid this.\n\n// alpha long with mess code\n22668 10-09 15:19:10.290  2054  2134 D RILJ    : [5336]\u003c OPERATOR {Q*茅b4hS\u0026M, Q霉\u003dj, 46003} [SUB0]\n23440 10-09 15:19:13.004  2054  2134 D RILJ    : [5349]\u003c OPERATOR {CP%s螤,惟7iF\u003dk, C*, 46001} [SUB1]\n\nas per design, at step C, getTelephonyProperty just return “value1” only.\nAs per algorithm, the first part of the whole property value will be considered for SLOT1, in MSIM case, the second part will be considered for SLOT2 and remaining part will be ignored.\nTypically for value “value1,value2,value3”, “value1” will be parsed to slot1, and “value2” will be parsed to slot2 seeing below link\n\nfrom the implementation of SET function, Telephony  always hopes saving the values in the corresponding part, but the remaining part also will be appended.",
+      "parentUuid": "45eaf19c_2f71ecdd",
+      "range": {
+        "startLine": 5302,
+        "startChar": 12,
+        "endLine": 5302,
+        "endChar": 32
+      },
+      "revId": "c1507e51b329872fb5007d3b6342bd72b8d5eed0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "83c8f12b_d4b3be2a",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "c1507e51b329872fb5007d3b6342bd72b8d5eed0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "33759cc4_a3683298",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5322,
+      "author": {
+        "id": 1301463
+      },
+      "writtenOn": "2018-11-13T06:03:46Z",
+      "side": 1,
+      "message": "see above",
+      "parentUuid": "83c8f12b_d4b3be2a",
+      "range": {
+        "startLine": 5322,
+        "startChar": 16,
+        "endLine": 5322,
+        "endChar": 46
+      },
+      "revId": "c1507e51b329872fb5007d3b6342bd72b8d5eed0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
