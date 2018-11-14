@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "c62beabe_f2062a22",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5302,
+      "author": {
+        "id": 1351305
+      },
+      "writtenOn": "2018-11-14T23:24:35Z",
+      "side": 1,
+      "message": "I see. Thanks for the clarification. Misunderstood the property v.s. values. The change makes sense to me. Yet, there might be other components using the \",\" split, e.g. Settings use some of this type of splits when creating preference items. Feel like it might break stuffs.",
+      "parentUuid": "6204e48a_245c9165",
+      "range": {
+        "startLine": 5302,
+        "startChar": 12,
+        "endLine": 5302,
+        "endChar": 32
+      },
+      "revId": "c1507e51b329872fb5007d3b6342bd72b8d5eed0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "83c8f12b_d4b3be2a",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 1
