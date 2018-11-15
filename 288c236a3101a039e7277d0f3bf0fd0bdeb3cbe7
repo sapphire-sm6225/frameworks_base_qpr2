@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5a08267c_bc5db78b",
+        "filename": "core/java/android/net/ITestNetworkManager.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-11-15T11:28:09Z",
+      "side": 1,
+      "message": "I see both used, and I was following the IConnectivityManager.aidl style, since this is tied to that. I don\u0027t mind changing it, if you\u0027d prefer it in the same comment.",
+      "parentUuid": "2f11d270_951bac0f",
+      "range": {
+        "startLine": 25,
+        "startChar": 1,
+        "endLine": 26,
+        "endChar": 3
+      },
+      "revId": "288c236a3101a039e7277d0f3bf0fd0bdeb3cbe7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "61718c55_bb3d7429",
         "filename": "core/java/android/net/ITestNetworkManager.aidl",
         "patchSetId": 2
@@ -71,6 +95,30 @@
     },
     {
       "key": {
+        "uuid": "57dbb27a_0d09b622",
+        "filename": "core/java/android/net/ITestNetworkManager.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-11-15T11:28:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd7f5648_390b872f",
+      "range": {
+        "startLine": 31,
+        "startChar": 36,
+        "endLine": 31,
+        "endChar": 44
+      },
+      "revId": "288c236a3101a039e7277d0f3bf0fd0bdeb3cbe7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f94533fd_14107026",
         "filename": "core/java/android/net/TestNetworkManager.java",
         "patchSetId": 2
@@ -91,6 +139,30 @@
       "revId": "288c236a3101a039e7277d0f3bf0fd0bdeb3cbe7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "64f375c4_6a5e8773",
+        "filename": "core/java/android/net/TestNetworkManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-11-15T11:28:09Z",
+      "side": 1,
+      "message": "Done. I presume this is for API surfaces only? Do you want this in the service side as well?",
+      "parentUuid": "f94533fd_14107026",
+      "range": {
+        "startLine": 33,
+        "startChar": 13,
+        "endLine": 33,
+        "endChar": 31
+      },
+      "revId": "288c236a3101a039e7277d0f3bf0fd0bdeb3cbe7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +189,30 @@
     },
     {
       "key": {
+        "uuid": "11a93d5f_9b62e88d",
+        "filename": "core/java/android/net/TestNetworkManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-11-15T11:28:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9988c3b3_94861c19",
+      "range": {
+        "startLine": 34,
+        "startChar": 39,
+        "endLine": 34,
+        "endChar": 57
+      },
+      "revId": "288c236a3101a039e7277d0f3bf0fd0bdeb3cbe7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4f1f577b_0b26c4c9",
         "filename": "core/java/android/net/TestNetworkManager.java",
         "patchSetId": 2
@@ -137,6 +233,30 @@
       "revId": "288c236a3101a039e7277d0f3bf0fd0bdeb3cbe7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a10f8b12_01e51b7a",
+        "filename": "core/java/android/net/TestNetworkManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-11-15T11:28:09Z",
+      "side": 1,
+      "message": "Done; Gotcha. Saw it in ConnectivityService, and assumed it was a thing in general.",
+      "parentUuid": "4f1f577b_0b26c4c9",
+      "range": {
+        "startLine": 36,
+        "startChar": 4,
+        "endLine": 36,
+        "endChar": 24
+      },
+      "revId": "288c236a3101a039e7277d0f3bf0fd0bdeb3cbe7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +283,30 @@
     },
     {
       "key": {
+        "uuid": "0c3019b5_ea72e928",
+        "filename": "core/java/android/net/TestNetworkManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-11-15T11:28:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "97dfcdaf_50aef7ab",
+      "range": {
+        "startLine": 70,
+        "startChar": 40,
+        "endLine": 70,
+        "endChar": 48
+      },
+      "revId": "288c236a3101a039e7277d0f3bf0fd0bdeb3cbe7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "57d8a56c_c10cdda7",
         "filename": "services/core/java/com/android/server/TestNetworkService.java",
         "patchSetId": 2
@@ -183,6 +327,30 @@
       "revId": "288c236a3101a039e7277d0f3bf0fd0bdeb3cbe7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c931711b_dca1f969",
+        "filename": "services/core/java/com/android/server/TestNetworkService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-11-15T11:28:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "57d8a56c_c10cdda7",
+      "range": {
+        "startLine": 41,
+        "startChar": 4,
+        "endLine": 42,
+        "endChar": 24
+      },
+      "revId": "288c236a3101a039e7277d0f3bf0fd0bdeb3cbe7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
