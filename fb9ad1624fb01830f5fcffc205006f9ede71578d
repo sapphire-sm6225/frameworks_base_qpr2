@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "50835cc3_b5eb7602",
+        "filename": "core/java/android/net/TestNetworkManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-11-15T02:31:29Z",
+      "side": 1,
+      "message": "lol",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "fb9ad1624fb01830f5fcffc205006f9ede71578d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
