@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "e46d9f9f_b18d08fc",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5302,
+      "author": {
+        "id": 1301463
+      },
+      "writtenOn": "2018-11-15T03:37:21Z",
+      "side": 1,
+      "message": "yes, if other modules want to save one property value string with format \"string1,string2\" for one slot, Telephony won\u0027t ensure fetching the expected value expect for avoiding to add spilt sign \",\".\n\nactually so far i does not hit the other relevant issues.\n\ntinking in this, currently we have no reason to use different characher for this sign.\nand also no reason to increase the count of prorety to resovle this (such as pair of [property + phoneid] \u003c--\u003e value)",
+      "parentUuid": "c62beabe_f2062a22",
+      "range": {
+        "startLine": 5302,
+        "startChar": 12,
+        "endLine": 5302,
+        "endChar": 32
+      },
+      "revId": "c1507e51b329872fb5007d3b6342bd72b8d5eed0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "83c8f12b_d4b3be2a",
         "filename": "telephony/java/android/telephony/TelephonyManager.java",
         "patchSetId": 1
