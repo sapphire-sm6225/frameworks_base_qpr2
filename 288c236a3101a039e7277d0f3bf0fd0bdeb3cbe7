@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "2278f69e_0f99a89f",
+        "filename": "core/java/android/net/ITestNetworkManager.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-11-16T08:23:23Z",
+      "side": 1,
+      "message": "I have a personal preference for the same comment but since both styles seem to be used, this is fine too - so only if you feel like it !",
+      "parentUuid": "5a08267c_bc5db78b",
+      "range": {
+        "startLine": 25,
+        "startChar": 1,
+        "endLine": 26,
+        "endChar": 3
+      },
+      "revId": "288c236a3101a039e7277d0f3bf0fd0bdeb3cbe7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "61718c55_bb3d7429",
         "filename": "core/java/android/net/ITestNetworkManager.aidl",
         "patchSetId": 2
@@ -163,6 +187,30 @@
       "revId": "288c236a3101a039e7277d0f3bf0fd0bdeb3cbe7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "97119db9_8fdfe340",
+        "filename": "core/java/android/net/TestNetworkManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2018-11-16T08:23:23Z",
+      "side": 1,
+      "message": "Yes we tend to do it for private members and members of private methods as well, for new classes only (so here it would include mService, mContext, context and service args in the constructor, etc), including test classes.",
+      "parentUuid": "64f375c4_6a5e8773",
+      "range": {
+        "startLine": 33,
+        "startChar": 13,
+        "endLine": 33,
+        "endChar": 31
+      },
+      "revId": "288c236a3101a039e7277d0f3bf0fd0bdeb3cbe7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     },
     {
       "key": {
