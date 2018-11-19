@@ -50,6 +50,7 @@ import android.view.SurfaceView;
 import android.view.View;
 import android.widget.MediaController.MediaPlayerControl;
 
+import java.io.File;
 import java.io.IOException;
 import java.io.InputStream;
 import java.util.Map;
@@ -258,6 +259,14 @@ public class VideoView extends SurfaceView
      * @param path the path of the video.
      */
     public void setVideoPath(String path) {
+        /**
+         * setVideoURI requires its parameter
+         * to be a URI, convert local path to
+         * to URI.
+         */
+        File file = new File(path);
+        if (file.exists())
+            path = file.toURI().toString();
         setVideoURI(Uri.parse(path));
     }
 
