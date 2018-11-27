@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b6fe2715_e1606e1e",
+        "filename": "config/boot-image-profile.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 51869,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2018-11-27T11:55:19Z",
+      "side": 1,
+      "message": "Note: No idea how desugared lambda classes are assigned their names so this might not be correct after the repackage. I assume this file will be regenerated at some point.",
+      "range": {
+        "startLine": 51869,
+        "startChar": 12,
+        "endLine": 51869,
+        "endChar": 20
+      },
+      "revId": "828d4a195ca51584765b12345feb8f14801bc33c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
