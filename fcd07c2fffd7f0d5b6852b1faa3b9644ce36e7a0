@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0ee9e80_f83d8d56",
+        "filename": "native/android/libandroid_net.map.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-03T07:14:35Z",
+      "side": 1,
+      "message": "This comment needs to be updated. The new functions are only in API 29, right?",
+      "range": {
+        "startLine": 1,
+        "startChar": 44,
+        "endLine": 1,
+        "endChar": 57
+      },
+      "revId": "fcd07c2fffd7f0d5b6852b1faa3b9644ce36e7a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
