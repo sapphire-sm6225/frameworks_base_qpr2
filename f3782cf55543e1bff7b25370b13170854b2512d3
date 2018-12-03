@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2b6cab5e_3584c746",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2018-12-03T18:51:20Z",
+      "side": 1,
+      "message": "Jeff, can you indicate some precedent for this?\n\nVINTF uses manifest_${sku}.xml (in the name), but we can\u0027t do that here because the manifests here can already be anything. I also considered doing \u0027sku/${sku}\u0027 here, but I figured less directories were nicer. init.rc also uses properties (for various things) in file names directly.\n\nYet another option would be to put it into the manifests themselves (either under specific elements or on the manifest as a whole). However:\n- this would mean that the schema for these files would be different in different partitions. I think this is a dangerous precedent to set (only the odm partition should be allowed to distinguish between slight hardware variations).\n- this would diverge from above precedents, and it makes it hard to find configs that apply to a particular phone by hand",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 36
+      },
+      "revId": "f3782cf55543e1bff7b25370b13170854b2512d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9abfde8f_566eba23",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2018-12-03T18:51:20Z",
+      "side": 1,
+      "message": "SysConfigTest itself isn\u0027t able to test this path because it doesn\u0027t mock directories. I\u0027m going to manually test this on crosshatch (waiting on a build).",
+      "range": {
+        "startLine": 23,
+        "startChar": 6,
+        "endLine": 23,
+        "endChar": 9
+      },
+      "revId": "f3782cf55543e1bff7b25370b13170854b2512d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "788db1f1_b08bec02",
+        "filename": "core/java/com/android/server/SystemConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2018-12-03T18:51:20Z",
+      "side": 1,
+      "message": "this is the same property that we use for VINTF (that amithds had suggested). I think it also makes sense here, but we could also distinguish it.",
+      "range": {
+        "startLine": 71,
+        "startChar": 32,
+        "endLine": 71,
+        "endChar": 44
+      },
+      "revId": "f3782cf55543e1bff7b25370b13170854b2512d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
