@@ -2,3 +2,18 @@ java_library_static {
     name: "services.net",
     srcs: ["java/**/*.java"],
 }
+
+// TODO: move these classes to networking app when moving DhcpClient and remove this lib
+java_library {
+    name: "dhcp-packet-lib",
+    srcs: [
+        "java/android/net/dhcp/*Packet.java",
+    ]
+}
+
+java_library {
+    name: "frameworks-net-shared-utils",
+    srcs: [
+        "java/android/net/util/FdEventsReader.java",
+    ]
+}
