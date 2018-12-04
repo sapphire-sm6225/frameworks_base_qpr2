@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b1b83094_17c85d90",
+        "filename": "native/android/libandroid_net.map.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-12-04T14:00:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0ee9e80_f83d8d56",
+      "range": {
+        "startLine": 1,
+        "startChar": 44,
+        "endLine": 1,
+        "endChar": 57
+      },
+      "revId": "fcd07c2fffd7f0d5b6852b1faa3b9644ce36e7a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "989c7971_22dd228e",
         "filename": "native/android/net.c",
         "patchSetId": 1
@@ -42,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "bf6227ea_59c49b4d",
+        "filename": "native/android/net.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-12-04T14:00:09Z",
+      "side": 1,
+      "message": "Let\u0027s put in another CL",
+      "parentUuid": "989c7971_22dd228e",
+      "revId": "fcd07c2fffd7f0d5b6852b1faa3b9644ce36e7a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4eb17f51_4f103762",
         "filename": "native/android/net.c",
         "patchSetId": 1
@@ -56,6 +98,24 @@
       "revId": "fcd07c2fffd7f0d5b6852b1faa3b9644ce36e7a0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0c3b4340_b2a3ce35",
+        "filename": "native/android/net.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-12-04T14:00:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4eb17f51_4f103762",
+      "revId": "fcd07c2fffd7f0d5b6852b1faa3b9644ce36e7a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -79,6 +139,30 @@
       "revId": "fcd07c2fffd7f0d5b6852b1faa3b9644ce36e7a0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "47fc7bee_e3cea840",
+        "filename": "native/android/net.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-12-04T14:00:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "84942636_7298a721",
+      "range": {
+        "startLine": 107,
+        "startChar": 16,
+        "endLine": 107,
+        "endChar": 22
+      },
+      "revId": "fcd07c2fffd7f0d5b6852b1faa3b9644ce36e7a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
