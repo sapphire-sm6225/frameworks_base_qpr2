@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5f5a4d49_ee765f0c",
+        "filename": "native/android/libandroid_net.map.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-05T09:26:48Z",
+      "side": 1,
+      "message": "24",
+      "range": {
+        "startLine": 4,
+        "startChar": 58,
+        "endLine": 4,
+        "endChar": 60
+      },
+      "revId": "937bd0e5b0177a12e3274a7ccf44831de22fb630",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a348808b_42c62b59",
+        "filename": "native/android/libandroid_net.map.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-05T09:26:48Z",
+      "side": 1,
+      "message": "Alphabetical order within this API 29 group?",
+      "revId": "937bd0e5b0177a12e3274a7ccf44831de22fb630",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
