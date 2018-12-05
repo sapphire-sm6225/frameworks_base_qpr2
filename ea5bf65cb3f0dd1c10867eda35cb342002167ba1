@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1e89f1a8_6982011b",
+        "filename": "native/android/libandroid.map.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-05T05:35:01Z",
+      "side": 1,
+      "message": "Should these be in alphabetical order?",
+      "range": {
+        "startLine": 221,
+        "startChar": 0,
+        "endLine": 225,
+        "endChar": 39
+      },
+      "revId": "ea5bf65cb3f0dd1c10867eda35cb342002167ba1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7b59100c_c3da0e7b",
+        "filename": "native/android/libandroid_net.map.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-05T05:35:01Z",
+      "side": 1,
+      "message": "This comment is still incorrect. If you want to keep it, I think you have to move into the brace below.\n\n# These functions are all available to vendor code.\nLIBANDROID_NET {\n  global:\n    # These functions have been part of the NDK since API 24.\n    android_setsocknetwork; # vndk\n    ...\n    # These were introduced in API 29.\n    android_res_nquery; # vndk\n    ...\n}",
+      "range": {
+        "startLine": 1,
+        "startChar": 54,
+        "endLine": 1,
+        "endChar": 57
+      },
+      "revId": "ea5bf65cb3f0dd1c10867eda35cb342002167ba1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
