@@ -917,14 +917,6 @@ public class Vpn {
             return false;
         }
 
-        // TODO: we currently do not support seamless handover if the allowed or disallowed
-        // applications have changed. Consider diffing UID ranges and only applying the delta.
-        if (!Objects.equals(oldConfig.allowedApplications, mConfig.allowedApplications) ||
-                !Objects.equals(oldConfig.disallowedApplications, mConfig.disallowedApplications)) {
-            Log.i(TAG, "Handover not possible due to changes to whitelisted/blacklisted apps");
-            return false;
-        }
-
         LinkProperties lp = makeLinkProperties();
         final boolean hadInternetCapability = mNetworkCapabilities.hasCapability(
                 NetworkCapabilities.NET_CAPABILITY_INTERNET);
@@ -1086,6 +1078,7 @@ public class Vpn {
             if (oldConfig != null
                     && updateLinkPropertiesInPlaceIfPossible(mNetworkAgent, oldConfig)) {
                 // Keep mNetworkAgent unchanged
+                maybeUpdateAllowedApps(oldConfig);
             } else {
                 mNetworkAgent = null;
                 updateState(DetailedState.CONNECTING, "establish");
@@ -1124,6 +1117,17 @@ public class Vpn {
         }
         Log.i(TAG, "Established by " + config.user + " on " + mInterface);
         return tun;
+    }
+
+    private void maybeUpdateAllowedApps(VpnConfig oldConfig) {
+        if (!Objects.equals(oldConfig.allowedApplications, mConfig.allowedApplications) ||
+                !Objects.equals(oldConfig.disallowedApplications,
+                        mConfig.disallowedApplications)) {
+            Set<UidRange> newUidRanges = createUserAndRestrictedProfilesRanges(mUserHandle,
+                            mConfig.allowedApplications, mConfig.disallowedApplications);
+            mNetworkCapabilities.setUids(newUidRanges);
+            mNetworkAgent.sendNetworkCapabilities(mNetworkCapabilities);
+        }
     }
 
     private boolean isRunningLocked() {
