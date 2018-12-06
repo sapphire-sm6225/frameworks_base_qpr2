@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f0341109_dd8a60b0",
+        "filename": "native/android/libandroid_net.map.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-12-06T08:45:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5f5a4d49_ee765f0c",
+      "range": {
+        "startLine": 4,
+        "startChar": 58,
+        "endLine": 4,
+        "endChar": 60
+      },
+      "revId": "937bd0e5b0177a12e3274a7ccf44831de22fb630",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a348808b_42c62b59",
         "filename": "native/android/libandroid_net.map.txt",
         "patchSetId": 3
@@ -39,6 +63,24 @@
       "revId": "937bd0e5b0177a12e3274a7ccf44831de22fb630",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4f5ca9b0_628d6259",
+        "filename": "native/android/libandroid_net.map.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-12-06T08:45:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a348808b_42c62b59",
+      "revId": "937bd0e5b0177a12e3274a7ccf44831de22fb630",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
