@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "202c5d0c_09570dc9",
+        "filename": "core/java/android/net/ITestNetworkManager.aidl",
+        "patchSetId": 15
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-06T15:00:52Z",
+      "side": 1,
+      "message": "Put these in alphabetical order?",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 83
+      },
+      "revId": "52e60682b479d030977e99a4ad65dd4ebc79c682",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fa67c0a8_bc202c0e",
+        "filename": "core/java/android/net/TestNetworkManager.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-06T15:00:52Z",
+      "side": 1,
+      "message": "The word \"build\" suggests a builder pattern. Consider \"create\" instead.",
+      "range": {
+        "startLine": 70,
+        "startChar": 16,
+        "endLine": 70,
+        "endChar": 21
+      },
+      "revId": "52e60682b479d030977e99a4ad65dd4ebc79c682",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "729dadc0_c5ba72b8",
+        "filename": "core/java/android/net/TestNetworkManager.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-06T15:00:52Z",
+      "side": 1,
+      "message": "tear down",
+      "range": {
+        "startLine": 83,
+        "startChar": 85,
+        "endLine": 83,
+        "endChar": 93
+      },
+      "revId": "52e60682b479d030977e99a4ad65dd4ebc79c682",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "76e2e34a_b19d63dd",
+        "filename": "core/java/android/net/TestNetworkManager.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-06T15:00:52Z",
+      "side": 1,
+      "message": "createTunInterface",
+      "range": {
+        "startLine": 88,
+        "startChar": 32,
+        "endLine": 88,
+        "endChar": 40
+      },
+      "revId": "52e60682b479d030977e99a4ad65dd4ebc79c682",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "38873781_4fc96a20",
+        "filename": "services/core/java/com/android/server/TestNetworkService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-06T15:00:52Z",
+      "side": 1,
+      "message": "tear down",
+      "revId": "52e60682b479d030977e99a4ad65dd4ebc79c682",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3844fde8_de3cbea3",
+        "filename": "services/core/java/com/android/server/TestNetworkService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-06T15:00:52Z",
+      "side": 1,
+      "message": "Per in-person discussion, we\u0027re going to explore this being a signature permission?",
+      "range": {
+        "startLine": 77,
+        "startChar": 73,
+        "endLine": 77,
+        "endChar": 96
+      },
+      "revId": "52e60682b479d030977e99a4ad65dd4ebc79c682",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
