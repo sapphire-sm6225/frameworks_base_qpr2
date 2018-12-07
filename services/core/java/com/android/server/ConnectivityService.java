@@ -48,10 +48,12 @@ import android.app.BroadcastOptions;
 import android.app.NotificationManager;
 import android.app.PendingIntent;
 import android.content.BroadcastReceiver;
+import android.content.ComponentName;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
+import android.content.ServiceConnection;
 import android.content.res.Configuration;
 import android.database.ContentObserver;
 import android.net.ConnectionInfo;
@@ -64,6 +66,8 @@ import android.net.INetdEventCallback;
 import android.net.INetworkManagementEventObserver;
 import android.net.INetworkPolicyListener;
 import android.net.INetworkPolicyManager;
+import android.net.INetworkStackConnector;
+import android.net.INetworkStackRequest;
 import android.net.INetworkStatsService;
 import android.net.LinkProperties;
 import android.net.LinkProperties.CompareResult;
@@ -441,6 +445,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
      */
     private static final int EVENT_DATA_SAVER_CHANGED = 40;
 
+    public static final int EVENT_CONNECTIVITY_APP_REQUEST = 44;
+
     private static String eventName(int what) {
         return sMagicDecoderRing.get(what, Integer.toString(what));
     }
@@ -539,6 +545,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
     @VisibleForTesting
     final MultipathPolicyTracker mMultipathPolicyTracker;
+
+    private INetworkStackConnector mAppConnector;
 
     /**
      * Implements support for the legacy "one network per network type" model.
@@ -1963,6 +1971,82 @@ public class ConnectivityService extends IConnectivityManager.Stub
         }
     }
 
+    private static abstract class NetworkStackRequest extends INetworkStackRequest.Stub {
+        @Override
+        public int getInterfaceVersion() {
+            return INetworkStackRequest.VERSION;
+        }
+    }
+
+    private final ArrayList<INetworkStackRequest> mPendingConnAppRequests = new ArrayList<>();
+
+    private void handleConnectivityAppRequest(INetworkStackRequest req) {
+        if (mAppConnector != null) {
+            try {
+                req.onNetworkingAppConnected(mAppConnector.asBinder());
+            } catch (RemoteException e) {
+                e.rethrowFromSystemServer();
+            }
+        } else {
+            mPendingConnAppRequests.add(req);
+        }
+    }
+
+    private void requestNetworkStack(INetworkStackRequest.Stub req) {
+        final INetworkStackRequest reqInterface = INetworkStackRequest.Stub.asInterface(req);
+        mHandler.sendMessage(mHandler.obtainMessage(EVENT_CONNECTIVITY_APP_REQUEST, reqInterface));
+    }
+
+    private void notifyAppConnected(IBinder service) {
+        for (INetworkStackRequest r : mPendingConnAppRequests) {
+            try {
+                r.onNetworkingAppConnected(service);
+            } catch (RemoteException e) {
+                e.rethrowFromSystemServer();
+            }
+        }
+        mPendingConnAppRequests.clear();
+    }
+
+    private final ServiceConnection mServiceConnection = new ServiceConnection() {
+        @Override
+        public void onServiceConnected(ComponentName name, IBinder service) {
+            mAppConnector = INetworkStackConnector.Stub.asInterface(service);
+            notifyAppConnected(service);
+        }
+
+        @Override
+        public void onServiceDisconnected(ComponentName name) {
+            Slog.wtf(TAG, "Lost networking service");
+        }
+    };
+
+    private void startConnectivityApp() {
+        IBinder connector = null;
+        try {
+          final Class service = Class.forName(
+                  "com.android.server.networkstack.NetworkStackService");
+          connector = (IBinder) service.getMethod("makeConnector", Context.class)
+                  .invoke(null, mContext);
+        } catch (ReflectiveOperationException e) {
+          // Fall through
+        }
+
+        if (connector != null) {
+            mAppConnector = INetworkStackConnector.Stub.asInterface(connector);
+            notifyAppConnected(mAppConnector.asBinder());
+        } else {
+            final Intent intent = new Intent(INetworkStackConnector.class.getName());
+            final ComponentName comp = intent.resolveSystemService(mContext.getPackageManager(), 0);
+            intent.setComponent(comp);
+
+            if (comp == null || !mContext.bindServiceAsUser(intent, mServiceConnection,
+                Context.BIND_AUTO_CREATE | Context.BIND_IMPORTANT, mHandler, UserHandle.SYSTEM)) {
+                loge("Could not bind to networking service with " + intent);
+            }
+        }
+    }
+
     void systemReady() {
         mProxyTracker.loadGlobalProxy();
         registerNetdEventCallback();
@@ -1985,6 +2069,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         mHandler.sendMessage(mHandler.obtainMessage(EVENT_SYSTEM_READY));
 
         mPermissionMonitor.startMonitoring();
+        startConnectivityApp();
     }
 
     /**
@@ -3326,6 +3411,9 @@ public class ConnectivityService extends IConnectivityManager.Stub
                     break;
                 case EVENT_DATA_SAVER_CHANGED:
                     handleRestrictBackgroundChanged(toBool(msg.arg1));
+                    break;
+                case EVENT_CONNECTIVITY_APP_REQUEST:
+                    handleConnectivityAppRequest((INetworkStackRequest) msg.obj);
                     break;
             }
         }
