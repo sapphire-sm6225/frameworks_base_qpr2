@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "25164e19_5b01eff6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-10T15:26:03Z",
+      "side": 1,
+      "message": "See comments on the commit message in other CLs.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 74
+      },
+      "revId": "e9afc7bfb905b549c04975d0032b74ad077d3d6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "930cc95d_966f1c18",
+        "filename": "native/android/libandroid_net.map.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-12-10T15:26:03Z",
+      "side": 1,
+      "message": "Actually, it really does look like this file is wrong and that these functions were introduced in SDK 23. All the map files say introduced\u003d23. Also the include file already existed in API 23:\n\nhttps://cs.corp.google.com/android/prebuilts/ndk-bundle/linux/platforms/android-23/arch-x86/usr/include/android/multinetwork.h\n\nplus I remember that this was introduced in M, which is 23.",
+      "range": {
+        "startLine": 4,
+        "startChar": 48,
+        "endLine": 4,
+        "endChar": 61
+      },
+      "revId": "e9afc7bfb905b549c04975d0032b74ad077d3d6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
