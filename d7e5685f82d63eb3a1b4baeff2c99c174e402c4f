@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5c00bf84_64a407c0",
+        "filename": "core/java/com/android/server/SystemConfig.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 326,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2018-12-10T19:27:08Z",
+      "side": 1,
+      "message": "nit: line length",
+      "revId": "d7e5685f82d63eb3a1b4baeff2c99c174e402c4f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
