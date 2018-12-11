@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "11a0c171_ad6daf50",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-12-11T12:39:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "25164e19_5b01eff6",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 74
+      },
+      "revId": "e9afc7bfb905b549c04975d0032b74ad077d3d6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "930cc95d_966f1c18",
         "filename": "native/android/libandroid_net.map.txt",
         "patchSetId": 5
@@ -45,6 +69,30 @@
       "revId": "e9afc7bfb905b549c04975d0032b74ad077d3d6d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fbbc8dc8_ef441b47",
+        "filename": "native/android/libandroid_net.map.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1337176
+      },
+      "writtenOn": "2018-12-11T12:39:05Z",
+      "side": 1,
+      "message": "But this website https://developer.android.com/ndk/guides/stable_apis#a24 shows it\u0027s 24.\nMaybe we just keep it.",
+      "parentUuid": "930cc95d_966f1c18",
+      "range": {
+        "startLine": 4,
+        "startChar": 48,
+        "endLine": 4,
+        "endChar": 61
+      },
+      "revId": "e9afc7bfb905b549c04975d0032b74ad077d3d6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
