@@ -26,23 +26,33 @@ import static com.android.server.hdmi.Constants.ADDR_PLAYBACK_3;
 import static com.android.server.hdmi.Constants.ADDR_SPECIFIC_USE;
 import static com.android.server.hdmi.Constants.ADDR_TV;
 import static com.android.server.hdmi.Constants.ADDR_UNREGISTERED;
+import static com.android.server.hdmi.Constants.POLL_ITERATION_REVERSE_ORDER;
+import static com.android.server.hdmi.Constants.POLL_STRATEGY_REMOTES_DEVICES;
+import static com.android.server.hdmi.HdmiConfig.DEVICE_POLLING_RETRY;
 
 import static junit.framework.Assert.assertEquals;
+import static junit.framework.Assert.assertFalse;
+import static junit.framework.Assert.assertTrue;
 
 import android.content.Context;
 import android.hardware.tv.cec.V1_0.SendMessageResult;
 import android.os.Looper;
 import android.os.test.TestLooper;
+import android.provider.Settings.Global;
 
 import androidx.test.InstrumentationRegistry;
 import androidx.test.filters.SmallTest;
 
 import com.android.server.hdmi.HdmiCecController.AllocateAddressCallback;
+import com.android.server.hdmi.HdmiControlService.DevicePollingCallback;
 
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.JUnit4;
+
+import java.util.ArrayList;
+import java.util.List;
 
 /** Tests for {@link com.android.server.hdmi.HdmiCecController} class. */
 @SmallTest
@@ -76,6 +86,14 @@ public class HdmiCecControllerTest {
                 @Override
                 public void onAllocated(int deviceType, int logicalAddress) {
                     mLogicalAddress = logicalAddress;
+                }
+            };
+    private List<Integer> mAckedAddress = new ArrayList<>();
+    private DevicePollingCallback mPollingCallback =
+            new DevicePollingCallback() {
+                @Override
+                public void onPollingFinished(List<Integer> ackedAddress) {
+                    mAckedAddress = ackedAddress;
                 }
             };
     private Looper mMyLooper;
@@ -188,5 +206,27 @@ public class HdmiCecControllerTest {
         mHdmiCecController.allocateLogicalAddress(DEVICE_PLAYBACK, ADDR_UNREGISTERED, mCallback);
         mTestLooper.dispatchAll();
         assertEquals(ADDR_UNREGISTERED, mLogicalAddress);
+    }
+
+    @Test
+    public void testPollingAction_CecOff() {
+        mAckedAddress.clear();
+        mHdmiControlService.writeBooleanSetting(Global.HDMI_CONTROL_ENABLED, false);
+        mHdmiCecController.pollDevices(mPollingCallback, ADDR_TV, POLL_ITERATION_REVERSE_ORDER
+                | POLL_STRATEGY_REMOTES_DEVICES, DEVICE_POLLING_RETRY);
+        mTestLooper.dispatchAll();
+        assertTrue(Integer.toString(mAckedAddress.size()), mAckedAddress.isEmpty());
+        mHdmiControlService.writeBooleanSetting(Global.HDMI_CONTROL_ENABLED, true);
+    }
+
+    @Test
+    public void testPollingAction_CecOn() {
+        mAckedAddress.clear();
+        mHdmiControlService.writeBooleanSetting(Global.HDMI_CONTROL_ENABLED, true);
+        mNativeWrapper.setPollAddressResponse(ADDR_PLAYBACK_1, SendMessageResult.SUCCESS);
+        mHdmiCecController.pollDevices(mPollingCallback , ADDR_TV, POLL_ITERATION_REVERSE_ORDER
+                | POLL_STRATEGY_REMOTES_DEVICES, DEVICE_POLLING_RETRY);
+        mTestLooper.dispatchAll();
+        assertFalse(mAckedAddress.isEmpty());
     }
 }
