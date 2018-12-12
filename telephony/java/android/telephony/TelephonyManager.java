@@ -3156,6 +3156,34 @@ public class TelephonyManager {
     }
 
     /**
+     * Gets the embedded ID (EID) of the eUICC corresponding to the given card ID. If the card ID
+     * does not correspond to an eUICC or the caller does not have adequate permissions, this
+     * returns null.
+     *
+     * <p>See {@link #getCardIdForDefaultEuicc()}.
+     *
+     * <p>Requires Permission: {@link android.Manifest.permission#READ_PHONE_STATE READ_PHONE_STATE}
+     * or that the calling app has carrier privileges (see {@link #hasCarrierPrivileges}).
+     *
+     * @param cardId card ID of the eUICC
+     * @return the EID
+     * @hide
+     */
+    @SystemApi
+    @RequiresPermission(android.Manifest.permission.READ_PHONE_STATE)
+    public String getEidFromCardId(int cardId) {
+        try {
+            ITelephony telephony = getITelephony();
+            if (telephony == null) {
+                return null;
+            }
+            return telephony.getEidFromCardId(cardId, mSubId, mContext.getOpPackageName());
+        } catch (RemoteException e) {
+            return null;
+        }
+    }
+
+    /**
      * Gets all the UICC slots. The objects in the array can be null if the slot info is not
      * available, which is possible between phone process starting and getting slot info from modem.
      *
