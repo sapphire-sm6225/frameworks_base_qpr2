@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a85c21d9_87e124bc",
+        "filename": "native/android/net.c",
+        "patchSetId": 7
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2018-12-12T12:03:13Z",
+      "side": 1,
+      "message": "uint8_t* answer, size_t len",
+      "range": {
+        "startLine": 97,
+        "startChar": 44,
+        "endLine": 97,
+        "endChar": 77
+      },
+      "revId": "c17821cc111a86574a0edacf9a78f38b5078c0b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0ec8789c_1d9e9234",
+        "filename": "native/android/net.c",
+        "patchSetId": 7
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2018-12-12T12:03:13Z",
+      "side": 1,
+      "message": "uint8_t, size_t",
+      "range": {
+        "startLine": 102,
+        "startChar": 0,
+        "endLine": 102,
+        "endChar": 47
+      },
+      "revId": "c17821cc111a86574a0edacf9a78f38b5078c0b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
