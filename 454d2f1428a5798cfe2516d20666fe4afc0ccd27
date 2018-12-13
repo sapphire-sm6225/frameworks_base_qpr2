@@ -16,6 +16,24 @@
       "revId": "454d2f1428a5798cfe2516d20666fe4afc0ccd27",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ebfeb529_59770940",
+        "filename": "telecomm/java/android/telecom/Connection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 508,
+      "author": {
+        "id": 1106833
+      },
+      "writtenOn": "2018-12-13T23:49:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bff8af69_ae4f656c",
+      "revId": "454d2f1428a5798cfe2516d20666fe4afc0ccd27",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
