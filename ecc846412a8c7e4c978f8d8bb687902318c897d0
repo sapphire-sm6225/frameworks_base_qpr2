@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d5e199fe_37b3339a",
+        "filename": "core/java/android/net/TestNetworkManager.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-12-15T02:31:37Z",
+      "side": 1,
+      "message": "nit, create:destroy::setup:teardown",
+      "range": {
+        "startLine": 52,
+        "startChar": 16,
+        "endLine": 52,
+        "endChar": 35
+      },
+      "revId": "ecc846412a8c7e4c978f8d8bb687902318c897d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5d10fe5_1aff0f58",
+        "filename": "services/core/java/com/android/server/TestNetworkService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-12-15T02:31:37Z",
+      "side": 1,
+      "message": "Is this defined somewhere else? It feels like all types should have an analogous string in a central location?",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 76
+      },
+      "revId": "ecc846412a8c7e4c978f8d8bb687902318c897d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
