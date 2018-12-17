@@ -495,6 +495,54 @@
     },
     {
       "key": {
+        "uuid": "6c7deaa4_1814ad2f",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-17T02:02:21Z",
+      "side": 1,
+      "message": "OK, got your point but the combination of the word \"set\" and \"is\" is confusing to me if that does not mean to change/select anything.",
+      "parentUuid": "620dbb34_d0fc6a65",
+      "range": {
+        "startLine": 211,
+        "startChar": 27,
+        "endLine": 211,
+        "endChar": 29
+      },
+      "revId": "be2c12b8623135243027414d0bcc5661cab89451",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2fcd5ac4_1ed2a56e",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-17T02:02:21Z",
+      "side": 1,
+      "message": "The idea is also to have EntitlementManager know that current upstream is cellular or not, isn\u0027t it?",
+      "parentUuid": "7b0cf5aa_7f2c0dcb",
+      "range": {
+        "startLine": 211,
+        "startChar": 16,
+        "endLine": 211,
+        "endChar": 52
+      },
+      "revId": "be2c12b8623135243027414d0bcc5661cab89451",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "44e5a3c7_c4322b51",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 14
@@ -932,6 +980,54 @@
       "revId": "be2c12b8623135243027414d0bcc5661cab89451",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34c0a26f_4fd3a72b",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/TetheringConfiguration.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-17T02:02:21Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "e765bb93_67e0d679",
+      "range": {
+        "startLine": 129,
+        "startChar": 30,
+        "endLine": 129,
+        "endChar": 37
+      },
+      "revId": "be2c12b8623135243027414d0bcc5661cab89451",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "35721306_cbbd9aa9",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/TetheringConfiguration.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2018-12-17T02:02:21Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "e9bd0aac_d0a3d3a1",
+      "range": {
+        "startLine": 129,
+        "startChar": 16,
+        "endLine": 129,
+        "endChar": 61
+      },
+      "revId": "be2c12b8623135243027414d0bcc5661cab89451",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
