@@ -543,6 +543,54 @@
     },
     {
       "key": {
+        "uuid": "536e3c70_51983323",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2018-12-17T02:20:34Z",
+      "side": 1,
+      "message": "Yes, would rename as above reply.",
+      "parentUuid": "2fcd5ac4_1ed2a56e",
+      "range": {
+        "startLine": 211,
+        "startChar": 16,
+        "endLine": 211,
+        "endChar": 52
+      },
+      "revId": "be2c12b8623135243027414d0bcc5661cab89451",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7ac572bd_03fdb306",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2018-12-17T02:20:34Z",
+      "side": 1,
+      "message": "As discuss in person, target change this API to notifyDefaultUpstream(boolean isCelluar)",
+      "parentUuid": "6c7deaa4_1814ad2f",
+      "range": {
+        "startLine": 211,
+        "startChar": 27,
+        "endLine": 211,
+        "endChar": 29
+      },
+      "revId": "be2c12b8623135243027414d0bcc5661cab89451",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "44e5a3c7_c4322b51",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 14
