@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "81f529b8_3bf91e34",
+        "filename": "core/java/android/net/TestNetworkManager.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-12-19T22:31:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d5e199fe_37b3339a",
+      "range": {
+        "startLine": 52,
+        "startChar": 16,
+        "endLine": 52,
+        "endChar": 35
+      },
+      "revId": "ecc846412a8c7e4c978f8d8bb687902318c897d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b5d10fe5_1aff0f58",
         "filename": "services/core/java/com/android/server/TestNetworkService.java",
         "patchSetId": 17
@@ -45,6 +69,30 @@
       "revId": "ecc846412a8c7e4c978f8d8bb687902318c897d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7e08c988_3dd79d23",
+        "filename": "services/core/java/com/android/server/TestNetworkService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2018-12-19T22:31:00Z",
+      "side": 1,
+      "message": "Yeah; ethernet network factory appears to do the same thing:\n\nhttps://cs.corp.google.com/aosp-master/frameworks/opt/net/ethernet/java/com/android/server/ethernet/EthernetNetworkFactory.java?q\u003dethernetnetworkfactory\u0026sq\u003dpackage:aosp-master\u0026dr\u003dCSs\u0026l\u003d57\n\nAs far as I can tell, this is primarily used for log tags and string-based network info. It doesn\u0027t actually have any bearing in the networking stack",
+      "parentUuid": "b5d10fe5_1aff0f58",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 76
+      },
+      "revId": "ecc846412a8c7e4c978f8d8bb687902318c897d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
