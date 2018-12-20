@@ -884,6 +884,13 @@ interface ITelephony {
             in INumberVerificationCallback callback, String callingPackage);
 
     /**
+     * Overrides the app standby bucket of the installed MBMS middleware. This is called by
+     * {@link MbmsDownloadSession} upon binding so that the middleware can schedule accurate alarms
+     * for pending downloads.
+     */
+    void overrideMbmsStandbyBucket();
+
+    /**
      * Has the calling application been granted special privileges by the carrier.
      *
      * If any of the packages in the calling UID has carrier privileges, the

@@ -19,10 +19,12 @@ package android.telephony.mbms.vendor;
 import android.annotation.NonNull;
 import android.annotation.SystemApi;
 import android.annotation.TestApi;
+import android.content.Context;
 import android.content.Intent;
 import android.os.Binder;
 import android.os.IBinder;
 import android.os.RemoteException;
+import android.os.ServiceManager;
 import android.telephony.MbmsDownloadSession;
 import android.telephony.mbms.DownloadProgressListener;
 import android.telephony.mbms.DownloadRequest;
@@ -34,6 +36,9 @@ import android.telephony.mbms.IDownloadStatusListener;
 import android.telephony.mbms.IMbmsDownloadSessionCallback;
 import android.telephony.mbms.MbmsDownloadSessionCallback;
 import android.telephony.mbms.MbmsErrors;
+import android.util.Log;
+
+import com.android.internal.telephony.ITelephony;
 
 import java.util.HashMap;
 import java.util.List;
@@ -166,6 +171,15 @@ public class MbmsDownloadServiceBase extends IMbmsDownloadService.Stub {
                     onAppCallbackDied(uid, subscriptionId);
                 }
             }, 0);
+
+            ITelephony tp = ITelephony.Stub.asInterface(
+                    ServiceManager.getService(Context.TELEPHONY_SERVICE));
+            try {
+                tp.overrideMbmsStandbyBucket();
+            } catch (RemoteException e) {
+                Log.w(MbmsDownloadServiceBase.class.getSimpleName(),
+                        "overrideMbmsStandbyBucket RemoteException");
+            }
         }
 
         return result;
