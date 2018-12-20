@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "894c9315_a38e0a9d",
+        "filename": "telephony/java/android/telephony/TelephonyManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5548,
+      "author": {
+        "id": 1237921
+      },
+      "writtenOn": "2018-12-20T05:16:13Z",
+      "side": 1,
+      "message": "Need to fix like this.\n\nvalue \u003d value.replace(\u0027,\u0027, \u0027 \u0027);",
+      "range": {
+        "startLine": 5548,
+        "startChar": 8,
+        "endLine": 5548,
+        "endChar": 32
+      },
+      "revId": "67bbcea7cf453e6facee0f1ee068015ed35ed085",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
