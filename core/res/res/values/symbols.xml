@@ -3424,4 +3424,7 @@
   <java-symbol type="fraction" name="config_prescaleAbsoluteVolume_index3" />
 
   <java-symbol type="string" name="config_defaultAssistantComponentName" />
+
+  <!-- For carrier config filter to be customizable by OEM -->
+  <java-symbol type="string" name="carrier_config_oem_filter" />
 </resources>

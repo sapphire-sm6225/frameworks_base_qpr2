@@ -3530,4 +3530,6 @@
     <!-- Component name for default assistant on this device -->
     <string name="config_defaultAssistantComponentName"></string>
 
+    <!-- Setting for OEM filter of CarrierConfig -->
+    <string name="carrier_config_oem_filter"></string>
 </resources>
