@@ -292,6 +292,18 @@ public class DhcpClient extends StateMachine {
         return client;
     }
 
+    /**
+     * Fetch DHCP Rapid Commit experimental flag to check whether to support
+     * Rapid Commit option.
+     */
+    public static boolean getDhcpRapidCommitFlag() {
+        // TODO: call DeviceConfig.getProperty(DeviceConfig.Dhcp.NAMESPACE,
+        //                DeviceConfig.Dhcp.PROPERTY_ENABLE_DHCP_RAPID_COMMIT);
+        // to fetch the dynamic flag value after merging the DeviceConfig class
+        // in AOSP repo. So far always return false.
+        return false;
+    }
+
     private boolean initInterface() {
         if (mIface == null) mIface = InterfaceParams.getByName(mIfaceName);
         if (mIface == null) {
@@ -794,11 +806,34 @@ public class DhcpClient extends StateMachine {
 
         protected void receivePacket(DhcpPacket packet) {
             if (!isValidPacket(packet)) return;
-            if (!(packet instanceof DhcpOfferPacket)) return;
-            mOffer = packet.toDhcpResults();
-            if (mOffer != null) {
-                Log.d(TAG, "Got pending lease: " + mOffer);
-                transitionTo(mDhcpRequestingState);
+
+            // 1. received the DHCPOFFER packet, process it by following RFC2131.
+            // 2. received the DHCPACK packet from DHCP Servers who support Rapid
+            //    Commit option, process it by following RFC4039.
+            if (packet instanceof DhcpOfferPacket) {
+                mOffer = packet.toDhcpResults();
+                if (mOffer != null) {
+                    Log.d(TAG, "Got pending lease: " + mOffer);
+                    transitionTo(mDhcpRequestingState);
+                }
+            } else if (packet instanceof DhcpAckPacket) {
+                boolean rapidCommnitFlag = getDhcpRapidCommitFlag();
+                if (rapidCommnitFlag) {
+                    if (packet.mRapidCommit) {
+                        Log.d(TAG, "Got DHCPACK w/ rapid commit option");
+                        DhcpResults results = packet.toDhcpResults();
+                        if (results != null) {
+                            Log.d(TAG, "Got rapid lease: " + results);
+                            setDhcpLeaseExpiry(packet);
+                            acceptDhcpResults(results, "Confirmed");
+                            transitionTo(mConfiguringInterfaceState);
+                        }
+                    } else {
+                        // received DHCPACK packet w/o Rapid Commit option in
+                        // this state, just drop it and wait for the next
+                        // DHCPOFFER packet or DHCPACK w/ Rapid Commit option.
+                    }
+                }
             }
         }
     }
