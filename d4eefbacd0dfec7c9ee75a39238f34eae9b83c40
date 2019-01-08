@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f1464e03_82c5254c",
+        "filename": "core/res/res/values/strings.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3205,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-08T03:32:58Z",
+      "side": 1,
+      "message": "To make it clear I\u0027d say \"after the user logs in to a captive portal network, to indicate that the network should now have internet connectivity\".",
+      "range": {
+        "startLine": 3205,
+        "startChar": 33,
+        "endLine": 3205,
+        "endChar": 85
+      },
+      "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2af58bf8_0b563a5a",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 568,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-08T03:32:58Z",
+      "side": 1,
+      "message": "This is set when showing the captive portal notification, and unset on CMD_NETWORK_DISCONNECTED. It seems to me that it should work most of the time, but it\u0027s not very obvious that \"mLaunchCaptivePortalAppBroadcastReceiver set\" indicates that the network is a captive portal that the user logged into.\n\nHow about using mNetworkAgentInfo.networkCapabilities.hasCapability(NET_CAPABILITY_CAPTIVE_PORTAL) instead (before sending EVENT_NETWORK_TESTED) ? Do you see any issue with that approach ?\nFYI mNetworkAgentInfo is getting away in aosp/858675, but the network capabilities should stay.",
+      "range": {
+        "startLine": 568,
+        "startChar": 16,
+        "endLine": 568,
+        "endChar": 56
+      },
+      "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "16317573_4ada7d3f",
+        "filename": "tests/net/java/com/android/server/connectivity/NetworkNotificationManagerTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-08T03:32:58Z",
+      "side": 1,
+      "message": "Can you add a comment in NotificationManager to explain it there ?",
+      "range": {
+        "startLine": 204,
+        "startChar": 82,
+        "endLine": 206,
+        "endChar": 97
+      },
+      "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
