@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "690babfc_df5fb296",
+        "filename": "telephony/java/android/telephony/LteVopsSupportInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2019-01-10T18:40:51Z",
+      "side": 1,
+      "message": "Typically the new rule i have seen for these constants is to start at 1 you want metric info because \"UNKNOWN\" is usually 0 for protobuf. Not sure if we need to keep this convention for this as well.",
+      "range": {
+        "startLine": 43,
+        "startChar": 28,
+        "endLine": 43,
+        "endChar": 57
+      },
+      "revId": "da63edaa92ad989d5ca095701a98fe2fede415ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "775cb804_bbc0ee1d",
+        "filename": "telephony/java/android/telephony/LteVopsSupportInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2019-01-10T18:40:51Z",
+      "side": 1,
+      "message": "Remove \"Refer\"",
+      "range": {
+        "startLine": 81,
+        "startChar": 7,
+        "endLine": 81,
+        "endChar": 12
+      },
+      "revId": "da63edaa92ad989d5ca095701a98fe2fede415ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
