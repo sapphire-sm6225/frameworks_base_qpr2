@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3e25dace_97fbb025",
+        "filename": "telephony/java/android/telephony/LteVopsSupportInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2019-01-10T22:08:26Z",
+      "side": 1,
+      "message": "should include prefix as well in this intdef definition",
+      "range": {
+        "startLine": 37,
+        "startChar": 12,
+        "endLine": 37,
+        "endChar": 17
+      },
+      "revId": "8d6751e6525023e3a70945b2fc4f785bbc5581da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ba179cd6_6c59b0a5",
+        "filename": "telephony/java/android/telephony/LteVopsSupportInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2019-01-10T22:08:26Z",
+      "side": 1,
+      "message": "Sorry, just saw this on a second pass... The constants are defined as \"LTE_VOPS_STATUS*\", is this applicable for Emc Bearer? Maybe the constants should be defined as LTE_STATUS_* and LteStatus?",
+      "range": {
+        "startLine": 92,
+        "startChar": 12,
+        "endLine": 92,
+        "endChar": 25
+      },
+      "revId": "8d6751e6525023e3a70945b2fc4f785bbc5581da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
