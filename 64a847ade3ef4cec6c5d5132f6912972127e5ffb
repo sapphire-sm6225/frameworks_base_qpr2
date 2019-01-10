@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f17fa478_41ac5d23",
+        "filename": "core/java/android/net/TestNetworkManager.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-10T13:27:18Z",
+      "side": 1,
+      "message": "Tear down",
+      "range": {
+        "startLine": 46,
+        "startChar": 7,
+        "endLine": 46,
+        "endChar": 15
+      },
+      "revId": "64a847ade3ef4cec6c5d5132f6912972127e5ffb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "254acde7_bc927ec2",
+        "filename": "core/java/android/net/TestNetworkManager.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-10T13:27:18Z",
+      "side": 1,
+      "message": "Can you document what happens if this method throw fails? For example, what if the interface already exists?",
+      "range": {
+        "startLine": 79,
+        "startChar": 0,
+        "endLine": 79,
+        "endChar": 57
+      },
+      "revId": "64a847ade3ef4cec6c5d5132f6912972127e5ffb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
