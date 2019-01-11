@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4612deb1_5a9ba628",
+        "filename": "telephony/java/android/telephony/LteVopsSupportInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1254469
+      },
+      "writtenOn": "2019-01-11T00:45:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "3e25dace_97fbb025",
+      "range": {
+        "startLine": 37,
+        "startChar": 12,
+        "endLine": 37,
+        "endChar": 17
+      },
+      "revId": "8d6751e6525023e3a70945b2fc4f785bbc5581da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ba179cd6_6c59b0a5",
         "filename": "telephony/java/android/telephony/LteVopsSupportInfo.java",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "8d6751e6525023e3a70945b2fc4f785bbc5581da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f569a23_04590fb5",
+        "filename": "telephony/java/android/telephony/LteVopsSupportInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1254469
+      },
+      "writtenOn": "2019-01-11T00:45:36Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "ba179cd6_6c59b0a5",
+      "range": {
+        "startLine": 92,
+        "startChar": 12,
+        "endLine": 92,
+        "endChar": 25
+      },
+      "revId": "8d6751e6525023e3a70945b2fc4f785bbc5581da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
