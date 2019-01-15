@@ -55,6 +55,9 @@ import static android.net.NetworkPolicyManager.RULE_ALLOW_METERED;
 import static android.net.NetworkPolicyManager.RULE_NONE;
 import static android.net.NetworkPolicyManager.RULE_REJECT_ALL;
 import static android.net.NetworkPolicyManager.RULE_REJECT_METERED;
+import static android.system.OsConstants.AF_INET;
+import static android.system.OsConstants.IPPROTO_UDP;
+import static android.system.OsConstants.SOCK_DGRAM;
 
 import static com.android.internal.util.TestUtils.waitForIdleHandler;
 import static com.android.internal.util.TestUtils.waitForIdleLooper;
@@ -140,6 +143,7 @@ import android.provider.Settings;
 import android.support.test.InstrumentationRegistry;
 import android.support.test.filters.SmallTest;
 import android.support.test.runner.AndroidJUnit4;
+import android.system.Os;
 import android.test.mock.MockContentResolver;
 import android.util.ArraySet;
 import android.util.Log;
@@ -172,6 +176,7 @@ import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.mockito.Spy;
 
+import java.io.FileDescriptor;
 import java.net.Inet4Address;
 import java.net.InetAddress;
 import java.net.UnknownHostException;
@@ -3712,6 +3717,12 @@ public class ConnectivityServiceTest {
         ka = mCm.makeSocketKeepalive(myNet, testSocket, myIPv6, dstIPv6, executor, callback);
         ka.start(validKaInterval);
         callback.expectError(SocketKeepalive.ERROR_INVALID_IP_ADDRESS);
+
+        // Invalid socket: user created Nat-T keepalive socket.
+        FileDescriptor userCreatedFd = Os.socket(AF_INET, SOCK_DGRAM, IPPROTO_UDP);
+        ka = mCm.makeSocketKeepalive(myNet, userCreatedFd, myIPv4, dstIPv4, executor, callback);
+        ka.start(validKaInterval);
+        callback.expectError(SocketKeepalive.ERROR_INVALID_SOCKET);
 
         ka = mCm.makeSocketKeepalive(myNet, testSocket, myIPv4, dstIPv4, executor, callback);
         ka.start(validKaInterval);

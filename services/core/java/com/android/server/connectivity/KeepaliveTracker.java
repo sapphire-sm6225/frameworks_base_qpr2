@@ -24,6 +24,7 @@ import static android.net.SocketKeepalive.BINDER_DIED;
 import static android.net.SocketKeepalive.ERROR_INVALID_INTERVAL;
 import static android.net.SocketKeepalive.ERROR_INVALID_IP_ADDRESS;
 import static android.net.SocketKeepalive.ERROR_INVALID_NETWORK;
+import static android.net.SocketKeepalive.ERROR_INVALID_SOCKET;
 import static android.net.SocketKeepalive.MAX_INTERVAL;
 import static android.net.SocketKeepalive.MIN_INTERVAL;
 import static android.net.SocketKeepalive.NO_KEEPALIVE;
@@ -41,13 +42,18 @@ import android.os.Message;
 import android.os.Messenger;
 import android.os.Process;
 import android.os.RemoteException;
+import android.system.ErrnoException;
+import android.system.Os;
 import android.util.Log;
 import android.util.Pair;
 
 import com.android.internal.util.HexDump;
 import com.android.internal.util.IndentingPrintWriter;
 
+import java.io.FileDescriptor;
 import java.net.InetAddress;
+import java.net.InetSocketAddress;
+import java.net.SocketAddress;
 import java.util.ArrayList;
 import java.util.HashMap;
 
@@ -362,6 +368,35 @@ public class KeepaliveTracker {
         Log.d(TAG, "Created keepalive: " + ki.toString());
         mConnectivityServiceHandler.obtainMessage(
                 NetworkAgent.CMD_START_SOCKET_KEEPALIVE, ki).sendToTarget();
+    }
+
+    /** TODO: javadoc */
+    public void startNattKeepalive(NetworkAgentInfo nai, FileDescriptor fd, int intervalSeconds,
+            Messenger messenger, IBinder binder, String srcAddrString, String dstAddrString,
+            int dstPort) {
+        // Valid date if the socket is created by IpSecManager by examine its socket option.
+        if (!isNattKeepaliveSocketValid(fd)) {
+            notifyMessenger(messenger, NO_KEEPALIVE, ERROR_INVALID_SOCKET);
+        }
+
+        // Get src port to adopt old API.
+        int srcPort = 0;
+        try {
+            final SocketAddress srcSockAddr = Os.getsockname(fd);
+            srcPort = ((InetSocketAddress) srcSockAddr).getPort();
+        } catch (ErrnoException e) {
+            notifyMessenger(messenger, NO_KEEPALIVE, ERROR_INVALID_SOCKET);
+        }
+
+        // Forward request to old API.
+        startNattKeepalive(nai, intervalSeconds, messenger, binder, srcAddrString, srcPort,
+                dstAddrString, dstPort);
+    }
+
+    /** TODO: javadoc */
+    public static boolean isNattKeepaliveSocketValid(FileDescriptor fd) {
+        // FIXME: find a way to confirm whether fd is created by IpSecService.
+        return true;
     }
 
     public void dump(IndentingPrintWriter pw) {

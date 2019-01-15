@@ -6033,6 +6033,16 @@ public class ConnectivityService extends IConnectivityManager.Stub
     }
 
     @Override
+    public void startNattKeepaliveWithFd(Network network, FileDescriptor fd, int intervalSeconds,
+            Messenger messenger, IBinder binder, String srcAddr, String dstAddr) {
+        enforceKeepalivePermission();
+        mKeepaliveTracker.startNattKeepalive(
+                getNetworkAgentInfoForNetwork(network), fd,
+                intervalSeconds, messenger, binder,
+                srcAddr, dstAddr, NattSocketKeepalive.NATT_PORT);
+    }
+
+    @Override
     public void stopKeepalive(Network network, int slot) {
         mHandler.sendMessage(mHandler.obtainMessage(
                 NetworkAgent.CMD_STOP_SOCKET_KEEPALIVE, slot, SocketKeepalive.SUCCESS, network));

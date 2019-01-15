@@ -16,11 +16,11 @@
 
 package android.net;
 
-import android.net.IpSecManager.UdpEncapsulationSocket;
 import android.os.Binder;
 import android.os.RemoteException;
 import android.util.Log;
 
+import java.io.FileDescriptor;
 import java.net.InetAddress;
 import java.util.concurrent.Executor;
 
@@ -31,23 +31,22 @@ public final class NattSocketKeepalive extends SocketKeepalive {
 
     private final InetAddress mSource;
     private final InetAddress mDestination;
-    private final UdpEncapsulationSocket mSocket;
+    private final FileDescriptor mFd;
 
     NattSocketKeepalive(IConnectivityManager service, Network network,
-            UdpEncapsulationSocket socket, InetAddress source, InetAddress destination,
+            FileDescriptor fd, InetAddress source, InetAddress destination,
             Executor executor, Callback callback) {
         super(service, network, executor, callback);
         mSource = source;
         mDestination = destination;
-        mSocket = socket;
+        mFd = fd;
     }
 
     @Override
     public void start(int intervalSec) {
         try {
-            // TODO: Create new interface in ConnectivityService and pass fd to it.
-            mService.startNattKeepalive(mNetwork, intervalSec, mMessenger, new Binder(),
-                    mSource.getHostAddress(), mSocket.getPort(), mDestination.getHostAddress());
+            mService.startNattKeepaliveWithFd(mNetwork, mFd, intervalSec, mMessenger, new Binder(),
+                    mSource.getHostAddress(), mDestination.getHostAddress());
         } catch (RemoteException e) {
             Log.e(TAG, "Error starting packet keepalive: ", e);
             stopLooper();
