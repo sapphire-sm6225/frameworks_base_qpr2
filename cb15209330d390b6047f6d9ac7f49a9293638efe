@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0260ae0_950e5174",
+        "filename": "core/java/android/net/IpPrefixParcelable.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-01-16T09:24:27Z",
+      "side": 1,
+      "message": "nits: 2019\nThe same for other files.",
+      "revId": "cb15209330d390b6047f6d9ac7f49a9293638efe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
