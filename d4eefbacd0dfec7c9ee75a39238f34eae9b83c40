@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1a738e79_439375cf",
+        "filename": "core/res/res/values/strings.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3205,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-16T08:30:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "f1464e03_82c5254c",
+      "range": {
+        "startLine": 3205,
+        "startChar": 33,
+        "endLine": 3205,
+        "endChar": 85
+      },
+      "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "53cd4a1d_9ba63998",
         "filename": "proto/src/system_messages.proto",
         "patchSetId": 1
@@ -71,6 +95,54 @@
     },
     {
       "key": {
+        "uuid": "94e5e51e_69ccf5a3",
+        "filename": "proto/src/system_messages.proto",
+        "patchSetId": 1
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-16T08:30:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "aff21158_eacfe60e",
+      "range": {
+        "startLine": 234,
+        "startChar": 48,
+        "endLine": 234,
+        "endChar": 58
+      },
+      "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a14a6ce_080c36c0",
+        "filename": "proto/src/system_messages.proto",
+        "patchSetId": 1
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-16T08:30:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "53cd4a1d_9ba63998",
+      "range": {
+        "startLine": 234,
+        "startChar": 14,
+        "endLine": 234,
+        "endChar": 19
+      },
+      "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1015a587_e237fa6e",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 1
@@ -91,6 +163,30 @@
       "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f9ee14c7_4ec59687",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2460,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-16T08:30:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1015a587_e237fa6e",
+      "range": {
+        "startLine": 2460,
+        "startChar": 16,
+        "endLine": 2460,
+        "endChar": 17
+      },
+      "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "3eaaaedf_9dab09c6",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3156,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-16T08:30:09Z",
+      "side": 1,
+      "message": "Yes, I think it\u0027s a good idea to combine with showValidationNotification().\nBut I think we should also rename showValidationNotification() to showNetworkNotification().",
+      "parentUuid": "5c300a35_c1a06d00",
+      "range": {
+        "startLine": 3156,
+        "startChar": 65,
+        "endLine": 3156,
+        "endChar": 86
+      },
+      "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2af58bf8_0b563a5a",
         "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 1
@@ -137,6 +257,30 @@
       "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2e358200_e1bf4e52",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 568,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-16T08:30:09Z",
+      "side": 1,
+      "message": "Yes, it\u0027s a good idea!\nI will use hasCapability(NET_CAPABILITY_CAPTIVE_PORTAL) to check if this network is captive portal or not.",
+      "parentUuid": "2af58bf8_0b563a5a",
+      "range": {
+        "startLine": 568,
+        "startChar": 16,
+        "endLine": 568,
+        "endChar": 56
+      },
+      "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -187,6 +331,30 @@
     },
     {
       "key": {
+        "uuid": "6c362954_88279e68",
+        "filename": "tests/net/java/com/android/server/connectivity/NetworkNotificationManagerTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-16T08:30:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "c6c8c64a_f58bdd99",
+      "range": {
+        "startLine": 204,
+        "startChar": 82,
+        "endLine": 206,
+        "endChar": 97
+      },
+      "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e8d2a65d_49e770a6",
         "filename": "tests/net/java/com/android/server/connectivity/NetworkNotificationManagerTest.java",
         "patchSetId": 1
@@ -207,6 +375,30 @@
       "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2896918f_b9ccb72d",
+        "filename": "tests/net/java/com/android/server/connectivity/NetworkNotificationManagerTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-16T08:30:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "e8d2a65d_49e770a6",
+      "range": {
+        "startLine": 219,
+        "startChar": 8,
+        "endLine": 219,
+        "endChar": 63
+      },
+      "revId": "d4eefbacd0dfec7c9ee75a39238f34eae9b83c40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
