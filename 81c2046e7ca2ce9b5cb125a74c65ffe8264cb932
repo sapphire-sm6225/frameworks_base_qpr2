@@ -143,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "abd7fe58_b4e1dd85",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 15
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-01-16T06:32:18Z",
+      "side": 1,
+      "message": "Per talked in person, please help to update the message.",
+      "parentUuid": "f140c5bb_28c29f55",
+      "range": {
+        "startLine": 17,
+        "startChar": 19,
+        "endLine": 17,
+        "endChar": 73
+      },
+      "revId": "81c2046e7ca2ce9b5cb125a74c65ffe8264cb932",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ad30ca46_fffbe922",
         "filename": "/COMMIT_MSG",
         "patchSetId": 15
@@ -178,6 +202,30 @@
       "side": 1,
       "message": "The link you paste only be triggered after provisioning pass. Before this change, provisioning fail would always close the tethering.\nIf provisioning already fail, should we recheck it again after 24 hours ??",
       "parentUuid": "ad30ca46_fffbe922",
+      "range": {
+        "startLine": 18,
+        "startChar": 3,
+        "endLine": 18,
+        "endChar": 72
+      },
+      "revId": "81c2046e7ca2ce9b5cb125a74c65ffe8264cb932",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d7d3c252_af3f267a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 15
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-01-16T06:32:18Z",
+      "side": 1,
+      "message": "Per talked in person, please help to update the message.",
+      "parentUuid": "f536feb3_adb11814",
       "range": {
         "startLine": 18,
         "startChar": 3,
@@ -272,6 +320,30 @@
       "side": 1,
       "message": "How about enableTetheringInternal(type, true /* ENABLED */, receiver);\nI think we can add comment to enhance readability instead of adding more variable.",
       "parentUuid": "a82587af_add2dfba",
+      "range": {
+        "startLine": 343,
+        "startChar": 38,
+        "endLine": 343,
+        "endChar": 42
+      },
+      "revId": "81c2046e7ca2ce9b5cb125a74c65ffe8264cb932",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "62706049_0a1a94ee",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-01-16T06:32:18Z",
+      "side": 1,
+      "message": "See if other reviewers have opinion on this. Not a strong opinion.",
+      "parentUuid": "f790628d_25929ec8",
       "range": {
         "startLine": 343,
         "startChar": 38,
@@ -883,6 +955,30 @@
     },
     {
       "key": {
+        "uuid": "e2d8a2da_34b7315c",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-01-16T06:32:18Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "011913b6_c20f3b14",
+      "range": {
+        "startLine": 165,
+        "startChar": 15,
+        "endLine": 165,
+        "endChar": 16
+      },
+      "revId": "81c2046e7ca2ce9b5cb125a74c65ffe8264cb932",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cac6ebbe_e6e3845b",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 15
@@ -1291,6 +1387,30 @@
       "revId": "81c2046e7ca2ce9b5cb125a74c65ffe8264cb932",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a252e34e_37013aec",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 431,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-01-16T06:32:18Z",
+      "side": 1,
+      "message": "Ack. I just wonder if we need to enable this bug or not. I think it\u0027s fine after discussion.",
+      "parentUuid": "253f4538_6cd727c2",
+      "range": {
+        "startLine": 430,
+        "startChar": 12,
+        "endLine": 431,
+        "endChar": 82
+      },
+      "revId": "81c2046e7ca2ce9b5cb125a74c65ffe8264cb932",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
