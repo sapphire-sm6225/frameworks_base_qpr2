@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "febbf516_1aa8d1aa",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2624,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-16T09:20:03Z",
+      "side": 1,
+      "message": "I think the timer should be reset if it\u0027s already set, so mHandler.removeMessages(...) before calling this - this would need to be run in showConnectedNotification(), on the handler thread, instead of here to avoid races",
+      "range": {
+        "startLine": 2623,
+        "startChar": 12,
+        "endLine": 2624,
+        "endChar": 79
+      },
+      "revId": "6424e7434a79efb523cc63ab5f0cfd40ce932c98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8f979658_2ebdc99f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3455,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-16T09:20:03Z",
+      "side": 1,
+      "message": "Although unlikely considering that the connected notification has highest priority now, this may cause clearing some other notification: how about adding a clearNotification(int id, NotificationType type) method to NetworkNotificationManager that only clears it if it matches the type ?",
+      "range": {
+        "startLine": 3455,
+        "startChar": 20,
+        "endLine": 3455,
+        "endChar": 58
+      },
+      "revId": "6424e7434a79efb523cc63ab5f0cfd40ce932c98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "99b3a044_12fa4354",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-16T09:20:03Z",
+      "side": 1,
+      "message": "Sorry to realize this now, but if the network loses internet during the 20s, or the captive portal closes, I think we should still show the corresponding notification. Maybe you can have CONNECTED with the lowest priority, but call clearNotification(netid) before you show it ?",
+      "range": {
+        "startLine": 309,
+        "startChar": 17,
+        "endLine": 309,
+        "endChar": 26
+      },
+      "revId": "6424e7434a79efb523cc63ab5f0cfd40ce932c98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
