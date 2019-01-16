@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "187188ec_682f2241",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2624,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-16T13:16:22Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "febbf516_1aa8d1aa",
+      "range": {
+        "startLine": 2623,
+        "startChar": 12,
+        "endLine": 2624,
+        "endChar": 79
+      },
+      "revId": "6424e7434a79efb523cc63ab5f0cfd40ce932c98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8f979658_2ebdc99f",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "50066504_78bae681",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3455,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-16T13:16:22Z",
+      "side": 1,
+      "message": "Yes, if network lost internet during 20 seconds it will clear the LOST_INTERNET notification but not CONNECTED notification.\nI\u0027ll add clearNotification(int id, NotificationType type) in NetworkNotificationManager.",
+      "parentUuid": "8f979658_2ebdc99f",
+      "range": {
+        "startLine": 3455,
+        "startChar": 20,
+        "endLine": 3455,
+        "endChar": 58
+      },
+      "revId": "6424e7434a79efb523cc63ab5f0cfd40ce932c98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "99b3a044_12fa4354",
         "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
         "patchSetId": 2
@@ -68,6 +116,30 @@
       "revId": "6424e7434a79efb523cc63ab5f0cfd40ce932c98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8217ddc6_dddfc454",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-16T13:16:22Z",
+      "side": 1,
+      "message": "After reviewing the design and testing, NetworkMonitor will clear SIGN_IN notification when NetworkMonitor leave MaybeNotifyState\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000. It means SIGN_IN notification won\u0027t block CONNECTED notification. So, I think here should be fine to lower the priority of CONNECTED notification to 1 so that CONNECTED notification won\u0027t block LOST_INTERNET notification.",
+      "parentUuid": "99b3a044_12fa4354",
+      "range": {
+        "startLine": 309,
+        "startChar": 17,
+        "endLine": 309,
+        "endChar": 26
+      },
+      "revId": "6424e7434a79efb523cc63ab5f0cfd40ce932c98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
