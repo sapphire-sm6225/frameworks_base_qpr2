@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "19572c18_d074509b",
+        "filename": "services/net/java/android/net/shared/LinkPropertiesParcelableUtil.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-01-16T06:49:53Z",
+      "side": 1,
+      "message": "ParcelableType extends Parcelable (likewise below)",
+      "range": {
+        "startLine": 160,
+        "startChar": 20,
+        "endLine": 160,
+        "endChar": 34
+      },
+      "revId": "9a710f26b19bc4e6bc11f9e760a9ad68a4542ddf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
