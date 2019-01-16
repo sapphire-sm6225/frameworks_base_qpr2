@@ -22,6 +22,30 @@
       "revId": "9a710f26b19bc4e6bc11f9e760a9ad68a4542ddf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6ddf2c19_603c3549",
+        "filename": "services/net/java/android/net/shared/LinkPropertiesParcelableUtil.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-16T08:37:43Z",
+      "side": 1,
+      "message": "Tried that but actually I\u0027m also using this to convert to arrays of String[], so I can\u0027t add this constraint",
+      "parentUuid": "19572c18_d074509b",
+      "range": {
+        "startLine": 160,
+        "startChar": 20,
+        "endLine": 160,
+        "endChar": 34
+      },
+      "revId": "9a710f26b19bc4e6bc11f9e760a9ad68a4542ddf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
