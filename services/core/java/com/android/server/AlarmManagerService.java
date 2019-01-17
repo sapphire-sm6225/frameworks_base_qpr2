@@ -506,6 +506,10 @@ class AlarmManagerService extends SystemService {
         Batch(Alarm seed) {
             start = seed.whenElapsed;
             end = clampPositive(seed.maxWhenElapsed);
+            // Handle abnormal case of very alarm expire time
+            if (start > end) {
+                end = start;
+            }
             flags = seed.flags;
             alarms.add(seed);
             if (seed.operation == mTimeTickSender) {
@@ -545,6 +549,10 @@ class AlarmManagerService extends SystemService {
             }
             if (alarm.maxWhenElapsed < end) {
                 end = alarm.maxWhenElapsed;
+            }
+            // Handle abnormal case of very high alarm expire time
+            if (start > end) {
+                end = start;
             }
             flags |= alarm.flags;
 
@@ -589,6 +597,10 @@ class AlarmManagerService extends SystemService {
                 // commit the new batch bounds
                 start = newStart;
                 end = newEnd;
+                // Handle abnormal case of very high alarm expire time
+                if (start > end) {
+                    end = start;
+                }
                 flags = newFlags;
             }
             return didRemove;
