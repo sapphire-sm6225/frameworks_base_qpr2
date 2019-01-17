@@ -1405,6 +1405,30 @@
       "revId": "be2c12b8623135243027414d0bcc5661cab89451",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "48ddf552_992fab94",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-01-17T07:01:58Z",
+      "side": 1,
+      "message": "Missing this in the last patch.",
+      "parentUuid": "4de0505f_31c3fd54",
+      "range": {
+        "startLine": 127,
+        "startChar": 22,
+        "endLine": 127,
+        "endChar": 92
+      },
+      "revId": "be2c12b8623135243027414d0bcc5661cab89451",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
