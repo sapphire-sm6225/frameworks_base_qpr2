@@ -677,6 +677,8 @@ java_defaults {
         "ext",
     ],
 
+    jarjar_rules: "jarjar_rules.txt",
+
     static_libs: [
         "apex_aidl_interface-java",
         "networkstack-aidl-interfaces-java",
