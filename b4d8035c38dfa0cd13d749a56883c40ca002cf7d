@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "036572b7_2d777705",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1009,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "f58b2856_db3d2e18",
+      "range": {
+        "startLine": 1009,
+        "startChar": 8,
+        "endLine": 1009,
+        "endChar": 77
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ce51cd5e_37ddbbd6",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 17
@@ -45,6 +69,30 @@
       "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "29a45164_15899a98",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "ce51cd5e_37ddbbd6",
+      "range": {
+        "startLine": 107,
+        "startChar": 5,
+        "endLine": 107,
+        "endChar": 7
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "327918dc_ce7aeb3d",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "a6a87d04_46064e0d",
+      "range": {
+        "startLine": 114,
+        "startChar": 56,
+        "endLine": 114,
+        "endChar": 62
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "71ce6a0f_6674a80b",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 17
@@ -82,6 +154,30 @@
       "writtenOn": "2019-01-17T07:01:58Z",
       "side": 1,
       "message": "Not for this commit. I would suggest to name it reevaluateCarrierProvisioning. There may not be always a \"Sim card\". This is for carrier specific topic",
+      "range": {
+        "startLine": 268,
+        "startChar": 16,
+        "endLine": 268,
+        "endChar": 45
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3be6a501_c6eb36c2",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "Agree with your though, I would rename it in the following change.",
+      "parentUuid": "71ce6a0f_6674a80b",
       "range": {
         "startLine": 268,
         "startChar": 16,
@@ -140,6 +236,54 @@
     },
     {
       "key": {
+        "uuid": "e7c676d1_254f1746",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "b670e15d_ea13cd91",
+      "range": {
+        "startLine": 517,
+        "startChar": 7,
+        "endLine": 517,
+        "endChar": 8
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f31a9b1f_29b629c6",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "35f2ff8c_20e6af20",
+      "range": {
+        "startLine": 517,
+        "startChar": 16,
+        "endLine": 517,
+        "endChar": 19
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "65d91466_629616b9",
         "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
         "patchSetId": 17
@@ -151,6 +295,30 @@
       "writtenOn": "2019-01-17T07:01:58Z",
       "side": 1,
       "message": "This is a deprecated API. I thinks we should prevent to use it while we\u0027re adding a new code.",
+      "range": {
+        "startLine": 22,
+        "startChar": 46,
+        "endLine": 22,
+        "endChar": 64
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71d27ebd_df79afa1",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "This is old code, I just change the import order to match android style. Add this to my TO-DO list. I will remove legacy type using.",
+      "parentUuid": "65d91466_629616b9",
       "range": {
         "startLine": 22,
         "startChar": 46,
@@ -186,6 +354,30 @@
     },
     {
       "key": {
+        "uuid": "b6c1a1d0_02d35786",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "028ed2dd_6731fc1c",
+      "range": {
+        "startLine": 101,
+        "startChar": 20,
+        "endLine": 101,
+        "endChar": 35
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "433130c4_a93b6c15",
         "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
         "patchSetId": 17
@@ -206,6 +398,30 @@
       "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "be1ee5b4_dea1db18",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "433130c4_a93b6c15",
+      "range": {
+        "startLine": 126,
+        "startChar": 36,
+        "endLine": 126,
+        "endChar": 37
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -232,6 +448,30 @@
     },
     {
       "key": {
+        "uuid": "af5a6c60_d9bb8033",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "e3b688b5_8c0631b8",
+      "range": {
+        "startLine": 181,
+        "startChar": 0,
+        "endLine": 184,
+        "endChar": 13
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b4d5d5aa_a6fa3cb2",
         "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
         "patchSetId": 17
@@ -243,6 +483,30 @@
       "writtenOn": "2019-01-17T07:01:58Z",
       "side": 1,
       "message": "Do mEntitlementMgr.notifyUpstream(mMobileUpstream) only should be enough.",
+      "range": {
+        "startLine": 233,
+        "startChar": 16,
+        "endLine": 236,
+        "endChar": 17
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "72ac46ad_d22e227e",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "I will refine this part.",
+      "parentUuid": "b4d5d5aa_a6fa3cb2",
       "range": {
         "startLine": 233,
         "startChar": 16,
@@ -324,6 +588,78 @@
     },
     {
       "key": {
+        "uuid": "2c11c099_9823e8ba",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "156b1c47_7a264bc0",
+      "range": {
+        "startLine": 241,
+        "startChar": 49,
+        "endLine": 241,
+        "endChar": 52
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1cdd10ab_e54dacfd",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "610850dd_6fea4adf",
+      "range": {
+        "startLine": 241,
+        "startChar": 17,
+        "endLine": 241,
+        "endChar": 19
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d0cd939_2626b5b7",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "80160edf_97b6a976",
+      "range": {
+        "startLine": 241,
+        "startChar": 40,
+        "endLine": 241,
+        "endChar": 48
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "57e88d80_1672a171",
         "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
         "patchSetId": 17
@@ -344,6 +680,30 @@
       "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "210f9205_e72ff5bd",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "57e88d80_1672a171",
+      "range": {
+        "startLine": 242,
+        "startChar": 19,
+        "endLine": 242,
+        "endChar": 21
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -370,6 +730,30 @@
     },
     {
       "key": {
+        "uuid": "1b41e0ae_39d8e7fa",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "It is useful for testing. If we don\u0027t setup mEntitlementMgr, it means we don\u0027t care entitlement related thing. Then, the test case would be more easy to write.",
+      "parentUuid": "0825d8be_bda02e0b",
+      "range": {
+        "startLine": 286,
+        "startChar": 19,
+        "endLine": 286,
+        "endChar": 23
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "94921deb_cea5e4ec",
         "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
         "patchSetId": 17
@@ -381,6 +765,30 @@
       "writtenOn": "2019-01-17T07:01:58Z",
       "side": 1,
       "message": "Why we handle this logic here instead of onAvailable? I suspect it should be handled in onAvailable.",
+      "range": {
+        "startLine": 420,
+        "startChar": 0,
+        "endLine": 423,
+        "endChar": 17
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8c6939fd_036da095",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "We need NetworkCapabilities to check if coming network is cellular or not, but onAvailable don\u0027t provide NetworkCapabilities.",
+      "parentUuid": "94921deb_cea5e4ec",
       "range": {
         "startLine": 420,
         "startChar": 0,
@@ -439,6 +847,30 @@
     },
     {
       "key": {
+        "uuid": "1922c6a1_055db864",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "This is not related to this change. I would refine it in other commit.",
+      "parentUuid": "6c85c137_42c779d7",
+      "range": {
+        "startLine": 493,
+        "startChar": 33,
+        "endLine": 493,
+        "endChar": 65
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b24ddd3d_9b77e10e",
         "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
         "patchSetId": 17
@@ -450,6 +882,30 @@
       "writtenOn": "2019-01-17T07:01:58Z",
       "side": 1,
       "message": "getNetworkTypeName if it the import is remained.",
+      "range": {
+        "startLine": 504,
+        "startChar": 23,
+        "endLine": 504,
+        "endChar": 61
+      },
+      "revId": "b4d8035c38dfa0cd13d749a56883c40ca002cf7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d790a5c1_e0eed4b6",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 504,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-19T04:19:44Z",
+      "side": 1,
+      "message": "This is not related to this change. I would refine it in other commit.",
+      "parentUuid": "b24ddd3d_9b77e10e",
       "range": {
         "startLine": 504,
         "startChar": 23,
