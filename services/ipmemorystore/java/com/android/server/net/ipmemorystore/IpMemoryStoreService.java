@@ -44,6 +44,9 @@ import android.net.ipmemorystore.Utils;
 import android.os.RemoteException;
 import android.util.Log;
 
+import com.android.internal.annotations.VisibleForTesting;
+
+import java.io.File;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
@@ -58,6 +61,7 @@ import java.util.concurrent.Executors;
 public class IpMemoryStoreService extends IIpMemoryStore.Stub {
     private static final String TAG = IpMemoryStoreService.class.getSimpleName();
     private static final int MAX_CONCURRENT_THREADS = 4;
+    private static final int DATABASE_SIZE_THRESHOLD = 10 * 1024 * 1024; //10MB
     private static final boolean DBG = true;
 
     @NonNull
@@ -126,6 +130,14 @@ public class IpMemoryStoreService extends IIpMemoryStore.Stub {
         // guarantee the threads can be terminated in any given amount of time.
         mExecutor.shutdownNow();
         if (mDb != null) mDb.close();
+        RegularMaintenanceJobService.unschedule(mContext);
+    }
+
+    /**
+     * System is ready, scheduling regular maintenance through JobScheduler.
+     */
+    public void systemReady() {
+        RegularMaintenanceJobService.schedule(mContext);
     }
 
     /** Helper function to make a status object */
@@ -392,6 +404,90 @@ public class IpMemoryStoreService extends IIpMemoryStore.Stub {
                 }
             } catch (final RemoteException e) {
                 // Client at the other end died
+            }
+        });
+    }
+
+    /** Get db size threshold. */
+    @VisibleForTesting
+    protected int getDbSizeThreshold() {
+        return DATABASE_SIZE_THRESHOLD;
+    }
+
+    private long getDbSize() {
+        final File dbFile = new File(mDb.getPath());
+        try {
+            return dbFile.length();
+        } catch (SecurityException e) {
+            if (DBG) Log.e(TAG, "Read db size access deny.", e);
+            // Returning db size is met the threshold if can't get exact disk usage.
+            return 0;
+        }
+    }
+
+    /** Check if db size is met the threshold. */
+    @VisibleForTesting
+    boolean isDbSizeMetThreshold() {
+        return getDbSize() <= getDbSizeThreshold();
+    }
+
+    /**
+     * Full maintenance.
+     *
+     * @param listener A listener to inform of the completion of this call.
+     */
+    public void fullMaintenance(@NonNull final IOnStatusListener listener) {
+        mExecutor.execute(() -> {
+            try {
+                if (null == mDb) {
+                    listener.onComplete(makeStatus(ERROR_DATABASE_CANNOT_BE_OPENED));
+                    return;
+                }
+
+                int result = SUCCESS;
+                try {
+                    // Drop all records whose relevance has decayed to zero.
+                    // This is the first step to decrease memory store size.
+                    result = IpMemoryStoreDatabase.dropAllExpiredRecords(mDb);
+                } catch (Exception e) {
+                    if (DBG) Log.e(TAG, "Drop all zero relevance failed.", e);
+                    listener.onComplete(makeStatus(ERROR_DATABASE_CANNOT_BE_OPENED));
+                    return;
+                }
+
+                // Aggregate historical data in passes
+                // TODO : Waiting for historical data implement.
+
+                // Check if db size is met the storage goal(10MB). If not, keep dropping records and
+                // aggregate historical data until the storage goal is met. Add a restriction of 500
+                // times to prevent if deleting records are always failed and db size is still over
+                // the threshold, here will be a infinite loop.
+                int i = 0;
+                while (!isDbSizeMetThreshold() && i < 500) {
+                    try {
+                        final int totalNumber = IpMemoryStoreDatabase.getTotalRecordNumber(mDb);
+                        final long dbSize = getDbSize();
+                        final float decreaseRate =
+                                (float) (dbSize - getDbSizeThreshold()) / (float) dbSize * 0.5f;
+                        final int deleteNumber = (int) (totalNumber * decreaseRate);
+
+                        // Drop number of records
+                        result = IpMemoryStoreDatabase.dropNumberOfRecords(mDb,
+                                deleteNumber == 0 ? 1 : deleteNumber);
+                    } catch (Exception e) {
+                        if (DBG) Log.e(TAG, "Drop lowest relevance failed.", e);
+                        listener.onComplete(makeStatus(ERROR_DATABASE_CANNOT_BE_OPENED));
+                        return;
+                    }
+
+                    // Aggregate historical data
+                    // TODO : Waiting for historical data implement.
+
+                    i++;
+                }
+                listener.onComplete(makeStatus(result));
+            } catch (final RemoteException e) {
+              // Client at the other end died
             }
         });
     }

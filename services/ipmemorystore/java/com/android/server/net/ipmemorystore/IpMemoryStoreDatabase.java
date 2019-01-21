@@ -305,7 +305,7 @@ public class IpMemoryStoreDatabase {
     }
 
     // If the attributes are null, this will only write the expiry.
-    // Returns an int out of Status.{SUCCESS,ERROR_*}
+    // Returns an int out of Status.{SUCCESS, ERROR_*}
     static int storeNetworkAttributes(@NonNull final SQLiteDatabase db, @NonNull final String key,
             final long expiry, @Nullable final NetworkAttributes attributes) {
         final ContentValues cv = toContentValues(key, attributes, expiry);
@@ -330,7 +330,7 @@ public class IpMemoryStoreDatabase {
         return Status.ERROR_STORAGE;
     }
 
-    // Returns an int out of Status.{SUCCESS,ERROR_*}
+    // Returns an int out of Status.{SUCCESS, ERROR_*}
     static int storeBlob(@NonNull final SQLiteDatabase db, @NonNull final String key,
             @NonNull final String clientId, @NonNull final String name,
             @NonNull final byte[] data) {
@@ -445,6 +445,7 @@ public class IpMemoryStoreDatabase {
         }
     }
 
+
     // Returns the l2key of the closest match, if and only if it matches
     // closely enough (as determined by group-closeness).
     @Nullable
@@ -491,6 +492,102 @@ public class IpMemoryStoreDatabase {
         }
         cursor.close();
         return bestKey;
+    }
+
+    private static final String[] L2KEY_AND_EXPIRYDATE_COLUMN = new String[] {
+            NetworkAttributesContract.COLNAME_L2KEY,
+            NetworkAttributesContract.COLNAME_EXPIRYDATE
+    };
+
+    // Drops all records which are expired. Relevance has decayed to zero of these records. Returns
+    // an int out of Status.{SUCCESS, ERROR_*}
+    static int dropAllExpiredRecords(@NonNull final SQLiteDatabase db) {
+        // Query all NetworkAttributes
+        final Cursor cursor = db.query(NetworkAttributesContract.TABLENAME,
+                L2KEY_AND_EXPIRYDATE_COLUMN, // columns
+                null, // selection
+                null, // selectionArgs
+                null, // groupBy
+                null, // having
+                NetworkAttributesContract.COLNAME_EXPIRYDATE); // orderBy
+        if (cursor == null || cursor.getCount() <= 0) return Status.ERROR_STORAGE;
+        cursor.moveToFirst();
+
+        final ArrayList<String> l2Keys = new ArrayList<>();
+        while (!cursor.isAfterLast()) {
+            final long expiry = getLong(cursor, NetworkAttributesContract.COLNAME_EXPIRYDATE, 0);
+            final int relevance = RelevanceUtils.computeRelevanceForNow(expiry);
+            if (relevance <= 0) {
+                final String key = getString(cursor, NetworkAttributesContract.COLNAME_L2KEY);
+                if (relevance < 0) Log.wtf(TAG, "Relevance is lower than 0 for L2key=" + key);
+                l2Keys.add(key);
+            } else {
+                break;
+            }
+            cursor.moveToNext();
+        }
+        cursor.close();
+
+        return deleteData(db, l2Keys);
+    }
+
+    // Drops number of records which is started from the lowest expiryData. Returns an int out of
+    // Status.{SUCCESS, ERROR_*}
+    static int dropNumberOfRecords(@NonNull final SQLiteDatabase db, @NonNull final int number) {
+        // Query all NetworkAttributes
+        final Cursor cursor = db.query(NetworkAttributesContract.TABLENAME,
+                L2KEY_AND_EXPIRYDATE_COLUMN, // columns
+                null, // selection
+                null, // selectionArgs
+                null, // groupBy
+                null, // having
+                NetworkAttributesContract.COLNAME_EXPIRYDATE); // orderBy
+        if (cursor == null || cursor.getCount() <= 0) return Status.ERROR_STORAGE;
+        cursor.moveToFirst();
+
+        final ArrayList<String> l2Keys = new ArrayList<>();
+        for (int i = 0; i < number && !cursor.isAfterLast(); i++) {
+            l2Keys.add(getString(cursor, NetworkAttributesContract.COLNAME_L2KEY));
+            cursor.moveToNext();
+        }
+        cursor.close();
+
+        return deleteData(db, l2Keys);
+    }
+
+    static final String SELECT_PRIVATE_DATA_L2KEY = PrivateDataContract.COLNAME_L2KEY + " = ?";
+
+    // Deletes both NetworkAttributes and Blob which is matched given L2key array. Returns an int
+    // out of Status.{SUCCESS, ERROR_*}
+    static int deleteData(@NonNull final SQLiteDatabase db,
+            @NonNull final ArrayList<String> l2Keys) {
+        db.beginTransaction();
+        try {
+            for (String key : l2Keys) {
+                db.delete(NetworkAttributesContract.TABLENAME, SELECT_L2KEY, new String[]{key});
+                db.delete(PrivateDataContract.TABLENAME, SELECT_PRIVATE_DATA_L2KEY,
+                        new String[]{key});
+            }
+            db.setTransactionSuccessful();
+            return Status.SUCCESS;
+        } catch (SQLiteException e) {
+            Log.e(TAG, "Could not delete data from memory store", e);
+        } finally {
+            db.endTransaction();
+        }
+        return Status.ERROR_GENERIC;
+    }
+
+    static int getTotalRecordNumber(@NonNull final SQLiteDatabase db) {
+        // Query all NetworkAttributes
+        final Cursor cursor = db.query(NetworkAttributesContract.TABLENAME,
+                L2KEY_AND_EXPIRYDATE_COLUMN, // columns
+                null, // selection
+                null, // selectionArgs
+                null, // groupBy
+                null, // having
+                null); // orderBy
+        return cursor == null ? 0 : cursor.getCount();
     }
 
     // Helper methods
