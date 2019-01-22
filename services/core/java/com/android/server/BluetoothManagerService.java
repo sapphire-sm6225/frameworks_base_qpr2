@@ -67,6 +67,7 @@ import android.util.Slog;
 import android.util.StatsLog;
 
 import com.android.internal.R;
+import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.util.DumpUtils;
 import com.android.server.pm.UserRestrictionsUtils;
 
@@ -80,8 +81,8 @@ import java.util.NoSuchElementException;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.locks.ReentrantReadWriteLock;
 
-
-class BluetoothManagerService extends IBluetoothManager.Stub {
+@VisibleForTesting(visibility = VisibleForTesting.Visibility.PACKAGE)
+public class BluetoothManagerService extends IBluetoothManager.Stub {
     private static final String TAG = "BluetoothManagerService";
     private static final boolean DBG = true;
 
@@ -152,7 +153,8 @@ class BluetoothManagerService extends IBluetoothManager.Stub {
     private final RemoteCallbackList<IBluetoothManagerCallback> mCallbacks;
     private final RemoteCallbackList<IBluetoothStateChangeCallback> mStateChangeCallbacks;
     private IBinder mBluetoothBinder;
-    private IBluetooth mBluetooth;
+    @VisibleForTesting
+    IBluetooth mBluetooth;
     private IBluetoothGatt mBluetoothGatt;
     private final ReentrantReadWriteLock mBluetoothLock = new ReentrantReadWriteLock();
     private boolean mBinding;
@@ -160,7 +162,8 @@ class BluetoothManagerService extends IBluetoothManager.Stub {
 
     // used inside handler thread
     private boolean mQuietEnable = false;
-    private boolean mEnable;
+    @VisibleForTesting
+    boolean mEnable;
 
     private static CharSequence timeToLog(long timestamp) {
         return android.text.format.DateFormat.format("MM-dd HH:mm:ss", timestamp);
@@ -1159,7 +1162,8 @@ class BluetoothManagerService extends IBluetoothManager.Stub {
      * This class manages the clients connected to a given ProfileService
      * and maintains the connection with that service.
      */
-    private final class ProfileServiceConnections
+    @VisibleForTesting
+    final class ProfileServiceConnections
             implements ServiceConnection, IBinder.DeathRecipient {
         final RemoteCallbackList<IBluetoothProfileServiceConnection> mProxies =
                 new RemoteCallbackList<IBluetoothProfileServiceConnection>();
@@ -1174,7 +1178,8 @@ class BluetoothManagerService extends IBluetoothManager.Stub {
             mIntent = intent;
         }
 
-        private boolean bindService() {
+        @VisibleForTesting
+        boolean bindService() {
             int state = BluetoothAdapter.STATE_OFF;
             try {
                 mBluetoothLock.readLock().lock();
@@ -1989,7 +1994,8 @@ class BluetoothManagerService extends IBluetoothManager.Stub {
         }
     }
 
-    boolean doBind(Intent intent, ServiceConnection conn, int flags, UserHandle user) {
+    @VisibleForTesting(visibility = VisibleForTesting.Visibility.PACKAGE)
+    public boolean doBind(Intent intent, ServiceConnection conn, int flags, UserHandle user) {
         ComponentName comp = intent.resolveSystemService(mContext.getPackageManager(), 0);
         intent.setComponent(comp);
         if (comp == null || !mContext.bindServiceAsUser(intent, conn, flags, user)) {
