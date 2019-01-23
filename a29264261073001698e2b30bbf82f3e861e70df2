@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5939efb7_35cd1d58",
+        "filename": "core/java/android/net/INetworkMonitorCallbacks.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-23T01:15:44Z",
+      "side": 1,
+      "message": "Is there a reason this to pass this back and forth between ConnectivityService and NetworkMonitor? Could ConnectivityService just do this itself? Basically, when it gets NETWORK_TEST_RESULT_VALID, if nai.lastCaptiveportalDetected is true (or the current capabilities had NET_CAPABILITY_CAPTIVE_PORTAL), then send a notification.",
+      "range": {
+        "startLine": 25,
+        "startChar": 9,
+        "endLine": 25,
+        "endChar": 37
+      },
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "baa2a5bb_366a1dc8",
+        "filename": "proto/src/system_messages.proto",
+        "patchSetId": 5
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-23T01:15:44Z",
+      "side": 1,
+      "message": "IIRC these IDs need to be allocated in internal master first, and then cherry-picked out to AOSP.",
+      "range": {
+        "startLine": 234,
+        "startChar": 0,
+        "endLine": 235,
+        "endChar": 33
+      },
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d17bd472_a2f15c60",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 487,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-23T01:15:44Z",
+      "side": 1,
+      "message": "\"Dismiss\" suggest the user did something. Can we call this EVENT_TIMEOUT_NOTIFICATION?",
+      "range": {
+        "startLine": 487,
+        "startChar": 28,
+        "endLine": 487,
+        "endChar": 54
+      },
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71b8bf4c_ba6e7264",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3262,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-23T01:15:44Z",
+      "side": 1,
+      "message": "This code is identical to the code below. Can we just change it to:\n\n    action \u003d Settings.ACTION_WIFI_SETTINGS;\n    mHandler.removeMessages(EVENT_DISMISS_NOTIFICATION);\n    mHandler.sendMessageDelayed(mHandler.obtainMessage(EVENT_DISMISS_NOTIFICATION,\n            nai.network.netId, 0), DISMISS_NOTIFICATION_DELAY_MS);",
+      "range": {
+        "startLine": 3259,
+        "startChar": 0,
+        "endLine": 3262,
+        "endChar": 100
+      },
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7e83117c_edec4e72",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-23T01:15:44Z",
+      "side": 1,
+      "message": "We only use this for captive portals, right? If so, then CONNECTED is confusing. Maybe rename to SIGNED_IN or LOGGED_IN?",
+      "range": {
+        "startLine": 51,
+        "startChar": 8,
+        "endLine": 51,
+        "endChar": 17
+      },
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e06781e0_b7a7ddf9",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-23T01:15:44Z",
+      "side": 1,
+      "message": "So this is needed only if we want to simultaneously show two notifications for the same network, right? When would we do that?",
+      "range": {
+        "startLine": 247,
+        "startChar": 49,
+        "endLine": 247,
+        "endChar": 82
+      },
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ac521333_9fec82a2",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-23T01:15:44Z",
+      "side": 1,
+      "message": "While you\u0027re at it, can you add a comment to explain what \"priority\" means? Assuming it\u0027s true, something like:\n\n    // A notification with a higher number will take priority over a notification with a lower number.\n\nwill be helpful. But I don\u0027t know if that\u0027s the case, or if the opposite is the case :)",
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
