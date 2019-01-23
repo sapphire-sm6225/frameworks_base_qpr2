@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "02885858_f9ec4383",
+        "filename": "core/java/android/net/INetworkMonitorCallbacks.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-23T10:12:08Z",
+      "side": 1,
+      "message": "Oops...\nAfter testing and reviewing the newest patch, I found if user logged in the captive portal and pass the validation, ConnectivityService will receive EVENT_PROVISIONING_NOTIFICATION(NetworkMonitor will call hideProvisioningNotification() when leaving MaybeNotifyState) before EVENT_NETWORK_TESTED(with valid result).\n\nSo, lastCaptivePortalDetected will be set to false and remove NET_CAPABILITY_CAPTIVE_PORTAL from this network when ConnectivityService received EVENT_PROVISIONING_NOTIFICATION.\nIt means we cannot check lastCaptivePortalDetected or NET_CAPABILITY_CAPTIVE_PORTAL when CS received EVENT_NETWORK_TESTED with valid result.\n\nAnd considering the captive portal network may reconnect before captive portal is expired by some reasons(device out of wifi coverage and into wifi coverage again), we cannot refer to everCaptivePortalDetected, or it will popup the LOGGED_IN notification to user even though user didn\u0027t do the action of login.\n\nNot sure, but maybe it\u0027s fine to always popup the LOGGED_IN notification to user when the network belongs to captive portal? Then we can refer to everCaptivePortalDetected.\nOr maybe we need rollback to patchset-5 design.",
+      "parentUuid": "5224ce0e_983a9086",
+      "range": {
+        "startLine": 25,
+        "startChar": 9,
+        "endLine": 25,
+        "endChar": 37
+      },
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "baa2a5bb_366a1dc8",
         "filename": "proto/src/system_messages.proto",
         "patchSetId": 5
