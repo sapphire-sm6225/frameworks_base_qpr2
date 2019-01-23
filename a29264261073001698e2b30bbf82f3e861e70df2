@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5224ce0e_983a9086",
+        "filename": "core/java/android/net/INetworkMonitorCallbacks.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-23T07:13:43Z",
+      "side": 1,
+      "message": "Yes, you\u0027re right.\nYour suggestion is more simple and easy to implement this.\nThanks!",
+      "parentUuid": "5939efb7_35cd1d58",
+      "range": {
+        "startLine": 25,
+        "startChar": 9,
+        "endLine": 25,
+        "endChar": 37
+      },
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "baa2a5bb_366a1dc8",
         "filename": "proto/src/system_messages.proto",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2019-01-23T01:15:44Z",
       "side": 1,
       "message": "IIRC these IDs need to be allocated in internal master first, and then cherry-picked out to AOSP.",
+      "range": {
+        "startLine": 234,
+        "startChar": 0,
+        "endLine": 235,
+        "endChar": 33
+      },
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7f5a6d45_143af9a4",
+        "filename": "proto/src/system_messages.proto",
+        "patchSetId": 5
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-23T07:13:43Z",
+      "side": 1,
+      "message": "um...I\u0027m not sure about this.\nIs there any doc describe this?\nWon\u0027t it auto cherry-pick to internal master if we merge this in AOSP first?",
+      "parentUuid": "baa2a5bb_366a1dc8",
       "range": {
         "startLine": 234,
         "startChar": 0,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "3e1ab122_448859af",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 487,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-23T07:13:43Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "d17bd472_a2f15c60",
+      "range": {
+        "startLine": 487,
+        "startChar": 28,
+        "endLine": 487,
+        "endChar": 54
+      },
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "71b8bf4c_ba6e7264",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 5
@@ -82,6 +154,30 @@
       "writtenOn": "2019-01-23T01:15:44Z",
       "side": 1,
       "message": "This code is identical to the code below. Can we just change it to:\n\n    action \u003d Settings.ACTION_WIFI_SETTINGS;\n    mHandler.removeMessages(EVENT_DISMISS_NOTIFICATION);\n    mHandler.sendMessageDelayed(mHandler.obtainMessage(EVENT_DISMISS_NOTIFICATION,\n            nai.network.netId, 0), DISMISS_NOTIFICATION_DELAY_MS);",
+      "range": {
+        "startLine": 3259,
+        "startChar": 0,
+        "endLine": 3262,
+        "endChar": 100
+      },
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "097b6413_f0216c29",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3262,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-23T07:13:43Z",
+      "side": 1,
+      "message": "Yes, I can change it, but we need add if condition into below code to distinguish CONNECTED notification and other notifications.\ne.g.\nif (type !\u003d NotificationType\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000.CONNECTED) {\n    intent.setData(Uri.fromParts(\"netId\", Integer.toString(nai.network.netId), null));\n    intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);\n    intent.setClassName(\"com.android.settings\",\n            \"com.android.settings.wifi.WifiNoInternetDialog\");\n}",
+      "parentUuid": "71b8bf4c_ba6e7264",
       "range": {
         "startLine": 3259,
         "startChar": 0,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "6afbee90_42947a83",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-23T07:13:43Z",
+      "side": 1,
+      "message": "ok~I\u0027ll use LOGGED_IN instead.\nThanks!",
+      "parentUuid": "7e83117c_edec4e72",
+      "range": {
+        "startLine": 51,
+        "startChar": 8,
+        "endLine": 51,
+        "endChar": 17
+      },
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e06781e0_b7a7ddf9",
         "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
         "patchSetId": 5
@@ -128,6 +248,30 @@
       "writtenOn": "2019-01-23T01:15:44Z",
       "side": 1,
       "message": "So this is needed only if we want to simultaneously show two notifications for the same network, right? When would we do that?",
+      "range": {
+        "startLine": 247,
+        "startChar": 49,
+        "endLine": 247,
+        "endChar": 82
+      },
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c79fd900_5546b9d2",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-23T07:13:43Z",
+      "side": 1,
+      "message": "Basically, this method can prevent caller to clear the unexpected notification.\n\nFor the current design, \"mNotificationTypeMap\" will record the last notification type by network id.\nAnd a network will only popup a notification at a time.(showNotification() will call clearNotification())\nSo, considering a case that the network lost internet when it logged in the captive portal within 20 seconds(timeout).\nIn this case the CONNECTED notification will be replaced by LOST_INTERNET notification.\nAfter notification timeout, ConnectivityService will call clearNotification() to clear the CONNECTED notification.\nBut for this case, ConnectivityService will clear LOST_INTERNET notification actually.\nSo, I add this method to clear notification by given notiyType to prevent this situation.",
+      "parentUuid": "e06781e0_b7a7ddf9",
       "range": {
         "startLine": 247,
         "startChar": 49,
@@ -154,6 +298,24 @@
       "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ff76eac3_3cb21df0",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-01-23T07:13:43Z",
+      "side": 1,
+      "message": "Yes, you\u0027re right.\nI\u0027ll add a comment.\nThanks.",
+      "parentUuid": "ac521333_9fec82a2",
+      "revId": "a29264261073001698e2b30bbf82f3e861e70df2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
