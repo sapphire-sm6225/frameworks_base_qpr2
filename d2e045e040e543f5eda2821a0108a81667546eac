@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "34a2b8c4_2a75f120",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2491,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-24T09:25:50Z",
+      "side": 1,
+      "message": "Should this code be inside the if (valid) if in line 2512?",
+      "range": {
+        "startLine": 2487,
+        "startChar": 0,
+        "endLine": 2491,
+        "endChar": 21
+      },
+      "revId": "d2e045e040e543f5eda2821a0108a81667546eac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2cf12c4e_6d14962a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 2559,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-24T09:25:50Z",
+      "side": 1,
+      "message": "Nit: unexpectedly.",
+      "range": {
+        "startLine": 2559,
+        "startChar": 83,
+        "endLine": 2559,
+        "endChar": 93
+      },
+      "revId": "d2e045e040e543f5eda2821a0108a81667546eac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
