@@ -125,12 +125,10 @@ cc_library_shared {
     header_libs: ["libhardware_headers"],
 
     static_libs: [
-        "libbacktrace",
         "libbase",
         "libc_malloc_debug_backtrace",
         "libcrypto",
         "libcutils",
-        "libdexfile",
         "liblzma",
         "libjsoncpp",
         "libmedia_helper",
@@ -152,8 +150,6 @@ cc_library_shared {
         "libstagefright_player2",
         "libstagefright_rtsp",
         "libstagefright_timedtext",
-        "libunwindstack",
-        "libutilscallstack",
         "libz",
         "libziparchive",
     ],
