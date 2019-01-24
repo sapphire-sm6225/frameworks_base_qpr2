@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2018 The Android Open Source Project
+ * Copyright (C) 2019 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -17,15 +17,35 @@
 package android.telephony.ims;
 
 import android.os.Parcel;
-import android.os.Parcelable;
 
 /**
  * A continuation token to provide for {@link RcsMessageStore#getRcsThreads}. Use this token to
- * break large queries into manageable chunks
- * @hide - TODO make this public
+ * break large queries into manageable chunks.
+ * @hide - TODO make this public. This class should not have any public methods however.
  */
-public class RcsThreadQueryContinuationToken implements Parcelable {
+public class RcsThreadQueryContinuationToken extends RcsQueryContinuationToken {
+    /**
+     * @hide
+     */
+    public static final String THREAD_QUERY_CONTINUATION_TOKEN = "thread_query_continuation_token";
+
+    /**
+     * Constructor for RcsProvider to create new instances of this token.
+     * @hide
+     */
+    public RcsThreadQueryContinuationToken(String rawQuery, int limit, int offset) {
+        super(rawQuery, limit, offset);
+    }
+
+    /**
+     * @hide
+     */
+    public String getKey() {
+        return THREAD_QUERY_CONTINUATION_TOKEN;
+    }
+
     protected RcsThreadQueryContinuationToken(Parcel in) {
+        super(in);
     }
 
     public static final Creator<RcsThreadQueryContinuationToken> CREATOR =
@@ -48,5 +68,6 @@ public class RcsThreadQueryContinuationToken implements Parcelable {
 
     @Override
     public void writeToParcel(Parcel dest, int flags) {
+        super.writeToParcel(dest, flags);
     }
 }
