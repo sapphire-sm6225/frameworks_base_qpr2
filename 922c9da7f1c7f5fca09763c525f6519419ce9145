@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "93301f55_9ae7b08e",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2551,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-24T07:18:36Z",
+      "side": 1,
+      "message": "As noted in chat, we need to clear the other notifications with the appropriate timing as well",
+      "range": {
+        "startLine": 2550,
+        "startChar": 27,
+        "endLine": 2551,
+        "endChar": 73
+      },
+      "revId": "922c9da7f1c7f5fca09763c525f6519419ce9145",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "25226cf0_4f01106a",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-24T07:18:36Z",
+      "side": 1,
+      "message": "I think you can just say something similar to: indicates the user was notified of a successful captive portal login since a portal was last detected.",
+      "range": {
+        "startLine": 155,
+        "startChar": 7,
+        "endLine": 157,
+        "endChar": 22
+      },
+      "revId": "922c9da7f1c7f5fca09763c525f6519419ce9145",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
