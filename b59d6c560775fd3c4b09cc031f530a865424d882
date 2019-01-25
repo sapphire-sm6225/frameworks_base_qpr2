@@ -637,6 +637,30 @@
     },
     {
       "key": {
+        "uuid": "67b7ed94_0a014caa",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-01-25T01:54:44Z",
+      "side": 1,
+      "message": "I see. I think this warrants a comment. Let me try a wording so that you can check my understanding is correct :\n\n// Whenever any entitlement value changes, all downstreams will re-evaluate whether they are allowed. Therefore even if the silent check here ends in a failure and the UI later yields success, then the downstream that got a failure will re-evaluate as a result of the change and get the new correct value.\n\n\nDoes this match your understanding ?",
+      "parentUuid": "4864869f_32c22096",
+      "range": {
+        "startLine": 246,
+        "startChar": 20,
+        "endLine": 246,
+        "endChar": 53
+      },
+      "revId": "b59d6c560775fd3c4b09cc031f530a865424d882",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "27c1558b_f9fd5e7d",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 18
