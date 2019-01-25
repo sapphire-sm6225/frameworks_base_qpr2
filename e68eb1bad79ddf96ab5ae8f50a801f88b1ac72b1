@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "74294df7_5c0c59c4",
+        "filename": "core/java/android/os/BugreportManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2019-01-25T15:17:29Z",
+      "side": 1,
+      "message": "I\u0027m not sure I understand why this is required. Even if it was required, it would probably do nothing because the callback is being called on a different thread, possibly after this method has returned.",
+      "range": {
+        "startLine": 174,
+        "startChar": 12,
+        "endLine": 174,
+        "endChar": 64
+      },
+      "revId": "e68eb1bad79ddf96ab5ae8f50a801f88b1ac72b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
