@@ -661,6 +661,30 @@
     },
     {
       "key": {
+        "uuid": "f8360d94_09950695",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-25T04:58:50Z",
+      "side": 1,
+      "message": "Yes, it fully match. I would add this comment. Thanks your input:)",
+      "parentUuid": "67b7ed94_0a014caa",
+      "range": {
+        "startLine": 246,
+        "startChar": 20,
+        "endLine": 246,
+        "endChar": 53
+      },
+      "revId": "b59d6c560775fd3c4b09cc031f530a865424d882",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "27c1558b_f9fd5e7d",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 18
