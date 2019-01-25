@@ -732,6 +732,30 @@
     },
     {
       "key": {
+        "uuid": "adceb6f6_ac67440a",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-01-25T06:59:46Z",
+      "side": 1,
+      "message": "Oh, seems we can\u0027t throw the exception here because it would break the test. In the test, it would be called in test process directly.",
+      "parentUuid": "ebe0d725_12441205",
+      "range": {
+        "startLine": 283,
+        "startChar": 12,
+        "endLine": 283,
+        "endChar": 97
+      },
+      "revId": "b59d6c560775fd3c4b09cc031f530a865424d882",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7502509f_b494693f",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 18
