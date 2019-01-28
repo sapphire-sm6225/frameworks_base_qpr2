@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e302ee28_320f27c8",
+        "filename": "packages/NetworkStack/src/com/android/server/NetworkObserver.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-28T05:57:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3acb3d08_afb37c5a",
+      "range": {
+        "startLine": 29,
+        "startChar": 63,
+        "endLine": 31,
+        "endChar": 5
+      },
+      "revId": "5120729cd631e7db5e194f2fc3570ed8aeacf4c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7894397a_4c83e270",
         "filename": "packages/NetworkStack/src/com/android/server/NetworkObserver.java",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "aa72f90a_a3297d64",
+        "filename": "packages/NetworkStack/src/com/android/server/NetworkObserver.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-28T05:57:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7894397a_4c83e270",
+      "range": {
+        "startLine": 98,
+        "startChar": 17,
+        "endLine": 98,
+        "endChar": 31
+      },
+      "revId": "5120729cd631e7db5e194f2fc3570ed8aeacf4c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4d16b575_d8c317b5",
         "filename": "packages/NetworkStack/src/com/android/server/NetworkObserverRegistry.java",
         "patchSetId": 1
@@ -62,6 +110,24 @@
       "revId": "5120729cd631e7db5e194f2fc3570ed8aeacf4c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ddd0ba06_87231834",
+        "filename": "packages/NetworkStack/src/com/android/server/NetworkObserverRegistry.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-28T05:57:05Z",
+      "side": 1,
+      "message": "Updated comment",
+      "parentUuid": "4d16b575_d8c317b5",
+      "revId": "5120729cd631e7db5e194f2fc3570ed8aeacf4c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -88,6 +154,30 @@
     },
     {
       "key": {
+        "uuid": "4ea1ce96_72e331c5",
+        "filename": "packages/NetworkStack/src/com/android/server/NetworkObserverRegistry.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-28T05:57:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "529e2cc2_03feb11a",
+      "range": {
+        "startLine": 69,
+        "startChar": 8,
+        "endLine": 69,
+        "endChar": 68
+      },
+      "revId": "5120729cd631e7db5e194f2fc3570ed8aeacf4c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "97c6b233_a7f50fc5",
         "filename": "packages/NetworkStack/src/com/android/server/NetworkObserverRegistry.java",
         "patchSetId": 1
@@ -108,6 +198,30 @@
       "revId": "5120729cd631e7db5e194f2fc3570ed8aeacf4c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9cd1a8fb_321a44b8",
+        "filename": "packages/NetworkStack/src/com/android/server/NetworkObserverRegistry.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-28T05:57:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "97c6b233_a7f50fc5",
+      "range": {
+        "startLine": 83,
+        "startChar": 22,
+        "endLine": 83,
+        "endChar": 52
+      },
+      "revId": "5120729cd631e7db5e194f2fc3570ed8aeacf4c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -134,6 +248,30 @@
     },
     {
       "key": {
+        "uuid": "da72febb_f24243cb",
+        "filename": "packages/NetworkStack/src/com/android/server/NetworkObserverRegistry.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-28T05:57:05Z",
+      "side": 1,
+      "message": "Removed incorrect comment - I need to leave the implementation since it is an abstract method.",
+      "parentUuid": "5dce77f0_415c16b8",
+      "range": {
+        "startLine": 156,
+        "startChar": 0,
+        "endLine": 157,
+        "endChar": 53
+      },
+      "revId": "5120729cd631e7db5e194f2fc3570ed8aeacf4c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0b4c8f63_0c82f1e7",
         "filename": "packages/NetworkStack/src/com/android/server/NetworkStackService.java",
         "patchSetId": 1
@@ -154,6 +292,30 @@
       "revId": "5120729cd631e7db5e194f2fc3570ed8aeacf4c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8f3a471a_5ab8957e",
+        "filename": "packages/NetworkStack/src/com/android/server/NetworkStackService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-28T05:57:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0b4c8f63_0c82f1e7",
+      "range": {
+        "startLine": 94,
+        "startChar": 46,
+        "endLine": 94,
+        "endChar": 50
+      },
+      "revId": "5120729cd631e7db5e194f2fc3570ed8aeacf4c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
