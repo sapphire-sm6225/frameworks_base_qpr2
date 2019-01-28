@@ -21,11 +21,13 @@ cc_defaults {
     ],
     shared_libs: [
         "libbase",
-        "libdexfile",
+        "libcutils",
         "libz",
         "slicer",
     ],
     static_libs: [
+        "libartbase",
+        "libdexfile",
         "libtinyxml2",
         "liblog",
         "libutils",
