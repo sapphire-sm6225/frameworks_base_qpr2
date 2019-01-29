@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9d291911_c28de793",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-29T15:38:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4251fa55_ba0d6111",
+      "range": {
+        "startLine": 201,
+        "startChar": 0,
+        "endLine": 204,
+        "endChar": 44
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7624adbc_af22431c",
         "filename": "packages/NetworkStack/src/android/net/dhcp/DhcpPacketListener.java",
         "patchSetId": 6
@@ -36,6 +60,30 @@
       "writtenOn": "2019-01-29T14:48:09Z",
       "side": 1,
       "message": "Nit: looks like this is not identical, but not in a way that matters.\n\nnew InetSocketAddress() does:\n - holder \u003d new InetSocketAddressHolder(null, null, 0);\n\nnew InetSocketAddress(0) does:\n - this((InetAddress)null, 0);\n - holder \u003d new InetSocketAddressHolder(\n                        null,\n                        // Android-changed: Defaults to IPv6 if addr is null.\n                        // addr \u003d\u003d null ? InetAddress.anyLocalAddress() : addr,\n                        addr \u003d\u003d null ? Inet6Address.ANY : addr,\n                        checkPort(port));\n\ncheckPort(0) just returns 0, which is fine. But now the object will have holder.addr \u003d Inet6Address.ANY, whereas previously it had holder.addr \u003d null.\n\nThat said, it looks like recvfrom just clobbers the InetAddress field with the result of the native call, so this should be fine. Have you tested it?",
+      "range": {
+        "startLine": 67,
+        "startChar": 39,
+        "endLine": 67,
+        "endChar": 64
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "56f8177e_2f563f9a",
+        "filename": "packages/NetworkStack/src/android/net/dhcp/DhcpPacketListener.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-29T15:38:23Z",
+      "side": 1,
+      "message": "I have tested that DHCP server was working (the only client of that class) using the end-to-end tests, but did not test the srcAddr field itself - it\u0027s actually unused by the DhcpServer. I originally added it to implement some part of the spec that was not interpreted the same way by the legacy DHCP server implementation, so ended up not using it in DhcpServer.java.\nWill double-check that the value is read properly anyway.",
+      "parentUuid": "7624adbc_af22431c",
       "range": {
         "startLine": 67,
         "startChar": 39,
@@ -65,6 +113,24 @@
     },
     {
       "key": {
+        "uuid": "670fdc00_45d64aac",
+        "filename": "packages/NetworkStack/src/android/net/ip/ConnectivityPacketTracker.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-29T15:38:23Z",
+      "side": 1,
+      "message": "HexDump is included as source in the NetworkStack, as with some other self-contained utility classes (StateMachine, MessageUtils, WakeUpMessage for example).",
+      "parentUuid": "5f40fdeb_5ac43e00",
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dee23f9c_dc9b1e4d",
         "filename": "packages/NetworkStack/src/android/net/ip/ConnectivityPacketTracker.java",
         "patchSetId": 6
@@ -76,6 +142,30 @@
       "writtenOn": "2019-01-29T14:48:09Z",
       "side": 1,
       "message": "This is not the same. HexEncoding.encode prints the hex bytes all on one line, but dumpHexString  prints it on multiple lines, 16 bytes per line. Have you looked at what the output in a bugreport looks like? I think you want toHexString instead of dumpHexString.",
+      "range": {
+        "startLine": 124,
+        "startChar": 42,
+        "endLine": 124,
+        "endChar": 63
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aa3b4773_62c0c244",
+        "filename": "packages/NetworkStack/src/android/net/ip/ConnectivityPacketTracker.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-29T15:38:23Z",
+      "side": 1,
+      "message": "I had not checked the output indeed - will do. Changed to toHexString.",
+      "parentUuid": "dee23f9c_dc9b1e4d",
       "range": {
         "startLine": 124,
         "startChar": 42,
@@ -111,6 +201,30 @@
     },
     {
       "key": {
+        "uuid": "fc8cbe79_3004b70c",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-29T15:38:23Z",
+      "side": 1,
+      "message": "Yes, this code does not use the above - hopefully the contents of the NetworkCapabilities created here would also only be used if the network went away before validation started, so not for much.",
+      "parentUuid": "6e16113f_f5f797f5",
+      "range": {
+        "startLine": 371,
+        "startChar": 55,
+        "endLine": 371,
+        "endChar": 59
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "77c54448_7d8bbe8d",
         "filename": "services/net/java/android/net/util/NetdService.java",
         "patchSetId": 6
@@ -134,6 +248,30 @@
     },
     {
       "key": {
+        "uuid": "68d6c4ac_536ffbb6",
+        "filename": "services/net/java/android/net/util/NetdService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-29T15:38:23Z",
+      "side": 1,
+      "message": "I am moving NetdService back to android.net.util, as in the end the NetworkStack is obtaining INetd from Context#getSystemService, and NetdService is using ServiceManager.getService() which is @hide.",
+      "parentUuid": "77c54448_7d8bbe8d",
+      "range": {
+        "startLine": 17,
+        "startChar": 20,
+        "endLine": 17,
+        "endChar": 24
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f9c592fd_3adf05f0",
         "filename": "tests/net/java/android/net/ip/InterfaceControllerTest.java",
         "patchSetId": 6
@@ -154,6 +292,30 @@
       "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6ad36467_03c2afc2",
+        "filename": "tests/net/java/android/net/ip/InterfaceControllerTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-29T15:38:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f9c592fd_3adf05f0",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

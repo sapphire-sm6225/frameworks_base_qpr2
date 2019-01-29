@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "9bdaea25_b82e07cd",
+        "filename": "packages/NetworkStack/src/android/net/dhcp/DhcpClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-29T15:38:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a722f63f_4bc61c39",
+      "range": {
+        "startLine": 109,
+        "startChar": 0,
+        "endLine": 112,
+        "endChar": 76
+      },
+      "revId": "2585a62d27638ed14fdf187817dec54ace4f368b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4a70059f_21c9097b",
         "filename": "packages/NetworkStack/src/android/net/util/NetworkStackUtils.java",
         "patchSetId": 4
@@ -62,6 +86,24 @@
       "revId": "2585a62d27638ed14fdf187817dec54ace4f368b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "117e2bfd_a319ebf2",
+        "filename": "packages/NetworkStack/src/android/net/util/NetworkStackUtils.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-29T15:38:23Z",
+      "side": 1,
+      "message": "Yes, FdEventsReader was moved back to shared for the tcp keepalive offload",
+      "parentUuid": "4a70059f_21c9097b",
+      "revId": "2585a62d27638ed14fdf187817dec54ace4f368b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
