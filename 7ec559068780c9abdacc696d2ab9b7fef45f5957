@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4251fa55_ba0d6111",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-29T14:48:09Z",
+      "side": 1,
+      "message": "Nit: can you use NetworkStackUtils.closeSocketQuietly here? (Make sure you preserve the comment.)",
+      "range": {
+        "startLine": 201,
+        "startChar": 0,
+        "endLine": 204,
+        "endChar": 44
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7624adbc_af22431c",
+        "filename": "packages/NetworkStack/src/android/net/dhcp/DhcpPacketListener.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-29T14:48:09Z",
+      "side": 1,
+      "message": "Nit: looks like this is not identical, but not in a way that matters.\n\nnew InetSocketAddress() does:\n - holder \u003d new InetSocketAddressHolder(null, null, 0);\n\nnew InetSocketAddress(0) does:\n - this((InetAddress)null, 0);\n - holder \u003d new InetSocketAddressHolder(\n                        null,\n                        // Android-changed: Defaults to IPv6 if addr is null.\n                        // addr \u003d\u003d null ? InetAddress.anyLocalAddress() : addr,\n                        addr \u003d\u003d null ? Inet6Address.ANY : addr,\n                        checkPort(port));\n\ncheckPort(0) just returns 0, which is fine. But now the object will have holder.addr \u003d Inet6Address.ANY, whereas previously it had holder.addr \u003d null.\n\nThat said, it looks like recvfrom just clobbers the InetAddress field with the result of the native call, so this should be fine. Have you tested it?",
+      "range": {
+        "startLine": 67,
+        "startChar": 39,
+        "endLine": 67,
+        "endChar": 64
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f40fdeb_5ac43e00",
+        "filename": "packages/NetworkStack/src/android/net/ip/ConnectivityPacketTracker.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-29T14:48:09Z",
+      "side": 1,
+      "message": "Where does this come from? It\u0027s not @SystemApi, is it?",
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dee23f9c_dc9b1e4d",
+        "filename": "packages/NetworkStack/src/android/net/ip/ConnectivityPacketTracker.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-29T14:48:09Z",
+      "side": 1,
+      "message": "This is not the same. HexEncoding.encode prints the hex bytes all on one line, but dumpHexString  prints it on multiple lines, 16 bytes per line. Have you looked at what the output in a bugreport looks like? I think you want toHexString instead of dumpHexString.",
+      "range": {
+        "startLine": 124,
+        "startChar": 42,
+        "endLine": 124,
+        "endChar": 63
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6e16113f_f5f797f5",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-29T14:48:09Z",
+      "side": 1,
+      "message": "This is not quite the same. Looks like compared to previous code, you\u0027ll lose the following:\n\n        mLinkUpBandwidthKbps \u003d mLinkDownBandwidthKbps \u003d LINK_BANDWIDTH_UNSPECIFIED;\n        mSignalStrength \u003d SIGNAL_STRENGTH_UNSPECIFIED;\n        mEstablishingVpnAppUid \u003d INVALID_UID;\n\nBut those don\u0027t matter to this code, right?",
+      "range": {
+        "startLine": 371,
+        "startChar": 55,
+        "endLine": 371,
+        "endChar": 59
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "77c54448_7d8bbe8d",
+        "filename": "services/net/java/android/net/util/NetdService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-29T14:48:09Z",
+      "side": 1,
+      "message": "Out of curiosity, why was this change necessary?",
+      "range": {
+        "startLine": 17,
+        "startChar": 20,
+        "endLine": 17,
+        "endChar": 24
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f9c592fd_3adf05f0",
+        "filename": "tests/net/java/android/net/ip/InterfaceControllerTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-29T14:48:09Z",
+      "side": 1,
+      "message": "If this is new code, 2019.",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
