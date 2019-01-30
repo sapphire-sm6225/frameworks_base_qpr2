@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "fc7c297e_e6b8ca0d",
+        "filename": "packages/NetworkStack/src/android/net/dhcp/DhcpPacketListener.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-30T02:30:17Z",
+      "side": 1,
+      "message": "Verified that DhcpServer is still getting the source IPv4 address",
+      "parentUuid": "56f8177e_2f563f9a",
+      "range": {
+        "startLine": 67,
+        "startChar": 39,
+        "endLine": 67,
+        "endChar": 64
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5f40fdeb_5ac43e00",
         "filename": "packages/NetworkStack/src/android/net/ip/ConnectivityPacketTracker.java",
         "patchSetId": 6
@@ -175,6 +199,30 @@
       "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e7bef11_307a12d3",
+        "filename": "packages/NetworkStack/src/android/net/ip/ConnectivityPacketTracker.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-01-30T02:30:17Z",
+      "side": 1,
+      "message": "Checked that dumpsys network_stack has output that looks fine for connectivity packet log with latest patchset (patchset 6 was still missing length argument).",
+      "parentUuid": "aa3b4773_62c0c244",
+      "range": {
+        "startLine": 124,
+        "startChar": 42,
+        "endLine": 124,
+        "endChar": 63
+      },
+      "revId": "7ec559068780c9abdacc696d2ab9b7fef45f5957",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
