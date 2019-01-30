@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5ec98aff_45f24eac",
+        "filename": "core/java/com/android/internal/os/PowerProfile.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1407099
+      },
+      "writtenOn": "2019-01-30T23:33:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "214a9acb_f8de3bf3",
+      "range": {
+        "startLine": 106,
+        "startChar": 31,
+        "endLine": 106,
+        "endChar": 72
+      },
+      "revId": "137faa2199c62291a87a2248d60849d875c9fc6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ea548be8_e8c95071",
         "filename": "core/java/com/android/internal/os/PowerProfile.java",
         "patchSetId": 3
@@ -45,6 +69,30 @@
       "revId": "137faa2199c62291a87a2248d60849d875c9fc6f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5bc46719_32003b83",
+        "filename": "core/java/com/android/internal/os/PowerProfile.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1407099
+      },
+      "writtenOn": "2019-01-30T23:33:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea548be8_e8c95071",
+      "range": {
+        "startLine": 107,
+        "startChar": 47,
+        "endLine": 107,
+        "endChar": 54
+      },
+      "revId": "137faa2199c62291a87a2248d60849d875c9fc6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "7b5e9f36_4c011874",
+        "filename": "core/java/com/android/internal/os/PowerProfile.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1407099
+      },
+      "writtenOn": "2019-01-30T23:33:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "98b83084_b6d2ad77",
+      "range": {
+        "startLine": 108,
+        "startChar": 31,
+        "endLine": 108,
+        "endChar": 68
+      },
+      "revId": "137faa2199c62291a87a2248d60849d875c9fc6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "14ab1546_ad2b42eb",
         "filename": "core/java/com/android/internal/os/PowerProfile.java",
         "patchSetId": 3
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "df035bea_50facc1a",
+        "filename": "core/java/com/android/internal/os/PowerProfile.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1407099
+      },
+      "writtenOn": "2019-01-30T23:33:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "14ab1546_ad2b42eb",
+      "range": {
+        "startLine": 109,
+        "startChar": 47,
+        "endLine": 109,
+        "endChar": 51
+      },
+      "revId": "137faa2199c62291a87a2248d60849d875c9fc6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "63ed4054_3574cfa8",
         "filename": "core/res/res/xml/power_profile.xml",
         "patchSetId": 3
@@ -114,6 +210,30 @@
       "revId": "137faa2199c62291a87a2248d60849d875c9fc6f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "831ce614_eb6349e3",
+        "filename": "core/res/res/xml/power_profile.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1407099
+      },
+      "writtenOn": "2019-01-30T23:33:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "63ed4054_3574cfa8",
+      "range": {
+        "startLine": 129,
+        "startChar": 57,
+        "endLine": 130,
+        "endChar": 58
+      },
+      "revId": "137faa2199c62291a87a2248d60849d875c9fc6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
