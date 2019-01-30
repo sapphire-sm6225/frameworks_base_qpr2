@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "921dacfa_74849d0b",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1768,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-01-30T04:57:29Z",
+      "side": 1,
+      "message": "Do we have any other use case to broadcast?\nIf yes, is it better if we use something more generic? \ne.g. ACTION_DATA_STALL with extra state\u003dSUSPECTED type\u003ddns ...",
+      "range": {
+        "startLine": 1768,
+        "startChar": 36,
+        "endLine": 1768,
+        "endChar": 63
+      },
+      "revId": "9d668ccdefc4743cf68e773b4c27dfc2783386d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
