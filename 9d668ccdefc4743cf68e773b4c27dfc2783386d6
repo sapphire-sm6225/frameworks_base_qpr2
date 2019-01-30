@@ -2,6 +2,46 @@
   "comments": [
     {
       "key": {
+        "uuid": "22f99d18_0f15f6fd",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1767,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-01-30T09:33:41Z",
+      "side": 1,
+      "message": "You should at least specify the component name to limit access and possibly bypass app scanning.\n\nBut generally we try to discourage intents in the platform because it\u0027s too heavy. In this case, NetworkMonitor has a perfectly good way of communicating back to the system (specifically ConnectivityService) : INetworkMonitorCallbacks. Don\u0027t you think it would be more efficient and simpler to add a method to these callbacks to send this data ? The other end would even have the NetworkAgentInfo handy without needing to pass it.",
+      "revId": "9d668ccdefc4743cf68e773b4c27dfc2783386d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "253221a2_425ae907",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1767,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-01-30T09:33:41Z",
+      "side": 1,
+      "message": "This should fit on one line",
+      "range": {
+        "startLine": 1767,
+        "startChar": 40,
+        "endLine": 1767,
+        "endChar": 41
+      },
+      "revId": "9d668ccdefc4743cf68e773b4c27dfc2783386d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "921dacfa_74849d0b",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 3
