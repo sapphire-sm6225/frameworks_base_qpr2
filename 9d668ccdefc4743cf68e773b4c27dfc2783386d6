@@ -22,6 +22,30 @@
       "revId": "9d668ccdefc4743cf68e773b4c27dfc2783386d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f4e9000_b5c0051e",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1768,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-01-30T05:02:50Z",
+      "side": 1,
+      "message": "The purpose is to detect false alarm. If data stall is not detected, there will be no such notification regarding to state. There is also no other detection type supported. Thus, I thinks we have no other use case currently. It may able to extend later once we have the use case.",
+      "parentUuid": "921dacfa_74849d0b",
+      "range": {
+        "startLine": 1768,
+        "startChar": 36,
+        "endLine": 1768,
+        "endChar": 63
+      },
+      "revId": "9d668ccdefc4743cf68e773b4c27dfc2783386d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
