@@ -2,6 +2,190 @@
   "comments": [
     {
       "key": {
+        "uuid": "856b46b0_e57a6cff",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-31T11:50:31Z",
+      "side": 1,
+      "message": "permissions",
+      "range": {
+        "startLine": 358,
+        "startChar": 34,
+        "endLine": 358,
+        "endChar": 44
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3e2a39d4_6cb401bb",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-31T11:50:31Z",
+      "side": 1,
+      "message": "package",
+      "range": {
+        "startLine": 360,
+        "startChar": 37,
+        "endLine": 360,
+        "endChar": 45
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a8d375b0_4a5040af",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-31T11:50:31Z",
+      "side": 1,
+      "message": "the app",
+      "range": {
+        "startLine": 361,
+        "startChar": 51,
+        "endLine": 361,
+        "endChar": 54
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c26a6a99_264d090b",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-31T11:50:31Z",
+      "side": 1,
+      "message": "Why Special? These permissions don\u0027t seem very special. Maybe call this processSingleAppPermissions?",
+      "range": {
+        "startLine": 365,
+        "startChar": 23,
+        "endLine": 365,
+        "endChar": 55
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "47d250b7_207a54fc",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-31T11:50:31Z",
+      "side": 1,
+      "message": "processMultipleAppPermissions?",
+      "range": {
+        "startLine": 382,
+        "startChar": 23,
+        "endLine": 382,
+        "endChar": 50
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bdd3a447_6a165814",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 414,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-31T11:50:31Z",
+      "side": 1,
+      "message": "Not for this, CL but it looks like this IPC takes no locks inside netd. We should fix that.",
+      "range": {
+        "startLine": 414,
+        "startChar": 28,
+        "endLine": 414,
+        "endChar": 52
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e917bd0_6cba15c7",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-31T11:50:31Z",
+      "side": 1,
+      "message": "I notice that the netd code never returns errors even if these operations fail. We might want to fix that.",
+      "range": {
+        "startLine": 430,
+        "startChar": 17,
+        "endLine": 430,
+        "endChar": 34
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e3404768_75866495",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1985,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-31T11:50:31Z",
+      "side": 1,
+      "message": "Is there any reason these permissions are \"Special\"? If not, maybe? sendPackagePermissionsToNetd?",
+      "range": {
+        "startLine": 1985,
+        "startChar": 30,
+        "endLine": 1985,
+        "endChar": 62
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "07fad9d7_78ab11b4",
         "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 5
@@ -13,6 +197,29 @@
       "writtenOn": "2019-01-31T04:52:51Z",
       "side": 1,
       "message": "iterate manually\n\nint numRemovedPkgs \u003d info.removedChildPackages.size();\nfor (int i \u003d 0; i \u003c numRemovedPgs; i++) {\n     RemovedPackageInfo childInfo \u003d info.removedChildPackages.valueAt(i);\n\nThis avoid creating of the iterator and temporary values list",
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f76df9fe_c05177fb",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 18433,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-31T11:50:31Z",
+      "side": 1,
+      "message": "needs",
+      "range": {
+        "startLine": 18433,
+        "startChar": 16,
+        "endLine": 18433,
+        "endChar": 20
+      },
       "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -35,6 +242,52 @@
         "startChar": 76,
         "endLine": 412,
         "endChar": 80
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce5a1913_1a460d4e",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-31T11:50:31Z",
+      "side": 1,
+      "message": "UPDATE_DEVICE_STATS",
+      "range": {
+        "startLine": 412,
+        "startChar": 7,
+        "endLine": 412,
+        "endChar": 27
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8b0141f5_b9b90bc6",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 413,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-01-31T11:50:31Z",
+      "side": 1,
+      "message": "a new",
+      "range": {
+        "startLine": 413,
+        "startChar": 68,
+        "endLine": 413,
+        "endChar": 71
       },
       "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
