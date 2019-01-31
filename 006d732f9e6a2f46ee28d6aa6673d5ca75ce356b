@@ -798,6 +798,30 @@
       "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4e39b170_b299d23d",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 4126,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T23:10:23Z",
+      "side": 1,
+      "message": "Yes, I have tested it locally and if we don\u0027t pass this information to netd we will lost the permission information for system_server and other services since they are somehow recognized as shared-user instead of a package.",
+      "parentUuid": "79d6068d_3d9a7604",
+      "range": {
+        "startLine": 4126,
+        "startChar": 83,
+        "endLine": 4126,
+        "endChar": 89
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
