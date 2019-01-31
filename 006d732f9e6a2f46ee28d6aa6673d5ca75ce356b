@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "284887b9_e0eaa4b6",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "856b46b0_e57a6cff",
+      "range": {
+        "startLine": 358,
+        "startChar": 34,
+        "endLine": 358,
+        "endChar": 44
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3e2a39d4_6cb401bb",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 5
@@ -45,6 +69,30 @@
       "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ef6a4b91_6f768537",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3e2a39d4_6cb401bb",
+      "range": {
+        "startLine": 360,
+        "startChar": 37,
+        "endLine": 360,
+        "endChar": 45
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "d483a4e4_ca225a72",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a8d375b0_4a5040af",
+      "range": {
+        "startLine": 361,
+        "startChar": 51,
+        "endLine": 361,
+        "endChar": 54
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c26a6a99_264d090b",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 5
@@ -91,6 +163,30 @@
       "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6dd8f00e_21df599c",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c26a6a99_264d090b",
+      "range": {
+        "startLine": 365,
+        "startChar": 23,
+        "endLine": 365,
+        "endChar": 55
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "41c96901_0522e180",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "47d250b7_207a54fc",
+      "range": {
+        "startLine": 382,
+        "startChar": 23,
+        "endLine": 382,
+        "endChar": 50
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bdd3a447_6a165814",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 5
@@ -137,6 +257,30 @@
       "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "295d73f3_fd571fa7",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 414,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bdd3a447_6a165814",
+      "range": {
+        "startLine": 414,
+        "startChar": 28,
+        "endLine": 414,
+        "endChar": 52
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "4a513e5c_b10c48f3",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8e917bd0_6cba15c7",
+      "range": {
+        "startLine": 430,
+        "startChar": 17,
+        "endLine": 430,
+        "endChar": 34
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e3404768_75866495",
         "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 5
@@ -186,6 +354,30 @@
     },
     {
       "key": {
+        "uuid": "bb37964d_24c244d7",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1985,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e3404768_75866495",
+      "range": {
+        "startLine": 1985,
+        "startChar": 30,
+        "endLine": 1985,
+        "endChar": 62
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "07fad9d7_78ab11b4",
         "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 5
@@ -200,6 +392,24 @@
       "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4c1aae55_c6c8135c",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 18322,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "07fad9d7_78ab11b4",
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -223,6 +433,30 @@
       "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e58ca601_d3c123d9",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 18433,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f76df9fe_c05177fb",
+      "range": {
+        "startLine": 18433,
+        "startChar": 16,
+        "endLine": 18433,
+        "endChar": 20
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -272,6 +506,54 @@
     },
     {
       "key": {
+        "uuid": "3a6dae1d_a681e01c",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce5a1913_1a460d4e",
+      "range": {
+        "startLine": 412,
+        "startChar": 7,
+        "endLine": 412,
+        "endChar": 27
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b46368f_fe7679fe",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dba1f1f2_1007533d",
+      "range": {
+        "startLine": 412,
+        "startChar": 76,
+        "endLine": 412,
+        "endChar": 80
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8b0141f5_b9b90bc6",
         "filename": "services/core/java/com/android/server/pm/Settings.java",
         "patchSetId": 5
@@ -292,6 +574,30 @@
       "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "017403d7_490587b6",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 413,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8b0141f5_b9b90bc6",
+      "range": {
+        "startLine": 413,
+        "startChar": 68,
+        "endLine": 413,
+        "endChar": 71
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -341,6 +647,54 @@
     },
     {
       "key": {
+        "uuid": "59352fdd_1bfa2d5c",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2223,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7a111b77_a9b2fd42",
+      "range": {
+        "startLine": 2223,
+        "startChar": 45,
+        "endLine": 2223,
+        "endChar": 49
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f5388eee_1dd37c15",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2223,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "41e3e1cb_df729ae1",
+      "range": {
+        "startLine": 2223,
+        "startChar": 37,
+        "endLine": 2223,
+        "endChar": 38
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "42d3f20e_7fcee3b6",
         "filename": "services/core/java/com/android/server/pm/Settings.java",
         "patchSetId": 5
@@ -358,6 +712,24 @@
     },
     {
       "key": {
+        "uuid": "007c6fa4_7a9896e1",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2245,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "42d3f20e_7fcee3b6",
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "49daa048_0ee10326",
         "filename": "services/core/java/com/android/server/pm/Settings.java",
         "patchSetId": 5
@@ -369,6 +741,30 @@
       "writtenOn": "2019-01-31T04:52:51Z",
       "side": 1,
       "message": "Shouldn\u0027t this be appId?",
+      "range": {
+        "startLine": 4126,
+        "startChar": 83,
+        "endLine": 4126,
+        "endChar": 89
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4513bc50_1fc76571",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 4126,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-01-31T22:09:06Z",
+      "side": 1,
+      "message": "This is inside readSharedUserLPw so I think it is reading the permission for a user not an app. So I just passed in the userId instead since there is no appId available.",
+      "parentUuid": "49daa048_0ee10326",
       "range": {
         "startLine": 4126,
         "startChar": 83,
