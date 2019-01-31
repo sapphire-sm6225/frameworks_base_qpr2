@@ -914,7 +914,7 @@ public final class MediaPlayer2Impl extends MediaPlayer2 {
             }
             return true;
         } catch (NullPointerException | SecurityException | IOException ex) {
-            Log.w(TAG, "Couldn't open " + uri + ": " + ex);
+            Log.w(TAG, "Couldn't open uri");
             return false;
         }
     }
