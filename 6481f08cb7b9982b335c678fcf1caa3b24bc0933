@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6e3d8412_d0d8d950",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2019-02-01T15:57:37Z",
+      "side": 1,
+      "message": "nit: getCallingUidOrThrow? Binder.getCallingUid will return uid of the thread, if thread is not in the binder transaction, which AFAIU might cause some security issues since BugreportManager is a system service.",
+      "range": {
+        "startLine": 83,
+        "startChar": 32,
+        "endLine": 83,
+        "endChar": 45
+      },
+      "revId": "6481f08cb7b9982b335c678fcf1caa3b24bc0933",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c76c212_a13bdf04",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2019-02-01T15:57:37Z",
+      "side": 1,
+      "message": "nit: should this be errorCode?",
+      "range": {
+        "startLine": 218,
+        "startChar": 29,
+        "endLine": 218,
+        "endChar": 77
+      },
+      "revId": "6481f08cb7b9982b335c678fcf1caa3b24bc0933",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
