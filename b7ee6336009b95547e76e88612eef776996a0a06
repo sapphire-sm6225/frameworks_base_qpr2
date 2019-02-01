@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "5f36d742_7be86821",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 18318,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-01T05:52:30Z",
+      "side": 1,
+      "message": "I added some checks for PackageRemovedInfo to only send appId that is removed for all users now and verified that netd only revoke permission when the last user removed the package from the phone. I think this could be the solution to the issue above.",
+      "parentUuid": "811b45c3_fc2ead00",
+      "revId": "b7ee6336009b95547e76e88612eef776996a0a06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a6dc7e4b_4d4eb455",
         "filename": "services/core/java/com/android/server/pm/Settings.java",
         "patchSetId": 8
