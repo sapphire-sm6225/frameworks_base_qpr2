@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "811b45c3_fc2ead00",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 18318,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-01T03:05:19Z",
+      "side": 1,
+      "message": "Since the permissions netd cares about are all install permissions that an app get when it first installed, so we only remove them when this appId is completely removed from the device. Is deletePackageX the wrong place for such usage?",
+      "parentUuid": "f0b77692_311ab675",
+      "revId": "b7ee6336009b95547e76e88612eef776996a0a06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a6dc7e4b_4d4eb455",
         "filename": "services/core/java/com/android/server/pm/Settings.java",
         "patchSetId": 8
@@ -39,6 +57,30 @@
       "revId": "b7ee6336009b95547e76e88612eef776996a0a06",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "646cf44e_0013fb6d",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2229,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-01T03:05:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a6dc7e4b_4d4eb455",
+      "range": {
+        "startLine": 2229,
+        "startChar": 12,
+        "endLine": 2229,
+        "endChar": 41
+      },
+      "revId": "b7ee6336009b95547e76e88612eef776996a0a06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "86fb9575_d69bde24",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2231,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-01T03:05:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "72797dff_2c3de346",
+      "range": {
+        "startLine": 2231,
+        "startChar": 19,
+        "endLine": 2231,
+        "endChar": 58
+      },
+      "revId": "b7ee6336009b95547e76e88612eef776996a0a06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b1b43054_e56dd174",
         "filename": "services/core/java/com/android/server/pm/Settings.java",
         "patchSetId": 8
@@ -85,6 +151,30 @@
       "revId": "b7ee6336009b95547e76e88612eef776996a0a06",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aba5f891_9dceb90a",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2245,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-01T03:05:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b1b43054_e56dd174",
+      "range": {
+        "startLine": 2245,
+        "startChar": 45,
+        "endLine": 2245,
+        "endChar": 48
+      },
+      "revId": "b7ee6336009b95547e76e88612eef776996a0a06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
