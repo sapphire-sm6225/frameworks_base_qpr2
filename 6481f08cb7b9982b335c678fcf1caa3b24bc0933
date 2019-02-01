@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b3e18a8f_96fc2049",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1336554
+      },
+      "writtenOn": "2019-02-01T16:23:10Z",
+      "side": 1,
+      "message": "getCallingUidOrThrow is not available in AOSP..",
+      "parentUuid": "6e3d8412_d0d8d950",
+      "range": {
+        "startLine": 83,
+        "startChar": 32,
+        "endLine": 83,
+        "endChar": 45
+      },
+      "revId": "6481f08cb7b9982b335c678fcf1caa3b24bc0933",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5c76c212_a13bdf04",
         "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "6481f08cb7b9982b335c678fcf1caa3b24bc0933",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "75cea4df_272dcf7c",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1336554
+      },
+      "writtenOn": "2019-02-01T16:23:10Z",
+      "side": 1,
+      "message": "oops good catch",
+      "parentUuid": "5c76c212_a13bdf04",
+      "range": {
+        "startLine": 218,
+        "startChar": 29,
+        "endLine": 218,
+        "endChar": 77
+      },
+      "revId": "6481f08cb7b9982b335c678fcf1caa3b24bc0933",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
