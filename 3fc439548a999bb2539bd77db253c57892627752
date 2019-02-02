@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "982b4f4b_d56f95f0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1220282
+      },
+      "writtenOn": "2019-02-02T07:25:52Z",
+      "side": 1,
+      "message": "plural",
+      "revId": "3fc439548a999bb2539bd77db253c57892627752",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
