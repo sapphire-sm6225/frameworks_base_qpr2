@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e5ba962f_d76abcfd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2019-02-04T09:31:40Z",
+      "side": 1,
+      "message": "I\u0027m pretty sure you tested with with more than just \"m\" right ? It\u0027s preferable to add whatever you did here, even if it was manual.",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 12
+      },
+      "revId": "c48d04d7128ac366e2a4bdc90b38735dce478a73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7e53ffb2_bae4be39",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2019-02-04T09:31:40Z",
+      "side": 1,
+      "message": "isn\u0027t this fundamentally racy ? is there something that stops the service from coming up between the call to this method and the request to start the service ?",
+      "range": {
+        "startLine": 170,
+        "startChar": 8,
+        "endLine": 170,
+        "endChar": 92
+      },
+      "revId": "c48d04d7128ac366e2a4bdc90b38735dce478a73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
