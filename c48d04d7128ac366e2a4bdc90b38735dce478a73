@@ -45,6 +45,30 @@
       "revId": "c48d04d7128ac366e2a4bdc90b38735dce478a73",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d2bbc3bb_d9bee0e5",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1336554
+      },
+      "writtenOn": "2019-02-04T09:43:11Z",
+      "side": 1,
+      "message": "From outside this API? There\u0027s nothing to stop. But startBugreport() will fail on the native side if a bugreport was already in progress rameworks/native/cmds/dumpstate/DumpstateService.cpp:145\n\nAny better ideas for avoiding races for oneshot services?",
+      "parentUuid": "7e53ffb2_bae4be39",
+      "range": {
+        "startLine": 170,
+        "startChar": 8,
+        "endLine": 170,
+        "endChar": 92
+      },
+      "revId": "c48d04d7128ac366e2a4bdc90b38735dce478a73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
