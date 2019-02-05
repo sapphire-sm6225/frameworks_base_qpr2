@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9540a244_cb88c8e3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1336554
+      },
+      "writtenOn": "2019-02-05T10:38:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e5ba962f_d76abcfd",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 12
+      },
+      "revId": "c48d04d7128ac366e2a4bdc90b38735dce478a73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7e53ffb2_bae4be39",
         "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
         "patchSetId": 3
@@ -93,6 +117,30 @@
       "revId": "c48d04d7128ac366e2a4bdc90b38735dce478a73",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0f8f1fea_8596a344",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1336554
+      },
+      "writtenOn": "2019-02-05T10:38:03Z",
+      "side": 1,
+      "message": "good point. I\u0027ll do that in the next CL.",
+      "parentUuid": "a61aa917_7a3d4ca6",
+      "range": {
+        "startLine": 170,
+        "startChar": 8,
+        "endLine": 170,
+        "endChar": 92
+      },
+      "revId": "c48d04d7128ac366e2a4bdc90b38735dce478a73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
