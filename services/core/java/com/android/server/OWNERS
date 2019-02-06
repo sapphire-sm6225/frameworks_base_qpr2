@@ -3,3 +3,6 @@ per-file ConnectivityService.java,NetworkManagementService.java,NsdService.java 
 
 # Vibrator / Threads
 per-file VibratorService.java, DisplayThread.java = michaelwr@google.com
+
+# Location
+per-file LocationManagerService.java = dnchrist@google.com, weiwa@google.com, sooniln@google.com, mstogaitis@google.com
