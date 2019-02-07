@@ -123,9 +123,11 @@ public class TcpKeepaliveController {
         final int ack;
         final TcpRepairWindow trw;
 
+        Log.d(TAG, "fd: " + fd);
         // Query source address and port.
         try {
             srcSockAddr = Os.getsockname(fd);
+            Log.d(TAG, "srcSockAddr: " + srcSockAddr);
         } catch (ErrnoException e) {
             Log.e(TAG, "Get sockname fail: ", e);
             throw new InvalidSocketException(ERROR_INVALID_SOCKET, e);

@@ -181,8 +181,14 @@ import org.mockito.MockitoAnnotations;
 import org.mockito.Spy;
 import org.mockito.stubbing.Answer;
 
+import java.io.BufferedWriter;
+import java.io.IOException;
+import java.io.OutputStreamWriter;
 import java.net.Inet4Address;
 import java.net.InetAddress;
+import java.net.InetSocketAddress;
+import java.net.ServerSocket;
+import java.net.Socket;
 import java.net.UnknownHostException;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -502,11 +508,7 @@ public class ConnectivityServiceTest {
 
                 @Override
                 public void startSocketKeepalive(Message msg) {
-                    int slot = msg.arg1;
-                    if (mExpectedKeepaliveSlot != null) {
-                        assertEquals((int) mExpectedKeepaliveSlot, slot);
-                    }
-                    onSocketKeepaliveEvent(slot, mStartKeepaliveError);
+                    sendKeepaliveSuccessCallback(msg, mStartKeepaliveError);
                 }
 
                 @Override
@@ -523,6 +525,19 @@ public class ConnectivityServiceTest {
                 @Override
                 protected void preventAutomaticReconnect() {
                     mPreventReconnectReceived.open();
+                }
+
+                @Override
+                protected void addKeepalivePacketFilter(Message msg) {
+                    sendKeepaliveSuccessCallback(msg, SocketKeepalive.SUCCESS);
+                }
+
+                private void sendKeepaliveSuccessCallback(Message msg, int reason) {
+                    int slot = msg.arg1;
+                    if (mExpectedKeepaliveSlot != null) {
+                        assertEquals((int) mExpectedKeepaliveSlot, slot);
+                    }
+                    onSocketKeepaliveEvent(slot, reason);
                 }
             };
 
@@ -3796,6 +3811,8 @@ public class ConnectivityServiceTest {
         doTestNattSocketKeepalivesWithExecutor(executorSingleThread);
         executorSingleThread.shutdown();
 
+        Log.d(TAG, "start testNattSocketKeepalives");
+
         final Executor executorInline = (Runnable r) -> r.run();
         doTestNattSocketKeepalivesWithExecutor(executorInline);
     }
@@ -3851,16 +3868,19 @@ public class ConnectivityServiceTest {
         callback.expectError(SocketKeepalive.ERROR_INVALID_IP_ADDRESS);
 
         // NAT-T is only supported for IPv4.
+        Log.d(TAG, "natt is only supported for IPv4");
         ka = mCm.createSocketKeepalive(myNet, testSocket, myIPv6, dstIPv6, executor, callback);
         ka.start(validKaInterval);
         callback.expectError(SocketKeepalive.ERROR_INVALID_IP_ADDRESS);
 
         // Sanity check before testing started keepalive.
+        Log.d(TAG, "sanity check");
         ka = mCm.createSocketKeepalive(myNet, testSocket, myIPv4, dstIPv4, executor, callback);
         ka.start(validKaInterval);
         callback.expectError(SocketKeepalive.ERROR_HARDWARE_UNSUPPORTED);
 
         // Check that a started keepalive can be stopped.
+        Log.d(TAG, "execute expectStarted");
         mWiFiNetworkAgent.setStartKeepaliveError(SocketKeepalive.SUCCESS);
         ka = mCm.createSocketKeepalive(myNet, testSocket, myIPv4, dstIPv4, executor, callback);
         ka.start(validKaInterval);
@@ -3937,6 +3957,163 @@ public class ConnectivityServiceTest {
         testSocket2.close();
 
         mWiFiNetworkAgent.disconnect();
+    }
+
+    private class TcpSocketServerThread extends Thread {
+        private Socket mConnSocket;
+        private ServerSocket mServerSocket;
+
+        TcpSocketServerThread(ServerSocket socket) {
+            mServerSocket = socket;
+        }
+
+        @Override
+        public void run() {
+            try {
+                while (true) {
+                    mConnSocket = mServerSocket.accept();
+                    Log.d(TAG, "connected socket: " + mConnSocket);
+                }
+            } catch (IOException e) {
+            }
+        }
+
+        public Socket getConnSocket() {
+            return mConnSocket;
+        }
+    }
+
+    private class TcpSocketServer {
+        private ServerSocket mTcpServerSocket;
+        private TcpSocketServerThread mThread;
+
+        public void start() {
+            try {
+                mTcpServerSocket = new ServerSocket(8080);
+                mThread = new TcpSocketServerThread(mTcpServerSocket);
+                mThread.start();
+                Log.d(TAG, "Tcp server socket: " + mTcpServerSocket);
+            } catch (IOException e) {
+            }
+        }
+
+        public void close() {
+            try {
+                mTcpServerSocket.close();
+            } catch (IOException e) {
+            }
+        }
+
+        public void write(String buffer) {
+            try {
+                BufferedWriter bufferWriter = new BufferedWriter(
+                        new OutputStreamWriter(mThread.getConnSocket().getOutputStream()));
+                bufferWriter.write(buffer);
+                bufferWriter.flush();
+            } catch (IOException e) {
+            }
+        }
+    }
+
+    @Test
+    public void testTcpSocketKeepalives() throws Exception {
+        final ExecutorService executor = Executors.newSingleThreadExecutor();
+        final int srcPort = 12345;
+        final int dstPort = 8080;
+        final InetAddress myIPv4 = InetAddress.getByName("127.0.0.1");
+        final InetAddress dstIPv4 = InetAddress.getByName("127.0.0.1");
+        final int validKaInterval = 15;
+        final int invalidKaInterval = 9;
+
+        final Socket testSocket = new Socket();
+
+        Log.d(TAG, "TCP keep alive test start");
+
+        // start tcp server and listen 8080 port
+        TcpSocketServer tcpSocketServer = new TcpSocketServer();
+        tcpSocketServer.start();
+
+        // Create a fake wifi network, but actually create socket on loopback.
+        LinkProperties lp = new LinkProperties();
+        lp.setInterfaceName("wlan12");
+        lp.addLinkAddress(new LinkAddress(myIPv4, 25));
+        lp.addRoute(new RouteInfo(InetAddress.getByName("127.0.0.254")));
+
+        Network myNet = connectKeepaliveNetwork(lp);
+
+        TestSocketKeepaliveCallback callback = new TestSocketKeepaliveCallback();
+        SocketKeepalive ka;
+
+        // Test socket is not bound.
+        Log.d(TAG, "Test socket is not bound");
+        ka = mCm.createSocketKeepalive(myNet, testSocket, executor, callback);
+        ka.start(validKaInterval);
+        callback.expectError(SocketKeepalive.ERROR_INVALID_SOCKET);
+        ka.stop();
+
+        // Test socket is bound.
+        Log.d(TAG, "Test socket is bound");
+        testSocket.bind(new InetSocketAddress(myIPv4, srcPort));
+        ka = mCm.createSocketKeepalive(myNet, testSocket, executor, callback);
+        ka.start(validKaInterval);
+        callback.expectError(SocketKeepalive.ERROR_INVALID_SOCKET);
+        ka.stop();
+
+        // Test socket is connected.
+        Log.d(TAG, "connect to server");
+        testSocket.connect(new InetSocketAddress(dstIPv4, dstPort));
+        Thread.sleep(1000);
+        Log.d(TAG, "socket connected: " + testSocket.isConnected());
+        ka = mCm.createSocketKeepalive(myNet, testSocket, executor, callback);
+        ka.start(validKaInterval);
+        callback.expectStarted(); //expected started but return error
+        ka.stop();
+
+        // Test keepalive restart
+        ka = mCm.createSocketKeepalive(myNet, testSocket, executor, callback);
+        ka.start(validKaInterval);
+        // TODO: callback.expectStarted();
+        callback.expectError(SocketKeepalive.ERROR_INVALID_SOCKET);
+
+        ka.stop();
+        callback.expectStopped();
+
+        ka.start(validKaInterval);
+        callback.expectStarted();
+        ka.stop();
+
+        // Test user write data on socket
+        final String buffer = "This is from TCP Client";
+
+        BufferedWriter clientBufferWriter = new BufferedWriter(
+                new OutputStreamWriter(testSocket.getOutputStream()));
+        clientBufferWriter.write(buffer);
+        clientBufferWriter.flush();
+        callback.expectError(SocketKeepalive.ERROR_SOCKET_NOT_IDLE);
+
+        // Test user close client socket
+        testSocket.close();
+        ka = mCm.createSocketKeepalive(myNet, testSocket, executor, callback);
+        ka.start(validKaInterval);
+        callback.expectError(SocketKeepalive.ERROR_INVALID_SOCKET);
+
+        // Test server send data
+        final String buffer1 = "This is from TCP Server";
+
+        tcpSocketServer.write(buffer1);
+        ka = mCm.createSocketKeepalive(myNet, testSocket, executor, callback);
+        ka.start(validKaInterval);
+        callback.expectError(SocketKeepalive.ERROR_SOCKET_NOT_IDLE);
+
+        // Test server close socket
+        tcpSocketServer.close();
+        ka = mCm.createSocketKeepalive(myNet, testSocket, executor, callback);
+        ka.start(validKaInterval);
+        callback.expectError(SocketKeepalive.ERROR_INVALID_SOCKET);
+
+        testSocket.close();
+        //tcpSocketServer.close();
+        executor.shutdown();
     }
 
     @Test
