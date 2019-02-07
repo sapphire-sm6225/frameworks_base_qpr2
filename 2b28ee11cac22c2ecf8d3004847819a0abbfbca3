@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2f8c3b84_734a2a96",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2651,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-07T22:11:58Z",
+      "side": 1,
+      "message": "Why do we need these permission checks? I was assuming that since the callback is coming from the object that the system is explicitly bound to, that would be enough proof that the sender is authorized to perform the action.\n\nIf we do need them here, then do we need them on all the other callbacks as well?",
+      "range": {
+        "startLine": 2651,
+        "startChar": 12,
+        "endLine": 2651,
+        "endChar": 51
+      },
+      "revId": "2b28ee11cac22c2ecf8d3004847819a0abbfbca3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
