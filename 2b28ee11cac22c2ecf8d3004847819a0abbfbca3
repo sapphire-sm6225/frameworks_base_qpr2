@@ -22,6 +22,30 @@
       "revId": "2b28ee11cac22c2ecf8d3004847819a0abbfbca3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "50fd1749_3d4ac586",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2651,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-02-08T05:25:14Z",
+      "side": 1,
+      "message": "I guess it\u0027s actually not needed here: removed. Prepared aosp/898973 to ensure that the network stack has the permissions before binding to it.",
+      "parentUuid": "2f8c3b84_734a2a96",
+      "range": {
+        "startLine": 2651,
+        "startChar": 12,
+        "endLine": 2651,
+        "endChar": 51
+      },
+      "revId": "2b28ee11cac22c2ecf8d3004847819a0abbfbca3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
