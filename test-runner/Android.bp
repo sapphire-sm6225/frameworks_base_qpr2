@@ -18,13 +18,10 @@
 // =====================================
 java_sdk_library {
     name: "android.test.runner",
-
     srcs: ["src/**/*.java"],
-
     errorprone: {
         javacflags: ["-Xep:DepAnn:ERROR"],
     },
-
     libs: [
         "android.test.base",
         "android.test.mock",
@@ -39,19 +36,15 @@ java_sdk_library {
         "junit.runner",
         "junit.textui",
     ],
-
     compile_dex: true
 }
-
 // Build the android.test.runner-minus-junit library
 // =================================================
 // This is only intended for inclusion in the legacy-android-test static
 // library and must not be used elsewhere.
 java_library {
     name: "android.test.runner-minus-junit",
-
     srcs: ["src/android/**/*.java"],
-
     sdk_version: "current",
     libs: [
         "android.test.base_static",
@@ -59,12 +52,10 @@ java_library {
         "junit",
     ],
 }
-
 // Build the repackaged.android.test.runner library
 // ================================================
 java_library_static {
     name: "repackaged.android.test.runner",
-
     srcs: ["src/**/*.java"],
     exclude_srcs: [
         "src/android/test/ActivityUnitTestCase.java",
@@ -75,14 +66,11 @@ java_library_static {
         "src/android/test/RenamingDelegatingContext.java",
         "src/android/test/ServiceTestCase.java",
     ],
-
     sdk_version: "current",
     libs: [
         "android.test.base_static",
     ],
-
     jarjar_rules: "jarjar-rules.txt",
     // Pin java_version until jarjar is certified to support later versions. http://b/72703434
     java_version: "1.8",
 }
-
