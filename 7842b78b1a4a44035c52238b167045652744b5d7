@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "67d120d6_a82bfd28",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 555,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-02-13T13:48:29Z",
+      "side": 1,
+      "message": "How about using LocalServices to communicate with NetworkPolicyManagerService. You can reference ConnectivityService.java to know how to use LocalService to get NetworkPolicyManagerInternal. And also reference NetworkPolicyManagerService.java/NetworkPolicyManagerInternal.java to know how to add new function.",
+      "revId": "7842b78b1a4a44035c52238b167045652744b5d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e243d1e9_8d93758a",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1027,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-02-13T13:48:29Z",
+      "side": 1,
+      "message": "Sync quota looks good to me. But why you remove updateNotificationsNL() ??",
+      "revId": "7842b78b1a4a44035c52238b167045652744b5d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1a63fa04_c95c9391",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1707,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-02-13T13:48:29Z",
+      "side": 1,
+      "message": "I know you want to reuse totalBytes logic, return updateNetworkRulesNeeded looks strange that updateNetworkRules should not have dependency with updateNetworkEnable",
+      "revId": "7842b78b1a4a44035c52238b167045652744b5d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
