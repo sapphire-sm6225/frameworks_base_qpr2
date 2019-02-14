@@ -34,6 +34,24 @@
       "revId": "54dd7eb7f65336efe5ddfbdb59f4a20b39d9dc86",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "307b0afc_e8a4afd5",
+        "filename": "api/system-current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 3104,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-14T08:58:45Z",
+      "side": 0,
+      "message": "We need to check compile-time usages as well. If code search doesn\u0027t find anything, it\u0027s fine.",
+      "parentUuid": "fbdf07a0_c520d162",
+      "revId": "54dd7eb7f65336efe5ddfbdb59f4a20b39d9dc86",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
