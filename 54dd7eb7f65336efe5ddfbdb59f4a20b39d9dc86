@@ -16,6 +16,24 @@
       "revId": "54dd7eb7f65336efe5ddfbdb59f4a20b39d9dc86",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fbdf07a0_c520d162",
+        "filename": "api/system-current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 3104,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-02-14T08:30:16Z",
+      "side": 0,
+      "message": "Confirmed: no usage of PERMISSION_MAINLINE_NETWORK_STACK outside our classes, so no usage of this method.",
+      "parentUuid": "af39afc7_108a82c9",
+      "revId": "54dd7eb7f65336efe5ddfbdb59f4a20b39d9dc86",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
