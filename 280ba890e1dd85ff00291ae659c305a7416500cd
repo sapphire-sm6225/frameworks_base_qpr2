@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fcbcbf17_c3edf608",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-02-14T14:34:32Z",
+      "side": 1,
+      "message": "For Jean:\n  In previous offline discuss, there is a the TODO item that wants remove the round trip to parcelable here. But this is necessary to avoid unmarshalling issues. If we remove it, the remote side would get below exception when it try to get ResultReceiver from intent extra.\n\n02-14 20:18:31.422 W/ActivityThread(17377): handleWindowVisibility: no activity for token android.os.BinderProxy@ca79466\n02-14 20:18:31.425 E/Parcel  (17377): Class not found when unmarshalling: com.android.server.connectivity.tethering.EntitlementManager$2\n02-14 20:18:31.425 E/Parcel  (17377): java.lang.ClassNotFoundException: com.android.server.connectivity.tethering.EntitlementManager$2\n02-14 20:18:31.425 E/Parcel  (17377):   at java.lang.Class.classForName(Native Method)\n02-14 20:18:31.425 E/Parcel  (17377):   at java.lang.Class.forName(Class.java:454)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.Parcel.readParcelableCreator(Parcel.java:2996)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.Parcel.readParcelable(Parcel.java:2948)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.Parcel.readValue(Parcel.java:2850)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.Parcel.readArrayMapInternal(Parcel.java:3226)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.BaseBundle.initializeFromParcelLocked(BaseBundle.java:288)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.BaseBundle.unparcel(BaseBundle.java:232)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.Bundle.getParcelable(Bundle.java:940)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.content.Intent.getParcelableExtra(Intent.java:7764)\n02-14 20:18:31.425 E/Parcel  (17377):   at com.android.settings.network.TetherProvisioningActivity.onCreate(TetherProvisioningActivity.java:49)",
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
