@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f9bbc003_b2a51c17",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-14T06:53:14Z",
+      "side": 1,
+      "message": "Doesn\u0027t look like we\u0027re testing anything here? If we\u0027re just checking that there is no exception, maybe add a comment?",
+      "revId": "eea4b1106f932c7158751da39c62fe647eb1bcbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "88f9133b_deb54e51",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3265,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-14T06:53:14Z",
+      "side": 1,
+      "message": "This is only required if the return is WANTED_AS_IS.",
+      "range": {
+        "startLine": 3265,
+        "startChar": 12,
+        "endLine": 3265,
+        "endChar": 40
+      },
+      "revId": "eea4b1106f932c7158751da39c62fe647eb1bcbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
