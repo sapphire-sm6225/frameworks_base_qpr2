@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3b9d7a88_a9fe323b",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T12:48:58Z",
+      "side": 1,
+      "message": "Nit: would put parenthesis around this for readability.",
+      "range": {
+        "startLine": 102,
+        "startChar": 22,
+        "endLine": 102,
+        "endChar": 49
+      },
+      "revId": "eb5e07b0c2c5f18409705581b2dad0f21ec0daec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cca3a8d2_de8cc98e",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T12:48:58Z",
+      "side": 1,
+      "message": "Actually, after thinking about this some more, I don\u0027t think this is correct, because of shared UIDs. If you look at the existing code, you\u0027ll see that the assumption is that a UID has all the permissions of *all* the packages in that UID. So for example there are many apps that have shared UID \"android.uid.phone\" (1001), and thus UID 1001 has the permissions of all those apps.\n\nIn the current code, if an app with UID 1001 is uninstalled, we\u0027ll remove all permissions for UID 1001. But instead we should re-examine all the permissions of all the apps installed as UID 1001 and only inform netd if there is any change in the permissions.The current code does handle this - for example, look at highestPermissionForUid.\n\nNot sure what to do about this. We could try to fix the code in this CL, but if it\u0027s too much work we might be better of refactoring the existing code to support the two new permissions.\n\nBasically I think we could turn the permissions bits from a Boolean (where null \u003d no permissions, false \u003d NETWORK, true \u003d SYSTEM) to a bitmask where 1 \u003c\u003c 0 \u003d INTERNET, 1 \u003c\u003c 1 \u003d NETWORK, 1 \u003c\u003c 2 \u003d SYSTEM, 1 \u003c\u003c 3 \u003d UPDATE_DEVICE_STATS, and rename highestPermissionForUid to getPermissionsForUid.\n\nIf we need code to be merged soon, perhaps it\u0027s simpler to modify what you have here and then refactor later.",
+      "range": {
+        "startLine": 124,
+        "startChar": 12,
+        "endLine": 124,
+        "endChar": 40
+      },
+      "revId": "eb5e07b0c2c5f18409705581b2dad0f21ec0daec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
