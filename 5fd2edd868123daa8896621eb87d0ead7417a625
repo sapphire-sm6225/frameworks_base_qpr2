@@ -148,6 +148,29 @@
       "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "888074fd_1ae28ed4",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T02:07:26Z",
+      "side": 1,
+      "message": "Is there a race here? What happens if an app is installed after we call getInstalledPackages but before we install the PackageListObserver? Will we correctly push down the permissions of that app to netd? If not, then we may need to scan the package list returned by getPackageList and process all those permissions.",
+      "range": {
+        "startLine": 181,
+        "startChar": 12,
+        "endLine": 181,
+        "endChar": 26
+      },
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
