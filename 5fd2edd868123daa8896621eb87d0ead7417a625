@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "fa0478b2_986fbe0a",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-15T04:03:19Z",
+      "side": 1,
+      "message": "Yes, it is done in the same thread.",
+      "parentUuid": "0db57e32_9075ab42",
+      "range": {
+        "startLine": 91,
+        "startChar": 15,
+        "endLine": 91,
+        "endChar": 27
+      },
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bb3b8b6a_fb2b7754",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 12
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "9354792b_6b366bbf",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-15T04:03:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bb3b8b6a_fb2b7754",
+      "range": {
+        "startLine": 94,
+        "startChar": 0,
+        "endLine": 95,
+        "endChar": 41
+      },
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b387beba_1cc08bc7",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 12
@@ -59,6 +107,30 @@
       "writtenOn": "2019-02-15T02:02:21Z",
       "side": 1,
       "message": "Should we add a Log.wtf here too? We should never get an onPackageRemoved for a package we don\u0027t know about, right?",
+      "range": {
+        "startLine": 112,
+        "startChar": 16,
+        "endLine": 112,
+        "endChar": 22
+      },
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5597d693_1b8fe243",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-15T04:03:19Z",
+      "side": 1,
+      "message": "If we have a package that doesn\u0027t have any of the permission we care, then we shouldn\u0027t store it in the map right? Or do we want to keep all packages in the map and send them to netd no matter what permission they have?",
+      "parentUuid": "b387beba_1cc08bc7",
       "range": {
         "startLine": 112,
         "startChar": 16,
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "4ba6d925_5c98eeb2",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-15T04:03:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3d9a70f9_d293b09b",
+      "range": {
+        "startLine": 135,
+        "startChar": 18,
+        "endLine": 135,
+        "endChar": 38
+      },
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "20dc0cb9_4f4812e8",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 12
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "98bab5d6_700e2390",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-15T04:03:19Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "20dc0cb9_4f4812e8",
+      "range": {
+        "startLine": 162,
+        "startChar": 20,
+        "endLine": 162,
+        "endChar": 34
+      },
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1a81b24b_5de4e672",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 12
@@ -131,6 +251,24 @@
       "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "41301301_595be7d4",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-15T04:03:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1a81b24b_5de4e672",
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -162,6 +300,48 @@
       "writtenOn": "2019-02-15T02:07:26Z",
       "side": 1,
       "message": "Is there a race here? What happens if an app is installed after we call getInstalledPackages but before we install the PackageListObserver? Will we correctly push down the permissions of that app to netd? If not, then we may need to scan the package list returned by getPackageList and process all those permissions.",
+      "range": {
+        "startLine": 181,
+        "startChar": 12,
+        "endLine": 181,
+        "endChar": 26
+      },
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f7c1f08b_3fcfbef4",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-15T04:03:19Z",
+      "side": 1,
+      "message": "I tested the observer is not called when register, I think it is designed to return the packagelist and let the caller decide what to do with the list of packages.",
+      "parentUuid": "fd135f22_2807333c",
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "02504e12_f0cc4f52",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-15T04:03:19Z",
+      "side": 1,
+      "message": "Actually I think the race is might be impossible to happen since this startMonitoring method get called in SystemReady() of connectivityService, is it possible to install a package during this time? If it is still possible, I think we can register the observer first and then call getInstalledPackages to get the app info and use a lock to protect mPackageNameUidMap.",
+      "parentUuid": "888074fd_1ae28ed4",
       "range": {
         "startLine": 181,
         "startChar": 12,
