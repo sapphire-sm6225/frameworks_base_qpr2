@@ -1,0 +1,153 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0db57e32_9075ab42",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T02:02:21Z",
+      "side": 1,
+      "message": "This may not be necessary if the onPackageAdded and onPackageRemoved methods are guaranteed to be called on the same thread, or with the same lock held. That seems like guarantee that it would be reasonable for the PackageManagerService to provide. Marking these synchronized is fine for now, but maybe look into what thread these are called on? Should be easy, just Log.d(TAG, Thread.currentThread().getName()).",
+      "range": {
+        "startLine": 91,
+        "startChar": 15,
+        "endLine": 91,
+        "endChar": 27
+      },
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb3b8b6a_fb2b7754",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T02:02:21Z",
+      "side": 1,
+      "message": "Will this fit on one line?",
+      "range": {
+        "startLine": 94,
+        "startChar": 0,
+        "endLine": 95,
+        "endChar": 41
+      },
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b387beba_1cc08bc7",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T02:02:21Z",
+      "side": 1,
+      "message": "Should we add a Log.wtf here too? We should never get an onPackageRemoved for a package we don\u0027t know about, right?",
+      "range": {
+        "startLine": 112,
+        "startChar": 16,
+        "endLine": 112,
+        "endChar": 22
+      },
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3d9a70f9_d293b09b",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T02:02:21Z",
+      "side": 1,
+      "message": "It looks like MATCH_KNOWN_PACKAGES is MATCH_UNINSTALLED_PACKAGES | MATCH_ANY_USER. MATCH_UNINSTALLED_PACKAGES will include packages we don\u0027t want, I think:\n\n     * Flag parameter to retrieve some information about all applications (even\n     * uninstalled ones) which have data directories. This state could have\n     * resulted if applications have been deleted with flag\n     * {@code DONT_DELETE_DATA} with a possibility of being replaced or\n     * reinstalled in future.\n\nMaybe what we want here is MATCH_ANY_USER?",
+      "range": {
+        "startLine": 135,
+        "startChar": 18,
+        "endLine": 135,
+        "endChar": 38
+      },
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "20dc0cb9_4f4812e8",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T02:02:21Z",
+      "side": 1,
+      "message": "Not for this CL, but we should try to unify the management of the permissions into one codepath.",
+      "range": {
+        "startLine": 162,
+        "startChar": 20,
+        "endLine": 162,
+        "endChar": 34
+      },
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1a81b24b_5de4e672",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T02:02:21Z",
+      "side": 1,
+      "message": "Nit: rename to sendPackagePermissionsToNetd.",
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd135f22_2807333c",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-15T02:02:21Z",
+      "side": 1,
+      "message": "Does this call result in the PackageListObserver being called once for every app on the system? If so, then we can remove the code that deals with otherNetdPerms above and also remove all the code that uses SparseIntArrays to deal with permissions, because we\u0027ll only ever send one IPC to netd for every package.",
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
