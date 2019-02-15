@@ -52,6 +52,24 @@
       "revId": "54dd7eb7f65336efe5ddfbdb59f4a20b39d9dc86",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8a9343ce_b9a113fa",
+        "filename": "api/system-current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 3104,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-02-15T08:09:17Z",
+      "side": 0,
+      "message": "Yes I checked that with code search and just double-checked the method usages",
+      "parentUuid": "307b0afc_e8a4afd5",
+      "revId": "54dd7eb7f65336efe5ddfbdb59f4a20b39d9dc86",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
