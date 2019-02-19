@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2813fd31_2d1fdfdd",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-19T18:29:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b9d7a88_a9fe323b",
+      "range": {
+        "startLine": 102,
+        "startChar": 22,
+        "endLine": 102,
+        "endChar": 49
+      },
+      "revId": "eb5e07b0c2c5f18409705581b2dad0f21ec0daec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cca3a8d2_de8cc98e",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 14
@@ -45,6 +69,30 @@
       "revId": "eb5e07b0c2c5f18409705581b2dad0f21ec0daec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8814c7b1_3d94e56e",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-19T18:29:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cca3a8d2_de8cc98e",
+      "range": {
+        "startLine": 124,
+        "startChar": 12,
+        "endLine": 124,
+        "endChar": 40
+      },
+      "revId": "eb5e07b0c2c5f18409705581b2dad0f21ec0daec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
