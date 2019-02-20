@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f65547a7_e7feb188",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-20T02:26:09Z",
+      "side": 1,
+      "message": "Suggest adding:\n\n. We need to keep track of this information because PackageListObserver#onPackageRemoved does not pass the UID.\n\n\nAlso, would suggest explaining exactly what this contains. \"Contains all package names that have the INTERNET or UPDATE_DEVICE_STATS permissions.\" ?",
+      "range": {
+        "startLine": 87,
+        "startChar": 53,
+        "endLine": 87,
+        "endChar": 54
+      },
+      "revId": "e5c2aaef4e964a69c05927e4530df55aba756eb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4b68e614_3fb8bcca",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-20T02:26:09Z",
+      "side": 1,
+      "message": "Can this happen? Should we have a wtf here?",
+      "range": {
+        "startLine": 100,
+        "startChar": 0,
+        "endLine": 101,
+        "endChar": 23
+      },
+      "revId": "e5c2aaef4e964a69c05927e4530df55aba756eb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
