@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "571f690b_2a94ddfb",
+        "filename": "core/java/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-02-20T04:45:57Z",
+      "side": 1,
+      "message": "can this go into it\u0027s own namespace to not pollute the one of the java code?\n\nMaybe com.android.xml.permission",
+      "range": {
+        "startLine": 14,
+        "startChar": 19,
+        "endLine": 14,
+        "endChar": 51
+      },
+      "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
