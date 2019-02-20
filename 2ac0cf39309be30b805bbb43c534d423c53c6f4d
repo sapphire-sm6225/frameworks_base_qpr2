@@ -22,6 +22,86 @@
       "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ebadcf0a_fad8cf5a",
+        "filename": "core/java/api/current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-02-20T04:51:14Z",
+      "side": 1,
+      "message": "Do we need public ctor\u0027s and set methods? The less API the better",
+      "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e123eb60_9c141a23",
+        "filename": "core/java/api/current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-02-20T04:51:14Z",
+      "side": 1,
+      "message": "Can we have @Nullable and @NonNull annotations?",
+      "range": {
+        "startLine": 6,
+        "startChar": 18,
+        "endLine": 6,
+        "endChar": 24
+      },
+      "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "054989e2_294ab453",
+        "filename": "core/java/api/current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-02-20T04:51:14Z",
+      "side": 1,
+      "message": "Why do some methods have underscores, others do not? I prefer no underscores",
+      "range": {
+        "startLine": 20,
+        "startChar": 28,
+        "endLine": 20,
+        "endChar": 29
+      },
+      "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc3d89db_a3d42c2b",
+        "filename": "core/java/api/current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-02-20T04:51:14Z",
+      "side": 1,
+      "message": "Can we hide most of the parsing logic as it should never be manually called",
+      "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
