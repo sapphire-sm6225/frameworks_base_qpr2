@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3319c5de_6f028cd5",
+        "filename": "core/java/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1187124
+      },
+      "writtenOn": "2019-02-20T05:53:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "571f690b_2a94ddfb",
+      "range": {
+        "startLine": 14,
+        "startChar": 19,
+        "endLine": 14,
+        "endChar": 51
+      },
+      "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ebadcf0a_fad8cf5a",
         "filename": "core/java/api/current.txt",
         "patchSetId": 4
@@ -36,6 +60,24 @@
       "writtenOn": "2019-02-20T04:51:14Z",
       "side": 1,
       "message": "Do we need public ctor\u0027s and set methods? The less API the better",
+      "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ca33ebbf_10699bb5",
+        "filename": "core/java/api/current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1187124
+      },
+      "writtenOn": "2019-02-20T05:53:48Z",
+      "side": 1,
+      "message": "Do you mean the most of ctor\u0027s and set method change to default or protected?",
+      "parentUuid": "ebadcf0a_fad8cf5a",
       "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "d305eeaf_ba5c9a8a",
+        "filename": "core/java/api/current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1187124
+      },
+      "writtenOn": "2019-02-20T05:53:48Z",
+      "side": 1,
+      "message": "I think we can have @Nullable by nillable in xsd syntax.\nBut I can\u0027t find a syntax matches @NonNull annotation.",
+      "parentUuid": "e123eb60_9c141a23",
+      "range": {
+        "startLine": 6,
+        "startChar": 18,
+        "endLine": 6,
+        "endChar": 24
+      },
+      "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "054989e2_294ab453",
         "filename": "core/java/api/current.txt",
         "patchSetId": 4
@@ -88,6 +154,30 @@
     },
     {
       "key": {
+        "uuid": "d9e031c0_0bc5e793",
+        "filename": "core/java/api/current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1187124
+      },
+      "writtenOn": "2019-02-20T05:53:48Z",
+      "side": 1,
+      "message": "The \"package\" is predefine keywords in java. So to avoid name collision, we add the \"_\" prefix.",
+      "parentUuid": "054989e2_294ab453",
+      "range": {
+        "startLine": 20,
+        "startChar": 28,
+        "endLine": 20,
+        "endChar": 29
+      },
+      "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bc3d89db_a3d42c2b",
         "filename": "core/java/api/current.txt",
         "patchSetId": 4
@@ -99,6 +189,24 @@
       "writtenOn": "2019-02-20T04:51:14Z",
       "side": 1,
       "message": "Can we hide most of the parsing logic as it should never be manually called",
+      "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e0b67236_822f6860",
+        "filename": "core/java/api/current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1187124
+      },
+      "writtenOn": "2019-02-20T05:53:48Z",
+      "side": 1,
+      "message": "Do you mean the most of ctor\u0027s and set method change to default or protected?",
+      "parentUuid": "bc3d89db_a3d42c2b",
       "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
