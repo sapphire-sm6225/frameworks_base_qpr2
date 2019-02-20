@@ -149,6 +149,30 @@
     },
     {
       "key": {
+        "uuid": "edee31b4_7f815d87",
+        "filename": "core/java/api/current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-02-20T06:03:10Z",
+      "side": 1,
+      "message": "minLength and required seem to things that we can look into",
+      "parentUuid": "d305eeaf_ba5c9a8a",
+      "range": {
+        "startLine": 6,
+        "startChar": 18,
+        "endLine": 6,
+        "endChar": 24
+      },
+      "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "054989e2_294ab453",
         "filename": "core/java/api/current.txt",
         "patchSetId": 4
@@ -184,6 +208,30 @@
       "side": 1,
       "message": "The \"package\" is predefine keywords in java. So to avoid name collision, we add the \"_\" prefix.",
       "parentUuid": "054989e2_294ab453",
+      "range": {
+        "startLine": 20,
+        "startChar": 28,
+        "endLine": 20,
+        "endChar": 29
+      },
+      "revId": "2ac0cf39309be30b805bbb43c534d423c53c6f4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "04cbeea7_d219e94b",
+        "filename": "core/java/api/current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-02-20T06:03:10Z",
+      "side": 1,
+      "message": "getPackage is not a reserved keyword. I don\u0027t think the _ is necessary",
+      "parentUuid": "d9e031c0_0bc5e793",
       "range": {
         "startLine": 20,
         "startChar": 28,
