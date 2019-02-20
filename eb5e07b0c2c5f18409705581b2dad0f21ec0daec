@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "6e3f0938_c599f93a",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-02-20T00:00:32Z",
+      "side": 1,
+      "message": "Do we still need this array? It looks like we only ever look at it when an app is uninstalled, and even then, the only benefit is that if the app has no permissions we skip a call to the package manager. But when an app is uninstalled, it almost certainly has one of the permissions we care about, because almost everything has the INTERNET permission. So we almost never skip the call to the package manager anyway.\n\nCan we remove it? If we can, then that would simplify the locking, which is always a good thing.",
+      "range": {
+        "startLine": 87,
+        "startChar": 0,
+        "endLine": 89,
+        "endChar": 76
+      },
+      "revId": "eb5e07b0c2c5f18409705581b2dad0f21ec0daec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3b9d7a88_a9fe323b",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 14
