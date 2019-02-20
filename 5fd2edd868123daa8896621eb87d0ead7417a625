@@ -399,6 +399,30 @@
       "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a4c8edcd_f52deebf",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-20T19:01:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "02504e12_f0cc4f52",
+      "range": {
+        "startLine": 181,
+        "startChar": 12,
+        "endLine": 181,
+        "endChar": 26
+      },
+      "revId": "5fd2edd868123daa8896621eb87d0ead7417a625",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

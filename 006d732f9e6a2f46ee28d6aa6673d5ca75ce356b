@@ -822,6 +822,30 @@
       "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2badb84f_6c8a8eb9",
+        "filename": "services/core/java/com/android/server/pm/Settings.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 4126,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-02-20T19:01:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4e39b170_b299d23d",
+      "range": {
+        "startLine": 4126,
+        "startChar": 83,
+        "endLine": 4126,
+        "endChar": 89
+      },
+      "revId": "006d732f9e6a2f46ee28d6aa6673d5ca75ce356b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
