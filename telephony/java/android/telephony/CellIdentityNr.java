@@ -91,8 +91,7 @@ public final class CellIdentityNr extends CellIdentity {
      * Get the Absolute Radio Frequency Channel Number.
      * @return Integer value in range [0, 3279165] or {@link CellInfo#UNAVAILABLE} if unknown.
      */
-    @Override
-    public int getChannelNumber() {
+    public int getNrarfcn() {
         return mNrArfcn;
     }
 
