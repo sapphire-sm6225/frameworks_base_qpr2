@@ -16,6 +16,7 @@
 package android.net;
 
 import android.net.PrivateDnsConfigParcel;
+import android.net.INetworkChecker;
 
 /** @hide */
 oneway interface INetworkMonitor {
@@ -43,4 +44,5 @@ oneway interface INetworkMonitor {
     void notifyNetworkDisconnected();
     void notifyLinkPropertiesChanged();
     void notifyNetworkCapabilitiesChanged();
+    void registerNetworkChecker(in INetworkChecker checker);
 }
