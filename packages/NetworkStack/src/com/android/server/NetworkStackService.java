@@ -59,6 +59,7 @@ import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.Iterator;
+import android.net.INetworkChecker;
 
 /**
  * Android service used to start the network stack when bound to via an intent.
@@ -298,6 +299,12 @@ public class NetworkStackService extends Service {
         public void notifyNetworkCapabilitiesChanged() {
             checkNetworkStackCallingPermission();
             mNm.notifyNetworkCapabilitiesChanged();
+        }
+
+        @Override
+        public void registerNetworkChecker(INetworkChecker checker) {
+            checkNetworkStackCallingPermission();
+            mNm.registerNetworkChecker(checker);
         }
     }
 }
