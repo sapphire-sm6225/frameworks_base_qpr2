@@ -22,6 +22,30 @@
       "revId": "0b5ad9809dc6039096785ad9a46d72862c72311f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6077be01_07dd5470",
+        "filename": "core/java/android/net/TestNetworkInterface.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2019-02-26T21:13:21Z",
+      "side": 1,
+      "message": "Ack. I think I\u0027ll spin a new CL for it. I\u0027m not too familiar with stable parcelables, so I\u0027d rather not push this back unless you feel strongly about it.",
+      "parentUuid": "8065d800_7c318e9d",
+      "range": {
+        "startLine": 29,
+        "startChar": 19,
+        "endLine": 29,
+        "endChar": 39
+      },
+      "revId": "0b5ad9809dc6039096785ad9a46d72862c72311f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
