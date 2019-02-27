@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7bfc4e3b_3e3e08ae",
+        "filename": "services/core/java/com/android/server/pm/PackageDexOptimizer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-02-27T08:07:32Z",
+      "side": 1,
+      "message": "looks like weird alignment.",
+      "range": {
+        "startLine": 153,
+        "startChar": 22,
+        "endLine": 155,
+        "endChar": 33
+      },
+      "revId": "af2d44df3ea9c0b5f731e14d5301124f20b7d0d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8ae33792_a72f31c6",
+        "filename": "services/core/java/com/android/server/pm/PackageDexOptimizer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-02-27T08:07:32Z",
+      "side": 1,
+      "message": "maybe use the library name here?",
+      "range": {
+        "startLine": 169,
+        "startChar": 39,
+        "endLine": 169,
+        "endChar": 42
+      },
+      "revId": "af2d44df3ea9c0b5f731e14d5301124f20b7d0d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "30da1ccb_8956463d",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 9459,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-02-27T08:07:32Z",
+      "side": 1,
+      "message": "line too long",
+      "range": {
+        "startLine": 9459,
+        "startChar": 0,
+        "endLine": 9459,
+        "endChar": 103
+      },
+      "revId": "af2d44df3ea9c0b5f731e14d5301124f20b7d0d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c8bb3054_0182aeb7",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 9505,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-02-27T08:07:32Z",
+      "side": 1,
+      "message": "Why do we need this?",
+      "range": {
+        "startLine": 9505,
+        "startChar": 12,
+        "endLine": 9505,
+        "endChar": 57
+      },
+      "revId": "af2d44df3ea9c0b5f731e14d5301124f20b7d0d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "079d9b92_55eb5602",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 9534,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-02-27T08:07:32Z",
+      "side": 1,
+      "message": "I think this should syncronized with mPackages.\n\nL661:\n    // Keys are String (package name), values are Package.  This also serves\n    // as the lock for the global state.  Methods that must be called with\n    // this lock held have the prefix \"LP\".\n    @GuardedBy(\"mPackages\")\n    final ArrayMap\u003cString, PackageParser.Package\u003e mPackages \u003d new ArrayMap\u003c\u003e();",
+      "range": {
+        "startLine": 9534,
+        "startChar": 51,
+        "endLine": 9534,
+        "endChar": 60
+      },
+      "revId": "af2d44df3ea9c0b5f731e14d5301124f20b7d0d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7051a84e_3d874a35",
+        "filename": "services/core/java/com/android/server/pm/dex/DexoptUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2019-02-27T08:07:32Z",
+      "side": 1,
+      "message": "add a new unit test for this. Here:\nhttps://cs.corp.google.com/aosp-master/frameworks/base/services/tests/servicestests/src/com/android/server/pm/dex/DexoptUtilsTest.java",
+      "range": {
+        "startLine": 179,
+        "startChar": 25,
+        "endLine": 179,
+        "endChar": 46
+      },
+      "revId": "af2d44df3ea9c0b5f731e14d5301124f20b7d0d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
