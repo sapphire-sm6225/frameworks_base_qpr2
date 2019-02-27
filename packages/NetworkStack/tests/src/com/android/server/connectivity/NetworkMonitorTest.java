@@ -61,6 +61,8 @@ import android.support.test.runner.AndroidJUnit4;
 import android.telephony.TelephonyManager;
 import android.util.ArrayMap;
 
+import com.android.networkstack.IResourceManager;
+
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -96,6 +98,7 @@ public class NetworkMonitorTest {
     private @Mock HttpURLConnection mOtherFallbackConnection;
     private @Mock Random mRandom;
     private @Mock NetworkMonitor.Dependencies mDependencies;
+    private @Mock IResourceManager mResourceManager;
     private @Mock INetworkMonitorCallbacks mCallbacks;
     private @Spy Network mNetwork = new Network(TEST_NETID);
 
@@ -188,7 +191,7 @@ public class NetworkMonitorTest {
         WrappedNetworkMonitor(Context context, Network network, IpConnectivityLog logger,
                 Dependencies deps) {
                 super(context, mCallbacks, network, logger,
-                        new SharedLog("test_nm"), deps);
+                        new SharedLog("test_nm"), mResourceManager, deps);
         }
 
         @Override
@@ -222,7 +225,7 @@ public class NetworkMonitorTest {
     private NetworkMonitor makeMonitor() {
         final NetworkMonitor nm = new NetworkMonitor(
                 mContext, mCallbacks, mNetwork, mLogger, mValidationLogger,
-                mDependencies);
+                mResourceManager, mDependencies);
         nm.start();
         waitForIdle(nm.getHandler());
         return nm;
