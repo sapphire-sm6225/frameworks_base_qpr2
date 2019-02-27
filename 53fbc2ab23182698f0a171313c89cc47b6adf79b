@@ -48,6 +48,54 @@
     },
     {
       "key": {
+        "uuid": "0c160e15_0ef856f7",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 9506,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2019-02-27T21:43:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "990f2e0e_057c3b12",
+      "range": {
+        "startLine": 9506,
+        "startChar": 2,
+        "endLine": 9506,
+        "endChar": 8
+      },
+      "revId": "53fbc2ab23182698f0a171313c89cc47b6adf79b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "75e7d975_8d647560",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 9506,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2019-02-27T21:43:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0bdf0cf5_899795d4",
+      "range": {
+        "startLine": 9506,
+        "startChar": 28,
+        "endLine": 9506,
+        "endChar": 47
+      },
+      "revId": "53fbc2ab23182698f0a171313c89cc47b6adf79b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4a655420_1bbc180e",
         "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 10
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "9565565e_30148db4",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 9519,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2019-02-27T21:43:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4a655420_1bbc180e",
+      "range": {
+        "startLine": 9519,
+        "startChar": 0,
+        "endLine": 9519,
+        "endChar": 8
+      },
+      "revId": "53fbc2ab23182698f0a171313c89cc47b6adf79b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7ce57d42_96d85abd",
         "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
         "patchSetId": 10
@@ -82,6 +154,30 @@
       "writtenOn": "2019-02-27T21:35:39Z",
       "side": 1,
       "message": "you take pains above to lock mPackages before de-referencing, but, don\u0027t do that here. synchronize mPackages internally or name it whateverLocked() and require the caller to take mPackages",
+      "range": {
+        "startLine": 9538,
+        "startChar": 16,
+        "endLine": 9538,
+        "endChar": 87
+      },
+      "revId": "53fbc2ab23182698f0a171313c89cc47b6adf79b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f97a857d_b51b2af6",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 9538,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2019-02-27T21:43:07Z",
+      "side": 1,
+      "message": "Done internally. BTW, what do you mean \"you take pains\"? Is it OK to hold mPackages lock for a while? I was under the impression we want short synchronized statements here?",
+      "parentUuid": "7ce57d42_96d85abd",
       "range": {
         "startLine": 9538,
         "startChar": 16,
