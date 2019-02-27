@@ -46,6 +46,30 @@
       "revId": "0b5ad9809dc6039096785ad9a46d72862c72311f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b3037f8c_a2400c8c",
+        "filename": "core/java/android/net/TestNetworkInterface.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-02-27T03:09:03Z",
+      "side": 1,
+      "message": "Fair enough. I don\u0027t mind too much either way, your current code reads fine to me anyway. But to explain better what I was getting at, it was about replacing these 60 lines of code with :\nTestNetworkInterface.aidl:\nparcelable TestNetworkInterface {\n  ParcelFileDecriptor fileDescriptor;\n  String interfaceName;\n}\n\n...but I now realize there is no way as of now to put a fd in a stable AIDL AFAICT, so what I meant is not even feasible probably.",
+      "parentUuid": "6077be01_07dd5470",
+      "range": {
+        "startLine": 29,
+        "startChar": 19,
+        "endLine": 29,
+        "endChar": 39
+      },
+      "revId": "0b5ad9809dc6039096785ad9a46d72862c72311f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
