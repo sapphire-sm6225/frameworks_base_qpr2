@@ -115,7 +115,7 @@ public class DynamicAndroidService extends IDynamicAndroidService.Stub implement
     @Override
     public boolean toggle() throws RemoteException {
         IGsiService gsiService = getGsiService();
-        if (gsiService.isGsiRunning()) {
+        if (gsiService.isGsiEnabled()) {
             return gsiService.disableGsiInstall();
         } else {
             return gsiService.setGsiBootable() == 0;
