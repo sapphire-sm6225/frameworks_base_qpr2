@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "09d3a6f2_8f752508",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 843,
+      "author": {
+        "id": 1386891
+      },
+      "writtenOn": "2019-02-28T15:32:16Z",
+      "side": 1,
+      "message": "@JavaOnlyStableParcelable parcelable can have only Java backend.",
+      "revId": "5a0bd4b0a9b2c687111e5513ccb13e895ec4b3b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
