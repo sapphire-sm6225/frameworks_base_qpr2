@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d3dee31_9faa4ba7",
+        "filename": "services/core/java/com/android/server/pm/PackageManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 9539,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2019-03-01T09:50:06Z",
+      "side": 1,
+      "message": "I think it would be better if you acquired the lock just one (outside the for loop) so that you get a consistent view of mPackages.",
+      "range": {
+        "startLine": 9539,
+        "startChar": 16,
+        "endLine": 9539,
+        "endChar": 42
+      },
+      "revId": "4a0091cb7331566ad81498ff30bf99a0127d6c17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
