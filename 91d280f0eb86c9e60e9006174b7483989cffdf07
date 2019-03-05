@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "94684f1a_e735be5d",
+        "filename": "services/core/java/com/android/server/DynamicAndroidService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1120915
+      },
+      "writtenOn": "2019-03-05T06:26:29Z",
+      "side": 1,
+      "message": "toggle() is only effective on next reboot? And, isGsiEnabled() returns current status, right?\nPer this design, how to enable() / disable() AOT for next reboot?\n\nIt would be great if we have simple setEnable(boolean) API.",
+      "range": {
+        "startLine": 118,
+        "startChar": 23,
+        "endLine": 118,
+        "endChar": 35
+      },
+      "revId": "91d280f0eb86c9e60e9006174b7483989cffdf07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
