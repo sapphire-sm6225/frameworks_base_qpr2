@@ -22,6 +22,30 @@
       "revId": "91d280f0eb86c9e60e9006174b7483989cffdf07",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ca1f48d3_ea299407",
+        "filename": "services/core/java/com/android/server/DynamicAndroidService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1120915
+      },
+      "writtenOn": "2019-03-05T06:32:41Z",
+      "side": 1,
+      "message": "If isGsiEnabled() returns whether AOT is enabled on next run. An alternative of setEnable() would be adding a isGsiEnabled() next to toggle(), though I consider setEnable() is easier.",
+      "parentUuid": "94684f1a_e735be5d",
+      "range": {
+        "startLine": 118,
+        "startChar": 23,
+        "endLine": 118,
+        "endChar": 35
+      },
+      "revId": "91d280f0eb86c9e60e9006174b7483989cffdf07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
