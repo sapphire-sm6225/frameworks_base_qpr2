@@ -178,6 +178,30 @@
     },
     {
       "key": {
+        "uuid": "90debad4_70b868cf",
+        "filename": "core/xsd/permission.xsd",
+        "patchSetId": 9
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1187124
+      },
+      "writtenOn": "2019-03-06T11:48:37Z",
+      "side": 1,
+      "message": "No. These attributes were wrongly added due to my mistakes. I\u0027m sorry.",
+      "parentUuid": "be814f9c_afefb30b",
+      "range": {
+        "startLine": 48,
+        "startChar": 32,
+        "endLine": 50,
+        "endChar": 44
+      },
+      "revId": "960fe5eed5a4f67c07b1e5ac8f85d830b0be0fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "713997c3_be01841f",
         "filename": "core/xsd/permission.xsd",
         "patchSetId": 9
