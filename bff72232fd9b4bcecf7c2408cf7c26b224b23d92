@@ -1,0 +1,642 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1721ec2d_8d2ccbb0",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "describing",
+      "range": {
+        "startLine": 3,
+        "startChar": 51,
+        "endLine": 3,
+        "endChar": 59
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e4d567a8_c602a7fb",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "schemas",
+      "range": {
+        "startLine": 3,
+        "startChar": 60,
+        "endLine": 3,
+        "endChar": 66
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4e16532b_9fa9b001",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "are",
+      "range": {
+        "startLine": 5,
+        "startChar": 37,
+        "endLine": 5,
+        "endChar": 39
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "66cb20cb_5657820f",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "proxy for the schema of a xml file used",
+      "range": {
+        "startLine": 5,
+        "startChar": 70,
+        "endLine": 5,
+        "endChar": 79
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4b850af6_8836bab9",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "apps",
+      "range": {
+        "startLine": 5,
+        "startChar": 58,
+        "endLine": 5,
+        "endChar": 61
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "55c489d0_b0887ba5",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "T",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 4
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ac4ffe29_3e462d8c",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "in the",
+      "range": {
+        "startLine": 5,
+        "startChar": 17,
+        "endLine": 5,
+        "endChar": 19
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eafe53af_c7adc2f7",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "between the",
+      "range": {
+        "startLine": 6,
+        "startChar": 0,
+        "endLine": 6,
+        "endChar": 7
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "128bb4f0_dd6748f8",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "The xml files are only ever parsed by apps on the system partition.",
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a79b3655_fede856c",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "A",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 67
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "272993aa_497b3877",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "(remove)",
+      "range": {
+        "startLine": 11,
+        "startChar": 42,
+        "endLine": 11,
+        "endChar": 47
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "93546481_5eeb0f80",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "(remove)",
+      "range": {
+        "startLine": 11,
+        "startChar": 79,
+        "endLine": 12,
+        "endChar": 27
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "09a596ad_ba86726b",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "Then run",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 40,
+        "endChar": 11
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0b1fb32f_2c619193",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "(new line)\n(new line)",
+      "range": {
+        "startLine": 41,
+        "startChar": 62,
+        "endLine": 41,
+        "endChar": 63
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f31f570_de2c3124",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "\" to",
+      "range": {
+        "startLine": 41,
+        "startChar": 16,
+        "endLine": 41,
+        "endChar": 19
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a7a98668_59ceb474",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "modules",
+      "range": {
+        "startLine": 41,
+        "startChar": 47,
+        "endLine": 41,
+        "endChar": 61
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34f27d1f_d6b8a481",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "or \"",
+      "range": {
+        "startLine": 40,
+        "startChar": 69,
+        "endLine": 41,
+        "endChar": 1
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "14d72b74_63ce5434",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "(remove, as the information is duplicated below or is Google internal)",
+      "range": {
+        "startLine": 47,
+        "startChar": 0,
+        "endLine": 51,
+        "endChar": 60
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2aa9f315_5ec50257",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": ". Partners are not allowed to create new vendor images using deprecated tags",
+      "range": {
+        "startLine": 53,
+        "startChar": 17,
+        "endLine": 54,
+        "endChar": 14
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "201190b7_a31b9e5c",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": ", a",
+      "range": {
+        "startLine": 83,
+        "startChar": 44,
+        "endLine": 83,
+        "endChar": 46
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d2ca3cbc_8cf78668",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "(remove)",
+      "range": {
+        "startLine": 83,
+        "startChar": 76,
+        "endLine": 84,
+        "endChar": 5
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b0f205d1_b6f6615c",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "2 years",
+      "range": {
+        "startLine": 86,
+        "startChar": 6,
+        "endLine": 86,
+        "endChar": 26
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3eddaf9b_7b6cd18d",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "in the",
+      "range": {
+        "startLine": 87,
+        "startChar": 0,
+        "endLine": 87,
+        "endChar": 3
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e7c8d9c6_9799ffb0",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "(remove)",
+      "range": {
+        "startLine": 87,
+        "startChar": 24,
+        "endLine": 87,
+        "endChar": 34
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4126714f_b1bda09e",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "(remove)",
+      "range": {
+        "startLine": 90,
+        "startChar": 29,
+        "endLine": 90,
+        "endChar": 35
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5a749b16_c5ceb017",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "by copying",
+      "range": {
+        "startLine": 91,
+        "startChar": 14,
+        "endLine": 91,
+        "endChar": 44
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cfcc2ef0_7c2ef864",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "Only the follow tags and attributes are allowed:",
+      "range": {
+        "startLine": 95,
+        "startChar": 0,
+        "endLine": 98,
+        "endChar": 52
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d0bcf19f_dc5f7fc4",
+        "filename": "core/xsd/schema/README.md",
+        "patchSetId": 8
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T03:19:01Z",
+      "side": 1,
+      "message": "Can you list all supported tags with the supported attributes and values. e.g.\n\n\"xsd:element\" [\n    \"xsd:minOccurs\" {\n        values: [ 0, 1 ]\n    },\n    \"xsd:name\" {\n        values: any valid java name\n    }\n]",
+      "range": {
+        "startLine": 100,
+        "startChar": 0,
+        "endLine": 133,
+        "endChar": 128
+      },
+      "revId": "bff72232fd9b4bcecf7c2408cf7c26b224b23d92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
