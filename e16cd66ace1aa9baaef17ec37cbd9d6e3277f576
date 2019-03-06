@@ -70,6 +70,30 @@
       "revId": "e16cd66ace1aa9baaef17ec37cbd9d6e3277f576",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e575d7a_b1818667",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1121354
+      },
+      "writtenOn": "2019-03-06T19:31:22Z",
+      "side": 1,
+      "message": "I might missed your point here but I think PERMISSION_UPDATE_DEVICE_STATS is only available for system apps so 3rd party apps cannot access to it. It is granted to system apps when they get installed so we probably don\u0027t have the case where app declared it but not granted.",
+      "parentUuid": "56f10294_755545ff",
+      "range": {
+        "startLine": 158,
+        "startChar": 8,
+        "endLine": 159,
+        "endChar": 34
+      },
+      "revId": "e16cd66ace1aa9baaef17ec37cbd9d6e3277f576",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
