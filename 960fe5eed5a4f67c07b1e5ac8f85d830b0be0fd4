@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "9379bde3_75b40288",
+        "filename": "core/xsd/permission.xsd",
+        "patchSetId": 9
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1187124
+      },
+      "writtenOn": "2019-03-06T05:33:37Z",
+      "side": 1,
+      "message": "If root tag is \"config\", it means the xml file is in \"etc/sysconfig\". But we don\u0027t support xml files in \"etc/sysconfig\" dir.",
+      "parentUuid": "aa389250_2a32bcb6",
+      "revId": "960fe5eed5a4f67c07b1e5ac8f85d830b0be0fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e13c9088_64d61a1b",
         "filename": "core/xsd/permission.xsd",
         "patchSetId": 9
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "72f2975f_435fe957",
+        "filename": "core/xsd/permission.xsd",
+        "patchSetId": 9
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1187124
+      },
+      "writtenOn": "2019-03-06T05:33:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e13c9088_64d61a1b",
+      "revId": "960fe5eed5a4f67c07b1e5ac8f85d830b0be0fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dabe508b_4bf2030e",
         "filename": "core/xsd/permission.xsd",
         "patchSetId": 9
@@ -50,6 +86,24 @@
       "revId": "960fe5eed5a4f67c07b1e5ac8f85d830b0be0fd4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34f3a7ec_4c60c072",
+        "filename": "core/xsd/permission.xsd",
+        "patchSetId": 9
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1187124
+      },
+      "writtenOn": "2019-03-06T05:33:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dabe508b_4bf2030e",
+      "revId": "960fe5eed5a4f67c07b1e5ac8f85d830b0be0fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -76,6 +130,30 @@
     },
     {
       "key": {
+        "uuid": "c5acb6e4_af020245",
+        "filename": "core/xsd/permission.xsd",
+        "patchSetId": 9
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1187124
+      },
+      "writtenOn": "2019-03-06T05:33:37Z",
+      "side": 1,
+      "message": "I removed it.",
+      "parentUuid": "3473b58c_41e596b8",
+      "range": {
+        "startLine": 48,
+        "startChar": 32,
+        "endLine": 50,
+        "endChar": 44
+      },
+      "revId": "960fe5eed5a4f67c07b1e5ac8f85d830b0be0fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "713997c3_be01841f",
         "filename": "core/xsd/permission.xsd",
         "patchSetId": 9
@@ -90,6 +168,24 @@
       "revId": "960fe5eed5a4f67c07b1e5ac8f85d830b0be0fd4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7d57b6cc_ed76d77f",
+        "filename": "core/xsd/permission.xsd",
+        "patchSetId": 9
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1187124
+      },
+      "writtenOn": "2019-03-06T05:33:37Z",
+      "side": 1,
+      "message": "That link is for \"privapp-permissions\" element.",
+      "parentUuid": "713997c3_be01841f",
+      "revId": "960fe5eed5a4f67c07b1e5ac8f85d830b0be0fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
