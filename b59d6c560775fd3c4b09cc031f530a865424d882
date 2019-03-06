@@ -756,6 +756,30 @@
     },
     {
       "key": {
+        "uuid": "e1c79839_b08d116b",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "Then how about the following :\n\nif (!mHandler.getLooper().isCurrentThread()) {\n  mLog.log(...);\n  mHandler.post(() -\u003e reevaluateSimCardProvisioning());\n  return;\n}\n\n\n...then the test calls TestUtils.waitForIdleHandler(mHandler, 1000); immediately after calling reevaluateSimCardProvisioning.\n\nIt may also be possible alternatively to use the new mockito capabilities to mock final classes to work around this problem in the test",
+      "parentUuid": "adceb6f6_ac67440a",
+      "range": {
+        "startLine": 283,
+        "startChar": 12,
+        "endLine": 283,
+        "endChar": 97
+      },
+      "revId": "b59d6c560775fd3c4b09cc031f530a865424d882",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7502509f_b494693f",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 18

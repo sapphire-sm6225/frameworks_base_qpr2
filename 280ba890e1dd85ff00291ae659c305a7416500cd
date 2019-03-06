@@ -2,6 +2,144 @@
   "comments": [
     {
       "key": {
+        "uuid": "0a908d98_fc4162a3",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "Suggest adding a comment here about what the entitlement manager will do with this message. Will it send it ? If so, when ? Will it listen to it ?",
+      "range": {
+        "startLine": 227,
+        "startChar": 31,
+        "endLine": 227,
+        "endChar": 64
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f5eaa8c1_df5daada",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "Maybe \"scheduleProvisioningRechecksIfNeeded\" ?",
+      "range": {
+        "startLine": 395,
+        "startChar": 17,
+        "endLine": 395,
+        "endChar": 39
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a340b0e0_63aedd83",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "SparseIntArray is not thread-safe. Unfortunately you are calling addDownstreamMapping in the proxy result receiver, and if my reading is correct this is running on an arbitrary binder thread, so you need to either move that processing on the Handler or lock. I would favor moving it on the handler if it\u0027s feasible. If you move it on the handler, add a comment to {add,remove}DownstreamMapping that they need to be called only on the handler thread.",
+      "range": {
+        "startLine": 442,
+        "startChar": 8,
+        "endLine": 442,
+        "endChar": 26
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7fa13e76_f1c68d62",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "\"TETHERING UNKNOWN VALUE (%d)\" or so",
+      "range": {
+        "startLine": 528,
+        "startChar": 38,
+        "endLine": 528,
+        "endChar": 45
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5438b16f_c8006db0",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "How about \"errorString\"",
+      "range": {
+        "startLine": 532,
+        "startChar": 26,
+        "endLine": 532,
+        "endChar": 37
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0132f2de_02409fe3",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 537,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "\"UNKNOWN ERROR (%d)\" I guess, otherwise you don\u0027t have context to know what this is.",
+      "range": {
+        "startLine": 537,
+        "startChar": 38,
+        "endLine": 537,
+        "endChar": 45
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "fcbcbf17_c3edf608",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 21
@@ -13,6 +151,231 @@
       "writtenOn": "2019-02-14T14:34:32Z",
       "side": 1,
       "message": "For Jean:\n  In previous offline discuss, there is a the TODO item that wants remove the round trip to parcelable here. But this is necessary to avoid unmarshalling issues. If we remove it, the remote side would get below exception when it try to get ResultReceiver from intent extra.\n\n02-14 20:18:31.422 W/ActivityThread(17377): handleWindowVisibility: no activity for token android.os.BinderProxy@ca79466\n02-14 20:18:31.425 E/Parcel  (17377): Class not found when unmarshalling: com.android.server.connectivity.tethering.EntitlementManager$2\n02-14 20:18:31.425 E/Parcel  (17377): java.lang.ClassNotFoundException: com.android.server.connectivity.tethering.EntitlementManager$2\n02-14 20:18:31.425 E/Parcel  (17377):   at java.lang.Class.classForName(Native Method)\n02-14 20:18:31.425 E/Parcel  (17377):   at java.lang.Class.forName(Class.java:454)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.Parcel.readParcelableCreator(Parcel.java:2996)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.Parcel.readParcelable(Parcel.java:2948)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.Parcel.readValue(Parcel.java:2850)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.Parcel.readArrayMapInternal(Parcel.java:3226)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.BaseBundle.initializeFromParcelLocked(BaseBundle.java:288)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.BaseBundle.unparcel(BaseBundle.java:232)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.os.Bundle.getParcelable(Bundle.java:940)\n02-14 20:18:31.425 E/Parcel  (17377):   at android.content.Intent.getParcelableExtra(Intent.java:7764)\n02-14 20:18:31.425 E/Parcel  (17377):   at com.android.settings.network.TetherProvisioningActivity.onCreate(TetherProvisioningActivity.java:49)",
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "67492c0f_1dc9aff2",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "Urgh I see. So that\u0027s what\u0027s happening.\n\nResultReceiver is a public class that implements Parcelable. But the process at the other end needs to know about the class if it wants to be able to load it. This will work transparently if the receiver subclass is a framework class that is visible to the process (that is, if it\u0027s public or @SystemApi). Of course in this case it\u0027s just an anonymous class in EntitlementManager, so it\u0027s not accessible at all to the Settings process.\n\nThe reason making a parcelable round trip works is that you don\u0027t get an instance of this receiver out of the unparceling ; instead you get a receiver that shares its binder token and all other fields reset. But that binder token has a ref to the anonymous class and will continue functioning as such, which is why it works.\n\nThis happens because ResultReceiver was never conceived to be used in this way. It was meant to be for public classes, I think. Ideally we should migrate away from this and have an AIDL, or maybe there is another simple tool in the framework that I\u0027m not aware of. But let\u0027s not do this now.\n\nImmediately, a better option if that was possible would be to obtain a vanilla instance of ResultReceiver, but because everything in that class is package-private, it doesn\u0027t seem to me like it\u0027s possible.\n\nTherefore, let\u0027s keep the current code. But please do document this on \"writeToParcel\", because \"unmarshalling issues\" is really unclear – it doesn\u0027t tell you what kind of issues. Now we know.\n\nSuggested wording for the comment :\n// Instances of ResultReceiver need to be public classes for remote processes to be able\n// to load them (otherwise, ClassNotFoundException). For private classes, this method\n// performs a trick : round-trip parceling any instance of ResultReceiver will return a \n// vanilla instance of ResultReceiver sharing the binder token with the original receiver.\n// The binder token has a reference to the original instance of the private class and will\n// still call its methods, and can be sent over. However it cannot be used for anything\n// else than sending over a Binder call.\n// While round-trip parceling is not great, there is currently has no other way of\n// generating a vanilla instance of ResultReceiver because all its fields are private.",
+      "parentUuid": "fcbcbf17_c3edf608",
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce1b5d6e_df40d804",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/TetheringConfiguration.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "Optional : add a default value here and return that instead of 0.",
+      "range": {
+        "startLine": 336,
+        "startChar": 61,
+        "endLine": 336,
+        "endChar": 66
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a88a62dd_ea56da24",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "Whether the current default upstream is cellular",
+      "range": {
+        "startLine": 101,
+        "startChar": 7,
+        "endLine": 101,
+        "endChar": 10
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5e43813_0ce6d301",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "I don\u0027t understand this comment well. Is this about changing the default upstream from non-mobile to mobile ? If so, suggested wording :\n\n// The default upstream is changing from non-cellular to cellular.\n// Notify EntitlementManager to check permission for using mobile upstream.",
+      "range": {
+        "startLine": 233,
+        "startChar": 19,
+        "endLine": 233,
+        "endChar": 88
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f633c6fe_f050c099",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "Falling through switch cases is now considered far too error-prone to be done. You\u0027ll find that all modern languages prohibit it. This in particular is really difficult to think about IMO, and I believe it would be a lot less error-prone if written :\n\n      ...\n      // mobile network request should be released.\n      if (!isCellularUpstreamPermitted()) releaseMobileNetworkRequest();\n      break;\n  default:\n      ...\n\nAlso bring up the comments about NONE below in this case: clause.",
+      "range": {
+        "startLine": 244,
+        "startChar": 15,
+        "endLine": 244,
+        "endChar": 57
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "02accd91_de980709",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "Just in case some contributor ever touches mIsDefaultCellularUpstream in another thread without appropriate locking, I think the following is safer (and easier to understand) :\n\n  final boolean newIsCellular \u003d isCellular(newNc);\n  if (mIsDefaultCellularUpstream !\u003d newIsCellular) {\n    mIsDefaultCellularUpstream \u003d newIsCellular;\n    mEntitlementMgr.notifyUpstream(newIsCellular);\n  }\n\nWDYT ?",
+      "range": {
+        "startLine": 422,
+        "startChar": 14,
+        "endLine": 423,
+        "endChar": 77
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3aa89ad7_361eeb68",
+        "filename": "tests/net/java/com/android/server/connectivity/tethering/EntitlementManagerTest.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "Optional : like on your other change, it\u0027s more idiomatic to have mocks, or if you can\u0027t then have spies, and if you also can\u0027t then have expect() schemes.\n\nIn this case I think WrappedEntitlementManager could maybe be a spy.\n\nI don\u0027t think it\u0027s worth changing everything now for this time-sensitive change though, but maybe as a cleanup in the future.",
+      "range": {
+        "startLine": 112,
+        "startChar": 8,
+        "endLine": 112,
+        "endChar": 40
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e1e1a665_c98f1882",
+        "filename": "tests/net/java/com/android/server/connectivity/tethering/EntitlementManagerTest.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "R",
+      "range": {
+        "startLine": 338,
+        "startChar": 32,
+        "endLine": 338,
+        "endChar": 34
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a3d26a17_aa5edb54",
+        "filename": "tests/net/java/com/android/server/connectivity/tethering/EntitlementManagerTest.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "Do you need to add these three mappings at the end of the test ? If it\u0027s for cleanup it should be done in tearDown()",
+      "range": {
+        "startLine": 441,
+        "startChar": 15,
+        "endLine": 441,
+        "endChar": 35
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9a409f46_b48669b5",
+        "filename": "tests/net/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitorTest.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-06T10:19:14Z",
+      "side": 1,
+      "message": "HIPRI",
+      "range": {
+        "startLine": 328,
+        "startChar": 44,
+        "endLine": 328,
+        "endChar": 49
+      },
       "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
