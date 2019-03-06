@@ -1,0 +1,95 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "aa389250_2a32bcb6",
+        "filename": "core/xsd/permission.xsd",
+        "patchSetId": 9
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T05:15:21Z",
+      "side": 1,
+      "message": "According to https://cs.corp.google.com/android/frameworks/base/core/java/com/android/server/SystemConfig.java?type\u003dcs\u0026q\u003d%22allow-in-power-save-except-idle%22+f:java\u0026g\u003d0\u0026l\u003d482\nwe either support \u0027permissions\u0027 or \u0027config\u0027 as root tag",
+      "revId": "960fe5eed5a4f67c07b1e5ac8f85d830b0be0fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e13c9088_64d61a1b",
+        "filename": "core/xsd/permission.xsd",
+        "patchSetId": 9
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T05:15:21Z",
+      "side": 1,
+      "message": "We also support allow-ignore-location-settings: https://cs.corp.google.com/android/frameworks/base/core/java/com/android/server/SystemConfig.java?rcl\u003d62727a76d17781a249a5ae6588d732bc4c65ccb3\u0026l\u003d699",
+      "revId": "960fe5eed5a4f67c07b1e5ac8f85d830b0be0fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dabe508b_4bf2030e",
+        "filename": "core/xsd/permission.xsd",
+        "patchSetId": 9
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T05:15:21Z",
+      "side": 1,
+      "message": "We also seem to support \"bugreport-whitelisted\": https://cs.corp.google.com/android/frameworks/base/core/java/com/android/server/SystemConfig.java?rcl\u003d62727a76d17781a249a5ae6588d732bc4c65ccb3\u0026l\u003d933",
+      "revId": "960fe5eed5a4f67c07b1e5ac8f85d830b0be0fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3473b58c_41e596b8",
+        "filename": "core/xsd/permission.xsd",
+        "patchSetId": 9
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T05:15:21Z",
+      "side": 1,
+      "message": "where do these attributes come from?",
+      "range": {
+        "startLine": 48,
+        "startChar": 32,
+        "endLine": 50,
+        "endChar": 44
+      },
+      "revId": "960fe5eed5a4f67c07b1e5ac8f85d830b0be0fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "713997c3_be01841f",
+        "filename": "core/xsd/permission.xsd",
+        "patchSetId": 9
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-03-06T05:15:21Z",
+      "side": 1,
+      "message": "There seem to be allowed sub-tags: https://cs.corp.google.com/android/frameworks/base/core/java/com/android/server/SystemConfig.java?rcl\u003d62727a76d17781a249a5ae6588d732bc4c65ccb3\u0026l\u003d998",
+      "revId": "960fe5eed5a4f67c07b1e5ac8f85d830b0be0fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
