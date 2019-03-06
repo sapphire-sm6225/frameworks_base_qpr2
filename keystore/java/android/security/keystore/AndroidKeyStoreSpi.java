@@ -16,7 +16,6 @@
 
 package android.security.keystore;
 
-import libcore.util.EmptyArray;
 import android.security.Credentials;
 import android.security.GateKeeper;
 import android.security.KeyStore;
@@ -29,6 +28,8 @@ import android.security.keystore.KeyProtection;
 import android.security.keystore.SecureKeyImportUnavailableException;
 import android.security.keystore.WrappedKeyEntry;
 import android.util.Log;
+
+import libcore.util.EmptyArray;
 
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
@@ -127,7 +128,7 @@ public class AndroidKeyStoreSpi extends KeyStoreSpi {
                 caList[i++] = it.next();
             }
         } else {
-            caList = new Certificate[1];
+            caList = new Certificate[0];
         }
 
         caList[0] = leaf;
