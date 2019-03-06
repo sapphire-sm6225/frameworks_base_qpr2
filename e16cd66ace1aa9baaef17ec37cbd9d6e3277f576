@@ -46,6 +46,30 @@
       "revId": "e16cd66ace1aa9baaef17ec37cbd9d6e3277f576",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "56f10294_755545ff",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1102879
+      },
+      "writtenOn": "2019-03-06T07:30:10Z",
+      "side": 1,
+      "message": "1. Decclaring PERMISSION_UPDATE_DEVICE_STATS permission not necessarily means the app owns it\n2. in this patch, uid of any app declares PERMISSION_UPDATE_DEVICE_STATS permission would be send to netd\n3. netd will check the app\u0027s permission apon what was send to it in step2.\n\nI mean only uids of apps who really own PERMISSION_UPDATE_DEVICE_STATS permission shall be send to netd",
+      "parentUuid": "6fd008c8_83253a65",
+      "range": {
+        "startLine": 158,
+        "startChar": 8,
+        "endLine": 159,
+        "endChar": 34
+      },
+      "revId": "e16cd66ace1aa9baaef17ec37cbd9d6e3277f576",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
