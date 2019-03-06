@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fcb6c465_9aa0e549",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1102879
+      },
+      "writtenOn": "2019-03-06T06:51:30Z",
+      "side": 1,
+      "message": "PERMISSION_UPDATE_DEVICE_STATS is designed to be only granted to priv apps !\nBut now, this patch certainly will break the rule speaking of the netd side!",
+      "range": {
+        "startLine": 158,
+        "startChar": 8,
+        "endLine": 159,
+        "endChar": 34
+      },
+      "revId": "e16cd66ace1aa9baaef17ec37cbd9d6e3277f576",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
