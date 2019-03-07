@@ -168,6 +168,30 @@
     },
     {
       "key": {
+        "uuid": "4c603edd_3f770032",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-07T08:27:23Z",
+      "side": 1,
+      "message": "Sure, why not. Let\u0027s go with your proposal.",
+      "parentUuid": "e76f27e8_78fab6ab",
+      "range": {
+        "startLine": 395,
+        "startChar": 17,
+        "endLine": 395,
+        "endChar": 39
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a340b0e0_63aedd83",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 21
