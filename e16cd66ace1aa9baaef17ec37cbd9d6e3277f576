@@ -94,6 +94,30 @@
       "revId": "e16cd66ace1aa9baaef17ec37cbd9d6e3277f576",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "75cb6176_ce3d2fcf",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1102879
+      },
+      "writtenOn": "2019-03-07T01:54:28Z",
+      "side": 1,
+      "message": "But the fact is any app can declare PERMISSION_UPDATE_DEVICE_STATS permission in the AndroidManifest.xml and it would be in the PackageInfo.requestedPermissions list then.\n\nI think it would be better that the permission control in Netd should be consistent with what in PackageManagerService.",
+      "parentUuid": "8e575d7a_b1818667",
+      "range": {
+        "startLine": 158,
+        "startChar": 8,
+        "endLine": 159,
+        "endChar": 34
+      },
+      "revId": "e16cd66ace1aa9baaef17ec37cbd9d6e3277f576",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
