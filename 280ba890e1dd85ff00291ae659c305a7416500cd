@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "43a5ffa8_e848d6ce",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-07T07:35:09Z",
+      "side": 1,
+      "message": "Yes, that\u0027s why I\u0027m a little shy calling this \"checkIf*\". Check just means it verifies something ; you would expect a method called \"checkIf*\" to have no side effects and return a boolean indicating whether the thing that was checked happened.\n\nTo me the important part in this method is that it schedules the rechecks. If you think it\u0027s important to have the checking indicated, what about something like :\n\nprivate boolean checkIfPermittedChange() {\n  // current code up to line 404\n  return mCellularPermitted !\u003d oldPermitted;\n}\n\nprivate void scheduleProvisioningRechecks() { // Or some better name\n  final boolean permittedChange \u003d checkIfPermittedChange();\n  if (permittedChange) {\n  // current code from line 405\n}\n\nWDYT ?",
+      "parentUuid": "85ed4684_8e2dd216",
+      "range": {
+        "startLine": 395,
+        "startChar": 17,
+        "endLine": 395,
+        "endChar": 39
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a340b0e0_63aedd83",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 21
@@ -131,6 +155,30 @@
       "side": 1,
       "message": "EntitlementManager has pass handler to result receiver. I expect result callback only be called by handler thread. I have tested this and the result is positive. Please correct me if anything I don\u0027t well consider.",
       "parentUuid": "a340b0e0_63aedd83",
+      "range": {
+        "startLine": 442,
+        "startChar": 8,
+        "endLine": 442,
+        "endChar": 26
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f52bc2c2_999c9542",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-07T07:35:09Z",
+      "side": 1,
+      "message": "Aaaah because you are passing mHandler to the constructor of the ResultReceiver. Sorry I had missed that. The code is fine I think.\n\nIt would be nice though to add a comment at the declaration of this member saying this must only be touched on the handler thread. I wish we had an annotation for this, but there isn\u0027t AFAICT.",
+      "parentUuid": "c3184d7e_e0bd3721",
       "range": {
         "startLine": 442,
         "startChar": 8,
@@ -478,6 +526,30 @@
     },
     {
       "key": {
+        "uuid": "07c5b088_8e688996",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-07T07:35:09Z",
+      "side": 1,
+      "message": "Ah, I see. Then what about :\n\n// Tethering just selected mobile upstream in spite of the default network being\n// not mobile. This can happen because of the priority list.",
+      "parentUuid": "015f3bbd_53442e24",
+      "range": {
+        "startLine": 233,
+        "startChar": 19,
+        "endLine": 233,
+        "endChar": 88
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f633c6fe_f050c099",
         "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
         "patchSetId": 21
@@ -569,6 +641,30 @@
       "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e68c3972_1d515d5c",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-07T07:35:09Z",
+      "side": 1,
+      "message": "Yes yes you are right that if another thread touches without locking we have a problem anyway.",
+      "parentUuid": "d3a940fe_ad92f1dc",
+      "range": {
+        "startLine": 422,
+        "startChar": 14,
+        "endLine": 423,
+        "endChar": 77
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -710,6 +806,30 @@
       "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "009213e0_5f7729cd",
+        "filename": "tests/net/java/com/android/server/connectivity/tethering/EntitlementManagerTest.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-07T07:35:09Z",
+      "side": 1,
+      "message": "Ah I see. And to check that it doesn\u0027t crash. Good then, thanks.",
+      "parentUuid": "ac6d6cf7_0367d474",
+      "range": {
+        "startLine": 441,
+        "startChar": 15,
+        "endLine": 441,
+        "endChar": 35
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
