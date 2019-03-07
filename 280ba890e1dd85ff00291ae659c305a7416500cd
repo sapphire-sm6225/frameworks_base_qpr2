@@ -144,6 +144,30 @@
     },
     {
       "key": {
+        "uuid": "e76f27e8_78fab6ab",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T08:08:25Z",
+      "side": 1,
+      "message": "Look the code again. How about just rename it to evaluateCellularPermission ?\nI think it is meaningful whether placing the scheduleProvisioningRechecks function according to cellular permission. Compare with \"entitlement result change\" -\u003e scheduleProvisioningRechecks -\u003e checkIfPermittedChange, I think it would be more straightforward to see \"entitlement result change\" -\u003e  evaluateCellularPermission() -\u003e scheduleProvisioningRechecks. WDYT ?\n \nprivate void evaluateCellularPermission() {\n    // current code\n}",
+      "parentUuid": "9e851acb_a0bb4d15",
+      "range": {
+        "startLine": 395,
+        "startChar": 17,
+        "endLine": 395,
+        "endChar": 39
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a340b0e0_63aedd83",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 21
