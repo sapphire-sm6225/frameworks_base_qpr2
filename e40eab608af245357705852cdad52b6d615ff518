@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0c47745_78ed0a89",
+        "filename": "core/java/android/net/TestNetworkInterface.java",
+        "patchSetId": 25
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-03-07T12:52:09Z",
+      "side": 1,
+      "message": "Nit: TestNetworkInterface.getClass().getSimpleName()",
+      "range": {
+        "startLine": 30,
+        "startChar": 39,
+        "endLine": 30,
+        "endChar": 59
+      },
+      "revId": "e40eab608af245357705852cdad52b6d615ff518",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
