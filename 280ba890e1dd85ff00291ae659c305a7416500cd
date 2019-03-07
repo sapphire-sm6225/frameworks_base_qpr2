@@ -120,6 +120,30 @@
     },
     {
       "key": {
+        "uuid": "9e851acb_a0bb4d15",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T07:51:24Z",
+      "side": 1,
+      "message": "Agree, your proposal is more clear.",
+      "parentUuid": "43a5ffa8_e848d6ce",
+      "range": {
+        "startLine": 395,
+        "startChar": 17,
+        "endLine": 395,
+        "endChar": 39
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a340b0e0_63aedd83",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 21
@@ -188,6 +212,30 @@
       "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f292a6fd_bed2ad98",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T07:51:24Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "f52bc2c2_999c9542",
+      "range": {
+        "startLine": 442,
+        "startChar": 8,
+        "endLine": 442,
+        "endChar": 26
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
