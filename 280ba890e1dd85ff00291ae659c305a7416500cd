@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "50563513_a5ea1207",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "0a908d98_fc4162a3",
+      "range": {
+        "startLine": 227,
+        "startChar": 31,
+        "endLine": 227,
+        "endChar": 64
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f5eaa8c1_df5daada",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 21
@@ -36,6 +60,30 @@
       "writtenOn": "2019-03-06T10:19:14Z",
       "side": 1,
       "message": "Maybe \"scheduleProvisioningRechecksIfNeeded\" ?",
+      "range": {
+        "startLine": 395,
+        "startChar": 17,
+        "endLine": 395,
+        "endChar": 39
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "85ed4684_8e2dd216",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "This function major decide if upstream permission change. Maybe change to checkIfUpstreamPerttedChnage() ??",
+      "parentUuid": "f5eaa8c1_df5daada",
       "range": {
         "startLine": 395,
         "startChar": 17,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "c3184d7e_e0bd3721",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "EntitlementManager has pass handler to result receiver. I expect result callback only be called by handler thread. I have tested this and the result is positive. Please correct me if anything I don\u0027t well consider.",
+      "parentUuid": "a340b0e0_63aedd83",
+      "range": {
+        "startLine": 442,
+        "startChar": 8,
+        "endLine": 442,
+        "endChar": 26
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "7fa13e76_f1c68d62",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 21
@@ -91,6 +163,30 @@
       "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a79ddb10_9a7b2b47",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "7fa13e76_f1c68d62",
+      "range": {
+        "startLine": 528,
+        "startChar": 38,
+        "endLine": 528,
+        "endChar": 45
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "549f4d01_60f7f7b1",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "5438b16f_c8006db0",
+      "range": {
+        "startLine": 532,
+        "startChar": 26,
+        "endLine": 532,
+        "endChar": 37
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0132f2de_02409fe3",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 21
@@ -137,6 +257,30 @@
       "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b0c96781_3bef67da",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 537,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "0132f2de_02409fe3",
+      "range": {
+        "startLine": 537,
+        "startChar": 38,
+        "endLine": 537,
+        "endChar": 45
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -175,6 +319,24 @@
     },
     {
       "key": {
+        "uuid": "d05fb1c5_fbcc9074",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "67492c0f_1dc9aff2",
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ce1b5d6e_df40d804",
         "filename": "services/core/java/com/android/server/connectivity/tethering/TetheringConfiguration.java",
         "patchSetId": 21
@@ -186,6 +348,30 @@
       "writtenOn": "2019-03-06T10:19:14Z",
       "side": 1,
       "message": "Optional : add a default value here and return that instead of 0.",
+      "range": {
+        "startLine": 336,
+        "startChar": 61,
+        "endLine": 336,
+        "endChar": 66
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "05d0da7b_712c80d5",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/TetheringConfiguration.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "Good idea. Will follow up your suggestion.",
+      "parentUuid": "ce1b5d6e_df40d804",
       "range": {
         "startLine": 336,
         "startChar": 61,
@@ -221,6 +407,30 @@
     },
     {
       "key": {
+        "uuid": "55b4077a_dd7bd44d",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "a88a62dd_ea56da24",
+      "range": {
+        "startLine": 101,
+        "startChar": 7,
+        "endLine": 101,
+        "endChar": 10
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e5e43813_0ce6d301",
         "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
         "patchSetId": 21
@@ -232,6 +442,30 @@
       "writtenOn": "2019-03-06T10:19:14Z",
       "side": 1,
       "message": "I don\u0027t understand this comment well. Is this about changing the default upstream from non-mobile to mobile ? If so, suggested wording :\n\n// The default upstream is changing from non-cellular to cellular.\n// Notify EntitlementManager to check permission for using mobile upstream.",
+      "range": {
+        "startLine": 233,
+        "startChar": 19,
+        "endLine": 233,
+        "endChar": 88
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "015f3bbd_53442e24",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "This is upstream selected for legacy priority list. The priority list has the chance to selecte mobile type while default upstream is not mobile. See below example.\n\npriority list: wifi, mobile\nWhen default upstream is switched from wifi to bluetooth, tethering would request mobile.",
+      "parentUuid": "e5e43813_0ce6d301",
       "range": {
         "startLine": 233,
         "startChar": 19,
@@ -267,6 +501,30 @@
     },
     {
       "key": {
+        "uuid": "e5b991f5_86e16f60",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "f633c6fe_f050c099",
+      "range": {
+        "startLine": 244,
+        "startChar": 15,
+        "endLine": 244,
+        "endChar": 57
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "02accd91_de980709",
         "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
         "patchSetId": 21
@@ -278,6 +536,30 @@
       "writtenOn": "2019-03-06T10:19:14Z",
       "side": 1,
       "message": "Just in case some contributor ever touches mIsDefaultCellularUpstream in another thread without appropriate locking, I think the following is safer (and easier to understand) :\n\n  final boolean newIsCellular \u003d isCellular(newNc);\n  if (mIsDefaultCellularUpstream !\u003d newIsCellular) {\n    mIsDefaultCellularUpstream \u003d newIsCellular;\n    mEntitlementMgr.notifyUpstream(newIsCellular);\n  }\n\nWDYT ?",
+      "range": {
+        "startLine": 422,
+        "startChar": 14,
+        "endLine": 423,
+        "endChar": 77
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d3a940fe_ad92f1dc",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/UpstreamNetworkMonitor.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "I think if mIsDefaultCellularUpstream is touched in another thread without locking, new change still has problem. But I agree your suggestion is more easier to understand. Will follow up it. Thanks your suggestion.",
+      "parentUuid": "02accd91_de980709",
       "range": {
         "startLine": 422,
         "startChar": 14,
@@ -313,6 +595,30 @@
     },
     {
       "key": {
+        "uuid": "cf66b485_9dd9e031",
+        "filename": "tests/net/java/com/android/server/connectivity/tethering/EntitlementManagerTest.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "3aa89ad7_361eeb68",
+      "range": {
+        "startLine": 112,
+        "startChar": 8,
+        "endLine": 112,
+        "endChar": 40
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e1e1a665_c98f1882",
         "filename": "tests/net/java/com/android/server/connectivity/tethering/EntitlementManagerTest.java",
         "patchSetId": 21
@@ -336,6 +642,30 @@
     },
     {
       "key": {
+        "uuid": "64ace388_1a0e1575",
+        "filename": "tests/net/java/com/android/server/connectivity/tethering/EntitlementManagerTest.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "e1e1a665_c98f1882",
+      "range": {
+        "startLine": 338,
+        "startChar": 32,
+        "endLine": 338,
+        "endChar": 34
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a3d26a17_aa5edb54",
         "filename": "tests/net/java/com/android/server/connectivity/tethering/EntitlementManagerTest.java",
         "patchSetId": 21
@@ -347,6 +677,30 @@
       "writtenOn": "2019-03-06T10:19:14Z",
       "side": 1,
       "message": "Do you need to add these three mappings at the end of the test ? If it\u0027s for cleanup it should be done in tearDown()",
+      "range": {
+        "startLine": 441,
+        "startChar": 15,
+        "endLine": 441,
+        "endChar": 35
+      },
+      "revId": "280ba890e1dd85ff00291ae659c305a7416500cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ac6d6cf7_0367d474",
+        "filename": "tests/net/java/com/android/server/connectivity/tethering/EntitlementManagerTest.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-07T04:17:59Z",
+      "side": 1,
+      "message": "No, this is not for cleanup. This is simulated entitlement result. Normally, EntitlementManager will get result after it lunch entitlement check. Actually, those mapping result don\u0027t have any meaning in the end of this test item. We don\u0027t care the result. The mapping don\u0027t affect the test result. I add them just want to aware future development that we have three result mapping here if we want to append more case in this test item.",
+      "parentUuid": "a3d26a17_aa5edb54",
       "range": {
         "startLine": 441,
         "startChar": 15,
