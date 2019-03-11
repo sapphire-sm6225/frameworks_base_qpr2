@@ -137,6 +137,30 @@
       "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "572f6135_63d1620c",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 607,
+      "author": {
+        "id": 1402333
+      },
+      "writtenOn": "2019-03-11T02:19:52Z",
+      "side": 1,
+      "message": "agree, but we are new to the Kotlin, is there any example we can take as a reference?",
+      "parentUuid": "6dcbbe86_49834224",
+      "range": {
+        "startLine": 607,
+        "startChar": 22,
+        "endLine": 607,
+        "endChar": 26
+      },
+      "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
