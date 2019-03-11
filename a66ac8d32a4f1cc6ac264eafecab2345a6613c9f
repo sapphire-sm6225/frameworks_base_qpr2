@@ -161,6 +161,30 @@
       "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4ea7f6a2_37c7e34e",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 607,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2019-03-11T03:03:52Z",
+      "side": 1,
+      "message": "You can take a look at data classes in here:\nhttps://kotlinlang.org/docs/reference/data-classes.html\n\nAnd there\u0027s also some more reference regarding constructors and init blocks here:\nhttps://kotlinlang.org/docs/reference/classes.html\n\nI\u0027d also be ok if you just created a regular class with some constructor logic. Kotlin then would generate all the getters for you when you\u0027re accessing its properties from Java.",
+      "parentUuid": "572f6135_63d1620c",
+      "range": {
+        "startLine": 607,
+        "startChar": 22,
+        "endLine": 607,
+        "endChar": 26
+      },
+      "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
