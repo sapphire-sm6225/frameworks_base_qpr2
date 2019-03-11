@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a7910393_0e4d292c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2019-03-11T01:52:29Z",
+      "side": 1,
+      "message": "important",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 9
+      },
+      "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4cef0f21_9741ae53",
+        "filename": "packages/SystemUI/res/values/config.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2019-03-11T01:52:29Z",
+      "side": 1,
+      "message": "`1` since config_showTemperatureWarning is not a boolean.",
+      "range": {
+        "startLine": 371,
+        "startChar": 90,
+        "endLine": 371,
+        "endChar": 94
+      },
+      "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a829c0d2_d647edc1",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2019-03-11T01:52:29Z",
+      "side": 1,
+      "message": "this is initialization that could be moved to the ThermalTemperature constructor or init block (kotlin).",
+      "range": {
+        "startLine": 390,
+        "startChar": 12,
+        "endLine": 408,
+        "endChar": 13
+      },
+      "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ba884d99_c1d8d475",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 453,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2019-03-11T01:52:29Z",
+      "side": 1,
+      "message": "please cache this into a variable, we ended up with multiple mTemperature.get(i).",
+      "range": {
+        "startLine": 453,
+        "startChar": 17,
+        "endLine": 453,
+        "endChar": 37
+      },
+      "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c00b4c0c_b232e4b2",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 478,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2019-03-11T01:52:29Z",
+      "side": 1,
+      "message": "nit: mNumTemps++;",
+      "range": {
+        "startLine": 478,
+        "startChar": 8,
+        "endLine": 478,
+        "endChar": 23
+      },
+      "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6dcbbe86_49834224",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 607,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2019-03-11T01:52:29Z",
+      "side": 1,
+      "message": "we don\u0027t use members with capital letters.\nLet\u0027s move this into a Kotlin data class with an initializer block?",
+      "range": {
+        "startLine": 607,
+        "startChar": 22,
+        "endLine": 607,
+        "endChar": 26
+      },
+      "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
