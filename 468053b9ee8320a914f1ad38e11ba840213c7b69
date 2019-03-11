@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3e3230e9_ba861091",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 609,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2019-03-11T17:41:28Z",
+      "side": 1,
+      "message": "@VisibleForTesting and please write some unit tests :)",
+      "range": {
+        "startLine": 609,
+        "startChar": 4,
+        "endLine": 609,
+        "endChar": 9
+      },
+      "revId": "468053b9ee8320a914f1ad38e11ba840213c7b69",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

@@ -95,6 +95,30 @@
     },
     {
       "key": {
+        "uuid": "bc5bd091_6727a5a1",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1312644
+      },
+      "writtenOn": "2019-03-11T17:41:28Z",
+      "side": 1,
+      "message": "assuming we don\u0027t convert this class to kotlin, and keep the java structure that you already created, why wouldn\u0027t you be able to initialize mTemperature in ThermalTemperature\u0027s constructor? \nsounds to me like both mTemperature and mValid could be final.",
+      "parentUuid": "b26a776c_941164a6",
+      "range": {
+        "startLine": 390,
+        "startChar": 12,
+        "endLine": 408,
+        "endChar": 13
+      },
+      "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ba884d99_c1d8d475",
         "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
         "patchSetId": 1
