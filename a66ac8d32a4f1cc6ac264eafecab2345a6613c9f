@@ -118,6 +118,30 @@
     },
     {
       "key": {
+        "uuid": "6b797908_c0049c62",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 453,
+      "author": {
+        "id": 1402333
+      },
+      "writtenOn": "2019-03-11T07:35:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ba884d99_c1d8d475",
+      "range": {
+        "startLine": 453,
+        "startChar": 17,
+        "endLine": 453,
+        "endChar": 37
+      },
+      "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c00b4c0c_b232e4b2",
         "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
         "patchSetId": 1
@@ -138,6 +162,30 @@
       "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d88de9c2_1e6d68fa",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 478,
+      "author": {
+        "id": 1402333
+      },
+      "writtenOn": "2019-03-11T07:35:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c00b4c0c_b232e4b2",
+      "range": {
+        "startLine": 478,
+        "startChar": 8,
+        "endLine": 478,
+        "endChar": 23
+      },
+      "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
