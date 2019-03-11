@@ -71,6 +71,30 @@
     },
     {
       "key": {
+        "uuid": "b26a776c_941164a6",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1402333
+      },
+      "writtenOn": "2019-03-11T05:34:07Z",
+      "side": 1,
+      "message": "I ever thought about that, if there is only one temperature source, it will be ok,\nbut here we need to initialize multiple constructors which were contained in an ArrayList named mTemperatures(line 376~387)",
+      "parentUuid": "a829c0d2_d647edc1",
+      "range": {
+        "startLine": 390,
+        "startChar": 12,
+        "endLine": 408,
+        "endChar": 13
+      },
+      "revId": "a66ac8d32a4f1cc6ac264eafecab2345a6613c9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ba884d99_c1d8d475",
         "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
         "patchSetId": 1
