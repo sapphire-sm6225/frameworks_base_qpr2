@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0c48b59e_a075d409",
+        "filename": "services/core/java/com/android/server/connectivity/Tethering.java",
+        "patchSetId": 25
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-14T08:14:22Z",
+      "side": 1,
+      "message": "according",
+      "range": {
+        "startLine": 233,
+        "startChar": 33,
+        "endLine": 233,
+        "endChar": 42
+      },
+      "revId": "751579c404c01086928efc0c3c26afbf1f489e8c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "227418c5_a19d8df6",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 25
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-14T08:14:22Z",
+      "side": 1,
+      "message": "This has the same meaning as \"this class is not thread-safe\".\n\nLet\u0027s make this \"All methods of this class must be accessed from the tethering state machine\"",
+      "range": {
+        "startLine": 68,
+        "startChar": 2,
+        "endLine": 69,
+        "endChar": 44
+      },
+      "revId": "751579c404c01086928efc0c3c26afbf1f489e8c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5cfa2c3f_eda71c8a",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 25
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-03-14T08:14:22Z",
+      "side": 1,
+      "message": "s/has//",
+      "range": {
+        "startLine": 567,
+        "startChar": 67,
+        "endLine": 567,
+        "endChar": 70
+      },
+      "revId": "751579c404c01086928efc0c3c26afbf1f489e8c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
