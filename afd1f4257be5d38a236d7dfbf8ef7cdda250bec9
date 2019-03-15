@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "79bf492f_dc0c1425",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1146169
+      },
+      "writtenOn": "2019-03-15T16:12:55Z",
+      "side": 1,
+      "message": "Could we add some tests for this method?",
+      "revId": "afd1f4257be5d38a236d7dfbf8ef7cdda250bec9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
