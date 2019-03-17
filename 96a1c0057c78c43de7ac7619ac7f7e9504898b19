@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6f49e5b2_1743be73",
+        "filename": "core/java/android/widget/TextView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9423,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2019-03-17T02:19:39Z",
+      "side": 1,
+      "message": "not sure if this is clear in terms of what exactly it means. Does it mean that start and end are not equal? Shall we describe that case that when selection start and end (since both getters are public) are the same then the function will return false?",
+      "range": {
+        "startLine": 9423,
+        "startChar": 34,
+        "endLine": 9423,
+        "endChar": 42
+      },
+      "revId": "96a1c0057c78c43de7ac7619ac7f7e9504898b19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
