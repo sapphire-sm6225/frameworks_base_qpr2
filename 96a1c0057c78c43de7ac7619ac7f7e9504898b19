@@ -22,6 +22,30 @@
       "revId": "96a1c0057c78c43de7ac7619ac7f7e9504898b19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cdf97e88_2842d141",
+        "filename": "core/java/android/widget/TextView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 9423,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2019-03-17T05:55:48Z",
+      "side": 1,
+      "message": "Would \"selection of nonzero length\" be clearer?\nI\u0027m not sure what the best terminology is. If that still doesn\u0027t sound right, I\u0027ll add another sentence, as you suggested.",
+      "parentUuid": "6f49e5b2_1743be73",
+      "range": {
+        "startLine": 9423,
+        "startChar": 34,
+        "endLine": 9423,
+        "endChar": 42
+      },
+      "revId": "96a1c0057c78c43de7ac7619ac7f7e9504898b19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
