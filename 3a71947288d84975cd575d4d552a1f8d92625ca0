@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "01194928_7db80a52",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 454,
+      "author": {
+        "id": 1146169
+      },
+      "writtenOn": "2019-03-18T15:27:42Z",
+      "side": 1,
+      "message": "nit: The \"m\" prefix differentiates members from local variables. This should be called \"temperature\"",
+      "range": {
+        "startLine": 454,
+        "startChar": 31,
+        "endLine": 454,
+        "endChar": 43
+      },
+      "revId": "3a71947288d84975cd575d4d552a1f8d92625ca0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bbfaf2de_e03d56ea",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 459,
+      "author": {
+        "id": 1146169
+      },
+      "writtenOn": "2019-03-18T15:27:42Z",
+      "side": 1,
+      "message": "same here",
+      "range": {
+        "startLine": 459,
+        "startChar": 20,
+        "endLine": 459,
+        "endChar": 32
+      },
+      "revId": "3a71947288d84975cd575d4d552a1f8d92625ca0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
