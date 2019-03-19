@@ -23,3 +23,15 @@ java_library_static {
     sdk_version: "system_current",
     no_framework_libs: true,
 }
+
+java_library_static {
+    name: "networkstackprotosnano",
+    proto: {
+        type: "nano",
+    },
+    srcs: [
+        "network_stack.proto",
+    ],
+    sdk_version: "system_current",
+    no_framework_libs: true,
+}
