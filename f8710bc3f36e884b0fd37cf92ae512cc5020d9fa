@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c7a237cf_527766fd",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1543,
+      "author": {
+        "id": 1125174
+      },
+      "writtenOn": "2019-03-20T17:55:05Z",
+      "side": 1,
+      "message": "nit: Can you remove the space",
+      "range": {
+        "startLine": 1543,
+        "startChar": 6,
+        "endLine": 1543,
+        "endChar": 7
+      },
+      "revId": "f8710bc3f36e884b0fd37cf92ae512cc5020d9fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
