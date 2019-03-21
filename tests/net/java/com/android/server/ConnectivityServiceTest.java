@@ -2636,8 +2636,11 @@ public class ConnectivityServiceTest {
         // TODO: If the user accepted partial connectivity, we shouldn't switch to wifi until
         // NetworkMonitor detects partial connectivity
         assertEquals(mWiFiNetworkAgent.getNetwork(), mCm.getActiveNetwork());
-        mWiFiNetworkAgent.setNetworkValid();
-        waitForIdle();
+        // NetworkMonitor doesn't support multi-testResult in current design, so NetworkMonitor
+        // should send PARTIAL_CONNECTIVITY to ConnectivityService first, then send VALID to let
+        // ConnectivityService know the network is partial connectivity but just user accepts it as
+        // validated. Once NetworkMonitor support multi-testResult, this test case also need to
+        // be changed to meet the new design.
         try {
             verify(mWiFiNetworkAgent.mNetworkMonitor,
                     timeout(TIMEOUT_MS).times(1)).setAcceptPartialConnectivity();
@@ -2646,6 +2649,8 @@ public class ConnectivityServiceTest {
         }
         callback.expectCallback(CallbackState.LOSING, mCellNetworkAgent);
         callback.expectCapabilitiesWith(NET_CAPABILITY_PARTIAL_CONNECTIVITY, mWiFiNetworkAgent);
+        mWiFiNetworkAgent.setNetworkValid();
+        waitForIdle();
         // Wifi should be the default network.
         assertEquals(mWiFiNetworkAgent.getNetwork(), mCm.getActiveNetwork());
     }
