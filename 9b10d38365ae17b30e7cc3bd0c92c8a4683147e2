@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "91612dda_f73ef7c1",
+        "filename": "services/core/java/com/android/server/connectivity/TcpKeepaliveController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-23T09:14:51Z",
+      "side": 1,
+      "message": "I think the answer is Yes. We don\u0027t store ipv4 addresses in 16-byte mapped form.\nInet4Address define 4 byte for ipv4 explicitly.\nhttps://cs.corp.google.com/android/libcore/ojluni/src/main/java/java/net/Inet4Address.java?type\u003dcs\u0026q\u003dInet4Address\u0026sq\u003dpackage:android\u0026g\u003d0\u0026l\u003d88\nI am base on InetAddress to identify ipv4 or ipv6. In  InetAddress.getByAddress(), it just use length to identify ipv4 or ipv6.\nhttps://cs.corp.google.com/android/libcore/ojluni/src/main/java/java/net/InetAddress.java?q\u003dinetaddress.java\u0026sq\u003dpackage:android\u0026dr\u0026l\u003d1051",
+      "parentUuid": "b50f3d93_f8957178",
+      "range": {
+        "startLine": 199,
+        "startChar": 15,
+        "endLine": 199,
+        "endChar": 16
+      },
+      "revId": "9b10d38365ae17b30e7cc3bd0c92c8a4683147e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dbf60b93_3e1ee693",
         "filename": "services/net/java/android/net/TcpKeepalivePacketData.java",
         "patchSetId": 3
@@ -36,6 +60,30 @@
       "writtenOn": "2019-03-22T19:36:26Z",
       "side": 1,
       "message": "should perhaps be written as 0x00004000 since it\u0027s 32-bits if I\u0027m not mistaken",
+      "range": {
+        "startLine": 112,
+        "startChar": 19,
+        "endLine": 112,
+        "endChar": 25
+      },
+      "revId": "9b10d38365ae17b30e7cc3bd0c92c8a4683147e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "51c72c09_051d0646",
+        "filename": "services/net/java/android/net/TcpKeepalivePacketData.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-23T09:14:51Z",
+      "side": 1,
+      "message": "Just curious why 0x00004000 is better. buf.putInt already tell reader this is 32-bits.\nPerhaps you think we should explicitly indicate Identification field is 0 ??",
+      "parentUuid": "dbf60b93_3e1ee693",
       "range": {
         "startLine": 112,
         "startChar": 19,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "75a6678d_85e8b466",
+        "filename": "services/net/java/android/net/TcpKeepalivePacketData.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-23T09:14:51Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "ba13cba0_99eeb3df",
+      "range": {
+        "startLine": 129,
+        "startChar": 8,
+        "endLine": 129,
+        "endChar": 11
+      },
+      "revId": "9b10d38365ae17b30e7cc3bd0c92c8a4683147e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "583a032c_4d1a31ea",
         "filename": "services/net/java/android/net/TcpKeepalivePacketDataParcelable.aidl",
         "patchSetId": 3
@@ -91,6 +163,30 @@
       "revId": "9b10d38365ae17b30e7cc3bd0c92c8a4683147e2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a61c98cb_c3b03b65",
+        "filename": "services/net/java/android/net/TcpKeepalivePacketDataParcelable.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-23T09:14:51Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "583a032c_4d1a31ea",
+      "range": {
+        "startLine": 28,
+        "startChar": 4,
+        "endLine": 28,
+        "endChar": 7
+      },
+      "revId": "9b10d38365ae17b30e7cc3bd0c92c8a4683147e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
