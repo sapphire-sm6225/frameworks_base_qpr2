@@ -187,6 +187,30 @@
       "revId": "9b10d38365ae17b30e7cc3bd0c92c8a4683147e2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66231601_33a8ea1b",
+        "filename": "services/net/java/android/net/TcpKeepalivePacketDataParcelable.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-03-23T09:49:41Z",
+      "side": 1,
+      "message": "Ohh, wait. Seems int would be suitable. Since I just curious why getsockoptXX for java always return int no matter the expected value is byte, short or int. I done some survey and below may be the reason.\nJVM is fundamentally a 32-bit machine. boolean, byte, short, and char types are all sign-extended (except char which is zero-extended) and operated on as 32-bit integers, the same as int types.[1] The best way to represent an unsigned byte is to use a signed integer. In the Java Virtual Machine, bytes, shorts and ints are all four bytes long. Hence, when you add two bytes together you are actually performing 32-bit arithmatic. And when you store the result back into a byte, you\u0027re not even lopping off the high 24 bits -- because the number is signed, and you need to retain the sign bit.[2]\n\n[1] https://en.wikipedia.org/wiki/Java_virtual_machine\n[2] http://www.jguru.com/faq/view.jsp?EID\u003d13647",
+      "parentUuid": "a61c98cb_c3b03b65",
+      "range": {
+        "startLine": 28,
+        "startChar": 4,
+        "endLine": 28,
+        "endChar": 7
+      },
+      "revId": "9b10d38365ae17b30e7cc3bd0c92c8a4683147e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
