@@ -16,6 +16,24 @@
       "revId": "cdd7e6521c64623b77dd9a9a7958e486185f0420",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8821afc5_62de5a6f",
+        "filename": "services/core/java/com/android/server/policy/EventLogTags.logtags",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2019-03-26T20:13:25Z",
+      "side": 1,
+      "message": "I was hoping that this would avoid merge conflicts, but the change was still under conflict. I cherry-picked both CLs into internal master, and will land this once internal master CLs are merged, to keep system/core in sync.\nAdded the logging here.",
+      "parentUuid": "64a0d2e9_ddd2588f",
+      "revId": "cdd7e6521c64623b77dd9a9a7958e486185f0420",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
