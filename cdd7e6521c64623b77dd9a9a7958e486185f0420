@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "64a0d2e9_ddd2588f",
+        "filename": "services/core/java/com/android/server/policy/EventLogTags.logtags",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2019-03-26T11:58:10Z",
+      "side": 1,
+      "message": "Either use the tag or don\u0027t add it in this CL.\n\nWould prefer a shorter name as well. Something along the lines of intercept_power or power_press is fine. You can always just look up the tag if you want to know what method it was called from (and this way you aren\u0027t tied to those method names specifically).",
+      "revId": "cdd7e6521c64623b77dd9a9a7958e486185f0420",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
