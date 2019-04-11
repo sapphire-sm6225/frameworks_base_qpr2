@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9965a1de_2a7900ff",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 605,
+      "author": {
+        "id": 1480167
+      },
+      "writtenOn": "2019-04-11T23:39:52Z",
+      "side": 1,
+      "message": "Potential issue: if the threshold of skin is configured by Settings WARNING_TEMPERATURE, none of the thresholds (cpu/gpu/skin/battery) in config.xml would take effect.",
+      "range": {
+        "startLine": 603,
+        "startChar": 16,
+        "endLine": 605,
+        "endChar": 76
+      },
+      "revId": "a363734786c6d73e5122b725da20b651011622aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5456691f_8398c0b2",
+        "filename": "packages/SystemUI/src/com/android/systemui/power/PowerUI.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 648,
+      "author": {
+        "id": 1480167
+      },
+      "writtenOn": "2019-04-11T23:39:52Z",
+      "side": 1,
+      "message": "Do we have logic issues here? overThreshold flag is always determined by the condition of last item (temp resource) in mTemperatures array list.",
+      "range": {
+        "startLine": 648,
+        "startChar": 28,
+        "endLine": 648,
+        "endChar": 49
+      },
+      "revId": "a363734786c6d73e5122b725da20b651011622aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
