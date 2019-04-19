@@ -151,6 +151,10 @@ final class RemoteFillService implements DeathRecipient {
         }
         mAutoFillService = null;
         mServiceDied = true;
+        if (mPendingRequest != null) {
+            mPendingRequest.cancel();
+            mPendingRequest = null;
+        }
         mCallbacks.onServiceDied(this);
     }
 
