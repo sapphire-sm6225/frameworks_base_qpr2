@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f61b59b3_2a127f49",
+        "filename": "core/java/android/net/UrlQuerySanitizer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 842,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-04-19T08:34:27Z",
+      "side": 1,
+      "message": "Given that we\u0027ve run 2 times of string.indexOf() which might searched through the whole string twice.\nDo we have benchmark that says this would be faster than we just don\u0027t check this and start iterating from 0?\n\nAlternatively, is it better if we use regex to find firstEscape in one shot?",
+      "revId": "da5eb64b2c9188b3e2913accdc91bd5305aec994",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
