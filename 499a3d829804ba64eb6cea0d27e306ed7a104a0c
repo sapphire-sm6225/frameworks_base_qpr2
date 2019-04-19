@@ -16,6 +16,24 @@
       "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3e66a75a_76dabc72",
+        "filename": "tests/net/common/java/android/net/metrics/IpConnectivityLogTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-04-19T10:38:25Z",
+      "side": 1,
+      "message": "I\u0027m not familiar with Kotlin, so I require more time to write this test case in Kotlin. Just upload the java version first, will update Kotlin version later.",
+      "parentUuid": "c52c161b_1cd72a5b",
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
