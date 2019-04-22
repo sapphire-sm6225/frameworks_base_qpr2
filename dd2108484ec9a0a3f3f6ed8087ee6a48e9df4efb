@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9fe49bd9_6a00fe3e",
+        "filename": "core/java/android/net/UrlQuerySanitizer.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 842,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2019-04-22T00:56:56Z",
+      "side": 1,
+      "message": "\"[+%]\" might be easier to read (assuming it works)",
+      "range": {
+        "startLine": 842,
+        "startChar": 66,
+        "endLine": 842,
+        "endChar": 67
+      },
+      "revId": "dd2108484ec9a0a3f3f6ed8087ee6a48e9df4efb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
