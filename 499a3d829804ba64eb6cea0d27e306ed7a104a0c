@@ -2,6 +2,75 @@
   "comments": [
     {
       "key": {
+        "uuid": "7f92ba37_a59ebb3b",
+        "filename": "tests/net/common/java/android/net/metrics/ApfProgramEventTest.kt",
+        "patchSetId": 7
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T07:45:13Z",
+      "side": 1,
+      "message": "Our style guide requires only one single block of imports sorted in unicode order (here and other files)",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 31
+      },
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4c22e00b_1888286c",
+        "filename": "tests/net/common/java/android/net/metrics/ApfProgramEventTest.kt",
+        "patchSetId": 7
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T07:45:13Z",
+      "side": 1,
+      "message": "private.\n\nIn this case also suggest make this infix and reversing the args, so you can say\n\n  assertFalse(flags hasFlag ApfProgramEvent.FLAG_HAS_IPV4_ADDRESS)\n\n...but if you don\u0027t like it, keep the current code.",
+      "range": {
+        "startLine": 34,
+        "startChar": 4,
+        "endLine": 34,
+        "endChar": 7
+      },
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "41a20b6c_297a9100",
+        "filename": "tests/net/common/java/android/net/metrics/DhcpClientEventTest.kt",
+        "patchSetId": 7
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T07:45:13Z",
+      "side": 1,
+      "message": "The type is redundant",
+      "range": {
+        "startLine": 29,
+        "startChar": 30,
+        "endLine": 29,
+        "endChar": 38
+      },
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c52c161b_1cd72a5b",
         "filename": "tests/net/common/java/android/net/metrics/IpConnectivityLogTest.java",
         "patchSetId": 7
@@ -31,6 +100,98 @@
       "side": 1,
       "message": "I\u0027m not familiar with Kotlin, so I require more time to write this test case in Kotlin. Just upload the java version first, will update Kotlin version later.",
       "parentUuid": "c52c161b_1cd72a5b",
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fbe23d68_411c51e1",
+        "filename": "tests/net/common/java/android/net/metrics/IpReachabilityEventTest.kt",
+        "patchSetId": 7
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T07:45:13Z",
+      "side": 1,
+      "message": "Likewise you\u0027re repeating a lot of this. How about :\n\n  fun \u003cT\u003e testParcel(obj: T, fieldCount: int) {\n    ParcelableTestUtils.assertFieldCountEquals(obj.class.java)\n    TestUtils.assertParcelingIsLosslest(obj)\n  }\n\n...then :\n\n  @Test\n  fun testParcelUnparcel() \u003d testParcel(IpReachabilityEvent(PROBE), 1)",
+      "range": {
+        "startLine": 42,
+        "startChar": 9,
+        "endLine": 45,
+        "endChar": 64
+      },
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "acc7355c_aafba8fd",
+        "filename": "tests/net/common/java/android/net/metrics/ValidationProbeEventTest.kt",
+        "patchSetId": 7
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T07:45:13Z",
+      "side": 1,
+      "message": "Likewise, recommend\n\n  infix fun hasType(target: Int, type: Int) \u003d (type and target) \u003d\u003d type\n\n...then you can say\n\n  assertTrue(validationProbeEvent.probeType hasType ValidationProbeEvent.PROBE_DNS)",
+      "range": {
+        "startLine": 38,
+        "startChar": 8,
+        "endLine": 38,
+        "endChar": 15
+      },
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1578704e_cbd1a212",
+        "filename": "tests/net/common/java/android/net/metrics/ValidationProbeEventTest.kt",
+        "patchSetId": 7
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T07:45:13Z",
+      "side": 1,
+      "message": "Is this really necessary ? I think getInt returns an Int anyway.",
+      "range": {
+        "startLine": 80,
+        "startChar": 42,
+        "endLine": 80,
+        "endChar": 49
+      },
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d941a6ef_e2870c99",
+        "filename": "tests/net/common/java/android/net/metrics/ValidationProbeEventTest.kt",
+        "patchSetId": 7
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T07:45:13Z",
+      "side": 1,
+      "message": "extra space",
+      "range": {
+        "startLine": 81,
+        "startChar": 30,
+        "endLine": 81,
+        "endChar": 31
+      },
       "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
