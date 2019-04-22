@@ -22,6 +22,30 @@
       "revId": "dd2108484ec9a0a3f3f6ed8087ee6a48e9df4efb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "54dde9d7_1aca3c69",
+        "filename": "core/java/android/net/UrlQuerySanitizer.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 842,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T01:37:26Z",
+      "side": 1,
+      "message": "Agreed and done. (possibly faster too, though I didn\u0027t bother to measure)",
+      "parentUuid": "9fe49bd9_6a00fe3e",
+      "range": {
+        "startLine": 842,
+        "startChar": 66,
+        "endLine": 842,
+        "endChar": 67
+      },
+      "revId": "dd2108484ec9a0a3f3f6ed8087ee6a48e9df4efb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
