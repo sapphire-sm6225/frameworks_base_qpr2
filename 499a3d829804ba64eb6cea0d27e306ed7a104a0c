@@ -2,6 +2,144 @@
   "comments": [
     {
       "key": {
+        "uuid": "de693e2b_7ae1b4ec",
+        "filename": "core/java/android/net/metrics/ApfProgramEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T12:42:53Z",
+      "side": 1,
+      "message": "extraneous space\n\n(same on other files)",
+      "range": {
+        "startLine": 197,
+        "startChar": 28,
+        "endLine": 197,
+        "endChar": 29
+      },
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d1bed4a3_f440b8cb",
+        "filename": "core/java/android/net/metrics/ApfProgramEvent.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T12:42:53Z",
+      "side": 1,
+      "message": "getClass()\n(because otherwise you might return true for an instance of a subclass)\n\nLikewise on other files",
+      "range": {
+        "startLine": 197,
+        "startChar": 30,
+        "endLine": 197,
+        "endChar": 45
+      },
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86a7c0a8_8464e2ea",
+        "filename": "tests/net/common/java/android/net/CaptivePortalTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T12:42:53Z",
+      "side": 1,
+      "message": "2019",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "92a76cbf_f1ae2a58",
+        "filename": "tests/net/common/java/android/net/CaptivePortalTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T12:42:53Z",
+      "side": 1,
+      "message": "Please move this inside MyCaptivePortalImpl for encapsulation.",
+      "range": {
+        "startLine": 38,
+        "startChar": 16,
+        "endLine": 38,
+        "endChar": 21
+      },
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ee393851_ed045688",
+        "filename": "tests/net/common/java/android/net/CaptivePortalTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T12:42:53Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 42,
+        "startChar": 16,
+        "endLine": 42,
+        "endChar": 33
+      },
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d6552d5a_5e997787",
+        "filename": "tests/net/common/java/android/net/CaptivePortalTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T12:42:53Z",
+      "side": 1,
+      "message": "All those methods have the same code. Please don\u0027t copy-paste that much. You could have a helper method like :\n\n  private interface TestFunctor {\n    void useCaptivePortal(MyCaptivePortalImpl o);\n  }\n  private MyCaptivePortalImpl runCaptivePortalTest(TestFunctor f) {\n    new CV\n    new CP\n    f.useCaptivePortal(cp)\n    if (!block) fail\n    return cp;\n  }\n\n...then you can run a test like this :\n\n  @Test\n  public void testUseNetwork() {\n    final MyCaptivePortalImpl result \u003d runCaptivePortalTest(c -\u003e c.useNetwork());\n    assertEquals(result.code, APP_RETURN_WANTED_AS_IS);\n  }",
+      "range": {
+        "startLine": 91,
+        "startChar": 0,
+        "endLine": 100,
+        "endChar": 67
+      },
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "7f92ba37_a59ebb3b",
         "filename": "tests/net/common/java/android/net/metrics/ApfProgramEventTest.kt",
         "patchSetId": 7
@@ -100,6 +238,70 @@
       "side": 1,
       "message": "I\u0027m not familiar with Kotlin, so I require more time to write this test case in Kotlin. Just upload the java version first, will update Kotlin version later.",
       "parentUuid": "c52c161b_1cd72a5b",
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "37bc53c2_b973f049",
+        "filename": "tests/net/common/java/android/net/metrics/IpConnectivityLogTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T12:42:53Z",
+      "side": 1,
+      "message": "Ack. Note that you don\u0027t *have* to write tests in Kotlin. But if you want to do it to get familiar with the language, it is of course a good thing.",
+      "parentUuid": "3e66a75a_76dabc72",
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1d03823a_7081dfa6",
+        "filename": "tests/net/common/java/android/net/metrics/IpConnectivityLogTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T12:42:53Z",
+      "side": 1,
+      "message": "Can you just use assertEventsEqual ?",
+      "range": {
+        "startLine": 91,
+        "startChar": 8,
+        "endLine": 95,
+        "endChar": 61
+      },
+      "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ecf4462b_d2527fa1",
+        "filename": "tests/net/common/java/android/net/metrics/IpConnectivityLogTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-04-22T12:42:53Z",
+      "side": 1,
+      "message": "Suggest calling this \"makeExpectedEvent\" to clarify this makes one, instead of checking for one",
+      "range": {
+        "startLine": 137,
+        "startChar": 37,
+        "endLine": 137,
+        "endChar": 50
+      },
       "revId": "499a3d829804ba64eb6cea0d27e306ed7a104a0c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
