@@ -34,6 +34,24 @@
       "revId": "da5eb64b2c9188b3e2913accdc91bd5305aec994",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "52b8e96e_12ca96a9",
+        "filename": "core/java/android/net/UrlQuerySanitizer.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 842,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-04-22T01:52:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "10f924d7_9302290a",
+      "revId": "da5eb64b2c9188b3e2913accdc91bd5305aec994",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
