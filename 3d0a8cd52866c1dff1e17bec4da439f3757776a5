@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ce82a1ca_5fb757a7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2019-04-26T03:57:39Z",
+      "side": 1,
+      "message": "In other documentation, I see it spelled as NAT-T (with a dash).\nSearching for \"NATT\" does not yield any useful results.\n\nTo help future engineers who need to understand this code, please write the full name (\"NAT Traversal keepalives\") at least once in the changelog, and add a comment in the code with a link to the relevant RFC or other reference docs.",
+      "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
