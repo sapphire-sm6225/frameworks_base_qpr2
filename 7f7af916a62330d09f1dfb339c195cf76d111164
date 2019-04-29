@@ -1,0 +1,280 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "817c72d3_b24a1c9b",
+        "filename": "core/java/android/net/metrics/ApfProgramEvent.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-29T13:39:26Z",
+      "side": 1,
+      "message": "This will crash if obj is null. Either invert the order, and make this \"if (ApfProgramEvent.class.equals(...))\", or - probably better- follow go/java-practices/equals.md and do:\n\n    if (!(obj instanceof ApfProgramEvent)) return false;",
+      "range": {
+        "startLine": 197,
+        "startChar": 17,
+        "endLine": 197,
+        "endChar": 18
+      },
+      "revId": "7f7af916a62330d09f1dfb339c195cf76d111164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1d2856bc_89a159cc",
+        "filename": "core/java/android/net/metrics/ApfStats.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-29T13:39:26Z",
+      "side": 1,
+      "message": "Will NPE if obj is null.",
+      "range": {
+        "startLine": 280,
+        "startChar": 17,
+        "endLine": 280,
+        "endChar": 18
+      },
+      "revId": "7f7af916a62330d09f1dfb339c195cf76d111164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b24a9765_273d0dc9",
+        "filename": "core/java/android/net/metrics/DhcpClientEvent.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-29T13:39:26Z",
+      "side": 1,
+      "message": "Ditto",
+      "range": {
+        "startLine": 107,
+        "startChar": 17,
+        "endLine": 107,
+        "endChar": 18
+      },
+      "revId": "7f7af916a62330d09f1dfb339c195cf76d111164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "50a3e3ee_c4f11a95",
+        "filename": "core/java/android/net/metrics/IpManagerEvent.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-29T13:39:26Z",
+      "side": 1,
+      "message": "Ditto",
+      "range": {
+        "startLine": 106,
+        "startChar": 17,
+        "endLine": 106,
+        "endChar": 18
+      },
+      "revId": "7f7af916a62330d09f1dfb339c195cf76d111164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a1291037_743018d8",
+        "filename": "core/java/android/net/metrics/IpReachabilityEvent.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-29T13:39:26Z",
+      "side": 1,
+      "message": "Ditto",
+      "range": {
+        "startLine": 98,
+        "startChar": 17,
+        "endLine": 98,
+        "endChar": 18
+      },
+      "revId": "7f7af916a62330d09f1dfb339c195cf76d111164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fe32ee90_a17073c0",
+        "filename": "core/java/android/net/metrics/NetworkEvent.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-29T13:39:26Z",
+      "side": 1,
+      "message": "Ditto",
+      "range": {
+        "startLine": 126,
+        "startChar": 17,
+        "endLine": 126,
+        "endChar": 18
+      },
+      "revId": "7f7af916a62330d09f1dfb339c195cf76d111164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "831a3eb4_09fb43a4",
+        "filename": "core/java/android/net/metrics/RaEvent.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-29T13:39:26Z",
+      "side": 1,
+      "message": "Ditto",
+      "range": {
+        "startLine": 102,
+        "startChar": 17,
+        "endLine": 102,
+        "endChar": 18
+      },
+      "revId": "7f7af916a62330d09f1dfb339c195cf76d111164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "815f6513_cd0327dc",
+        "filename": "core/java/android/net/metrics/ValidationProbeEvent.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-29T13:39:26Z",
+      "side": 1,
+      "message": "Ditto",
+      "range": {
+        "startLine": 175,
+        "startChar": 17,
+        "endLine": 175,
+        "endChar": 18
+      },
+      "revId": "7f7af916a62330d09f1dfb339c195cf76d111164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c26ff657_f16c9400",
+        "filename": "tests/net/common/java/android/net/CaptivePortalTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-29T13:39:26Z",
+      "side": 1,
+      "message": "It\u0027s a bit confusing to see a ConditionVariable here, because all this test is straight-line blocking code without any threading.\n\nAfter having looked at this code for a while it looks like you\u0027re just using it as a way to communicate to the test whether the captive portal class did anything. But why? if the captive portal class doesn\u0027t do anything, then mCode will be -1 and all the tests will fail anyway.",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 9
+      },
+      "revId": "7f7af916a62330d09f1dfb339c195cf76d111164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8685dba0_43972e14",
+        "filename": "tests/net/common/java/android/net/metrics/IpConnectivityLogTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-29T13:39:26Z",
+      "side": 1,
+      "message": "Nit: -1 is not a valid netId and is not really a valid set of transports either. Consider doing something a bit more realistic such as making the netId be 100 + 100 * i + j and making the transport be ((i + j) % 2 \u003d\u003d 0) ? TRANSPORT_WIFI : TRANSPORT_CELLULAR.",
+      "range": {
+        "startLine": 124,
+        "startChar": 71,
+        "endLine": 124,
+        "endChar": 77
+      },
+      "revId": "7f7af916a62330d09f1dfb339c195cf76d111164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fad0e34a_e60aa6ad",
+        "filename": "tests/net/common/java/android/net/metrics/IpConnectivityLogTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-29T13:39:26Z",
+      "side": 1,
+      "message": "Using -1 for \"unset here\" is a bit hacky. Can we check the actual values instead?\n\nFor tests where logger.log is called with all possible arguments, we can set those arguments semi-realistic values (e.g., see comment above) and then check for those exact values. For tests where logger.log is called with only one or two arguments, we can use the values that set by default in ConnectivityMetrics (i.e., 0 and null).",
+      "range": {
+        "startLine": 156,
+        "startChar": 11,
+        "endLine": 156,
+        "endChar": 37
+      },
+      "revId": "7f7af916a62330d09f1dfb339c195cf76d111164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1df4dff7_6f7c7f96",
+        "filename": "tests/net/common/java/android/net/metrics/IpReachabilityEventTest.kt",
+        "patchSetId": 10
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-04-29T13:39:26Z",
+      "side": 1,
+      "message": "Is there reason we can\u0027t also add:\n\n    testParcel(it, 1)\n\nin this loop? Also in all the other loops like the ones for IpManagerEvent, NetworkEvent, etc.",
+      "range": {
+        "startLine": 40,
+        "startChar": 12,
+        "endLine": 40,
+        "endChar": 59
+      },
+      "revId": "7f7af916a62330d09f1dfb339c195cf76d111164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
