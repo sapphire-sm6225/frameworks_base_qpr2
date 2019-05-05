@@ -1568,9 +1568,9 @@ static void android_location_GnssLocationProvider_inject_xtra_data(JNIEnv* env, 
         return;
     }
 
-    jbyte* bytes = reinterpret_cast<jbyte *>(env->GetPrimitiveArrayCritical(data, 0));
+    jbyte* bytes = reinterpret_cast<jbyte *>(env->GetByteArrayElements(data, 0));
     gnssXtraIface->injectXtraData(std::string((const char*)bytes, length));
-    env->ReleasePrimitiveArrayCritical(data, bytes, JNI_ABORT);
+    env->ReleaseByteArrayElements(data, bytes, JNI_ABORT);
 }
 
 static void android_location_GnssLocationProvider_agps_data_conn_open(
