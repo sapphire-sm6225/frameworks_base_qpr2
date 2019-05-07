@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3c19b3d3_9e27b567",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3641,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-07T11:17:57Z",
+      "side": 1,
+      "message": "You\u0027re changing this logic, so you should update this comment.",
+      "range": {
+        "startLine": 3639,
+        "startChar": 8,
+        "endLine": 3641,
+        "endChar": 87
+      },
+      "revId": "c41427da94d72ac86298e6107a5a373d3e9ddc02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34583fcd_5abcd96f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3643,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-07T11:17:57Z",
+      "side": 1,
+      "message": "...and probably also update this code. In particular, this will result in the notification being put up twice (once when the network is detected to be partial, then again when the timer expires), possibly vibrating again or something.",
+      "range": {
+        "startLine": 3643,
+        "startChar": 0,
+        "endLine": 3643,
+        "endChar": 80
+      },
+      "revId": "c41427da94d72ac86298e6107a5a373d3e9ddc02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
