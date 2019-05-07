@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bf9934d0_42fe6b35",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-05-07T05:07:17Z",
+      "side": 1,
+      "message": "1. a little too long.\nmaybe sProbeTypeToValidationProbe or something?\n2. If we don\u0027t have many values and the values won\u0027t be changed often.\nmaybe it is better to use a convert function with switch case.",
+      "range": {
+        "startLine": 358,
+        "startChar": 40,
+        "endLine": 358,
+        "endChar": 74
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7002e7a4_a5400c8c",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1489,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-05-07T05:07:17Z",
+      "side": 1,
+      "message": "to simplify logging, maybe use \"isPartial()\u003d\" instead?",
+      "range": {
+        "startLine": 1489,
+        "startChar": 20,
+        "endLine": 1489,
+        "endChar": 41
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b9bb37bf_3fb668f0",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-05-07T05:07:17Z",
+      "side": 1,
+      "message": "1. It looks like we don\u0027t gain much by using this constant.\n\n2. some of the constants are very specific and only have very few callers.\nNETWORK_TEST_RESULT_VALID_NOHTTPS\nNETWORK_TEST_RESULT_VALID_AND_PARTIAL\nIs it better if we\nrefactor them into expectXXX function instead?\ne.g.\nfunction expectNoHttps(boolean valid) {\n  verify(mCallbacks, timeout(HANDLER_TIMEOUT_MS).atLeastOnce())\n                .notifyNetworkTested(VALID|HTTP|DNS, null);\n}",
+      "range": {
+        "startLine": 152,
+        "startChar": 29,
+        "endLine": 152,
+        "endChar": 53
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2c2fb281_d2b10799",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 655,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-05-07T05:07:17Z",
+      "side": 1,
+      "message": "can we still specify the expected times() ?\nGiven that problematic implementation might trigger it more then we thought.",
+      "range": {
+        "startLine": 655,
+        "startChar": 55,
+        "endLine": 655,
+        "endChar": 66
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e91d2da4_4dc69510",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 448,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-05-07T05:07:17Z",
+      "side": 1,
+      "message": "the meaning of NETWORK_TEST_BASE is not very clear to me.\nMaybe give it a more meaningful name? e.g. PROBE_BASIC_TYPES",
+      "range": {
+        "startLine": 448,
+        "startChar": 33,
+        "endLine": 448,
+        "endChar": 50
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8cfe6e86_7876a171",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 453,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-05-07T05:07:17Z",
+      "side": 1,
+      "message": "I found these confused me while they have the same naming but different meaning with the ones in INetworkMonitor.\nGiven that it only be used in the test case.\nMaybe just TEST_RESULT_* or RESULT_* or something?",
+      "range": {
+        "startLine": 453,
+        "startChar": 33,
+        "endLine": 453,
+        "endChar": 58
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "52f18315_248053cd",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-05-07T05:07:17Z",
+      "side": 1,
+      "message": "the parentheses look redundant to me while !\u003d are clearly have more precendence to \u0026\u0026.",
+      "range": {
+        "startLine": 613,
+        "startChar": 27,
+        "endLine": 613,
+        "endChar": 28
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
