@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "6a9e6886_defe1061",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 357,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-07T05:36:39Z",
+      "side": 1,
+      "message": "Should we add a comment here to explain this is a bitmask of INetworkMonitor.NETWORK_VALIDATION_xxx constants?",
+      "range": {
+        "startLine": 357,
+        "startChar": 37,
+        "endLine": 357,
+        "endChar": 38
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bf9934d0_42fe6b35",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 2
@@ -18,6 +41,29 @@
         "startChar": 40,
         "endLine": 358,
         "endChar": 74
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b38f8816_5952c38d",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-07T05:36:39Z",
+      "side": 1,
+      "message": "Hmm. So any time a network is validated but an app calls reportNetworkConnectivity, this gets reset to zero.\n\nIf I\u0027m reading the code correctly, the next thing that happens is that the DNS probe will succeed and we will notify ConnectivityService with a result of only PROBE_DNS. That will make ConnectivityService think the network is unvalidated, potentially switching to cellular, etc.\n\nIf that\u0027s correct, then this is a regression from what we do today. Instead of forgetting all state when we enter EvaluatingState, should we only forget probe state? Is something like this:\n\n    // Reset all current probe results to zero, but retain current validation state until\n    // validation succeeds or fails.\n    mEvaluationResult \u003d mEvaluationResult \u0026 (NETWORK_VALIDATION_RESULT_PARTIAL | NETWORK_VALIDATION_RESULT_VALID);\n\nenough? Or do we need to split mEvaluationResult into two ints (mCurrentProbeResults / mLastEvaluationResult), one that only contains NETWORK_VALIDATION_PROBE_* constants and one that only contains NETWORK_EVALUATION_RESULT_* constants?\n\nIf the latter, do we need to change the signature of notifyNetworkTested so it takes two ints instead of one? I think we still have a some time before Q is finalized, so we can still change the AIDL interfaces. Per recent email, the AIDL interfaces are actually frozen when https://googleplex-android-review.git.corp.google.com/q/topic:Q-Finalization is merged (specifically ag/7145017 ).",
+      "range": {
+        "startLine": 836,
+        "startChar": 32,
+        "endLine": 836,
+        "endChar": 33
       },
       "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
