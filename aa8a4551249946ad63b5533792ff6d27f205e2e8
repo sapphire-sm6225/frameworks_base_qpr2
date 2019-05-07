@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d89a96d5_29c48b4a",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 357,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-07T07:43:34Z",
+      "side": 1,
+      "message": "Will update it",
+      "parentUuid": "6a9e6886_defe1061",
+      "range": {
+        "startLine": 357,
+        "startChar": 37,
+        "endLine": 357,
+        "endChar": 38
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bf9934d0_42fe6b35",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2019-05-07T05:07:17Z",
       "side": 1,
       "message": "1. a little too long.\nmaybe sProbeTypeToValidationProbe or something?\n2. If we don\u0027t have many values and the values won\u0027t be changed often.\nmaybe it is better to use a convert function with switch case.",
+      "range": {
+        "startLine": 358,
+        "startChar": 40,
+        "endLine": 358,
+        "endChar": 74
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "824a52a3_964174bf",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-07T07:43:34Z",
+      "side": 1,
+      "message": "1. Idea is to name it clearly.\n2. May I know why a switch case is better? Won\u0027t that introduce more lines? The similar idea is similar to what we do in ConnectivityManager(sLegacyTypeToTransport, sLegacyTypeToCapability) to provide a simple mapping.",
+      "parentUuid": "bf9934d0_42fe6b35",
       "range": {
         "startLine": 358,
         "startChar": 40,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "e09490c1_2bd74d37",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-07T07:43:34Z",
+      "side": 1,
+      "message": "Thanks for reviewing. I think I miss considering this scenario. Yes, we could forgetting only probe state and update the validation result when we get the final probe result. We could split mEvaluationResult into two ints for easy implementation. For notifyNetworkTested, I think one ints is enough? I only need to reset mLastEvaluationResult whne probing is completed. I could always update mCurrentProbeResults \u0026 mLastEvaluationResult to CS.",
+      "parentUuid": "b38f8816_5952c38d",
+      "range": {
+        "startLine": 836,
+        "startChar": 32,
+        "endLine": 836,
+        "endChar": 33
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "7002e7a4_a5400c8c",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 2
@@ -82,6 +154,30 @@
       "writtenOn": "2019-05-07T05:07:17Z",
       "side": 1,
       "message": "to simplify logging, maybe use \"isPartial()\u003d\" instead?",
+      "range": {
+        "startLine": 1489,
+        "startChar": 20,
+        "endLine": 1489,
+        "endChar": 41
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0b26780a_b63f5b5f",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1489,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-07T07:43:34Z",
+      "side": 1,
+      "message": "Will update it if you do not think that will have it less readable?",
+      "parentUuid": "7002e7a4_a5400c8c",
       "range": {
         "startLine": 1489,
         "startChar": 20,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "4c031bab_57d71967",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-07T07:43:34Z",
+      "side": 1,
+      "message": "The idea is to align the definition. Is that reasonable that I define some of them but leave some inside specific one?",
+      "parentUuid": "b9bb37bf_3fb668f0",
+      "range": {
+        "startLine": 152,
+        "startChar": 29,
+        "endLine": 152,
+        "endChar": 53
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2c2fb281_d2b10799",
         "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
         "patchSetId": 2
@@ -128,6 +248,30 @@
       "writtenOn": "2019-05-07T05:07:17Z",
       "side": 1,
       "message": "can we still specify the expected times() ?\nGiven that problematic implementation might trigger it more then we thought.",
+      "range": {
+        "startLine": 655,
+        "startChar": 55,
+        "endLine": 655,
+        "endChar": 66
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cdcea80f_9725309d",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 655,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-07T07:43:34Z",
+      "side": 1,
+      "message": "The callback will be triggered with its network tested result. Times() seems not able to catch certain triggered point. That\u0027s say, times() will cause the test flaky.",
+      "parentUuid": "2c2fb281_d2b10799",
       "range": {
         "startLine": 655,
         "startChar": 55,
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "c8420820_56ff5522",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 448,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-07T07:43:34Z",
+      "side": 1,
+      "message": "It\u0027s included probe result and validation result. PROBE_BASIC_TYPES looks only reasonable for probe result. Would that be confusing if you see that also include validation result?",
+      "parentUuid": "e91d2da4_4dc69510",
+      "range": {
+        "startLine": 448,
+        "startChar": 33,
+        "endLine": 448,
+        "endChar": 50
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8cfe6e86_7876a171",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 2
@@ -174,6 +342,30 @@
       "writtenOn": "2019-05-07T05:07:17Z",
       "side": 1,
       "message": "I found these confused me while they have the same naming but different meaning with the ones in INetworkMonitor.\nGiven that it only be used in the test case.\nMaybe just TEST_RESULT_* or RESULT_* or something?",
+      "range": {
+        "startLine": 453,
+        "startChar": 33,
+        "endLine": 453,
+        "endChar": 58
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8fc36d02_e4d27d63",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 453,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-07T07:43:34Z",
+      "side": 1,
+      "message": "Is TEST_RESULT_* or RESULT_* clear enough when you read the definition? I though the idea is that try to name the definition or variable with clear naming. Do we need to prevent naming for private definition the same or similar with other class?",
+      "parentUuid": "8cfe6e86_7876a171",
       "range": {
         "startLine": 453,
         "startChar": 33,
@@ -206,6 +398,30 @@
       "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bfabbc2d_d154e082",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-07T07:43:34Z",
+      "side": 1,
+      "message": "It\u0027s noted as recommended in Java Style Guide.\n\nhttps://engdoc.corp.google.com/eng/doc/devguide/java/style/index.md?cl\u003dhead#s4.7-grouping-parentheses",
+      "parentUuid": "52f18315_248053cd",
+      "range": {
+        "startLine": 613,
+        "startChar": 27,
+        "endLine": 613,
+        "endChar": 28
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
