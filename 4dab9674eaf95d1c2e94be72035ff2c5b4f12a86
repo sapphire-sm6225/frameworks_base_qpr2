@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "44378997_6a39e480",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 362,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-08T10:51:06Z",
+      "side": 1,
+      "message": "Why is this needed? Using explicit locking in a StateMachine is usually an indication that something is wrong. You\u0027ll note that there are no synchronized blocks or synchronized methods in NetworkMonitor.\n\nIt sounds like the reason for this is that the probe threads need to update it directly, without returning control to the state machine thread? But what if the state machine has changed state in the meantime? Then we\u0027d be sending conflicting messages to ConnectivityService...",
+      "range": {
+        "startLine": 362,
+        "startChar": 25,
+        "endLine": 362,
+        "endChar": 41
+      },
+      "revId": "4dab9674eaf95d1c2e94be72035ff2c5b4f12a86",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
