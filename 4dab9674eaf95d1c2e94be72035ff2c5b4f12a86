@@ -22,6 +22,30 @@
       "revId": "4dab9674eaf95d1c2e94be72035ff2c5b4f12a86",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e0b580f4_cb496103",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 362,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-08T11:46:12Z",
+      "side": 1,
+      "message": "Yes, the probe result will be updated directly without returning control to the state machine thread. Without synchronized blocks, different probe threads may update the it at the same time and overwrite it. The result probe result will be incorrect. While NetworkMonitor is doing the probing, our design is to keep it in ProbingState and defer other events that will cause the state changed. That\u0027s the current design of statemachine in NetworkMonitor. If the state machine will change while sending the probe, I think we may have more problems than that.\n\nThe idea is to update the http result first. Then ConnectivityService could aware of that before all validation completed but partial connectivity check will still need to wait for https result eventually. Looks we may not gain too much from the update if the purpose is to let ConnectivityService able to know that\u0027s a partial connectivity network. Thay said, I should able to move the probe result update back to state machine thread though the benefit is only multiple probe result updated but not notify the result as soon as it\u0027s completed.",
+      "parentUuid": "44378997_6a39e480",
+      "range": {
+        "startLine": 362,
+        "startChar": 25,
+        "endLine": 362,
+        "endChar": 41
+      },
+      "revId": "4dab9674eaf95d1c2e94be72035ff2c5b4f12a86",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
