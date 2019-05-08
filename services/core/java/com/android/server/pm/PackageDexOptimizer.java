@@ -509,7 +509,13 @@ public class PackageDexOptimizer {
     private String getRealCompilerFilter(ApplicationInfo info, String targetCompilerFilter,
             boolean isUsedByOtherApps) {
         int flags = info.flags;
-        boolean vmSafeMode = (flags & ApplicationInfo.FLAG_VM_SAFE_MODE) != 0;
+        // We also set vmSafeMode for debuggable apps:
+        //  - the runtime ignores their compiled code
+        //  - they generally have lots of methods that could make the compiler used run
+        //    out of memory (b/130828957)
+        boolean vmSafeMode = ((flags & ApplicationInfo.FLAG_VM_SAFE_MODE) != 0)
+                || ((flags & ApplicationInfo.FLAG_DEBUGGABLE) != 0);
+
         // When a priv app is configured to run out of box, only verify it.
         if (info.isPrivilegedApp() && DexManager.isPackageSelectedToRunOob(info.packageName)) {
             return "verify";
