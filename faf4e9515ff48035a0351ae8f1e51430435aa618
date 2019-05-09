@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d228269_64453a0e",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-09T08:39:13Z",
+      "side": 1,
+      "message": "indicates",
+      "range": {
+        "startLine": 356,
+        "startChar": 21,
+        "endLine": 356,
+        "endChar": 29
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f809be70_9a3ea567",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-09T08:39:13Z",
+      "side": 1,
+      "message": "have completed since entering EvaluatingState",
+      "range": {
+        "startLine": 356,
+        "startChar": 43,
+        "endLine": 356,
+        "endChar": 56
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c929c465_365b1c7a",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1030,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-09T08:39:13Z",
+      "side": 1,
+      "message": "Looks like previously this would result in sending a validation failure to CS. But after this CL it will not. Should we keep the same behaviour by doing something like:\n\n    mEvaluationResult \u0026\u003d  ~NETWORK_VALIDATION_RESULT_VALID;\n\n?",
+      "range": {
+        "startLine": 1030,
+        "startChar": 12,
+        "endLine": 1030,
+        "endChar": 62
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2472fcde_33f11fb0",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1050,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-09T08:39:13Z",
+      "side": 1,
+      "message": "Shouldn\u0027t we only do this if the probe succeeds? In other words, instead of doing it here, do the following at line 1057?\n\n    if (success) {\n        mProbeResults |\u003d NETWORK_VALIDATION_PROBE_PRIVDNS;\n    }",
+      "range": {
+        "startLine": 1050,
+        "startChar": 12,
+        "endLine": 1050,
+        "endChar": 62
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1565b6b6_3e2e8e3a",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1101,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-09T08:39:13Z",
+      "side": 1,
+      "message": "Is it correct to clear all evaluation results here? At this point the code doesn\u0027t yet know if validation is successful, unsuccessful, or partial. It seems more correct to set it to INVALID if the probe failed, PARTIAL if it\u0027s partial, and do nothing if it\u0027s successful, because the final decision will be made in EvaluatingPrivateDnsState.\n\nGenerally speaking, perhaps we can adopt the following rule: \"only change mEvaluationResult immediately before calling notifyNetworkTested\".",
+      "range": {
+        "startLine": 1101,
+        "startChar": 20,
+        "endLine": 1101,
+        "endChar": 42
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
