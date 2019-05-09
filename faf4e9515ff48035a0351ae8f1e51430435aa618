@@ -48,6 +48,54 @@
     },
     {
       "key": {
+        "uuid": "f275b729_82428f60",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-09T09:16:24Z",
+      "side": 1,
+      "message": "Will update",
+      "parentUuid": "8d228269_64453a0e",
+      "range": {
+        "startLine": 356,
+        "startChar": 21,
+        "endLine": 356,
+        "endChar": 29
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e322a817_53e41332",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-09T09:16:24Z",
+      "side": 1,
+      "message": "Will update",
+      "parentUuid": "f809be70_9a3ea567",
+      "range": {
+        "startLine": 356,
+        "startChar": 43,
+        "endLine": 356,
+        "endChar": 56
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c929c465_365b1c7a",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -59,6 +107,30 @@
       "writtenOn": "2019-05-09T08:39:13Z",
       "side": 1,
       "message": "Looks like previously this would result in sending a validation failure to CS. But after this CL it will not. Should we keep the same behaviour by doing something like:\n\n    mEvaluationResult \u0026\u003d  ~NETWORK_VALIDATION_RESULT_VALID;\n\n?",
+      "range": {
+        "startLine": 1030,
+        "startChar": 12,
+        "endLine": 1030,
+        "endChar": 62
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1faed183_b86651e3",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1030,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-09T09:16:24Z",
+      "side": 1,
+      "message": "I reset the evaluation result while receiving the probe. The rule for the bitmask is if VALID/PARTIAL are not set, it\u0027s INVALID. It works the same here. Then CS will check if it\u0027s VALID or not.",
+      "parentUuid": "c929c465_365b1c7a",
       "range": {
         "startLine": 1030,
         "startChar": 12,
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "adc723f7_789e41f5",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1050,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-09T09:16:24Z",
+      "side": 1,
+      "message": "My idea for that is only mean probe is done, not especially success or fail. Just like other probe does. If we put that in line 1057, for probe fail case, we will not log the private dns probe is done. Is that ok?",
+      "parentUuid": "2472fcde_33f11fb0",
+      "range": {
+        "startLine": 1050,
+        "startChar": 12,
+        "endLine": 1050,
+        "endChar": 62
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1565b6b6_3e2e8e3a",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -105,6 +201,30 @@
       "writtenOn": "2019-05-09T08:39:13Z",
       "side": 1,
       "message": "Is it correct to clear all evaluation results here? At this point the code doesn\u0027t yet know if validation is successful, unsuccessful, or partial. It seems more correct to set it to INVALID if the probe failed, PARTIAL if it\u0027s partial, and do nothing if it\u0027s successful, because the final decision will be made in EvaluatingPrivateDnsState.\n\nGenerally speaking, perhaps we can adopt the following rule: \"only change mEvaluationResult immediately before calling notifyNetworkTested\".",
+      "range": {
+        "startLine": 1101,
+        "startChar": 20,
+        "endLine": 1101,
+        "endChar": 42
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "378b82f6_8f389ddd",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1101,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-09T09:16:24Z",
+      "side": 1,
+      "message": "Here we should already know the result from IsCaptivePortal and get the message. PARTIAL and INVALID case will be set in the following flow. We will notify next time when privatedns evaluation finished. It will either success(VALID) or fail. It\u0027s either reset the evaluation result when we receive private dns probe fail or we wait until getting success and stay in previous validation result(maybe VALID). \n\nI think if private dns probe fail, we should reset previous validation status. Like:\n1. First validation success\n2. Reevalution and private dns probe fail\n3. Report INVALID\n\nOf course, I could move the evaluation result into handlePrivateDnsEvaluationFailure() before notifyNetworkTested. Put that here is try to have a unique place to reset as possible.\n\nDo you think set to INVALID when private dns probe fail make sense to you? or we should have it stay in previous validation result?",
+      "parentUuid": "1565b6b6_3e2e8e3a",
       "range": {
         "startLine": 1101,
         "startChar": 20,
