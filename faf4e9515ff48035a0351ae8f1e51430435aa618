@@ -119,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "67eb5bc1_ab046287",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 685,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-09T11:23:28Z",
+      "side": 1,
+      "message": "will update it",
+      "parentUuid": "03b6966b_3bcc3b85",
+      "range": {
+        "startLine": 685,
+        "startChar": 32,
+        "endLine": 685,
+        "endChar": 34
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c929c465_365b1c7a",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -236,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "a3e88aee_3728dda8",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1050,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-09T11:23:28Z",
+      "side": 1,
+      "message": "ok, then suppose I should add that in line 1057 and 1063.",
+      "parentUuid": "b8ab44b2_cc444013",
+      "range": {
+        "startLine": 1050,
+        "startChar": 12,
+        "endLine": 1050,
+        "endChar": 62
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1565b6b6_3e2e8e3a",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -306,6 +354,30 @@
     },
     {
       "key": {
+        "uuid": "b33d299e_8e9cc1b3",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2063,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-09T11:23:28Z",
+      "side": 1,
+      "message": "will update it",
+      "parentUuid": "b3c5449f_4bb33116",
+      "range": {
+        "startLine": 2063,
+        "startChar": 17,
+        "endLine": 2063,
+        "endChar": 23
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "027d44a1_299b41cc",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -317,6 +389,30 @@
       "writtenOn": "2019-05-09T09:19:30Z",
       "side": 1,
       "message": "I find it a lot too confusing that some of the code in the file touches mProbeResults directly and some has go to through this. Can you please unify ? You can do any of the following :\n\n- Inline this function everywhere and remove it. After all you are both updating the member directly and calling notifyNetworkTested directly in other places.\n- Pass a boolean telling whether to call notifyNetworkTested and remove all other places where you touch mProbeResults (and ideally you should remove all other calls of notifyNetworkTested also)\n- Remove direct accesses to mProbeResults elsewhere, but let the caller call notifyNetworkTested (if you do this then it\u0027s probably a good idea to make it a separate class with methods instead of an int for better encapsulation)\n\n...or another solution you prefer, but I don\u0027t want to have a state-managing function that should be used only *some* of the time.",
+      "range": {
+        "startLine": 2075,
+        "startChar": 8,
+        "endLine": 2075,
+        "endChar": 32
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6240ba19_90455c56",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2075,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-09T11:23:28Z",
+      "side": 1,
+      "message": "will update it",
+      "parentUuid": "027d44a1_299b41cc",
       "range": {
         "startLine": 2075,
         "startChar": 8,
@@ -352,6 +448,30 @@
     },
     {
       "key": {
+        "uuid": "823e82db_a954ae44",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-09T11:23:28Z",
+      "side": 1,
+      "message": "I would like to also verify the number of callback triggered.",
+      "parentUuid": "aad34fec_a3e8427f",
+      "range": {
+        "startLine": 651,
+        "startChar": 47,
+        "endLine": 651,
+        "endChar": 54
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "68234197_84e22fe2",
         "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
         "patchSetId": 6
@@ -363,6 +483,30 @@
       "writtenOn": "2019-05-09T09:19:30Z",
       "side": 1,
       "message": "Not sure what you mean by \"suspect\" here",
+      "range": {
+        "startLine": 796,
+        "startChar": 11,
+        "endLine": 796,
+        "endChar": 18
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4bb01bbf_3226a4d2",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 796,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-09T11:23:28Z",
+      "side": 1,
+      "message": "Sorry I may use the wrong wording. I mean it should trigger 3 network test callback here. probably I should use \"Should\" or \"Will\"?",
+      "parentUuid": "68234197_84e22fe2",
       "range": {
         "startLine": 796,
         "startChar": 11,
@@ -398,6 +542,30 @@
     },
     {
       "key": {
+        "uuid": "fce82b8e_946dbddc",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2649,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-09T11:23:28Z",
+      "side": 1,
+      "message": "Yes, I should also add one in line 2647. My previous test case is user will accept that then get into valid state. However, there may also be network become validated by itself. We should clear the notification. Thanks for raising this.",
+      "parentUuid": "4e883548_321e3f0d",
+      "range": {
+        "startLine": 2649,
+        "startChar": 31,
+        "endLine": 2649,
+        "endChar": 57
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "64ecb959_4e850f01",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 6
@@ -409,6 +577,30 @@
       "writtenOn": "2019-05-09T09:19:30Z",
       "side": 1,
       "message": "I don\u0027t understand the asymmetry. I think either setNetworkValid should say \u003d VALID or setNetworkInvalid should say something like ((\u0026 ~VALID) | INVALID) or something.",
+      "range": {
+        "startLine": 486,
+        "startChar": 32,
+        "endLine": 486,
+        "endChar": 34
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a41b42ee_bd54b376",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-09T11:23:28Z",
+      "side": 1,
+      "message": "That\u0027s related to how the networktest callback updated but yes, It should be aligned. Will update that.",
+      "parentUuid": "64ecb959_4e850f01",
       "range": {
         "startLine": 486,
         "startChar": 32,
