@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "434bed14_7c45660f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2019-05-10T11:59:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce82a1ca_5fb757a7",
+      "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a4462e3a_695b7b22",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
@@ -42,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "55a786e7_cea2e429",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2019-05-10T11:59:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a4462e3a_695b7b22",
+      "range": {
+        "startLine": 9,
+        "startChar": 31,
+        "endLine": 9,
+        "endChar": 43
+      },
+      "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f353e6a1_0f2bd8b2",
         "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
         "patchSetId": 1
@@ -53,6 +95,30 @@
       "writtenOn": "2019-05-06T10:21:14Z",
       "side": 1,
       "message": "1. Given that it\u0027s getting bigger now. Is it better if we move it to a separate file?\n\n2. IIUC, we now have 9 sub-classes.\nI think it is pretty hard to understand and maintain.\nWe might need better refactoring for these sub-classes.\nKeepalivePacket\n  -NattKeepalivePacket\n    -NattKeepalivePacketData\n    -NattKeepalivePacketV4\n    -NattKeepalivePacketV6\n  -TcpKeepaliveAck\n    -TcpKeepaliveAckData\n    -TcpKeepaliveAckV4\n    -TcpKeepaliveAckV6\n\nHowever I don\u0027t really have a better idea for this.\nMaybe Jean will know how to deal with it.",
+      "range": {
+        "startLine": 862,
+        "startChar": 34,
+        "endLine": 862,
+        "endChar": 49
+      },
+      "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "22e60cf7_eb4cc373",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 862,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2019-05-10T11:59:00Z",
+      "side": 1,
+      "message": "Add TODO.",
+      "parentUuid": "f353e6a1_0f2bd8b2",
       "range": {
         "startLine": 862,
         "startChar": 34,
@@ -88,6 +154,30 @@
     },
     {
       "key": {
+        "uuid": "ffbf86d8_5adfa72f",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 868,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2019-05-10T11:59:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ca36b175_aaf1c885",
+      "range": {
+        "startLine": 868,
+        "startChar": 22,
+        "endLine": 868,
+        "endChar": 34
+      },
+      "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9619d9b7_61da6556",
         "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
         "patchSetId": 1
@@ -111,6 +201,30 @@
     },
     {
       "key": {
+        "uuid": "b5f8d092_2f3c7849",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 892,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2019-05-10T11:59:00Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "9619d9b7_61da6556",
+      "range": {
+        "startLine": 892,
+        "startChar": 31,
+        "endLine": 892,
+        "endChar": 54
+      },
+      "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "294c859b_ae206079",
         "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
         "patchSetId": 1
@@ -128,6 +242,24 @@
     },
     {
       "key": {
+        "uuid": "96f0bbdc_c49ca0bd",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 954,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2019-05-10T11:59:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "294c859b_ae206079",
+      "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "299c1446_a84c7cfb",
         "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
         "patchSetId": 1
@@ -139,6 +271,24 @@
       "writtenOn": "2019-05-06T10:21:14Z",
       "side": 1,
       "message": "Is it better if we hide all these details in a helper method?\ne.g.\nmKeepalivePackets.put(slot, KeepaliveAck.fromParcelable(sentKeepalivePacket))\nThe same applies to below function\n\nHowever I\u0027m not sure if it feasible since we don\u0027t have a common base class for (Tcp/Natt)KeepalivePacketDataParcelable.\n\n+jchalard for thoughts",
+      "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9ccfeaa0_9c1a23b3",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1851,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2019-05-10T11:59:00Z",
+      "side": 1,
+      "message": "This could be considered with refactoring together.",
+      "parentUuid": "299c1446_a84c7cfb",
       "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -168,6 +318,30 @@
     },
     {
       "key": {
+        "uuid": "eeab2046_ea63e64e",
+        "filename": "packages/NetworkStack/src/android/net/util/NetworkStackUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2019-05-10T11:59:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1101675b_af1a6849",
+      "range": {
+        "startLine": 192,
+        "startChar": 4,
+        "endLine": 192,
+        "endChar": 6
+      },
+      "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c71c1944_f0a4020c",
         "filename": "packages/NetworkStack/tests/src/android/net/apf/ApfTest.java",
         "patchSetId": 1
@@ -188,6 +362,30 @@
       "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "83863877_6053b0e3",
+        "filename": "packages/NetworkStack/tests/src/android/net/apf/ApfTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1027,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2019-05-10T11:59:00Z",
+      "side": 1,
+      "message": "I think we don\u0027t need to add IPV4_UDP_CHECKSUM_OFFSET since it\u0027s actually unused.",
+      "parentUuid": "c71c1944_f0a4020c",
+      "range": {
+        "startLine": 1027,
+        "startChar": 4,
+        "endLine": 1027,
+        "endChar": 81
+      },
+      "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
