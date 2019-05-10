@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5f374550_1c2df5b1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-05-10T12:28:03Z",
+      "side": 1,
+      "message": "FYI I\u0027ve added this line to ensure that this commit will never be attempted to be merged into a branch that already has it. Might not be necessary, but won\u0027t hurt.",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 52
+      },
+      "revId": "5dd06798d8e100cbf99144204d278e45ac7ac8df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
