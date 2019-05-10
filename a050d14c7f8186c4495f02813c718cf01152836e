@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f22c7d83_04e4ab59",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 862,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-10T12:37:03Z",
+      "side": 1,
+      "message": "separate\n\nBut more to the point I think the idea is to cut down on repetition rather than necessarily move to other files. It would be okay if everything was in this file but with no or very little repetition. Hence a suggested wording :\n\n  Refactor these subclasses to avoid so much repetition.",
+      "range": {
+        "startLine": 862,
+        "startChar": 53,
+        "endLine": 862,
+        "endChar": 63
+      },
+      "revId": "a050d14c7f8186c4495f02813c718cf01152836e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eb619243_14a7716f",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1327,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-10T12:37:03Z",
+      "side": 1,
+      "message": "As Lorenzo said in the last meeting : please avoid copy-pasting. What about something like this :\n\n  private void generateFilters(ApfGenerator gen, Class\u003c?\u003e filterType, int proto, String label)  throws {\n          final String skipV4NattKeepaliveFilter \u003d \"skip_v4_nattkeepalive_filter\";\n        final boolean haveKeepaliveAcks \u003d NetworkStackUtils.any(mKeepalivePackets,\n                ack -\u003e ack instanceof filterType);\n\n        // If no keepalive packets of this type\n        if (!haveKeepaliveAcks) return;\n\n        // If not the right proto, skip keepalive filters\n        gen.addLoad8(Register.R0, IPV4_PROTOCOL_OFFSET);\n        gen.addJumpIfR0NotEquals(proto, label);\n\n        // Drop Keepalive packets\n        for (int i \u003d 0; i \u003c mKeepalivePackets.size(); ++i) {\n            final KeepalivePacket ack \u003d mKeepalivePackets.valueAt(i);\n            if (ack instanceof filterType) ack.generateFilterLocked(gen);\n        }\n\n        gen.defineLabel(label);\n    }\n\n  private void generateV4KeepaliveFilters(ApfGenerator gen) throws {\n      generateFilters(gen, TcpKeepaliveAckV4.class, IPPROTO_TCP, \"skip_v4_keepalive_filter\");\n  }\n\n  private void generateV4NattKeepaliveFilters(ApfGenerator gen) throws {\n      generateFilters(gen, NattKeepaliveAckV4.class, IPPROTO_UDP, \"skip_v4_nattkeepalive_filter\");\n  }\n  private void generateV6KeepaliveFilters(ApfGenerator gen) throws {\n      generateFilters(gen, TcpKeepaliveAckV6, IPPROTO_TCP, \"skip_v6_keepalive_filter\");\n  }\n\n\nOptionally, you can have generateFilter deduce the proto from the class instead of passing it if you prefer that.",
+      "range": {
+        "startLine": 1327,
+        "startChar": 17,
+        "endLine": 1327,
+        "endChar": 47
+      },
+      "revId": "a050d14c7f8186c4495f02813c718cf01152836e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
