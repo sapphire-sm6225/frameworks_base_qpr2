@@ -472,6 +472,30 @@
     },
     {
       "key": {
+        "uuid": "ff54f115_1308f6ae",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-10T02:53:28Z",
+      "side": 1,
+      "message": "Ah I see. And it\u0027s a different value every time ? Maybe it would clarify things to use getAllValues() and check only the one you are interested in, like you did in l.798. Or maybe just a comment saying this is checking there were four calls, but capturing just the first one to check its value.",
+      "parentUuid": "823e82db_a954ae44",
+      "range": {
+        "startLine": 651,
+        "startChar": 47,
+        "endLine": 651,
+        "endChar": 54
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "68234197_84e22fe2",
         "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
         "patchSetId": 6
