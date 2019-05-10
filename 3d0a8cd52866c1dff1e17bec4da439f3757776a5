@@ -142,6 +142,52 @@
       "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1101675b_af1a6849",
+        "filename": "packages/NetworkStack/src/android/net/util/NetworkStackUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2019-05-10T07:48:59Z",
+      "side": 1,
+      "message": "nit: misaligned comment",
+      "range": {
+        "startLine": 192,
+        "startChar": 4,
+        "endLine": 192,
+        "endChar": 6
+      },
+      "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c71c1944_f0a4020c",
+        "filename": "packages/NetworkStack/tests/src/android/net/apf/ApfTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1027,
+      "author": {
+        "id": 1273909
+      },
+      "writtenOn": "2019-05-10T07:48:59Z",
+      "side": 1,
+      "message": "Please sort these labels by offset, and add the last missing one for completeness: IPV4_UDP_CHECKSUM_OFFSET.\n\nI\u0027ve been thinking of a better way to model this that doesn\u0027t require checking the numbers manually against the RFC, but I couldn\u0027t come up with anything reasonable.\n\nMaybe we could indent these to align the numbers:\n\n    private static final int IPV4_UDP_HEADER_OFFSET    \u003d IPV4_TCP_HEADER_OFFSET;\n    private static final int IPV4_UDP_SRC_PORT_OFFSET  \u003d IPV4_UDP_HEADER_OFFSET + 0;\n    private static final int IPV4_UDP_DEST_PORT_OFFSET \u003d IPV4_UDP_HEADER_OFFSET + 2;\n    private static final int IPV4_UDP_LENGTH_OFFSET    \u003d IPV4_UDP_HEADER_OFFSET + 4;\n    private static final int IPV4_UDP_PAYLOAD_OFFSET   \u003d IPV4_UDP_HEADER_OFFSET + 8;\n\nOr maybe incrementally:\n\n    private static final int IPV4_UDP_HEADER_OFFSET    \u003d IPV4_TCP_HEADER_OFFSET;\n    private static final int IPV4_UDP_SRC_PORT_OFFSET  \u003d IPV4_UDP_HEADER_OFFSET    + 0;\n    private static final int IPV4_UDP_DEST_PORT_OFFSET \u003d IPV4_UDP_SRC_PORT_OFFSET  + 2;\n    private static final int IPV4_UDP_LENGTH_OFFSET    \u003d IPV4_UDP_DEST_PORT_OFFSET + 2;\n    private static final int IPV4_UDP_CHECKSUM_OFFSET  \u003d IPV4_UDP_LENGTH_OFFSET    + 2;\n    private static final int IPV4_UDP_PAYLOAD_OFFSET   \u003d IPV4_UDP_CHECKSUM_OFFSET  + 2;\n\nAll solutions are kind of ugly... But hopefully we won\u0027t need to add any more of thse labels after completing MAC, IPv4, IPv6, UDP, TCP, ICMP and ICMPv6.",
+      "range": {
+        "startLine": 1027,
+        "startChar": 4,
+        "endLine": 1027,
+        "endChar": 81
+      },
+      "revId": "3d0a8cd52866c1dff1e17bec4da439f3757776a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
