@@ -96,6 +96,54 @@
     },
     {
       "key": {
+        "uuid": "70eb6af9_26aa03f6",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-13T03:42:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f275b729_82428f60",
+      "range": {
+        "startLine": 356,
+        "startChar": 21,
+        "endLine": 356,
+        "endChar": 29
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "25d86110_e7bb43aa",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-13T03:42:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e322a817_53e41332",
+      "range": {
+        "startLine": 356,
+        "startChar": 43,
+        "endLine": 356,
+        "endChar": 56
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "03b6966b_3bcc3b85",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -140,6 +188,30 @@
       "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "279d9895_2b9193c5",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 685,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-13T03:42:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "67eb5bc1_ab046287",
+      "range": {
+        "startLine": 685,
+        "startChar": 32,
+        "endLine": 685,
+        "endChar": 34
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -284,6 +356,30 @@
     },
     {
       "key": {
+        "uuid": "cfbbce30_04f8d8f4",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1050,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-13T03:42:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3e88aee_3728dda8",
+      "range": {
+        "startLine": 1050,
+        "startChar": 12,
+        "endLine": 1050,
+        "endChar": 62
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1565b6b6_3e2e8e3a",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -378,6 +474,30 @@
     },
     {
       "key": {
+        "uuid": "c052ac9c_ec602d98",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2063,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-13T03:42:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b33d299e_8e9cc1b3",
+      "range": {
+        "startLine": 2063,
+        "startChar": 17,
+        "endLine": 2063,
+        "endChar": 23
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "027d44a1_299b41cc",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 6
@@ -422,6 +542,30 @@
       "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b375069a_4a386cd3",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2075,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-13T03:42:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6240ba19_90455c56",
+      "range": {
+        "startLine": 2075,
+        "startChar": 8,
+        "endLine": 2075,
+        "endChar": 32
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -496,6 +640,30 @@
     },
     {
       "key": {
+        "uuid": "718092ef_f3558c0c",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-13T03:42:57Z",
+      "side": 1,
+      "message": "In previous version, networkTested will be triggered in the probing thread and the result will be a bitmask. The values may vary based on the thread. E.g. \nNETWORK_VALIDATION_PROBE_DNS | NETWORK_VALIDATION_PROBE_HTTPS -\u003e \nNETWORK_VALIDATION_PROBE_DNS | NETWORK_VALIDATION_PROBE_HTTPS | NETWORK_VALIDATION_PROBE_HTTP\nor \nNETWORK_VALIDATION_PROBE_DNS | NETWORK_VALIDATION_PROBE_HTTP -\u003e\nNETWORK_VALIDATION_PROBE_DNS | NETWORK_VALIDATION_PROBE_HTTPS | NETWORK_VALIDATION_PROBE_HTTP\n\nThen the value will be [12, 28] or [16, 28]. Then I could not verify the exact value sequence. \n\nProbably I could verify the sequence now. I verify the sequence in the testNotifyNetwork_forceReevaluation but I am not sure if we need to do that in all cases.\nI will add comment on that to explain the purpose.\n\nThe first one you mentioned here is the latest one? getValue() will get the latest one which is the one with validation result.",
+      "parentUuid": "ff54f115_1308f6ae",
+      "range": {
+        "startLine": 651,
+        "startChar": 47,
+        "endLine": 651,
+        "endChar": 54
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "68234197_84e22fe2",
         "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
         "patchSetId": 6
@@ -540,6 +708,30 @@
       "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "74ebdfe5_6aee39f6",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 796,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-13T03:42:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4bb01bbf_3226a4d2",
+      "range": {
+        "startLine": 796,
+        "startChar": 11,
+        "endLine": 796,
+        "endChar": 18
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -590,6 +782,30 @@
     },
     {
       "key": {
+        "uuid": "e55f82ee_91080b92",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2649,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-13T03:42:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fce82b8e_946dbddc",
+      "range": {
+        "startLine": 2649,
+        "startChar": 31,
+        "endLine": 2649,
+        "endChar": 57
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "64ecb959_4e850f01",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 6
@@ -634,6 +850,30 @@
       "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "41e4d4a0_3e96c4c3",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-13T03:42:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a41b42ee_bd54b376",
+      "range": {
+        "startLine": 486,
+        "startChar": 32,
+        "endLine": 486,
+        "endChar": 34
+      },
+      "revId": "faf4e9515ff48035a0351ae8f1e51430435aa618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
