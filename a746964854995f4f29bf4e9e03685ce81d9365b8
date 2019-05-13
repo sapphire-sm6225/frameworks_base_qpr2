@@ -1,0 +1,257 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f93ecfb5_c716fabe",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-13T13:20:34Z",
+      "side": 1,
+      "message": "We shouldn\u0027t support NAT-T keepalive as the kernel doesn\u0027t support IPv6 UDP encapsulation.",
+      "range": {
+        "startLine": 160,
+        "startChar": 8,
+        "endLine": 160,
+        "endChar": 35
+      },
+      "revId": "a746964854995f4f29bf4e9e03685ce81d9365b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1aa826c3_a1e99a76",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 952,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-13T13:20:34Z",
+      "side": 1,
+      "message": "I don\u0027t understand this comment. At this point, R0 \u003d\u003d 1... but it doesn\u0027t matter what R0 is because you immediately overwrite it with ETH_HEADER_LEN.\n\nAlso the code generation is a bit hard to follow. It looks like all you\u0027re trying to do is find the offset of the start of the UDP header, and then do JNEBS there to match the port fingerprint. But if so, then why not simply do:\n\n    // Check that the ports match.\n    gen.addLoadFromMemory(Register.R0, gen.IPV4_HEADER_SIZE_MEMORY_SLOT);\n    gen.addAdd(ETH_HEADER_LEN);\n    gen.addJumpIfBytesNotEqual(Register.R0, mPortFingerprint, nextFilterLabel);",
+      "range": {
+        "startLine": 952,
+        "startChar": 12,
+        "endLine": 952,
+        "endChar": 52
+      },
+      "revId": "a746964854995f4f29bf4e9e03685ce81d9365b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "469f6477_6a2a6624",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 968,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-13T13:20:34Z",
+      "side": 1,
+      "message": "Ditto, we should delete this class and merge NattKeepaliveAck and NattKeepaliveAckV4 into one class.",
+      "range": {
+        "startLine": 968,
+        "startChar": 18,
+        "endLine": 968,
+        "endChar": 36
+      },
+      "revId": "a746964854995f4f29bf4e9e03685ce81d9365b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "389ddea3_f49632ba",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1299,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-13T13:20:34Z",
+      "side": 1,
+      "message": "Why is there no generateV4NattKeepaliveFilters here as well?",
+      "range": {
+        "startLine": 1299,
+        "startChar": 8,
+        "endLine": 1299,
+        "endChar": 9
+      },
+      "revId": "a746964854995f4f29bf4e9e03685ce81d9365b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5e27aca_41eaec7e",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1306,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-13T13:20:34Z",
+      "side": 1,
+      "message": "The name generateFilters seems a bit too generic since, well, all of this file generates filters. :-) Maybe call this generateKeepaliveFilters?",
+      "range": {
+        "startLine": 1306,
+        "startChar": 17,
+        "endLine": 1306,
+        "endChar": 32
+      },
+      "revId": "a746964854995f4f29bf4e9e03685ce81d9365b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9d311fb9_39a6b4ac",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1308,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-13T13:20:34Z",
+      "side": 1,
+      "message": "Suggest renaming \"keepaliveAck\" to \"keepaliveResponse\", since the NAT-T keepalive response is not an ack.",
+      "range": {
+        "startLine": 1308,
+        "startChar": 22,
+        "endLine": 1308,
+        "endChar": 39
+      },
+      "revId": "a746964854995f4f29bf4e9e03685ce81d9365b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "750853f9_7ce6cab9",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1318,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-13T13:20:34Z",
+      "side": 1,
+      "message": "responses",
+      "range": {
+        "startLine": 1318,
+        "startChar": 26,
+        "endLine": 1318,
+        "endChar": 33
+      },
+      "revId": "a746964854995f4f29bf4e9e03685ce81d9365b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a0a40e3b_7cccb52f",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1832,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-13T13:20:34Z",
+      "side": 1,
+      "message": "What does this exception do? Does it get passed back to the caller? Does it crash the system? Or is it impossible for this exception ever to be thrown in the current code, regardless of what the caller does?",
+      "range": {
+        "startLine": 1832,
+        "startChar": 12,
+        "endLine": 1832,
+        "endChar": 46
+      },
+      "revId": "a746964854995f4f29bf4e9e03685ce81d9365b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c6c13116_63d93ccf",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1911,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-13T13:20:34Z",
+      "side": 1,
+      "message": "Nit: no space here",
+      "range": {
+        "startLine": 1911,
+        "startChar": 26,
+        "endLine": 1911,
+        "endChar": 27
+      },
+      "revId": "a746964854995f4f29bf4e9e03685ce81d9365b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a1726932_f118f58c",
+        "filename": "packages/NetworkStack/src/android/net/apf/ApfFilter.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1924,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-13T13:20:34Z",
+      "side": 1,
+      "message": "Nit: no space here",
+      "range": {
+        "startLine": 1924,
+        "startChar": 26,
+        "endLine": 1924,
+        "endChar": 27
+      },
+      "revId": "a746964854995f4f29bf4e9e03685ce81d9365b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b568d5ba_c4dcbb80",
+        "filename": "packages/NetworkStack/tests/src/android/net/apf/ApfTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1760,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-13T13:20:34Z",
+      "side": 1,
+      "message": "Would be good to check that a packet where the payload is also 1 byte long, but is not 0xff, gets passed.",
+      "range": {
+        "startLine": 1760,
+        "startChar": 8,
+        "endLine": 1760,
+        "endChar": 17
+      },
+      "revId": "a746964854995f4f29bf4e9e03685ce81d9365b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
