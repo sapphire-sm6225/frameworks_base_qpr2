@@ -1282,8 +1282,7 @@ public final class StreamConfigurationMap {
         int sizesCount = formatsMap.get(format);
         if ( ((!output || dataspace == HAL_DATASPACE_DEPTH) && sizesCount == 0) ||
                 (output && dataspace != HAL_DATASPACE_DEPTH && mAllOutputFormats.get(format) == 0)) {
-            // Only throw if this is really not supported at all
-            throw new IllegalArgumentException("format not available");
+            return null;
         }
 
         Size[] sizes = new Size[sizesCount];
