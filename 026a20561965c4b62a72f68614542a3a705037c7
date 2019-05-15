@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "3911dc64_2910a69c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3657,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-15T09:46:03Z",
+      "side": 1,
+      "message": "I update the code in NetworkNotificationManager to prevent notification shown again. That\u0027s why you do not find code changed in line 3659. \n\nThe code will sometimes comes here. I remove them because the notification will show if the probe finish before 8 seconds timer expired. It will popup immediately. It looks not a ToDo to me. \nBefore this patch, the notification will wait 8 second to show the notification even it know that already, so the comment here to say that we could show the notification eariler. That\u0027s what I understand this comment.\n\nDo I misunderstand anything?",
+      "parentUuid": "696ec19e_62838c91",
+      "revId": "026a20561965c4b62a72f68614542a3a705037c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "870f7976_524fc797",
         "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
         "patchSetId": 3
@@ -48,6 +66,30 @@
       "writtenOn": "2019-05-15T06:43:15Z",
       "side": 1,
       "message": "notification",
+      "range": {
+        "startLine": 156,
+        "startChar": 27,
+        "endLine": 156,
+        "endChar": 40
+      },
+      "revId": "026a20561965c4b62a72f68614542a3a705037c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "da76b677_06ea9801",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-15T09:46:03Z",
+      "side": 1,
+      "message": "will update",
+      "parentUuid": "870f7976_524fc797",
       "range": {
         "startLine": 156,
         "startChar": 27,
@@ -94,6 +136,54 @@
       "writtenOn": "2019-05-15T06:43:15Z",
       "side": 1,
       "message": "Is this actually theoretically correct ? It sounds to me like if the control comes here with the same type of notification but different parameters we should update the notification.\n\nI understand that ignoring this is how we used to behave, and that presumably with the current code \"same type but different parameters\" does not happen, and that changing this without thought might result in multiple identical notifications. I do think that it\u0027s safer to keep this check right now, but maybe we want to have a TODO and file a bug to update the notification if it has the same priority ?",
+      "range": {
+        "startLine": 157,
+        "startChar": 47,
+        "endLine": 157,
+        "endChar": 53
+      },
+      "revId": "026a20561965c4b62a72f68614542a3a705037c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "075896ae_3221dea2",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-15T09:46:03Z",
+      "side": 1,
+      "message": "will update",
+      "parentUuid": "40ae87a3_d9285b08",
+      "range": {
+        "startLine": 157,
+        "startChar": 32,
+        "endLine": 157,
+        "endChar": 36
+      },
+      "revId": "026a20561965c4b62a72f68614542a3a705037c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dd28175a_e0e35241",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-15T09:46:03Z",
+      "side": 1,
+      "message": "Yes, I agree that it should be consider the other parameters. The notify type will be stored and gotten from the map based on id. It means the notification is stored per network. Yes, I assume that if the same network should not show the same notification twice since the map that store the notification and network id looks that does not consider other factors.\n\nAbout TODO, the same priority will be shown. I think it could update to allow the notification with different parameter for the same notification. The same priority but different type should be stored and handled differently. Is that the TODO you would like to address?",
+      "parentUuid": "918090fa_419f2334",
       "range": {
         "startLine": 157,
         "startChar": 47,
