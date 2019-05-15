@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b08a40af_ad82a21a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3657,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T06:43:15Z",
+      "side": 1,
+      "message": "Why remove this comment ? ISTM that either of these must be true :\n\n- The control never comes here in case of partial connectivity.\n  ⇒ In that case we should remove the if() and show partial notification below.\n- The control sometimes comes here in case of partial connectivity after 8 seconds.\n  ⇒ In that case the comment should remain.",
+      "revId": "026a20561965c4b62a72f68614542a3a705037c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "870f7976_524fc797",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T06:43:15Z",
+      "side": 1,
+      "message": "notification",
+      "range": {
+        "startLine": 156,
+        "startChar": 27,
+        "endLine": 156,
+        "endChar": 40
+      },
+      "revId": "026a20561965c4b62a72f68614542a3a705037c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "40ae87a3_d9285b08",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T06:43:15Z",
+      "side": 1,
+      "message": "What if both are null ? Shouldn\u0027t we return ? (Use Objects.equals() for the simplest implementation)",
+      "range": {
+        "startLine": 157,
+        "startChar": 32,
+        "endLine": 157,
+        "endChar": 36
+      },
+      "revId": "026a20561965c4b62a72f68614542a3a705037c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "918090fa_419f2334",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T06:43:15Z",
+      "side": 1,
+      "message": "Is this actually theoretically correct ? It sounds to me like if the control comes here with the same type of notification but different parameters we should update the notification.\n\nI understand that ignoring this is how we used to behave, and that presumably with the current code \"same type but different parameters\" does not happen, and that changing this without thought might result in multiple identical notifications. I do think that it\u0027s safer to keep this check right now, but maybe we want to have a TODO and file a bug to update the notification if it has the same priority ?",
+      "range": {
+        "startLine": 157,
+        "startChar": 47,
+        "endLine": 157,
+        "endChar": 53
+      },
+      "revId": "026a20561965c4b62a72f68614542a3a705037c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
