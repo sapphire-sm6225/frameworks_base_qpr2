@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a77573ed_5b785f9e",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 691,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T10:38:22Z",
+      "side": 1,
+      "message": "One space is still enough",
+      "range": {
+        "startLine": 691,
+        "startChar": 29,
+        "endLine": 691,
+        "endChar": 31
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b1d81644_7bec4ab4",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1048,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T10:38:22Z",
+      "side": 1,
+      "message": "It\u0027s too bad we don\u0027t have INetworkMonitor.NETWORK_VALIDATION_RESULT_INVALID. We can\u0027t touch the AIDL now, but maybe we can make that constant in this file ?",
+      "range": {
+        "startLine": 1048,
+        "startChar": 32,
+        "endLine": 1048,
+        "endChar": 33
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "82326bd1_dbbc1aa4",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1049,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T10:38:22Z",
+      "side": 1,
+      "message": "getNetworkTestResult() \u003d mEvaluationResult | mProbeResults\nPreviously we sent NETWORK_TEST_RESULT_INVALID \u003d 1\nNow mEvaluationResult \u003d 0\n\nSounds like we have a discrepancy in what mEvaluationResult considers VALID and what notifyNetworkTested considers VALID.\n\nIt\u0027s a bit infortunate that while NETWORK_TEST_RESULT_VALID is 0, NETWORK_VALIDATION_RESULT_INVALID is 1.",
+      "range": {
+        "startLine": 1049,
+        "startChar": 32,
+        "endLine": 1049,
+        "endChar": 52
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ebae4634_a1d3369c",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1079,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T10:38:22Z",
+      "side": 1,
+      "message": "You can easily factorize the code in the following way :\n\n  boolean success \u003d false;\n  try {\n    ...\n    success \u003d (ips !\u003d null \u0026\u0026 ips.length \u003e 0);\n    validationLog(...\"%dms : %s\"...)\n  } catch (UHE uhe) {\n    validationLog(...\"Error\"...)\n  }\n  logValidationProbe(time, PROBE_PRIVDNS, success ? DNS_SUCCESS : DNS_FAILURE);\n  mProbeResults |\u003d NETWORK_VALIDATION_PROBE_PRIVDNS;\n  notifyNetworkTested(getNetworkTestResult(), null);\n  return success;\n\nThe important readability benefit here is that it\u0027s obvious that it\u0027s not possible to call notifyNetworkTested() twice. With the current code the reader has to be 100% confident that notifyNetworkTested() never raises UHE.\nYou could even factorize the validationLog() call if you prefer that ; advantage is that pulling it out of the try{} makes it obvious it\u0027s only called once, drawback is that it\u0027s a little harder to follow.",
+      "range": {
+        "startLine": 1078,
+        "startChar": 15,
+        "endLine": 1079,
+        "endChar": 66
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "df0c3f91_fff1f4cc",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1713,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T10:38:22Z",
+      "side": 1,
+      "message": "Style : 8 spaces",
+      "range": {
+        "startLine": 1713,
+        "startChar": 8,
+        "endLine": 1713,
+        "endChar": 11
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e9b1e1b3_e1938059",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2611,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T10:38:22Z",
+      "side": 1,
+      "message": "Strictly speaking this is not a flag right ? The 2 low bits are more like an enum (and VALID + PARTIAL is not possible) right ? In which case we should probably have a mask and say something like\n\n  (msg.arg1 \u0026 NETWORK_VALIDATION_RESULT_MASK) \u003d\u003d NETWORK_VALIDATION_RESULT_VALID",
+      "range": {
+        "startLine": 2611,
+        "startChar": 44,
+        "endLine": 2611,
+        "endChar": 86
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6375f94c_51638274",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T10:38:22Z",
+      "side": 1,
+      "message": "Maybe VALIDATION_RESULT_BASE is more usual",
+      "range": {
+        "startLine": 449,
+        "startChar": 33,
+        "endLine": 449,
+        "endChar": 56
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4aa9e06b_17ffc17e",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2687,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T10:38:22Z",
+      "side": 1,
+      "message": "Sorry I might be missing something very basic here, but IIUC this network is still partial, it\u0027s just validated right ? Why is this assertFalse now ?",
+      "range": {
+        "startLine": 2687,
+        "startChar": 8,
+        "endLine": 2687,
+        "endChar": 19
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
