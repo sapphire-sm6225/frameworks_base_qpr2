@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "4e9712ae_db2fe154",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3657,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T10:47:50Z",
+      "side": 1,
+      "message": "Ooooh so the thing is, we can\u0027t come here with partialConnectivity, but if we come here and partialConnectivity is us we must not overwrite with NO_INTERNET. Then you rely on the fact that showNetworkNotification will not overwrite the old PARTIAL_CONNECTIVITY if it\u0027s the same time. Is that right ?\n\nIf that\u0027s right, then I think we should probably write\n\n  if (!nai.partialConnectivity) {\n    showNetworkNotification(nai, NotificationType.NO_INTERNET);\n  }",
+      "parentUuid": "3911dc64_2910a69c",
+      "revId": "026a20561965c4b62a72f68614542a3a705037c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "870f7976_524fc797",
         "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
         "patchSetId": 3
@@ -184,6 +202,30 @@
       "side": 1,
       "message": "Yes, I agree that it should be consider the other parameters. The notify type will be stored and gotten from the map based on id. It means the notification is stored per network. Yes, I assume that if the same network should not show the same notification twice since the map that store the notification and network id looks that does not consider other factors.\n\nAbout TODO, the same priority will be shown. I think it could update to allow the notification with different parameter for the same notification. The same priority but different type should be stored and handled differently. Is that the TODO you would like to address?",
       "parentUuid": "918090fa_419f2334",
+      "range": {
+        "startLine": 157,
+        "startChar": 47,
+        "endLine": 157,
+        "endChar": 53
+      },
+      "revId": "026a20561965c4b62a72f68614542a3a705037c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "19ee5586_c877626a",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-15T10:47:50Z",
+      "side": 1,
+      "message": "Yes, your assessment is right. I think if the code comes here with a notification of the same type and priority, it should update the notification (but it should probably do so silently, not buzz again).",
+      "parentUuid": "dd28175a_e0e35241",
       "range": {
         "startLine": 157,
         "startChar": 47,
