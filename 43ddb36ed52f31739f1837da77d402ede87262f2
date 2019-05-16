@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7e778743_7705aa88",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 691,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T04:59:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a77573ed_5b785f9e",
+      "range": {
+        "startLine": 691,
+        "startChar": 29,
+        "endLine": 691,
+        "endChar": 31
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b1d81644_7bec4ab4",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 8
@@ -36,6 +60,30 @@
       "writtenOn": "2019-05-15T10:38:22Z",
       "side": 1,
       "message": "It\u0027s too bad we don\u0027t have INetworkMonitor.NETWORK_VALIDATION_RESULT_INVALID. We can\u0027t touch the AIDL now, but maybe we can make that constant in this file ?",
+      "range": {
+        "startLine": 1048,
+        "startChar": 32,
+        "endLine": 1048,
+        "endChar": 33
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d84ba5ab_a0bdcf2a",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1048,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T04:59:48Z",
+      "side": 1,
+      "message": "That\u0027s intentional to have no NETWORK_VALIDATION_RESULT_INVALID while updating that. The idea is that if no NETWORK_VALIDATION_RESULT_* is set, it\u0027s INVALID because right now the notification will trigger many times whenever we receiving a probe result. If the result is neither VALID nor PARTIAL, it\u0027s invalid. We do not need to set that again and could be judged from bitmask.\n\nBut yes, I could make that constant in the file for sure.",
+      "parentUuid": "b1d81644_7bec4ab4",
       "range": {
         "startLine": 1048,
         "startChar": 32,
@@ -94,6 +142,30 @@
     },
     {
       "key": {
+        "uuid": "7b7b8e7c_0d277c8d",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1079,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T04:59:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ebae4634_a1d3369c",
+      "range": {
+        "startLine": 1078,
+        "startChar": 15,
+        "endLine": 1079,
+        "endChar": 66
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "df0c3f91_fff1f4cc",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 8
@@ -117,6 +189,30 @@
     },
     {
       "key": {
+        "uuid": "916a5f34_d82ebf9d",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1713,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T04:59:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "df0c3f91_fff1f4cc",
+      "range": {
+        "startLine": 1713,
+        "startChar": 8,
+        "endLine": 1713,
+        "endChar": 11
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e9b1e1b3_e1938059",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 8
@@ -128,6 +224,30 @@
       "writtenOn": "2019-05-15T10:38:22Z",
       "side": 1,
       "message": "Strictly speaking this is not a flag right ? The 2 low bits are more like an enum (and VALID + PARTIAL is not possible) right ? In which case we should probably have a mask and say something like\n\n  (msg.arg1 \u0026 NETWORK_VALIDATION_RESULT_MASK) \u003d\u003d NETWORK_VALIDATION_RESULT_VALID",
+      "range": {
+        "startLine": 2611,
+        "startChar": 44,
+        "endLine": 2611,
+        "endChar": 86
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8ffff352_30d0ea8b",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2611,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T04:59:48Z",
+      "side": 1,
+      "message": "Sorry, my bad to have the logic become VALID + PARTIAL is not possible. I think it should able to do that because that should be the initial idea for the update to notify multiple validation result. Thus, it should work like the original code\n(msg.arg1 \u0026 NETWORK_VALIDATION_RESULT_VALID) !\u003d 0",
+      "parentUuid": "e9b1e1b3_e1938059",
       "range": {
         "startLine": 2611,
         "startChar": 44,
@@ -163,6 +283,30 @@
     },
     {
       "key": {
+        "uuid": "ff07eedd_618f4c47",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T04:59:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6375f94c_51638274",
+      "range": {
+        "startLine": 449,
+        "startChar": 33,
+        "endLine": 449,
+        "endChar": 56
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4aa9e06b_17ffc17e",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 8
@@ -174,6 +318,30 @@
       "writtenOn": "2019-05-15T10:38:22Z",
       "side": 1,
       "message": "Sorry I might be missing something very basic here, but IIUC this network is still partial, it\u0027s just validated right ? Why is this assertFalse now ?",
+      "range": {
+        "startLine": 2687,
+        "startChar": 8,
+        "endLine": 2687,
+        "endChar": 19
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f864821_dc515455",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2687,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T04:59:48Z",
+      "side": 1,
+      "message": "In this patch, I will overwrite the validation result which means it will not be partial if it becomes validated. But you\u0027re right. The logic here should be partial+ valid. I update the logic accordingly.",
+      "parentUuid": "4aa9e06b_17ffc17e",
       "range": {
         "startLine": 2687,
         "startChar": 8,

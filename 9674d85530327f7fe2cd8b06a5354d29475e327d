@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "06e4350b_1678d0bd",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 894,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T04:59:48Z",
+      "side": 1,
+      "message": "No, it only show together when user accept partial connectivity. However, we should also evaluate maybeClearPartialConnectivity when we know it\u0027s partial connectivity.",
+      "parentUuid": "f98ee1fe_3ee8f713",
+      "range": {
+        "startLine": 893,
+        "startChar": 0,
+        "endLine": 894,
+        "endChar": 52
+      },
+      "revId": "9674d85530327f7fe2cd8b06a5354d29475e327d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "85af0991_ee52b1c2",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 9
@@ -71,6 +95,30 @@
     },
     {
       "key": {
+        "uuid": "18c8d260_024a8d17",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1056,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T04:59:48Z",
+      "side": 1,
+      "message": "Before this patch, the network test will only update when we have final result and we do not care about how many times the network test triggered. Now we do. When the private dns probe fail, it will start the retry. If there is a private dns config update like we do in the unit test, it will trigger another evaluation. Once it fail again, it will enter here and use the increased timer to trigger another delayed event. \nThen the timer will not work as expectation(my expectation). So we should also need this before if we could find the event triggered weird.",
+      "parentUuid": "85af0991_ee52b1c2",
+      "range": {
+        "startLine": 1056,
+        "startChar": 12,
+        "endLine": 1056,
+        "endChar": 57
+      },
+      "revId": "9674d85530327f7fe2cd8b06a5354d29475e327d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ca4e30f6_4877729c",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 9
@@ -82,6 +130,30 @@
       "writtenOn": "2019-05-16T04:08:49Z",
       "side": 1,
       "message": "Shouldn\u0027t we only set the bits for those probes that suceeeded?",
+      "range": {
+        "startLine": 1710,
+        "startChar": 0,
+        "endLine": 1711,
+        "endChar": 48
+      },
+      "revId": "9674d85530327f7fe2cd8b06a5354d29475e327d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2c2eb9b6_09249ac5",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1711,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T04:59:48Z",
+      "side": 1,
+      "message": "I thought it should indicate only the probe is done? If we set the bits for those probes that succeeded, we may not able to know condition like: Receive NETWORK_VALIDATION_PROBE_DNS | NETWORK_VALIDATION_PROBE_HTTPS, it means http fail or http is not completed yet? I think the logic will be more complex, maybe?\n\nMay I know why you think it\u0027s better to set for those probes that succeeded?",
+      "parentUuid": "ca4e30f6_4877729c",
       "range": {
         "startLine": 1710,
         "startChar": 0,
