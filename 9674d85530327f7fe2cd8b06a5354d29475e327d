@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5724ce47_2f1b39f9",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 692,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T10:56:41Z",
+      "side": 1,
+      "message": "Thanks for the sugguestion. Updated",
+      "parentUuid": "ff10c403_13e60252",
+      "range": {
+        "startLine": 691,
+        "startChar": 0,
+        "endLine": 692,
+        "endChar": 62
+      },
+      "revId": "9674d85530327f7fe2cd8b06a5354d29475e327d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f98ee1fe_3ee8f713",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 9
@@ -154,6 +178,30 @@
       "side": 1,
       "message": "I thought it should indicate only the probe is done? If we set the bits for those probes that succeeded, we may not able to know condition like: Receive NETWORK_VALIDATION_PROBE_DNS | NETWORK_VALIDATION_PROBE_HTTPS, it means http fail or http is not completed yet? I think the logic will be more complex, maybe?\n\nMay I know why you think it\u0027s better to set for those probes that succeeded?",
       "parentUuid": "ca4e30f6_4877729c",
+      "range": {
+        "startLine": 1710,
+        "startChar": 0,
+        "endLine": 1711,
+        "endChar": 48
+      },
+      "revId": "9674d85530327f7fe2cd8b06a5354d29475e327d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "af0bc50f_e9264cda",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1711,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T10:56:41Z",
+      "side": 1,
+      "message": "I think it may not be really necessarily to know the probe done but better to know it\u0027s success if we would like to one of them works before receiving the last evaluation result. Thus, I updated accordingly to send for only probes that succeeded.",
+      "parentUuid": "2c2eb9b6_09249ac5",
       "range": {
         "startLine": 1710,
         "startChar": 0,
