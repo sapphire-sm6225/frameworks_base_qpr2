@@ -22,6 +22,30 @@
       "revId": "caf18fac6e1a03fb5e7ac446c1a78cd8809fbe35",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "67112b18_ac7b6355",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T11:29:46Z",
+      "side": 1,
+      "message": "Removed. Previous concern that notification may be trigger twice could be addressed in ConnectivityService.",
+      "parentUuid": "8111979f_77a68cf5",
+      "range": {
+        "startLine": 162,
+        "startChar": 0,
+        "endLine": 164,
+        "endChar": 9
+      },
+      "revId": "caf18fac6e1a03fb5e7ac446c1a78cd8809fbe35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }

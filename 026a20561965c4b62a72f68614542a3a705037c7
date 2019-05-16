@@ -73,6 +73,24 @@
     },
     {
       "key": {
+        "uuid": "1d2c7dca_06af4351",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3657,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-16T11:29:46Z",
+      "side": 1,
+      "message": "Thanks for the sugguestion.\n\nActually, like the logic discuss here. We should not need the same notification check in NetworkNotificationManager.",
+      "parentUuid": "4e9712ae_db2fe154",
+      "revId": "026a20561965c4b62a72f68614542a3a705037c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "870f7976_524fc797",
         "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
         "patchSetId": 3
