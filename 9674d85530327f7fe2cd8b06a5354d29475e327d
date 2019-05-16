@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ff10c403_13e60252",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 692,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-16T04:08:49Z",
+      "side": 1,
+      "message": "It still seems a bit dangerous to manipulate these directly. How about a class?\n\n    // Class to keep state of evaluation results and probe results.\n    // The main purpose is to ensure we can notify ConnectivityService of probe results as\n    // soon as they happen, without triggering any other changes. This requires keeping state\n    // on the most recent evaluation result. Calling reportProbeResult will ensure that the\n    // results reported to ConnectivityService contain the previous evaluation result, and\n    // thus won\u0027t trigger a validation or partial connectivity state change.\n    private class EvaluationState {\n        // The latest validation result for this network. This is a bitmask of\n        // INetworkMonitor.NETWORK_VALIDATION_RESULT_* constants.\n        private int mEvaluationResult \u003d NETWORK_VALIDATION_RESULT_INVALID;\n\n        // Indicates which probes have completed since clearProbeResults was called.\n        // This is a bitmask of INetworkMonitor.NETWORK_VALIDATION_PROBE_* constants.\n        private int mProbeResults \u003d 0;\n\n        // The latest redirect URL.\n        private String mRedirectUrl;\n\n        private void clearProbeResults() {\n            mProbeResults \u003d 0;\n        }\n\n        private void reportProbeSuccess(int probe) {\n            mProbeResults |\u003d probeResult;\n            mCallback.notifyNetworkTested(mEvaluationResult | mProbeResults, mRedirectUrl);\n        }\n\n        private void reportEvaluationResult(int result, @Nullable String redirectUrl) {\n            mEvaluationResult \u003d result;\n            mRedirectUrl \u003d redirectUrl;\n            mCallback.notifyNetworkTested(mEvaluationResult | mProbeResults, mRedirectUrl);\n        }\n    }",
+      "range": {
+        "startLine": 691,
+        "startChar": 0,
+        "endLine": 692,
+        "endChar": 62
+      },
+      "revId": "9674d85530327f7fe2cd8b06a5354d29475e327d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f98ee1fe_3ee8f713",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 894,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-16T04:08:49Z",
+      "side": 1,
+      "message": "Do these two lines of code always appear together? If so, suggest moving \"mAcceptPartialConnectivity \u003d true;\" into maybeClearPartialConnectivity, and renaming that method to \"maybeAcceptPartialConnectivity\".",
+      "range": {
+        "startLine": 893,
+        "startChar": 0,
+        "endLine": 894,
+        "endChar": 52
+      },
+      "revId": "9674d85530327f7fe2cd8b06a5354d29475e327d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "85af0991_ee52b1c2",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1056,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-16T04:08:49Z",
+      "side": 1,
+      "message": "Why did we not need this if before?",
+      "range": {
+        "startLine": 1056,
+        "startChar": 12,
+        "endLine": 1056,
+        "endChar": 57
+      },
+      "revId": "9674d85530327f7fe2cd8b06a5354d29475e327d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ca4e30f6_4877729c",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1711,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-16T04:08:49Z",
+      "side": 1,
+      "message": "Shouldn\u0027t we only set the bits for those probes that suceeeded?",
+      "range": {
+        "startLine": 1710,
+        "startChar": 0,
+        "endLine": 1711,
+        "endChar": 48
+      },
+      "revId": "9674d85530327f7fe2cd8b06a5354d29475e327d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
