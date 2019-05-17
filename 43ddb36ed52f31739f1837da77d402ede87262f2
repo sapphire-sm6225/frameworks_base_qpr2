@@ -260,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "427ca58a_02d40382",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2611,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-17T06:22:48Z",
+      "side": 1,
+      "message": "I see. Thanks for the explanation. Then my understanding was wrong, this are akin to flags and at least in principle VALID + PARTIAL is possible.",
+      "parentUuid": "8ffff352_30d0ea8b",
+      "range": {
+        "startLine": 2611,
+        "startChar": 44,
+        "endLine": 2611,
+        "endChar": 86
+      },
+      "revId": "43ddb36ed52f31739f1837da77d402ede87262f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6375f94c_51638274",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 8

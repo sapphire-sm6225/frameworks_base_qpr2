@@ -1,0 +1,211 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bd03981f_17d9165e",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-17T06:22:48Z",
+      "side": 1,
+      "message": "I\u0027m not exactly sure what to do about it, but here we have a code smell : this code is setting a member to affect the behavior of the function that follows it immediately. This kind of design makes spaghetti code very very fast, and it\u0027s worsened by the fact that we\u0027re in a state machine which by design makes it hard to follow kept state.\n(software design one the canonical mistake here is that there is no clear ownership of what happens when this member is set).\n\nThe standard first line of defense against this is to pass the member as an argument. This at least makes it obvious that the behavior of the function depends on this, and it\u0027s a very small change so I recommend doing this here. The next step typically involves getting rid of the member, but in this case it\u0027s really difficult and we don\u0027t have that much time for this patch, so unless you have any better idea to alleviate this my recommendation here is to simply pass the value of mAcceptPartialConnectivity.",
+      "range": {
+        "startLine": 663,
+        "startChar": 20,
+        "endLine": 663,
+        "endChar": 54
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0dddc3fc_b6dd92f0",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 664,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-17T06:22:48Z",
+      "side": 1,
+      "message": "Now that all this is a lot easier to understand, I think this is the wrong name. Indeed it \"maybeClear\"s, but what it clears is not partial connectivity.\n\nWhat this does is reset the mUseHttps flag. This flag tells us whether to perform the HTTPS probes.\n\nTherefore I suggest : maybeDisableHttpsProbing().",
+      "range": {
+        "startLine": 664,
+        "startChar": 20,
+        "endLine": 664,
+        "endChar": 49
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "467620ab_05f631af",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 690,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-17T06:22:48Z",
+      "side": 1,
+      "message": "This looks awfully suspicious to me. The fact that partial connectivity has been accepted means that a partial implies validated, not that validated implies partial ; even if mAcceptPartialConnectivity is true I think it should be possible that the network is not PARTIAL and therefore this logic looks broken to me.\n\nMaybe you meant to read the partial bit from mEvaluationState ? You could add a getter for that.",
+      "range": {
+        "startLine": 690,
+        "startChar": 32,
+        "endLine": 690,
+        "endChar": 94
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "01210adb_d64c66aa",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1140,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-17T06:22:48Z",
+      "side": 1,
+      "message": "/* redirectUrl */",
+      "range": {
+        "startLine": 1140,
+        "startChar": 32,
+        "endLine": 1140,
+        "endChar": 36
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1597513a_2f7244c8",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1501,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-17T06:22:48Z",
+      "side": 1,
+      "message": "I find it difficult to follow that we would report success immediately in the HTTP case but do nothing at all in the HTTPS case. Can you at least comment here about when success is reported in the parallel case, and why it does not apply to the HTTP case ?\n\nAlternatively : is there any way we can make it symmetrical ?",
+      "range": {
+        "startLine": 1501,
+        "startChar": 21,
+        "endLine": 1501,
+        "endChar": 43
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db721fd5_1d04c9b6",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1721,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-17T06:22:48Z",
+      "side": 1,
+      "message": "Isn\u0027t it a bit unsettling that we emit the DNS probe, then it succeeds but we don\u0027t do anything, then when the http/https probes finish we send the DNS result ? I think intuitively one should expect that the DNS is reported on its own, then HTTP and HTTPS are reported on their own.\n\nOf course I expect it\u0027s not going to work now, because if we send only the DNS result ConnectivityService will interpret that as an HTTP/HTTPS failure ? But maybe we need comments at the site of the DNS probes to say that to avoid CS thinking HTTP/HTTPS failed, we don\u0027t report the DNS status until the HTTP/HTTPS status is known.",
+      "range": {
+        "startLine": 1721,
+        "startChar": 20,
+        "endLine": 1721,
+        "endChar": 48
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e5224bc_02041760",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2073,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-17T06:22:48Z",
+      "side": 1,
+      "message": "Thanks for this. It\u0027s massively easier to understand with this class.\n\nBut probably you need unit tests for this class. Because what this class does is very well defined, they should be very simple to write, hopefully. You may find it easier to make it a static class to help with testability (but you don\u0027t have to, it\u0027s up to you).",
+      "range": {
+        "startLine": 2073,
+        "startChar": 18,
+        "endLine": 2073,
+        "endChar": 33
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "519134c1_af3b3b29",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 492,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-17T06:22:48Z",
+      "side": 1,
+      "message": "Comment says 2, code says 1. Presumably something is wrong 😀\n\nMay I suggest you describe why we expect to see the count we expect, or maybe what test notifications are expected ?",
+      "range": {
+        "startLine": 492,
+        "startChar": 55,
+        "endLine": 492,
+        "endChar": 56
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0bcfa56e_64854cd2",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 772,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-17T06:22:48Z",
+      "side": 1,
+      "message": "Isn\u0027t there a clearer way to express this ? This sounds like valid and not valid.",
+      "range": {
+        "startLine": 772,
+        "startChar": 37,
+        "endLine": 772,
+        "endChar": 95
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
