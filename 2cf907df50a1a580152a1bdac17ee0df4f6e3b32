@@ -71,6 +71,53 @@
     },
     {
       "key": {
+        "uuid": "186b1ab8_719058de",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 690,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-17T07:47:51Z",
+      "side": 1,
+      "message": "A getter would be good, but that said, I think this is mostly fine. Right now, if the user has accepted partial connectivity, we will probably disable HTTPS, and it\u0027s very unlikely that with HTTPS disabled we\u0027ll consider that the result is valid.",
+      "parentUuid": "467620ab_05f631af",
+      "range": {
+        "startLine": 690,
+        "startChar": 32,
+        "endLine": 690,
+        "endChar": 94
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "92997d30_55c88766",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1090,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-17T07:47:51Z",
+      "side": 1,
+      "message": "reportProbeFailed?",
+      "range": {
+        "startLine": 1090,
+        "startChar": 33,
+        "endLine": 1090,
+        "endChar": 50
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "01210adb_d64c66aa",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 10
@@ -140,6 +187,30 @@
     },
     {
       "key": {
+        "uuid": "1438a2da_0c4cf1b5",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1721,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-17T07:47:51Z",
+      "side": 1,
+      "message": "I think it\u0027s probably fine to send the DNS probe first by itself. The class comment of EvaluationState says:\n\n    // Class to keep state of evaluation results and probe results.\n    // The main purpose is to ensure we can notify ConnectivityService of probe results as\n    // soon as they happen, without triggering any other changes. This requires keeping state\n    // on the most recent evaluation result. Calling reportProbeResult will ensure that the\n    // results reported to ConnectivityService contain the previous evaluation result, and\n    // thus won\u0027t trigger a validation or partial connectivity state change.",
+      "parentUuid": "db721fd5_1d04c9b6",
+      "range": {
+        "startLine": 1721,
+        "startChar": 20,
+        "endLine": 1721,
+        "endChar": 48
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0e5224bc_02041760",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 10
@@ -156,6 +227,52 @@
         "startChar": 18,
         "endLine": 2073,
         "endChar": 33
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "75be1509_c268e282",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2095,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-17T07:47:51Z",
+      "side": 1,
+      "message": "Consider replacing these two with:\n\n    private void reportProbeResult(int probeResult, boolean succeeded) {\n        if (succeeded) {\n            mProbeResults |\u003d probeResult;\n        } else {\n            mProbeResults \u0026\u003d ~probeResult;\n        }\n        notifyNetworkTested(getNetworkTestResult(), mRedirectUrl);\n    }",
+      "range": {
+        "startLine": 2087,
+        "startChar": 0,
+        "endLine": 2095,
+        "endChar": 9
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6b3c8b96_569adc78",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2109,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-17T07:47:51Z",
+      "side": 1,
+      "message": "I\u0027m confused. I thought we had decided that the probe bits represent the latest result of this probe. That means: if the probe succeeded, then we set the bit. If it failed, then we clear the bit. But here it looks like the bit can only go from false to true. Is there a reason for this? If not, consider renaming this to reportProbeResult.",
+      "range": {
+        "startLine": 2109,
+        "startChar": 12,
+        "endLine": 2109,
+        "endChar": 31
       },
       "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",

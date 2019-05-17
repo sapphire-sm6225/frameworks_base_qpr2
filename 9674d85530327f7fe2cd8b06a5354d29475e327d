@@ -143,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "c0a6126e_7160f5aa",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1056,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-17T07:47:51Z",
+      "side": 1,
+      "message": "I\u0027m not sure I understand what changed here. Are you saying that there was already a bug in this code and you\u0027re fixing it? Or are you saying that this CL causes a bug in this code and we need to fix that bug in this CL?",
+      "parentUuid": "18c8d260_024a8d17",
+      "range": {
+        "startLine": 1056,
+        "startChar": 12,
+        "endLine": 1056,
+        "endChar": 57
+      },
+      "revId": "9674d85530327f7fe2cd8b06a5354d29475e327d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ca4e30f6_4877729c",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 9
