@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "795bba58_e0b3d0fc",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3661,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-17T08:42:28Z",
+      "side": 0,
+      "message": "Why remove this from here? It seems pretty simple to say, \"8 seconds after connect, if connectivity is partial, then display the partial notification, and if there is no connectivity, display the no internet notification\".",
+      "range": {
+        "startLine": 3660,
+        "startChar": 0,
+        "endLine": 3661,
+        "endChar": 80
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

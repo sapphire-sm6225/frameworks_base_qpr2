@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d17cd23_020eb698",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2664,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-17T08:42:28Z",
+      "side": 1,
+      "message": "I don\u0027t understand this. handleNetworkUnvalidated() is called when a network goes from validated to unvalidated. The purpose of this that we might need to warn the user that the network is now unvalidated, and the reason for that is that if avoiding bad wifi is disabled, switching back to cellular might require user approval.\n\nIn this CL it looks like we\u0027ll call handleNetworkUnvalidated even if the network goes from partial connectivity to full connectivity. That seems wrong.\n\nPerhaps the intent was to call handleNetworkUnvalidated if the network goes from full connectivity to partial connectivity. But I don\u0027t think that\u0027s right either. The notification should only be displayed if the network goes to unvalidated and thus might (or might not, depending on user approval) cause a network switch.",
+      "range": {
+        "startLine": 2662,
+        "startChar": 0,
+        "endLine": 2664,
+        "endChar": 21
+      },
+      "revId": "f1083f1b3b626674829838d561d2e8ab6a90cd62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4643792d_8aa0d9db",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3677,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-17T08:42:28Z",
+      "side": 1,
+      "message": "Per comment above: I think this is the wrong method to put this code into. This method should only be called if a network goes from validated to unvalidated.",
+      "range": {
+        "startLine": 3671,
+        "startChar": 0,
+        "endLine": 3677,
+        "endChar": 9
+      },
+      "revId": "f1083f1b3b626674829838d561d2e8ab6a90cd62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
