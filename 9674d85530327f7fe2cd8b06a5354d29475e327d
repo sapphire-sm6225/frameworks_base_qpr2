@@ -167,6 +167,30 @@
     },
     {
       "key": {
+        "uuid": "62a69567_ae10889e",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1056,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-17T08:40:10Z",
+      "side": 1,
+      "message": "It was already a bug in this code.\n\nProblem like: \n1. Private dns probe fail and start retrying. It will send a delay message with initial timer(1 s).\n2. Private dns config change at the same time. It will trigger reevaluate the private dns and if it fail again, it will send a 1*2 seconds delayed message.\n3. Another private dns config change, ...\n\nThen there are lots of CMD_EVALUATE_PRIVATE_DNS in message queue started in different time point with a global increased timer. I think that\u0027s not my what we expect.",
+      "parentUuid": "c0a6126e_7160f5aa",
+      "range": {
+        "startLine": 1056,
+        "startChar": 12,
+        "endLine": 1056,
+        "endChar": 57
+      },
+      "revId": "9674d85530327f7fe2cd8b06a5354d29475e327d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ca4e30f6_4877729c",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 9

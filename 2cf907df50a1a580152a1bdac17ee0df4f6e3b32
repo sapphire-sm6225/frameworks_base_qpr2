@@ -164,6 +164,30 @@
     },
     {
       "key": {
+        "uuid": "3dfe4c54_86f60842",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1501,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-17T08:40:10Z",
+      "side": 1,
+      "message": "I try to report success immediately like http so I do that inside sendParallelHttpProbes. The reason is that sendParallelHttpProbes may send http, https and fallback probe. If I report probe success here, we could only get the combination result. \n\nI could not do that symmetrical because I can not update result inside sendDnsAndHttpProbes() like I do for sendParallelHttpProbes. sendParallelHttpProbes() will trigger sendDnsAndHttpProbes in other thread. Thus, I could not do that in sendDnsAndHttpProbes. Otherwise, the design may become much complex.\n\nI will add comment on it.",
+      "parentUuid": "1597513a_2f7244c8",
+      "range": {
+        "startLine": 1501,
+        "startChar": 21,
+        "endLine": 1501,
+        "endChar": 43
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "db721fd5_1d04c9b6",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 10
@@ -199,6 +223,30 @@
       "side": 1,
       "message": "I think it\u0027s probably fine to send the DNS probe first by itself. The class comment of EvaluationState says:\n\n    // Class to keep state of evaluation results and probe results.\n    // The main purpose is to ensure we can notify ConnectivityService of probe results as\n    // soon as they happen, without triggering any other changes. This requires keeping state\n    // on the most recent evaluation result. Calling reportProbeResult will ensure that the\n    // results reported to ConnectivityService contain the previous evaluation result, and\n    // thus won\u0027t trigger a validation or partial connectivity state change.",
       "parentUuid": "db721fd5_1d04c9b6",
+      "range": {
+        "startLine": 1721,
+        "startChar": 20,
+        "endLine": 1721,
+        "endChar": 48
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a5de8d7c_b92c9560",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1721,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-17T08:40:10Z",
+      "side": 1,
+      "message": "The DNS probe result may send from a separate thread in https case. It means that the flow may vary. We may receive http one first or opposite. Also, if we have different result for the DNS probe(http one fail, https one succeed), result may be overwrited. If we would like to send the probe result in a predictable way, we may need to refactor the code for sending the probe. That may be more complex.\n\nMaybe add a comment to explain?",
+      "parentUuid": "1438a2da_0c4cf1b5",
       "range": {
         "startLine": 1721,
         "startChar": 20,
@@ -280,6 +328,30 @@
     },
     {
       "key": {
+        "uuid": "3f3ff07d_dd8f0111",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2109,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-17T08:40:10Z",
+      "side": 1,
+      "message": "I may misunderstand what we want to do here. Yes, I set the bit when the probe succeed. I intent to send the notification only when the bit is set. That is, if the probe do not succeed, it will not update the result. Thus, this function here is to prevent sending notification is the bit is not set. or do we like to report result even when it failed? \nThat may have problem on DNS probe part becuase there is no HTTPS_DNS or HTTP_DNS. If we remove the bit when it failed, the second failed DNS probe result may overwrite and removed the DNS PRBOE.",
+      "parentUuid": "6b3c8b96_569adc78",
+      "range": {
+        "startLine": 2109,
+        "startChar": 12,
+        "endLine": 2109,
+        "endChar": 31
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "519134c1_af3b3b29",
         "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
         "patchSetId": 10
@@ -314,6 +386,30 @@
       "writtenOn": "2019-05-17T06:22:48Z",
       "side": 1,
       "message": "Isn\u0027t there a clearer way to express this ? This sounds like valid and not valid.",
+      "range": {
+        "startLine": 772,
+        "startChar": 37,
+        "endLine": 772,
+        "endChar": 95
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7468524e_5c732845",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 772,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-17T08:40:10Z",
+      "side": 1,
+      "message": "Sorry, I update that to NETWORK_VALIDATION_PROBE_DNS | NETWORK_VALIDATION_PROBE_HTTPS directly.",
+      "parentUuid": "0bcfa56e_64854cd2",
       "range": {
         "startLine": 772,
         "startChar": 37,
