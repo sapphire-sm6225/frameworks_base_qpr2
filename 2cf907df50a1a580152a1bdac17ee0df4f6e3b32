@@ -22,6 +22,30 @@
       "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "92f20d7c_a4165eab",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3661,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-17T09:43:46Z",
+      "side": 0,
+      "message": "If we do not update the parital connectivity via network test event, the the partialconnectivity bit in nai will not set, it will show NO_INTERNET. The partial connectivity should eventually come from network test result updat so I move the partial connectivity event update to where we receive the network test event. If we put that here, notification will show before the 8 second timer expired if it detects partial earlier then show again when this timer expired and go to here.",
+      "parentUuid": "795bba58_e0b3d0fc",
+      "range": {
+        "startLine": 3660,
+        "startChar": 0,
+        "endLine": 3661,
+        "endChar": 80
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
