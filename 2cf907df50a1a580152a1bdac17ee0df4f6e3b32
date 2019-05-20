@@ -259,6 +259,30 @@
     },
     {
       "key": {
+        "uuid": "a3d14dd2_1f417208",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1721,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-20T11:22:34Z",
+      "side": 1,
+      "message": "All right, so what you want to do is wait for both DNS probes and report success if and only if at least one of them succeeded ? Because that\u0027s what the patch here does in effect right ?",
+      "parentUuid": "a5de8d7c_b92c9560",
+      "range": {
+        "startLine": 1721,
+        "startChar": 20,
+        "endLine": 1721,
+        "endChar": 48
+      },
+      "revId": "2cf907df50a1a580152a1bdac17ee0df4f6e3b32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0e5224bc_02041760",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 10
