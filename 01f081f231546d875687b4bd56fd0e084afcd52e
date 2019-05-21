@@ -45,6 +45,30 @@
       "revId": "01f081f231546d875687b4bd56fd0e084afcd52e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "885b6f57_024ce77b",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2670,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-21T09:20:37Z",
+      "side": 1,
+      "message": "Previously, InternalHandler is the only caller to handlePromptUnvalidated. I would like to keep that though InternalHandler and NetworkStateTrackerHandler are the same thread currently. If we need to update design to use differenet thread, we will not to consider thread processing problem. Or do you think just call handlePromptUnvalidated is ok and not need to consider this?",
+      "parentUuid": "56bd8a26_6d20f4ee",
+      "range": {
+        "startLine": 2668,
+        "startChar": 0,
+        "endLine": 2670,
+        "endChar": 95
+      },
+      "revId": "01f081f231546d875687b4bd56fd0e084afcd52e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
