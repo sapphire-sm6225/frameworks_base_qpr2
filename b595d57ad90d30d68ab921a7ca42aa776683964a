@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "22ed199d_3e49380b",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 662,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T15:07:16Z",
+      "side": 1,
+      "message": "Pre-existing, so perhaps we can fix this in a follow-up CL, but it occurs to me that on a partial connectivity network where the user decides to allow partial connectivity and selects \"never ask again\", then NetworkMonitor will start with HTTPS enabled, and it will still take ~10 seconds to validate if HTTPS is blocked. Not sure what to do here though. Maybe this is fine for now.",
+      "range": {
+        "startLine": 662,
+        "startChar": 20,
+        "endLine": 662,
+        "endChar": 51
+      },
+      "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f05959b_60cbe47c",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 689,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T15:07:16Z",
+      "side": 1,
+      "message": "Actually, is this really what we want? We do want a network to be able to go from partial to validated and be considered fully validated. Otherwise we end up with bugs like b/131778031 .\n\nShould we instead do something like this only if HTTPS is disabled? Something like:\n\n            // If the network has partial connectivity, and the user has accepted that\n            // and HTTPS probing is disabled, then mark the network as validated and partial\n            // so that settings can keep informing the user that the connection is limited.\n            int result \u003d NETWORK_VALIDATION_RESULT_VALID;\n            if (mUseHttps \u003d\u003d false \u0026\u0026 mEvaluationState.isPartialConnectivity()) {\n                result |\u003d NETWORK_VALIDATION_RESULT_PARTIAL;\n            }",
+      "range": {
+        "startLine": 686,
+        "startChar": 0,
+        "endLine": 689,
+        "endChar": 95
+      },
+      "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
