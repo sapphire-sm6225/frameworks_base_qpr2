@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c724ecb3_2035dae7",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2663,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T06:17:11Z",
+      "side": 1,
+      "message": "There should be a comment here explaining what this code is doing. For example:\n\n    // If NetworkMonitor detects partial connectivity before EVENT_PROMPT_UNVALIDATED arrives,\n    // show the partial connectivity notification immediately.\n\nWhat if this happens more than once? Say that for whatever reason the network goes back to partial connectivity - will we show another notification?\n\nShould we say that a network can go from nothing to partial, and from partial to full, but not from full back to partial? Is that something that can be implemented?",
+      "range": {
+        "startLine": 2663,
+        "startChar": 20,
+        "endLine": 2663,
+        "endChar": 65
+      },
+      "revId": "01f081f231546d875687b4bd56fd0e084afcd52e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "56bd8a26_6d20f4ee",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2670,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T06:17:11Z",
+      "side": 1,
+      "message": "Why post a message at? Why not just call handlePromptUnvalidated() directly?",
+      "range": {
+        "startLine": 2668,
+        "startChar": 0,
+        "endLine": 2670,
+        "endChar": 95
+      },
+      "revId": "01f081f231546d875687b4bd56fd0e084afcd52e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
