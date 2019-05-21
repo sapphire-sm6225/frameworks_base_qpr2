@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "6ae4b0f6_bebd5890",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2663,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-21T12:17:47Z",
+      "side": 1,
+      "message": "If the network goes back to partial connectivity, it will show notification again.\n\nWe may not need this commit if immediate notification is not needed(or incorrect)when ConnectivityService receives the partial connectivity from NetworkMonitor. Probably, we need to increase the 8 seconds timer or reduce the https probe timeout to prevent prompting no internet but showing limited in the setting.",
+      "parentUuid": "c724ecb3_2035dae7",
+      "range": {
+        "startLine": 2663,
+        "startChar": 20,
+        "endLine": 2663,
+        "endChar": 65
+      },
+      "revId": "01f081f231546d875687b4bd56fd0e084afcd52e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "56bd8a26_6d20f4ee",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 7
