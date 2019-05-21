@@ -1,0 +1,280 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c1bc6b22_ce009525",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 690,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "Actually I wonder if this is a good enough invariant to use here. I think what we should do here is: if the network has ever had partial connectivity, and the user has accepted that, then continue to report partial connectivity until the network disconnects.\n\nNot sure if mEvaluationState.isPartialConnectivity() is the way to determine \"if the network has ever had partial connectivity\". For example, we detect partial connectivity, and then detect a captive portal (which seems unlikely/impossible since captive portals use HTTP), then mEvaluationState.isPartialConnectivity() will stop returning true, even if the network has detected partial connectivity in the past.\n\nMaybe we should just check mAcceptPartialConnectivity instead of mEvaluationState.isPartialConnectivity()? That is at least a clear signal of user intent. It tells us clearly that the user previously accepted partial connectivity. So, for example, the user won\u0027t be surprised to see \"limited connectivity\" in quick settings.\n\nThoughts?",
+      "range": {
+        "startLine": 690,
+        "startChar": 30,
+        "endLine": 690,
+        "endChar": 70
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ca965f38_3db82102",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 1147,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "Nit: why reorder this line? Previously it was before the logNetworkEvent line.",
+      "range": {
+        "startLine": 1146,
+        "startChar": 0,
+        "endLine": 1147,
+        "endChar": 56
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c7890e56_d8d5b87f",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 1496,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "Nit: all the calls to reportHttpProbeResult pass in NETWORK_VALIDATION_PROBE_DNS. Maybe just set that in reportHttpProbeResult and only pass in NETWORK_VALIDATION_PROBE_HTTP or NETWORK_VALIDATION_PROBE_HTTPS?",
+      "range": {
+        "startLine": 1496,
+        "startChar": 34,
+        "endLine": 1496,
+        "endChar": 62
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7be204f0_0541568b",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 1502,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "I would shorten this to just:\n\n    // Probe results are reported inside sendParallelHttpProbes.",
+      "range": {
+        "startLine": 1499,
+        "startChar": 0,
+        "endLine": 1502,
+        "endChar": 53
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "14762390_54c64d94",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 1536,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "I find this comment hard to understand. Not sure what you\u0027re trying to explain here, but maybe the following?\n\n    // This method cannot safely report probe results because it might not be running on the\n    // state machine thread. Reporting results here would cause races and potentially send\n    // information to callers that does not make sense because the state machine has already\n    // changed state.",
+      "range": {
+        "startLine": 1534,
+        "startChar": 0,
+        "endLine": 1536,
+        "endChar": 47
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f0f20c23_e2b80b3c",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "It seems very brittle that individual test cases need to specify the number of probes that are expected. Can we avoid doing this? It looks like the reason is this code in runNetworkTest:\n\n            verify(mCallbacks, timeout(HANDLER_TIMEOUT_MS).times(expectedTimes))\n                    .notifyNetworkTested(intCaptor.capture(),\n                    mNetworkTestedRedirectUrlCaptor.capture());\n\nCan we change this code to use atLeast(1) instead of times(expectedTimes), so callers don\u0027t have to pass in expectedTimes? Or does this not work well?",
+      "range": {
+        "startLine": 493,
+        "startChar": 55,
+        "endLine": 493,
+        "endChar": 56
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "53f1000b_55645a14",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 743,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "VALIDATION_RESULT_VALID?",
+      "range": {
+        "startLine": 742,
+        "startChar": 37,
+        "endLine": 743,
+        "endChar": 49
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4cd27928_a1d765c1",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 773,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "Ditto, can this use atLeast, or does that not work well?\n\nAlso elsewhere.",
+      "range": {
+        "startLine": 773,
+        "startChar": 55,
+        "endLine": 773,
+        "endChar": 60
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aaf4c0a8_22971a9c",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 964,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "If you do convert the other times(...) to atLeast(...) as suggested in the other comments, it\u0027s probably a good idea to keep this as times(4) because this test is checking exact behaviour.",
+      "range": {
+        "startLine": 964,
+        "startChar": 55,
+        "endLine": 964,
+        "endChar": 63
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32578ace_3a780901",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 972,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "Consider making this more explicit, and checking the exact expected results of all the probes. Something like:\n\n    assertEquals(NETWORK_VALIDATION_RESULT_VALID, intArgs.get(0));\n    assertEquals(intArgs.get(0) \u0026 NETWORK_VALIDATION_RESULT_PROBE_DNS, intArgs.get(1));\n    assertEquals(intArgs.get(1) \u0026 NETWORK_VALIDATION_RESULT_PROBE_HTTP, intArgs.get(2));\n    ...",
+      "range": {
+        "startLine": 967,
+        "startChar": 0,
+        "endLine": 972,
+        "endChar": 76
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ec9e9018_5eea61f3",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 460,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "Why do you need all of these? You don\u0027t seem to use them.",
+      "range": {
+        "startLine": 449,
+        "startChar": 0,
+        "endLine": 460,
+        "endChar": 84
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d9267cc3_79f57926",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 485,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "For the unit test, I think it will be easier to understand the tests if this class does not keep state. Thus, I would suggest that each of these methods completely replace the validation state. Something like:\n\n        void setNetworkValid() {\n            mNmValidationResult \u003d NETWORK_VALIDATION_RESULT_VALID;\n            mNmValidationRedirectUrl \u003d null;\n        }\n\n        void setNetworkInvalid() {\n            mNmValidationResult \u003d NETWORK_VALIDATION_RESULT_BASE;\n            mNmValidationRedirectUrl \u003d null;\n        }\n\n        void setNetworkPortal(String redirectUrl) {\n            setNetworkInvalid();\n            mNmValidationRedirectUrl \u003d redirectUrl;\n        }\n\n        void setNetworkPartial() {\n            mNmValidationResult \u003d NETWORK_VALIDATION_RESULT_PARTIAL;\n            mNmValidationRedirectUrl \u003d null;\n        }\n\n        void setNetworkPartialValid() {\n            mNmValidationResult \u003d NETWORK_VALIDATION_RESULT_PARTIAL | NETWORK_VALIDATION_RESULT_VALID;\n            mNmValidationRedirectUrl \u003d null;\n        }\n\nI expect you will need to change testPartialConnectivity if you do this. But I think that it is a good thing. The behaviour is changing, and the test should change as well.\n\nSpeaking of which: do we have a test where there is a captive portal on a limited connectivity network? That would be useful to have. Not in this CL though.",
+      "range": {
+        "startLine": 482,
+        "startChar": 0,
+        "endLine": 485,
+        "endChar": 9
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

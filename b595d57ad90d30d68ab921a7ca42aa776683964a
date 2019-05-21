@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b59d53f7_65e4a76a",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 662,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "Maybe just add a TODO to document this?",
+      "parentUuid": "22ed199d_3e49380b",
+      "range": {
+        "startLine": 662,
+        "startChar": 20,
+        "endLine": 662,
+        "endChar": 51
+      },
+      "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5f05959b_60cbe47c",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 15
@@ -41,6 +65,75 @@
         "startChar": 0,
         "endLine": 689,
         "endChar": 95
+      },
+      "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "35b90e8f_c0b59215",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1048,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "(Remember to update this comment if you use removeMessages as suggested by comment on previous patchset.)",
+      "range": {
+        "startLine": 1047,
+        "startChar": 54,
+        "endLine": 1048,
+        "endChar": 43
+      },
+      "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3d8d9428_be954e97",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1053,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "See comment on previous patchset.",
+      "range": {
+        "startLine": 1053,
+        "startChar": 12,
+        "endLine": 1053,
+        "endChar": 57
+      },
+      "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fe9d5a9e_68307d0a",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1083,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-21T16:40:29Z",
+      "side": 1,
+      "message": "I don\u0027t understand this sentence. What is \"it\"? The state machine? And what does \"without resetting probe\" mean? Is it correct that the probe is reset, or not?\n\nMore in general I\u0027m not sure whether this comment is useful. Is there a need to say why we report the probe result here? All probe results are reported, right?",
+      "range": {
+        "startLine": 1082,
+        "startChar": 75,
+        "endLine": 1083,
+        "endChar": 65
       },
       "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
