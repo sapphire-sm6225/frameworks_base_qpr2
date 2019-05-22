@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1566c817_b19d3806",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 610,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-22T04:57:33Z",
+      "side": 1,
+      "message": "Sorry for missing this. I thought I replied that. The definition for INVLID NetworkMonitor will send the ConnectivityService is different now and we update both side. I think we may remove the legacy definition in the future. Eventually, we will use 0 to say that\u0027s INVALID. Do you think anything I may miss here or need to address a comment?",
+      "parentUuid": "337e09f7_914393ee",
+      "range": {
+        "startLine": 610,
+        "startChar": 36,
+        "endLine": 610,
+        "endChar": 69
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8fd46c47_c2dbb60b",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 16
@@ -338,6 +362,30 @@
       "writtenOn": "2019-05-21T16:40:29Z",
       "side": 1,
       "message": "It seems very brittle that individual test cases need to specify the number of probes that are expected. Can we avoid doing this? It looks like the reason is this code in runNetworkTest:\n\n            verify(mCallbacks, timeout(HANDLER_TIMEOUT_MS).times(expectedTimes))\n                    .notifyNetworkTested(intCaptor.capture(),\n                    mNetworkTestedRedirectUrlCaptor.capture());\n\nCan we change this code to use atLeast(1) instead of times(expectedTimes), so callers don\u0027t have to pass in expectedTimes? Or does this not work well?",
+      "range": {
+        "startLine": 493,
+        "startChar": 55,
+        "endLine": 493,
+        "endChar": 56
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7d9392cd_0286b076",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-22T04:57:33Z",
+      "side": 1,
+      "message": "well, I did that in very initial patch but Junyu think that\u0027s not a robust testing that something may go wrong if I just verify thing happen at lease once.",
+      "parentUuid": "f0f20c23_e2b80b3c",
       "range": {
         "startLine": 493,
         "startChar": 55,

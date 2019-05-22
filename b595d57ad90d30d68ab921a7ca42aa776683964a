@@ -138,6 +138,30 @@
       "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "70997ba5_a983b403",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1083,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-22T04:57:33Z",
+      "side": 1,
+      "message": "I will not probe fail in the previous patch. That\u0027s why I add the comment here to explain why we have a result reported here. I shall also remove the comment when I change to design. I will remove this comment.",
+      "parentUuid": "fe9d5a9e_68307d0a",
+      "range": {
+        "startLine": 1082,
+        "startChar": 75,
+        "endLine": 1083,
+        "endChar": 65
+      },
+      "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }

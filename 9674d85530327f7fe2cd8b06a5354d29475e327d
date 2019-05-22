@@ -215,6 +215,30 @@
     },
     {
       "key": {
+        "uuid": "7fe29d47_45eb1622",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1056,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-22T04:57:33Z",
+      "side": 1,
+      "message": "I try to fix that in this commit because it will cause the unit test fail(e.g. testPrivateDnsResolutionRetryUpdate) combining with my commit. While we\u0027re testing the private dns fail case, the private dns probe retry and new event triggered from private dns configuration change will all in the message queue and update the flow in an unexpected way.\nThus, I have to fix that.\n\nIf we remove the message and re-send it with current delay, combing with possible private dns configuration change may cause the \n\n1. retry(with 2s delay, update mPrivateDnsReevalDelayMs to 4s)\n2. private dns config chnage and fail soon\n3. remove and resend(with 4s delay, update mPrivateDnsReevalDelayMs to 8s)\n4. private dns config chnage and fail soon\n5. remove and resend(with 8s delay, update mPrivateDnsReevalDelayMs to 16s)\n\nIn certain case, the retry event may not be executed but increase the backoff timer. \nDoes this we expect to have?",
+      "parentUuid": "228f8f8e_10b1590a",
+      "range": {
+        "startLine": 1056,
+        "startChar": 12,
+        "endLine": 1056,
+        "endChar": 57
+      },
+      "revId": "9674d85530327f7fe2cd8b06a5354d29475e327d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ca4e30f6_4877729c",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 9
