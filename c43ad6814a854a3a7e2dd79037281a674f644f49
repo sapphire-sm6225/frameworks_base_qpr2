@@ -2,6 +2,75 @@
   "comments": [
     {
       "key": {
+        "uuid": "337e09f7_914393ee",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 610,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T04:37:55Z",
+      "side": 1,
+      "message": "We used to send 1 and now we send 0. I commented about this on patchset 8 but maybe you missed my comment ?",
+      "range": {
+        "startLine": 610,
+        "startChar": 36,
+        "endLine": 610,
+        "endChar": 69
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8fd46c47_c2dbb60b",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 662,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T04:37:55Z",
+      "side": 1,
+      "message": "true /* acceptPartial */",
+      "range": {
+        "startLine": 662,
+        "startChar": 45,
+        "endLine": 662,
+        "endChar": 49
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e039e46e_f1cd7b55",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 687,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T04:37:55Z",
+      "side": 1,
+      "message": "We have a `mAcceptedPartialConnectivity\u0027 member, this comment sounds like that\u0027s what we should be using instead of `mUseHttps\u0027 ? Maybe it\u0027s the comment that needs to be reworked, but do consider Lorenzo\u0027s point below.",
+      "range": {
+        "startLine": 686,
+        "startChar": 56,
+        "endLine": 687,
+        "endChar": 44
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c1bc6b22_ce009525",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 16
@@ -13,6 +82,30 @@
       "writtenOn": "2019-05-21T16:40:29Z",
       "side": 1,
       "message": "Actually I wonder if this is a good enough invariant to use here. I think what we should do here is: if the network has ever had partial connectivity, and the user has accepted that, then continue to report partial connectivity until the network disconnects.\n\nNot sure if mEvaluationState.isPartialConnectivity() is the way to determine \"if the network has ever had partial connectivity\". For example, we detect partial connectivity, and then detect a captive portal (which seems unlikely/impossible since captive portals use HTTP), then mEvaluationState.isPartialConnectivity() will stop returning true, even if the network has detected partial connectivity in the past.\n\nMaybe we should just check mAcceptPartialConnectivity instead of mEvaluationState.isPartialConnectivity()? That is at least a clear signal of user intent. It tells us clearly that the user previously accepted partial connectivity. So, for example, the user won\u0027t be surprised to see \"limited connectivity\" in quick settings.\n\nThoughts?",
+      "range": {
+        "startLine": 690,
+        "startChar": 30,
+        "endLine": 690,
+        "endChar": 70
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "97b4acea_07051296",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 690,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T04:37:55Z",
+      "side": 1,
+      "message": "My only objection would be correctness. What I don\u0027t like about the scheme you suggest is that it means that once it\u0027s been accepted as partial a network that recovers from partial connectivity will stay marked as offering partial connectivity, although we know better.\n\nBut because this only persists up to the next disconnection, because the case of partial connectivity recovering should be rare¹, and because actually doing the strictly correct thing might actually be surprising to users, maybe it\u0027s still better than to behave correctly ? Is that what you\u0027re getting at ?\n\n¹ I think the most frequent occurrence is probably a temporary outage to the HTTPS host of record (anywhere in the route) ; it\u0027s uncommon, but not exceptional, and probably less uncommon on hosts configured by OEMs than on www.google.com",
+      "parentUuid": "c1bc6b22_ce009525",
       "range": {
         "startLine": 690,
         "startChar": 30,
@@ -48,6 +141,30 @@
     },
     {
       "key": {
+        "uuid": "f4b7bc54_6119b38b",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 1147,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T04:37:55Z",
+      "side": 1,
+      "message": "(he means after 😀)",
+      "parentUuid": "ca965f38_3db82102",
+      "range": {
+        "startLine": 1146,
+        "startChar": 0,
+        "endLine": 1147,
+        "endChar": 56
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c7890e56_d8d5b87f",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 16
@@ -59,6 +176,30 @@
       "writtenOn": "2019-05-21T16:40:29Z",
       "side": 1,
       "message": "Nit: all the calls to reportHttpProbeResult pass in NETWORK_VALIDATION_PROBE_DNS. Maybe just set that in reportHttpProbeResult and only pass in NETWORK_VALIDATION_PROBE_HTTP or NETWORK_VALIDATION_PROBE_HTTPS?",
+      "range": {
+        "startLine": 1496,
+        "startChar": 34,
+        "endLine": 1496,
+        "endChar": 62
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7f3b7160_476c9551",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 1496,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T04:37:55Z",
+      "side": 1,
+      "message": "No strong opinion because I like the explicitness of the current code, but if we do this I prefer that we rename them to NETWORK_VALIDATION_PROBE_DNS_AND_HTTP{S,} or similar.",
+      "parentUuid": "c7890e56_d8d5b87f",
       "range": {
         "startLine": 1496,
         "startChar": 34,
@@ -110,6 +251,75 @@
         "startChar": 0,
         "endLine": 1536,
         "endChar": 47
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "da673a39_b9808174",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 2078,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T04:37:55Z",
+      "side": 1,
+      "message": "s/we/NetworkMonitor/ is clearer I think",
+      "range": {
+        "startLine": 2078,
+        "startChar": 37,
+        "endLine": 2078,
+        "endChar": 39
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "972f066e_5cf40b3c",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 2132,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T04:37:55Z",
+      "side": 1,
+      "message": "Random thought here : we used to set mUseHttps to true unconditionally in the places that now call this function. I\u0027m a bit worried there may be places where PARTIAL is not detected yet and the behavior changes.\n\nI tried to look at all call sites and it seems to me like what I\u0027m concerned about cannot happen, so it\u0027s probably fine anyway.",
+      "range": {
+        "startLine": 2132,
+        "startChar": 14,
+        "endLine": 2132,
+        "endChar": 90
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ee81cb69_1c920362",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 2133,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T04:37:55Z",
+      "side": 1,
+      "message": "Drive-by comment : generally when you have the choice between reading a local and a member, always choose the local for safety (it\u0027s guaranteed not to have been changed by another thread, and your current code can\u0027t possibly make sure future code won\u0027t change the member concurrently)",
+      "range": {
+        "startLine": 2133,
+        "startChar": 19,
+        "endLine": 2133,
+        "endChar": 45
       },
       "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
