@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "6dd01658_a648860b",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 610,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T07:14:49Z",
+      "side": 1,
+      "message": "Ah I see. Thanks. No need to add a comment : future readers won\u0027t care it used to be different.",
+      "parentUuid": "1566c817_b19d3806",
+      "range": {
+        "startLine": 610,
+        "startChar": 36,
+        "endLine": 610,
+        "endChar": 69
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8fd46c47_c2dbb60b",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 16
