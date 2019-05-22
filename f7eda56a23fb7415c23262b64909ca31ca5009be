@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f047aa54_99afec22",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 2668,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T05:49:49Z",
+      "side": 1,
+      "message": "removeMessages is idempotent, there is no point in testing this first",
+      "range": {
+        "startLine": 2668,
+        "startChar": 37,
+        "endLine": 2668,
+        "endChar": 48
+      },
+      "revId": "f7eda56a23fb7415c23262b64909ca31ca5009be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
