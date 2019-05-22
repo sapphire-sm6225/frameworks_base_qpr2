@@ -422,6 +422,30 @@
       "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8f0ded0a_66847bd1",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T08:09:06Z",
+      "side": 1,
+      "message": "Oh, I don\u0027t have an opinion on the specific code here, but let me point out that the code guide you are referring to is for google3 and is not relevant to Android code. We just do not follow these guidelines, in fact in some places we enforce a conflicting style.\n\nThis is the relevant style guide : https://source.android.com/setup/contribute/code-style . It\u0027s a lot less constraining and a lot more sparse, but that\u0027s what we have.",
+      "parentUuid": "bfabbc2d_d154e082",
+      "range": {
+        "startLine": 613,
+        "startChar": 27,
+        "endLine": 613,
+        "endChar": 28
+      },
+      "revId": "aa8a4551249946ad63b5533792ff6d27f205e2e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

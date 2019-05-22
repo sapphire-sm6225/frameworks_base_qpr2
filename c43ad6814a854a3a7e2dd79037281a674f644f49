@@ -422,6 +422,30 @@
     },
     {
       "key": {
+        "uuid": "1fe4d270_fd5bc259",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-22T08:09:06Z",
+      "side": 1,
+      "message": "How about having runPortalNetworkTest accept a org.mockito.VerificationMode argument instead of an int, and maybe also a version that does not take the argument and calls the one that does with atLeastOnce() ? That way we get the obvious behavior in the default case, but it\u0027s still possible to specify conditions in a rich and readable way.",
+      "parentUuid": "7d9392cd_0286b076",
+      "range": {
+        "startLine": 493,
+        "startChar": 55,
+        "endLine": 493,
+        "endChar": 56
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "53f1000b_55645a14",
         "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
         "patchSetId": 16
