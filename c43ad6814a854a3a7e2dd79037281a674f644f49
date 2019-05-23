@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "6566cd6a_62d22c00",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 662,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8fd46c47_c2dbb60b",
+      "range": {
+        "startLine": 662,
+        "startChar": 45,
+        "endLine": 662,
+        "endChar": 49
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e039e46e_f1cd7b55",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 16
@@ -107,6 +131,30 @@
       "writtenOn": "2019-05-22T04:37:55Z",
       "side": 1,
       "message": "We have a `mAcceptedPartialConnectivity\u0027 member, this comment sounds like that\u0027s what we should be using instead of `mUseHttps\u0027 ? Maybe it\u0027s the comment that needs to be reworked, but do consider Lorenzo\u0027s point below.",
+      "range": {
+        "startLine": 686,
+        "startChar": 56,
+        "endLine": 687,
+        "endChar": 44
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "073e84b7_1891d7b9",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 687,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Design is updated as Lorenzo\u0027s comment.",
+      "parentUuid": "e039e46e_f1cd7b55",
       "range": {
         "startLine": 686,
         "startChar": 56,
@@ -166,6 +214,30 @@
     },
     {
       "key": {
+        "uuid": "3d78638b_37d24717",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 690,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "If the network has ever been a partial network and user accepted that, I think that\u0027s fine to still mark that network as partial connectivity even it\u0027s recovered to full connectivity. That could be hint for user that the network may have only limited connectivity.\n\nI update to mAcceptPartialConnectivity.",
+      "parentUuid": "97b4acea_07051296",
+      "range": {
+        "startLine": 690,
+        "startChar": 30,
+        "endLine": 690,
+        "endChar": 70
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ca965f38_3db82102",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 16
@@ -210,6 +282,30 @@
       "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "99ee4b51_51274338",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 1147,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f4b7bc54_6119b38b",
+      "range": {
+        "startLine": 1146,
+        "startChar": 0,
+        "endLine": 1147,
+        "endChar": 56
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -260,6 +356,30 @@
     },
     {
       "key": {
+        "uuid": "e00beab9_6421178a",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 1496,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "We have comment in reportHttpProbeResult() to explain how do we handle the DNS probe result. Thus, I think it looks aligned with our comment to move PROBE_DNS there. \n\nI update that as Lorenzo\u0027s comment.",
+      "parentUuid": "7f3b7160_476c9551",
+      "range": {
+        "startLine": 1496,
+        "startChar": 34,
+        "endLine": 1496,
+        "endChar": 62
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "7be204f0_0541568b",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 16
@@ -283,6 +403,30 @@
     },
     {
       "key": {
+        "uuid": "2daddde9_a1d260ce",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 1502,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7be204f0_0541568b",
+      "range": {
+        "startLine": 1499,
+        "startChar": 0,
+        "endLine": 1502,
+        "endChar": 53
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "14762390_54c64d94",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 16
@@ -294,6 +438,30 @@
       "writtenOn": "2019-05-21T16:40:29Z",
       "side": 1,
       "message": "I find this comment hard to understand. Not sure what you\u0027re trying to explain here, but maybe the following?\n\n    // This method cannot safely report probe results because it might not be running on the\n    // state machine thread. Reporting results here would cause races and potentially send\n    // information to callers that does not make sense because the state machine has already\n    // changed state.",
+      "range": {
+        "startLine": 1534,
+        "startChar": 0,
+        "endLine": 1536,
+        "endChar": 47
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bc79fe7a_e733ca17",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 1536,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Thanks. Updated.",
+      "parentUuid": "14762390_54c64d94",
       "range": {
         "startLine": 1534,
         "startChar": 0,
@@ -329,6 +497,30 @@
     },
     {
       "key": {
+        "uuid": "24c9ea14_d4e7d836",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 2078,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da673a39_b9808174",
+      "range": {
+        "startLine": 2078,
+        "startChar": 37,
+        "endLine": 2078,
+        "endChar": 39
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "972f066e_5cf40b3c",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 16
@@ -340,6 +532,30 @@
       "writtenOn": "2019-05-22T04:37:55Z",
       "side": 1,
       "message": "Random thought here : we used to set mUseHttps to true unconditionally in the places that now call this function. I\u0027m a bit worried there may be places where PARTIAL is not detected yet and the behavior changes.\n\nI tried to look at all call sites and it seems to me like what I\u0027m concerned about cannot happen, so it\u0027s probably fine anyway.",
+      "range": {
+        "startLine": 2132,
+        "startChar": 14,
+        "endLine": 2132,
+        "endChar": 90
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9692def6_13850cdb",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 2132,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Thanks for reviewing this and provide the general way to handle this kind of case.",
+      "parentUuid": "972f066e_5cf40b3c",
       "range": {
         "startLine": 2132,
         "startChar": 14,
@@ -446,6 +662,30 @@
     },
     {
       "key": {
+        "uuid": "319111be_35ac148b",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "updated",
+      "parentUuid": "1fe4d270_fd5bc259",
+      "range": {
+        "startLine": 493,
+        "startChar": 55,
+        "endLine": 493,
+        "endChar": 56
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "53f1000b_55645a14",
         "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
         "patchSetId": 16
@@ -457,6 +697,30 @@
       "writtenOn": "2019-05-21T16:40:29Z",
       "side": 1,
       "message": "VALIDATION_RESULT_VALID?",
+      "range": {
+        "startLine": 742,
+        "startChar": 37,
+        "endLine": 743,
+        "endChar": 49
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c2f90f3e_2e18a832",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 743,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "If it\u0027s |HTTPS, then it\u0027s VALIDATION_RESULT_VALID.",
+      "parentUuid": "53f1000b_55645a14",
       "range": {
         "startLine": 742,
         "startChar": 37,
@@ -489,6 +753,30 @@
       "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6fff9348_84687434",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 773,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4cd27928_a1d765c1",
+      "range": {
+        "startLine": 773,
+        "startChar": 55,
+        "endLine": 773,
+        "endChar": 60
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -538,6 +826,30 @@
     },
     {
       "key": {
+        "uuid": "01243164_f92e3b3a",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 972,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "I may able to test the first one. The first network test event will be the fallback probe. The DNS probe is sent with http probe. The expected result won\u0027t be an alone result for DNS probe. \nThe following http and https probes are failed one. The bit will not set.",
+      "parentUuid": "32578ace_3a780901",
+      "range": {
+        "startLine": 967,
+        "startChar": 0,
+        "endLine": 972,
+        "endChar": 76
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ec9e9018_5eea61f3",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 16
@@ -561,6 +873,30 @@
     },
     {
       "key": {
+        "uuid": "f5f63fa2_af32c660",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 460,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Update and remove no reference definition.",
+      "parentUuid": "ec9e9018_5eea61f3",
+      "range": {
+        "startLine": 449,
+        "startChar": 0,
+        "endLine": 460,
+        "endChar": 84
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d9267cc3_79f57926",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 16
@@ -572,6 +908,30 @@
       "writtenOn": "2019-05-21T16:40:29Z",
       "side": 1,
       "message": "For the unit test, I think it will be easier to understand the tests if this class does not keep state. Thus, I would suggest that each of these methods completely replace the validation state. Something like:\n\n        void setNetworkValid() {\n            mNmValidationResult \u003d NETWORK_VALIDATION_RESULT_VALID;\n            mNmValidationRedirectUrl \u003d null;\n        }\n\n        void setNetworkInvalid() {\n            mNmValidationResult \u003d NETWORK_VALIDATION_RESULT_BASE;\n            mNmValidationRedirectUrl \u003d null;\n        }\n\n        void setNetworkPortal(String redirectUrl) {\n            setNetworkInvalid();\n            mNmValidationRedirectUrl \u003d redirectUrl;\n        }\n\n        void setNetworkPartial() {\n            mNmValidationResult \u003d NETWORK_VALIDATION_RESULT_PARTIAL;\n            mNmValidationRedirectUrl \u003d null;\n        }\n\n        void setNetworkPartialValid() {\n            mNmValidationResult \u003d NETWORK_VALIDATION_RESULT_PARTIAL | NETWORK_VALIDATION_RESULT_VALID;\n            mNmValidationRedirectUrl \u003d null;\n        }\n\nI expect you will need to change testPartialConnectivity if you do this. But I think that it is a good thing. The behaviour is changing, and the test should change as well.\n\nSpeaking of which: do we have a test where there is a captive portal on a limited connectivity network? That would be useful to have. Not in this CL though.",
+      "range": {
+        "startLine": 482,
+        "startChar": 0,
+        "endLine": 485,
+        "endChar": 9
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3c1388da_3d932fcc",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 485,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Update method as sugguested.\n\nCaptive portal on a limited connectivty network test is alos added.",
+      "parentUuid": "d9267cc3_79f57926",
       "range": {
         "startLine": 482,
         "startChar": 0,

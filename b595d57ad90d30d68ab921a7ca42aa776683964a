@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "89f0c80e_332c4224",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 662,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Add TODO in ConnectivityService.handleSetAcceptPartialConnectivity",
+      "parentUuid": "b59d53f7_65e4a76a",
+      "range": {
+        "startLine": 662,
+        "startChar": 20,
+        "endLine": 662,
+        "endChar": 51
+      },
+      "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5f05959b_60cbe47c",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 15
@@ -72,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "ac6ad7b3_87a65a7d",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 689,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5f05959b_60cbe47c",
+      "range": {
+        "startLine": 686,
+        "startChar": 0,
+        "endLine": 689,
+        "endChar": 95
+      },
+      "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "35b90e8f_c0b59215",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 15
@@ -92,6 +140,30 @@
       "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "37e28886_d63bbd5c",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1048,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "35b90e8f_c0b59215",
+      "range": {
+        "startLine": 1047,
+        "startChar": 54,
+        "endLine": 1048,
+        "endChar": 43
+      },
+      "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -162,6 +234,30 @@
       "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32ba8401_6fd13de0",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1083,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-23T08:33:23Z",
+      "side": 1,
+      "message": "Correct previous comment typo.\n\"I will not send probe fail in the previous patch.\"\n\nDone.",
+      "parentUuid": "70997ba5_a983b403",
+      "range": {
+        "startLine": 1082,
+        "startChar": 75,
+        "endLine": 1083,
+        "endChar": 65
+      },
+      "revId": "b595d57ad90d30d68ab921a7ca42aa776683964a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
