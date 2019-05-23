@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "28da95fb_fd97c324",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/HeadsUpAppearanceController.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1059880
+      },
+      "writtenOn": "2019-05-23T03:05:21Z",
+      "side": 1,
+      "message": "nit: can you safe the clippingParameters into a field in order to avoid recurring allocations?",
+      "revId": "f02bbb6cb45910154094b64b27aed6739d0d548c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ba8415fb_89eadab5",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/HeadsUpAppearanceController.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 284,
+      "author": {
+        "id": 1059880
+      },
+      "writtenOn": "2019-05-23T03:05:21Z",
+      "side": 1,
+      "message": "nit: add comment like this: updateParentClipping(true /* shouldClip */) here and in the other methods.",
+      "revId": "f02bbb6cb45910154094b64b27aed6739d0d548c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0d7f7062_c2b1cee1",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/HeadsUpAppearanceController.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1059880
+      },
+      "writtenOn": "2019-05-23T03:05:21Z",
+      "side": 1,
+      "message": "having these kind of if checks isn\u0027t super pretty.\nCan we instead call this explicitely where we do show(HeadsUpStatusBarView) and hide(mHeadsUpStatusBarView, endstate, Runnable) where the runnable will be called when the animation has finished? That way it is still generic.",
+      "revId": "f02bbb6cb45910154094b64b27aed6739d0d548c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
