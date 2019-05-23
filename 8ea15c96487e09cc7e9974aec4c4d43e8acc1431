@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3ec82887_e67e36fe",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 686,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-23T16:36:13Z",
+      "side": 1,
+      "message": "partial connectivity",
+      "range": {
+        "startLine": 686,
+        "startChar": 40,
+        "endLine": 686,
+        "endChar": 44
+      },
+      "revId": "8ea15c96487e09cc7e9974aec4c4d43e8acc1431",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b1d4cddb_cde3614e",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 2800,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-23T16:36:13Z",
+      "side": 1,
+      "message": "ISTM that captivePortalCallback will get onLost immediately after this capability change, because the captive portal is dismissed and NET_CAPABILITY_CAPTIVE_PORTAL is gone. Maybe check for that?",
+      "range": {
+        "startLine": 2799,
+        "startChar": 0,
+        "endLine": 2800,
+        "endChar": 35
+      },
+      "revId": "8ea15c96487e09cc7e9974aec4c4d43e8acc1431",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

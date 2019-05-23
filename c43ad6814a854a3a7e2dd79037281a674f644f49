@@ -591,6 +591,30 @@
     },
     {
       "key": {
+        "uuid": "5abfcf34_496fd6fb",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 2133,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-23T16:36:13Z",
+      "side": 1,
+      "message": "+1. I noticed this too and it felt a bit strange, but I couldn\u0027t come up with a good general statement of what to do. I like the distinction between \"local\" and \"member\".\n\nIn this particular code, LGTM either way.",
+      "parentUuid": "ee81cb69_1c920362",
+      "range": {
+        "startLine": 2133,
+        "startChar": 19,
+        "endLine": 2133,
+        "endChar": 45
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f0f20c23_e2b80b3c",
         "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
         "patchSetId": 16
@@ -838,6 +862,30 @@
       "side": 1,
       "message": "I may able to test the first one. The first network test event will be the fallback probe. The DNS probe is sent with http probe. The expected result won\u0027t be an alone result for DNS probe. \nThe following http and https probes are failed one. The bit will not set.",
       "parentUuid": "32578ace_3a780901",
+      "range": {
+        "startLine": 967,
+        "startChar": 0,
+        "endLine": 972,
+        "endChar": 76
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fa6680be_1956d5fc",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 972,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-23T16:36:13Z",
+      "side": 1,
+      "message": "Hmm. Are you saying that none of these values can be known in advance except for intArgs.get(0)?\n\nIf so, then what is the reason? Is it because the HTTP and HTTPS probes race and the order in which they complete is non-deterministic? Suggest adding a comment to explain.",
+      "parentUuid": "01243164_f92e3b3a",
       "range": {
         "startLine": 967,
         "startChar": 0,

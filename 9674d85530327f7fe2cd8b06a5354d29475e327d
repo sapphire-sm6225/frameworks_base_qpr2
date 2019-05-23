@@ -239,6 +239,30 @@
     },
     {
       "key": {
+        "uuid": "db0d1cde_11e6e0d0",
+        "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1056,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-23T16:36:13Z",
+      "side": 1,
+      "message": "Fair enough. I suppose it doesn\u0027t really matter either way. This only happens if a user changes the private DNS settings while we\u0027re in this state, right? That seems rare, and in any case, the right thing to do in that case is neither the old code nor the new code, it\u0027s to do the check immediately.\n\nMaybe add a TODO? Something like:\n\n    // TODO: distinguish between CMD_EVALUATE_PRIVATE_DNS messages that are caused by server\n    // lookup failures (which should continue to do exponential backoff) and \n    // CMD_EVALUATE_PRIVATE_DNS messages that are caused by user reconfiguration (which should\n    // be processed immediately.",
+      "parentUuid": "7fe29d47_45eb1622",
+      "range": {
+        "startLine": 1056,
+        "startChar": 12,
+        "endLine": 1056,
+        "endChar": 57
+      },
+      "revId": "9674d85530327f7fe2cd8b06a5354d29475e327d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ca4e30f6_4877729c",
         "filename": "packages/NetworkStack/src/com/android/server/connectivity/NetworkMonitor.java",
         "patchSetId": 9
