@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "694c9595_87b2e363",
+        "filename": "packages/NetworkStack/tests/integration/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-23T09:30:49Z",
+      "side": 1,
+      "message": "9",
+      "range": {
+        "startLine": 2,
+        "startChar": 20,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f6820f12_7d8f1ceb",
+        "filename": "packages/NetworkStack/tests/integration/AndroidManifest.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-23T09:30:49Z",
+      "side": 1,
+      "message": "This is signature|preinstalled so we shouldn\u0027t declare it.\n\nActually - do we need to put any \u003cuses-permission\u003e tags at all here? This test runs as the same UID as the network stack so it will automatically get all the permissions that it has.",
+      "range": {
+        "startLine": 31,
+        "startChar": 54,
+        "endLine": 31,
+        "endChar": 72
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a22874c5_8799dde4",
+        "filename": "packages/NetworkStack/tests/integration/AndroidTest.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-23T09:30:49Z",
+      "side": 1,
+      "message": "I wonder, do we need this? Should we try to remove it and only use SDK APIs in this test?",
+      "range": {
+        "startLine": 27,
+        "startChar": 8,
+        "endLine": 27,
+        "endChar": 56
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9f510410_5353ebf1",
+        "filename": "packages/NetworkStack/tests/integration/src/android/net/ip/IpClientIntegrationTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-23T09:30:49Z",
+      "side": 1,
+      "message": "9",
+      "range": {
+        "startLine": 2,
+        "startChar": 20,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "16514a5b_280c0661",
+        "filename": "packages/NetworkStack/tests/integration/src/android/net/ip/IpClientIntegrationTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-23T09:30:49Z",
+      "side": 1,
+      "message": "I think maybe you can just use a single LinkedBlockingQueue or ArrayBlockingQueue for this?",
+      "range": {
+        "startLine": 104,
+        "startChar": 0,
+        "endLine": 106,
+        "endChar": 70
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "df2e981e_b97dbbfd",
+        "filename": "packages/NetworkStack/tests/integration/src/android/net/ip/IpClientIntegrationTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-23T09:30:49Z",
+      "side": 1,
+      "message": "FWIW I don\u0027t think you need this.  Every test can just read the packets it needs off the fd. See for example MultinetworkBaseTest.ExpectPacketOn. In that case the tun interfaces are set non-blocking. Don\u0027t bother doing that in this CL.",
+      "range": {
+        "startLine": 108,
+        "startChar": 1,
+        "endLine": 111,
+        "endChar": 9
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7357ccd4_8e1f51b1",
+        "filename": "packages/NetworkStack/tests/unit/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-23T09:30:49Z",
+      "side": 1,
+      "message": "Is there a reason why these are here and not in libnetworkstackutilsjni_deps below? If they were, we could have a smoke test like FrameworksNetSmokeTests that ensures that the test is runnable and can be put in global presubmit.",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 34
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
