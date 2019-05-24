@@ -898,6 +898,30 @@
     },
     {
       "key": {
+        "uuid": "9a547f1b_1ace5f2c",
+        "filename": "packages/NetworkStack/tests/src/com/android/server/connectivity/NetworkMonitorTest.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 972,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-24T02:50:45Z",
+      "side": 1,
+      "message": "Yes, it will be a race between HTTPS and HTTPS probe. I will add comment to explain in follow up commit.",
+      "parentUuid": "fa6680be_1956d5fc",
+      "range": {
+        "startLine": 967,
+        "startChar": 0,
+        "endLine": 972,
+        "endChar": 76
+      },
+      "revId": "c43ad6814a854a3a7e2dd79037281a674f644f49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ec9e9018_5eea61f3",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 16
