@@ -22,6 +22,30 @@
       "revId": "5e58195ea1ea7faaab3e56de4e1007038fe48bf0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e8030416_24ff8e9f",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-05-29T14:09:47Z",
+      "side": 1,
+      "message": "updated",
+      "parentUuid": "ec4a2df0_440f948b",
+      "range": {
+        "startLine": 244,
+        "startChar": 76,
+        "endLine": 245,
+        "endChar": 64
+      },
+      "revId": "5e58195ea1ea7faaab3e56de4e1007038fe48bf0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
