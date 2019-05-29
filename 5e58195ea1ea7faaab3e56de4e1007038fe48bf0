@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ec4a2df0_440f948b",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-05-29T12:31:41Z",
+      "side": 1,
+      "message": "Talk about painting ourselves into a corner. This is horrible.\n\nI understand you don\u0027t have a choice for Q, but going forward I think we should change the metrics to stop using a number that has a decorrelated strong meaning instead of doing the complex dance you describe below (moreover, notification channels assume they are not reconfigured often, because they are precisely a tool to group stuff by meaning and behavior, so changing the behavior of a channel with each notification is the opposite of the intended use case).\n\nCould you replace the paragraph below with a TODO saying we should fix the metrics to use their own scheme instead ? And file a bug while you\u0027re at it.",
+      "range": {
+        "startLine": 244,
+        "startChar": 76,
+        "endLine": 245,
+        "endChar": 64
+      },
+      "revId": "5e58195ea1ea7faaab3e56de4e1007038fe48bf0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
