@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "587293c5_a62d02c6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1146169
+      },
+      "writtenOn": "2019-05-29T21:37:26Z",
+      "side": 1,
+      "message": "Thought this CL looked familiar :D",
+      "range": {
+        "startLine": 20,
+        "startChar": 11,
+        "endLine": 20,
+        "endChar": 52
+      },
+      "revId": "11ab9505608befcfd97a7a942ed50bff3105a9a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
