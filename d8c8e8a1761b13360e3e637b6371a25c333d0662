@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4c79d9f1_2d9961d7",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-30T07:58:26Z",
+      "side": 1,
+      "message": "When replacing an existing notification for a given network, don\u0027t alert, just silently update the existing notification.",
+      "range": {
+        "startLine": 240,
+        "startChar": 0,
+        "endLine": 241,
+        "endChar": 78
+      },
+      "revId": "d8c8e8a1761b13360e3e637b6371a25c333d0662",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "79268695_99c21a86",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-30T07:58:26Z",
+      "side": 1,
+      "message": ", and the",
+      "range": {
+        "startLine": 242,
+        "startChar": 60,
+        "endLine": 242,
+        "endChar": 65
+      },
+      "revId": "d8c8e8a1761b13360e3e637b6371a25c333d0662",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f882a11f_a4f8811f",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-30T07:58:26Z",
+      "side": 1,
+      "message": "This is required because the notification metrics only track the ID but not the tag.",
+      "range": {
+        "startLine": 243,
+        "startChar": 78,
+        "endLine": 245,
+        "endChar": 65
+      },
+      "revId": "d8c8e8a1761b13360e3e637b6371a25c333d0662",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dfa8106c_51e4ca5b",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-30T07:58:26Z",
+      "side": 1,
+      "message": "I suspect that that bug will be WAI so I\u0027m not sure if we want this text.",
+      "range": {
+        "startLine": 246,
+        "startChar": 8,
+        "endLine": 246,
+        "endChar": 79
+      },
+      "revId": "d8c8e8a1761b13360e3e637b6371a25c333d0662",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
