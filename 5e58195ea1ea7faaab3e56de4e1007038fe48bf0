@@ -46,6 +46,30 @@
       "revId": "5e58195ea1ea7faaab3e56de4e1007038fe48bf0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9c76c059_79a06fef",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkNotificationManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-05-30T07:45:46Z",
+      "side": 1,
+      "message": "Per in-person: this is not true. The NotificationManager documentation explicitly states that a given notification is identified by the pair (tag, id):\n\nhttps://developer.android.com/reference/android/app/NotificationManager\n\nSo there is no risk of confusing notifications with each other, and it\u0027s most definitely possible to display the same notification ID (e.g., SIGN_IN) on two networks at a time.",
+      "parentUuid": "e8030416_24ff8e9f",
+      "range": {
+        "startLine": 244,
+        "startChar": 76,
+        "endLine": 245,
+        "endChar": 64
+      },
+      "revId": "5e58195ea1ea7faaab3e56de4e1007038fe48bf0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
