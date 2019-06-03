@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "fa7cfcf4_2f6ff105",
+        "filename": "packages/NetworkStack/tests/integration/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2019-06-03T13:53:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "694c9595_87b2e363",
+      "range": {
+        "startLine": 2,
+        "startChar": 20,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f6820f12_7d8f1ceb",
         "filename": "packages/NetworkStack/tests/integration/AndroidManifest.xml",
         "patchSetId": 6
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "4e07bbe2_18b8e64f",
+        "filename": "packages/NetworkStack/tests/integration/AndroidManifest.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2019-06-03T13:53:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f6820f12_7d8f1ceb",
+      "range": {
+        "startLine": 31,
+        "startChar": 54,
+        "endLine": 31,
+        "endChar": 72
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a22874c5_8799dde4",
         "filename": "packages/NetworkStack/tests/integration/AndroidTest.xml",
         "patchSetId": 6
@@ -59,6 +107,30 @@
       "writtenOn": "2019-05-23T09:30:49Z",
       "side": 1,
       "message": "I wonder, do we need this? Should we try to remove it and only use SDK APIs in this test?",
+      "range": {
+        "startLine": 27,
+        "startChar": 8,
+        "endLine": 27,
+        "endChar": 56
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "58f0f698_a3975c24",
+        "filename": "packages/NetworkStack/tests/integration/AndroidTest.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2019-06-03T13:53:20Z",
+      "side": 1,
+      "message": "So far looks like we still rely on this, something like HandlerThread, if we removed this line, compiler complains for that error.",
+      "parentUuid": "a22874c5_8799dde4",
       "range": {
         "startLine": 27,
         "startChar": 8,
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "cc0046bc_7882a27e",
+        "filename": "packages/NetworkStack/tests/integration/src/android/net/ip/IpClientIntegrationTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2019-06-03T13:53:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9f510410_5353ebf1",
+      "range": {
+        "startLine": 2,
+        "startChar": 20,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bf98b19c_fcfa4056",
         "filename": "packages/NetworkStack/tests/integration/src/android/net/ip/IpClientIntegrationTest.java",
         "patchSetId": 6
@@ -114,6 +210,30 @@
       "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bed4d4ed_de709361",
+        "filename": "packages/NetworkStack/tests/integration/src/android/net/ip/IpClientIntegrationTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2019-06-03T13:53:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bf98b19c_fcfa4056",
+      "range": {
+        "startLine": 78,
+        "startChar": 4,
+        "endLine": 78,
+        "endChar": 67
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "180fc39f_0e853308",
+        "filename": "packages/NetworkStack/tests/integration/src/android/net/ip/IpClientIntegrationTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2019-06-03T13:53:20Z",
+      "side": 1,
+      "message": "update with LinkedBlockingQueue().Done.",
+      "parentUuid": "16514a5b_280c0661",
+      "range": {
+        "startLine": 104,
+        "startChar": 0,
+        "endLine": 106,
+        "endChar": 70
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "df2e981e_b97dbbfd",
         "filename": "packages/NetworkStack/tests/integration/src/android/net/ip/IpClientIntegrationTest.java",
         "patchSetId": 6
@@ -151,6 +295,30 @@
       "writtenOn": "2019-05-23T09:30:49Z",
       "side": 1,
       "message": "FWIW I don\u0027t think you need this.  Every test can just read the packets it needs off the fd. See for example MultinetworkBaseTest.ExpectPacketOn. In that case the tun interfaces are set non-blocking. Don\u0027t bother doing that in this CL.",
+      "range": {
+        "startLine": 108,
+        "startChar": 1,
+        "endLine": 111,
+        "endChar": 9
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8196280b_efe131e6",
+        "filename": "packages/NetworkStack/tests/integration/src/android/net/ip/IpClientIntegrationTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2019-06-03T13:53:20Z",
+      "side": 1,
+      "message": "I see, however, in our integration test, some cases might need to reply a specific DHCP packet after capturing the expected packet. If we put all captured packets in a queue, maybe it\u0027s a little hard to do this.",
+      "parentUuid": "df2e981e_b97dbbfd",
       "range": {
         "startLine": 108,
         "startChar": 1,
@@ -183,6 +351,30 @@
       "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "40c19322_022d8578",
+        "filename": "packages/NetworkStack/tests/unit/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2019-06-03T13:53:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7357ccd4_8e1f51b1",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 34
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
