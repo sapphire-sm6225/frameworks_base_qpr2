@@ -94,6 +94,29 @@
     },
     {
       "key": {
+        "uuid": "bf98b19c_fcfa4056",
+        "filename": "packages/NetworkStack/tests/integration/src/android/net/ip/IpClientIntegrationTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-03T08:42:38Z",
+      "side": 1,
+      "message": "Is this unused? If so, remove it? Also, if there are any other unused members, you might want to remove those as well.",
+      "range": {
+        "startLine": 78,
+        "startChar": 4,
+        "endLine": 78,
+        "endChar": 67
+      },
+      "revId": "d481d17b1bfdb5d4a97ce6864b444b730b01f04e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "16514a5b_280c0661",
         "filename": "packages/NetworkStack/tests/integration/src/android/net/ip/IpClientIntegrationTest.java",
         "patchSetId": 6
