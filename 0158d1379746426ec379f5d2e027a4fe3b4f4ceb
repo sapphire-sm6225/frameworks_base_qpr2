@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e594d2e5_109d85ca",
+        "filename": "core/java/android/util/DisplayMetrics.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1170688
+      },
+      "writtenOn": "2019-06-10T21:20:38Z",
+      "side": 1,
+      "message": "Do you need to add this const to api/current.txt",
+      "range": {
+        "startLine": 46,
+        "startChar": 0,
+        "endLine": 46,
+        "endChar": 46
+      },
+      "revId": "0158d1379746426ec379f5d2e027a4fe3b4f4ceb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
