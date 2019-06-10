@@ -22,6 +22,53 @@
       "revId": "0158d1379746426ec379f5d2e027a4fe3b4f4ceb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "add10d2d_a97073aa",
+        "filename": "core/java/android/util/DisplayMetrics.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1170688
+      },
+      "writtenOn": "2019-06-10T22:08:23Z",
+      "side": 1,
+      "message": "You can run \u0027make update-api\u0027 to rebuild the current API file after an API change. It\u0027s also recommended that you run \u0027make checkbuild\u0027 before submitting your API change.\n\nOn a separate note, since this is an API change can we move this change to q-fs-release? After review we can cherry-pick to internal-master. Is there any reason this should go into aosp first?",
+      "parentUuid": "e594d2e5_109d85ca",
+      "range": {
+        "startLine": 46,
+        "startChar": 0,
+        "endLine": 46,
+        "endChar": 46
+      },
+      "revId": "0158d1379746426ec379f5d2e027a4fe3b4f4ceb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ed88a5fb_90c786a2",
+        "filename": "core/java/android/util/DisplayMetrics.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1170688
+      },
+      "writtenOn": "2019-06-10T22:08:23Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 144,
+        "startChar": 0,
+        "endLine": 144,
+        "endChar": 46
+      },
+      "revId": "0158d1379746426ec379f5d2e027a4fe3b4f4ceb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
