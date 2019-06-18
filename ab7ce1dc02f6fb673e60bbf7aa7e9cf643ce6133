@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "969b56a2_a18e5d95",
+        "filename": "startop/startup_test_app/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1021471
+      },
+      "writtenOn": "2019-06-18T21:32:17Z",
+      "side": 1,
+      "message": "nit: startop_test_app ? :)",
+      "range": {
+        "startLine": 18,
+        "startChar": 11,
+        "endLine": 18,
+        "endChar": 27
+      },
+      "revId": "ab7ce1dc02f6fb673e60bbf7aa7e9cf643ce6133",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a9457021_3348afcb",
+        "filename": "startop/startup_test_app/AndroidManifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1021471
+      },
+      "writtenOn": "2019-06-18T21:32:17Z",
+      "side": 1,
+      "message": "nit: does the XML file need the android license?",
+      "revId": "ab7ce1dc02f6fb673e60bbf7aa7e9cf643ce6133",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1f797be4_4760c2c0",
+        "filename": "startop/startup_test_app/src/LayoutInflation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1021471
+      },
+      "writtenOn": "2019-06-18T21:32:17Z",
+      "side": 1,
+      "message": "nit: maybe match className/method?                 \"LayoutInflation#onCreate\"",
+      "revId": "ab7ce1dc02f6fb673e60bbf7aa7e9cf643ce6133",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d852ee05_00f3dcdc",
+        "filename": "startop/startup_test_app/src/LayoutInflation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1021471
+      },
+      "writtenOn": "2019-06-18T21:32:17Z",
+      "side": 1,
+      "message": "nit: /*paramname*/null",
+      "range": {
+        "startLine": 35,
+        "startChar": 60,
+        "endLine": 35,
+        "endChar": 61
+      },
+      "revId": "ab7ce1dc02f6fb673e60bbf7aa7e9cf643ce6133",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
