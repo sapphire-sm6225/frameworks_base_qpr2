@@ -119,6 +119,24 @@
     },
     {
       "key": {
+        "uuid": "703c9d86_68bc3a16",
+        "filename": "startop/startup_test_app/src/LayoutInflation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1021471
+      },
+      "writtenOn": "2019-06-18T21:52:23Z",
+      "side": 1,
+      "message": "Are they in the same tag? maybe you can do startop.LayoutInflation#onCreate then.\n\nI\u0027m not sure what other traces do but usually \"X#Y\" is very specific syntax in java[docs] for \"Class#MethodName\", hence my nit.",
+      "parentUuid": "d05cceeb_20b705ec",
+      "revId": "ab7ce1dc02f6fb673e60bbf7aa7e9cf643ce6133",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d852ee05_00f3dcdc",
         "filename": "startop/startup_test_app/src/LayoutInflation.java",
         "patchSetId": 2

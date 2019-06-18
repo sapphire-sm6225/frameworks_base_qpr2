@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "433dcb6c_df86f5cb",
+        "filename": "startop/startup_test_app/src/EmptyActivity.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1021471
+      },
+      "writtenOn": "2019-06-18T21:52:23Z",
+      "side": 1,
+      "message": "nit: startup -\u003e startop",
+      "range": {
+        "startLine": 17,
+        "startChar": 25,
+        "endLine": 17,
+        "endChar": 32
+      },
+      "revId": "5be27696bfbcadcf39508cb74aa96cdd923a4a63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
