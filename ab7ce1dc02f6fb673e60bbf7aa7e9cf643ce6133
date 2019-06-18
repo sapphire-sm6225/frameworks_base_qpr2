@@ -137,6 +137,24 @@
     },
     {
       "key": {
+        "uuid": "014e8d86_fc55af60",
+        "filename": "startop/startup_test_app/src/LayoutInflation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1335232
+      },
+      "writtenOn": "2019-06-18T22:00:48Z",
+      "side": 1,
+      "message": "What about `inflate layout:activity_main` then? This way, we keep inflate to match other inflation traces, but we show that the layout we\u0027re inflating is activity_main.\n\nI don\u0027t really want to name this after the onCreate method, because we aren\u0027t tracing the whole method, even if it is most of it.",
+      "parentUuid": "703c9d86_68bc3a16",
+      "revId": "ab7ce1dc02f6fb673e60bbf7aa7e9cf643ce6133",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d852ee05_00f3dcdc",
         "filename": "startop/startup_test_app/src/LayoutInflation.java",
         "patchSetId": 2
