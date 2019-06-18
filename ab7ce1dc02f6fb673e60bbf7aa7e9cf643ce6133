@@ -155,6 +155,24 @@
     },
     {
       "key": {
+        "uuid": "4f91fac8_e7513ecf",
+        "filename": "startop/startup_test_app/src/LayoutInflation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1021471
+      },
+      "writtenOn": "2019-06-18T22:10:32Z",
+      "side": 1,
+      "message": "Yeah, using the : syntax sounds really good and consistent.",
+      "parentUuid": "014e8d86_fc55af60",
+      "revId": "ab7ce1dc02f6fb673e60bbf7aa7e9cf643ce6133",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d852ee05_00f3dcdc",
         "filename": "startop/startup_test_app/src/LayoutInflation.java",
         "patchSetId": 2

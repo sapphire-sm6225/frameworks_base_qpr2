@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "f3575747_76c02fcb",
+        "filename": "startop/startup_test_app/src/EmptyActivity.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1021471
+      },
+      "writtenOn": "2019-06-18T22:10:32Z",
+      "side": 1,
+      "message": "nit: Maybe change the file path from \u0027startop/startup_test_app\u0027 to \u0027startop/apps/test\u0027 to align more closely with your suggested package rename?",
+      "revId": "5be27696bfbcadcf39508cb74aa96cdd923a4a63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "433dcb6c_df86f5cb",
         "filename": "startop/startup_test_app/src/EmptyActivity.java",
         "patchSetId": 3
@@ -37,6 +54,30 @@
       "side": 1,
       "message": "How about `com.android.startop.test`?",
       "parentUuid": "433dcb6c_df86f5cb",
+      "range": {
+        "startLine": 17,
+        "startChar": 25,
+        "endLine": 17,
+        "endChar": 32
+      },
+      "revId": "5be27696bfbcadcf39508cb74aa96cdd923a4a63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ebc7aee9_ce4896e2",
+        "filename": "startop/startup_test_app/src/EmptyActivity.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1021471
+      },
+      "writtenOn": "2019-06-18T22:10:32Z",
+      "side": 1,
+      "message": "seems good",
+      "parentUuid": "93e8c1be_9d88b42a",
       "range": {
         "startLine": 17,
         "startChar": 25,
