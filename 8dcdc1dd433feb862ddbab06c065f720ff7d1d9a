@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c1959610_637790c7",
+        "filename": "core/tests/benchmarks/src/android/text/format/AndroidTimeVsOthersBenchmark.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2019-06-18T13:55:17Z",
+      "side": 1,
+      "message": "Remove? And below.",
+      "revId": "8dcdc1dd433feb862ddbab06c065f720ff7d1d9a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
