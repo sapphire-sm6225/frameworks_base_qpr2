@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9ad893eb_bc0ef6ae",
+        "filename": "startop/startup_test_app/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1335232
+      },
+      "writtenOn": "2019-06-18T21:45:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "969b56a2_a18e5d95",
+      "range": {
+        "startLine": 18,
+        "startChar": 11,
+        "endLine": 18,
+        "endChar": 27
+      },
+      "revId": "ab7ce1dc02f6fb673e60bbf7aa7e9cf643ce6133",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a9457021_3348afcb",
         "filename": "startop/startup_test_app/AndroidManifest.xml",
         "patchSetId": 2
@@ -42,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "209a10e3_4d48d28b",
+        "filename": "startop/startup_test_app/AndroidManifest.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1335232
+      },
+      "writtenOn": "2019-06-18T21:45:06Z",
+      "side": 1,
+      "message": "It looks like some other files have it, so I\u0027ll include it here too.",
+      "parentUuid": "a9457021_3348afcb",
+      "revId": "ab7ce1dc02f6fb673e60bbf7aa7e9cf643ce6133",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1f797be4_4760c2c0",
         "filename": "startop/startup_test_app/src/LayoutInflation.java",
         "patchSetId": 2
@@ -53,6 +95,24 @@
       "writtenOn": "2019-06-18T21:32:17Z",
       "side": 1,
       "message": "nit: maybe match className/method?                 \"LayoutInflation#onCreate\"",
+      "revId": "ab7ce1dc02f6fb673e60bbf7aa7e9cf643ce6133",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d05cceeb_20b705ec",
+        "filename": "startop/startup_test_app/src/LayoutInflation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1335232
+      },
+      "writtenOn": "2019-06-18T21:45:06Z",
+      "side": 1,
+      "message": "ActivityManager (or somewhere) already adds onCreate traces. I went with something based on \"inflate\" here to match the other inflate traces but show that this is a specific layout we are inflating.",
+      "parentUuid": "1f797be4_4760c2c0",
       "revId": "ab7ce1dc02f6fb673e60bbf7aa7e9cf643ce6133",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -79,6 +139,30 @@
       "revId": "ab7ce1dc02f6fb673e60bbf7aa7e9cf643ce6133",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b4c89b27_944dde19",
+        "filename": "startop/startup_test_app/src/LayoutInflation.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1335232
+      },
+      "writtenOn": "2019-06-18T21:45:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d852ee05_00f3dcdc",
+      "range": {
+        "startLine": 35,
+        "startChar": 60,
+        "endLine": 35,
+        "endChar": 61
+      },
+      "revId": "ab7ce1dc02f6fb673e60bbf7aa7e9cf643ce6133",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
