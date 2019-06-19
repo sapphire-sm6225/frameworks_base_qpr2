@@ -130,8 +130,8 @@ public class CachedBluetoothDeviceManager {
                     && !mCachedDevicesMapForHearingAids.containsKey(newDevice.getHiSyncId())) {
                     mCachedDevicesMapForHearingAids.put(newDevice.getHiSyncId(), newDevice);
                 }
-                mBtManager.getEventManager().dispatchDeviceAdded(newDevice);
             }
+            mBtManager.getEventManager().dispatchDeviceAdded(newDevice);
         }
 
         return newDevice;
