@@ -22,6 +22,30 @@
       "revId": "0aa06083a583579066cce8c1869c940119431061",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7aa1d5c1_53323ec9",
+        "filename": "startop/startup_test_app/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1335232
+      },
+      "writtenOn": "2019-06-19T15:18:31Z",
+      "side": 1,
+      "message": "I always go back and forth on this, but I tend to prefer listing all the dependencies explicitly so I don\u0027t have to worry about accidentally including something I didn\u0027t mean to.",
+      "parentUuid": "e7886818_7a28b064",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 6
+      },
+      "revId": "0aa06083a583579066cce8c1869c940119431061",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
