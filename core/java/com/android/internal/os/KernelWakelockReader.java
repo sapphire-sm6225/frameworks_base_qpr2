@@ -16,8 +16,13 @@
 package com.android.internal.os;
 
 import android.os.Process;
+import android.os.RemoteException;
+import android.os.ServiceManager;
+import android.os.ServiceManager.ServiceNotFoundException;
 import android.os.StrictMode;
 import android.os.SystemClock;
+import android.system.suspend.ISuspendControlService;
+import android.system.suspend.WakeLockInfo;
 import android.util.Slog;
 
 import com.android.internal.annotations.VisibleForTesting;
@@ -58,6 +63,16 @@ public class KernelWakelockReader {
 
     private final String[] mProcWakelocksName = new String[3];
     private final long[] mProcWakelocksData = new long[3];
+    private final ISuspendControlService mSuspendControlService;
+
+    public KernelWakelockReader() {
+        try {
+            mSuspendControlService = ISuspendControlService.Stub.asInterface(
+                ServiceManager.getServiceOrThrow("suspend_control"));
+        } catch (ServiceNotFoundException e) {
+            throw new IllegalStateException("Required service suspend_control not available");
+        }
+    }
 
     /**
      * Reads kernel wakelock stats and updates the staleStats with the new information.
@@ -117,7 +132,55 @@ public class KernelWakelockReader {
                 }
             }
         }
-        return parseProcWakelocks(buffer, len, wakeup_sources, staleStats);
+
+        sKernelWakelockUpdateVersion++;
+        staleStats = getNativeWakelockStats(staleStats);
+        staleStats = parseProcWakelocks(buffer, len, wakeup_sources, staleStats);
+
+        // Don't report old data.
+        Iterator<KernelWakelockStats.Entry> itr = staleStats.values().iterator();
+        while (itr.hasNext()) {
+            if (itr.next().mVersion != sKernelWakelockUpdateVersion) {
+                itr.remove();
+            }
+        }
+
+        staleStats.kernelWakelockVersion = sKernelWakelockUpdateVersion;
+
+        return staleStats;
+    }
+
+    /**
+     * Reads native wakelock stats from SystemSuspend and updates staleStats with the new
+     * information.
+     * @param staleStats Existing object to update.
+     * @return the updated data.
+     */
+    @VisibleForTesting
+    public KernelWakelockStats getNativeWakelockStats(KernelWakelockStats staleStats) {
+        try {
+            WakeLockInfo[] wlStats = mSuspendControlService.getWakeLockStats();
+
+            for (WakeLockInfo info : wlStats) {
+                if (!staleStats.containsKey(info.name)) {
+                    staleStats.put(info.name, new KernelWakelockStats.Entry((int) info.activeCount,
+                            info.totalTime, sKernelWakelockUpdateVersion));
+                } else {
+                    KernelWakelockStats.Entry kwlStats = staleStats.get(info.name);
+                    // Only update stats if lock is still active
+                    if (info.activeCount > 0) {
+                        kwlStats.mCount = (int) info.activeCount;
+                        kwlStats.mTotalTime = info.totalTime;
+                        kwlStats.mVersion = sKernelWakelockUpdateVersion;
+                    }
+                }
+            }
+
+        } catch (RemoteException e) {
+            Slog.wtf(TAG, "Failed to obatain wakelock stats from ISuspendControlService");
+        }
+
+        return staleStats;
     }
 
     /**
@@ -138,7 +201,6 @@ public class KernelWakelockReader {
         startIndex = endIndex = i + 1;
 
         synchronized(this) {
-            sKernelWakelockUpdateVersion++;
             while (endIndex < len) {
                 for (endIndex=startIndex;
                         endIndex < len && wlBuffer[endIndex] != '\n' && wlBuffer[endIndex] != '\0';
@@ -199,15 +261,6 @@ public class KernelWakelockReader {
                 startIndex = endIndex + 1;
             }
 
-            // Don't report old data.
-            Iterator<KernelWakelockStats.Entry> itr = staleStats.values().iterator();
-            while (itr.hasNext()) {
-                if (itr.next().mVersion != sKernelWakelockUpdateVersion) {
-                    itr.remove();
-                }
-            }
-
-            staleStats.kernelWakelockVersion = sKernelWakelockUpdateVersion;
             return staleStats;
         }
     }
