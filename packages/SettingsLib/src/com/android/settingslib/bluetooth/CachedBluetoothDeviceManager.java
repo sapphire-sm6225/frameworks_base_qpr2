@@ -130,8 +130,8 @@ public class CachedBluetoothDeviceManager {
                     && !mCachedDevicesMapForHearingAids.containsKey(newDevice.getHiSyncId())) {
                     mCachedDevicesMapForHearingAids.put(newDevice.getHiSyncId(), newDevice);
                 }
-                mBtManager.getEventManager().dispatchDeviceAdded(newDevice);
             }
+            mBtManager.getEventManager().dispatchDeviceAdded(newDevice);
         }
 
         return newDevice;
@@ -310,7 +310,8 @@ public class CachedBluetoothDeviceManager {
 
     public synchronized void onActiveDeviceChanged(CachedBluetoothDevice activeDevice,
                                                    int bluetoothProfile) {
-        for (CachedBluetoothDevice cachedDevice : mCachedDevices) {
+        final Collection<CachedBluetoothDevice> devicesCopy = getCachedDevicesCopy();
+        for (CachedBluetoothDevice cachedDevice : devicesCopy) {
             boolean isActive = Objects.equals(cachedDevice, activeDevice);
             cachedDevice.onActiveDeviceChanged(isActive, bluetoothProfile);
         }
