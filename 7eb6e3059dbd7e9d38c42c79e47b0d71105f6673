@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cf2b6230_d07c9343",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-06-24T14:42:34Z",
+      "side": 1,
+      "message": "(not for this change)\nAt some point, we should clean these up as well.",
+      "range": {
+        "startLine": 61,
+        "startChar": 4,
+        "endLine": 62,
+        "endChar": 60
+      },
+      "revId": "7eb6e3059dbd7e9d38c42c79e47b0d71105f6673",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9e1a5d10_c8b40bbf",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-06-24T14:42:34Z",
+      "side": 1,
+      "message": "It seems, we can get rid of this as well?",
+      "range": {
+        "startLine": 81,
+        "startChar": 12,
+        "endLine": 81,
+        "endChar": 18
+      },
+      "revId": "7eb6e3059dbd7e9d38c42c79e47b0d71105f6673",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a199fb7a_be7b2503",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-06-24T14:42:34Z",
+      "side": 1,
+      "message": "nit: consider *not* making this public. Given that this is only used in NSFTest, it should be okay to have it non-public (aka protected)",
+      "range": {
+        "startLine": 164,
+        "startChar": 4,
+        "endLine": 164,
+        "endChar": 10
+      },
+      "revId": "7eb6e3059dbd7e9d38c42c79e47b0d71105f6673",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6c5055d8_01b644a4",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 856,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-06-24T14:42:34Z",
+      "side": 1,
+      "message": "nit: consider explaining \"why\" (and not just \"what\")",
+      "range": {
+        "startLine": 855,
+        "startChar": 8,
+        "endLine": 856,
+        "endChar": 20
+      },
+      "revId": "7eb6e3059dbd7e9d38c42c79e47b0d71105f6673",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "63c4eec3_785d994b",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1261,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2019-06-24T14:42:34Z",
+      "side": 1,
+      "message": "remove? doesn\u0027t seem to be in use.",
+      "range": {
+        "startLine": 1256,
+        "startChar": 4,
+        "endLine": 1261,
+        "endChar": 5
+      },
+      "revId": "7eb6e3059dbd7e9d38c42c79e47b0d71105f6673",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
