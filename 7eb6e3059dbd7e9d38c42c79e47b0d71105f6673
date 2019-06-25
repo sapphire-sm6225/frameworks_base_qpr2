@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "52d227e4_ab9219c4",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-25T08:03:25Z",
+      "side": 1,
+      "message": "Agreed.",
+      "parentUuid": "cf2b6230_d07c9343",
+      "range": {
+        "startLine": 61,
+        "startChar": 4,
+        "endLine": 62,
+        "endChar": 60
+      },
+      "revId": "7eb6e3059dbd7e9d38c42c79e47b0d71105f6673",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "9e1a5d10_c8b40bbf",
         "filename": "services/core/java/com/android/server/net/NetworkStatsFactory.java",
         "patchSetId": 4
@@ -36,6 +60,30 @@
       "writtenOn": "2019-06-24T14:42:34Z",
       "side": 1,
       "message": "It seems, we can get rid of this as well?",
+      "range": {
+        "startLine": 81,
+        "startChar": 12,
+        "endLine": 81,
+        "endChar": 18
+      },
+      "revId": "7eb6e3059dbd7e9d38c42c79e47b0d71105f6673",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8c1e3187_9bed2a5c",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-25T08:03:25Z",
+      "side": 1,
+      "message": "Made non-static. I don\u0027t think we can remove it since it can be accessed on multiple threads (e.g., BatteryStats and NetworkStatsService handler thread).",
+      "parentUuid": "9e1a5d10_c8b40bbf",
       "range": {
         "startLine": 81,
         "startChar": 12,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "63715014_87288fec",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsFactory.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-25T08:03:25Z",
+      "side": 1,
+      "message": "Removed. It was only called at the end of test methods, and there is no reason to do that now that each test method gets a new NetworkStatsFactory created in setUp().",
+      "parentUuid": "a199fb7a_be7b2503",
+      "range": {
+        "startLine": 164,
+        "startChar": 4,
+        "endLine": 164,
+        "endChar": 10
+      },
+      "revId": "7eb6e3059dbd7e9d38c42c79e47b0d71105f6673",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "6c5055d8_01b644a4",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 4
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "f7982f0a_c3b405b2",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 856,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-25T08:03:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6c5055d8_01b644a4",
+      "range": {
+        "startLine": 855,
+        "startChar": 8,
+        "endLine": 856,
+        "endChar": 20
+      },
+      "revId": "7eb6e3059dbd7e9d38c42c79e47b0d71105f6673",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "63c4eec3_785d994b",
         "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
         "patchSetId": 4
@@ -105,6 +201,30 @@
       "writtenOn": "2019-06-24T14:42:34Z",
       "side": 1,
       "message": "remove? doesn\u0027t seem to be in use.",
+      "range": {
+        "startLine": 1256,
+        "startChar": 4,
+        "endLine": 1261,
+        "endChar": 5
+      },
+      "revId": "7eb6e3059dbd7e9d38c42c79e47b0d71105f6673",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d5865746_5a4d93a1",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1261,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-25T08:03:25Z",
+      "side": 1,
+      "message": "Oops. I thought I had deleted it. Thanks.",
+      "parentUuid": "63c4eec3_785d994b",
       "range": {
         "startLine": 1256,
         "startChar": 4,
