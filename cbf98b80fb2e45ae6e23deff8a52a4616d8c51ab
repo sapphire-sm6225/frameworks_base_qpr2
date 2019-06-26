@@ -22,6 +22,30 @@
       "revId": "cbf98b80fb2e45ae6e23deff8a52a4616d8c51ab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c84c4a31_0dc452e4",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 6808,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-06-26T10:39:22Z",
+      "side": 1,
+      "message": "Done, but... is there any reason to mark it final if it\u0027s only used once?",
+      "parentUuid": "1728ada6_344017c4",
+      "range": {
+        "startLine": 6808,
+        "startChar": 8,
+        "endLine": 6808,
+        "endChar": 15
+      },
+      "revId": "cbf98b80fb2e45ae6e23deff8a52a4616d8c51ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
