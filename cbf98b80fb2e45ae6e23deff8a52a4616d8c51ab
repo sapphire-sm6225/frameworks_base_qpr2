@@ -46,6 +46,30 @@
       "revId": "cbf98b80fb2e45ae6e23deff8a52a4616d8c51ab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f0351bc_63f010b6",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 6808,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-06-27T05:24:38Z",
+      "side": 1,
+      "message": "I think the right question is \"is there any reason not to mark it final ?\". Why would you not want to if it\u0027s not modified ? In newer languages like Swift, this usage is a compiler warning. In others (Kotlin, Scala) mutable vars have at best as short a syntax as final ones, or need the \"mutable\" is the modifier (Rust), and in some mutable locals don\u0027t even exist (Haskell). The reason all new languages do this is because it\u0027s been observed to lead to less bugs and more readable code.\n\nNow to answer the question as asked, it expresses intent and lowers the cognitive load of readers. If it\u0027s not marked I have to figure out why it\u0027s not, and that starts with figuring out whether it\u0027s \"effectively final\", and that\u0027s more work.",
+      "parentUuid": "c84c4a31_0dc452e4",
+      "range": {
+        "startLine": 6808,
+        "startChar": 8,
+        "endLine": 6808,
+        "endChar": 15
+      },
+      "revId": "cbf98b80fb2e45ae6e23deff8a52a4616d8c51ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
