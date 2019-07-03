@@ -29,6 +29,8 @@ import androidx.test.runner.AndroidJUnit4;
 import com.android.server.pm.PackageManagerService;
 import com.android.server.pm.PackageManagerServiceCompilerMapping;
 
+import dalvik.system.DexFile;
+
 import org.junit.Test;
 import org.junit.runner.RunWith;
 
@@ -42,7 +44,9 @@ public class DexoptOptionsTests {
 
     @Test
     public void testCreateDexoptOptionsEmpty() {
-        DexoptOptions opt = new DexoptOptions(mPackageName, mCompilerFilter, /*flags*/ 0);
+        DexoptOptions opt = new DexoptOptions(mPackageName, mCompilerFilter,
+                /* hiddenApiPolicy */ DexFile.API_ENFORCEMENT_POLICY_DEFAULT,
+                /*flags*/ 0);
         assertEquals(mPackageName, opt.getPackageName());
         assertEquals(mCompilerFilter, opt.getCompilerFilter());
         assertEquals(null, opt.getSplitName());
@@ -69,7 +73,8 @@ public class DexoptOptionsTests {
                 DexoptOptions.DEXOPT_IDLE_BACKGROUND_JOB |
                 DexoptOptions.DEXOPT_INSTALL_WITH_DEX_METADATA_FILE;
 
-        DexoptOptions opt = new DexoptOptions(mPackageName, mCompilerFilter, flags);
+        DexoptOptions opt = new DexoptOptions(mPackageName, mCompilerFilter,
+                /* hiddenApiPolicy */ DexFile.API_ENFORCEMENT_POLICY_DEFAULT, flags);
         assertEquals(mPackageName, opt.getPackageName());
         assertEquals(mCompilerFilter, opt.getCompilerFilter());
         assertEquals(null, opt.getSplitName());
@@ -118,7 +123,8 @@ public class DexoptOptionsTests {
     public void testCreateDexoptOptionsSplit() {
         int flags = DexoptOptions.DEXOPT_FORCE | DexoptOptions.DEXOPT_BOOT_COMPLETE;
 
-        DexoptOptions opt = new DexoptOptions(mPackageName, -1, mCompilerFilter, mSplitName, flags);
+        DexoptOptions opt = new DexoptOptions(mPackageName, -1, mCompilerFilter, mSplitName,
+                /* hiddenApiPolicy */ DexFile.API_ENFORCEMENT_POLICY_DEFAULT, flags);
         assertEquals(mPackageName, opt.getPackageName());
         assertEquals(mCompilerFilter, opt.getCompilerFilter());
         assertEquals(mSplitName, opt.getSplitName());
@@ -136,7 +142,9 @@ public class DexoptOptionsTests {
         boolean gotException = false;
         try {
             int invalidFlags = 999;
-            new DexoptOptions(mPackageName, mCompilerFilter, invalidFlags);
+            new DexoptOptions(mPackageName, mCompilerFilter,
+                /* hiddenApiPolicy */ DexFile.API_ENFORCEMENT_POLICY_DEFAULT,
+                invalidFlags);
         } catch (IllegalArgumentException ignore) {
             gotException = true;
         }
