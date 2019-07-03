@@ -18,6 +18,8 @@ package com.android.server.pm.dex;
 
 import static com.android.server.pm.PackageManagerServiceCompilerMapping.getCompilerFilterForReason;
 
+import dalvik.system.DexFile;
+
 /**
  * Options used for dexopt invocations.
  */
@@ -79,17 +81,27 @@ public final class DexoptOptions {
     // A -1 value denotes an unknown reason.
     private final int mCompilationReason;
 
-    public DexoptOptions(String packageName, String compilerFilter, int flags) {
-        this(packageName, /*compilationReason*/ -1, compilerFilter, /*splitName*/ null, flags);
+    private final int mHiddenApiEnforcementPolicy;
+
+    public DexoptOptions(String packageName, String compilerFilter, int hiddenApiPolicy,
+                int flags) {
+        this(packageName, /*compilationReason*/ -1, compilerFilter, /*splitName*/ null,
+                hiddenApiPolicy, flags);
     }
 
     public DexoptOptions(String packageName, int compilationReason, int flags) {
+        this(packageName, compilationReason,
+                /*hiddenApiPolicy*/ DexFile.API_ENFORCEMENT_POLICY_DEFAULT, flags);
+    }
+
+    public DexoptOptions(String packageName, int compilationReason, int hiddenApiPolicy,
+                int flags) {
         this(packageName, compilationReason, getCompilerFilterForReason(compilationReason),
-                /*splitName*/ null, flags);
+                /*splitName*/ null, hiddenApiPolicy, flags);
     }
 
     public DexoptOptions(String packageName, int compilationReason, String compilerFilter,
-                String splitName, int flags) {
+                String splitName, int hiddenApiPolicy, int flags) {
         int validityMask =
                 DEXOPT_CHECK_FOR_PROFILES_UPDATES |
                 DEXOPT_FORCE |
@@ -109,6 +121,7 @@ public final class DexoptOptions {
         mFlags = flags;
         mSplitName = splitName;
         mCompilationReason = compilationReason;
+        mHiddenApiEnforcementPolicy = hiddenApiPolicy;
     }
 
     public String getPackageName() {
@@ -165,5 +178,9 @@ public final class DexoptOptions {
 
     public int getCompilationReason() {
         return mCompilationReason;
+    }
+
+    public int getHiddenApiEnforcementPolicy() {
+        return mHiddenApiEnforcementPolicy;
     }
 }

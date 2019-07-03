@@ -9842,6 +9842,7 @@ public class PackageManagerService extends IPackageManager.Stub
             int primaryDexOptStaus = performDexOptTraced(new DexoptOptions(
                     pkg.packageName,
                     pkgCompilationReason,
+                    pkg.applicationInfo.getHiddenApiEnforcementPolicy(),
                     dexoptFlags));
 
             switch (primaryDexOptStaus) {
@@ -9949,11 +9950,13 @@ public class PackageManagerService extends IPackageManager.Stub
     public boolean performDexOptMode(String packageName,
             boolean checkProfiles, String targetCompilerFilter, boolean force,
             boolean bootComplete, String splitName) {
+        int userId = UserHandle.getCallingUserId();
+        ApplicationInfo ai = getApplicationInfo(packageName, /*flags*/ 0, userId);
         int flags = (checkProfiles ? DexoptOptions.DEXOPT_CHECK_FOR_PROFILES_UPDATES : 0) |
                 (force ? DexoptOptions.DEXOPT_FORCE : 0) |
                 (bootComplete ? DexoptOptions.DEXOPT_BOOT_COMPLETE : 0);
         return performDexOpt(new DexoptOptions(packageName, REASON_UNKNOWN,
-                targetCompilerFilter, splitName, flags));
+                targetCompilerFilter, splitName, ai.getHiddenApiEnforcementPolicy(), flags));
     }
 
     /**
@@ -9966,11 +9969,14 @@ public class PackageManagerService extends IPackageManager.Stub
     @Override
     public boolean performDexOptSecondary(String packageName, String compilerFilter,
             boolean force) {
+        int userId = UserHandle.getCallingUserId();
+        ApplicationInfo ai = getApplicationInfo(packageName, /*flags*/ 0, userId);
         int flags = DexoptOptions.DEXOPT_ONLY_SECONDARY_DEX |
                 DexoptOptions.DEXOPT_CHECK_FOR_PROFILES_UPDATES |
                 DexoptOptions.DEXOPT_BOOT_COMPLETE |
                 (force ? DexoptOptions.DEXOPT_FORCE : 0);
-        return performDexOpt(new DexoptOptions(packageName, compilerFilter, flags));
+        return performDexOpt(new DexoptOptions(packageName, compilerFilter,
+                ai.getHiddenApiEnforcementPolicy(), flags));
     }
 
     /**
@@ -10035,6 +10041,13 @@ public class PackageManagerService extends IPackageManager.Stub
             mPackageUsage.maybeWriteAsync(mPackages);
             mCompilerStats.maybeWriteAsync();
         }
+
+        // Use hidden API enforcement policy from the package ApplicationInfo.
+        options = new DexoptOptions(options.getPackageName(),
+                options.getCompilationReason(), options.getCompilerFilter(),
+                options.getSplitName(), p.applicationInfo.getHiddenApiEnforcementPolicy(),
+                options.getFlags());
+
         long callingId = Binder.clearCallingIdentity();
         try {
             synchronized (mInstallLock) {
@@ -10078,7 +10091,7 @@ public class PackageManagerService extends IPackageManager.Stub
         if (!deps.isEmpty()) {
             DexoptOptions libraryOptions = new DexoptOptions(options.getPackageName(),
                     options.getCompilationReason(), options.getCompilerFilter(),
-                    options.getSplitName(),
+                    options.getSplitName(), options.getHiddenApiEnforcementPolicy(),
                     options.getFlags() | DexoptOptions.DEXOPT_AS_SHARED_LIBRARY);
             for (SharedLibraryInfo info : deps) {
                 PackageParser.Package depPackage = null;
@@ -10308,6 +10321,7 @@ public class PackageManagerService extends IPackageManager.Stub
                     pkg,
                     new DexoptOptions(packageName,
                             getDefaultCompilerFilter(),
+                            pkg.applicationInfo.getHiddenApiEnforcementPolicy(),
                             DexoptOptions.DEXOPT_FORCE | DexoptOptions.DEXOPT_BOOT_COMPLETE));
 
             Trace.traceEnd(TRACE_TAG_PACKAGE_MANAGER);
@@ -16761,6 +16775,7 @@ public class PackageManagerService extends IPackageManager.Stub
                 // Also, don't fail application installs if the dexopt step fails.
                 DexoptOptions dexoptOptions = new DexoptOptions(packageName,
                         REASON_INSTALL,
+                        pkg.applicationInfo.getHiddenApiEnforcementPolicy(),
                         DexoptOptions.DEXOPT_BOOT_COMPLETE
                                 | DexoptOptions.DEXOPT_INSTALL_WITH_DEX_METADATA_FILE);
                 mPackageDexOptimizer.performDexOpt(pkg,

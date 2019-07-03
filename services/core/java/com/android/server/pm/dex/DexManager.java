@@ -611,7 +611,8 @@ public class DexManager {
 
         // Try to optimize the package according to the install reason.
         DexoptOptions options = new DexoptOptions(info.packageName,
-                PackageManagerService.REASON_INSTALL, /*flags*/0);
+                PackageManagerService.REASON_INSTALL, info.getHiddenApiEnforcementPolicy(),
+                /*flags*/0);
 
         int result = mPackageDexOptimizer.dexOptSecondaryDexPath(info, dexPath, dexUseInfo,
                 options);
