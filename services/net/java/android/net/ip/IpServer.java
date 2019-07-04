@@ -325,6 +325,10 @@ public class IpServer extends StateMachine {
             });
         }
 
+        @Override
+        public void onDhcpSuceess(String ipAddress, String hostname, String macAddress) {
+        }
+
         private void handleError() {
             mLastError = ConnectivityManager.TETHER_ERROR_DHCPSERVER_ERROR;
             transitionTo(mInitialState);
