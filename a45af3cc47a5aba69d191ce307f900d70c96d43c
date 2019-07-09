@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1bfc4d81_6c294719",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6612,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-07-09T13:29:13Z",
+      "side": 1,
+      "message": "I don\u0027t know if this is the best place to do this? I feel like it should happen early in the app startup, as framework code implementing compatibility changes could execute early on too.",
+      "range": {
+        "startLine": 6612,
+        "startChar": 16,
+        "endLine": 6612,
+        "endChar": 82
+      },
+      "revId": "a45af3cc47a5aba69d191ce307f900d70c96d43c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c9a71448_852d6367",
+        "filename": "services/core/java/com/android/server/am/ProcessRecord.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 880,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-07-09T13:29:13Z",
+      "side": 1,
+      "message": "it\u0027s unclear to me how this class is synchronized in general. is this ok?",
+      "range": {
+        "startLine": 880,
+        "startChar": 4,
+        "endLine": 880,
+        "endChar": 16
+      },
+      "revId": "a45af3cc47a5aba69d191ce307f900d70c96d43c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
