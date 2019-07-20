@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5f76a700_9b5e38a6",
+        "filename": "cmds/statsd/src/atoms.proto",
+        "patchSetId": 1
+      },
+      "lineNbr": 2876,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2019-07-20T08:33:40Z",
+      "side": 1,
+      "message": "sampling_rate_denom",
+      "range": {
+        "startLine": 2876,
+        "startChar": 19,
+        "endLine": 2876,
+        "endChar": 37
+      },
+      "revId": "1d7292ba045404a0f08ab30f11c8e0d103056cda",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
