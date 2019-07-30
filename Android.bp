@@ -608,6 +608,7 @@ java_defaults {
 
         ":storaged_aidl",
         ":vold_aidl",
+        ":fiemap_aidl",
         ":gsiservice_aidl",
         ":installd_aidl",
         ":dumpstate_aidl",
@@ -667,6 +668,7 @@ java_defaults {
             "system/core/storaged/binder",
             "system/vold/binder",
             "system/gsid/aidl",
+            "system/gsid/libfiemap/aidl",
             "system/bt/binder",
             "system/security/keystore/binder",
         ],

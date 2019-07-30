@@ -6,8 +6,9 @@ java_library_static {
             "frameworks/native/aidl/binder",
             "frameworks/native/cmds/dumpstate/binder",
             "system/core/storaged/binder",
-            "system/vold/binder",
             "system/gsid/aidl",
+            "system/gsid/libfiemap/aidl",
+            "system/vold/binder",
         ],
     },
     srcs: [
@@ -17,6 +18,7 @@ java_library_static {
         ":installd_aidl",
         ":storaged_aidl",
         ":vold_aidl",
+        ":fiemap_aidl",
         ":gsiservice_aidl",
         ":mediaupdateservice_aidl",
         ":platform-compat-config",
