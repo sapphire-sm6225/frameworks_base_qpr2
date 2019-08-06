@@ -2563,6 +2563,7 @@ public class WifiManager {
 
         private final CloseGuard mCloseGuard = CloseGuard.get();
         private final WifiConfiguration mConfig;
+        private boolean mClosed = false;
 
         /** @hide */
         @VisibleForTesting
@@ -2578,10 +2579,14 @@ public class WifiManager {
         @Override
         public void close() {
             try {
-                stopLocalOnlyHotspot();
+                if (!mClosed) {
+                    stopLocalOnlyHotspot();
+                }
                 mCloseGuard.close();
             } catch (Exception e) {
                 Log.e(TAG, "Failed to stop Local Only Hotspot.");
+            } finally {
+                mClosed = true;
             }
         }
 
