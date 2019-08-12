@@ -144,6 +144,30 @@
     },
     {
       "key": {
+        "uuid": "a019b515_9fcf99df",
+        "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-08-12T02:46:57Z",
+      "side": 1,
+      "message": "When tethering is started with #startTethering(): startTethering() -\u003e startProvisioningIfNeeded() -\u003e entitlement APP would be launch.\nAfter entitlement APP has result: addDownstreamMapping() -\u003e evaluateCellularPermission() -\u003e send message(mPermissionChangeMessageCode) -\u003e Tethering#chooseUpstream()\nThis change would protect below case:\nIf any 3rd party app start bluetooth tethering without calling #startTethering()(only bluetooth tethering has this problem), Entitlement check would not be triggered and EntitlementManager also don\u0027t know bluetooth downstream. Thus, Bluetooth tethering would default get permission denied for cellular upstream. Meanwhile if other tethering(wifi, or usb) is started to run entitlement check and get the pass result, cellular upstream would be allowed and bluetooth tethering will also has upstream too.",
+      "parentUuid": "1f83ed62_918104c6",
+      "range": {
+        "startLine": 167,
+        "startChar": 0,
+        "endLine": 167,
+        "endChar": 82
+      },
+      "revId": "a536f9a66027bca0f507f5c7182440c50fb1fcb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "87bd8837_d017ed2a",
         "filename": "services/core/java/com/android/server/connectivity/tethering/EntitlementManager.java",
         "patchSetId": 1
