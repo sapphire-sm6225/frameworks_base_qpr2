@@ -58,4 +58,20 @@ interface IPlatformCompat
      * @return {@code true} if the change is enabled for the current app.
      */
     boolean isChangeEnabled(long changeId, in ApplicationInfo appInfo);
+
+    /**
+     * Add test specific overrides to compatibility changes.
+     *
+     * @param changeId The ID of the compatibility change.
+     * @param enabled  {@code true} if the change is going to be enabled, {@code false} otherwise.
+     * @param appInfo  Representing the test application in question.
+     */
+    void setOverrideForTest(long changeId, boolean enabled, in ApplicationInfo appInfo);
+
+    /**
+     * Revert test specific overrides to compatibility changes.
+     *
+     * @param appInfo  Representing the test application in question.
+     */
+    void clearOverridesForTest(in ApplicationInfo appInfo);
 }

@@ -55,6 +55,20 @@ public class PlatformCompat extends IPlatformCompat.Stub {
     }
 
     @Override
+    public void setOverrideForTest(long changeId, boolean enabled, ApplicationInfo appInfo) {
+        final CompatConfig config = CompatConfig.get();
+        final String packageName = appInfo.packageName;
+        config.addOverride(changeId, packageName, enabled);
+    }
+
+    @Override
+    public void clearOverridesForTest(ApplicationInfo appInfo) {
+        final CompatConfig config = CompatConfig.get();
+        final String packageName = appInfo.packageName;
+        config.removePackageOverrides(packageName);
+    }
+
+    @Override
     protected void dump(FileDescriptor fd, PrintWriter pw, String[] args) {
         if (!DumpUtils.checkDumpAndUsageStatsPermission(mContext, "platform_compat", pw)) return;
         CompatConfig.get().dumpConfig(pw);

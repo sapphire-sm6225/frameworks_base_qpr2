@@ -188,6 +188,22 @@ public final class CompatConfig {
     }
 
     /**
+     * Removes all overrides previously added via {@link #addOverride(long, String, boolean)} for
+     * a certain package. This restores the default behaviour for the given change and app, once
+     * any app processes have been restarted.
+     *
+     * @param packageName The app package name that was overridden.
+     */
+    public void removePackageOverrides(String packageName) {
+        boolean overrideExists = false;
+        synchronized (mChanges) {
+            for (int i = 0; i < mChanges.size(); ++i) {
+                mChanges.valueAt(i).removePackageOverride(packageName);
+            }
+        }
+    }
+
+    /**
     * Dumps the current list of compatibility config information.
     *
     * @param pw The {@link PrintWriter} instance to which the information will be dumped.

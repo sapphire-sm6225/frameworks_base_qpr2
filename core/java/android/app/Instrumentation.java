@@ -19,13 +19,16 @@ package android.app;
 import android.annotation.IntDef;
 import android.annotation.NonNull;
 import android.annotation.Nullable;
+import android.annotation.TestApi;
 import android.annotation.UnsupportedAppUsage;
+import android.compat.Compatibility;
 import android.content.ActivityNotFoundException;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.content.pm.ActivityInfo;
+import android.content.pm.ApplicationInfo;
 import android.content.res.Configuration;
 import android.hardware.input.InputManager;
 import android.net.Uri;
@@ -55,6 +58,7 @@ import android.view.ViewConfiguration;
 import android.view.Window;
 import android.view.WindowManagerGlobal;
 
+import com.android.internal.compat.IPlatformCompat;
 import com.android.internal.content.ReferrerIntent;
 
 import java.io.File;
@@ -62,6 +66,7 @@ import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
 
 /**
  * Base class for implementing application instrumentation code.  When running
@@ -2194,6 +2199,58 @@ public class Instrumentation {
                 startPerformanceSnapshot();
             }
             onStart();
+        }
+    }
+
+    /**
+     * {@hide}
+     * Sets overrides for compatibility changes at test time. Instead of using this method directly,
+     * consider using {@code android.compat.CompatChangeRule} and its annotations instead.
+     * @param enabled  Compatibility changes that will be enabled during the test.
+     * @param disabled Compatibility changes that will be disabled during the test.
+     */
+    @TestApi
+    public void toggleCompatChangesForTest(Set<Long> enabled, Set<Long> disabled) {
+        ApplicationInfo ai = getTargetContext().getApplicationInfo();
+        IPlatformCompat platformCompat = IPlatformCompat.Stub
+                .asInterface(ServiceManager.getService(Context.PLATFORM_COMPAT_SERVICE));
+        Compatibility.setOverridesForTest(enabled, disabled);
+        try {
+            // Clear all existing overrides for the package before setting them.
+            clearCompatChangesForTest();
+            // Set the toggles in the system server.
+            for (Long changeId: enabled) {
+                platformCompat.setOverrideForTest(changeId, true, ai);
+            }
+            for (Long changeId: disabled) {
+                platformCompat.setOverrideForTest(changeId, false, ai);
+            }
+            // Set the toggles in the app process.
+            Compatibility.setOverridesForTest(enabled, disabled);
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
+    /**
+     * {@hide}
+     * Removes overrides set at test time. Instead of using this method directly, consider using
+     * {@code android.compat.CompatChangeRule} and its annotations instead.
+     *
+     */
+    @TestApi
+    public void clearCompatChangesForTest() {
+        ApplicationInfo ai = getTargetContext().getApplicationInfo();
+        IPlatformCompat platformCompat = IPlatformCompat.Stub.asInterface(ServiceManager
+                .getService(Context.PLATFORM_COMPAT_SERVICE));
+        Compatibility.clearOverridesForTest();
+        try {
+            // Clear overrides in system server.
+            platformCompat.clearOverridesForTest(ai);
+            // Clear overrides in app process.
+            Compatibility.clearOverridesForTest();
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
         }
     }
 
