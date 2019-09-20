@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "13a56f0d_4c22dfd6",
+        "filename": "services/core/java/com/android/server/input/InputManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 978,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2019-09-20T23:24:17Z",
+      "side": 1,
+      "message": "boolean",
+      "range": {
+        "startLine": 978,
+        "startChar": 11,
+        "endLine": 978,
+        "endChar": 14
+      },
+      "revId": "876a3922147dc570a6d400b17ab9933725ecb684",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
