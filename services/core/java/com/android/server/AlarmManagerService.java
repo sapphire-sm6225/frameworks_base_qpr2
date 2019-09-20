@@ -93,6 +93,7 @@ import android.util.proto.ProtoOutputStream;
 import com.android.internal.annotations.GuardedBy;
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.util.ArrayUtils;
+import com.android.internal.util.CollectionUtils;
 import com.android.internal.util.DumpUtils;
 import com.android.internal.util.IndentingPrintWriter;
 import com.android.internal.util.LocalLog;
@@ -1761,6 +1762,9 @@ class AlarmManagerService extends SystemService {
                         + " interval=" + interval + " flags=0x" + Integer.toHexString(flags));
             }
             if (mAlarmsPerUid.get(callingUid, 0) >= mConstants.MAX_ALARMS_PER_UID) {
+                removeForDeadProcessLocked(callingUid);
+            }
+            if (mAlarmsPerUid.get(callingUid, 0) >= mConstants.MAX_ALARMS_PER_UID) {
                 final String errorMsg =
                         "Maximum limit of concurrent alarms " + mConstants.MAX_ALARMS_PER_UID
                                 + " reached for uid: " + UserHandle.formatUid(callingUid)
@@ -3222,6 +3226,55 @@ class AlarmManagerService extends SystemService {
         if (didRemove) {
             if (DEBUG_BATCH) {
                 Slog.v(TAG, "remove(package) changed bounds; rebatching");
+            }
+            rebatchAllAlarmsLocked(true);
+            rescheduleKernelAlarmsLocked();
+            updateNextAlarmClockLocked();
+        }
+    }
+
+    private boolean isAlarmUnstableAndListenerDead(Alarm a, int uid) {
+        return a.uid == uid && a.operation == null && a.listener != null
+                && !a.listener.asBinder().pingBinder();
+    }
+
+    void removeForDeadProcessLocked(final int uid) {
+        boolean didRemove = false;
+        final Predicate<Alarm> whichAlarms = (Alarm a) -> isAlarmUnstableAndListenerDead(a, uid);
+        for (int i = mAlarmBatches.size() - 1; i >= 0; i--) {
+            Batch b = mAlarmBatches.get(i);
+            didRemove |= b.remove(whichAlarms , false);
+            if (b.size() == 0) {
+                mAlarmBatches.remove(i);
+            }
+        }
+        for (int i = mPendingWhileIdleAlarms.size() - 1; i >= 0; i--) {
+            final Alarm a = mPendingWhileIdleAlarms.get(i);
+            if (isAlarmUnstableAndListenerDead(a, uid)) {
+                // Don't set didRemove, since this doesn't impact the scheduled alarms.
+                mPendingWhileIdleAlarms.remove(i);
+                decrementAlarmCount(uid, 1);
+            }
+        }
+        final ArrayList<Alarm> toRemove = mPendingBackgroundAlarms.get(uid);
+        final int origSize = CollectionUtils.size(toRemove);
+        if (origSize > 0) {
+            for (int i1 = origSize - 1; i1 >= 0; i1--) {
+                Alarm a = toRemove.get(i1);
+                if (isAlarmUnstableAndListenerDead(a, uid)) {
+                    toRemove.remove(i1);
+                }
+            }
+            final int curSize = toRemove.size();
+            decrementAlarmCount(uid, origSize - curSize);
+            if (curSize == 0) {
+                mPendingBackgroundAlarms.remove(uid);
+            }
+        }
+
+        if (didRemove) {
+            if (DEBUG_BATCH) {
+                Slog.v(TAG, "remove dead alarms; rebatching");
             }
             rebatchAllAlarmsLocked(true);
             rescheduleKernelAlarmsLocked();
