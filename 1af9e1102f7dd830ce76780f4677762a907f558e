@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ea2ac7d0_8f77a25a",
+        "filename": "services/core/java/com/android/server/input/InputManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1790,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2019-09-20T11:44:07Z",
+      "side": 1,
+      "message": "nit:\n\n  AudioManager audioManager \u003d mContext.getSystemService(AudioManager.class);",
+      "range": {
+        "startLine": 1790,
+        "startChar": 0,
+        "endLine": 1790,
+        "endChar": 39
+      },
+      "revId": "1af9e1102f7dd830ce76780f4677762a907f558e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
