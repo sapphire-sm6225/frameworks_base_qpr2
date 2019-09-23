@@ -278,6 +278,7 @@ java_library {
         "android.hardware.vibrator-V1.3-java",
         "android.hardware.wifi-V1.0-java-constants",
         "devicepolicyprotosnano",
+        "int-def-test",
 
         "com.android.sysprop.apex",
         "PlatformProperties",
@@ -1294,6 +1295,14 @@ droiddoc {
     args: framework_docs_only_args +
         " -referenceonly " +
         " -title \"Android SDK - Including hidden APIs.\"",
+}
+
+java_library_static {
+    name: "annotation.stubs",
+    sdk_version: "core_current",
+    srcs: [
+        "core/java/android/annotation/IntDef.java",
+    ],
 }
 
 droidstubs {
