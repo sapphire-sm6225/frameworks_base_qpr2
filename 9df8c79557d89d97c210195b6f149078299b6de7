@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "995828d4_edee9900",
+        "filename": "core/java/android/animation/ObjectAnimator.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 995,
+      "author": {
+        "id": 1044446
+      },
+      "writtenOn": "2019-09-25T16:21:23Z",
+      "side": 1,
+      "message": "Returns {@code true} if ... or {@code false} otherwise.",
+      "range": {
+        "startLine": 995,
+        "startChar": 7,
+        "endLine": 995,
+        "endChar": 47
+      },
+      "revId": "9df8c79557d89d97c210195b6f149078299b6de7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
