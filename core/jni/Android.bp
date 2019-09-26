@@ -31,6 +31,8 @@ cc_library_shared {
 
     cppflags: ["-Wno-conversion-null"],
 
+    ldflags: ["-rdynamic"],
+
     srcs: [
         "AndroidRuntime.cpp",
         "com_android_internal_content_NativeLibraryHelper.cpp",
