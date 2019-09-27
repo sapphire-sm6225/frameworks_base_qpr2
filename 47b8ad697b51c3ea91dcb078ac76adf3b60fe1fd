@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "09c6664d_45f83798",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-09-27T08:50:20Z",
+      "side": 1,
+      "message": "question: looks like all timeouts below are with purpose, then what is this timeout for?",
+      "range": {
+        "startLine": 260,
+        "startChar": 29,
+        "endLine": 260,
+        "endChar": 39
+      },
+      "revId": "47b8ad697b51c3ea91dcb078ac76adf3b60fe1fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d946aecc_15015c73",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-09-27T08:50:20Z",
+      "side": 1,
+      "message": "question: do we know how time is actually spended for the slow cases?",
+      "range": {
+        "startLine": 267,
+        "startChar": 56,
+        "endLine": 267,
+        "endChar": 59
+      },
+      "revId": "47b8ad697b51c3ea91dcb078ac76adf3b60fe1fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
