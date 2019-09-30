@@ -143,7 +143,7 @@ public class LocalBluetoothProfileManager {
         addProfile(mHidProfile, HidProfile.NAME,
                 BluetoothHidHost.ACTION_CONNECTION_STATE_CHANGED);
 
-        mPanProfile = new PanProfile(context, mLocalAdapter);
+        mPanProfile = new PanProfile(context, mLocalAdapter, mDeviceManager, this);
         addPanProfile(mPanProfile, PanProfile.NAME,
                 BluetoothPan.ACTION_CONNECTION_STATE_CHANGED);
 
@@ -165,7 +165,7 @@ public class LocalBluetoothProfileManager {
         //Create PBAP server profile
         if(DEBUG) Log.d(TAG, "Adding local PBAP profile");
 
-        mPbapProfile = new PbapServerProfile(context);
+        mPbapProfile = new PbapServerProfile(context, mLocalAdapter, mDeviceManager, this);
         addProfile(mPbapProfile, PbapServerProfile.NAME,
              BluetoothPbap.ACTION_CONNECTION_STATE_CHANGED);
 
