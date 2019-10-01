@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1a5e7036_b456a0a2",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-10-01T06:25:17Z",
+      "side": 1,
+      "message": "IIUC it is not true to always use it whenever we are using condVar.\nMaybe we should name it based on the source of it?\nHow about NA(NetworkAgent)_TIMEOUT_MS or something else for both of them?",
+      "range": {
+        "startLine": 261,
+        "startChar": 29,
+        "endLine": 261,
+        "endChar": 47
+      },
+      "revId": "51ae120cfaf78fd5e0bcbabf7166f684b485dfd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
