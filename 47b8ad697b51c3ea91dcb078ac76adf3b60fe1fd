@@ -141,6 +141,30 @@
       "revId": "47b8ad697b51c3ea91dcb078ac76adf3b60fe1fd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6a5e223a_413822cd",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-10-01T05:53:18Z",
+      "side": 1,
+      "message": "Sorry for my english, I was asking the wrong question.\nMy question is how do we know 250 will decrease flakiness instead of longer value or shorter value.\nJust for curiosity, it is fine if we just guess it.",
+      "parentUuid": "f357cc80_47efcc86",
+      "range": {
+        "startLine": 267,
+        "startChar": 56,
+        "endLine": 267,
+        "endChar": 59
+      },
+      "revId": "47b8ad697b51c3ea91dcb078ac76adf3b60fe1fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
