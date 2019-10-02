@@ -189,6 +189,30 @@
       "revId": "47b8ad697b51c3ea91dcb078ac76adf3b60fe1fd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7eb98ed6_5a9531b2",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-10-02T02:39:46Z",
+      "side": 1,
+      "message": "Also if it turns out this does not have any measurable impact on flakiness at all, then it\u0027s a good indication that my explanation for the flakiness is wrong and we need to think again.",
+      "parentUuid": "9e38d96a_09041246",
+      "range": {
+        "startLine": 267,
+        "startChar": 56,
+        "endLine": 267,
+        "endChar": 59
+      },
+      "revId": "47b8ad697b51c3ea91dcb078ac76adf3b60fe1fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
