@@ -7415,7 +7415,13 @@ message MetricsEvent {
     SETTINGS_GESTURE_NAV_BACK_SENSITIVITY_DLG = 1748;
 
     // ---- End Q Constants, all Q constants go above this line ----
+    // OPEN: Settings > Developer Options > Platform Compat
+    // CATEGORY: SETTINGS
+    // OS: R
+    SETTINGS_PLATFORM_COMPAT_DASHBOARD = 1804;
+
     // Add new aosp constants above this line.
     // END OF AOSP CONSTANTS
+
   }
 }
