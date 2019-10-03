@@ -483,9 +483,10 @@ class PackageManagerShellCommand extends ShellCommand {
      * @param pckg
      */
     private int displayPackageFilePath(String pckg, int userId) throws RemoteException {
+        final PrintWriter pw = getOutPrintWriter();
         PackageInfo info = mInterface.getPackageInfo(pckg, 0, userId);
+
         if (info != null && info.applicationInfo != null) {
-            final PrintWriter pw = getOutPrintWriter();
             pw.print("package:");
             pw.println(info.applicationInfo.sourceDir);
             if (!ArrayUtils.isEmpty(info.applicationInfo.splitSourceDirs)) {
@@ -495,6 +496,24 @@ class PackageManagerShellCommand extends ShellCommand {
                 }
             }
             return 0;
+        } else {
+            final int getApexFlags =
+                    PackageManager.MATCH_APEX | PackageManager.MATCH_UNINSTALLED_PACKAGES;
+            @SuppressWarnings("unchecked") final ParceledListSlice<PackageInfo> slice = mInterface
+                .getInstalledPackages(getApexFlags, userId);
+
+            for (PackageInfo pi : slice.getList()) {
+                if (pi.packageName.equals(pckg)) {
+                    info = pi;
+                    break;
+                }
+            }
+
+            if (info != null && info.applicationInfo != null) {
+                pw.print("package:");
+                pw.println(info.applicationInfo.sourceDir);
+                return 0;
+            }
         }
         return 1;
     }
