@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "58a1a704_31f779df",
+        "filename": "mime/java/android/content/type/DefaultMimeMapFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2019-10-08T18:28:08Z",
+      "side": 1,
+      "message": "I thought one of the reasons for the vendor file was to allow easy extension by vendors. Not true now?",
+      "range": {
+        "startLine": 66,
+        "startChar": 47,
+        "endLine": 66,
+        "endChar": 55
+      },
+      "revId": "4f0778eddf45b2151570fabddf2fca640ce71638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
