@@ -22,6 +22,30 @@
       "revId": "4f0778eddf45b2151570fabddf2fca640ce71638",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "628a4b5b_320fd67f",
+        "filename": "mime/java/android/content/type/DefaultMimeMapFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-10-08T18:54:55Z",
+      "side": 1,
+      "message": "Good point, this change will actually make it more difficult if and when the data files move into a Mainline Module because at that point, we\u0027d have to extract a vendor.mime.types file out again.\n\nRight now, it doesn\u0027t matter because vendors would build from sources and so their changes to vendor.mime.types would be built into combined.mime.types. But, in order to not regress on our ability in future to turn this into a Mainline Module and still have a vendor.mime.types that lives outside of that module, I will change this CL to still load vendor.mime.types separately (I\u0027ll still minimize it, though).\n\nStay tuned. I plan to update this CL in the next couple of days to address this.",
+      "parentUuid": "58a1a704_31f779df",
+      "range": {
+        "startLine": 66,
+        "startChar": 47,
+        "endLine": 66,
+        "endChar": 55
+      },
+      "revId": "4f0778eddf45b2151570fabddf2fca640ce71638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
