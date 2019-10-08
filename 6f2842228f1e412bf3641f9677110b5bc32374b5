@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9431e076_131c2c80",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1180,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-10-08T10:32:46Z",
+      "side": 1,
+      "message": "Why ForPac? Is this PAC-specific?",
+      "range": {
+        "startLine": 1180,
+        "startChar": 24,
+        "endLine": 1180,
+        "endChar": 30
+      },
+      "revId": "6f2842228f1e412bf3641f9677110b5bc32374b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "91dac739_72193aef",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5773,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-10-08T10:32:46Z",
+      "side": 1,
+      "message": "Nit: move this to just after the wifi network connects?",
+      "range": {
+        "startLine": 5773,
+        "startChar": 0,
+        "endLine": 5773,
+        "endChar": 75
+      },
+      "revId": "6f2842228f1e412bf3641f9677110b5bc32374b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1e4bacc5_ddadb219",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5806,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-10-08T10:32:46Z",
+      "side": 1,
+      "message": "Can you also add tests here for what happens when wifi ceases to be the default network? I would expect that the default proxy should become null and the proxy in the wifi and cellular LinkProperties will be unaffected. But I don\u0027t understand the code well enough to say for sure.",
+      "range": {
+        "startLine": 5806,
+        "startChar": 8,
+        "endLine": 5806,
+        "endChar": 57
+      },
+      "revId": "6f2842228f1e412bf3641f9677110b5bc32374b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
