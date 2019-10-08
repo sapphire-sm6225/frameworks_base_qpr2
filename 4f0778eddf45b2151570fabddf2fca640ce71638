@@ -46,6 +46,30 @@
       "revId": "4f0778eddf45b2151570fabddf2fca640ce71638",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d696ce88_7ba6cc4f",
+        "filename": "mime/java/android/content/type/DefaultMimeMapFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-10-08T20:00:23Z",
+      "side": 1,
+      "message": "Done now, and re-tested.",
+      "parentUuid": "628a4b5b_320fd67f",
+      "range": {
+        "startLine": 66,
+        "startChar": 47,
+        "endLine": 66,
+        "endChar": 55
+      },
+      "revId": "4f0778eddf45b2151570fabddf2fca640ce71638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
