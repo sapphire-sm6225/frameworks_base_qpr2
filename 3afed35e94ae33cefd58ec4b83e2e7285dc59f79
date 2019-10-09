@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4e27e210_2056e41b",
+        "filename": "services/core/java/com/android/server/AlarmManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1496,
+      "author": {
+        "id": 1241863
+      },
+      "writtenOn": "2019-10-09T00:04:38Z",
+      "side": 1,
+      "message": "I could not find fixTypeIfAuto() when grepping in Pi or Q. Can you help clarify where it is or upstream the code for the function?",
+      "range": {
+        "startLine": 1496,
+        "startChar": 0,
+        "endLine": 1496,
+        "endChar": 35
+      },
+      "revId": "3afed35e94ae33cefd58ec4b83e2e7285dc59f79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
