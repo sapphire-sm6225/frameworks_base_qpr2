@@ -16,6 +16,24 @@
       "revId": "0549e43f1d50d3945d29c65f89e539990752fa1d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0888f4a3_6cc5ef05",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1023,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2019-11-05T11:01:14Z",
+      "side": 0,
+      "message": "We are. I ran the following:\n\nfind out/soong/.intermediates/frameworks/base/api-stubs-docs -name \\*.java | xargs grep RecentlyN\n\nAnd the tail of its output (so not all usages) was:\n\nout/soong/.intermediates/frameworks/base/api-stubs-docs/android_common/stubsDir/java/util/concurrent/ConcurrentHashMap.java:@androidx.annotation.RecentlyNonNull\nout/soong/.intermediates/frameworks/base/api-stubs-docs/android_common/stubsDir/java/util/concurrent/ConcurrentHashMap.java:public final boolean retainAll(@androidx.annotation.RecentlyNonNull java.util.Collection\u003c?\u003e c) { throw new RuntimeException(\"Stub!\"); }\nout/soong/.intermediates/frameworks/base/api-stubs-docs/android_common/stubsDir/java/security/MessageDigest.java:@androidx.annotation.RecentlyNonNull\nout/soong/.intermediates/frameworks/base/api-stubs-docs/android_common/stubsDir/java/text/NumberFormat.java:@androidx.annotation.RecentlyNonNull\nout/soong/.intermediates/frameworks/base/api-stubs-docs/android_common/stubsDir/java/text/NumberFormat.java:@androidx.annotation.RecentlyNonNull\nout/soong/.intermediates/frameworks/base/api-stubs-docs/android_common/stubsDir/java/text/DateFormat.java:@androidx.annotation.RecentlyNonNull\nout/soong/.intermediates/frameworks/base/api-stubs-docs/android_common/stubsDir/java/text/DateFormat.java:@androidx.annotation.RecentlyNonNull\n\nThe N... annotations are still being replaced with RecentlyN... if they were not previously annotated. This change simply stops metalava from trying to add the same set of N... annotations that have already been added elsewhere.",
+      "parentUuid": "27b2235c_85ffc7da",
+      "revId": "0549e43f1d50d3945d29c65f89e539990752fa1d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
