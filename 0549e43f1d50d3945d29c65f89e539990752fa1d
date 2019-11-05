@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "27b2235c_85ffc7da",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1023,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2019-11-05T10:47:39Z",
+      "side": 0,
+      "message": "Could you check if you\u0027re still emiting @RecentlyNullable/Nonnull for JDK methods that weren\u0027t annotated in the last released API level? (or is that not desired anymore?)",
+      "revId": "0549e43f1d50d3945d29c65f89e539990752fa1d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
