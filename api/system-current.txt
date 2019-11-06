@@ -958,6 +958,18 @@ package android.app.backup {
 
 }
 
+package android.app.compat {
+
+  public class AppCompatibilityChangesFramework {
+    ctor public AppCompatibilityChangesFramework();
+    method public static boolean isChangeEnabled(long);
+    method public static boolean isChangeEnabled(long, android.content.pm.ApplicationInfo, boolean);
+    method public static boolean isChangeEnabled(long, String, int, boolean);
+    method public static boolean isChangeEnabled(long, int, boolean);
+  }
+
+}
+
 package android.app.contentsuggestions {
 
   public final class ClassificationsRequest implements android.os.Parcelable {
