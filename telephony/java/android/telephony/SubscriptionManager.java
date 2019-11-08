@@ -3202,13 +3202,12 @@ public class SubscriptionManager {
     }
 
     /**
-     * Get active data subscription id.
+     * Get currently active data subscription id. This may be different from
+     * getDefaultDataSubscriptionId(). Eg. Opportunistics data
+     *
      * See {@link PhoneStateListener#onActiveDataSubscriptionIdChanged(int)} for the details.
      *
      * @return Active data subscription id
-     *
-     * //TODO: Refactor this API in b/134702460
-     * @hide
      */
     public static int getActiveDataSubscriptionId() {
         try {
