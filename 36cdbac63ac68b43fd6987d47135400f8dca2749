@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "460c7b86_5f7e96d6",
+        "filename": "packages/SettingsProvider/src/com/android/providers/settings/SettingsProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1385031
+      },
+      "writtenOn": "2019-11-12T17:20:27Z",
+      "side": 1,
+      "message": "Settings.System.SOUND_EFFECTS_ENABLED",
+      "range": {
+        "startLine": 446,
+        "startChar": 32,
+        "endLine": 446,
+        "endChar": 50
+      },
+      "revId": "36cdbac63ac68b43fd6987d47135400f8dca2749",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
