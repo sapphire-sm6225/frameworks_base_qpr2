@@ -64,7 +64,7 @@ public class CloseImeWindowToHomeTest extends NonRotationTestBase {
 
     @Test
     public void checkVisibility_imeLayerBecomesInvisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer(IME_WINDOW_TITLE)
                 .then()
                 .hidesLayer(IME_WINDOW_TITLE)
@@ -73,7 +73,7 @@ public class CloseImeWindowToHomeTest extends NonRotationTestBase {
 
     @Test
     public void checkVisibility_imeAppLayerBecomesInvisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer(mTestApp.getPackage())
                 .then()
                 .hidesLayer(mTestApp.getPackage())

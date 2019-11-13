@@ -55,13 +55,13 @@ public class SplitScreenToLauncherTest extends FlickerTestBase {
     @Test
     public void checkCoveredRegion_noUncoveredRegions() {
         checkResults(result ->
-                LayersTraceSubject.assertThat(result)
+                LayersTraceSubject.ignoreOrphansAssertThat(result)
                         .coversRegion(getDisplayBounds()).forAllEntries());
     }
 
     @Test
     public void checkVisibility_dividerLayerBecomesInVisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer(DOCKED_STACK_DIVIDER)
                 .then()
                 .hidesLayer(DOCKED_STACK_DIVIDER)
@@ -70,7 +70,7 @@ public class SplitScreenToLauncherTest extends FlickerTestBase {
 
     @Test
     public void checkVisibility_appLayerBecomesInVisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer(mTestApp.getPackage())
                 .then()
                 .hidesLayer(mTestApp.getPackage())

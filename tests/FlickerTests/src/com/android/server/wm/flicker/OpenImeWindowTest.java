@@ -64,7 +64,7 @@ public class OpenImeWindowTest extends NonRotationTestBase {
 
     @Test
     public void checkVisibility_imeLayerBecomesVisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .hidesLayer(IME_WINDOW_TITLE)
                 .then()
                 .showsLayer(IME_WINDOW_TITLE)

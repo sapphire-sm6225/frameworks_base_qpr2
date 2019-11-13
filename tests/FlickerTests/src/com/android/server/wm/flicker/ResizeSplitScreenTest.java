@@ -71,21 +71,21 @@ public class ResizeSplitScreenTest extends NonRotationTestBase {
 
     @Test
     public void checkVisibility_topAppLayerIsAlwaysVisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer(sSimpleActivity)
                 .forAllEntries());
     }
 
     @Test
     public void checkVisibility_bottomAppLayerIsAlwaysVisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer(sImeActivity)
                 .forAllEntries());
     }
 
     @Test
     public void checkVisibility_dividerLayerIsAlwaysVisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer(DOCKED_STACK_DIVIDER)
                 .forAllEntries());
     }
@@ -109,11 +109,11 @@ public class ResizeSplitScreenTest extends NonRotationTestBase {
                     displayBounds.right,
                     displayBounds.bottom - getNavigationBarHeight());
 
-            LayersTraceSubject.assertThat(result)
+            LayersTraceSubject.ignoreOrphansAssertThat(result)
                     .hasVisibleRegion("SimpleActivity", startingTopAppBounds)
                     .inTheBeginning();
 
-            LayersTraceSubject.assertThat(result)
+            LayersTraceSubject.ignoreOrphansAssertThat(result)
                     .hasVisibleRegion("ImeActivity", startingBottomAppBounds)
                     .inTheBeginning();
         });
@@ -139,11 +139,11 @@ public class ResizeSplitScreenTest extends NonRotationTestBase {
                     displayBounds.right,
                     displayBounds.bottom - getNavigationBarHeight());
 
-            LayersTraceSubject.assertThat(result)
+            LayersTraceSubject.ignoreOrphansAssertThat(result)
                     .hasVisibleRegion(sSimpleActivity, startingTopAppBounds)
                     .atTheEnd();
 
-            LayersTraceSubject.assertThat(result)
+            LayersTraceSubject.ignoreOrphansAssertThat(result)
                     .hasVisibleRegion(sImeActivity, startingBottomAppBounds)
                     .atTheEnd();
         });

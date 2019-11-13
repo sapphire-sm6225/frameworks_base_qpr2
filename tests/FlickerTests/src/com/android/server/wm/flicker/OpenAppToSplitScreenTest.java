@@ -72,25 +72,25 @@ public class OpenAppToSplitScreenTest extends FlickerTestBase {
     @Test
     public void checkCoveredRegion_noUncoveredRegions() {
         checkResults(result ->
-                LayersTraceSubject.assertThat(result)
+                LayersTraceSubject.ignoreOrphansAssertThat(result)
                         .coversRegion(getDisplayBounds()).forAllEntries());
     }
 
     @Test
     public void checkVisibility_navBarLayerIsAlwaysVisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer(NAVIGATION_BAR_WINDOW_TITLE).forAllEntries());
     }
 
     @Test
     public void checkVisibility_statusBarLayerIsAlwaysVisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer(STATUS_BAR_WINDOW_TITLE).forAllEntries());
     }
 
     @Test
     public void checkVisibility_dividerLayerBecomesVisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .hidesLayer(DOCKED_STACK_DIVIDER)
                 .then()
                 .showsLayer(DOCKED_STACK_DIVIDER)

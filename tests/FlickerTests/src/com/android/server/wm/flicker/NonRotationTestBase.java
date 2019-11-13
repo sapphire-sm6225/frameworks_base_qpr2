@@ -58,7 +58,7 @@ public abstract class NonRotationTestBase extends FlickerTestBase {
     @Test
     public void checkCoveredRegion_noUncoveredRegions() {
         Rect displayBounds = getDisplayBounds(mBeginRotation);
-        checkResults(result -> LayersTraceSubject.assertThat(result).coversRegion(
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result).coversRegion(
                 displayBounds).forAllEntries());
     }
 
@@ -66,7 +66,7 @@ public abstract class NonRotationTestBase extends FlickerTestBase {
     @Ignore("Waiting bug feedback")
     @Test
     public void checkVisibility_navBarLayerIsAlwaysVisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer(NAVIGATION_BAR_WINDOW_TITLE).forAllEntries());
     }
 
@@ -74,7 +74,7 @@ public abstract class NonRotationTestBase extends FlickerTestBase {
     @Ignore("Waiting bug feedback")
     @Test
     public void checkVisibility_statusBarLayerIsAlwaysVisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer(STATUS_BAR_WINDOW_TITLE).forAllEntries());
     }
 }

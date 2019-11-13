@@ -76,7 +76,7 @@ public class OpenAppWarmTest extends NonRotationTestBase {
 
     @Test
     public void checkVisibility_wallpaperLayerBecomesInvisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer("Wallpaper")
                 .then()
                 .hidesLayer("Wallpaper")

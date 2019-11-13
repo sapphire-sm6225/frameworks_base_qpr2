@@ -106,10 +106,10 @@ public class ChangeAppRotationTest extends FlickerTestBase {
         Rect startingPos = getNavigationBarPosition(mBeginRotation);
         Rect endingPos = getNavigationBarPosition(mEndRotation);
         checkResults(result -> {
-                    LayersTraceSubject.assertThat(result)
+                    LayersTraceSubject.ignoreOrphansAssertThat(result)
                             .hasVisibleRegion(NAVIGATION_BAR_WINDOW_TITLE, startingPos)
                             .inTheBeginning();
-                    LayersTraceSubject.assertThat(result)
+                    LayersTraceSubject.ignoreOrphansAssertThat(result)
                             .hasVisibleRegion(NAVIGATION_BAR_WINDOW_TITLE, endingPos).atTheEnd();
                 }
         );
@@ -121,9 +121,9 @@ public class ChangeAppRotationTest extends FlickerTestBase {
         Rect endingPos = getAppPosition(mEndRotation);
         Log.e(TAG, "startingPos=" + startingPos + " endingPos=" + endingPos);
         checkResults(result -> {
-                    LayersTraceSubject.assertThat(result)
+                    LayersTraceSubject.ignoreOrphansAssertThat(result)
                             .hasVisibleRegion(mTestApp.getPackage(), startingPos).inTheBeginning();
-                    LayersTraceSubject.assertThat(result)
+                    LayersTraceSubject.ignoreOrphansAssertThat(result)
                             .hasVisibleRegion(mTestApp.getPackage(), endingPos).atTheEnd();
                 }
         );
@@ -134,10 +134,10 @@ public class ChangeAppRotationTest extends FlickerTestBase {
         Rect startingPos = getStatusBarPosition(mBeginRotation);
         Rect endingPos = getStatusBarPosition(mEndRotation);
         checkResults(result -> {
-                    LayersTraceSubject.assertThat(result)
+                    LayersTraceSubject.ignoreOrphansAssertThat(result)
                             .hasVisibleRegion(STATUS_BAR_WINDOW_TITLE, startingPos)
                             .inTheBeginning();
-                    LayersTraceSubject.assertThat(result)
+                    LayersTraceSubject.ignoreOrphansAssertThat(result)
                             .hasVisibleRegion(STATUS_BAR_WINDOW_TITLE, endingPos).atTheEnd();
                 }
         );
@@ -147,7 +147,7 @@ public class ChangeAppRotationTest extends FlickerTestBase {
     @Ignore("Waiting bug feedback")
     @Test
     public void checkVisibility_navBarLayerIsAlwaysVisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer(NAVIGATION_BAR_WINDOW_TITLE).forAllEntries());
     }
 
@@ -155,7 +155,7 @@ public class ChangeAppRotationTest extends FlickerTestBase {
     @Ignore("Waiting bug feedback")
     @Test
     public void checkVisibility_statusBarLayerIsAlwaysVisible() {
-        checkResults(result -> LayersTraceSubject.assertThat(result)
+        checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                 .showsLayer(STATUS_BAR_WINDOW_TITLE).forAllEntries());
     }
 }

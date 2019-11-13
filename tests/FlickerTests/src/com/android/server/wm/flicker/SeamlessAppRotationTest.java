@@ -122,14 +122,14 @@ public class SeamlessAppRotationTest extends FlickerTestBase {
         Rect startingPos = getNavigationBarPosition(mBeginRotation);
         Rect endingPos = getNavigationBarPosition(mEndRotation);
         if (startingPos.equals(endingPos)) {
-            checkResults(result -> LayersTraceSubject.assertThat(result)
+            checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                     .hasVisibleRegion(NAVIGATION_BAR_WINDOW_TITLE, startingPos)
                     .forAllEntries());
         } else {
-            checkResults(result -> LayersTraceSubject.assertThat(result)
+            checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                     .hasVisibleRegion(NAVIGATION_BAR_WINDOW_TITLE, startingPos)
                     .inTheBeginning());
-            checkResults(result -> LayersTraceSubject.assertThat(result)
+            checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                     .hasVisibleRegion(NAVIGATION_BAR_WINDOW_TITLE, endingPos)
                     .atTheEnd());
         }
@@ -140,11 +140,11 @@ public class SeamlessAppRotationTest extends FlickerTestBase {
         Rect startingPos = getAppPosition(mBeginRotation);
         Rect endingPos = getAppPosition(mEndRotation);
         if (startingPos.equals(endingPos)) {
-            checkResults(result -> LayersTraceSubject.assertThat(result)
+            checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                     .hasVisibleRegion(mIntent.getComponent().getPackageName(), startingPos)
                     .forAllEntries());
         } else {
-            checkResults(result -> LayersTraceSubject.assertThat(result)
+            checkResults(result -> LayersTraceSubject.ignoreOrphansAssertThat(result)
                     .hasVisibleRegion(mIntent.getComponent().getPackageName(), startingPos)
                     .then()
                     .hasVisibleRegion(mIntent.getComponent().getPackageName(), endingPos)
@@ -158,12 +158,12 @@ public class SeamlessAppRotationTest extends FlickerTestBase {
         Rect endingBounds = getDisplayBounds(mEndRotation);
         if (startingBounds.equals(endingBounds)) {
             checkResults(result ->
-                    LayersTraceSubject.assertThat(result)
+                    LayersTraceSubject.ignoreOrphansAssertThat(result)
                             .coversRegion(startingBounds)
                             .forAllEntries());
         } else {
             checkResults(result ->
-                    LayersTraceSubject.assertThat(result)
+                    LayersTraceSubject.ignoreOrphansAssertThat(result)
                             .coversRegion(startingBounds)
                             .then()
                             .coversRegion(endingBounds)
