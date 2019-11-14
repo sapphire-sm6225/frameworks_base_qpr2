@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e6b62a87_2f779bf5",
+        "filename": "api/system-current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 4345,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-11-14T09:55:14Z",
+      "side": 1,
+      "message": "As this is not a manager in the sense that the linter calls it, we should rename this class to reflect this.\n\nMaybe we just want to make openIkeSession the constructor of the IkeSession class, or a static method thereof.",
+      "range": {
+        "startLine": 4345,
+        "startChar": 21,
+        "endLine": 4345,
+        "endChar": 31
+      },
+      "revId": "5ce98eb5360e08c37306bc14130d1acbc5677926",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
