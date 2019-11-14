@@ -46,6 +46,30 @@
       "revId": "36cdbac63ac68b43fd6987d47135400f8dca2749",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9aa5cfd3_3626179e",
+        "filename": "packages/SettingsProvider/src/com/android/providers/settings/SettingsProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1418656
+      },
+      "writtenOn": "2019-11-14T05:03:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6bc66530_bab92951",
+      "range": {
+        "startLine": 446,
+        "startChar": 32,
+        "endLine": 446,
+        "endChar": 50
+      },
+      "revId": "36cdbac63ac68b43fd6987d47135400f8dca2749",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
