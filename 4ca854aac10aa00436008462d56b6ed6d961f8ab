@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "637a7638_801de545",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3510,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-11-14T09:28:10Z",
+      "side": 1,
+      "message": "This line should be removed because we don\u0027t refer to oldScore anymore.",
+      "range": {
+        "startLine": 3510,
+        "startChar": 12,
+        "endLine": 3510,
+        "endChar": 49
+      },
+      "revId": "4ca854aac10aa00436008462d56b6ed6d961f8ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f212a9d0_0f63b036",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3585,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2019-11-14T09:28:10Z",
+      "side": 1,
+      "message": "Ditto.",
+      "range": {
+        "startLine": 3585,
+        "startChar": 12,
+        "endLine": 3585,
+        "endChar": 49
+      },
+      "revId": "4ca854aac10aa00436008462d56b6ed6d961f8ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
