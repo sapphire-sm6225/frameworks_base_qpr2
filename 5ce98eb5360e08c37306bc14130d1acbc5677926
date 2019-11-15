@@ -22,6 +22,30 @@
       "revId": "5ce98eb5360e08c37306bc14130d1acbc5677926",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "45411c2f_444fcb9e",
+        "filename": "api/system-current.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 4345,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2019-11-15T00:53:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e6b62a87_2f779bf5",
+      "range": {
+        "startLine": 4345,
+        "startChar": 21,
+        "endLine": 4345,
+        "endChar": 31
+      },
+      "revId": "5ce98eb5360e08c37306bc14130d1acbc5677926",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
