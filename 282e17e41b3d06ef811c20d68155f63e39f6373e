@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fc126fd1_8f165e9d",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-11-25T09:03:38Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 451,
+        "startChar": 12,
+        "endLine": 451,
+        "endChar": 20
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "439250b2_a4dc0fe7",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 475,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-11-25T09:03:38Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 475,
+        "startChar": 12,
+        "endLine": 475,
+        "endChar": 23
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c8afd040_bc1dce4f",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 595,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-11-25T09:03:38Z",
+      "side": 1,
+      "message": "Why change the error into a warning ? Is this expected to happen and known to be harmless ?",
+      "range": {
+        "startLine": 595,
+        "startChar": 21,
+        "endLine": 595,
+        "endChar": 22
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "39a1e31f_2c674907",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 622,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-11-25T09:03:38Z",
+      "side": 1,
+      "message": "Is it a good idea to do this if networkAddInterface failed ?",
+      "range": {
+        "startLine": 622,
+        "startChar": 20,
+        "endLine": 622,
+        "endChar": 85
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c276d10_412c15ff",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 777,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-11-25T09:03:38Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 777,
+        "startChar": 16,
+        "endLine": 777,
+        "endChar": 25
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9074e316_441969c0",
+        "filename": "services/net/java/android/net/shared/RouteUtils.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-11-25T09:03:38Z",
+      "side": 1,
+      "message": "This is a bit confusing because we usually use this to explain the name of the argument. This looks like it\u0027s passing false to a \"remove\" argument.\n\nThe original code had a REMOVE \u003d false and an ADD \u003d true constant, could we do this instead ?",
+      "range": {
+        "startLine": 77,
+        "startChar": 42,
+        "endLine": 77,
+        "endChar": 48
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ef9e4c9c_223b2602",
+        "filename": "services/net/java/android/net/shared/RouteUtils.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-11-25T09:03:38Z",
+      "side": 1,
+      "message": "This used to check NETWORK_STACK (or CONNECTIVITY_INTERNAL before Paul\u0027s commit). I agree it is much better to check the permissions right at the call site and to remove it from here, but did you check that all code paths ending here have the appropriate permission check ?",
+      "range": {
+        "startLine": 87,
+        "startChar": 23,
+        "endLine": 87,
+        "endChar": 34
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
