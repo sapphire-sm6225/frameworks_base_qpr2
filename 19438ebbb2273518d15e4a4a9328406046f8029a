@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3bcef6b7_ab120826",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-11-27T02:26:17Z",
+      "side": 1,
+      "message": "nit: maybe add message to say this is clean cherry-pick from ag/9544228\nno strong opinion.",
+      "revId": "19438ebbb2273518d15e4a4a9328406046f8029a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
