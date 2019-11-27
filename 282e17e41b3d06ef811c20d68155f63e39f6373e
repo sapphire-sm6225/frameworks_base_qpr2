@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2fe05dc6_acf7a64a",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-11-27T03:49:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc126fd1_8f165e9d",
+      "range": {
+        "startLine": 451,
+        "startChar": 12,
+        "endLine": 451,
+        "endChar": 20
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "439250b2_a4dc0fe7",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 7
@@ -45,6 +69,30 @@
       "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db888a0b_6018a1f7",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 475,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-11-27T03:49:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "439250b2_a4dc0fe7",
+      "range": {
+        "startLine": 475,
+        "startChar": 12,
+        "endLine": 475,
+        "endChar": 23
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "08ba6519_daf23907",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 595,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-11-27T03:49:55Z",
+      "side": 1,
+      "message": "Hmm, maybe back to error. Sometimes it is harmless because this just happen after interface down, but it is not always harmless.",
+      "parentUuid": "c8afd040_bc1dce4f",
+      "range": {
+        "startLine": 595,
+        "startChar": 21,
+        "endLine": 595,
+        "endChar": 22
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "39a1e31f_2c674907",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 7
@@ -91,6 +163,30 @@
       "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "807c91fd_83a5fcb5",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 622,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-11-27T03:49:55Z",
+      "side": 1,
+      "message": "Yes, networkAddInterface should already be successful at l.773. For currently flow networkAddInterface here seems redundant. \nSince I don\u0027t have resource to do more test about this, just want to keep it here in case I miss something.",
+      "parentUuid": "39a1e31f_2c674907",
+      "range": {
+        "startLine": 622,
+        "startChar": 20,
+        "endLine": 622,
+        "endChar": 85
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "f8217516_062c4a99",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 777,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-11-27T03:49:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c276d10_412c15ff",
+      "range": {
+        "startLine": 777,
+        "startChar": 16,
+        "endLine": 777,
+        "endChar": 25
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9074e316_441969c0",
         "filename": "services/net/java/android/net/shared/RouteUtils.java",
         "patchSetId": 7
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "b1b2200e_455866bb",
+        "filename": "services/net/java/android/net/shared/RouteUtils.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-11-27T03:49:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9074e316_441969c0",
+      "range": {
+        "startLine": 77,
+        "startChar": 42,
+        "endLine": 77,
+        "endChar": 48
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ef9e4c9c_223b2602",
         "filename": "services/net/java/android/net/shared/RouteUtils.java",
         "patchSetId": 7
@@ -151,6 +295,30 @@
       "writtenOn": "2019-11-25T09:03:38Z",
       "side": 1,
       "message": "This used to check NETWORK_STACK (or CONNECTIVITY_INTERNAL before Paul\u0027s commit). I agree it is much better to check the permissions right at the call site and to remove it from here, but did you check that all code paths ending here have the appropriate permission check ?",
+      "range": {
+        "startLine": 87,
+        "startChar": 23,
+        "endLine": 87,
+        "endChar": 34
+      },
+      "revId": "282e17e41b3d06ef811c20d68155f63e39f6373e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d68b116b_d737abe0",
+        "filename": "services/net/java/android/net/shared/RouteUtils.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-11-27T03:49:55Z",
+      "side": 1,
+      "message": "Ohh, thanks for catching this. Should add permission check to NetworkManagmentService.",
+      "parentUuid": "ef9e4c9c_223b2602",
       "range": {
         "startLine": 87,
         "startChar": 23,
