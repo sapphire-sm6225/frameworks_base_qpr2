@@ -653,6 +653,7 @@ public final class SystemServer {
         // possibly others in the future. b/135010838.
         traceBeginAndSlog("PlatformCompat");
         PlatformCompat platformCompat = new PlatformCompat(mSystemContext);
+        platformCompat.initConfig();
         ServiceManager.addService(Context.PLATFORM_COMPAT_SERVICE, platformCompat);
         ServiceManager.addService(Context.PLATFORM_COMPAT_NATIVE_SERVICE,
                 new PlatformCompatNative(platformCompat));
