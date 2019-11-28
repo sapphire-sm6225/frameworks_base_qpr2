@@ -15,7 +15,9 @@
 apex {
     name: "com.android.sdkinfo",
     manifest: "manifest.json",
+    binaries: [ "derive_sdk" ],
     java_libs: [ "framework-sdkinfo" ],
+    prebuilts: [ "com.android.sdkinfo.ldconfig" ],
     key: "com.android.sdkinfo.key",
     certificate: ":com.android.sdkinfo.certificate",
 }
@@ -29,4 +31,11 @@ apex_key {
 android_app_certificate {
     name: "com.android.sdkinfo.certificate",
     certificate: "com.android.sdkinfo",
+}
+
+prebuilt_etc {
+    name: "com.android.sdkinfo.ldconfig",
+    src: "ld.config.txt",
+    filename: "ld.config.txt",
+    installable: false,
 }
