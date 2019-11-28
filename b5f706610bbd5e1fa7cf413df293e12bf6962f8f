@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3da86115_54f52e23",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-11-28T04:23:48Z",
+      "side": 1,
+      "message": "Can you file a bug to figure out what the final API should be for Tethering to talk to netd ?\nAs I understand the latest discussions are that stable AIDL should not be used directly across the module boundary, unless there is a review process in place for that API.\nCurrently the review process is being worked on; we\u0027ll need to take  decision for INetd before API freeze on whether that API can be approved, or if some kind of wrapper (like InterfaceController ?) is needed for calls to the native netd daemon.",
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9e57df8a_e3ee21b2",
+        "filename": "packages/Tethering/Android.bp",
+        "patchSetId": 9
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-11-28T04:23:48Z",
+      "side": 1,
+      "message": "Nit: srcs for consistency",
+      "range": {
+        "startLine": 23,
+        "startChar": 33,
+        "endLine": 23,
+        "endChar": 38
+      },
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "051e579d_26373e37",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-11-28T04:23:48Z",
+      "side": 1,
+      "message": "This looks error-prone, especially re-implementing the logic in setInterfaceUp, setInterfaceDown, ignoreInterfaceUpDownStatus, etc.\nInstead, could the logic move to InterfaceController ?",
+      "range": {
+        "startLine": 442,
+        "startChar": 18,
+        "endLine": 442,
+        "endChar": 46
+      },
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7fa1f9a7_0836f2ad",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-11-28T04:23:48Z",
+      "side": 1,
+      "message": "Nit: would interfaceFlags \u003d new ArraySet\u003c\u003e(ifcg.flags) work ?",
+      "range": {
+        "startLine": 451,
+        "startChar": 12,
+        "endLine": 452,
+        "endChar": 68
+      },
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c49444b4_4908cac8",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 781,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-11-28T04:23:48Z",
+      "side": 1,
+      "message": "Can this also be moved to InterfaceController ? Having this interface configuration logic in the middle of IpServer makes the code more complicated.",
+      "range": {
+        "startLine": 772,
+        "startChar": 15,
+        "endLine": 781,
+        "endChar": 78
+      },
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e6e52c1a_39c9f4db",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1248,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-11-28T04:23:48Z",
+      "side": 1,
+      "message": "Nit: can you add a constant ? (also for disable)",
+      "range": {
+        "startLine": 1248,
+        "startChar": 44,
+        "endLine": 1248,
+        "endChar": 55
+      },
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "490ccf52_a64e0bdc",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1356,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-11-28T04:23:48Z",
+      "side": 1,
+      "message": "This won\u0027t be accessible as system API. But maybe we can figure this out when deciding what to do about the API aspect of the INetd calls.",
+      "range": {
+        "startLine": 1356,
+        "startChar": 50,
+        "endLine": 1356,
+        "endChar": 63
+      },
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
