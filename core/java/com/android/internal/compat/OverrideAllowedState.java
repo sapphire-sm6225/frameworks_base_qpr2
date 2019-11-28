@@ -101,4 +101,19 @@ public final class OverrideAllowedState implements Parcelable {
             return new OverrideAllowedState[size];
         }
     };
+
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null) {
+            return false;
+        }
+        if (getClass() != obj.getClass()) {
+            return false;
+        }
+        OverrideAllowedState other = (OverrideAllowedState) obj;
+        return this.mState == other.mState;
+    }
 }
