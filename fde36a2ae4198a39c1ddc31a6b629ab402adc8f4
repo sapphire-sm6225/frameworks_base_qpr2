@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "04108f6a_5e114623",
+        "filename": "apex/sdk/framework/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2019-11-29T17:49:56Z",
+      "side": 1,
+      "message": "Can we call this framework-ext-sdk or something similar? I suspect a lot of people are going to find framework-sdk very confusing.",
+      "revId": "fde36a2ae4198a39c1ddc31a6b629ab402adc8f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
