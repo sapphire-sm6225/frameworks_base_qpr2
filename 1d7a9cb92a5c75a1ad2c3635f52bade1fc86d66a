@@ -16,6 +16,47 @@
       "revId": "1d7a9cb92a5c75a1ad2c3635f52bade1fc86d66a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c9b89e49_d5fda745",
+        "filename": "apex/sdkext/framework/java/android/os/ext/SdkExtensions.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2019-12-02T14:25:24Z",
+      "side": 1,
+      "message": "👍",
+      "parentUuid": "7e9031f0_54d01d6f",
+      "revId": "1d7a9cb92a5c75a1ad2c3635f52bade1fc86d66a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d6425c4b_8b880c0f",
+        "filename": "apex/sdkext/framework/tests/AndroidManifest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2019-12-02T14:25:24Z",
+      "side": 1,
+      "message": "nit: year",
+      "range": {
+        "startLine": 2,
+        "startChar": 19,
+        "endLine": 2,
+        "endChar": 23
+      },
+      "revId": "1d7a9cb92a5c75a1ad2c3635f52bade1fc86d66a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
