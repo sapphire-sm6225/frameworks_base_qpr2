@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "70befd13_7c41ce37",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-02T09:52:43Z",
+      "side": 1,
+      "message": "Ack, b/145491862",
+      "parentUuid": "3da86115_54f52e23",
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9e57df8a_e3ee21b2",
         "filename": "packages/Tethering/Android.bp",
         "patchSetId": 9
@@ -39,6 +57,30 @@
       "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03fbc0d1_f4ad678f",
+        "filename": "packages/Tethering/Android.bp",
+        "patchSetId": 9
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-02T09:52:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9e57df8a_e3ee21b2",
+      "range": {
+        "startLine": 23,
+        "startChar": 33,
+        "endLine": 23,
+        "endChar": 38
+      },
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "353efefe_e1c547f5",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-02T09:52:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "051e579d_26373e37",
+      "range": {
+        "startLine": 442,
+        "startChar": 18,
+        "endLine": 442,
+        "endChar": 46
+      },
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7fa1f9a7_0836f2ad",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 9
@@ -85,6 +151,30 @@
       "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6875ac8a_977732f2",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-02T09:52:43Z",
+      "side": 1,
+      "message": "Yes, thanks for suggestion.",
+      "parentUuid": "7fa1f9a7_0836f2ad",
+      "range": {
+        "startLine": 451,
+        "startChar": 12,
+        "endLine": 452,
+        "endChar": 68
+      },
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -111,6 +201,30 @@
     },
     {
       "key": {
+        "uuid": "e8f0e04b_09bf6c0a",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 781,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-02T09:52:43Z",
+      "side": 1,
+      "message": "Ack, replace InterfaceConfigurationParcel usage by InterfaceController. Other netd AIDL usage would be tracked by b/145491862",
+      "parentUuid": "c49444b4_4908cac8",
+      "range": {
+        "startLine": 772,
+        "startChar": 15,
+        "endLine": 781,
+        "endChar": 78
+      },
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e6e52c1a_39c9f4db",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
         "patchSetId": 9
@@ -134,6 +248,30 @@
     },
     {
       "key": {
+        "uuid": "2db78d49_747a64f2",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1248,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-02T09:52:43Z",
+      "side": 1,
+      "message": "Done, just pass Tethering.TAG as the name of requester to netd.",
+      "parentUuid": "e6e52c1a_39c9f4db",
+      "range": {
+        "startLine": 1248,
+        "startChar": 44,
+        "endLine": 1248,
+        "endChar": 55
+      },
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "490ccf52_a64e0bdc",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
         "patchSetId": 9
@@ -145,6 +283,30 @@
       "writtenOn": "2019-11-28T04:23:48Z",
       "side": 1,
       "message": "This won\u0027t be accessible as system API. But maybe we can figure this out when deciding what to do about the API aspect of the INetd calls.",
+      "range": {
+        "startLine": 1356,
+        "startChar": 50,
+        "endLine": 1356,
+        "endChar": 63
+      },
+      "revId": "b5f706610bbd5e1fa7cf413df293e12bf6962f8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b898fd2c_243bc2b5",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1356,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-02T09:52:43Z",
+      "side": 1,
+      "message": "Ack, already have b/144758139 for tracking.",
+      "parentUuid": "490ccf52_a64e0bdc",
       "range": {
         "startLine": 1356,
         "startChar": 50,
