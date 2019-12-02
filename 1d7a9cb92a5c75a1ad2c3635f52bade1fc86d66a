@@ -57,6 +57,30 @@
       "revId": "1d7a9cb92a5c75a1ad2c3635f52bade1fc86d66a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32d91c95_6fff58df",
+        "filename": "apex/sdkext/framework/tests/AndroidManifest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2019-12-02T17:24:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6425c4b_8b880c0f",
+      "range": {
+        "startLine": 2,
+        "startChar": 19,
+        "endLine": 2,
+        "endChar": 23
+      },
+      "revId": "1d7a9cb92a5c75a1ad2c3635f52bade1fc86d66a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
