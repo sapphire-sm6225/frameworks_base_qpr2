@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5302df55_bd1604a2",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 425,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-12-02T14:06:07Z",
+      "side": 1,
+      "message": "What happens if any of these parseNumericAddress calls throw? Does the networkstack process crash?",
+      "range": {
+        "startLine": 425,
+        "startChar": 37,
+        "endLine": 425,
+        "endChar": 56
+      },
+      "revId": "880fb03465c27e57eb881045613c8c9840ceb38f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8b54c428_5b619031",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-12-02T14:06:07Z",
+      "side": 1,
+      "message": "Can adding the routes throw ServiceSpecificException?",
+      "range": {
+        "startLine": 606,
+        "startChar": 25,
+        "endLine": 606,
+        "endChar": 46
+      },
+      "revId": "880fb03465c27e57eb881045613c8c9840ceb38f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "73187e9c_00619ca4",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1272,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-12-02T14:06:07Z",
+      "side": 1,
+      "message": "Can we modify this method before we freeze it? This method doesn\u0027t take a configuration, it takes a boolean. But for extensibility purposes, it should take some sort of configuration parcel. This is because in AIDL, once we add a method we cannot ever change its signature or add parameters, because there cannot be two methods with the same name.",
+      "range": {
+        "startLine": 1272,
+        "startChar": 22,
+        "endLine": 1272,
+        "endChar": 50
+      },
+      "revId": "880fb03465c27e57eb881045613c8c9840ceb38f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6dc93597_39ac44b4",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-12-02T14:06:07Z",
+      "side": 1,
+      "message": "assertMatchesFlag",
+      "range": {
+        "startLine": 546,
+        "startChar": 20,
+        "endLine": 546,
+        "endChar": 31
+      },
+      "revId": "880fb03465c27e57eb881045613c8c9840ceb38f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2383f08e_674574fe",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-12-02T14:06:07Z",
+      "side": 1,
+      "message": "Can this be removed now since you\u0027ve moved the code to BaseServingState?",
+      "range": {
+        "startLine": 1015,
+        "startChar": 16,
+        "endLine": 1015,
+        "endChar": 31
+      },
+      "revId": "880fb03465c27e57eb881045613c8c9840ceb38f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "950af839_21cff513",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1125,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-12-02T14:06:07Z",
+      "side": 1,
+      "message": "Looks like you\u0027ve moved these to IpServer. Can they be deleted?",
+      "range": {
+        "startLine": 1082,
+        "startChar": 0,
+        "endLine": 1125,
+        "endChar": 5
+      },
+      "revId": "880fb03465c27e57eb881045613c8c9840ceb38f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
