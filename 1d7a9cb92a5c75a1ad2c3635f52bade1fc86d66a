@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7e9031f0_54d01d6f",
+        "filename": "apex/sdkext/framework/java/android/os/ext/SdkExtensions.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2019-12-02T14:19:08Z",
+      "side": 1,
+      "message": "P.S. changed this to \u003c rather than !\u003d (so that one can call getExtensionVersion(S) on R)",
+      "revId": "1d7a9cb92a5c75a1ad2c3635f52bade1fc86d66a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
