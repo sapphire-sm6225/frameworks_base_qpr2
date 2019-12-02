@@ -53,6 +53,24 @@
       "revId": "fde36a2ae4198a39c1ddc31a6b629ab402adc8f4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "09e9639b_a2160f9f",
+        "filename": "apex/sdk/framework/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2019-12-02T13:52:23Z",
+      "side": 1,
+      "message": "No, no other plans. All right, I\u0027m renaming it to sdkext. Not renaming it again .. :)",
+      "parentUuid": "4e24a78f_17ea693c",
+      "revId": "fde36a2ae4198a39c1ddc31a6b629ab402adc8f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
