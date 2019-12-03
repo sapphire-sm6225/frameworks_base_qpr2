@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "399a0202_845d7265",
+        "filename": "core/java/android/bluetooth/BluetoothUuid.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2019-12-03T22:47:51Z",
+      "side": 1,
+      "message": "for consistency with other BT acronyms, can we use A2DP_SINK and A2DP_SOURCE? (also disambiguates from LE audio in the future)",
+      "range": {
+        "startLine": 49,
+        "startChar": 35,
+        "endLine": 49,
+        "endChar": 45
+      },
+      "revId": "5390549d999e3d56903d2292e796be9aff4d3eac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d397660a_3eaf8bac",
+        "filename": "core/java/android/bluetooth/BluetoothUuid.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2019-12-03T22:47:51Z",
+      "side": 1,
+      "message": "nit: HFP and HFP_AG",
+      "range": {
+        "startLine": 74,
+        "startChar": 35,
+        "endLine": 74,
+        "endChar": 45
+      },
+      "revId": "5390549d999e3d56903d2292e796be9aff4d3eac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
