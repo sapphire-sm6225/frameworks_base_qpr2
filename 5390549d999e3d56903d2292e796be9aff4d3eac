@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b22b0155_08a1ab7c",
+        "filename": "core/java/android/bluetooth/BluetoothUuid.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2019-12-03T23:39:21Z",
+      "side": 1,
+      "message": "Fixed!",
+      "parentUuid": "399a0202_845d7265",
+      "range": {
+        "startLine": 49,
+        "startChar": 35,
+        "endLine": 49,
+        "endChar": 45
+      },
+      "revId": "5390549d999e3d56903d2292e796be9aff4d3eac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d397660a_3eaf8bac",
         "filename": "core/java/android/bluetooth/BluetoothUuid.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "5390549d999e3d56903d2292e796be9aff4d3eac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "43c7fc5b_b8e65fc8",
+        "filename": "core/java/android/bluetooth/BluetoothUuid.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2019-12-03T23:39:21Z",
+      "side": 1,
+      "message": "Fixed!",
+      "parentUuid": "d397660a_3eaf8bac",
+      "range": {
+        "startLine": 74,
+        "startChar": 35,
+        "endLine": 74,
+        "endChar": 45
+      },
+      "revId": "5390549d999e3d56903d2292e796be9aff4d3eac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
