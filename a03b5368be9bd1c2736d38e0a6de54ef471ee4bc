@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d825ead_9d4d1bf3",
+        "filename": "keystore/java/android/security/keystore/ArrayUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2019-12-03T21:50:28Z",
+      "side": 1,
+      "message": "Nit: for consistency, should src/srcOffset come first to mirror the ordering of the elements in the System.arraycopy method?",
+      "range": {
+        "startLine": 69,
+        "startChar": 27,
+        "endLine": 69,
+        "endChar": 79
+      },
+      "revId": "a03b5368be9bd1c2736d38e0a6de54ef471ee4bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
