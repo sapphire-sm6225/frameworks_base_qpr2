@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "67bec01f_826e655b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-12-04T00:17:38Z",
+      "side": 1,
+      "message": "Can the constructor be made @TestApi so that we can verify this in CTS?",
+      "range": {
+        "startLine": 10,
+        "startChar": 6,
+        "endLine": 10,
+        "endChar": 12
+      },
+      "revId": "0af45ff097909f354b274c90c5da6bcfd675b8f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d0308bdb_a9d7645d",
         "filename": "telephony/java/android/telephony/ServiceState.java",
         "patchSetId": 2
