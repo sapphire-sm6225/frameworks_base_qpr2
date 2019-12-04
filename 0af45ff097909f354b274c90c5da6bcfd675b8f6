@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0308bdb_a9d7645d",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2008,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-12-04T00:17:11Z",
+      "side": 1,
+      "message": "This should return true hwenever the modem returns that it\u0027s searching. This isn\u0027t directly related to emergency or OOS. Can we just say \"Returns True whenever the modem is searching for service.\"",
+      "range": {
+        "startLine": 2008,
+        "startChar": 27,
+        "endLine": 2008,
+        "endChar": 93
+      },
+      "revId": "0af45ff097909f354b274c90c5da6bcfd675b8f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f09ceab4_d38967bd",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2008,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-12-04T00:17:11Z",
+      "side": 1,
+      "message": "nit space betweeh the } and \"When\"",
+      "revId": "0af45ff097909f354b274c90c5da6bcfd675b8f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "96e54151_23f77090",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2014,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-12-04T00:17:11Z",
+      "side": 1,
+      "message": "What about for CS domain? I think this should return true if ANY of the RegInfos indicates that the device is searching?",
+      "range": {
+        "startLine": 2014,
+        "startChar": 40,
+        "endLine": 2014,
+        "endChar": 49
+      },
+      "revId": "0af45ff097909f354b274c90c5da6bcfd675b8f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aba5d94c_6b2145ec",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2015,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-12-04T00:17:11Z",
+      "side": 1,
+      "message": "nit suggest to reverse the logic and return false if regState \u003d\u003d null. Not a big deal.",
+      "range": {
+        "startLine": 2015,
+        "startChar": 8,
+        "endLine": 2015,
+        "endChar": 31
+      },
+      "revId": "0af45ff097909f354b274c90c5da6bcfd675b8f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f8005af9_381a28f0",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2017,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-12-04T00:17:11Z",
+      "side": 1,
+      "message": "Can you triple check that this means that the modem is searching? I thought this meant \"!registered \u0026\u0026 !searching\"",
+      "range": {
+        "startLine": 2017,
+        "startChar": 47,
+        "endLine": 2017,
+        "endChar": 93
+      },
+      "revId": "0af45ff097909f354b274c90c5da6bcfd675b8f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
