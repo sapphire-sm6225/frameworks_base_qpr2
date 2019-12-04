@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "a41c4d80_d96ab878",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2008,
+      "author": {
+        "id": 1121193
+      },
+      "writtenOn": "2019-12-04T18:52:26Z",
+      "side": 1,
+      "message": "nit: Returns {@code true} whenever the modem is searching for service for either CS or PS?",
+      "range": {
+        "startLine": 2008,
+        "startChar": 15,
+        "endLine": 2008,
+        "endChar": 34
+      },
+      "revId": "6278fd9e6fc856ca923d1dc807932d5ce6ea8e3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "375eb6cc_9778dd94",
         "filename": "telephony/java/android/telephony/ServiceState.java",
         "patchSetId": 3
