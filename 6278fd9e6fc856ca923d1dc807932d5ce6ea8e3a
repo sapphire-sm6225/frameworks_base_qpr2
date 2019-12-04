@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "397f6dcc_a558e8b4",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2008,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-12-04T18:58:55Z",
+      "side": 1,
+      "message": "Yes, that\u0027s better wording.",
+      "parentUuid": "a41c4d80_d96ab878",
+      "range": {
+        "startLine": 2008,
+        "startChar": 15,
+        "endLine": 2008,
+        "endChar": 34
+      },
+      "revId": "6278fd9e6fc856ca923d1dc807932d5ce6ea8e3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "375eb6cc_9778dd94",
         "filename": "telephony/java/android/telephony/ServiceState.java",
         "patchSetId": 3
