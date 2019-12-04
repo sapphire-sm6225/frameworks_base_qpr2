@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "375eb6cc_9778dd94",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2009,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-12-04T18:47:22Z",
+      "side": 1,
+      "message": "? delete",
+      "range": {
+        "startLine": 2009,
+        "startChar": 7,
+        "endLine": 2009,
+        "endChar": 37
+      },
+      "revId": "6278fd9e6fc856ca923d1dc807932d5ce6ea8e3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
