@@ -1245,16 +1245,18 @@ public final class Display {
         private final int mWidth;
         private final int mHeight;
         private final float mRefreshRate;
+        private final boolean mIsNative;
 
         /**
          * @hide
          */
         @UnsupportedAppUsage
-        public Mode(int modeId, int width, int height, float refreshRate) {
+        public Mode(int modeId, int width, int height, float refreshRate, boolean isNative) {
             mModeId = modeId;
             mWidth = width;
             mHeight = height;
             mRefreshRate = refreshRate;
+            mIsNative = isNative;
         }
 
         /**
@@ -1304,6 +1306,15 @@ public final class Display {
         }
 
         /**
+         * Returns {@code true} if this mode is supported natively by the display.
+         *
+         * @hide
+         */
+        public boolean isNative() {
+            return mIsNative;
+        }
+
+        /**
          * Returns {@code true} if this mode matches the given parameters.
          *
          * @hide
@@ -1312,6 +1323,15 @@ public final class Display {
             return mWidth == width &&
                     mHeight == height &&
                     Float.floatToIntBits(mRefreshRate) == Float.floatToIntBits(refreshRate);
+        }
+
+        /**
+         * Returns {@code true} if this mode matches the given parameters.
+         *
+         * @hide
+         */
+        public boolean matches(int width, int height, float refreshRate, boolean isNative) {
+            return matches(width, height, refreshRate) && mIsNative == isNative;
         }
 
         @Override
@@ -1323,7 +1343,8 @@ public final class Display {
                 return false;
             }
             Mode that = (Mode) other;
-            return mModeId == that.mModeId && matches(that.mWidth, that.mHeight, that.mRefreshRate);
+            return mModeId == that.mModeId
+                && matches(that.mWidth, that.mHeight, that.mRefreshRate, that.mIsNative);
         }
 
         @Override
@@ -1333,6 +1354,7 @@ public final class Display {
             hash = hash * 17 + mWidth;
             hash = hash * 17 + mHeight;
             hash = hash * 17 + Float.floatToIntBits(mRefreshRate);
+            hash = hash * 17 + (mIsNative ? 1 : 0);
             return hash;
         }
 
@@ -1343,6 +1365,7 @@ public final class Display {
                     .append(", width=").append(mWidth)
                     .append(", height=").append(mHeight)
                     .append(", fps=").append(mRefreshRate)
+                    .append(", isNative=").append(mIsNative)
                     .append("}")
                     .toString();
         }
@@ -1353,7 +1376,7 @@ public final class Display {
         }
 
         private Mode(Parcel in) {
-            this(in.readInt(), in.readInt(), in.readInt(), in.readFloat());
+            this(in.readInt(), in.readInt(), in.readInt(), in.readFloat(), in.readBoolean());
         }
 
         @Override
@@ -1362,6 +1385,7 @@ public final class Display {
             out.writeInt(mWidth);
             out.writeInt(mHeight);
             out.writeFloat(mRefreshRate);
+            out.writeBoolean(mIsNative);
         }
 
         @SuppressWarnings("hiding")
