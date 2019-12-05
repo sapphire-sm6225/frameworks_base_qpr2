@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "19a4342c_52ba3b4c",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4122,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2019-12-05T20:18:20Z",
+      "side": 1,
+      "message": "Update IccCardConstants with this\nUse a new bug",
+      "range": {
+        "startLine": 4122,
+        "startChar": 64,
+        "endLine": 4122,
+        "endChar": 70
+      },
+      "revId": "1e473af0a16a42e7a0127caf95c14c775e626692",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
