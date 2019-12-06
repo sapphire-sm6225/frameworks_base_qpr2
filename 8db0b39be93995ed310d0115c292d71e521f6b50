@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "32cd7a59_20c83148",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4031,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2019-12-06T19:27:00Z",
+      "side": 1,
+      "message": "I\u0027d recommend moving these to TelephonyManager or some other Telephony spot",
+      "range": {
+        "startLine": 4031,
+        "startChar": 31,
+        "endLine": 4031,
+        "endChar": 46
+      },
+      "revId": "8db0b39be93995ed310d0115c292d71e521f6b50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e123c6b_e76ce765",
+        "filename": "core/java/android/content/Intent.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 4040,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2019-12-06T19:27:00Z",
+      "side": 1,
+      "message": "I don\u0027t think we need the INTENT_VALUE prefix; just SIM_STATE_X is fine.",
+      "range": {
+        "startLine": 4040,
+        "startChar": 31,
+        "endLine": 4040,
+        "endChar": 61
+      },
+      "revId": "8db0b39be93995ed310d0115c292d71e521f6b50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
