@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2d40d022_a35d7821",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-06T12:18:23Z",
+      "side": 1,
+      "message": "Done, thanks for suggestion.",
+      "parentUuid": "df800493_3cacae68",
+      "range": {
+        "startLine": 424,
+        "startChar": 8,
+        "endLine": 424,
+        "endChar": 13
+      },
+      "revId": "ce34c898d6022983aed62badb976589d01233a0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffa0d111_cf3e2979",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 14
@@ -45,6 +69,30 @@
       "revId": "ce34c898d6022983aed62badb976589d01233a0a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5261e941_ab10ca20",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 435,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-06T12:18:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ffa0d111_cf3e2979",
+      "range": {
+        "startLine": 435,
+        "startChar": 73,
+        "endLine": 435,
+        "endChar": 74
+      },
+      "revId": "ce34c898d6022983aed62badb976589d01233a0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "08ccbeba_fef26aa0",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-06T12:18:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ebd065a_5b1e7e8f",
+      "range": {
+        "startLine": 441,
+        "startChar": 12,
+        "endLine": 441,
+        "endChar": 26
+      },
+      "revId": "ce34c898d6022983aed62badb976589d01233a0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "50854f83_3ee5df12",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 14
@@ -91,6 +163,30 @@
       "revId": "ce34c898d6022983aed62badb976589d01233a0a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03227a4a_9ad1f67b",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-06T12:18:23Z",
+      "side": 1,
+      "message": "InterfaceController already catch ServiceSpecificExceptions from netd. But I think I miss the RuntimeException from network stack. Here include the IPC through network stack and netd. Consider OEM may able to add or define exception during IPC. Maybe change back to Exception is more chip and safe because crashing in mainline module is very bad.",
+      "parentUuid": "50854f83_3ee5df12",
+      "range": {
+        "startLine": 458,
+        "startChar": 17,
+        "endLine": 458,
+        "endChar": 38
+      },
+      "revId": "ce34c898d6022983aed62badb976589d01233a0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
