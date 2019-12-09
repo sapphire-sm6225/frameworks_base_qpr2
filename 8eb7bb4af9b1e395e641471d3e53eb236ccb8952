@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "18688824_4c8c46cc",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1272,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-09T15:56:52Z",
+      "side": 1,
+      "message": "This means we\u0027ll use dnsmasq ? I thought this had been removed for good ?\n(apparently this is identical to the implementation of NMService#startTethering() so I can\u0027t oppose it)",
+      "range": {
+        "startLine": 1272,
+        "startChar": 51,
+        "endLine": 1272,
+        "endChar": 55
+      },
+      "revId": "8eb7bb4af9b1e395e641471d3e53eb236ccb8952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aa02fe64_269bfa2d",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1276,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-09T15:56:52Z",
+      "side": 1,
+      "message": "However maybe you want to make this a constant at the top of the file",
+      "range": {
+        "startLine": 1276,
+        "startChar": 55,
+        "endLine": 1276,
+        "endChar": 59
+      },
+      "revId": "8eb7bb4af9b1e395e641471d3e53eb236ccb8952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8d981650_f946635c",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-09T15:56:52Z",
+      "side": 1,
+      "message": "If you respin the change, either add a comment to explain what these two routes are, or better, check the values passed to the last arguments.\nDon\u0027t bother respinning the change just for this though",
+      "range": {
+        "startLine": 224,
+        "startChar": 36,
+        "endLine": 224,
+        "endChar": 37
+      },
+      "revId": "8eb7bb4af9b1e395e641471d3e53eb236ccb8952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb06d768_5d050a53",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-09T15:56:52Z",
+      "side": 1,
+      "message": "Comment : once for v6 and once for v4 (only if you respin the change)",
+      "range": {
+        "startLine": 383,
+        "startChar": 49,
+        "endLine": 383,
+        "endChar": 50
+      },
+      "revId": "8eb7bb4af9b1e395e641471d3e53eb236ccb8952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1fd6c013_3a61daee",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-09T15:56:52Z",
+      "side": 1,
+      "message": "Contains (only if you respin the change)",
+      "range": {
+        "startLine": 546,
+        "startChar": 26,
+        "endLine": 546,
+        "endChar": 33
+      },
+      "revId": "8eb7bb4af9b1e395e641471d3e53eb236ccb8952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7d849325_a61f6382",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 516,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-09T15:56:52Z",
+      "side": 1,
+      "message": "Do you want to check these in order ?",
+      "range": {
+        "startLine": 516,
+        "startChar": 15,
+        "endLine": 516,
+        "endChar": 20
+      },
+      "revId": "8eb7bb4af9b1e395e641471d3e53eb236ccb8952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "01246a66_a743dead",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 2081,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2019-12-09T15:56:52Z",
+      "side": 1,
+      "message": "Nit : caller",
+      "range": {
+        "startLine": 2081,
+        "startChar": 50,
+        "endLine": 2081,
+        "endChar": 59
+      },
+      "revId": "8eb7bb4af9b1e395e641471d3e53eb236ccb8952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
