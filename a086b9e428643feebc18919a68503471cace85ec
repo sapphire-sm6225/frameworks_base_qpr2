@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ded5117a_b399510b",
+        "filename": "apex/sdkext/framework/java/android/os/ext/SdkExtensions.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2019-12-09T17:04:26Z",
+      "side": 1,
+      "message": "The @IntDef should be hidden as well:\n\nhttp://go/android-api-guidelines#no-public-typedefs",
+      "revId": "a086b9e428643feebc18919a68503471cace85ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
