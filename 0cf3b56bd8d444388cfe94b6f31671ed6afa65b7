@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fc7fe2e0_b75fa9ee",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 459,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-12-10T08:14:12Z",
+      "side": 1,
+      "message": "Nit: I think you can just use \"\u003d enabled\".",
+      "range": {
+        "startLine": 459,
+        "startChar": 29,
+        "endLine": 459,
+        "endChar": 49
+      },
+      "revId": "0cf3b56bd8d444388cfe94b6f31671ed6afa65b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f47f8f91_29a1d96a",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 758,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2019-12-10T08:14:12Z",
+      "side": 1,
+      "message": "This code is similar but not identical to code that is in NetworkManagementService#tetherInterface.\n\nWe should really try not to duplicate code like this. It seems like the best option would be to delete that method, if we can. If we can\u0027t, then we either a) make it system API and make this IpServer code call through it, b) mark it @UnsupportedAppUsage(maxSdkVersion \u003d Build.VERSION_CODES.Q, or c) at least make the implementation the same by delegating it to a class inside moduleutils.\n\nUnfortunately I don\u0027t think b) is feasible because AIDL doesn\u0027t support parameterized UnsupportedAppUsage annotations. a) seems unfortunate. Perhaps that leaves c).\n\n\nCan you check that b) does not work, and if it doesn\u0027t, file a bug on the compat team? Their site at go/compat-team may have a component, but if not, get in touch with dobrolezh@ or mathewi@.",
+      "range": {
+        "startLine": 752,
+        "startChar": 0,
+        "endLine": 758,
+        "endChar": 78
+      },
+      "revId": "0cf3b56bd8d444388cfe94b6f31671ed6afa65b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
