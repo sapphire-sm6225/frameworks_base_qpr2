@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b3071e15_89483278",
+        "filename": "core/java/android/util/NtpTrustedTime.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2019-12-11T20:16:35Z",
+      "side": 1,
+      "message": "In a new next CL it\u0027s possible to add a settings listner to make sure we always follow the setting without requiring a reboot",
+      "range": {
+        "startLine": 54,
+        "startChar": 0,
+        "endLine": 58,
+        "endChar": 59
+      },
+      "revId": "2563e4ff4eeefae7a7494ce012e82cf6473767ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
