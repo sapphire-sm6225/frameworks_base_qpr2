@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cd09b609_5415e46d",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1463733
+      },
+      "writtenOn": "2019-12-11T08:39:14Z",
+      "side": 1,
+      "message": "Does this mean Factory OTA client download image put in /data/ota_package/ will be deleted after execute this API?",
+      "range": {
+        "startLine": 457,
+        "startChar": 7,
+        "endLine": 458,
+        "endChar": 62
+      },
+      "revId": "9c38bd5a9a11c9443656b1be76619c7a0efb142e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
