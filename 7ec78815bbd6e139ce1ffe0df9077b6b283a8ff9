@@ -46,6 +46,30 @@
       "revId": "7ec78815bbd6e139ce1ffe0df9077b6b283a8ff9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d165ee88_efee04e2",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/sms/BearerData.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2019-12-11T14:08:16Z",
+      "side": 1,
+      "message": "I understand the underlying protocol where this class gets its data from defines the calendar month as being a value from 1 to 12.\n\nThe spec of the underlying protocol and the API spec of this class don\u0027t *have* to be the same - month identifiers are a matter of convention. This class chooses to use zero indexed months, and the toString() reports the numeric value for the field.\n\nI understand why this would be confusing / surprising to somebody familiar with the protocol spec. I assume you experienced a bug as a result of an assumption that the value was 1-12.\n\nI don\u0027t know why the original author of this class chose to prefer the month index rather than the month ordinal, but I assume it\u0027s because java.util.Calendar and android.text.format.Time use the month index convention, i.e. it allows users to take the TimeStamp.month value and use it with those classes without needing to adjust.\n\nThe unfortunate fact is that changing the meaning of an int value like this on a class is unsafe unless you can be *sure* that you change ALL code that uses TimeStamp.month at the same time. I don\u0027t think we can be sure as the change is currently.\n\nI assume you have code that uses this class. If you do, then we can assume there are other partners that do too. We have no way to make it obvious this kind change has happened without taking other steps.\n\nIs there a way we can be sure that there is NO OEM code out there that uses TimeStamp.month and therefore we can change it safely....?\n\nSuggestion: \n\nIf you rename month at the same time to \"monthOrdinal\" the proposed change would be more acceptable to me because then any \"old\" code expecting the old convention will fail at compile time (or runtime if the existing users don\u0027t recompile), which we could assume will be discovered and corrected. The new monthOrdinal would have to have a very clear comment explaining that OEMs using the new \"monthOrdinal\" in place of the deleted \"month\" have to change their existing code to expect 1-12 rather than 0-11.\n\nI\u0027m not personally sure it\u0027s worth the effort, but I wouldn\u0027t be against it.",
+      "parentUuid": "bd1be04c_e2ed92f4",
+      "range": {
+        "startLine": 252,
+        "startChar": 19,
+        "endLine": 252,
+        "endChar": 24
+      },
+      "revId": "7ec78815bbd6e139ce1ffe0df9077b6b283a8ff9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
