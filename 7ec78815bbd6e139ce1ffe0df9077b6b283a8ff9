@@ -22,6 +22,30 @@
       "revId": "7ec78815bbd6e139ce1ffe0df9077b6b283a8ff9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bd1be04c_e2ed92f4",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/sms/BearerData.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1121603
+      },
+      "writtenOn": "2019-12-11T10:48:53Z",
+      "side": 1,
+      "message": "Please see the description for this class. This is for 3GPP2 SMS Time Stamp and month should be 1-12 according to the spec. Currently toString() shows wrong month. I think zero-based month was used for Time class.",
+      "parentUuid": "34d6a771_4ce5ab9e",
+      "range": {
+        "startLine": 252,
+        "startChar": 19,
+        "endLine": 252,
+        "endChar": 24
+      },
+      "revId": "7ec78815bbd6e139ce1ffe0df9077b6b283a8ff9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
