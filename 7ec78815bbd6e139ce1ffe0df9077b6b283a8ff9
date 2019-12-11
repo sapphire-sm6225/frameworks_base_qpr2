@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "34d6a771_4ce5ab9e",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/sms/BearerData.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2019-12-11T09:59:48Z",
+      "side": 1,
+      "message": "How would we know it\u0027s safe to change the public API for this class?\ni.e. might there be users of this class (perhaps outside of AOSP) that _know_ this value is 0-11. \n\nNormally you can\u0027t modify the contract for a class in this way if you don\u0027t know / have access to all the users; you have to change all users at the same time.",
+      "range": {
+        "startLine": 252,
+        "startChar": 19,
+        "endLine": 252,
+        "endChar": 24
+      },
+      "revId": "7ec78815bbd6e139ce1ffe0df9077b6b283a8ff9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
