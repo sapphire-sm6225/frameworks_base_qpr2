@@ -70,6 +70,30 @@
       "revId": "7ec78815bbd6e139ce1ffe0df9077b6b283a8ff9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f13a8dea_f22a0eca",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/sms/BearerData.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1121603
+      },
+      "writtenOn": "2019-12-11T23:40:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d165ee88_efee04e2",
+      "range": {
+        "startLine": 252,
+        "startChar": 19,
+        "endLine": 252,
+        "endChar": 24
+      },
+      "revId": "7ec78815bbd6e139ce1ffe0df9077b6b283a8ff9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
