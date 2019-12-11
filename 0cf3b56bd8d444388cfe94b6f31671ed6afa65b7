@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9b41fcc3_9f636d93",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 459,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-11T07:37:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc7fe2e0_b75fa9ee",
+      "range": {
+        "startLine": 459,
+        "startChar": 29,
+        "endLine": 459,
+        "endChar": 49
+      },
+      "revId": "0cf3b56bd8d444388cfe94b6f31671ed6afa65b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f47f8f91_29a1d96a",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 16
@@ -45,6 +69,30 @@
       "revId": "0cf3b56bd8d444388cfe94b6f31671ed6afa65b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2e1dafbc_012bb242",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 758,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-11T07:37:37Z",
+      "side": 1,
+      "message": "Done for b), also want to do c). Lets tacking c) at b/145491862.",
+      "parentUuid": "f47f8f91_29a1d96a",
+      "range": {
+        "startLine": 752,
+        "startChar": 0,
+        "endLine": 758,
+        "endChar": 78
+      },
+      "revId": "0cf3b56bd8d444388cfe94b6f31671ed6afa65b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

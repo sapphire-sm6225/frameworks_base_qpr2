@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f2523118_311e69c6",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1272,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-11T07:37:37Z",
+      "side": 1,
+      "message": "Ack, already change to use TetherConfigParcel",
+      "parentUuid": "18688824_4c8c46cc",
+      "range": {
+        "startLine": 1272,
+        "startChar": 51,
+        "endLine": 1272,
+        "endChar": 55
+      },
+      "revId": "8eb7bb4af9b1e395e641471d3e53eb236ccb8952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "aa02fe64_269bfa2d",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
         "patchSetId": 15
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "618d4430_2bdb567f",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1276,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-11T07:37:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aa02fe64_269bfa2d",
+      "range": {
+        "startLine": 1276,
+        "startChar": 55,
+        "endLine": 1276,
+        "endChar": 59
+      },
+      "revId": "8eb7bb4af9b1e395e641471d3e53eb236ccb8952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d981650_f946635c",
         "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
         "patchSetId": 15
@@ -59,6 +107,30 @@
       "writtenOn": "2019-12-09T15:56:52Z",
       "side": 1,
       "message": "If you respin the change, either add a comment to explain what these two routes are, or better, check the values passed to the last arguments.\nDon\u0027t bother respinning the change just for this though",
+      "range": {
+        "startLine": 224,
+        "startChar": 36,
+        "endLine": 224,
+        "endChar": 37
+      },
+      "revId": "8eb7bb4af9b1e395e641471d3e53eb236ccb8952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e0d628d1_cdb38ac6",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-11T07:37:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d981650_f946635c",
       "range": {
         "startLine": 224,
         "startChar": 36,
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "0b393857_2eecef06",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-11T07:37:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bb06d768_5d050a53",
+      "range": {
+        "startLine": 383,
+        "startChar": 49,
+        "endLine": 383,
+        "endChar": 50
+      },
+      "revId": "8eb7bb4af9b1e395e641471d3e53eb236ccb8952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1fd6c013_3a61daee",
         "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
         "patchSetId": 15
@@ -105,6 +201,30 @@
       "writtenOn": "2019-12-09T15:56:52Z",
       "side": 1,
       "message": "Contains (only if you respin the change)",
+      "range": {
+        "startLine": 546,
+        "startChar": 26,
+        "endLine": 546,
+        "endChar": 33
+      },
+      "revId": "8eb7bb4af9b1e395e641471d3e53eb236ccb8952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b8f82cb_972095ec",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-11T07:37:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1fd6c013_3a61daee",
       "range": {
         "startLine": 546,
         "startChar": 26,

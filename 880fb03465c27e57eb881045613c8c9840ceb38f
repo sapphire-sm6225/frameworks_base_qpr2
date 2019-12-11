@@ -261,6 +261,30 @@
     },
     {
       "key": {
+        "uuid": "303c84c3_d288e355",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-11T07:37:37Z",
+      "side": 1,
+      "message": "I think so, I don\u0027t know detail. But it seems their service is hooked at system server....",
+      "parentUuid": "b217625d_610b79de",
+      "range": {
+        "startLine": 1015,
+        "startChar": 16,
+        "endLine": 1015,
+        "endChar": 31
+      },
+      "revId": "880fb03465c27e57eb881045613c8c9840ceb38f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "950af839_21cff513",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 10
@@ -328,6 +352,30 @@
       "revId": "880fb03465c27e57eb881045613c8c9840ceb38f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3a02ddd3_c696fa62",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 2081,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-11T07:37:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "092e742b_42d6cae1",
+      "range": {
+        "startLine": 2081,
+        "startChar": 50,
+        "endLine": 2081,
+        "endChar": 59
+      },
+      "revId": "880fb03465c27e57eb881045613c8c9840ceb38f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
