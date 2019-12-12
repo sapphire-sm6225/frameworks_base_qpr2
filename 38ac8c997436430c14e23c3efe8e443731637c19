@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a008addf_7ffb4754",
+        "filename": "telephony/java/com/android/ims/internal/uce/common/CapInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2019-12-12T00:28:51Z",
+      "side": 1,
+      "message": "These @UnsupportedAppUsage tags should not be here. Same with below",
+      "range": {
+        "startLine": 407,
+        "startChar": 4,
+        "endLine": 407,
+        "endChar": 24
+      },
+      "revId": "38ac8c997436430c14e23c3efe8e443731637c19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
