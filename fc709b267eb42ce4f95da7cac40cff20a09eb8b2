@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3c9ad7cc_5db46a27",
+        "filename": "services/core/java/com/android/server/os/BugreportManagerServiceImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1124543
+      },
+      "writtenOn": "2019-12-12T02:49:07Z",
+      "side": 1,
+      "message": "Most likely a question for the framework team: should this also be checking isPrivilegedApp?\n\nCurrently, per SELinux policy, only \"privapps\" are supposed to be allowed to even get a BugreportManager instance, but it\u0027s not clear to me if that means ApplicationInfo.isSystemApp or ApplicationInfo.isPrivilegedApp",
+      "range": {
+        "startLine": 252,
+        "startChar": 69,
+        "endLine": 252,
+        "endChar": 80
+      },
+      "revId": "fc709b267eb42ce4f95da7cac40cff20a09eb8b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
