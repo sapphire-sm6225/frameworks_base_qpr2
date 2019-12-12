@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "55b198db_48646a97",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-12T17:12:02Z",
+      "side": 1,
+      "message": "D\u0027oh! I just copy/pasted an example from elsewhere in the codebase without thinking. Done.",
+      "parentUuid": "5ddf7c4f_067345d7",
+      "range": {
+        "startLine": 113,
+        "startChar": 8,
+        "endLine": 113,
+        "endChar": 43
+      },
+      "revId": "13d6cff3d4fa3a44264692df81bb4e8c182d0c28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "901a6968_ba5dd6ec",
         "filename": "services/tests/servicestests/src/com/android/server/compat/ChangeConfigBuilder.java",
         "patchSetId": 2
@@ -68,6 +92,30 @@
       "revId": "13d6cff3d4fa3a44264692df81bb4e8c182d0c28",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "39f38bd8_45678b00",
+        "filename": "services/tests/servicestests/src/com/android/server/compat/OverrideValidatorImplTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-12T17:12:02Z",
+      "side": 1,
+      "message": "Done, let me know what you think of the current hydration level.\n\nTried to use a `methodName_preconditions_postconditions` format for the tests; I still kept the grouping,but made them a bit DAMPer.",
+      "parentUuid": "5f4e66c6_4d33c35e",
+      "range": {
+        "startLine": 85,
+        "startChar": 16,
+        "endLine": 85,
+        "endChar": 54
+      },
+      "revId": "13d6cff3d4fa3a44264692df81bb4e8c182d0c28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
