@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5ddf7c4f_067345d7",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-12T11:33:42Z",
+      "side": 1,
+      "message": "if (!(obj instanceof OverrideAllowedState))",
+      "range": {
+        "startLine": 113,
+        "startChar": 8,
+        "endLine": 113,
+        "endChar": 43
+      },
+      "revId": "13d6cff3d4fa3a44264692df81bb4e8c182d0c28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "901a6968_ba5dd6ec",
+        "filename": "services/tests/servicestests/src/com/android/server/compat/ChangeConfigBuilder.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-12T11:33:42Z",
+      "side": 1,
+      "message": "this method name is a little confusing (given that the others are now addXxxx -  my fault I know :)\n\nI would call it \"addToConfig\" or \"injectInto\" or somesuch.\n\nOr perhaps better: make this class instantiate the CompatConfig itself, and add them directly as you go? Might make sense to rename the class in that case:\n\n  CompatConfig config \u003d new CompatConfigBuilder()\n      .AddXxxxChange()\n      .AddYyyyChange()\n      .build();",
+      "range": {
+        "startLine": 83,
+        "startChar": 9,
+        "endLine": 83,
+        "endChar": 15
+      },
+      "revId": "13d6cff3d4fa3a44264692df81bb4e8c182d0c28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f4e66c6_4d33c35e",
+        "filename": "services/tests/servicestests/src/com/android/server/compat/OverrideValidatorImplTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-12T11:33:42Z",
+      "side": 1,
+      "message": "http://go/tott/555\n\nI feel the test would be easier to understand/debug if it was split into one method per test case:\n\n  void testGetOverrideAllowedState_TargetSdkBefore() {\n    when(mPackageManager....etc);\n    CompatConfig config \u003d new CompatConfigBuilder().addTargetSdkChangeWithId(TARGET_SDK - 1, 1).build();\n    assertThat(mOverrideValidator.getOverrideAllowedState(1, PACKAGE_NAME))\n                .isEqualTo(new OverrideAllowedState(ALLOWED, -1, -1));\n  }\n\netc. for the other tests.\n\nIt may get more verbose with the common setup, so consider the DAMP vs DRY stuff I linked to earlier.",
+      "range": {
+        "startLine": 85,
+        "startChar": 16,
+        "endLine": 85,
+        "endChar": 54
+      },
+      "revId": "13d6cff3d4fa3a44264692df81bb4e8c182d0c28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
