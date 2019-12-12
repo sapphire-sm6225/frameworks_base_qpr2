@@ -22,6 +22,30 @@
       "revId": "9c38bd5a9a11c9443656b1be76619c7a0efb142e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1f9d2d95_e2344da4",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2019-12-12T22:54:29Z",
+      "side": 1,
+      "message": "no; it has nothing to do with those update packages. This has to do with the space allocated for streaming updates on Virtual A/B, and may only be deleted after the reboot. I think what you refer to is for non-streaming on non Virtual A/B, and may be deleted right after applying the update (before the reboot)?\n\nYou can submit CLs later to delete them though...",
+      "parentUuid": "cd09b609_5415e46d",
+      "range": {
+        "startLine": 457,
+        "startChar": 7,
+        "endLine": 458,
+        "endChar": 62
+      },
+      "revId": "9c38bd5a9a11c9443656b1be76619c7a0efb142e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
