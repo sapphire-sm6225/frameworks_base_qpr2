@@ -22,6 +22,30 @@
       "revId": "38ac8c997436430c14e23c3efe8e443731637c19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "621ff335_50103b24",
+        "filename": "telephony/java/com/android/ims/internal/uce/common/CapInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1404836
+      },
+      "writtenOn": "2019-12-12T01:37:02Z",
+      "side": 1,
+      "message": "We\u0027ll update the gerrit.",
+      "parentUuid": "a008addf_7ffb4754",
+      "range": {
+        "startLine": 407,
+        "startChar": 4,
+        "endLine": 407,
+        "endChar": 24
+      },
+      "revId": "38ac8c997436430c14e23c3efe8e443731637c19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
