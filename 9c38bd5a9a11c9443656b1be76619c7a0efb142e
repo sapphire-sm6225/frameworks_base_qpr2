@@ -46,6 +46,30 @@
       "revId": "9c38bd5a9a11c9443656b1be76619c7a0efb142e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1d837f1f_7b520dc0",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1463733
+      },
+      "writtenOn": "2019-12-13T05:52:34Z",
+      "side": 1,
+      "message": "Factory OTA client will download an OTA image to /data/ota_package/ and call update engine to update it. If some error happen, factory OTA client will delete download package. \nIf finish update process, factory OTA client will execute factory reset to clear everything.\nSo our use case is non-streaming OTA update. Right?\nIn our use case, does Factory OTA client still need to call this API?",
+      "parentUuid": "1f9d2d95_e2344da4",
+      "range": {
+        "startLine": 457,
+        "startChar": 7,
+        "endLine": 458,
+        "endChar": 62
+      },
+      "revId": "9c38bd5a9a11c9443656b1be76619c7a0efb142e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
