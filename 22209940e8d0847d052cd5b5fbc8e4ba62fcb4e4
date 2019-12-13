@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fa9a9c10_eb992e39",
+        "filename": "core/java/android/bluetooth/BluetoothAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1645,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-12-13T18:57:02Z",
+      "side": 1,
+      "message": "Here is where the final code will read the featureId. \u0027null\u0027 is the ID used by apps that won\u0027t use features.",
+      "revId": "22209940e8d0847d052cd5b5fbc8e4ba62fcb4e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ad0de174_ff950b32",
+        "filename": "core/java/android/bluetooth/BluetoothManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1084818
+      },
+      "writtenOn": "2019-12-13T18:57:02Z",
+      "side": 1,
+      "message": "Here is where the final code will read the featureId. \u0027null\u0027 is the ID used by apps that won\u0027t use features.",
+      "range": {
+        "startLine": 65,
+        "startChar": 12,
+        "endLine": 65,
+        "endChar": 16
+      },
+      "revId": "22209940e8d0847d052cd5b5fbc8e4ba62fcb4e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
