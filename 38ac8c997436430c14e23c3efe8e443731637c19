@@ -46,6 +46,30 @@
       "revId": "38ac8c997436430c14e23c3efe8e443731637c19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "62992435_023a80e9",
+        "filename": "telephony/java/com/android/ims/internal/uce/common/CapInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2019-12-13T16:57:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "621ff335_50103b24",
+      "range": {
+        "startLine": 407,
+        "startChar": 4,
+        "endLine": 407,
+        "endChar": 24
+      },
+      "revId": "38ac8c997436430c14e23c3efe8e443731637c19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
