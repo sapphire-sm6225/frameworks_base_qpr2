@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e3b8b574_50fea8ad",
+        "filename": "services/tests/servicestests/src/com/android/server/compat/OverrideValidatorImplTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-13T08:48:30Z",
+      "side": 1,
+      "message": "Keep the assertions next to the thing they\u0027re asserting about; as is, it\u0027s easy to glance at this test and assume that these assertions rely on *all* of the above somehow.\n\nI would say that since you\u0027re testing 5 separate, independent things here, it\u0027s clearer also to have each one in it\u0027s own method. If you have a test failure, it\u0027s then easier to know what went wrong just from the test method name. But it\u0027s not a big deal - avoiding too much repetitive boiler plate is also obviously good too, and this is fine too.",
+      "range": {
+        "startLine": 112,
+        "startChar": 8,
+        "endLine": 112,
+        "endChar": 70
+      },
+      "revId": "6e07221ec81f1ee1bd8ae72b790f99ee4192153d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
