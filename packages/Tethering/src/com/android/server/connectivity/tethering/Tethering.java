@@ -845,11 +845,13 @@ public class Tethering {
             }
 
             final boolean isTetheringActiveOnDevice = (mWrapper.getTetheredIfaces().length != 0);
+            final boolean disallowedTethering = newlyDisallowed && isTetheringActiveOnDevice;
 
-            if (newlyDisallowed && isTetheringActiveOnDevice) {
+            if (disallowedTethering) {
                 mWrapper.untetherAll();
             }
-            // TODO: Add user restrictions notification.
+            mWrapper.updateTetheringNotification(
+                    updater -> updater.onUserRestrictionsChanged(disallowedTethering));
         }
     }
 
@@ -1992,11 +1994,12 @@ public class Tethering {
         return Arrays.copyOf(strarray, strarray.length);
     }
 
-    private interface UpdateFunctor {
+    interface UpdateFunctor {
         void updateNotification(TetheringNotificationUpdater updater);
     }
 
-    private void updateTetheringNotification(UpdateFunctor f) {
+    @VisibleForTesting
+    void updateTetheringNotification(UpdateFunctor f) {
         if (!mDeps.isTetheringSupported()) return;
         f.updateNotification(mNotificationUpdater);
     }

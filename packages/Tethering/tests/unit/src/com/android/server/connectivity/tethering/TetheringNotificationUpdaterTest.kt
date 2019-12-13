@@ -257,4 +257,26 @@ class TetheringNotificationUpdaterTest {
         notificationUpdater.onDownstreamStopped(TETHERING_WIFI)
         expectClearNotification()
     }
+
+    @Test
+    fun testDisallowTetherNotification() {
+        val disallowTitle = defaultRes.getString(R.string.disable_tether_notification_title)
+        val disallowMessage = defaultRes.getString(R.string.disable_tether_notification_message)
+
+        // Hotspot enabled, no notification showed.
+        notificationUpdater.onDownstreamStarted(TETHERING_WIFI)
+        expectClearNotification()
+
+        // User restrictions on, showed disallow notification.
+        notificationUpdater.onUserRestrictionsChanged(true)
+        expectNotification(disallowTitle, disallowMessage)
+
+        // Hotspot disabled, showed disallow notification.
+        notificationUpdater.onDownstreamStopped(TETHERING_WIFI)
+        expectNotification(disallowTitle, disallowMessage)
+
+        // User restrictions off, no notification showed.
+        notificationUpdater.onUserRestrictionsChanged(false)
+        expectClearNotification()
+    }
 }
