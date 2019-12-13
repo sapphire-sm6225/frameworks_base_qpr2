@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "23857fe0_ecf13a2d",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-13T08:55:00Z",
+      "side": 1,
+      "message": "Ohh, yes. Thanks for catch this.",
+      "parentUuid": "66394990_c96cc5d7",
+      "range": {
+        "startLine": 442,
+        "startChar": 16,
+        "endLine": 442,
+        "endChar": 85
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f767457d_42dd281f",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 17
@@ -188,6 +212,30 @@
       "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1649e5c5_4363cef1",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1000,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-13T08:55:00Z",
+      "side": 1,
+      "message": "Yes, this is what I am worry about.",
+      "parentUuid": "a675f55a_f7064b16",
+      "range": {
+        "startLine": 1000,
+        "startChar": 17,
+        "endLine": 1000,
+        "endChar": 28
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
