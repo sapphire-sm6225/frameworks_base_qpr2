@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b0e0c885_7b718581",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-13T06:58:30Z",
+      "side": 1,
+      "message": "configureDhcp with false already do stopDhcp()",
+      "parentUuid": "d93b93b3_63f9cb47",
+      "range": {
+        "startLine": 442,
+        "startChar": 16,
+        "endLine": 442,
+        "endChar": 85
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f767457d_42dd281f",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 17
@@ -36,6 +60,30 @@
       "writtenOn": "2019-12-13T06:34:06Z",
       "side": 1,
       "message": "to",
+      "range": {
+        "startLine": 600,
+        "startChar": 34,
+        "endLine": 600,
+        "endChar": 38
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "731b9533_1582fea5",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 600,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-13T06:58:30Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "f767457d_42dd281f",
       "range": {
         "startLine": 600,
         "startChar": 34,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "ddd1cbb6_6ae9291a",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1000,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-13T06:58:30Z",
+      "side": 1,
+      "message": "Maybe not because Tethering is in the module and netd/binder is in platform. Raise crash is not a good choice. If we just catch Exception and return, the result is open tethering fail. It should be better than crash both system server and network stack.",
+      "parentUuid": "41a3e6f1_d0d75b10",
+      "range": {
+        "startLine": 1000,
+        "startChar": 17,
+        "endLine": 1000,
+        "endChar": 28
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d334395a_44fd56ec",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 17
@@ -91,6 +163,30 @@
       "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "567816dc_e986e739",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 2093,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-13T06:58:30Z",
+      "side": 1,
+      "message": "I don\u0027t think original name is better. Or you have other strong reason ??",
+      "parentUuid": "d334395a_44fd56ec",
+      "range": {
+        "startLine": 2093,
+        "startChar": 19,
+        "endLine": 2093,
+        "endChar": 42
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
