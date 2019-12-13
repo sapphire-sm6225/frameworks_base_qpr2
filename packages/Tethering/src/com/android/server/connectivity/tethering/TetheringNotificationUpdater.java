@@ -62,6 +62,7 @@ public class TetheringNotificationUpdater {
     private int mDownstreamTypesMask = DOWNSTREAM_NONE;
     private boolean mPowerSaving = false;
     private boolean mNetworkSuspended = false;
+    private boolean mUserRestrictions = false;
 
     public TetheringNotificationUpdater(@NonNull final Context context) {
         mUpdateLock = new Object();
@@ -107,6 +108,14 @@ public class TetheringNotificationUpdater {
         updateNotification();
     }
 
+    /** Called when user restrictions changed status */
+    public void onUserRestrictionsChanged(final boolean status) {
+        if (mUserRestrictions != status) {
+            mUserRestrictions = status;
+            updateNotification();
+        }
+    }
+
     private Resources getResources(@NonNull final Context c, final int subId) {
         if (subId != SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
             return getResourcesForSubId(c, subId);
@@ -124,7 +133,9 @@ public class TetheringNotificationUpdater {
         final boolean tetheringInactive = mDownstreamTypesMask <= DOWNSTREAM_NONE;
 
         synchronized (mUpdateLock) {
-            if (tetheringInactive) {
+            if (mUserRestrictions) {
+                setupRestrictedNotification();
+            } else if (tetheringInactive) {
                 mNetworkSuspended = false;
                 clearNotification();
             } else {
@@ -142,6 +153,14 @@ public class TetheringNotificationUpdater {
 
     private void clearNotification() {
         mNotificationManager.cancel(null /* tag */, NOTIFY_ID);
+    }
+
+    private void setupRestrictedNotification() {
+        final Resources res = getResources(mContext, mActiveDataSubId);
+        final String title = res.getString(R.string.disable_tether_notification_title);
+        final String message = res.getString(R.string.disable_tether_notification_message);
+
+        showNotification(R.drawable.stat_sys_tether_general, title, message, "");
     }
 
     private boolean setupPauseNotification() {
