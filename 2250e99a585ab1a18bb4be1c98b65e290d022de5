@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "66394990_c96cc5d7",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-12-13T07:36:39Z",
+      "side": 1,
+      "message": "Sorry, you have done the catch on l.445-449, I missed them. But you catch wrong exception that stopDhcp is throwing RemoteException.",
+      "parentUuid": "b0e0c885_7b718581",
+      "range": {
+        "startLine": 442,
+        "startChar": 16,
+        "endLine": 442,
+        "endChar": 85
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f767457d_42dd281f",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 17
@@ -143,6 +167,30 @@
     },
     {
       "key": {
+        "uuid": "a675f55a_f7064b16",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1000,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-12-13T07:36:39Z",
+      "side": 1,
+      "message": "You mean there are some expections except RemoteException,ServiceSpecificException that you don\u0027t know and can\u0027t specify it?",
+      "parentUuid": "ddd1cbb6_6ae9291a",
+      "range": {
+        "startLine": 1000,
+        "startChar": 17,
+        "endLine": 1000,
+        "endChar": 28
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d334395a_44fd56ec",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 17
@@ -178,6 +226,30 @@
       "side": 1,
       "message": "I don\u0027t think original name is better. Or you have other strong reason ??",
       "parentUuid": "d334395a_44fd56ec",
+      "range": {
+        "startLine": 2093,
+        "startChar": 19,
+        "endLine": 2093,
+        "endChar": 42
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "51ed57e6_14f9892f",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 2093,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2019-12-13T07:36:39Z",
+      "side": 1,
+      "message": "Not a strong opinion, just want to know why you change the name.",
+      "parentUuid": "567816dc_e986e739",
       "range": {
         "startLine": 2093,
         "startChar": 19,
