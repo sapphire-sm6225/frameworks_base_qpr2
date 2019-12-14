@@ -117,6 +117,30 @@
       "revId": "9c38bd5a9a11c9443656b1be76619c7a0efb142e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2f1e9bbe_7e7c48b3",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 463,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2019-12-14T04:06:42Z",
+      "side": 1,
+      "message": "Thanks for bringing this up. It means a permanent merge failure, with one exception below.\n\nThere is one error from lower level functions that indicates if the device reboots, it will finish the merge. Maybe this should return an ErrorCodeConstant {SUCCESS, ERROR, UPDATE_NEEDS_REBOOT} as well? (I am reusing UPDATE_NEEDS_REBOOT for a different purpose here).",
+      "parentUuid": "4fac3d85_df00bd70",
+      "range": {
+        "startLine": 463,
+        "startChar": 0,
+        "endLine": 463,
+        "endChar": 46
+      },
+      "revId": "9c38bd5a9a11c9443656b1be76619c7a0efb142e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
