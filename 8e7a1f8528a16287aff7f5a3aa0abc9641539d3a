@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cd53a4a6_9d3b2a00",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2545,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2019-12-16T12:19:08Z",
+      "side": 0,
+      "message": "Remove this constant as well?",
+      "range": {
+        "startLine": 2545,
+        "startChar": 31,
+        "endLine": 2545,
+        "endChar": 61
+      },
+      "revId": "8e7a1f8528a16287aff7f5a3aa0abc9641539d3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
