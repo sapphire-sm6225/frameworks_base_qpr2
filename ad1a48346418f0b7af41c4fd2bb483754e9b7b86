@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6d9bce5e_04d3339f",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-17T16:21:26Z",
+      "side": 1,
+      "message": "I think this is not necessary.\n\n\"null instanceof Class\" is always false IIRC.",
+      "range": {
+        "startLine": 142,
+        "startChar": 8,
+        "endLine": 144,
+        "endChar": 9
+      },
+      "revId": "ad1a48346418f0b7af41c4fd2bb483754e9b7b86",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dffd2866_9a8a8cbd",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-17T16:21:26Z",
+      "side": 1,
+      "message": "I like to call this \"that\"....",
+      "range": {
+        "startLine": 148,
+        "startChar": 29,
+        "endLine": 148,
+        "endChar": 39
+      },
+      "revId": "ad1a48346418f0b7af41c4fd2bb483754e9b7b86",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c14266d2_74900244",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2019-12-17T16:21:26Z",
+      "side": 1,
+      "message": "and then this becomes this.state \u003d\u003d that.state\n\nwhich feels oddly satisfying :)",
+      "range": {
+        "startLine": 149,
+        "startChar": 15,
+        "endLine": 149,
+        "endChar": 40
+      },
+      "revId": "ad1a48346418f0b7af41c4fd2bb483754e9b7b86",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
