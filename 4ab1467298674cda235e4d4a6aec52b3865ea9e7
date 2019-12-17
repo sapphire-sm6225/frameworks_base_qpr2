@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "804060a4_f27068b6",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 507,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2019-12-17T12:28:40Z",
+      "side": 1,
+      "message": "How / when is this function supposed to be used ? \n\nAlso, is this the right name ? Other methods in this class use the term payload. Would cleanupAppliedPayload or something like that be more appropriate ? I\u0027m not sure myself but thought i\u0027d check.",
+      "range": {
+        "startLine": 506,
+        "startChar": 7,
+        "endLine": 507,
+        "endChar": 62
+      },
+      "revId": "4ab1467298674cda235e4d4a6aec52b3865ea9e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8d03a3e4_7e38ab33",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2019-12-17T12:28:40Z",
+      "side": 1,
+      "message": "what does this return value signify ?",
+      "range": {
+        "startLine": 512,
+        "startChar": 11,
+        "endLine": 512,
+        "endChar": 19
+      },
+      "revId": "4ab1467298674cda235e4d4a6aec52b3865ea9e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
