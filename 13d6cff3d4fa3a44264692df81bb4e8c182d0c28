@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "f94d2e37_39ccc298",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-17T14:39:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5cac9371_a8a6723d",
+      "range": {
+        "startLine": 113,
+        "startChar": 8,
+        "endLine": 113,
+        "endChar": 43
+      },
+      "revId": "13d6cff3d4fa3a44264692df81bb4e8c182d0c28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "901a6968_ba5dd6ec",
         "filename": "services/tests/servicestests/src/com/android/server/compat/ChangeConfigBuilder.java",
         "patchSetId": 2
@@ -93,6 +117,30 @@
       "revId": "13d6cff3d4fa3a44264692df81bb4e8c182d0c28",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "67de5f10_3072fc94",
+        "filename": "services/tests/servicestests/src/com/android/server/compat/ChangeConfigBuilder.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-17T14:39:45Z",
+      "side": 1,
+      "message": "Went with the latter. It\u0027s what I should\u0027ve done to begin with.",
+      "parentUuid": "901a6968_ba5dd6ec",
+      "range": {
+        "startLine": 83,
+        "startChar": 9,
+        "endLine": 83,
+        "endChar": 15
+      },
+      "revId": "13d6cff3d4fa3a44264692df81bb4e8c182d0c28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
