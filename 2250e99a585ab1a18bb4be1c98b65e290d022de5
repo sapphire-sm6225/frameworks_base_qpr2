@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "88030f3c_f38d3e08",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-12-17T06:21:03Z",
+      "side": 1,
+      "message": "optional: maybe worthy to use switch if you have more than two if. Also consider the possiable ethernet one in the future.",
+      "range": {
+        "startLine": 427,
+        "startChar": 12,
+        "endLine": 427,
+        "endChar": 14
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d93b93b3_63f9cb47",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 17
@@ -97,6 +120,29 @@
     },
     {
       "key": {
+        "uuid": "e07d974a_3a969fb8",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-12-17T06:21:03Z",
+      "side": 1,
+      "message": "Nit: a space or a \".\" to separate \"address\" and e",
+      "range": {
+        "startLine": 446,
+        "startChar": 48,
+        "endLine": 446,
+        "endChar": 49
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "f767457d_42dd281f",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 17
@@ -137,6 +183,52 @@
         "startChar": 34,
         "endLine": 600,
         "endChar": 38
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03760744_b2de36bb",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-12-17T06:21:03Z",
+      "side": 1,
+      "message": "May I know what does it mean here?",
+      "range": {
+        "startLine": 224,
+        "startChar": 0,
+        "endLine": 224,
+        "endChar": 58
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dbc95d0f_0b90e3c1",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-12-17T06:21:03Z",
+      "side": 1,
+      "message": "Nit: you may need to update this since it does not exist now.",
+      "range": {
+        "startLine": 224,
+        "startChar": 29,
+        "endLine": 224,
+        "endChar": 39
       },
       "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
@@ -236,6 +328,122 @@
       "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e32d1914_8e215dc8",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1000,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-12-17T06:21:03Z",
+      "side": 1,
+      "message": "Generally, I thinks it\u0027s not good that we cannot tell what kind of exceptions we will have.",
+      "parentUuid": "1649e5c5_4363cef1",
+      "range": {
+        "startLine": 1000,
+        "startChar": 17,
+        "endLine": 1000,
+        "endChar": 28
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3aafd0a3_d1b6bdb3",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1371,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-12-17T06:21:03Z",
+      "side": 1,
+      "message": "Should we just return if network is null?",
+      "range": {
+        "startLine": 1371,
+        "startChar": 12,
+        "endLine": 1371,
+        "endChar": 78
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7fd67806_e771101c",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1379,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-12-17T06:21:03Z",
+      "side": 1,
+      "message": "Not for this commit. If we want to do so, maybe wtf will be better?",
+      "range": {
+        "startLine": 1378,
+        "startChar": 19,
+        "endLine": 1379,
+        "endChar": 55
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ee59efc9_5bb25fd9",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-12-17T06:21:03Z",
+      "side": 1,
+      "message": "Nit: It\u0027s better to ad the same note as l.224",
+      "range": {
+        "startLine": 261,
+        "startChar": 36,
+        "endLine": 261,
+        "endChar": 37
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "53397a7b_9d607af0",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2019-12-17T06:21:03Z",
+      "side": 1,
+      "message": "Nit: ditto for note and the other places.",
+      "range": {
+        "startLine": 281,
+        "startChar": 36,
+        "endLine": 281,
+        "endChar": 37
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     },
     {
       "key": {
