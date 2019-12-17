@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d56203a2_91e3faa7",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-17T16:30:28Z",
+      "side": 1,
+      "message": "I\u0027ve noticed some implementations add this nullcheck, others omit it, others still use\n`obj !\u003d null \u0026\u0026 this.getClass() !\u003d obj.getClass()`\n\nThere are many ways to skin a cat...",
+      "parentUuid": "6d9bce5e_04d3339f",
+      "range": {
+        "startLine": 142,
+        "startChar": 8,
+        "endLine": 144,
+        "endChar": 9
+      },
+      "revId": "ad1a48346418f0b7af41c4fd2bb483754e9b7b86",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dffd2866_9a8a8cbd",
         "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
         "patchSetId": 4
@@ -59,6 +83,30 @@
       "writtenOn": "2019-12-17T16:21:26Z",
       "side": 1,
       "message": "and then this becomes this.state \u003d\u003d that.state\n\nwhich feels oddly satisfying :)",
+      "range": {
+        "startLine": 149,
+        "startChar": 15,
+        "endLine": 149,
+        "endChar": 40
+      },
+      "revId": "ad1a48346418f0b7af41c4fd2bb483754e9b7b86",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "570e967e_4c47167d",
+        "filename": "core/java/com/android/internal/compat/OverrideAllowedState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2019-12-17T16:30:28Z",
+      "side": 1,
+      "message": "I am a bit like Alexander Hamilton - I am never satisfied.",
+      "parentUuid": "c14266d2_74900244",
       "range": {
         "startLine": 149,
         "startChar": 15,
