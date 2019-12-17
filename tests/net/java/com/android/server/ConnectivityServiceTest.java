@@ -6255,6 +6255,33 @@ public class ConnectivityServiceTest {
                 vpnNai, null /* networkCapabilities */));
     }
 
+    @Test
+    public void testAddInterfaceForCarrierVpn() throws Exception {
+        LinkProperties lp = new LinkProperties();
+        lp.setInterfaceName("tun0");
+        lp.addRoute(new RouteInfo(new IpPrefix(Inet6Address.ANY, 0), null));
+        // The uid range needs to cover the test app so the network is visible to it.
+        final UidRange vpnRange = UidRange.createForUser(VPN_USER);
+        final TestNetworkAgentWrapper vpnNetworkAgent =
+                establishVpn(lp, Binder.getCallingUid(), Collections.singleton(vpnRange));
+        int netId = vpnNetworkAgent.getNetwork().netId;
+        NetworkAgentInfo nai = mService.getNetworkAgentInfoForNetwork(vpnNetworkAgent.getNetwork());
+        nai.networkMisc.isCarrierVpn = true;
+        mWiFiNetworkAgent = new TestNetworkAgentWrapper(TRANSPORT_WIFI);
+        mWiFiNetworkAgent.connect(true);
+        mService.updateInterfaces(
+                lp, null, netId, new NetworkCapabilities(), 1);
+        verify(mNetworkManagementService).addInterfaceToNetwork(eq("tun0"), eq(netId), eq(true));
+
+        reset(mNetworkManagementService);
+        mService.getNetworkAgentInfoForNetwork(mWiFiNetworkAgent.getNetwork())
+                .networkCapabilities.setOwnerId(Binder.getCallingUid());
+        //mWiFiNetworkAgent.getNetworkCapabilities().setOwnerId(Binder.getCallingUid());
+        mService.updateInterfaces(
+                lp, null, netId, new NetworkCapabilities(), 1);
+        verify(mNetworkManagementService).addInterfaceToNetwork(eq("tun0"), eq(netId), eq(false));
+    }
+
 
     private TestNetworkAgentWrapper establishVpn(LinkProperties lp, int ownerId,
             Set<UidRange> vpnRange) throws Exception {

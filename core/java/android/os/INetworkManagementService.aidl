@@ -353,7 +353,7 @@ interface INetworkManagementService
     /**
      * Add an interface to a network.
      */
-    void addInterfaceToNetwork(String iface, int netId);
+    void addInterfaceToNetwork(String iface, int netId, boolean carrierVpnSpec);
 
     /**
      * Remove an Interface from a network.

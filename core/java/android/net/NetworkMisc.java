@@ -48,6 +48,12 @@ public class NetworkMisc implements Parcelable {
     public int carrierId;
 
     /**
+     * If the {@link Network} is a carrier VPN, whether current default network is owned by the
+     * carrier app (see {@link com.android.server.ConnectivityService#isVpnNetwork}).
+     */
+    public boolean isCarrierVpnNetwork;
+
+    /**
      * Set if the network was manually/explicitly connected to by the user either from settings
      * or a 3rd party app.  For example, turning on cell data is not explicit but tapping on a wifi
      * ap in the wifi settings to trigger a connection is explicit.  A 3rd party app asking to
@@ -103,6 +109,7 @@ public class NetworkMisc implements Parcelable {
             allowBypass = nm.allowBypass;
             isCarrierVpn = nm.isCarrierVpn;
             carrierId = nm.carrierId;
+            isCarrierVpnNetwork = nm.isCarrierVpnNetwork;
             explicitlySelected = nm.explicitlySelected;
             acceptUnvalidated = nm.acceptUnvalidated;
             subscriberId = nm.subscriberId;
@@ -121,6 +128,7 @@ public class NetworkMisc implements Parcelable {
         out.writeInt(allowBypass ? 1 : 0);
         out.writeInt(isCarrierVpn ? 1 : 0);
         out.writeInt(carrierId);
+        out.writeInt(isCarrierVpnNetwork ? 1 : 0);
         out.writeInt(explicitlySelected ? 1 : 0);
         out.writeInt(acceptUnvalidated ? 1 : 0);
         out.writeString(subscriberId);
@@ -135,6 +143,7 @@ public class NetworkMisc implements Parcelable {
             networkMisc.allowBypass = in.readInt() != 0;
             networkMisc.isCarrierVpn = in.readInt() != 0;
             networkMisc.carrierId = in.readInt();
+            networkMisc.isCarrierVpnNetwork = in.readInt() != 0;
             networkMisc.explicitlySelected = in.readInt() != 0;
             networkMisc.acceptUnvalidated = in.readInt() != 0;
             networkMisc.subscriberId = in.readString();

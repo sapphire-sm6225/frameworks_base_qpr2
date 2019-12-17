@@ -2020,20 +2020,25 @@ public class NetworkManagementService extends INetworkManagementService.Stub {
     }
 
     @Override
-    public void addInterfaceToNetwork(String iface, int netId) {
-        modifyInterfaceInNetwork(MODIFY_OPERATION_ADD, netId, iface);
+    public void addInterfaceToNetwork(String iface, int netId, boolean carrierVpnSpec) {
+        modifyInterfaceInNetwork(MODIFY_OPERATION_ADD, netId, iface, carrierVpnSpec);
     }
 
     @Override
     public void removeInterfaceFromNetwork(String iface, int netId) {
-        modifyInterfaceInNetwork(MODIFY_OPERATION_REMOVE, netId, iface);
+        modifyInterfaceInNetwork(MODIFY_OPERATION_REMOVE, netId, iface, false /* carrierVpnSpec */);
     }
 
-    private void modifyInterfaceInNetwork(boolean add, int netId, String iface) {
+    private void modifyInterfaceInNetwork(
+            boolean add, int netId, String iface, boolean carrierVpnSpec) {
         NetworkStack.checkNetworkStackPermission(mContext);
         try {
             if (add) {
-                mNetdService.networkAddInterface(netId, iface);
+                if (carrierVpnSpec) {
+                    mNetdService.networkAddInterfaceForNonCarrierNetwork(netId, iface);
+                } else {
+                    mNetdService.networkAddInterface(netId, iface);
+                }
             } else {
                 mNetdService.networkRemoveInterface(netId, iface);
             }
@@ -2120,7 +2125,8 @@ public class NetworkManagementService extends INetworkManagementService.Stub {
 
     @Override
     public void addInterfaceToLocalNetwork(String iface, List<RouteInfo> routes) {
-        modifyInterfaceInNetwork(MODIFY_OPERATION_ADD, INetd.LOCAL_NET_ID, iface);
+        modifyInterfaceInNetwork(
+                MODIFY_OPERATION_ADD, INetd.LOCAL_NET_ID, iface, false /* carrierVpnSpec */);
 
         for (RouteInfo route : routes) {
             if (!route.isDefaultRoute()) {
@@ -2135,7 +2141,8 @@ public class NetworkManagementService extends INetworkManagementService.Stub {
 
     @Override
     public void removeInterfaceFromLocalNetwork(String iface) {
-        modifyInterfaceInNetwork(MODIFY_OPERATION_REMOVE, INetd.LOCAL_NET_ID, iface);
+        modifyInterfaceInNetwork(
+                MODIFY_OPERATION_REMOVE, INetd.LOCAL_NET_ID, iface, false /* carrierVpnSpec */);
     }
 
     @Override

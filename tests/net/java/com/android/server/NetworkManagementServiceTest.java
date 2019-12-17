@@ -16,6 +16,7 @@
 
 package com.android.server;
 
+import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.doNothing;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
@@ -191,5 +192,17 @@ public class NetworkManagementServiceTest {
 
         // Make sure nothing else was called.
         verifyNoMoreInteractions(observer);
+    }
+
+    @Test
+    public void testAddInterfaceForCarrierVpn() throws Exception {
+        String iface = "wlan0";
+        int netId = 600;
+        mNMService.addInterfaceToNetwork(iface, netId, true);
+        verify(mNetdService).networkAddInterfaceForNonCarrierNetwork(eq(netId), eq(iface));
+
+        reset(mNetdService);
+        mNMService.addInterfaceToNetwork(iface, netId, false);
+        verify(mNetdService).networkAddInterface(eq(netId), eq(iface));
     }
 }

@@ -5724,7 +5724,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
     }
 
-    private void updateInterfaces(final @Nullable LinkProperties newLp,
+    @VisibleForTesting
+    protected void updateInterfaces(final @Nullable LinkProperties newLp,
             final @Nullable LinkProperties oldLp, final int netId,
             final @Nullable NetworkCapabilities caps, final int legacyType) {
         final CompareResult<String> interfaceDiff = new CompareResult<>(
@@ -5732,10 +5733,20 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 newLp != null ? newLp.getAllInterfaceNames() : null);
         if (!interfaceDiff.added.isEmpty()) {
             final IBatteryStats bs = mDeps.getBatteryStatsService();
+            final NetworkAgentInfo nai = getNetworkAgentInfoForNetId(netId);
+            final NetworkAgentInfo defaultNai = getDefaultNetwork();
             for (final String iface : interfaceDiff.added) {
                 try {
                     if (DBG) log("Adding iface " + iface + " to network " + netId);
-                    mNMS.addInterfaceToNetwork(iface, netId);
+                    if (nai != null && nai.networkMisc != null && nai.networkMisc.isCarrierVpn
+                            && defaultNai != null) {
+                        // Add interface for carrier VPN network.
+                        boolean carrierNetwork = isVpnNetwork(nai, defaultNai.networkCapabilities);
+                        nai.networkMisc.isCarrierVpnNetwork = carrierNetwork;
+                        mNMS.addInterfaceToNetwork(iface, netId, !carrierNetwork);
+                    } else {
+                        mNMS.addInterfaceToNetwork(iface, netId, false /* carrierVpnSpec */);
+                    }
                     wakeupModifyInterface(iface, caps, true);
                     bs.noteNetworkInterfaceType(iface, legacyType);
                 } catch (Exception e) {
