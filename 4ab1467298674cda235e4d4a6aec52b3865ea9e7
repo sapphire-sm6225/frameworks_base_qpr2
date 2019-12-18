@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7334cecd_bb44d279",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 507,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2019-12-18T00:41:10Z",
+      "side": 1,
+      "message": "Will do.",
+      "parentUuid": "804060a4_f27068b6",
+      "range": {
+        "startLine": 506,
+        "startChar": 7,
+        "endLine": 507,
+        "endChar": 62
+      },
+      "revId": "4ab1467298674cda235e4d4a6aec52b3865ea9e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8d03a3e4_7e38ab33",
         "filename": "core/java/android/os/UpdateEngine.java",
         "patchSetId": 4
@@ -36,6 +60,30 @@
       "writtenOn": "2019-12-17T12:28:40Z",
       "side": 1,
       "message": "what does this return value signify ?",
+      "range": {
+        "startLine": 512,
+        "startChar": 11,
+        "endLine": 512,
+        "endChar": 19
+      },
+      "revId": "4ab1467298674cda235e4d4a6aec52b3865ea9e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "05ffa114_a3c05649",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2019-12-18T00:41:10Z",
+      "side": 1,
+      "message": "I am going to change this to an ErrorCode (int). I\u0027ll put more docs here.",
+      "parentUuid": "8d03a3e4_7e38ab33",
       "range": {
         "startLine": 512,
         "startChar": 11,
