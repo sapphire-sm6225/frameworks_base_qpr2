@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ce42850e_93116023",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 560,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2019-12-18T01:29:23Z",
+      "side": 1,
+      "message": "I don\u0027t like the fact that there are two \"transient errors\" now (ServiceSpecificException and returning ERROR). Any suggestions?",
+      "range": {
+        "startLine": 559,
+        "startChar": 0,
+        "endLine": 560,
+        "endChar": 56
+      },
+      "revId": "962001b39db8a246bacdce1ac97238238728425a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
