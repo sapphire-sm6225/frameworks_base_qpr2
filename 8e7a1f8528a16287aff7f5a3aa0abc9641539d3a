@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "210765cd_6d275806",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2545,
+      "author": {
+        "id": 1494277
+      },
+      "writtenOn": "2019-12-19T19:17:53Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "cd53a4a6_9d3b2a00",
+      "range": {
+        "startLine": 2545,
+        "startChar": 31,
+        "endLine": 2545,
+        "endChar": 61
+      },
+      "revId": "8e7a1f8528a16287aff7f5a3aa0abc9641539d3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "48b48ad5_a507ff68",
         "filename": "services/tests/servicestests/src/com/android/server/locksettings/SyntheticPasswordTests.java",
         "patchSetId": 3
@@ -36,6 +60,30 @@
       "writtenOn": "2019-12-18T12:09:21Z",
       "side": 0,
       "message": "These migration tests are still useful to keep as migration is still a real thing (flash device from O directly to R). Can you just mark the test @Ignore and I\u0027ll try to re-instantiate them later.",
+      "range": {
+        "startLine": 263,
+        "startChar": 0,
+        "endLine": 265,
+        "endChar": 0
+      },
+      "revId": "8e7a1f8528a16287aff7f5a3aa0abc9641539d3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "18a611c0_d5762ee1",
+        "filename": "services/tests/servicestests/src/com/android/server/locksettings/SyntheticPasswordTests.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 1494277
+      },
+      "writtenOn": "2019-12-19T19:17:53Z",
+      "side": 0,
+      "message": "Spoke to Paul on this the other day and he mentioned we can restrict OTA from O to R so we can remove all the migration code.",
+      "parentUuid": "48b48ad5_a507ff68",
       "range": {
         "startLine": 263,
         "startChar": 0,

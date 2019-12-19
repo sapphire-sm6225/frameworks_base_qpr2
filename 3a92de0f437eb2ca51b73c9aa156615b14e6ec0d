@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9a69d369_8bec9c61",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1494277
+      },
+      "writtenOn": "2019-12-19T19:17:53Z",
+      "side": 1,
+      "message": "I have run all tests under locksettings with these two changes and they pass.",
+      "parentUuid": "97cb202c_d2084189",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 12
+      },
+      "revId": "3a92de0f437eb2ca51b73c9aa156615b14e6ec0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "645af5d8_ce4cc7d3",
         "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2019-12-16T12:19:08Z",
       "side": 1,
       "message": "why not just inlining this method then?",
+      "range": {
+        "startLine": 2539,
+        "startChar": 22,
+        "endLine": 2539,
+        "endChar": 60
+      },
+      "revId": "3a92de0f437eb2ca51b73c9aa156615b14e6ec0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "27cbbcda_c509e9bc",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2539,
+      "author": {
+        "id": 1494277
+      },
+      "writtenOn": "2019-12-19T19:17:53Z",
+      "side": 1,
+      "message": "I was thinking of doing this along with removing all the migration code.",
+      "parentUuid": "645af5d8_ce4cc7d3",
       "range": {
         "startLine": 2539,
         "startChar": 22,
