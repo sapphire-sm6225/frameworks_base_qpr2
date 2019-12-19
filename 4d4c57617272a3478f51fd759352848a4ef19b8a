@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8f06cb32_30733c71",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2019-12-19T09:49:12Z",
+      "side": 1,
+      "message": "add bug number (146040259?)",
+      "revId": "4d4c57617272a3478f51fd759352848a4ef19b8a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
