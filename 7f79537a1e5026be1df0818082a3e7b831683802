@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c050302f_41cf0031",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2009,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2019-12-20T21:09:34Z",
+      "side": 1,
+      "message": "Doc block isn\u0027t aligned properly and should have a space before it.\n\nOtherwise seems reasonable.",
+      "range": {
+        "startLine": 2007,
+        "startChar": 5,
+        "endLine": 2009,
+        "endChar": 7
+      },
+      "revId": "7f79537a1e5026be1df0818082a3e7b831683802",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
