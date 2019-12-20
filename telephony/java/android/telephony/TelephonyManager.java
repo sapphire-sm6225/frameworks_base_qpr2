@@ -2577,6 +2577,9 @@ public class TelephonyManager {
      * MobileSignalController.mapIconSets().
      * Do not add negative types.
      */
+    /** Include all network types when filtering. {@hide} */
+    @UnsupportedAppUsage
+    public static final int NETWORK_TYPE_ALL = -1;
     /** Network type is unknown */
     public static final int NETWORK_TYPE_UNKNOWN = TelephonyProtoEnums.NETWORK_TYPE_UNKNOWN; // = 0.
     /** Current network is GPRS */
