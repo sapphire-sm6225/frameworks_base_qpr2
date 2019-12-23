@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f893d402_a1058f92",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-12-23T04:47:10Z",
+      "side": 1,
+      "message": "Nit: cannot use @hide APIs ?",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 17
+      },
+      "revId": "8f8b1a083c84c445795548aba6088017c603e2ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c47d989_c183a79c",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 6495,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2019-12-23T04:47:10Z",
+      "side": 1,
+      "message": "How about just deleting this setting ? It can be replaced by DeviceConfig.",
+      "range": {
+        "startLine": 6495,
+        "startChar": 4,
+        "endLine": 6495,
+        "endChar": 107
+      },
+      "revId": "8f8b1a083c84c445795548aba6088017c603e2ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
