@@ -680,4 +680,19 @@ final class ConnectionServiceAdapter implements DeathRecipient {
             }
         }
     }
+
+
+    /**
+     * Sets call-direction when simulating a single party call.
+     * See {@link Conference#setCallDirection(int)} for more information.
+     */
+    void setCallDirection(String callId, int callDirection) {
+        Log.v(this, "onCallDirectionChanged: %s %d", callId, callDirection);
+        for (IConnectionServiceAdapter adapter : mAdapters) {
+            try {
+                adapter.setCallDirection(callId, callDirection, Log.getExternalSession());
+            } catch (RemoteException ignored) {
+            }
+        }
+    }
 }

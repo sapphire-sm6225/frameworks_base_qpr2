@@ -1292,6 +1292,15 @@ public abstract class ConnectionService extends Service {
                 mAdapter.onConnectionEvent(id, event, extras);
             }
         }
+
+
+        @Override
+        public void onCallDirectionChanged(Conference c, int callDirection) {
+            String id = mIdByConference.get(c);
+            if (id != null) {
+                mAdapter.setCallDirection(id, callDirection);
+            }
+        }
     };
 
     private final Connection.Listener mConnectionListener = new Connection.Listener() {

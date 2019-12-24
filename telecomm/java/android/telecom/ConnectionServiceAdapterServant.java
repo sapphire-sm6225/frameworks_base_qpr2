@@ -642,6 +642,13 @@ final class ConnectionServiceAdapterServant {
             args.arg3 = sessionInfo;
             mHandler.obtainMessage(MSG_SET_CONFERENCE_STATE, args).sendToTarget();
         }
+
+
+        @Override
+        public void setCallDirection(String callId, int callDirection,
+                Session.Info sessionInfo) {
+            // Do nothing
+        }
     };
 
     public ConnectionServiceAdapterServant(IConnectionServiceAdapter delegate) {
