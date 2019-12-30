@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0bfdefa9_2f66e944",
+        "filename": "core/java/android/net/NetworkTemplate.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2019-12-30T09:50:55Z",
+      "side": 1,
+      "message": "question: should we take networkType or networkClass?\nIt seems networkClass is less detail.\nhttps://source.corp.google.com/android/frameworks/base/telephony/java/android/telephony/TelephonyManager.java;l\u003d2784?q\u003dgetNetworkClass\n\nassuming we take networkClass, if we want to collect NETWORK_TYPE_1X\nmetrics in future, it will be infeasible since it is included in\nNETWORK_CLASS_2G, and that one seems less flexible to change.\n\n+lorenzo@, jchalard@ for input.",
+      "range": {
+        "startLine": 144,
+        "startChar": 63,
+        "endLine": 144,
+        "endChar": 74
+      },
+      "revId": "e8d80d76536c5c51814a01654e774d38a636c279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
