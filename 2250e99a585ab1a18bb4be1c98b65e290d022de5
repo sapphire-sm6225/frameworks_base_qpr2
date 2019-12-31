@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "26f684bd_09d4b075",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-31T11:00:37Z",
+      "side": 1,
+      "message": "Ack, this code should be refined when I start to fix b/130879722",
+      "parentUuid": "88030f3c_f38d3e08",
+      "range": {
+        "startLine": 427,
+        "startChar": 12,
+        "endLine": 427,
+        "endChar": 14
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d93b93b3_63f9cb47",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 17
@@ -120,6 +144,30 @@
     },
     {
       "key": {
+        "uuid": "cd312c5d_68b51533",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 442,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-31T11:00:37Z",
+      "side": 1,
+      "message": "Looking the code again, stopDhcp already catch RemoteException. No catch wrong exception here.",
+      "parentUuid": "23857fe0_ecf13a2d",
+      "range": {
+        "startLine": 442,
+        "startChar": 16,
+        "endLine": 442,
+        "endChar": 85
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e07d974a_3a969fb8",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 17
@@ -140,6 +188,30 @@
       "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2ef3bf8e_bf381a42",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-31T11:00:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e07d974a_3a969fb8",
+      "range": {
+        "startLine": 446,
+        "startChar": 48,
+        "endLine": 446,
+        "endChar": 49
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -190,6 +262,30 @@
     },
     {
       "key": {
+        "uuid": "d5a6bec4_d0ca96b2",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 600,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-31T11:00:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "731b9533_1582fea5",
+      "range": {
+        "startLine": 600,
+        "startChar": 34,
+        "endLine": 600,
+        "endChar": 38
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "03760744_b2de36bb",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
         "patchSetId": 17
@@ -233,6 +329,54 @@
       "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8f0dca13_66363365",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-31T11:00:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dbc95d0f_0b90e3c1",
+      "range": {
+        "startLine": 224,
+        "startChar": 29,
+        "endLine": 224,
+        "endChar": 39
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "46742b68_bcf5cb5a",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-31T11:00:37Z",
+      "side": 1,
+      "message": "mNMService is @hide. Should not use it when tethering module be production.",
+      "parentUuid": "03760744_b2de36bb",
+      "range": {
+        "startLine": 224,
+        "startChar": 0,
+        "endLine": 224,
+        "endChar": 58
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -355,6 +499,30 @@
     },
     {
       "key": {
+        "uuid": "ba454962_fde6afd9",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1000,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-31T11:00:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e32d1914_8e215dc8",
+      "range": {
+        "startLine": 1000,
+        "startChar": 17,
+        "endLine": 1000,
+        "endChar": 28
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3aafd0a3_d1b6bdb3",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
         "patchSetId": 17
@@ -375,6 +543,30 @@
       "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "56dfd36c_3d9afe28",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1371,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-31T11:00:37Z",
+      "side": 1,
+      "message": "We still need to set NETID_UNSET to netd.\nhttps://osscs.corp.google.com/android/platform/superproject/+/master:system/netd/server/TetherController.cpp;l\u003d396?ss\u003dandroid\u0026q\u003dsetDnsForwarders",
+      "parentUuid": "3aafd0a3_d1b6bdb3",
+      "range": {
+        "startLine": 1371,
+        "startChar": 12,
+        "endLine": 1371,
+        "endChar": 78
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -401,6 +593,30 @@
     },
     {
       "key": {
+        "uuid": "e615e8dd_a6ab1de2",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1379,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-31T11:00:37Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "7fd67806_e771101c",
+      "range": {
+        "startLine": 1378,
+        "startChar": 19,
+        "endLine": 1379,
+        "endChar": 55
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ee59efc9_5bb25fd9",
         "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
         "patchSetId": 17
@@ -424,6 +640,30 @@
     },
     {
       "key": {
+        "uuid": "26e7cc2b_47176dd3",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-31T11:00:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ee59efc9_5bb25fd9",
+      "range": {
+        "startLine": 261,
+        "startChar": 36,
+        "endLine": 261,
+        "endChar": 37
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "53397a7b_9d607af0",
         "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
         "patchSetId": 17
@@ -444,6 +684,30 @@
       "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c1170614_8b1fc7ea",
+        "filename": "packages/Tethering/tests/unit/src/android/net/ip/IpServerTest.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2019-12-31T11:00:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "53397a7b_9d607af0",
+      "range": {
+        "startLine": 281,
+        "startChar": 36,
+        "endLine": 281,
+        "endChar": 37
+      },
+      "revId": "2250e99a585ab1a18bb4be1c98b65e290d022de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
