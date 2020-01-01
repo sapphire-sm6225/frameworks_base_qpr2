@@ -45,6 +45,8 @@ import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
 import android.net.ConnectivityManager;
+import android.net.Network;
+import android.net.NetworkCapabilities;
 import android.net.NetworkStats;
 import android.net.Uri;
 import android.os.AsyncTask;
@@ -110,6 +112,7 @@ import java.io.IOException;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.List;
@@ -432,7 +435,7 @@ public class TelephonyManager {
                 if (!isVoiceCapable() && !isSmsCapable() && mContext != null) {
                     ConnectivityManager cm = (ConnectivityManager) mContext
                             .getSystemService(Context.CONNECTIVITY_SERVICE);
-                    if (cm != null && !cm.isNetworkSupported(ConnectivityManager.TYPE_MOBILE)) {
+                    if (cm != null && !isMobileNetworkSupported(cm)) {
                         modemCount = MODEM_COUNT_NO_MODEM;
                     }
                 }
@@ -446,6 +449,13 @@ public class TelephonyManager {
                 break;
         }
         return modemCount;
+    }
+
+    private static boolean isMobileNetworkSupported(ConnectivityManager cm) {
+        Network[] networks = cm.getAllNetworks();
+        return Arrays.stream(networks).anyMatch(
+                network -> cm.getNetworkCapabilities(network)
+                        .hasTransport(NetworkCapabilities.TRANSPORT_CELLULAR));
     }
 
     /**
