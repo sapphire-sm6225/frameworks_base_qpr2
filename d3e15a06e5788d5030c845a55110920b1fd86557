@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e311f159_5278c32a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-01-02T02:39:26Z",
+      "side": 1,
+      "message": "not use? not access?",
+      "range": {
+        "startLine": 10,
+        "startChar": 4,
+        "endLine": 10,
+        "endChar": 8
+      },
+      "revId": "d3e15a06e5788d5030c845a55110920b1fd86557",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7a6f6460_d5a2b7ef",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-01-02T02:39:26Z",
+      "side": 1,
+      "message": "Though it may not fail the test, you may want to test SettingsBackupTest since you touch Settings.java.",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 4
+      },
+      "revId": "d3e15a06e5788d5030c845a55110920b1fd86557",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2fbde20e_0869aa47",
+        "filename": "core/java/android/provider/Settings.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-01-02T02:39:26Z",
+      "side": 1,
+      "message": "Don\u0027t you want to also explore it as @TestApi though it looks no test referring to it.(which looks not good. It means there is no test coverage for it.)",
+      "range": {
+        "startLine": 234,
+        "startChar": 4,
+        "endLine": 234,
+        "endChar": 14
+      },
+      "revId": "d3e15a06e5788d5030c845a55110920b1fd86557",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

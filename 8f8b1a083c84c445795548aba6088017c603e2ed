@@ -45,6 +45,29 @@
       "revId": "8f8b1a083c84c445795548aba6088017c603e2ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a0a17ddf_42de5559",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 6496,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-01-02T02:39:26Z",
+      "side": 1,
+      "message": "Also put it into DeviceConfig? Ideally, Setting should be replaced by DeviceConfig in a mainline module, right?",
+      "range": {
+        "startLine": 6496,
+        "startChar": 37,
+        "endLine": 6496,
+        "endChar": 60
+      },
+      "revId": "8f8b1a083c84c445795548aba6088017c603e2ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
