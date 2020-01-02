@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c0a59ebf_ec24f1d4",
+        "filename": "core/java/android/os/UpdateEngine.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 553,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2020-01-02T19:11:33Z",
+      "side": 1,
+      "message": "Can you add an @IntDef for the error codes?\n\nCan be done in a follow up CL, but any ints-as-enum should be using @IntDefs to enforce type safety.",
+      "revId": "e9cc2bbc4f81b8fd4034b3edda10208c2893fd4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
