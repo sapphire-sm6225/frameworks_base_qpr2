@@ -126,6 +126,12 @@ public class NetworkFactory extends Handler {
      */
     public static final int EVENT_UNFULFILLABLE_REQUEST = BASE + 4;
 
+    /**
+     * This comparator is using {@link Integer#compare()} to compare the score of ns1 and ns2.
+     * If the value is 0 it means ns1 == ns2.
+     * If the value less than 0 it means ns1 < ns2.
+     * If the value greater than 0 it means ns1 > ns2.
+     */
     private static final Comparator<NetworkScore> NETWORK_SCORE_COMPARATOR =
             (ns1, ns2) -> Integer.compare(ns1.getIntExtension(LEGACY_SCORE),
             ns2.getIntExtension(LEGACY_SCORE));
