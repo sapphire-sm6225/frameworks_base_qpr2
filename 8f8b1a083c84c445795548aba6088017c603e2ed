@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e452d1b5_110c4149",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-03T10:36:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f893d402_a1058f92",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 17
+      },
+      "revId": "8f8b1a083c84c445795548aba6088017c603e2ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5c47d989_c183a79c",
         "filename": "api/system-current.txt",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "fc4d86eb_4195fea2",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 6495,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-03T10:36:49Z",
+      "side": 1,
+      "message": "Hmm, switch to DeviceConfig means OEM can\u0027t change it. For new added flag, I think use DeviceConfig is correct. For this legacy dhcp server(dnsmasq), I am not sure if there is any OEM still want to use it(maybe for there upgraded devices ??). Note: In the mainline meetings, we have said dnsmsq will be deprecateqd but would not be removed in R.",
+      "parentUuid": "5c47d989_c183a79c",
+      "range": {
+        "startLine": 6495,
+        "startChar": 4,
+        "endLine": 6495,
+        "endChar": 107
+      },
+      "revId": "8f8b1a083c84c445795548aba6088017c603e2ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a0a17ddf_42de5559",
         "filename": "api/system-current.txt",
         "patchSetId": 2
@@ -68,6 +116,30 @@
       "revId": "8f8b1a083c84c445795548aba6088017c603e2ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "959efdc1_d6caafb9",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 6496,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-03T10:36:49Z",
+      "side": 1,
+      "message": "As I know OEM may not have permission to change DeviceConfig, but OEM should able to configure tether_offload_disabled value that their product may not support tether offload. So it may not suitable to migrate tether_offload_disabled to DeviceConfig.",
+      "parentUuid": "a0a17ddf_42de5559",
+      "range": {
+        "startLine": 6496,
+        "startChar": 37,
+        "endLine": 6496,
+        "endChar": 60
+      },
+      "revId": "8f8b1a083c84c445795548aba6088017c603e2ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

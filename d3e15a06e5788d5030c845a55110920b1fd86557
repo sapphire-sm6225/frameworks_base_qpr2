@@ -68,6 +68,30 @@
       "revId": "d3e15a06e5788d5030c845a55110920b1fd86557",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "43ee3e07_80168e10",
+        "filename": "core/java/android/provider/Settings.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-03T10:36:49Z",
+      "side": 1,
+      "message": "Done. Btw, there is GTS ProvisioningTest should cover this.",
+      "parentUuid": "2fbde20e_0869aa47",
+      "range": {
+        "startLine": 234,
+        "startChar": 4,
+        "endLine": 234,
+        "endChar": 14
+      },
+      "revId": "d3e15a06e5788d5030c845a55110920b1fd86557",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
