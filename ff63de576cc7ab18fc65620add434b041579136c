@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "76ee190c_f91e5162",
+        "filename": "telephony/java/android/telephony/ServiceState.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2001,
+      "author": {
+        "id": 1121193
+      },
+      "writtenOn": "2020-01-04T22:14:17Z",
+      "side": 1,
+      "message": "shouldn\u0027t the logic be like this:\n\nif (psRegState !\u003dnull \u0026\u0026 psRegState \u003d\u003d SEARCHING) return true;\nif (csRegState !\u003dnull \u0026\u0026 csRegState \u003d\u003d SEARCHING) return true;\nreturn false;",
+      "range": {
+        "startLine": 1983,
+        "startChar": 7,
+        "endLine": 2001,
+        "endChar": 21
+      },
+      "revId": "ff63de576cc7ab18fc65620add434b041579136c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
