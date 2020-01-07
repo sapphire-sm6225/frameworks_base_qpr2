@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "17123eb1_41e9116c",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 6495,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-07T03:45:59Z",
+      "side": 1,
+      "message": "If this was added in Q, then it\u0027s probably better to have it in DeviceConfig. That way we can roll it out as an experiment. OEMs can still overlay it using an RRO APK.",
+      "parentUuid": "fc4d86eb_4195fea2",
+      "range": {
+        "startLine": 6495,
+        "startChar": 4,
+        "endLine": 6495,
+        "endChar": 107
+      },
+      "revId": "8f8b1a083c84c445795548aba6088017c603e2ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a0a17ddf_42de5559",
         "filename": "api/system-current.txt",
         "patchSetId": 2
