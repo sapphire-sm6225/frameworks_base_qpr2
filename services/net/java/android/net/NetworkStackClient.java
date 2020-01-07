@@ -22,29 +22,23 @@ import static android.os.IServiceManager.DUMP_FLAG_PRIORITY_NORMAL;
 import android.annotation.NonNull;
 import android.annotation.Nullable;
 import android.content.Context;
-import android.net.dhcp.DhcpServingParamsParcel;
-import android.net.dhcp.IDhcpServerCallbacks;
-import android.net.ip.IIpClientCallbacks;
+import android.net.networkstack.NetworkStackClientBase;
+import android.net.networkstack.NetworkStackClientBase.NetworkStackCallback;
 import android.net.util.SharedLog;
-import android.os.Binder;
 import android.os.IBinder;
-import android.os.Process;
-import android.os.RemoteException;
 import android.os.ServiceManager;
-import android.os.UserHandle;
 import android.util.Slog;
 
 import com.android.internal.annotations.GuardedBy;
 import com.android.internal.annotations.VisibleForTesting;
 
 import java.io.PrintWriter;
-import java.util.ArrayList;
 
 /**
  * Service used to communicate with the network stack, which is running in a separate module.
  * @hide
  */
-public class NetworkStackClient {
+public class NetworkStackClient extends NetworkStackClientBase {
     private static final String TAG = NetworkStackClient.class.getSimpleName();
 
     private static final int NETWORKSTACK_TIMEOUT_MS = 10_000;
@@ -54,21 +48,10 @@ public class NetworkStackClient {
     @NonNull
     private final Dependencies mDependencies;
 
-    @NonNull
-    @GuardedBy("mPendingNetStackRequests")
-    private final ArrayList<NetworkStackCallback> mPendingNetStackRequests = new ArrayList<>();
-    @Nullable
-    @GuardedBy("mPendingNetStackRequests")
-    private INetworkStackConnector mConnector;
-
     @GuardedBy("mLog")
     private final SharedLog mLog = new SharedLog(TAG);
 
     private volatile boolean mWasSystemServerInitialized = false;
-
-    private interface NetworkStackCallback {
-        void onNetworkStackConnected(INetworkStackConnector connector);
-    }
 
     @VisibleForTesting
     protected NetworkStackClient(@NonNull Dependencies dependencies) {
@@ -82,7 +65,6 @@ public class NetworkStackClient {
     @VisibleForTesting
     protected interface Dependencies {
         void addToServiceManager(@NonNull IBinder service);
-        void checkCallerUid();
         ConnectivityModuleConnector getConnectivityModuleConnector();
     }
 
@@ -91,22 +73,6 @@ public class NetworkStackClient {
         public void addToServiceManager(@NonNull IBinder service) {
             ServiceManager.addService(Context.NETWORK_STACK_SERVICE, service,
                     false /* allowIsolated */, DUMP_FLAG_PRIORITY_HIGH | DUMP_FLAG_PRIORITY_NORMAL);
-        }
-
-        @Override
-        public void checkCallerUid() {
-            final int caller = Binder.getCallingUid();
-            // This is a client lib so "caller" is the current UID in most cases. The check is done
-            // here in the caller's process just to provide a nicer error message to clients; more
-            // generic checks are also done in NetworkStackService.
-            // See PermissionUtil in NetworkStack for the actual check on the service side - the
-            // checks here should be kept in sync with PermissionUtil.
-            if (caller != Process.SYSTEM_UID
-                    && caller != Process.NETWORK_STACK_UID
-                    && UserHandle.getAppId(caller) != Process.BLUETOOTH_UID) {
-                throw new SecurityException(
-                        "Only the system server should try to bind to the network stack.");
-            }
         }
 
         @Override
@@ -125,67 +91,6 @@ public class NetworkStackClient {
         return sInstance;
     }
 
-    /**
-     * Create a DHCP server according to the specified parameters.
-     *
-     * <p>The server will be returned asynchronously through the provided callbacks.
-     */
-    public void makeDhcpServer(final String ifName, final DhcpServingParamsParcel params,
-            final IDhcpServerCallbacks cb) {
-        requestConnector(connector -> {
-            try {
-                connector.makeDhcpServer(ifName, params, cb);
-            } catch (RemoteException e) {
-                e.rethrowFromSystemServer();
-            }
-        });
-    }
-
-    /**
-     * Create an IpClient on the specified interface.
-     *
-     * <p>The IpClient will be returned asynchronously through the provided callbacks.
-     */
-    public void makeIpClient(String ifName, IIpClientCallbacks cb) {
-        requestConnector(connector -> {
-            try {
-                connector.makeIpClient(ifName, cb);
-            } catch (RemoteException e) {
-                e.rethrowFromSystemServer();
-            }
-        });
-    }
-
-    /**
-     * Create a NetworkMonitor.
-     *
-     * <p>The INetworkMonitor will be returned asynchronously through the provided callbacks.
-     */
-    public void makeNetworkMonitor(Network network, String name, INetworkMonitorCallbacks cb) {
-        requestConnector(connector -> {
-            try {
-                connector.makeNetworkMonitor(network, name, cb);
-            } catch (RemoteException e) {
-                e.rethrowFromSystemServer();
-            }
-        });
-    }
-
-    /**
-     * Get an instance of the IpMemoryStore.
-     *
-     * <p>The IpMemoryStore will be returned asynchronously through the provided callbacks.
-     */
-    public void fetchIpMemoryStore(IIpMemoryStoreCallbacks cb) {
-        requestConnector(connector -> {
-            try {
-                connector.fetchIpMemoryStore(cb);
-            } catch (RemoteException e) {
-                e.rethrowFromSystemServer();
-            }
-        });
-    }
-
     private class NetworkStackConnection implements
             ConnectivityModuleConnector.ModuleServiceCallback {
         @Override
@@ -200,16 +105,7 @@ public class NetworkStackClient {
         mDependencies.addToServiceManager(service);
         log("Network stack service registered");
 
-        final ArrayList<NetworkStackCallback> requests;
-        synchronized (mPendingNetStackRequests) {
-            requests = new ArrayList<>(mPendingNetStackRequests);
-            mPendingNetStackRequests.clear();
-            mConnector = connector;
-        }
-
-        for (NetworkStackCallback r : requests) {
-            r.onNetworkStackConnected(connector);
-        }
+        onNetworkStackConnected(connector);
     }
 
     /**
@@ -295,30 +191,18 @@ public class NetworkStackClient {
         return INetworkStackConnector.Stub.asInterface(connector);
     }
 
-    private void requestConnector(@NonNull NetworkStackCallback request) {
-        mDependencies.checkCallerUid();
-
+    // TODO: migrate non-system server callers to ModuleNetworkStackClient and don't override this
+    @Override
+    protected void requestConnector(NetworkStackCallback request) {
         if (!mWasSystemServerInitialized) {
             // The network stack is not being started in this process, e.g. this process is not
             // the system server. Get a remote connector registered by the system server.
             final INetworkStackConnector connector = getRemoteConnector();
-            synchronized (mPendingNetStackRequests) {
-                mConnector = connector;
-            }
             request.onNetworkStackConnected(connector);
             return;
         }
 
-        final INetworkStackConnector connector;
-        synchronized (mPendingNetStackRequests) {
-            connector = mConnector;
-            if (connector == null) {
-                mPendingNetStackRequests.add(request);
-                return;
-            }
-        }
-
-        request.onNetworkStackConnected(connector);
+        super.requestConnector(request);
     }
 
     /**
@@ -330,12 +214,7 @@ public class NetworkStackClient {
         // dump connectivity module connector logs.
         ConnectivityModuleConnector.getInstance().dump(pw);
 
-        final int requestsQueueLength;
-        synchronized (mPendingNetStackRequests) {
-            requestsQueueLength = mPendingNetStackRequests.size();
-        }
-
         pw.println();
-        pw.println("pendingNetStackRequests length: " + requestsQueueLength);
+        pw.println("pendingNetStackRequests length: " + getQueueLength());
     }
 }

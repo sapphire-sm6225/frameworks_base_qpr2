@@ -35,7 +35,6 @@ class TestNetworkStackClient(context: Context) : NetworkStackClient(TestDependen
 
     private class TestDependencies(private val context: Context) : Dependencies {
         override fun addToServiceManager(service: IBinder) = Unit
-        override fun checkCallerUid() = Unit
 
         override fun getConnectivityModuleConnector(): ConnectivityModuleConnector {
             return ConnectivityModuleConnector { _, _, _, inSystemProcess ->
