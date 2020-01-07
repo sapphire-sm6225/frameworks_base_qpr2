@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e52cacb9_391e1630",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 1298,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-07T14:47:27Z",
+      "side": 1,
+      "message": "This also duplicates code from startTetheringWithConfiguration",
+      "range": {
+        "startLine": 1293,
+        "startChar": 12,
+        "endLine": 1298,
+        "endChar": 59
+      },
+      "revId": "cf248a5d542fb85985ca66bc23d3feb2df2c824b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

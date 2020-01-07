@@ -1,0 +1,234 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8c2ddb66_c77ac04a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 20
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-07T14:47:27Z",
+      "side": 1,
+      "message": "Nit: communicate",
+      "range": {
+        "startLine": 9,
+        "startChar": 21,
+        "endLine": 9,
+        "endChar": 32
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d0df5831_dab70328",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-07T14:47:27Z",
+      "side": 1,
+      "message": "This seems to be unused now",
+      "range": {
+        "startLine": 422,
+        "startChar": 8,
+        "endLine": 422,
+        "endChar": 33
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0c1037b6_c62cba75",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-07T14:47:27Z",
+      "side": 1,
+      "message": "As a general note: this refactor seems unrelated with replacing the netd calls. To speed up review of the changes I think you\u0027d better not do such orthogonal changes at the same time. We can keep it though.",
+      "range": {
+        "startLine": 423,
+        "startChar": 8,
+        "endLine": 423,
+        "endChar": 34
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "db374f61_a868567c",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 444,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-07T14:47:27Z",
+      "side": 1,
+      "message": "parseNumericAddress, LinkAddress throw IllegalArgumentException, not IllegalStateException",
+      "range": {
+        "startLine": 444,
+        "startChar": 17,
+        "endLine": 444,
+        "endChar": 38
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ad0fbfc0_950c5bb9",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-07T14:47:27Z",
+      "side": 1,
+      "message": ", e);\nto avoid losing the stacktrace and cause",
+      "range": {
+        "startLine": 445,
+        "startChar": 50,
+        "endLine": 445,
+        "endChar": 53
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e35bdcb3_1afc7bb0",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 598,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-07T14:47:27Z",
+      "side": 1,
+      "message": ", e) to keep the stacktrace",
+      "range": {
+        "startLine": 598,
+        "startChar": 78,
+        "endLine": 598,
+        "endChar": 81
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "42191c58_d43681d1",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-07T14:47:27Z",
+      "side": 1,
+      "message": "Previous behavior would not fall through and add the routes here\nHow about having both addInterfaceToNetwork and addRoutesToLocalNetwork in the same try/catch to keep previous behavior ?",
+      "range": {
+        "startLine": 599,
+        "startChar": 16,
+        "endLine": 599,
+        "endChar": 17
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b7992ca5_b007ec1a",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 761,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-07T14:47:27Z",
+      "side": 1,
+      "message": "Could you add this as a method in mNetdUtils ? This would help keep the logic simple in this class.",
+      "range": {
+        "startLine": 753,
+        "startChar": 16,
+        "endLine": 761,
+        "endChar": 78
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a69ed6a5_af371e8b",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 1030,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-07T14:47:27Z",
+      "side": 1,
+      "message": "This is duplicate code with what is in IpServer.java; can it all be moved to NetdUtils ?",
+      "range": {
+        "startLine": 1026,
+        "startChar": 0,
+        "endLine": 1030,
+        "endChar": 50
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d3697b1b_0de543b4",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 1041,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-07T14:47:27Z",
+      "side": 1,
+      "message": "This also duplicates behavior from IpServer.java, can it all be in NetdUtils ?",
+      "range": {
+        "startLine": 1041,
+        "startChar": 12,
+        "endLine": 1041,
+        "endChar": 51
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

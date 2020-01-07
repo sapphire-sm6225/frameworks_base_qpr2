@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5da61aa7_5391eca6",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 468,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-01-07T14:47:27Z",
+      "side": 0,
+      "message": "Was this removed because it\u0027s now obsolete ? What is the behavior when the interface is already gone ?",
+      "range": {
+        "startLine": 466,
+        "startChar": 0,
+        "endLine": 468,
+        "endChar": 51
+      },
+      "revId": "6087092aa247468801dc774f77c08d37bb5b891d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
