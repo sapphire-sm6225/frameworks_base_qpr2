@@ -426,6 +426,30 @@
     },
     {
       "key": {
+        "uuid": "09a56609_c798a2cb",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-08T23:09:04Z",
+      "side": 1,
+      "message": "Ah I see. Would be better to add a comment here (or the expensive code).",
+      "parentUuid": "10bfd581_3c3ba507",
+      "range": {
+        "startLine": 59,
+        "startChar": 12,
+        "endLine": 59,
+        "endChar": 33
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "431aeac5_5ecc54be",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 2
