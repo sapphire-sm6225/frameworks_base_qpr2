@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c1cf86c0_5aec7884",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-08T23:05:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "70e6ee5a_6d3adb46",
+      "range": {
+        "startLine": 10,
+        "startChar": 35,
+        "endLine": 10,
+        "endChar": 61
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "24084740_ba40987e",
         "filename": "/COMMIT_MSG",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a540943f_01677149",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-08T23:05:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "24084740_ba40987e",
+      "range": {
+        "startLine": 16,
+        "startChar": 24,
+        "endLine": 16,
+        "endChar": 31
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "5ee4d8e8_6c6c404e",
+        "filename": "core/java/android/net/VpnService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-08T23:05:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be709b58_1c0583d1",
+      "range": {
+        "startLine": 186,
+        "startChar": 16,
+        "endLine": 186,
+        "endChar": 51
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7f9f283a_86a15d8b",
         "filename": "core/java/android/net/VpnService.java",
         "patchSetId": 2
@@ -91,6 +163,30 @@
       "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "93dc9498_a0fd23cc",
+        "filename": "core/java/android/net/VpnService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-08T23:05:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7f9f283a_86a15d8b",
+      "range": {
+        "startLine": 190,
+        "startChar": 86,
+        "endLine": 190,
+        "endChar": 87
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "3e7e3b6e_88c74f0f",
+        "filename": "core/java/android/net/VpnService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-08T23:05:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0ccf006f_ba07eee4",
+      "range": {
+        "startLine": 190,
+        "startChar": 0,
+        "endLine": 193,
+        "endChar": 83
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "28caf0f1_4863bc72",
         "filename": "core/java/android/net/VpnService.java",
         "patchSetId": 2
@@ -137,6 +257,30 @@
       "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c0565e55_9d577a68",
+        "filename": "core/java/android/net/VpnService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-08T23:05:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "28caf0f1_4863bc72",
+      "range": {
+        "startLine": 202,
+        "startChar": 30,
+        "endLine": 202,
+        "endChar": 33
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -255,6 +399,30 @@
       "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "10bfd581_3c3ba507",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-08T23:05:17Z",
+      "side": 1,
+      "message": "When carrier app wants to extend carrier VPN to user network by launching the intent, prepareVpn() will return true anyway. In this case, user\u0027s will not see the dialog, instead result_ok will be directly returned back. This change means that, result_ok will be returned if and only if the user consent hasn\u0027t been got before.",
+      "parentUuid": "e36dfc21_5cb11457",
+      "range": {
+        "startLine": 59,
+        "startChar": 12,
+        "endLine": 59,
+        "endChar": 33
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
