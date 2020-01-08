@@ -1,0 +1,211 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "70e6ee5a_6d3adb46",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-08T18:31:24Z",
+      "side": 1,
+      "message": "Consider rewording this to: \n\"that does not capture traffic over networks that does not belong to it\"\n\nThis is because, there is no concept of restricting what networks a VPN can run over. It can choose to run over *any* network without declaring so to the platform.",
+      "range": {
+        "startLine": 10,
+        "startChar": 35,
+        "endLine": 10,
+        "endChar": 61
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "24084740_ba40987e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-08T18:31:24Z",
+      "side": 1,
+      "message": "Consider running \u0027FrameworksNetTests\u0027",
+      "range": {
+        "startLine": 16,
+        "startChar": 24,
+        "endLine": 16,
+        "endChar": 31
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "be709b58_1c0583d1",
+        "filename": "core/java/android/net/VpnService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-08T18:31:24Z",
+      "side": 1,
+      "message": "nit: possibly be reworded to something like \"capture all traffic\"?\nSince there is no limitation for a VPN to run *over* a specific set of networks.",
+      "range": {
+        "startLine": 186,
+        "startChar": 16,
+        "endLine": 186,
+        "endChar": 51
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7f9f283a_86a15d8b",
+        "filename": "core/java/android/net/VpnService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-08T18:31:24Z",
+      "side": 1,
+      "message": "Move this to next para",
+      "range": {
+        "startLine": 190,
+        "startChar": 86,
+        "endLine": 190,
+        "endChar": 87
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0ccf006f_ba07eee4",
+        "filename": "core/java/android/net/VpnService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-08T18:31:24Z",
+      "side": 1,
+      "message": "This seems a bit too confusing. I will take a stab at rewording it. Take whatever you like (or throw away all of it):\n\n\u003cp\u003eNote, default data providing carrier app can choose to start its own VPN without requiring user consent. It can do so by discarding the returned {@link Intent}, and directly calling {@link Builder#establish}. Such a VPN would only capture traffic if that carrier\u0027s network(s) become the default data providing network. However, in case a carrier app want its VPN to be able to capture traffic over all networks, it must obtain user consent by launching system activity using returned {@link Intent}.\n\nPS - This is a bit verbose, but I think it is important to highlight the important behaviors.",
+      "range": {
+        "startLine": 190,
+        "startChar": 0,
+        "endLine": 193,
+        "endChar": 83
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "28caf0f1_4863bc72",
+        "filename": "core/java/android/net/VpnService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-08T18:31:24Z",
+      "side": 1,
+      "message": "revert?\nsince this behavior should remain unchanged, i.e., an Intent MUST be returned for a VPN that does not have user consent.",
+      "range": {
+        "startLine": 202,
+        "startChar": 30,
+        "endLine": 202,
+        "endChar": 33
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b2a9c913_6e0dfc7b",
+        "filename": "core/java/android/net/VpnService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-08T18:31:24Z",
+      "side": 1,
+      "message": "Can this check be restricted only to carrier apps? That would make it a lot cleaner.",
+      "range": {
+        "startLine": 212,
+        "startChar": 20,
+        "endLine": 212,
+        "endChar": 42
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e36dfc21_5cb11457",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-08T18:31:24Z",
+      "side": 1,
+      "message": "Unclear why this needs to be added?",
+      "range": {
+        "startLine": 59,
+        "startChar": 12,
+        "endLine": 59,
+        "endChar": 33
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "431aeac5_5ecc54be",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 814,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-08T18:31:24Z",
+      "side": 1,
+      "message": "shouldn\u0027t all of this be replaced with isRunningLocked?",
+      "range": {
+        "startLine": 813,
+        "startChar": 16,
+        "endLine": 814,
+        "endChar": 52
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
