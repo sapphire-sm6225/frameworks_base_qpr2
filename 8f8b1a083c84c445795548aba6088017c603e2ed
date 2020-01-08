@@ -120,6 +120,30 @@
     },
     {
       "key": {
+        "uuid": "dc754779_6ec05ff2",
+        "filename": "api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 6495,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-08T16:33:37Z",
+      "side": 1,
+      "message": "Ack. Yes, it is added from Q. Now I don\u0027t expose it. Will have follow up change to replace it by DeviceConfig.",
+      "parentUuid": "17123eb1_41e9116c",
+      "range": {
+        "startLine": 6495,
+        "startChar": 4,
+        "endLine": 6495,
+        "endChar": 107
+      },
+      "revId": "8f8b1a083c84c445795548aba6088017c603e2ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a0a17ddf_42de5559",
         "filename": "api/system-current.txt",
         "patchSetId": 2
