@@ -211,6 +211,30 @@
     },
     {
       "key": {
+        "uuid": "69895ca5_55315263",
+        "filename": "core/java/android/net/VpnService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-08T20:47:20Z",
+      "side": 1,
+      "message": "Jean, Ben and I think checking privilege is not a small cost function since it\u0027s cross process. I don\u0027t think adding carrier privilege here is a good idea since it\u0027s totally redundant except make the code easier understand which can be achieved by comment. I also can create a private function named as isCarrierVpn for this check to improve the readability.",
+      "parentUuid": "1cacb673_70236b46",
+      "range": {
+        "startLine": 212,
+        "startChar": 20,
+        "endLine": 212,
+        "endChar": 42
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e36dfc21_5cb11457",
         "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
         "patchSetId": 2
@@ -293,6 +317,30 @@
       "side": 1,
       "message": "\u003e cannot cover 1. some legacy VPN case\n\nI believe that is incorrect. Legacy VPN also creates NetworkAgent and an interface - see http://cs/aosp-master/frameworks/base/services/core/java/com/android/server/connectivity/Vpn.java?l\u003d2193-2197\n\n\u003e there is a user VPN prepared but not established\n\nI\u0027m not sure why this check is necessary. It is very well possible for a user VPN to be prepared but not running. But that does not mean that it is running. IOW, it is counter-intuitive to the meaning of \u0027hasVpnRunning\u0027",
       "parentUuid": "c386349d_166feffc",
+      "range": {
+        "startLine": 813,
+        "startChar": 16,
+        "endLine": 814,
+        "endChar": 52
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1ad6e47b_3bfd1f51",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 814,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-08T20:47:20Z",
+      "side": 1,
+      "message": "For the 2nd case, if a user VPN is prepared, the information of the VPN is stored, and at this time, if a carrier VPN is prepared successfully, then the information of the carrier VPN will replace user VPN which will make the establish of the user VPN failed. Since we said carrier VPN will not affect user VPN, in this case, carrier VPN should not be prepared. I can rename the variable\u0027s name if you think it\u0027s confusing.",
+      "parentUuid": "8b050cda_743a32d9",
       "range": {
         "startLine": 813,
         "startChar": 16,
