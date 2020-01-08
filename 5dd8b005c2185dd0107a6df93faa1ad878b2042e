@@ -163,6 +163,30 @@
     },
     {
       "key": {
+        "uuid": "d02d5318_32f6964c",
+        "filename": "core/java/android/net/VpnService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-08T18:40:29Z",
+      "side": 1,
+      "message": "This is restricted to carrier VPN since it\u0027s the only case when prepareVPN returns true but the package is not pre-consented. Checking carrier privilege again here is not necessary and may reduce the efficiency of the code. If you think it\u0027s not clear, I can add more explanation in the javadoc.",
+      "parentUuid": "b2a9c913_6e0dfc7b",
+      "range": {
+        "startLine": 212,
+        "startChar": 20,
+        "endLine": 212,
+        "endChar": 42
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e36dfc21_5cb11457",
         "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
         "patchSetId": 2
@@ -206,6 +230,30 @@
       "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c386349d_166feffc",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 814,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-08T18:40:29Z",
+      "side": 1,
+      "message": "isRunningLocked cannot cover 1. some legacy VPN case (based on Ben\u0027s comment in the design doc) 2. there is a user VPN prepared but not established",
+      "parentUuid": "431aeac5_5ecc54be",
+      "range": {
+        "startLine": 813,
+        "startChar": 16,
+        "endLine": 814,
+        "endChar": 52
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
