@@ -5992,6 +5992,10 @@ public class ConnectivityService extends IConnectivityManager.Stub
             // bubble those changes through.
             updateAllVpnsCapabilities();
         }
+
+        if (nai.getCurrentScore() > oldScore) {
+            mDnsManager.setTransportTypesForNet(nai.network.netId, newNc.getTransportTypes());
+        }
     }
 
     /**
