@@ -518,6 +518,30 @@
       "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0125ba4e_f500c3e5",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 814,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-01-08T23:05:28Z",
+      "side": 1,
+      "message": "\u003e Legacy VPN also creates NetworkAgent and an interface\n\nWhile true, those two are set during agentConnect(), which happens to be at the end of the Legacy VPN startup sequence. Thus, during the connection phase (which may last up to 60s iirc), if isRunningLocked() is called, it\u0027ll return false, despite the fact that a LegacyVPN is actually already in the startup phase (and prepared)\n\nThat said, we definitely need a comment here describing what the edge case is protecting against - the prepare version and the Legacy VPN edge case are conceptually the same.",
+      "parentUuid": "1ad6e47b_3bfd1f51",
+      "range": {
+        "startLine": 813,
+        "startChar": 16,
+        "endLine": 814,
+        "endChar": 52
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
