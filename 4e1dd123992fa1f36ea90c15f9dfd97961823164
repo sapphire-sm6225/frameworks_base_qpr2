@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e098025d_b9dca0cb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 20
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-08T08:56:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8c2ddb66_c77ac04a",
+      "range": {
+        "startLine": 9,
+        "startChar": 21,
+        "endLine": 9,
+        "endChar": 32
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0df5831_dab70328",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 20
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "d57ddb33_4f5f177a",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-08T08:56:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0df5831_dab70328",
+      "range": {
+        "startLine": 422,
+        "startChar": 8,
+        "endLine": 422,
+        "endChar": 33
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0c1037b6_c62cba75",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 20
@@ -59,6 +107,30 @@
       "writtenOn": "2020-01-07T14:47:27Z",
       "side": 1,
       "message": "As a general note: this refactor seems unrelated with replacing the netd calls. To speed up review of the changes I think you\u0027d better not do such orthogonal changes at the same time. We can keep it though.",
+      "range": {
+        "startLine": 423,
+        "startChar": 8,
+        "endLine": 423,
+        "endChar": 34
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2959b09e_36a2e37b",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-08T08:56:01Z",
+      "side": 1,
+      "message": "Got it, sorry for orthogonal changes",
+      "parentUuid": "0c1037b6_c62cba75",
       "range": {
         "startLine": 423,
         "startChar": 8,
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "4aef4d66_7bdf3283",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 444,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-08T08:56:01Z",
+      "side": 1,
+      "message": "Ooop, thanks for catching this.",
+      "parentUuid": "db374f61_a868567c",
+      "range": {
+        "startLine": 444,
+        "startChar": 17,
+        "endLine": 444,
+        "endChar": 38
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad0fbfc0_950c5bb9",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 20
@@ -114,6 +210,30 @@
       "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2376b16d_b43adf8e",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-08T08:56:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad0fbfc0_950c5bb9",
+      "range": {
+        "startLine": 445,
+        "startChar": 50,
+        "endLine": 445,
+        "endChar": 53
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "619b6e47_72ef0b0a",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 598,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-08T08:56:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e35bdcb3_1afc7bb0",
+      "range": {
+        "startLine": 598,
+        "startChar": 78,
+        "endLine": 598,
+        "endChar": 81
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "42191c58_d43681d1",
         "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
         "patchSetId": 20
@@ -160,6 +304,30 @@
       "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fbe9fbae_b55e6c0d",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-08T08:56:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "42191c58_d43681d1",
+      "range": {
+        "startLine": 599,
+        "startChar": 16,
+        "endLine": 599,
+        "endChar": 17
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -186,6 +354,30 @@
     },
     {
       "key": {
+        "uuid": "1986914b_fbf14c4f",
+        "filename": "packages/Tethering/src/android/net/ip/IpServer.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 761,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-08T08:56:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b7992ca5_b007ec1a",
+      "range": {
+        "startLine": 753,
+        "startChar": 16,
+        "endLine": 761,
+        "endChar": 78
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a69ed6a5_af371e8b",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 20
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "5399b61c_d47aa8f1",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 1030,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-08T08:56:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a69ed6a5_af371e8b",
+      "range": {
+        "startLine": 1026,
+        "startChar": 0,
+        "endLine": 1030,
+        "endChar": 50
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d3697b1b_0de543b4",
         "filename": "services/core/java/com/android/server/NetworkManagementService.java",
         "patchSetId": 20
@@ -229,6 +445,30 @@
       "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1e8c3f19_4c5c48b6",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 1041,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-08T08:56:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d3697b1b_0de543b4",
+      "range": {
+        "startLine": 1041,
+        "startChar": 12,
+        "endLine": 1041,
+        "endChar": 51
+      },
+      "revId": "4e1dd123992fa1f36ea90c15f9dfd97961823164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
