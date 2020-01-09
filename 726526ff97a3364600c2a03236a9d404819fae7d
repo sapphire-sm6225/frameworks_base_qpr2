@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cc9f90ee_0e639da6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-09T22:57:19Z",
+      "side": 1,
+      "message": "Update the summary to reflect what we discussed. So something like:\n\"Add additional checks when validating VpnConfig for a carrier VPN\"",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 44
+      },
+      "revId": "726526ff97a3364600c2a03236a9d404819fae7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "de6d3ad8_745052e6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-09T22:57:19Z",
+      "side": 1,
+      "message": "Remove - this shouldn\u0027t be the case. Even carrier VPN should be able to set underlying networks, otherwise, data accounting breaks.",
+      "range": {
+        "startLine": 13,
+        "startChar": 34,
+        "endLine": 14,
+        "endChar": 18
+      },
+      "revId": "726526ff97a3364600c2a03236a9d404819fae7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
