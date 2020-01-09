@@ -2955,6 +2955,7 @@ package android.telephony {
     method public int getRejectCause();
     method public int getRoamingType();
     method public boolean isEmergencyEnabled();
+    method public boolean isInService();
     method public void writeToParcel(android.os.Parcel, int);
     field public static final int REGISTRATION_STATE_DENIED = 3; // 0x3
     field public static final int REGISTRATION_STATE_HOME = 1; // 0x1
