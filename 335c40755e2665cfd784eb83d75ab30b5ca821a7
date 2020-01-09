@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f44ed1ab_9dbd460d",
+        "filename": "telecomm/java/android/telecom/Call.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 880,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-01-09T23:56:34Z",
+      "side": 1,
+      "message": ", or if the {@link InCallService} does not have READ_CONTACTS permission.",
+      "range": {
+        "startLine": 880,
+        "startChar": 59,
+        "endLine": 880,
+        "endChar": 60
+      },
+      "revId": "335c40755e2665cfd784eb83d75ab30b5ca821a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "19270dcf_f980b62a",
+        "filename": "telecomm/java/android/telecom/Call.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1969,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-01-09T23:56:34Z",
+      "side": 1,
+      "message": "We refer to this above using PROPERTY_GENERIC_CONFERENCE.\nSo if you want to be similarly generic here this could be:\ngetGenericConferenceActiveChildCall\n\nWe should probably reference that property here though.",
+      "range": {
+        "startLine": 1969,
+        "startChar": 26,
+        "endLine": 1969,
+        "endChar": 48
+      },
+      "revId": "335c40755e2665cfd784eb83d75ab30b5ca821a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
