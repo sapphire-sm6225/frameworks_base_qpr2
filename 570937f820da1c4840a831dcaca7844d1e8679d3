@@ -22,6 +22,98 @@
       "revId": "570937f820da1c4840a831dcaca7844d1e8679d3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7560fee8_772df0c6",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 812,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-09T00:42:34Z",
+      "side": 1,
+      "message": "add a comment why we are not using isRunningLocked",
+      "range": {
+        "startLine": 812,
+        "startChar": 16,
+        "endLine": 812,
+        "endChar": 37
+      },
+      "revId": "570937f820da1c4840a831dcaca7844d1e8679d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "903e1efe_f0cd5d66",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 482,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-09T00:42:34Z",
+      "side": 1,
+      "message": "can we change this to the *actual* package under test?\nsame for tests below.",
+      "range": {
+        "startLine": 482,
+        "startChar": 64,
+        "endLine": 482,
+        "endChar": 73
+      },
+      "revId": "570937f820da1c4840a831dcaca7844d1e8679d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2cdfd040_fe2d14b9",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 485,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-09T00:42:34Z",
+      "side": 1,
+      "message": "consider annotating these.",
+      "range": {
+        "startLine": 485,
+        "startChar": 32,
+        "endLine": 485,
+        "endChar": 45
+      },
+      "revId": "570937f820da1c4840a831dcaca7844d1e8679d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "954e4f35_46575565",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-09T00:42:34Z",
+      "side": 1,
+      "message": "PreparedUserVpn",
+      "range": {
+        "startLine": 502,
+        "startChar": 39,
+        "endLine": 502,
+        "endChar": 50
+      },
+      "revId": "570937f820da1c4840a831dcaca7844d1e8679d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
