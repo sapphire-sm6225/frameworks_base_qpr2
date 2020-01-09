@@ -450,6 +450,30 @@
     },
     {
       "key": {
+        "uuid": "86b44a56_7773eedd",
+        "filename": "packages/VpnDialogs/src/com/android/vpndialogs/ConfirmDialog.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-09T18:54:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "09a56609_c798a2cb",
+      "range": {
+        "startLine": 59,
+        "startChar": 12,
+        "endLine": 59,
+        "endChar": 33
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "431aeac5_5ecc54be",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 2
@@ -566,6 +590,30 @@
       "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "07e16d15_7eb58c92",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 814,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-09T18:54:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0125ba4e_f500c3e5",
+      "range": {
+        "startLine": 813,
+        "startChar": 16,
+        "endLine": 814,
+        "endChar": 52
+      },
+      "revId": "5dd8b005c2185dd0107a6df93faa1ad878b2042e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
