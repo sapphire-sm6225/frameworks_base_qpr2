@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1d43a244_935a8084",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5598,
+      "author": {
+        "id": 1199008
+      },
+      "writtenOn": "2020-01-10T22:29:31Z",
+      "side": 1,
+      "message": "shouldn\u0027t this exist in Routinfo. A method that converts itself to route parcel",
+      "range": {
+        "startLine": 5598,
+        "startChar": 45,
+        "endLine": 5598,
+        "endChar": 55
+      },
+      "revId": "e7f8479e593f9f80e2a628473a78946bd751baef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
