@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b0ba8f10_a680340e",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 811,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-10T19:11:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "98f72a91_8e0d6234",
+      "range": {
+        "startLine": 811,
+        "startChar": 20,
+        "endLine": 811,
+        "endChar": 35
+      },
+      "revId": "17d3a845187e0969332beb3c9df4f5e9e9ff621f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36bf90b8_c7923881",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 5
@@ -69,6 +93,30 @@
       "revId": "17d3a845187e0969332beb3c9df4f5e9e9ff621f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "89e0d1ef_c9c68338",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1154,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-10T19:11:06Z",
+      "side": 1,
+      "message": "Revert my change for this.\n\nI made this change for test since before I use this to check whether there is existing user VPN or not.",
+      "parentUuid": "b38a009c_b8302c4d",
+      "range": {
+        "startLine": 1153,
+        "startChar": 4,
+        "endLine": 1154,
+        "endChar": 13
+      },
+      "revId": "17d3a845187e0969332beb3c9df4f5e9e9ff621f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
