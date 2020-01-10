@@ -45,6 +45,30 @@
       "revId": "17d3a845187e0969332beb3c9df4f5e9e9ff621f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b38a009c_b8302c4d",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1154,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-10T00:25:13Z",
+      "side": 1,
+      "message": "But it seems that there is a precedent for this, since below method also has relaxed visibility even though its caller is suppose to be holding appropriate lock.\n\nThat said, my preference would still be to avoid relaxing the visibility if possible.",
+      "parentUuid": "36bf90b8_c7923881",
+      "range": {
+        "startLine": 1153,
+        "startChar": 4,
+        "endLine": 1154,
+        "endChar": 13
+      },
+      "revId": "17d3a845187e0969332beb3c9df4f5e9e9ff621f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
