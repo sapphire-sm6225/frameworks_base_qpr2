@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "98f72a91_8e0d6234",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 811,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-10T00:07:22Z",
+      "side": 1,
+      "message": "This method is accessing member variables of this class (mPackage) which should be protected by lock. So either make this synchronized, or rename it to hasVpnPrivilegedLocked to indicate that caller must hold lock before calling this method.",
+      "range": {
+        "startLine": 811,
+        "startChar": 20,
+        "endLine": 811,
+        "endChar": 35
+      },
+      "revId": "17d3a845187e0969332beb3c9df4f5e9e9ff621f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
