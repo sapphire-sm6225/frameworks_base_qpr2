@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5c9d57d8_4dd1fa18",
+        "filename": "telecomm/java/android/telecom/Call.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 880,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-01-10T02:10:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f44ed1ab_9dbd460d",
+      "range": {
+        "startLine": 880,
+        "startChar": 59,
+        "endLine": 880,
+        "endChar": 60
+      },
+      "revId": "335c40755e2665cfd784eb83d75ab30b5ca821a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "19270dcf_f980b62a",
         "filename": "telecomm/java/android/telecom/Call.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "335c40755e2665cfd784eb83d75ab30b5ca821a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "54af1ec4_58d64350",
+        "filename": "telecomm/java/android/telecom/Call.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1969,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2020-01-10T02:10:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "19270dcf_f980b62a",
+      "range": {
+        "startLine": 1969,
+        "startChar": 26,
+        "endLine": 1969,
+        "endChar": 48
+      },
+      "revId": "335c40755e2665cfd784eb83d75ab30b5ca821a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
