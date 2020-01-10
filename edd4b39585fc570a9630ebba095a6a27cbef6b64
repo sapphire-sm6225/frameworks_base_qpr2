@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "de6dd070_b89be840",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1061,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-10T00:29:27Z",
+      "side": 1,
+      "message": "Checking for consent here is confusing, since there is a comment above (l:1036-1037) which indicates that user must have been consented.\n\nI get that if the control is here, then it must be a carrier VPN. But much of this assumption can easily break. Also, this is not very readable.\n\nHere\u0027s my suggestion:\nDeclare two booleans - hasCarrierPrivilege and hasUserConsent. You can then replace the check in line 1038 with following:\n\nif (!hasCarrierPrivilege \u0026\u0026 !hasUserConsent) {\n   return null;\n}\n\nAnd the check in line 1061 gets changed to:\n\nif (hasCarrierPrivilege) {\n   checkCarrierVpnConfig(config);\n}\n\nThis IMO is much cleaner.",
+      "range": {
+        "startLine": 1061,
+        "startChar": 17,
+        "endLine": 1061,
+        "endChar": 38
+      },
+      "revId": "edd4b39585fc570a9630ebba095a6a27cbef6b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0b07ae5c_a24064bb",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1171,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-10T00:29:27Z",
+      "side": 1,
+      "message": "nit: Add @Nullable",
+      "range": {
+        "startLine": 1171,
+        "startChar": 50,
+        "endLine": 1171,
+        "endChar": 54
+      },
+      "revId": "edd4b39585fc570a9630ebba095a6a27cbef6b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cb831255_77b4c58f",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1576,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-10T00:29:27Z",
+      "side": 1,
+      "message": "I think this can be removed?",
+      "range": {
+        "startLine": 1576,
+        "startChar": 46,
+        "endLine": 1576,
+        "endChar": 81
+      },
+      "revId": "edd4b39585fc570a9630ebba095a6a27cbef6b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3ca9460c_76a608b7",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 533,
+      "author": {
+        "id": 1399364
+      },
+      "writtenOn": "2020-01-10T00:29:27Z",
+      "side": 1,
+      "message": "would be good to have separate test for each of these.\n\nTests on Android are horrendously written poorly, attempting to test all possible behavior in a single test method.\n\nOne of the goals of unit testing it to test behaviors, and not methods. A method can exhibit multiple behaviors each of which should have a test of its own.",
+      "range": {
+        "startLine": 517,
+        "startChar": 8,
+        "endLine": 533,
+        "endChar": 33
+      },
+      "revId": "edd4b39585fc570a9630ebba095a6a27cbef6b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
