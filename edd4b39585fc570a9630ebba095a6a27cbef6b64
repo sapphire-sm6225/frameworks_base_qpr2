@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3d0784ef_f10c4f03",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1061,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-10T19:11:22Z",
+      "side": 1,
+      "message": "For 1063, currently, it checks hasVpnPrivilege instead of indicating that user must have been consented. I\u0027m OK to change it to two variable like what you suggested. But I don\u0027t think it solves the issue here. Even I make the change in 1036, the check in 1061 still need to be !hasUserConsent instead of hasCarrierPrivilege since for the user VPN started by carrier app, hasCarrierPrivilege is true but their config should not be checked.",
+      "parentUuid": "de6dd070_b89be840",
+      "range": {
+        "startLine": 1061,
+        "startChar": 17,
+        "endLine": 1061,
+        "endChar": 38
+      },
+      "revId": "edd4b39585fc570a9630ebba095a6a27cbef6b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0b07ae5c_a24064bb",
         "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
         "patchSetId": 3
@@ -45,6 +69,30 @@
       "revId": "edd4b39585fc570a9630ebba095a6a27cbef6b64",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "21f58c0f_4d3379c5",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1171,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-10T19:11:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0b07ae5c_a24064bb",
+      "range": {
+        "startLine": 1171,
+        "startChar": 50,
+        "endLine": 1171,
+        "endChar": 54
+      },
+      "revId": "edd4b39585fc570a9630ebba095a6a27cbef6b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "7d16655c_fbb02139",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1576,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-10T19:11:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cb831255_77b4c58f",
+      "range": {
+        "startLine": 1576,
+        "startChar": 46,
+        "endLine": 1576,
+        "endChar": 81
+      },
+      "revId": "edd4b39585fc570a9630ebba095a6a27cbef6b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3ca9460c_76a608b7",
         "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
         "patchSetId": 3
@@ -91,6 +163,30 @@
       "revId": "edd4b39585fc570a9630ebba095a6a27cbef6b64",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "80c651ad_51cf595c",
+        "filename": "tests/net/java/com/android/server/connectivity/VpnTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 533,
+      "author": {
+        "id": 1167034
+      },
+      "writtenOn": "2020-01-10T19:11:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3ca9460c_76a608b7",
+      "range": {
+        "startLine": 517,
+        "startChar": 8,
+        "endLine": 533,
+        "endChar": 33
+      },
+      "revId": "edd4b39585fc570a9630ebba095a6a27cbef6b64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
