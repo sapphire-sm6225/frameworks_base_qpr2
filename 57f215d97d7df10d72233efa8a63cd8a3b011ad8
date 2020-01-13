@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e4655eed_7920cf31",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 691,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-13T09:12:46Z",
+      "side": 1,
+      "message": "Not for this CL: might want to add a TODO that we display the notification to all users, but only the primary user can actually do anything about it. So perhaps we should just only display the notification for the primary user.",
+      "range": {
+        "startLine": 691,
+        "startChar": 67,
+        "endLine": 691,
+        "endChar": 77
+      },
+      "revId": "57f215d97d7df10d72233efa8a63cd8a3b011ad8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
