@@ -4270,6 +4270,9 @@ package android.net {
     field public static final String ACTION_RECOMMEND_NETWORKS = "android.net.action.RECOMMEND_NETWORKS";
     field public static final String ACTION_SCORER_CHANGED = "android.net.scoring.SCORER_CHANGED";
     field @Deprecated public static final String ACTION_SCORE_NETWORKS = "android.net.scoring.SCORE_NETWORKS";
+    field public static final int CACHE_FILTER_CURRENT_NETWORK = 1; // 0x1
+    field public static final int CACHE_FILTER_NONE = 0; // 0x0
+    field public static final int CACHE_FILTER_SCAN_RESULTS = 2; // 0x2
     field @Deprecated public static final String EXTRA_NETWORKS_TO_SCORE = "networksToScore";
     field public static final String EXTRA_NEW_SCORER = "newScorer";
     field @Deprecated public static final String EXTRA_PACKAGE_NAME = "packageName";

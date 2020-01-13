@@ -169,19 +169,16 @@ public class NetworkScoreManager {
 
     /**
      * Do not filter updates sent to the cache.
-     * @hide
      */
     public static final int CACHE_FILTER_NONE = 0;
 
     /**
      * Only send cache updates when the network matches the connected network.
-     * @hide
      */
     public static final int CACHE_FILTER_CURRENT_NETWORK = 1;
 
     /**
      * Only send cache updates when the network is part of the current scan result set.
-     * @hide
      */
     public static final int CACHE_FILTER_SCAN_RESULTS = 2;
 
