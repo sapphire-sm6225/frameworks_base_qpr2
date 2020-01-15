@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c3a3dda8_95e94c43",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-01-15T16:48:50Z",
+      "side": 1,
+      "message": "This is because @SystemApi is not in the @SystemApi(client\u003dMODULE_APPS) .txt file?\n\nIt seems like it\u0027s pushing some inconvenience onto developers. I wonder if we could set up the stubs so that you only need @SystemApi on the class in this case?",
+      "range": {
+        "startLine": 24,
+        "startChar": 10,
+        "endLine": 24,
+        "endChar": 59
+      },
+      "revId": "af4247fc06772201c6afbf0794820afd58192802",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
