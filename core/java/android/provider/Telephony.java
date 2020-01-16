@@ -4215,6 +4215,12 @@ public final class Telephony {
          */
         public static final String CMAS_CERTAINTY = "cmas_certainty";
 
+        /**
+         * Data Coding Schema
+         * <P>Type: INTEGER</P>
+         */
+        public static final String DATA_CODING_SCHEMA = "data_coding_schema";
+
         /** The default sort order for this table. */
         public static final String DEFAULT_SORT_ORDER = DELIVERY_TIME + " DESC";
 
@@ -4277,6 +4283,27 @@ public final class Telephony {
         public static final String MAXIMUM_WAIT_TIME = "maximum_wait_time";
 
         /**
+         * DBGF is triggered at two kind of time points:
+         *   1. when the device received the WEA 3.0 alert for the first time
+         *   2. when the device received WHAM, find the matching stored SN and MsgID that is received
+         *   before but not displayed before
+         *
+         * Geo-Fencing time and location field is to record all the past device-based geo-fencing results
+         * with it's timestamp and location, but failed to match the geometry so that not to display.
+         *
+         * The value example of this field:
+         * timestamp1(lat1,lng1)|timestamp2(lat2,lng2)|timestamp3(lat3,lng3)
+         *
+         * timestamp will be in millsecond
+         * (lat1,lng1) is the location, refer to CbGeoUtils::LatLng
+         * each DBGF result is split with '|'
+         *
+         * <P>Type: String</P>
+         * @hide
+         */
+        public static final String DBGF_TIME_LOCATION = "geo_fencing_time_location";
+
+        /**
          * Query columns for instantiating com.android.cellbroadcastreceiver.CellBroadcastMessage.
          * @hide
          */
@@ -4301,7 +4328,9 @@ public final class Telephony {
                 CMAS_RESPONSE_TYPE,
                 CMAS_SEVERITY,
                 CMAS_URGENCY,
-                CMAS_CERTAINTY
+                CMAS_CERTAINTY,
+                DATA_CODING_SCHEMA,
+                DBGF_TIME_LOCATION
         };
 
         /**
@@ -4332,7 +4361,8 @@ public final class Telephony {
                 RECEIVED_TIME,
                 MESSAGE_BROADCASTED,
                 GEOMETRIES,
-                MAXIMUM_WAIT_TIME
+                MAXIMUM_WAIT_TIME,
+                DATA_CODING_SCHEMA
         };
     }
 

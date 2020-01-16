@@ -128,6 +128,13 @@ public final class SmsCbMessage implements Parcelable {
     /** Emergency message priority. */
     public static final int MESSAGE_PRIORITY_EMERGENCY = 3;
 
+    /** Reserved DCS value */
+    /** Per 3GPP TS 23.038 Section 5 "Cell Broadcast Data Coding Scheme",
+     * bits 7..4 as 1110 (E) is for reserved coding groups.
+     * So, we use 0xEF (decimal 239) as reserved value.
+     */
+    private static final int RESERVED_DATA_CODING_SCHEMA_VALUE = 239;
+
     /** @hide */
     @IntDef(prefix = { "MESSAGE_PRIORITY_" }, value = {
             MESSAGE_PRIORITY_NORMAL,
@@ -192,6 +199,9 @@ public final class SmsCbMessage implements Parcelable {
     @Nullable
     private final SmsCbCmasInfo mCmasWarningInfo;
 
+    /** Cell Broadcast Data Coding Schema  */
+    private final Integer mDataCodingSchema;
+
     /**
      * Geo-Fencing Maximum Wait Time in second, a device shall allow to determine its position
      * meeting operator policy. If the device is unable to determine its position meeting operator
@@ -221,7 +231,7 @@ public final class SmsCbMessage implements Parcelable {
 
         this(messageFormat, geographicalScope, serialNumber, location, serviceCategory, language,
                 body, priority, etwsWarningInfo, cmasWarningInfo, 0 /* maximumWaitingTime */,
-                null /* geometries */, System.currentTimeMillis(), slotIndex, subId);
+                null /* geometries */, System.currentTimeMillis(), slotIndex, subId, null);
     }
 
     /**
@@ -234,7 +244,7 @@ public final class SmsCbMessage implements Parcelable {
                         @Nullable SmsCbEtwsInfo etwsWarningInfo,
                         @Nullable SmsCbCmasInfo cmasWarningInfo, int maximumWaitTimeSec,
                         @Nullable List<Geometry> geometries, long receivedTimeMillis, int slotIndex,
-                        int subId) {
+                        int subId, Integer cmasDcsInfo) {
         mMessageFormat = messageFormat;
         mGeographicalScope = geographicalScope;
         mSerialNumber = serialNumber;
@@ -250,6 +260,14 @@ public final class SmsCbMessage implements Parcelable {
         mMaximumWaitTimeSec = maximumWaitTimeSec;
         mSlotIndex = slotIndex;
         mSubId = subId;
+        mDataCodingSchema = cmasDcsInfo;
+    }
+
+    /**
+     * Get the cell broadcast message data coding schema
+     */
+    public Integer getSmsCbDCS() {
+        return mDataCodingSchema;
     }
 
     /**
@@ -289,6 +307,7 @@ public final class SmsCbMessage implements Parcelable {
         mMaximumWaitTimeSec = in.readInt();
         mSlotIndex = in.readInt();
         mSubId = in.readInt();
+        mDataCodingSchema = in.readInt();
     }
 
     /**
@@ -318,6 +337,13 @@ public final class SmsCbMessage implements Parcelable {
         } else {
             // no ETWS or CMAS warning information
             dest.writeInt('0');
+        }
+        if (mDataCodingSchema != null) {
+            dest.writeInt(mDataCodingSchema.intValue());
+            // Begin Motorola, chenlh3, 04/26/2019, IKSWP-81148
+        } else {
+            // Data coding scheme unspecified
+            dest.writeInt(RESERVED_DATA_CODING_SCHEMA_VALUE);
         }
         dest.writeLong(mReceivedTimeMillis);
         dest.writeString(
@@ -538,6 +564,8 @@ public final class SmsCbMessage implements Parcelable {
                 + ", slotIndex = " + mSlotIndex
                 + ", geo=" + (mGeometries != null
                 ? CbGeoUtils.encodeGeometriesToString(mGeometries) : "null")
+                + (mDataCodingSchema != null ? (", " + "DCS ="
+                + String.valueOf(mDataCodingSchema.intValue())) : "")
                 + '}';
     }
 
@@ -589,6 +617,8 @@ public final class SmsCbMessage implements Parcelable {
             cv.put(CellBroadcasts.CMAS_URGENCY, cmasInfo.getUrgency());
             cv.put(CellBroadcasts.CMAS_CERTAINTY, cmasInfo.getCertainty());
         }
+
+        cv.put(CellBroadcasts.DATA_CODING_SCHEMA, mDataCodingSchema);
 
         cv.put(CellBroadcasts.RECEIVED_TIME, mReceivedTimeMillis);
 
@@ -707,6 +737,14 @@ public final class SmsCbMessage implements Parcelable {
                     urgency, certainty);
         }
 
+        int dataCodingSchema;
+        int dataCodingSchemaColumn = cursor.getColumnIndex(CellBroadcasts.DATA_CODING_SCHEMA);
+        if (dataCodingSchemaColumn != -1 && !cursor.isNull(dataCodingSchemaColumn)) {
+            dataCodingSchema = cursor.getInt(dataCodingSchemaColumn);
+        } else {
+            dataCodingSchema = RESERVED_DATA_CODING_SCHEMA_VALUE;
+        }
+
         String geoStr = cursor.getString(cursor.getColumnIndex(CellBroadcasts.GEOMETRIES));
         List<Geometry> geometries =
                 geoStr != null ? CbGeoUtils.parseGeometriesFromString(geoStr) : null;
@@ -718,8 +756,8 @@ public final class SmsCbMessage implements Parcelable {
                 cursor.getColumnIndexOrThrow(CellBroadcasts.MAXIMUM_WAIT_TIME));
 
         return new SmsCbMessage(format, geoScope, serialNum, location, category,
-                language, body, priority, etwsInfo, cmasInfo, maximumWaitTimeSec, geometries,
-                receivedTimeMillis, slotIndex, subId);
+                language, body, priority, etwsInfo, cmasInfo, dataCodingSchema,
+                maximumWaitTimeSec, geometries, receivedTimeMillis);
     }
 
     /**
