@@ -46,6 +46,47 @@
       "revId": "af4247fc06772201c6afbf0794820afd58192802",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "552be193_7c2bbb85",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-01-16T10:02:27Z",
+      "side": 1,
+      "message": "what I mean is: couldn\u0027t we invoke metalava to include @SystemApi and @SystemApi(client\u003dMODULE_APPS)? It duplicates the API definitions from @SystemApi in two txt files though. I wonder if there\u0027s a way we could get around that. Maybe that\u0027s what the bug is about",
+      "parentUuid": "45ea54f5_322b7fe1",
+      "range": {
+        "startLine": 24,
+        "startChar": 10,
+        "endLine": 24,
+        "endChar": 59
+      },
+      "revId": "af4247fc06772201c6afbf0794820afd58192802",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ab8402c9_f427cd66",
+        "filename": "core/java/android/annotation/SystemApi.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-01-16T10:02:27Z",
+      "side": 1,
+      "message": "TODO(b/146727827): Make this non-repeatable",
+      "revId": "af4247fc06772201c6afbf0794820afd58192802",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
