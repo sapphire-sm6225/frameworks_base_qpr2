@@ -45,6 +45,30 @@
       "revId": "e7f8479e593f9f80e2a628473a78946bd751baef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2917c375_bbd74395",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5598,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-01-16T19:51:49Z",
+      "side": 1,
+      "message": "Unable to make this change without changing linkages...\n\nservices/core doesn\u0027t have access to the netd_aidl_interface, thus RouteInfoParcel is not accessible.",
+      "parentUuid": "1d43a244_935a8084",
+      "range": {
+        "startLine": 5598,
+        "startChar": 45,
+        "endLine": 5598,
+        "endChar": 55
+      },
+      "revId": "e7f8479e593f9f80e2a628473a78946bd751baef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
