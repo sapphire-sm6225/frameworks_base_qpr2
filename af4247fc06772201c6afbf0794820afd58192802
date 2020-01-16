@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "6cfa4cf0_a18e9951",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2020-01-16T10:12:03Z",
+      "side": 1,
+      "message": "We already to so. See StubLibraries.bp. We have multiple --show-annotation options for a single metalava invocation. \n\nThat however can\u0027t teach metalava that @SystemApi(client\u003dMODULE_APPS) is a superset of @SystemApi.",
+      "parentUuid": "552be193_7c2bbb85",
+      "range": {
+        "startLine": 24,
+        "startChar": 10,
+        "endLine": 24,
+        "endChar": 59
+      },
+      "revId": "af4247fc06772201c6afbf0794820afd58192802",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ab8402c9_f427cd66",
         "filename": "core/java/android/annotation/SystemApi.java",
         "patchSetId": 1
@@ -87,6 +111,24 @@
       "revId": "af4247fc06772201c6afbf0794820afd58192802",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "325b6712_327f684f",
+        "filename": "core/java/android/annotation/SystemApi.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2020-01-16T10:12:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ab8402c9_f427cd66",
+      "revId": "af4247fc06772201c6afbf0794820afd58192802",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
