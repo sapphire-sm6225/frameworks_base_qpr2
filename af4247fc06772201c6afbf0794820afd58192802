@@ -22,6 +22,30 @@
       "revId": "af4247fc06772201c6afbf0794820afd58192802",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "45ea54f5_322b7fe1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2020-01-16T03:41:03Z",
+      "side": 1,
+      "message": "No. It\u0027s just because @SystemApi (which is an alias for @SystemApi(client\u003dPRIVILEGED_APPS)) and @SystemApi(client\u003dMODULE_APPS) are different and unrelated annotations at least to Metalava. Metalava doesn\u0027t know that one is the superset of the other. b/146727827 filed for that.\n\nBut I don\u0027t think the metalava bug will be fixed anytime soon. So, I would like to take this path as the inconvenience isn\u0027t expected to be high.",
+      "parentUuid": "c3a3dda8_95e94c43",
+      "range": {
+        "startLine": 24,
+        "startChar": 10,
+        "endLine": 24,
+        "endChar": 59
+      },
+      "revId": "af4247fc06772201c6afbf0794820afd58192802",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
