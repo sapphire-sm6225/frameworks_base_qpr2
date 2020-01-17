@@ -37,6 +37,9 @@ import com.android.internal.util.Preconditions;
 
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 import java.util.Objects;
 import java.util.Set;
 import java.util.StringJoiner;
@@ -84,6 +87,7 @@ public final class NetworkCapabilities implements Parcelable {
         mSignalStrength = SIGNAL_STRENGTH_UNSPECIFIED;
         mUids = null;
         mOwnerUid = Process.INVALID_UID;
+        mSubownerUids.clear();
         mSSID = null;
         mPrivateDnsBroken = false;
     }
@@ -102,6 +106,7 @@ public final class NetworkCapabilities implements Parcelable {
         mSignalStrength = nc.mSignalStrength;
         setUids(nc.mUids); // Will make the defensive copy
         mOwnerUid = nc.mOwnerUid;
+        setSubownerUids(nc.mSubownerUids);
         mUnwantedNetworkCapabilities = nc.mUnwantedNetworkCapabilities;
         mSSID = nc.mSSID;
         mPrivateDnsBroken = nc.mPrivateDnsBroken;
@@ -846,6 +851,44 @@ public final class NetworkCapabilities implements Parcelable {
     }
 
     /**
+     * UIDs of packages that are subowners of this network, or empty if none.
+     *
+     * <p>This field tracks the UIDs of packages that have permission to manage this network, but
+     * are not the network owner.
+     *
+     * <p>For NetworkCapability instances being sent from the System Server, this value MUST be
+     * empty unless the destination is 1) the System Server, or 2) Telephony. In either case, the
+     * receiving entity must have the ACCESS_FINE_LOCATION permission and target R+.
+     */
+    private final List<Integer> mSubownerUids = new ArrayList<>();
+
+    /**
+     * Sets the list of UIDs that are subowners this network.
+     *
+     * @param subownerUids the UIDs to be set as subowners for this Network. If null, the existing
+     *     UIDs are cleared.
+     * @hide
+     */
+    @SystemApi
+    public void setSubownerUids(@Nullable final List<Integer> subownerUids) {
+        mSubownerUids.clear();
+        if (subownerUids == null) return;
+        mSubownerUids.addAll(subownerUids);
+    }
+
+    /**
+     * Retrieves the list of UIDs that are subowners of this Network.
+     *
+     * @return the List of UIDs that subown this Network
+     * @hide
+     */
+    @NonNull
+    @SystemApi
+    public List<Integer> getSubownerUids() {
+        return Collections.unmodifiableList(mSubownerUids);
+    }
+
+    /**
      * Value indicating that link bandwidth is unspecified.
      * @hide
      */
@@ -1497,6 +1540,7 @@ public final class NetworkCapabilities implements Parcelable {
         dest.writeString(mSSID);
         dest.writeBoolean(mPrivateDnsBroken);
         dest.writeInt(mOwnerUid);
+        dest.writeList(mSubownerUids);
     }
 
     public static final @android.annotation.NonNull Creator<NetworkCapabilities> CREATOR =
@@ -1523,6 +1567,12 @@ public final class NetworkCapabilities implements Parcelable {
                 if (Process.isApplicationUid(Binder.getCallingUid())
                         && !Process.isApplicationUid(Process.myUid())) {
                     netCap.mOwnerUid = Process.INVALID_UID;
+                }
+                // Clear subowner UIDs if this instance is sent from application to system server.
+                netCap.setSubownerUids(in.readArrayList(null));
+                if (Process.isApplicationUid(Binder.getCallingUid())
+                        && !Process.isApplicationUid(Process.myUid())) {
+                    netCap.setSubownerUids(null);
                 }
                 return netCap;
             }
@@ -1575,6 +1625,10 @@ public final class NetworkCapabilities implements Parcelable {
         }
         if (mOwnerUid != Process.INVALID_UID) {
             sb.append(" OwnerId: ").append(mOwnerUid);
+        }
+
+        if (!mSubownerUids.isEmpty()) {
+            sb.append(" SubownerUIDs: ").append(mSubownerUids);
         }
 
         if (null != mSSID) {

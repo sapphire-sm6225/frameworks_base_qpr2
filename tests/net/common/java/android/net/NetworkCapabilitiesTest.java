@@ -60,6 +60,8 @@ import androidx.test.runner.AndroidJUnit4;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 
+import java.util.Arrays;
+import java.util.List;
 import java.util.Set;
 
 @RunWith(AndroidJUnit4.class)
@@ -67,6 +69,8 @@ import java.util.Set;
 public class NetworkCapabilitiesTest {
     private static final String TEST_SSID = "TEST_SSID";
     private static final String DIFFERENT_TEST_SSID = "DIFFERENT_TEST_SSID";
+
+    private static final int TEST_UID = 5;
 
     @Test
     public void testMaybeMarkCapabilitiesRestricted() {
@@ -275,7 +279,7 @@ public class NetworkCapabilitiesTest {
             .addCapability(NET_CAPABILITY_NOT_METERED);
         assertParcelingIsLossless(netCap);
         netCap.setSSID(TEST_SSID);
-        assertParcelSane(netCap, 12);
+        assertParcelSane(netCap, 13);
     }
 
     @Test
@@ -610,5 +614,18 @@ public class NetworkCapabilitiesTest {
 
         NetworkCapabilities destNc = NetworkCapabilities.CREATOR.createFromParcel(dest);
         assertEquals(Process.INVALID_UID, destNc.getOwnerUid());
+    }
+
+    @Test
+    public void testUnparcelSubownerUidsClearsForAppToSystem() {
+        final List<Integer> subownerUids = Arrays.asList(TEST_UID);
+        final NetworkCapabilities nc = new NetworkCapabilities();
+        nc.setSubownerUids(subownerUids);
+
+        final Parcel parcel = Parcel.obtain();
+        nc.writeToParcel(parcel, 0);
+
+        final NetworkCapabilities result = NetworkCapabilities.CREATOR.createFromParcel(parcel);
+        assertTrue(result.getSubownerUids().isEmpty());
     }
 }
