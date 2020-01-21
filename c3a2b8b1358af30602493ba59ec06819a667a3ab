@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "03334671_a5b883d6",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-21T14:53:42Z",
+      "side": 1,
+      "message": "Update: I added the LinkPropertiesUtil.CompareOrUpdateResult generic class to do this. The idea is that you\u0027d have two lists of RouteInfo objects, and then would do:\n\n    CompareOrUpdateResult\u003cIpPrefix, RouteInfo\u003e result \u003d new CompareOrUpdateResult\u003c\u003e(\n        oldRoutes, newRoutes, (route) -\u003e route.getDestination());\n    for (RouteInfo route : result.added) {\n        // Add route.\n    }\n    for (RouteInfo route: result.removed) {\n        // Remove route.\n    }\n    for (RouteInfo route: result.updated) {\n        // Replace route.\n    }",
+      "parentUuid": "ba9c9803_8bcf270c",
+      "range": {
+        "startLine": 102,
+        "startChar": 0,
+        "endLine": 110,
+        "endChar": 21
+      },
+      "revId": "c3a2b8b1358af30602493ba59ec06819a667a3ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a54617d5_948a5464",
         "filename": "core/java/android/net/LinkProperties.java",
         "patchSetId": 2
