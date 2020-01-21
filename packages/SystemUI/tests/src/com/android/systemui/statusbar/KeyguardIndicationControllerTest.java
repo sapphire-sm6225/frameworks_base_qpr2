@@ -269,6 +269,7 @@ public class KeyguardIndicationControllerTest extends SysuiTestCase {
         createController();
         String restingIndication = "Resting indication";
         when(mKeyguardUpdateMonitor.getUserHasTrust(anyInt())).thenReturn(true);
+        mController.setPowerPluggedIn(false);
         mController.setRestingIndication(restingIndication);
         mController.setVisible(true);
         assertThat(mTextView.getText()).isEqualTo(mController.getTrustGrantedIndication());
@@ -277,6 +278,22 @@ public class KeyguardIndicationControllerTest extends SysuiTestCase {
         when(mKeyguardUpdateMonitor.getUserHasTrust(anyInt())).thenReturn(false);
         mController.onUnlockMethodStateChanged();
         assertThat(mTextView.getText()).isEqualTo(restingIndication);
+    }
+
+    @Test
+    public void unlockMethodCache_listenerUpdatesPluggedIndication() {
+        createController();
+        when(mKeyguardUpdateMonitor.getUserHasTrust(anyInt())).thenReturn(true);
+        mController.setPowerPluggedIn(true);
+        mController.setVisible(true);
+        String powerIndication = mController.computePowerIndication();
+        String pluggedIndication = mContext.getString(R.string.keyguard_indication_trust_unlocked);
+        if (powerIndication != null) {
+            pluggedIndication = mContext.getString(
+                    R.string.keyguard_indication_trust_unlocked_plugged_in,
+                    pluggedIndication, powerIndication);
+        }
+        assertThat(mTextView.getText()).isEqualTo(pluggedIndication);
     }
 
     @Test
