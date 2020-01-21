@@ -1,0 +1,211 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ba9c9803_8bcf270c",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-21T03:01:53Z",
+      "side": 1,
+      "message": "This code will need to change once we modify equals() to take the new members into account.  Not sure exactly how to do it. Perhaps we can just do something that\u0027s similar to the currently-checked-in code, and then add a third pass over it. Something like the following?\n\n            if (oldItems !\u003d null) {\n                removed.addAll(oldItems);\n            }\n            if (newItems !\u003d null) {\n                for (T newItem : newItems) {\n                    if (!removed.remove(newItem)) {\n                        added.add(newItem);\n                    }\n                }\n            }\n            // Check for items that are in both added and removed, with the same destination.\n            // Remove these from added and removed, and add the new version to changed.\n\nHowever, that would be quite slow. Given that this code won\u0027t merge cleanly into master because it\u0027s been moved anyway, maybe we can do something new. For now we can make it specific to routes, and I think we can also make it faster (important in the case of VPNs that can have lots of routes). Something like:\n\n    public static class RouteInfoCompareResult {\n        public final List\u003cRouteInfo\u003e added \u003d new ArrayList\u003c\u003e();\n        public final List\u003cRouteInfo\u003e removed \u003d new ArrayList\u003c\u003e();\n        public final List\u003cRouteInfo\u003e updated \u003d new ArrayList\u003c\u003e();\n\n        public RouteInfoCompareResult(Collection\u003cRouteInfo oldItems, Collection\u003cRouteInfo\u003e newItems) {\n            HashMap\u003cIpPrefix, RouteInfo\u003e updateTracker \u003d new HashMap\u003c\u003e();\n\n            for (RouteInfo r : oldItems) {\n                updateTracker.put(r.getDestination(), r);\n            }\n\n            for (RouteInfo r : newItems) {\n                Object oldRoute \u003d updateTracker.remove(r.getDestination());\n                if (oldRoute !\u003d null) {\n                    if (!oldRoute.equals(r)) {\n                        // New route with the same destination as an old route.\n                        updated.add(r);\n                    }\n                } else {\n                    // New route.\n                    added.add(r);\n                }\n            }\n\n            removed.addAll(updateTracker.values());\n        }\n    }\n\nThis will need a test in LinkPropertiesTest as well.",
+      "range": {
+        "startLine": 102,
+        "startChar": 0,
+        "endLine": 110,
+        "endChar": 21
+      },
+      "revId": "c3a2b8b1358af30602493ba59ec06819a667a3ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a54617d5_948a5464",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-21T03:01:53Z",
+      "side": 1,
+      "message": "These changes won\u0027t merge cleanly into master because the code has changed. For now, we can leave them as is. Remi is working on cherry-picking the code out to AOSP today so we should be able to use it.",
+      "range": {
+        "startLine": 87,
+        "startChar": 0,
+        "endLine": 113,
+        "endChar": 9
+      },
+      "revId": "c3a2b8b1358af30602493ba59ec06819a667a3ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5aa7fbf0_e2377eb0",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 699,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-21T03:01:53Z",
+      "side": 1,
+      "message": "This will instead need to check that there is no route with the same destination. See addLinkAddress for an example.",
+      "range": {
+        "startLine": 699,
+        "startChar": 8,
+        "endLine": 699,
+        "endChar": 38
+      },
+      "revId": "c3a2b8b1358af30602493ba59ec06819a667a3ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0a3fce17_fcda2389",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 718,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-21T03:01:53Z",
+      "side": 1,
+      "message": "This will need to check the destination instead of checking for equality. See removeLinkAddress for an example.",
+      "range": {
+        "startLine": 718,
+        "startChar": 75,
+        "endLine": 718,
+        "endChar": 81
+      },
+      "revId": "c3a2b8b1358af30602493ba59ec06819a667a3ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8b794659_7c4e0296",
+        "filename": "core/java/android/net/RouteInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-21T03:01:53Z",
+      "side": 1,
+      "message": "I don\u0027t think we can change the behaviour of equals() like this. This class is part of the public API and changing equals() to no longer consider fields that were already in the object is a breaking change.\n\nInstead, I to handle this case where the route objects are \"the same but with different properties\", I think we should add another method such as isSameDestinationAs(). This is consistent with what we have done in other classes such as LinkAddress, where everything is checked in equals(), but there is another method that checks whether an object is \"the same as but with different properties\". (In the case of LinkAddress that is called isSameAddressAs.)\n\nAlso, this should check the MTU.",
+      "range": {
+        "startLine": 511,
+        "startChar": 8,
+        "endLine": 511,
+        "endChar": 69
+      },
+      "revId": "c3a2b8b1358af30602493ba59ec06819a667a3ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c3d00721_0e21a4dc",
+        "filename": "core/java/android/net/RouteInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 541,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-21T03:01:53Z",
+      "side": 1,
+      "message": "This should contain the MTU as well.",
+      "range": {
+        "startLine": 541,
+        "startChar": 30,
+        "endLine": 541,
+        "endChar": 31
+      },
+      "revId": "c3a2b8b1358af30602493ba59ec06819a667a3ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d5da314d_be7e6dc7",
+        "filename": "core/java/android/net/RouteInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 560,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-21T03:01:53Z",
+      "side": 1,
+      "message": "The MTU needs to be written to the parcel because otherwise it will be lost when sending RouteInfo objects between processes. You can just add a writeInt(mMtu) at the end of the method. Make sure you modify RouteInfoTest to check the parcelling as well - e.g., create a RouteInfo object with a non-default MTU and then test the parcelling on it.",
+      "range": {
+        "startLine": 560,
+        "startChar": 4,
+        "endLine": 560,
+        "endChar": 5
+      },
+      "revId": "c3a2b8b1358af30602493ba59ec06819a667a3ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f0667ba8_ae7f1b03",
+        "filename": "core/java/android/net/RouteInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 578,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-21T03:01:53Z",
+      "side": 1,
+      "message": "The MTU needs to be read back here.",
+      "range": {
+        "startLine": 578,
+        "startChar": 0,
+        "endLine": 578,
+        "endChar": 0
+      },
+      "revId": "c3a2b8b1358af30602493ba59ec06819a667a3ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "37043909_a5be7377",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5597,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-21T03:01:53Z",
+      "side": 1,
+      "message": "Can you add a TODO to move this to frameworks/libs/net?",
+      "range": {
+        "startLine": 5597,
+        "startChar": 28,
+        "endLine": 5597,
+        "endChar": 44
+      },
+      "revId": "c3a2b8b1358af30602493ba59ec06819a667a3ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
