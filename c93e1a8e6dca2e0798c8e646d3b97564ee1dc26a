@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "579a1d55_a76db05d",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 719,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-27T03:20:43Z",
+      "side": 1,
+      "message": ". If a {@link RouteInfo} with the same destination exists with different properties (e.g., different MTU), it will be updated.",
+      "range": {
+        "startLine": 719,
+        "startChar": 55,
+        "endLine": 719,
+        "endChar": 56
+      },
+      "revId": "c93e1a8e6dca2e0798c8e646d3b97564ee1dc26a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dad9380d_f119efeb",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 737,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-27T03:20:43Z",
+      "side": 1,
+      "message": "\u003d\u003d -1",
+      "range": {
+        "startLine": 737,
+        "startChar": 14,
+        "endLine": 737,
+        "endChar": 17
+      },
+      "revId": "c93e1a8e6dca2e0798c8e646d3b97564ee1dc26a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "991878da_2cb7692c",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 765,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-27T03:20:43Z",
+      "side": 1,
+      "message": "Suggest unindenting for clarity:\n\n    if (!Objects.equals(mIfaceName, route.getInterface) {\n        return false;\n    }\n\n    int i \u003d ...;\n    if (i \u003d\u003d -1) {\n        return false;\n    }\n\n    mRoutes.remove(i);\n    return true;",
+      "range": {
+        "startLine": 765,
+        "startChar": 8,
+        "endLine": 765,
+        "endChar": 63
+      },
+      "revId": "c93e1a8e6dca2e0798c8e646d3b97564ee1dc26a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "54046f26_fac9930d",
+        "filename": "core/java/android/net/RouteInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 566,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-27T03:20:43Z",
+      "side": 1,
+      "message": "Do you still need this?",
+      "range": {
+        "startLine": 566,
+        "startChar": 19,
+        "endLine": 566,
+        "endChar": 31
+      },
+      "revId": "c93e1a8e6dca2e0798c8e646d3b97564ee1dc26a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "98076a01_0a0d822a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 5773,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-27T03:20:43Z",
+      "side": 1,
+      "message": "Does CompareOrUpdateResult deal with null correctly? I think it will NPE here:\n\n            for (T oldItem : oldItems) {\n                updateTracker.put(keyCalculator.apply(oldItem), oldItem);\n            }\n\nIf so, then we should probably add support for null in CompareOrUpdateResult, e.g. by doing something like:\n\n    if (oldItems !\u003d null) {\n        for (T oldItem : oldItems) {\n            updateTracker.put(keyCalculator.apply(oldItem), oldItem);\n        }\n    }\n\n    if (newItems !\u003d null) {\n        for (T newItem : newItems) {\n            T oldItem \u003d updateTracker.remove(keyCalculator.apply(newItem));\n        ...\n    }\n\n\nand update its unit test.",
+      "range": {
+        "startLine": 5773,
+        "startChar": 53,
+        "endLine": 5773,
+        "endChar": 59
+      },
+      "revId": "c93e1a8e6dca2e0798c8e646d3b97564ee1dc26a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
