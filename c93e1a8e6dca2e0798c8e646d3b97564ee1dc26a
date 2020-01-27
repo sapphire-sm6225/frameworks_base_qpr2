@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1ef5e1a2_adc7fab7",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 719,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-01-27T18:01:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "579a1d55_a76db05d",
+      "range": {
+        "startLine": 719,
+        "startChar": 55,
+        "endLine": 719,
+        "endChar": 56
+      },
+      "revId": "c93e1a8e6dca2e0798c8e646d3b97564ee1dc26a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dad9380d_f119efeb",
         "filename": "core/java/android/net/LinkProperties.java",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "c93e1a8e6dca2e0798c8e646d3b97564ee1dc26a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0d577a96_eb877bfb",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 737,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-01-27T18:01:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dad9380d_f119efeb",
+      "range": {
+        "startLine": 737,
+        "startChar": 14,
+        "endLine": 737,
+        "endChar": 17
+      },
+      "revId": "c93e1a8e6dca2e0798c8e646d3b97564ee1dc26a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "e58568ef_2f4c0308",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 765,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-01-27T18:01:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "991878da_2cb7692c",
+      "range": {
+        "startLine": 765,
+        "startChar": 8,
+        "endLine": 765,
+        "endChar": 63
+      },
+      "revId": "c93e1a8e6dca2e0798c8e646d3b97564ee1dc26a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "54046f26_fac9930d",
         "filename": "core/java/android/net/RouteInfo.java",
         "patchSetId": 4
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "d7e16d4e_4aebbf54",
+        "filename": "core/java/android/net/RouteInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 566,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-01-27T18:01:19Z",
+      "side": 1,
+      "message": "can be removed",
+      "parentUuid": "54046f26_fac9930d",
+      "range": {
+        "startLine": 566,
+        "startChar": 19,
+        "endLine": 566,
+        "endChar": 31
+      },
+      "revId": "c93e1a8e6dca2e0798c8e646d3b97564ee1dc26a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "98076a01_0a0d822a",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 4
@@ -114,6 +210,30 @@
       "revId": "c93e1a8e6dca2e0798c8e646d3b97564ee1dc26a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a96e5764_9327909d",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 5773,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-01-27T18:01:19Z",
+      "side": 1,
+      "message": "Will raise CL with these changes",
+      "parentUuid": "98076a01_0a0d822a",
+      "range": {
+        "startLine": 5773,
+        "startChar": 53,
+        "endLine": 5773,
+        "endChar": 59
+      },
+      "revId": "c93e1a8e6dca2e0798c8e646d3b97564ee1dc26a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
