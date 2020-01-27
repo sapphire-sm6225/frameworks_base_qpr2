@@ -47,23 +47,34 @@ public @interface SystemApi {
          * This is the default value for {@link #client}. This implies
          * MODULE_APPS and MODULE_LIBRARIES as well, which means that APIs will also
          * be available to module apps and jars.
+         * TODO Enhance javadoc
          */
         PRIVILEGED_APPS,
 
         /**
-         * Specifies that the intended clients of a SystemApi are modules implemented
-         * as apps, like the NetworkStack app. This implies MODULE_LIBRARIES as well,
-         * which means that APIs will also be available to module jars.
+         * DO NOT USE. Use PRIVILEGED_APPS instead.
+         * (This would provide no further protection over PRIVILEGED_APPS; do not rely on it)
+         * @deprecated Use #PRIVILEGED_APPS instead
          */
+        @Deprecated
         MODULE_APPS,
 
         /**
          * Specifies that the intended clients of a SystemApi are modules implemented
          * as libraries, like the conscrypt.jar in the conscrypt APEX.
+         * TODO Enhance javadoc
          */
-        MODULE_LIBRARIES
+        MODULE_LIBRARIES,
+
+        /**
+         * Specifies that the SystemAPI is available only in the system server process.
+         * TODO Enhance javadoc
+         */
+        SYSTEM_SERVER
     }
 
+    /** @deprecated do not use */
+    @Deprecated
     enum Process {
         /**
          * Specifies that the SystemAPI is available in every Java processes.
@@ -73,6 +84,7 @@ public @interface SystemApi {
 
         /**
          * Specifies that the SystemAPI is available only in the system server process.
+         * @deprecated use Client#SYSTEM_SERVER instead
          */
         SYSTEM_SERVER
     }
@@ -84,6 +96,8 @@ public @interface SystemApi {
 
     /**
      * The process(es) that this SystemAPI is available
+     * @deprecated use Client#SYSTEM_SERVER instead for system_server APIs
      */
+    @Deprecated
     Process process() default android.annotation.SystemApi.Process.ALL;
 }
