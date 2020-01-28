@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fb94540c_0101e03c",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-28T05:22:42Z",
+      "side": 1,
+      "message": "I realize now that this will lose the MTU because we\u0027re not using the 5-arg constructor. If that\u0027s true, then it looks like no routes with an MTU will never reach netd under any circumstances, in other words, none of this code will work.\n\nI think we need a unit test for this code. Perhaps something like this in ConnectivityService?\n\n    private void assertRouteInfoParcelMatches(RouteInfoParcel parcel, RouteInfo route) {\n        assertEquals(parcel.destination, route.getDestination().toString());\n        ... check the other alements of the parcel ...\n    }\n\n    @Test\n    public void testRouteAddDeleteUpdate() throws Exception {\n        final NetworkRequest request \u003d new NetworkRequest.Builder().build();\n        final TestNetworkCallback callback \u003d new TestNetworkCallback();\n        mCm.registerNetworkCallback(request, callback);\n\n        mCellNetworkAgent \u003d new TestNetworkAgentWrapper(TRANSPORT_CELLULAR);\n        reset(mMockNetd);\n        mCellNetworkAgent.connect(false);\n        networkCallback.expectAvailableCallbacksUnvalidated(mCellNetworkAgent);\n        final int netId \u003d mCellNetworkAgent.getNetwork().netId;\n\n\n        final String iface \u003d \"rmnet_data0\";\n        final InetAddress gateway \u003d InetAddress.getByName(\"fe80::5678\");\n        RouteInfo direct \u003d RouteInfo.makeHostRoute(gateway, iface);\n        RouteInfo rio1 \u003d new RouteInfo(new IpPrefix(\"2001:db8:1::/48\"), gateway, iface);\n        RouteInfo rio2 \u003d new RouteInfo(new IpPrefix(\"2001:db8:2::/48\"), gateway, iface);\n        RouteInfo defaultRoute \u003d new RouteInfo(null, gateway, iface);\n        RouteInfo defaultWithMtu \u003d new RouteInfo(null, gateway, iface, RouteInfo.RTN_UNICAST, 1280 /* mtu */);\n\n        // Send LinkProperties and check that we ask netd to add routes.\n        LinkProperties lp \u003d new LinkProperties();\n        lp.addRoute(direct);\n        lp.addRoute(rio1);\n        lp.addRoute(defaultRoute);\n        mCellNetworkAgent.sendLinkProperties(lp);\n\n        ArgumentCaptor\u003cRouteInfoParcel\u003e captor \u003d ArgumentCaptor.forClass(RouteInfoParcel.class);\n        verify(mMockNetd, times(3)).networkAddRouteParcel(eq(netId), captor.capture());\n\n        assertRouteInfoParcelMatches(captor.getAllValues().get(0), direct);\n        assertRouteInfoParcelMatches(captor.getAllValues().get(1), rio1);\n        assertRouteInfoParcelMatches(captor.getAllValues().get(2), defaultRoute);\n\n        // Send updated LinkProperties and check that we ask netd to add, remove, update routes.\n        assertTrue(lp.getRoutes().contains(defaultRoute));\n        lp.removeRoute(rio1);\n        lp.addRoute(rio2);\n        lp.addRoute(defaultWithMtu);\n        // Ensure the previous default route is replaced.\n        assertFalse(lp.getRoutes().contains(defaultRoute));\n        assertTrue(lp.getRouets().contains(defaultWithMtu));\n        mCellNetworkAgent.sendLinkProperties(lp);\n\n        verify(mMockNetd).networkRemoveRouteParcel(eq(netId), captor.capture());\n        assertRouteInfoParcelMatches(captor.getValue(), rio1);\n        verify(mMockNetd).networkAddRouteParcel(eq(netId), captor.capture());\n        assertRouteInfoParcelMatches(captor.getValue(), rio2);\n        verify(mMockNetd).networkUpdateRouteParcel(eq(netId), captor.capture());\n        assertRouteInfoParcelMatches(captor.getValue(), defaultWithMtu);\n\n        mCm.unregisterNetworkCallback(callback);\n    }",
+      "range": {
+        "startLine": 705,
+        "startChar": 4,
+        "endLine": 705,
+        "endChar": 5
+      },
+      "revId": "8e6c0db26ad69a983f23cfc0f702ae07585f121f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d50eabc2_629b9ac4",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 765,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-28T05:22:42Z",
+      "side": 1,
+      "message": "!Objects.equals(",
+      "range": {
+        "startLine": 765,
+        "startChar": 12,
+        "endLine": 765,
+        "endChar": 27
+      },
+      "revId": "8e6c0db26ad69a983f23cfc0f702ae07585f121f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d2de902b_831874ec",
+        "filename": "core/java/android/net/RouteInfo.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 554,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-28T05:22:42Z",
+      "side": 1,
+      "message": "This is incorrect because it only compares the object pointer, not the contents of the object. You need to use equals(), or, if you think it can be null, Objects.equals(). I think it the destination can never be null, so I\u0027d just say:\n\n    ...\n    RouteInfo target \u003d (RouteInfo) obj;\n    return mDestination.equals(target.mDestination);",
+      "range": {
+        "startLine": 554,
+        "startChar": 25,
+        "endLine": 554,
+        "endChar": 27
+      },
+      "revId": "8e6c0db26ad69a983f23cfc0f702ae07585f121f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5e856d30_f9eb42ee",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 5765,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-28T05:22:42Z",
+      "side": 1,
+      "message": "networkAddRouteParcel",
+      "range": {
+        "startLine": 5765,
+        "startChar": 39,
+        "endLine": 5765,
+        "endChar": 47
+      },
+      "revId": "8e6c0db26ad69a983f23cfc0f702ae07585f121f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "475efbb9_43ac3a22",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 5776,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-28T05:22:42Z",
+      "side": 1,
+      "message": "networkAddRouteParcel",
+      "range": {
+        "startLine": 5776,
+        "startChar": 39,
+        "endLine": 5776,
+        "endChar": 47
+      },
+      "revId": "8e6c0db26ad69a983f23cfc0f702ae07585f121f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a29faaf8_4d77bf8c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 5786,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-28T05:22:42Z",
+      "side": 1,
+      "message": "networkRemoveRouteParcel",
+      "range": {
+        "startLine": 5786,
+        "startChar": 35,
+        "endLine": 5786,
+        "endChar": 46
+      },
+      "revId": "8e6c0db26ad69a983f23cfc0f702ae07585f121f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "00830c2a_f2e35c96",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 5790,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-28T05:22:42Z",
+      "side": 1,
+      "message": "routeDiff.updated",
+      "range": {
+        "startLine": 5790,
+        "startChar": 31,
+        "endLine": 5790,
+        "endChar": 56
+      },
+      "revId": "8e6c0db26ad69a983f23cfc0f702ae07585f121f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
