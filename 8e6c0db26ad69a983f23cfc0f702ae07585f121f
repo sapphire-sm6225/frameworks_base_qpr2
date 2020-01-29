@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c206ef9f_995643ef",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-01-29T00:03:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fb94540c_0101e03c",
+      "range": {
+        "startLine": 705,
+        "startChar": 4,
+        "endLine": 705,
+        "endChar": 5
+      },
+      "revId": "8e6c0db26ad69a983f23cfc0f702ae07585f121f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d50eabc2_629b9ac4",
         "filename": "core/java/android/net/LinkProperties.java",
         "patchSetId": 7
