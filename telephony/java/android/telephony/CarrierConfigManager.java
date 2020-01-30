@@ -3412,6 +3412,39 @@ public class CarrierConfigManager {
     public static final String KEY_PREVENT_CLIR_ACTIVATION_AND_DEACTIVATION_CODE_BOOL =
             "prevent_clir_activation_and_deactivation_code_bool";
 
+    /**
+     * Where there is no preferred APN, specifies the carrier's default preferred APN.
+     * Specifies the {@link android.provider.Telephony.Carriers.APN} of the default preferred apn.
+     * @hide
+     */
+    public static final String KEY_DEFAULT_PREFERRED_APN_NAME_STRING =
+            "default_preferred_apn_name_string";
+
+    /**
+     * Specifies the APN types that uses only the preferred apn to setup a packet data connection.
+     * @hide
+     */
+    public static final String KEY_USE_PREFERRED_APN_ONLY_APN_TYPES_STRING_ARRAY =
+            "use_preferred_apn_only_apn_types_string_array";
+
+    /**
+     * Specifies whether to use DUN APN associated with
+     * {@link android.provider.Telephony.Carriers.APN_SET_ID} of preferred APN
+     * instead of preferred APN.
+     * This config is enabled if KEY_USE_PREFERRED_APN_ONLY_APN_TYPES_STRING_ARRAY contains
+     * "dun" type and current preferred APN has APN_SET_ID. The value is a bitmask.
+     *
+     *   0 indicates that this config is disabled(default value).
+     *   1 indicates that this config is enabled when the device is in home network.
+     *   2 indicates that this config is enabled when the device is in roaming network.
+     *   3 indicates that this config is enabled regardless network status.
+     *
+     * @see KEY_USE_PREFERRED_APN_ONLY_APN_TYPES_STRING_ARRAY
+     * @hide
+     */
+    public static final String KEY_USE_SET_DUN_APN_INSTEAD_OF_PREFERRED_APN_INT =
+            "use_set_dun_apn_instead_of_preferred_apn_int";
+
     /** The default value for every variable. */
     private final static PersistableBundle sDefaults;
 
@@ -3902,6 +3935,9 @@ public class CarrierConfigManager {
         sDefaults.putLong(KEY_DATA_SWITCH_VALIDATION_TIMEOUT_LONG, 2000);
         sDefaults.putInt(KEY_PARAMETERS_USED_FOR_LTE_SIGNAL_BAR_INT,
                 CellSignalStrengthLte.USE_RSRP);
+        sDefaults.putString(KEY_DEFAULT_PREFERRED_APN_NAME_STRING, "");
+        sDefaults.putStringArray(KEY_USE_PREFERRED_APN_ONLY_APN_TYPES_STRING_ARRAY, null);
+        sDefaults.putInt(KEY_USE_SET_DUN_APN_INSTEAD_OF_PREFERRED_APN_INT, 0);
     }
 
     /**
