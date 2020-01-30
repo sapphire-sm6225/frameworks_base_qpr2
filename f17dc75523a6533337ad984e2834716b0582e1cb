@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cbf6b00c_de644784",
+        "filename": "core/java/android/net/NetworkTemplate.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-30T10:18:42Z",
+      "side": 1,
+      "message": "How can apps be using something you had not added yet ?",
+      "range": {
+        "startLine": 94,
+        "startChar": 5,
+        "endLine": 94,
+        "endChar": 24
+      },
+      "revId": "f17dc75523a6533337ad984e2834716b0582e1cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fa7a37ce_07ad15b1",
+        "filename": "core/java/android/net/NetworkTemplate.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-30T10:18:42Z",
+      "side": 1,
+      "message": "Can you please clarify in comments that this is meant to merge in with the TelephonyManager.NETWORK_TYPE_* constants, and thus needs to stay in sync ?",
+      "range": {
+        "startLine": 95,
+        "startChar": 28,
+        "endLine": 95,
+        "endChar": 44
+      },
+      "revId": "f17dc75523a6533337ad984e2834716b0582e1cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ccaa91c3_541db719",
+        "filename": "core/java/android/net/NetworkTemplate.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-01-30T10:18:42Z",
+      "side": 1,
+      "message": "This is at least counter-intuitive. A \"mobile wildcard\" should match all mobile networks, not all mobile networks with a given subtype.\n\nIIUC, the current code will continue to work because all the existing code paths will have NETWORK_TYPE_ALL in their mSubtype field, so they\u0027ll behave the same for all possible identities.\n\nNow, you\u0027re not really introducing this complexity, it was already there in matchesWifi. The redeeming quality is that these methods are private, so the risk is essentially nil.\n\nSo I think we need comments on the method, and maybe also on the call site.",
+      "range": {
+        "startLine": 510,
+        "startChar": 23,
+        "endLine": 510,
+        "endChar": 37
+      },
+      "revId": "f17dc75523a6533337ad984e2834716b0582e1cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
