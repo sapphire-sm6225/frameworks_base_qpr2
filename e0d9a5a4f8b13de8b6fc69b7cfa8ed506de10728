@@ -16,6 +16,24 @@
       "revId": "e0d9a5a4f8b13de8b6fc69b7cfa8ed506de10728",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b84ff82f_6825b39f",
+        "filename": "core/java/android/annotation/SystemApi.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-02-04T22:24:51Z",
+      "side": 1,
+      "message": "We currently, dont read these values, so I assume it should be fine.",
+      "parentUuid": "ccacdcb6_07e7e399",
+      "revId": "e0d9a5a4f8b13de8b6fc69b7cfa8ed506de10728",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
