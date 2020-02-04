@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ccacdcb6_07e7e399",
+        "filename": "core/java/android/annotation/SystemApi.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2020-02-04T22:21:15Z",
+      "side": 1,
+      "message": "I\u0027m wondering if we should keep the original values (2 and 3) -- because of RetentionPolicy.RUNTIME, existing precompiled binaries would have hard coded the values. However, at least local builds work fine, so I\u0027m intended to submit it as-is unless TH finds a problem.",
+      "revId": "e0d9a5a4f8b13de8b6fc69b7cfa8ed506de10728",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
