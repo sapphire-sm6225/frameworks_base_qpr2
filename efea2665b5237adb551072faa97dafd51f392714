@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "ab8c8398_3a35d4ce",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-02-06T19:10:02Z",
+      "side": 1,
+      "message": "nit: can you add the bug from the original CL? (b/147903575)",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 24
+      },
+      "revId": "efea2665b5237adb551072faa97dafd51f392714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a64f0772_7aed70ef",
         "filename": "api/current.txt",
         "patchSetId": 3
