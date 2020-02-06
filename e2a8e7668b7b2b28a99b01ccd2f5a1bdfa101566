@@ -48,6 +48,54 @@
     },
     {
       "key": {
+        "uuid": "e1cd19b7_15443896",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 846,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-02-06T10:44:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9b85cd91_039593e6",
+      "range": {
+        "startLine": 846,
+        "startChar": 10,
+        "endLine": 846,
+        "endChar": 11
+      },
+      "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "29ffe65d_838314ab",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 846,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-02-06T10:44:33Z",
+      "side": 1,
+      "message": "No apps do send these, in NetworkRequest objects. The system server clears it out upon reception. Clarified.",
+      "parentUuid": "d2a947fa_d767e837",
+      "range": {
+        "startLine": 846,
+        "startChar": 11,
+        "endLine": 846,
+        "endChar": 76
+      },
+      "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "be65078f_2205c672",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 1
@@ -68,6 +116,30 @@
       "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d33bbb83_b430201a",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 867,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-02-06T10:44:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be65078f_2205c672",
+      "range": {
+        "startLine": 867,
+        "startChar": 10,
+        "endLine": 867,
+        "endChar": 66
+      },
+      "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "6614e7d0_58a6c915",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 882,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-02-06T10:44:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b6929a54_eb1bea91",
+      "range": {
+        "startLine": 882,
+        "startChar": 56,
+        "endLine": 882,
+        "endChar": 62
+      },
+      "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3b00adc8_036629c4",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 1
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "e38d0804_16c5840d",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 897,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-02-06T10:44:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b00adc8_036629c4",
+      "range": {
+        "startLine": 897,
+        "startChar": 20,
+        "endLine": 897,
+        "endChar": 26
+      },
+      "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4927ded3_194a7b2a",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 1
@@ -137,6 +257,30 @@
       "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2da2c8b3_217f7899",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 910,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-02-06T10:44:33Z",
+      "side": 1,
+      "message": "No it\u0027s actually semantically incorrect to add the two lists, and it\u0027s a programming error. Added reasons in doc.",
+      "parentUuid": "4927ded3_194a7b2a",
+      "range": {
+        "startLine": 909,
+        "startChar": 6,
+        "endLine": 910,
+        "endChar": 17
+      },
+      "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
