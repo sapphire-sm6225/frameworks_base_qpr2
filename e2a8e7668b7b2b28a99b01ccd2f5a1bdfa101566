@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d2a947fa_d767e837",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 846,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-02-06T10:08:40Z",
+      "side": 1,
+      "message": "This is not super-clear to me, especially the \"from an app\" (is the app sending it ?  This would be the system right ?), and \"in a request\" (what kind of request ?)\n\nMaybe \"when read from an app, this is always empty\", or similar ?",
+      "range": {
+        "startLine": 846,
+        "startChar": 11,
+        "endLine": 846,
+        "endChar": 76
+      },
+      "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9b85cd91_039593e6",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 846,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-02-06T10:08:40Z",
+      "side": 1,
+      "message": "supernit: extra space",
+      "range": {
+        "startLine": 846,
+        "startChar": 10,
+        "endLine": 846,
+        "endChar": 11
+      },
+      "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "be65078f_2205c672",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 867,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-02-06T10:08:40Z",
+      "side": 1,
+      "message": "Being nitpicky here, but \"This is sent\" sounds a little strange for a setter; maybe \"Network agents are expected to use this to send the UIDs to ConnectivityService\", or similar ?",
+      "range": {
+        "startLine": 867,
+        "startChar": 10,
+        "endLine": 867,
+        "endChar": 66
+      },
+      "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b6929a54_eb1bea91",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 882,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-02-06T10:08:40Z",
+      "side": 1,
+      "message": "Nit: objects",
+      "range": {
+        "startLine": 882,
+        "startChar": 56,
+        "endLine": 882,
+        "endChar": 62
+      },
+      "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b00adc8_036629c4",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 897,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-02-06T10:08:40Z",
+      "side": 1,
+      "message": "Nit: maybe also explicitly mention that order is ignored ? I think it\u0027s easy to miss it here",
+      "range": {
+        "startLine": 897,
+        "startChar": 20,
+        "endLine": 897,
+        "endChar": 26
+      },
+      "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4927ded3_194a7b2a",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 910,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-02-06T10:08:40Z",
+      "side": 1,
+      "message": "That\u0027s quite easy to miss, I think it could also be missed in practice if admin UIDs are uncommon.\n\nMaybe just use a LinkedHashSet to actually combine the lists without crashing ?\nOtherwise if there\u0027s a strong reason not to allow combining two NCs that have different UIDs, can you document the reason ? Would it make sense to return without combining instead of crashing ?\nShould it be allowed if one is a subset of the other ?",
+      "range": {
+        "startLine": 909,
+        "startChar": 6,
+        "endLine": 910,
+        "endChar": 17
+      },
+      "revId": "e2a8e7668b7b2b28a99b01ccd2f5a1bdfa101566",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
