@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a64f0772_7aed70ef",
+        "filename": "api/current.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 29148,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-02-06T11:01:00Z",
+      "side": 1,
+      "message": "Looks like this does not belong here.",
+      "range": {
+        "startLine": 29148,
+        "startChar": 26,
+        "endLine": 29148,
+        "endChar": 49
+      },
+      "revId": "efea2665b5237adb551072faa97dafd51f392714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b1200dc_4c5d7ab3",
+        "filename": "api/system-current.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 4586,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-02-06T11:01:00Z",
+      "side": 1,
+      "message": "Should this just be int[]?",
+      "range": {
+        "startLine": 4586,
+        "startChar": 80,
+        "endLine": 4586,
+        "endChar": 122
+      },
+      "revId": "efea2665b5237adb551072faa97dafd51f392714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8d744c66_f5409232",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 872,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-02-06T11:01:00Z",
+      "side": 1,
+      "message": "This field isn\u0027t public. Will this @see tag break the docs build?",
+      "range": {
+        "startLine": 872,
+        "startChar": 12,
+        "endLine": 872,
+        "endChar": 31
+      },
+      "revId": "efea2665b5237adb551072faa97dafd51f392714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
