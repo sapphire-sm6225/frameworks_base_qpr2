@@ -1677,7 +1677,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         if (newNc.getNetworkSpecifier() != null) {
             newNc.setNetworkSpecifier(newNc.getNetworkSpecifier().redact());
         }
-        newNc.setAdministratorUids(Collections.EMPTY_LIST);
+        nc.setAdministratorUids(Collections.EMPTY_LIST);
 
         return newNc;
     }
@@ -7964,7 +7964,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         }
 
         // Administrator UIDs also contains the Owner UID
-        if (nai.networkCapabilities.getAdministratorUids().contains(callbackUid)) {
+        if (ArrayUtils.contains(nai.networkCapabilities.getAdministratorUids(), callbackUid)) {
             return true;
         }
 
