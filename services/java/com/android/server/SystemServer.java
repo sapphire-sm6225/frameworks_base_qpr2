@@ -2225,13 +2225,13 @@ public final class SystemServer {
             traceBeginAndSlog("StartTethering");
             try {
                 // TODO: hide implementation details, b/146312721.
-                ConnectivityModuleConnector.getInstance().startModuleService(
-                        ITetheringConnector.class.getName(),
-                        PERMISSION_MAINLINE_NETWORK_STACK, service -> {
-                            ServiceManager.addService(Context.TETHERING_SERVICE, service,
-                                    false /* allowIsolated */,
-                                    DUMP_FLAG_PRIORITY_HIGH | DUMP_FLAG_PRIORITY_NORMAL);
-                        });
+                //ConnectivityModuleConnector.getInstance().startModuleService(
+                //        ITetheringConnector.class.getName(),
+                //        PERMISSION_MAINLINE_NETWORK_STACK, service -> {
+                //            ServiceManager.addService(Context.TETHERING_SERVICE, service,
+                //                    false /* allowIsolated */,
+                //                    DUMP_FLAG_PRIORITY_HIGH | DUMP_FLAG_PRIORITY_NORMAL);
+                //        });
             } catch (Throwable e) {
                 reportWtf("starting Tethering", e);
             }
