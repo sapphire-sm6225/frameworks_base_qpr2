@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "e86cfab5_cf36564f",
+        "filename": "core/java/android/app/compat/ChangeIdStateCache.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2020-02-11T19:20:16Z",
+      "side": 1,
+      "message": "This is based on http://cs/android/frameworks/base/core/java/android/app/PropertyInvalidatedCache.java , slightly simplified.",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 2
+      },
+      "revId": "82e4e7f85fc3a8888aebe78dc0af437672dfddf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b14b9cd6_2b46f982",
         "filename": "services/tests/servicestests/src/com/android/server/compat/PlatformCompatTest.java",
         "patchSetId": 4
