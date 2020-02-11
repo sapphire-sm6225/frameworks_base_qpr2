@@ -25,6 +25,75 @@
     },
     {
       "key": {
+        "uuid": "ac37ae06_a7dc2079",
+        "filename": "core/java/android/app/compat/ChangeIdStateCache.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2020-02-11T19:25:11Z",
+      "side": 1,
+      "message": "Could you please add a comment explaining what the current nonce means?",
+      "range": {
+        "startLine": 172,
+        "startChar": 17,
+        "endLine": 172,
+        "endChar": 32
+      },
+      "revId": "82e4e7f85fc3a8888aebe78dc0af437672dfddf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "369e8964_85ad0d77",
+        "filename": "core/java/android/app/compat/CompatChanges.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2020-02-11T19:25:11Z",
+      "side": 1,
+      "message": "Does that mean that when the result is already cached we don\u0027t check for permissions? Is it safe to do since the cache is local to a process and those permissions never change? What is the best practice here?",
+      "range": {
+        "startLine": 91,
+        "startChar": 8,
+        "endLine": 92,
+        "endChar": 5
+      },
+      "revId": "82e4e7f85fc3a8888aebe78dc0af437672dfddf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "227f3e21_1ecfcf5d",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 389,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2020-02-11T19:25:11Z",
+      "side": 1,
+      "message": "I don\u0027t think this is needed as we already have invalidate when changes are added.\n(Also, currently the config can\u0027t be used during init)",
+      "range": {
+        "startLine": 389,
+        "startChar": 8,
+        "endLine": 389,
+        "endChar": 26
+      },
+      "revId": "82e4e7f85fc3a8888aebe78dc0af437672dfddf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b14b9cd6_2b46f982",
         "filename": "services/tests/servicestests/src/com/android/server/compat/PlatformCompatTest.java",
         "patchSetId": 4
