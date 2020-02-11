@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d2123d57_dca5b28a",
+        "filename": "core/java/android/net/NetworkTemplate.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-11T05:29:22Z",
+      "side": 1,
+      "message": "Removed. Also for l.145",
+      "parentUuid": "cbf6b00c_de644784",
+      "range": {
+        "startLine": 94,
+        "startChar": 5,
+        "endLine": 94,
+        "endChar": 24
+      },
+      "revId": "f17dc75523a6533337ad984e2834716b0582e1cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fa7a37ce_07ad15b1",
         "filename": "core/java/android/net/NetworkTemplate.java",
         "patchSetId": 7
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "8c44bcd3_92540c82",
+        "filename": "core/java/android/net/NetworkTemplate.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-11T05:29:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fa7a37ce_07ad15b1",
+      "range": {
+        "startLine": 95,
+        "startChar": 28,
+        "endLine": 95,
+        "endChar": 44
+      },
+      "revId": "f17dc75523a6533337ad984e2834716b0582e1cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ccaa91c3_541db719",
         "filename": "core/java/android/net/NetworkTemplate.java",
         "patchSetId": 7
@@ -68,6 +116,30 @@
       "revId": "f17dc75523a6533337ad984e2834716b0582e1cb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "314706f9_7a8dac1f",
+        "filename": "core/java/android/net/NetworkTemplate.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-11T05:29:22Z",
+      "side": 1,
+      "message": "No, IIUC mobile|wifiWildcard only have the semantics to match networks regardless of IMSI/SSID.\nSee javadocs at:\nhttps://source.corp.google.com/aosp-master/frameworks/base/core/java/android/net/NetworkTemplate.java;cl\u003dmaster;l\u003d119?q\u003dmatchesMobileWildcard\nWildcard also matches other given conditions like metered/roaming/defaultnetwork.\nhttps://source.corp.google.com/aosp-master/frameworks/base/core/java/android/net/NetworkTemplate.java;cl\u003dmaster;l\u003d334?q\u003dmatchesMobileWildcard\n\nThus I think the meaning of wildcard here is still the same as before.\nFeel free to reopen if disagreed.",
+      "parentUuid": "ccaa91c3_541db719",
+      "range": {
+        "startLine": 510,
+        "startChar": 23,
+        "endLine": 510,
+        "endChar": 37
+      },
+      "revId": "f17dc75523a6533337ad984e2834716b0582e1cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
