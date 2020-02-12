@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "5760dfbb_d6db38e0",
+        "filename": "core/java/android/app/compat/ChangeIdStateCache.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2020-02-12T16:16:19Z",
+      "side": 1,
+      "message": "As per Narayan\u0027s comment, I\u0027ll just CP PropertyInvalidatedCache.",
+      "parentUuid": "ac37ae06_a7dc2079",
+      "range": {
+        "startLine": 172,
+        "startChar": 17,
+        "endLine": 172,
+        "endChar": 32
+      },
+      "revId": "82e4e7f85fc3a8888aebe78dc0af437672dfddf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "369e8964_85ad0d77",
         "filename": "core/java/android/app/compat/CompatChanges.java",
         "patchSetId": 4
@@ -71,6 +95,30 @@
     },
     {
       "key": {
+        "uuid": "1efb9c39_bd4f23cd",
+        "filename": "core/java/android/app/compat/CompatChanges.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2020-02-12T16:16:19Z",
+      "side": 1,
+      "message": "This is a unique case, however it seems that there is another case for caching a call that\u0027s behind a permission (http://cs/android/frameworks/base/core/java/android/bluetooth/BluetoothAdapter.java?l\u003d29). Rechecking permissions would in itself be an extra binder call anyway, so that would negate any caching :).",
+      "parentUuid": "369e8964_85ad0d77",
+      "range": {
+        "startLine": 91,
+        "startChar": 8,
+        "endLine": 92,
+        "endChar": 5
+      },
+      "revId": "82e4e7f85fc3a8888aebe78dc0af437672dfddf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "227f3e21_1ecfcf5d",
         "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
         "patchSetId": 4
@@ -91,6 +139,30 @@
       "revId": "82e4e7f85fc3a8888aebe78dc0af437672dfddf4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4805dc89_a99c1d70",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 389,
+      "author": {
+        "id": 1431994
+      },
+      "writtenOn": "2020-02-12T16:16:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "227f3e21_1ecfcf5d",
+      "range": {
+        "startLine": 389,
+        "startChar": 8,
+        "endLine": 389,
+        "endChar": 26
+      },
+      "revId": "82e4e7f85fc3a8888aebe78dc0af437672dfddf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
