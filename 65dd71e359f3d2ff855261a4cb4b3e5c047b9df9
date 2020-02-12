@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9a0f315e_c2964a22",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1002,
+      "author": {
+        "id": 1060286
+      },
+      "writtenOn": "2020-02-12T00:19:05Z",
+      "side": 1,
+      "message": "this can be rewritten as\n\n // only recreate if  something was updated or audioPath is null\n if (mAudioPatch \u003d\u003d null || sinkUpdated ||sourceUpdated ) {",
+      "range": {
+        "startLine": 997,
+        "startChar": 15,
+        "endLine": 1002,
+        "endChar": 43
+      },
+      "revId": "65dd71e359f3d2ff855261a4cb4b3e5c047b9df9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
