@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a31ed1c7_7825fe61",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-02-13T10:06:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c2b8fd7b_d9b86c24",
+      "range": {
+        "startLine": 83,
+        "startChar": 12,
+        "endLine": 83,
+        "endChar": 33
+      },
+      "revId": "17e95c94169b8effae48665156e78cfc7949edd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b89c10a8_69bfcde4",
         "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "e9f87a62_0f8b5432",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1232,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-02-13T10:06:08Z",
+      "side": 1,
+      "message": "This code was gone",
+      "parentUuid": "b89c10a8_69bfcde4",
+      "range": {
+        "startLine": 1232,
+        "startChar": 62,
+        "endLine": 1232,
+        "endChar": 66
+      },
+      "revId": "17e95c94169b8effae48665156e78cfc7949edd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3567fdab_ec3de2f4",
         "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
         "patchSetId": 2
@@ -68,6 +116,30 @@
       "revId": "17e95c94169b8effae48665156e78cfc7949edd3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c3740d1c_6352b083",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1233,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-02-13T10:06:08Z",
+      "side": 1,
+      "message": "This code was gone.",
+      "parentUuid": "3567fdab_ec3de2f4",
+      "range": {
+        "startLine": 1233,
+        "startChar": 8,
+        "endLine": 1233,
+        "endChar": 91
+      },
+      "revId": "17e95c94169b8effae48665156e78cfc7949edd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
