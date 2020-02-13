@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7866dd2a_8255a9c0",
+        "filename": "api/current.txt",
+        "patchSetId": 15
+      },
+      "lineNbr": 29312,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-02-13T17:32:34Z",
+      "side": 1,
+      "message": "Is this API change needed? If not, we should remove it.",
+      "range": {
+        "startLine": 29312,
+        "startChar": 4,
+        "endLine": 29312,
+        "endChar": 64
+      },
+      "revId": "faf5d0f644956858ce9a1d9da43a1af0a7bdb5fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
