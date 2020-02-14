@@ -70,6 +70,30 @@
       "revId": "165230137917adb944507e7bee9b1db6eb389bef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2c4b80d1_6d8e406b",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 747,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-02-14T00:55:05Z",
+      "side": 1,
+      "message": "Chatted with Tyler about this and he makes the point that LinkProperties should not be able to store two routes with the same destination because the kernel cannot store two routes with the same destination. In that sense, I think this CL makes the code more correct than it was before. So we should probably make this change to the tests. But if so, we should do that in its own CL that we can merge first.",
+      "parentUuid": "fc288f91_bb4731a7",
+      "range": {
+        "startLine": 747,
+        "startChar": 22,
+        "endLine": 747,
+        "endChar": 36
+      },
+      "revId": "165230137917adb944507e7bee9b1db6eb389bef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
