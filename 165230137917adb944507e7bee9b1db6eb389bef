@@ -22,6 +22,30 @@
       "revId": "165230137917adb944507e7bee9b1db6eb389bef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "91a3d2cd_eebd5e30",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 747,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-02-14T00:27:24Z",
+      "side": 1,
+      "message": "Per RouteInfo there should only ever be 1 route with NULL destination.\n\n     * If destination is null, then gateway must be specified and the\n     * constructed route is either the IPv4 default route \u003ccode\u003e0.0.0.0\u003c/code\u003e\n     * if the gateway is an instance of {@link Inet4Address}, or the IPv6 default\n     * route \u003ccode\u003e::/0\u003c/code\u003e if gateway is an instance of {@link Inet6Address}.",
+      "parentUuid": "28a32e2d_4955f7e0",
+      "range": {
+        "startLine": 747,
+        "startChar": 22,
+        "endLine": 747,
+        "endChar": 36
+      },
+      "revId": "165230137917adb944507e7bee9b1db6eb389bef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
