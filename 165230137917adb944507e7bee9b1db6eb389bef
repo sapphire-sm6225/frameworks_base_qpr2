@@ -46,6 +46,30 @@
       "revId": "165230137917adb944507e7bee9b1db6eb389bef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fc288f91_bb4731a7",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 747,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-02-14T00:30:43Z",
+      "side": 1,
+      "message": "AFAIK destination can never be null. Can it? If so, then this is incorrect.\n\n    @NonNull\n    private final IpPrefix mDestination;",
+      "parentUuid": "91a3d2cd_eebd5e30",
+      "range": {
+        "startLine": 747,
+        "startChar": 22,
+        "endLine": 747,
+        "endChar": 36
+      },
+      "revId": "165230137917adb944507e7bee9b1db6eb389bef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
