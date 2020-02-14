@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "28a32e2d_4955f7e0",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 747,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-02-14T00:11:56Z",
+      "side": 1,
+      "message": "This takes care of the test case, but should we update the route if MTU changes. What about other parameters?\n\nOr are NULL destination routes just a test case example, and we can ignore them after updating the test cases?",
+      "range": {
+        "startLine": 747,
+        "startChar": 22,
+        "endLine": 747,
+        "endChar": 36
+      },
+      "revId": "165230137917adb944507e7bee9b1db6eb389bef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
