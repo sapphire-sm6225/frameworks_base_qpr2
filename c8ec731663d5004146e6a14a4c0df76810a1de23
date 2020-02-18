@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c745e7d9_557641d6",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/sms/BearerData.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2020-02-18T18:39:53Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8e34a035_6ed93827",
+      "range": {
+        "startLine": 295,
+        "startChar": 15,
+        "endLine": 295,
+        "endChar": 27
+      },
+      "revId": "c8ec731663d5004146e6a14a4c0df76810a1de23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ba10a656_f58e7d8a",
         "filename": "telephony/java/com/android/internal/telephony/cdma/sms/BearerData.java",
         "patchSetId": 4
@@ -36,6 +60,30 @@
       "writtenOn": "2020-02-17T09:27:50Z",
       "side": 1,
       "message": "It looks like taesu82.lee@ added toByteArray() in https://r.android.com/1188863 recently, so seems like this is a safe change.",
+      "range": {
+        "startLine": 307,
+        "startChar": 31,
+        "endLine": 307,
+        "endChar": 43
+      },
+      "revId": "c8ec731663d5004146e6a14a4c0df76810a1de23",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "60701085_536c8c99",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/sms/BearerData.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2020-02-18T18:39:53Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "ba10a656_f58e7d8a",
       "range": {
         "startLine": 307,
         "startChar": 31,
