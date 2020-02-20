@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "88738f75_6b130724",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-20T11:15:42Z",
+      "side": 1,
+      "message": "1.\nmaybe need to run below test if feasible?\n\nTest: atest NetworkPolicyManagerServiceTest\n\n2. maybe link to bug?\nBug: xxxxxx",
+      "revId": "92bec59c324fd5b48dc5a01e5ba9b1855a941292",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e29403dc_d8974bfe",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1336,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-20T11:15:42Z",
+      "side": 1,
+      "message": "maybe change to enqueue/cancleNotificationAsync?",
+      "range": {
+        "startLine": 1336,
+        "startChar": 17,
+        "endLine": 1336,
+        "endChar": 36
+      },
+      "revId": "92bec59c324fd5b48dc5a01e5ba9b1855a941292",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "26ca7464_df5678e6",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1469,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-20T11:15:42Z",
+      "side": 1,
+      "message": "final? also for below",
+      "range": {
+        "startLine": 1469,
+        "startChar": 8,
+        "endLine": 1469,
+        "endChar": 30
+      },
+      "revId": "92bec59c324fd5b48dc5a01e5ba9b1855a941292",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9e8094fd_8bbcaa29",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5387,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-20T11:15:42Z",
+      "side": 1,
+      "message": "Given that this is trivial structure.\nIs it better if we use Pair\u003cNotificationId, Notification\u003e ?",
+      "range": {
+        "startLine": 5387,
+        "startChar": 18,
+        "endLine": 5387,
+        "endChar": 40
+      },
+      "revId": "92bec59c324fd5b48dc5a01e5ba9b1855a941292",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "117693b0_9398d6bd",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5389,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-20T11:15:42Z",
+      "side": 1,
+      "message": "redundant space",
+      "range": {
+        "startLine": 5389,
+        "startChar": 48,
+        "endLine": 5389,
+        "endChar": 49
+      },
+      "revId": "92bec59c324fd5b48dc5a01e5ba9b1855a941292",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
