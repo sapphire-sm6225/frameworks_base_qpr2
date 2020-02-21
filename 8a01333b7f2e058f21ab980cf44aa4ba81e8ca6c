@@ -22,6 +22,30 @@
       "revId": "8a01333b7f2e058f21ab980cf44aa4ba81e8ca6c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6092ea90_5a6b9d4c",
+        "filename": "services/net/java/android/net/ip/IpClientUtil.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2020-02-21T13:59:01Z",
+      "side": 1,
+      "message": "I think the NetworkStackClient is only needed for bootstrapping the network stack module from system_server. For everything else, i think it\u0027s fine to use ModuleNetworkStackClient. Even though wifi is a module, we run in system_server (similar to ethernet).\n\nThe other option is to remove this method from here and ask the caller to retrieve the IpClient themselves (we cannot leave it in this file because NetworkStackClient has @hide usages, so wifi will not be able to use this file)",
+      "parentUuid": "4b0ef6ed_5282ce12",
+      "range": {
+        "startLine": 81,
+        "startChar": 8,
+        "endLine": 81,
+        "endChar": 32
+      },
+      "revId": "8a01333b7f2e058f21ab980cf44aa4ba81e8ca6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
