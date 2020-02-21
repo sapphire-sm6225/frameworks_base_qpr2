@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4b0ef6ed_5282ce12",
+        "filename": "services/net/java/android/net/ip/IpClientUtil.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-02-21T06:19:41Z",
+      "side": 1,
+      "message": "Is this correct to use this here in services.net?\n\nThe documentation of ModuleNetworkStackClient says that it\u0027s \"A NetworkStackClientBase implementation for use within modules (not the system server).\" This code (IpUtils.makeIpClient) is definitely used by non-module code within the system server (e.g., Ethernet).",
+      "range": {
+        "startLine": 81,
+        "startChar": 8,
+        "endLine": 81,
+        "endChar": 32
+      },
+      "revId": "8a01333b7f2e058f21ab980cf44aa4ba81e8ca6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
