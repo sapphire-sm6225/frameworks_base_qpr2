@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "95379657_24c7f81c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-25T09:40:43Z",
+      "side": 1,
+      "message": "do you mean should not?",
+      "range": {
+        "startLine": 9,
+        "startChar": 28,
+        "endLine": 9,
+        "endChar": 30
+      },
+      "revId": "b57eca2ea50688bc4edd238e00c4f5f892529ac9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "07fa8bd3_ed67b428",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1479,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-02-25T09:40:43Z",
+      "side": 1,
+      "message": "nit: Can we omit the types if it compiles?\ne.g. new Pair\u003c\u003e(notificationId, null);",
+      "range": {
+        "startLine": 1479,
+        "startChar": 55,
+        "endLine": 1479,
+        "endChar": 93
+      },
+      "revId": "b57eca2ea50688bc4edd238e00c4f5f892529ac9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
