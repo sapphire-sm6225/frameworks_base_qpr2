@@ -45,6 +45,52 @@
       "revId": "b57eca2ea50688bc4edd238e00c4f5f892529ac9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "585552f9_cf6429d3",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4668,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-02-25T11:00:19Z",
+      "side": 1,
+      "message": "notification?",
+      "range": {
+        "startLine": 4668,
+        "startChar": 61,
+        "endLine": 4668,
+        "endChar": 72
+      },
+      "revId": "b57eca2ea50688bc4edd238e00c4f5f892529ac9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "92921011_199a44d1",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4674,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-02-25T11:00:19Z",
+      "side": 1,
+      "message": "This should be guarded by mNetworkPoliciesSecondLock. The data may be incorrect then.",
+      "range": {
+        "startLine": 4674,
+        "startChar": 20,
+        "endLine": 4674,
+        "endChar": 54
+      },
+      "revId": "b57eca2ea50688bc4edd238e00c4f5f892529ac9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
