@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b9101518_a9a64a84",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 931,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2020-02-27T09:51:36Z",
+      "side": 1,
+      "message": "How about moving these functions to AdnRecord.java in frameworks/opt/telephony in order to avoid adding new interface/dependency between frameworks/base and frameworks/opt/telephony?",
+      "range": {
+        "startLine": 931,
+        "startChar": 4,
+        "endLine": 931,
+        "endChar": 26
+      },
+      "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
