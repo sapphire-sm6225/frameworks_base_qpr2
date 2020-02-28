@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a5ca0c42_0dfafa69",
+        "filename": "packages/CarrierDefaultApp/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2020-02-28T22:17:43Z",
+      "side": 1,
+      "message": "Add \"set noparent\" at top",
+      "revId": "a57d2f7621375b3dfecdcb6137975cbbdf39dfed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0da50125_f5bd5ff7",
+        "filename": "packages/CarrierDefaultApp/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2020-02-28T22:17:43Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 14
+      },
+      "revId": "a57d2f7621375b3dfecdcb6137975cbbdf39dfed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "da7e431e_a328f605",
+        "filename": "packages/CarrierDefaultApp/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2020-02-28T22:17:43Z",
+      "side": 1,
+      "message": "also add xiaotonj@google.com",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 18
+      },
+      "revId": "a57d2f7621375b3dfecdcb6137975cbbdf39dfed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
