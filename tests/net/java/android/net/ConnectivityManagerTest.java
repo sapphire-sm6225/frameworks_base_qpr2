@@ -48,9 +48,7 @@ import static org.mockito.Mockito.when;
 import android.app.PendingIntent;
 import android.content.Context;
 import android.content.pm.ApplicationInfo;
-import android.net.ConnectivityManager;
 import android.net.ConnectivityManager.NetworkCallback;
-import android.net.NetworkCapabilities;
 import android.os.Build.VERSION_CODES;
 import android.os.Bundle;
 import android.os.Handler;
@@ -67,6 +65,8 @@ import org.junit.runner.RunWith;
 import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
+
+import java.util.concurrent.Executor;
 
 @RunWith(AndroidJUnit4.class)
 @SmallTest
@@ -314,13 +314,27 @@ public class ConnectivityManagerTest {
 
         mustFail(() -> { manager.requestNetwork(null, callback); });
         mustFail(() -> { manager.requestNetwork(request, nullCallback); });
-        mustFail(() -> { manager.requestNetwork(request, callback, null); });
+        mustFail(
+                () -> {
+                    manager.requestNetwork(request, callback, (Handler) null);
+                });
+        mustFail(
+                () -> {
+                    manager.requestNetwork(request, callback, (Executor) null);
+                });
         mustFail(() -> { manager.requestNetwork(request, callback, -1); });
         mustFail(() -> { manager.requestNetwork(request, nullIntent); });
 
         mustFail(() -> { manager.registerNetworkCallback(null, callback, handler); });
         mustFail(() -> { manager.registerNetworkCallback(request, null, handler); });
-        mustFail(() -> { manager.registerNetworkCallback(request, callback, null); });
+        mustFail(
+                () -> {
+                    manager.registerNetworkCallback(request, callback, (Handler) null);
+                });
+        mustFail(
+                () -> {
+                    manager.registerNetworkCallback(request, callback, (Executor) null);
+                });
         mustFail(() -> { manager.registerNetworkCallback(request, nullIntent); });
 
         mustFail(() -> { manager.registerDefaultNetworkCallback(null, handler); });
