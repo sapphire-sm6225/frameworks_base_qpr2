@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "b35dbce5_461a8935",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-03-03T05:37:36Z",
+      "side": 1,
+      "message": "Could you add a new line after this?",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 30
+      },
+      "revId": "fb819a2c78c829c01a4b172af27a952c17296da4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d8a6ea8a_652378c2",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1249,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-03-03T05:37:36Z",
+      "side": 1,
+      "message": "This logic is not actually correct anymore. We are not updating mActiveNotifs synchronously which means it could basically be empty here and we might end up cancelling all valid notifications. Plus, I don\u0027t really see a reason why we need to post a separate message for each notification.\n\nI think we could have two lists mActiveNotifications (ones which are posted or need to be posted) and mStaleNotifications (ones which need to be cancelled). We can update the two lists in this method and post a message to refresh the notifications which goes over these two lists and enqueues/cancels notifications as needed. Plus, I think we could also build the notifications lazily.",
+      "range": {
+        "startLine": 1247,
+        "startChar": 11,
+        "endLine": 1249,
+        "endChar": 13
+      },
+      "revId": "fb819a2c78c829c01a4b172af27a952c17296da4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0c738a22_a91c7cfc",
         "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
         "patchSetId": 3
