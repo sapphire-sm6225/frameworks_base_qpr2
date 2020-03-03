@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3d7c2fc2_9a3206a0",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-03T04:27:51Z",
+      "side": 1,
+      "message": "This import is out of order. How did you get this past the linter?",
+      "range": {
+        "startLine": 128,
+        "startChar": 0,
+        "endLine": 128,
+        "endChar": 66
+      },
+      "revId": "3c22fd5869b24250f333f86d018234d335f3f4b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
