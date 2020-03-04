@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6ca37f9b_a05650bc",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-03-04T08:37:02Z",
+      "side": 1,
+      "message": "Nit: Not for this commit. s/ill/will",
+      "range": {
+        "startLine": 365,
+        "startChar": 15,
+        "endLine": 365,
+        "endChar": 17
+      },
+      "revId": "6da8a90cd7acee8730c6003728243f8b4b03012e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
