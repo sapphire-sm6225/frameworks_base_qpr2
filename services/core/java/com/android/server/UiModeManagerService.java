@@ -555,10 +555,12 @@ final class UiModeManagerService extends SystemService {
                     throw new IllegalArgumentException("Unknown mode: " + mode);
             }
 
-            final int user = UserHandle.getCallingUserId();
+            final int user = ActivityManager.getCurrentUser();
             final long ident = Binder.clearCallingIdentity();
             try {
                 synchronized (mLock) {
+                    int persistedNightMode = Secure.getIntForUser(getContext().getContentResolver(),
+                            Secure.UI_NIGHT_MODE, mNightMode, user);
                     if (mNightMode != mode) {
                         if (mNightMode == UiModeManager.MODE_NIGHT_AUTO) {
                             unregisterScreenOffEvent();
@@ -579,6 +581,11 @@ final class UiModeManagerService extends SystemService {
                         } else {
                             registerScreenOffEvent();
                         }
+                    } else if (persistedNightMode != mode && !mCarModeEnabled) {
+                        // mode different from what previously persisted,
+                        // but same as current mNightMode. This is likely due to
+                        // old persisted value last time the user logs in
+                        persistNightMode(user);
                     }
                 }
             } finally {
@@ -622,7 +629,7 @@ final class UiModeManagerService extends SystemService {
         @Override
         public boolean setNightModeActivated(boolean active) {
             synchronized (mLock) {
-                final int user = UserHandle.getCallingUserId();
+                final int user = ActivityManager.getCurrentUser();
                 final long ident = Binder.clearCallingIdentity();
                 try {
                     if (mNightMode == UiModeManager.MODE_NIGHT_AUTO) {
