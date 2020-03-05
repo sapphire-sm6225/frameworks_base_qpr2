@@ -68,6 +68,29 @@
       "revId": "6da8a90cd7acee8730c6003728243f8b4b03012e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1865cddb_7777c936",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-05T06:37:54Z",
+      "side": 1,
+      "message": "Please have constants for this",
+      "range": {
+        "startLine": 116,
+        "startChar": 17,
+        "endLine": 116,
+        "endChar": 20
+      },
+      "revId": "6da8a90cd7acee8730c6003728243f8b4b03012e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
