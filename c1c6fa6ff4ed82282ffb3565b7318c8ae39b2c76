@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "db3189bb_1dbe0b46",
+        "filename": "telephony/java/android/telephony/ims/ImsMmTelManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1373,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-06T00:26:17Z",
+      "side": 1,
+      "message": "This should throw an ImsException",
+      "range": {
+        "startLine": 1373,
+        "startChar": 22,
+        "endLine": 1373,
+        "endChar": 38
+      },
+      "revId": "c1c6fa6ff4ed82282ffb3565b7318c8ae39b2c76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
