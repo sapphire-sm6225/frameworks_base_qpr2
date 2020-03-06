@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2f28e59e_0e5069df",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 891,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-03-06T21:08:14Z",
+      "side": 1,
+      "message": "Suggest clarifying - What does this \"matching\" mean?\n\nI believe this is matching network requests and network agents?",
+      "range": {
+        "startLine": 891,
+        "startChar": 44,
+        "endLine": 891,
+        "endChar": 52
+      },
+      "revId": "95e1806e909e74c8c3682eb79665e02c9ee88d32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "25d230be_bb74b4e6",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 931,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-03-06T21:08:14Z",
+      "side": 1,
+      "message": "such as carrier privileged apps or wifi suggestors",
+      "range": {
+        "startLine": 930,
+        "startChar": 65,
+        "endLine": 931,
+        "endChar": 18
+      },
+      "revId": "95e1806e909e74c8c3682eb79665e02c9ee88d32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cd11eb53_8c0ce381",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 932,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-03-06T21:08:14Z",
+      "side": 1,
+      "message": "Should this also note that Owners are also considered admins?",
+      "range": {
+        "startLine": 932,
+        "startChar": 0,
+        "endLine": 932,
+        "endChar": 6
+      },
+      "revId": "95e1806e909e74c8c3682eb79665e02c9ee88d32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bf09d153_5bba60a2",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 963,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-03-06T21:08:14Z",
+      "side": 1,
+      "message": "Extra space? or maybe replace with hyphen?",
+      "range": {
+        "startLine": 963,
+        "startChar": 97,
+        "endLine": 963,
+        "endChar": 99
+      },
+      "revId": "95e1806e909e74c8c3682eb79665e02c9ee88d32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ac0c728a_c64ad9e6",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1617,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-03-06T21:08:14Z",
+      "side": 1,
+      "message": "Optional: These can be merged into one hashcode block; Objects.hashcode takes varargs",
+      "range": {
+        "startLine": 1611,
+        "startChar": 18,
+        "endLine": 1617,
+        "endChar": 60
+      },
+      "revId": "95e1806e909e74c8c3682eb79665e02c9ee88d32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
