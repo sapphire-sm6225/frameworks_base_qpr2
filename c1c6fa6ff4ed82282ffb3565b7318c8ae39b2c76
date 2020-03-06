@@ -22,6 +22,30 @@
       "revId": "c1c6fa6ff4ed82282ffb3565b7318c8ae39b2c76",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8027bff7_0e33e46c",
+        "filename": "telephony/java/android/telephony/ims/ImsMmTelManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1373,
+      "author": {
+        "id": 1570596
+      },
+      "writtenOn": "2020-03-06T16:57:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "db3189bb_1dbe0b46",
+      "range": {
+        "startLine": 1373,
+        "startChar": 22,
+        "endLine": 1373,
+        "endChar": 38
+      },
+      "revId": "c1c6fa6ff4ed82282ffb3565b7318c8ae39b2c76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
