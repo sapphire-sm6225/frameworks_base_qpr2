@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "10e937f9_2604374d",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 362,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-09T08:00:23Z",
+      "side": 1,
+      "message": "As we spoke offline, ActiveDataSubIdListener is running on handler thread as l.296. So it\u0027s safe to add onActiveDataSubscriptionIdChanged() here.",
+      "parentUuid": "9d7fa538_1c88cf26",
+      "range": {
+        "startLine": 362,
+        "startChar": 33,
+        "endLine": 362,
+        "endChar": 66
+      },
+      "revId": "6da8a90cd7acee8730c6003728243f8b4b03012e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6ca37f9b_a05650bc",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "6da8a90cd7acee8730c6003728243f8b4b03012e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7bb00801_1313fd32",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-09T08:00:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ca37f9b_a05650bc",
+      "range": {
+        "startLine": 365,
+        "startChar": 15,
+        "endLine": 365,
+        "endChar": 17
+      },
+      "revId": "6da8a90cd7acee8730c6003728243f8b4b03012e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "8410010e_572e7e20",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-09T08:00:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bf351e66_45e847cf",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 79
+      },
+      "revId": "6da8a90cd7acee8730c6003728243f8b4b03012e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1865cddb_7777c936",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 4
@@ -91,6 +163,30 @@
       "revId": "6da8a90cd7acee8730c6003728243f8b4b03012e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "952688dc_8f896bc7",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-09T08:00:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1865cddb_7777c936",
+      "range": {
+        "startLine": 116,
+        "startChar": 17,
+        "endLine": 116,
+        "endChar": 20
+      },
+      "revId": "6da8a90cd7acee8730c6003728243f8b4b03012e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
