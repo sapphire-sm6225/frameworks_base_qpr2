@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c5a669c3_74e5a6f7",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 891,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-03-09T22:28:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2f28e59e_0e5069df",
+      "range": {
+        "startLine": 891,
+        "startChar": 44,
+        "endLine": 891,
+        "endChar": 52
+      },
+      "revId": "95e1806e909e74c8c3682eb79665e02c9ee88d32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "25d230be_bb74b4e6",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 6
@@ -45,6 +69,30 @@
       "revId": "95e1806e909e74c8c3682eb79665e02c9ee88d32",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9cea6dd5_abb47e70",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 931,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-03-09T22:28:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "25d230be_bb74b4e6",
+      "range": {
+        "startLine": 930,
+        "startChar": 65,
+        "endLine": 931,
+        "endChar": 18
+      },
+      "revId": "95e1806e909e74c8c3682eb79665e02c9ee88d32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "f06527ad_cd54d533",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 932,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-03-09T22:28:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd11eb53_8c0ce381",
+      "range": {
+        "startLine": 932,
+        "startChar": 0,
+        "endLine": 932,
+        "endChar": 6
+      },
+      "revId": "95e1806e909e74c8c3682eb79665e02c9ee88d32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bf09d153_5bba60a2",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 6
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "a85ac142_7c1a5709",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 963,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-03-09T22:28:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bf09d153_5bba60a2",
+      "range": {
+        "startLine": 963,
+        "startChar": 97,
+        "endLine": 963,
+        "endChar": 99
+      },
+      "revId": "95e1806e909e74c8c3682eb79665e02c9ee88d32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ac0c728a_c64ad9e6",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 6
@@ -114,6 +210,30 @@
       "revId": "95e1806e909e74c8c3682eb79665e02c9ee88d32",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7d355e49_014e0a75",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1617,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-03-09T22:28:29Z",
+      "side": 1,
+      "message": "Agreed. Not sure if this conflicts with existing behavior, but updated.",
+      "parentUuid": "ac0c728a_c64ad9e6",
+      "range": {
+        "startLine": 1611,
+        "startChar": 18,
+        "endLine": 1617,
+        "endChar": 60
+      },
+      "revId": "95e1806e909e74c8c3682eb79665e02c9ee88d32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
