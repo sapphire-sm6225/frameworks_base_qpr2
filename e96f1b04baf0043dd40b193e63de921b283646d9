@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "cec70886_43b45f75",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-10T06:20:20Z",
+      "side": 1,
+      "message": "Oops, will remove it. I forgot that we have add warning above.",
+      "parentUuid": "a30e4c6e_d1dd2120",
+      "range": {
+        "startLine": 78,
+        "startChar": 12,
+        "endLine": 78,
+        "endChar": 20
+      },
+      "revId": "e96f1b04baf0043dd40b193e63de921b283646d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "337a4f5c_f5d3c860",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 5
@@ -45,6 +69,30 @@
       "revId": "e96f1b04baf0043dd40b193e63de921b283646d9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bfa3bc94_0e65d0e5",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-10T06:20:20Z",
+      "side": 1,
+      "message": "This value should set to 0 as our warning above. However, this may cause one extra updateNotification() because the first active data subId change should be -1(INVALID_SUBSCRIPTION_ID). It\u0027s fine due to tehtering is not active at this time.",
+      "parentUuid": "337a4f5c_f5d3c860",
+      "range": {
+        "startLine": 79,
+        "startChar": 12,
+        "endLine": 79,
+        "endChar": 20
+      },
+      "revId": "e96f1b04baf0043dd40b193e63de921b283646d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
