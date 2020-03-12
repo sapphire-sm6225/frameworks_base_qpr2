@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "697347c1_85b935b0",
+        "filename": "tests/net/common/java/android/net/NetworkCapabilitiesTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 479,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-03-12T03:56:37Z",
+      "side": 1,
+      "message": "This passes presumably because nc2\u0027s adminUIDs are null? We probably should comment that.",
+      "range": {
+        "startLine": 479,
+        "startChar": 12,
+        "endLine": 479,
+        "endChar": 31
+      },
+      "revId": "beafe6c4c6871d2785536467425f05d6ddc6f321",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
