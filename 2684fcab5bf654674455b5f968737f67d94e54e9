@@ -1,0 +1,280 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f3fc5ea5_78cc6dee",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-12T17:19:54Z",
+      "side": 1,
+      "message": "For public documentation, we need to include more information about what this callback does. How about:\n\nAn application can use {@link #registerPublishStateListener} to register a {@link PublishStateListener), which will notify the user when the publish state to the network changes.",
+      "range": {
+        "startLine": 303,
+        "startChar": 7,
+        "endLine": 303,
+        "endChar": 72
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0b63de73_dd85c50e",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-12T17:19:54Z",
+      "side": 1,
+      "message": "1) Please move below the other callback definition.\n2) In android, if a callback will only expose one method, it is called a Listener, so this should be named \"PublishStateListener\".",
+      "range": {
+        "startLine": 305,
+        "startChar": 24,
+        "endLine": 305,
+        "endChar": 47
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b6369677_c7289ecf",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-12T17:19:54Z",
+      "side": 1,
+      "message": "\"Notifies the listener when the publish state has changed.\"",
+      "range": {
+        "startLine": 345,
+        "startChar": 11,
+        "endLine": 345,
+        "endChar": 60
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b7f3df5c_c07c59d7",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-12T17:19:54Z",
+      "side": 1,
+      "message": "\"The latest update to the publish state.\"",
+      "range": {
+        "startLine": 346,
+        "startChar": 31,
+        "endLine": 346,
+        "endChar": 67
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "60fd28f2_878d9827",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-12T17:19:54Z",
+      "side": 1,
+      "message": "refine documentation:\n\nRegisters a {@link PublishStateListener} with the system, which will provide publish state updates for the subscription specified in {@link ImsManager@getRcsManager(subid)}.\n\u003cp\u003e\nUse {@link SubscriptionManager.OnSubscriptionsChangedListener} to listen to subscription changed events and call {@link #unregisterPublishStateListener} to clean up.\n\u003cp\u003e\nThe registered {@link PublishStateListener} will also receive a callback when it is registered with the current publish state.\n@param executor The executor the listener callback events should be run on.\n@param c The {@link PublishStateListener} to be added.\n@throws ImsException if the subscription associated with this callback is valid, but\nthe {@link ImsService} associated with the subscription is not available. This can happen if\nthe service crashed, for example. See {@link ImsException#getCode()} for a more detailed\nreason.",
+      "range": {
+        "startLine": 382,
+        "startChar": 7,
+        "endLine": 382,
+        "endChar": 73
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "36beb224_e238c3ee",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-12T17:19:54Z",
+      "side": 1,
+      "message": "change name to \"registerPublishStateListener\"",
+      "range": {
+        "startLine": 385,
+        "startChar": 16,
+        "endLine": 385,
+        "endChar": 47
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1341647c_5b7feaf5",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-12T17:19:54Z",
+      "side": 1,
+      "message": "refine documentation:\n\nRemoves an existing {@link PublishStateListener}.\n\u003cp\u003e\nWhen the subscription associated with this callback is removed (SIM removed, ESIM swap,etc...), this listener will automatically be removed. If this method is called for an inactive subscription, it will result in a no-op.\n@param c The listener to be unregistered.\n@throws ImsException if the subscription associated with this callback is valid, but\nthe {@link ImsService} associated with the subscription is not available. This can happen if\nthe service crashed, for example. See {@link ImsException#getCode()} for a more detailed\nreason.",
+      "range": {
+        "startLine": 412,
+        "startChar": 7,
+        "endLine": 412,
+        "endChar": 52
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b967e2e3_a101577a",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-12T17:19:54Z",
+      "side": 1,
+      "message": "rename to: unregisterPublishStateListener",
+      "range": {
+        "startLine": 415,
+        "startChar": 16,
+        "endLine": 415,
+        "endChar": 49
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ee983803_6b78fba0",
+        "filename": "telephony/java/android/telephony/ims/aidl/IImsRcsController.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-12T17:19:54Z",
+      "side": 1,
+      "message": "Rename to reflect new PublishStateListener name",
+      "range": {
+        "startLine": 48,
+        "startChar": 9,
+        "endLine": 48,
+        "endChar": 40
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ca38e668_bcbd1271",
+        "filename": "telephony/java/android/telephony/ims/aidl/IRcsUcePublishStateCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-12T17:19:54Z",
+      "side": 1,
+      "message": "2020",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "78d15457_31d703b7",
+        "filename": "telephony/java/android/telephony/ims/aidl/IRcsUcePublishStateCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-12T17:19:54Z",
+      "side": 1,
+      "message": "\"Interface for RCE UCE publish state change callbacks\"",
+      "range": {
+        "startLine": 20,
+        "startChar": 3,
+        "endLine": 20,
+        "endChar": 68
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8c817a50_ba1d770d",
+        "filename": "telephony/java/android/telephony/ims/aidl/IRcsUcePublishStateCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-12T17:19:54Z",
+      "side": 1,
+      "message": "rename: IRcsUcePublishStateListener",
+      "range": {
+        "startLine": 24,
+        "startChar": 17,
+        "endLine": 24,
+        "endChar": 44
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
