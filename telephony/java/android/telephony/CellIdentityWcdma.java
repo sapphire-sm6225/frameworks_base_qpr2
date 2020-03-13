@@ -67,6 +67,7 @@ public final class CellIdentityWcdma extends CellIdentity {
         mUarfcn = CellInfo.UNAVAILABLE;
         mAdditionalPlmns = Collections.emptyList();
         mCsgInfo = null;
+        mGlobalCi = "";
     }
 
     /**
@@ -99,6 +100,7 @@ public final class CellIdentityWcdma extends CellIdentity {
             }
         }
         mCsgInfo = csgInfo;
+        mGlobalCi = generateGlobalCi(cid, 0, MAX_CID);
     }
 
     /** @hide */

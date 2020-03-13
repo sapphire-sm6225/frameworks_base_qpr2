@@ -67,6 +67,10 @@ public abstract class CellIdentity implements Parcelable {
     // short alpha Operator Name String or Enhanced Operator Name String
     /** @hide */
     protected String mAlphaShort;
+    // global cell id
+    /** @hide */
+    protected String mGlobalCi;
+
 
     /** @hide */
     protected CellIdentity(@Nullable String tag, int type, @Nullable String mcc,
@@ -179,6 +183,96 @@ public abstract class CellIdentity implements Parcelable {
      */
     public void setOperatorAlphaShort(String alphaShort) {
         mAlphaShort = alphaShort;
+    }
+
+    /**
+     * @hide
+     */
+    public String getGlobalCi() {
+        return mGlobalCi;
+    }
+
+    /**
+     * @return PLMN from MCC and MNC with padding
+     * @hide
+     */
+    protected String getPlmn() {
+        if (mMccStr == null || mMncStr == null) return "";
+        String mncStr = mMncStr;
+        // left padding to MNC such at its length reaches MNC_MAX_LENGTH;
+        while (mncStr.length() < MNC_MAX_LENGTH) {
+            mncStr = "F" + mncStr;
+        }
+        return mMccStr + mncStr;
+    }
+
+    /**
+    * Used to generate Global Cell ID for LTE, WCDMA, TDSCDMA
+    * @hide
+    */
+    protected String generateGlobalCi(int value, int rangeMin, int rangeMax) {
+        String plmn = getPlmn();
+        if (plmn.length() == 0) return "";
+
+        String id1 = inRangeToString(value, rangeMin, rangeMax);
+        if (id1.length() == 0) return "";
+
+        String globalCi = plmn + id1;
+        return  globalCi;
+    }
+
+    /**
+    * Used to generate Global Cell ID for NR
+    * @hide
+    */
+    protected String generateGlobalCi(long value, long rangeMin, long rangeMax) {
+        String plmn = getPlmn();
+        if (plmn.length() == 0) return "";
+
+        String id1 = inRangeToString(value, rangeMin, rangeMax);
+        if (id1.length() == 0) return "";
+
+        String globalCi = plmn + id1;
+        return  globalCi;
+    }
+
+    /**
+    * Used to generate Global Cell ID for GSM
+    * @hide
+    */
+    protected String generateGlobalCi(int value1, int rangeMin1, int rangeMax1,
+            int value2, int rangeMin2, int rangeMax2) {
+        String plmn = getPlmn();
+        if (plmn.length() == 0) return "";
+
+        String id1 = inRangeToString(value1, rangeMin1, rangeMax1);
+        if (id1.length() == 0) return "";
+
+        String id2 = inRangeToString(value2, rangeMin2, rangeMax2);
+        if (id2.length() == 0) return "";
+
+        String globalCi = plmn + id1 + id2;
+        return  globalCi;
+    }
+
+    /**
+    * Used to generate Global Cell ID for CDMA
+    * @hide
+    */
+    protected String generateGlobalCi(int value1, int rangeMin1, int rangeMax1,
+            int value2, int rangeMin2, int rangeMax2,
+            int value3, int rangeMin3, int rangeMax3) {
+        String id1 = inRangeToString(value1, rangeMin1, rangeMax1);
+        if (id1.length() == 0) return "";
+
+        String id2 = inRangeToString(value2, rangeMin2, rangeMax2);
+        if (id2.length() == 0) return "";
+
+        String id3 = inRangeToString(value3, rangeMin3, rangeMax3);
+        if (id3.length() == 0) return "";
+
+        String globalCi = id1 + id2 + id3;
+        return  globalCi;
     }
 
     /**
@@ -296,6 +390,30 @@ public abstract class CellIdentity implements Parcelable {
             int value, int rangeMin, int rangeMax, int special) {
         if ((value < rangeMin || value > rangeMax) && value != special) return CellInfo.UNAVAILABLE;
         return value;
+    }
+
+    /** @hide */
+    protected static final String inRangeToString(int value, int rangeMin, int rangeMax) {
+        if (value < rangeMin || value > rangeMax) return "";
+        int maxLength = Integer.toString(rangeMax).length();
+        String resultString = Integer.toString(value);
+        // zero padding on the left
+        while (resultString.length() < maxLength) {
+            resultString = "0" + resultString;
+        }
+        return resultString;
+    }
+
+    /** @hide */
+    protected static final String inRangeToString(long value, long rangeMin, long rangeMax) {
+        if (value < rangeMin || value > rangeMax) return "";
+        int maxLength = Long.toString(rangeMax).length();
+        String resultString = Long.toString(value);
+        // zero padding on the left
+        while (resultString.length() < maxLength) {
+            resultString = "0" + resultString;
+        }
+        return resultString;
     }
 
     /** @hide */

@@ -63,6 +63,7 @@ public final class CellIdentityGsm extends CellIdentity {
         mArfcn = CellInfo.UNAVAILABLE;
         mBsic = CellInfo.UNAVAILABLE;
         mAdditionalPlmns = Collections.emptyList();
+        mGlobalCi = "";
     }
 
     /**
@@ -93,6 +94,7 @@ public final class CellIdentityGsm extends CellIdentity {
                 mAdditionalPlmns.add(plmn);
             }
         }
+        mGlobalCi = generateGlobalCi(lac, 0, MAX_LAC, cid, 0, MAX_CID);
     }
 
     /** @hide */

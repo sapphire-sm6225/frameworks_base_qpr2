@@ -71,6 +71,7 @@ public final class CellIdentityLte extends CellIdentity {
         mBandwidth = CellInfo.UNAVAILABLE;
         mAdditionalPlmns = Collections.emptyList();
         mCsgInfo = null;
+        mGlobalCi = "";
     }
 
     /**
@@ -122,6 +123,7 @@ public final class CellIdentityLte extends CellIdentity {
             }
         }
         mCsgInfo = csgInfo;
+        mGlobalCi = generateGlobalCi(ci, 0, MAX_CI);
     }
 
     /** @hide */

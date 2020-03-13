@@ -75,6 +75,7 @@ public final class CellIdentityCdma extends CellIdentity {
         mBasestationId = CellInfo.UNAVAILABLE;
         mLongitude = CellInfo.UNAVAILABLE;
         mLatitude = CellInfo.UNAVAILABLE;
+        mGlobalCi = "";
     }
 
     /**
@@ -106,6 +107,8 @@ public final class CellIdentityCdma extends CellIdentity {
         } else {
             mLongitude = mLatitude = CellInfo.UNAVAILABLE;
         }
+        mGlobalCi = generateGlobalCi(nid, 0, NETWORK_ID_MAX, sid, 0, SYSTEM_ID_MAX,
+                bid, 0, BASESTATION_ID_MAX);
     }
 
     /** @hide */

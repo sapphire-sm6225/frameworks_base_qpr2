@@ -79,6 +79,7 @@ public final class CellIdentityNr extends CellIdentity {
                 mAdditionalPlmns.add(plmn);
             }
         }
+        mGlobalCi = generateGlobalCi(nci, 0, MAX_NCI);
     }
 
     /** @hide */
