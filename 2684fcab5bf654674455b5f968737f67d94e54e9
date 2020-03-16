@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1396018e_82b64218",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2020-03-16T16:18:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f3fc5ea5_78cc6dee",
+      "range": {
+        "startLine": 303,
+        "startChar": 7,
+        "endLine": 303,
+        "endChar": 72
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0b63de73_dd85c50e",
         "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "74bdc040_05763845",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2020-03-16T16:18:05Z",
+      "side": 1,
+      "message": "It looks like there are some naming rules because compiler show the error message when I rename it to listener:\n\n\"Listeners should be an interface, or otherwise renamed Callback: PublishStateListener [ListenerInterface]\"",
+      "parentUuid": "0b63de73_dd85c50e",
+      "range": {
+        "startLine": 305,
+        "startChar": 24,
+        "endLine": 305,
+        "endChar": 47
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "ccef59bf_143b48d8",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2020-03-16T16:18:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b6369677_c7289ecf",
+      "range": {
+        "startLine": 345,
+        "startChar": 11,
+        "endLine": 345,
+        "endChar": 60
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b7f3df5c_c07c59d7",
         "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
         "patchSetId": 2
@@ -91,6 +163,30 @@
       "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "07b83993_bb3183dc",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2020-03-16T16:18:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b7f3df5c_c07c59d7",
+      "range": {
+        "startLine": 346,
+        "startChar": 31,
+        "endLine": 346,
+        "endChar": 67
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "434091f0_c369b137",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2020-03-16T16:18:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "60fd28f2_878d9827",
+      "range": {
+        "startLine": 382,
+        "startChar": 7,
+        "endLine": 382,
+        "endChar": 73
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36beb224_e238c3ee",
         "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
         "patchSetId": 2
@@ -137,6 +257,30 @@
       "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "93d8b9d4_0d1fd94f",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2020-03-16T16:18:05Z",
+      "side": 1,
+      "message": "There is an error message when I rename it:\n\n\"error: Listener methods should be named add/remove; was unregisterPublishStateListener [RegistrationName]\"\n\nSince the callback is named to \"PublishStateCallback\", maybe we could keep the \"callback\"",
+      "parentUuid": "36beb224_e238c3ee",
+      "range": {
+        "startLine": 385,
+        "startChar": 16,
+        "endLine": 385,
+        "endChar": 47
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "7a028277_553c8a99",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2020-03-16T16:18:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1341647c_5b7feaf5",
+      "range": {
+        "startLine": 412,
+        "startChar": 7,
+        "endLine": 412,
+        "endChar": 52
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b967e2e3_a101577a",
         "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
         "patchSetId": 2
@@ -183,6 +351,30 @@
       "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "68090cfc_60452300",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2020-03-16T16:18:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b967e2e3_a101577a",
+      "range": {
+        "startLine": 415,
+        "startChar": 16,
+        "endLine": 415,
+        "endChar": 49
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "e33f6da1_33e9bbec",
+        "filename": "telephony/java/android/telephony/ims/aidl/IImsRcsController.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2020-03-16T16:18:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ee983803_6b78fba0",
+      "range": {
+        "startLine": 48,
+        "startChar": 9,
+        "endLine": 48,
+        "endChar": 40
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ca38e668_bcbd1271",
         "filename": "telephony/java/android/telephony/ims/aidl/IRcsUcePublishStateCallback.aidl",
         "patchSetId": 2
@@ -229,6 +445,30 @@
       "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5769ab22_2394d5d9",
+        "filename": "telephony/java/android/telephony/ims/aidl/IRcsUcePublishStateCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2020-03-16T16:18:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ca38e668_bcbd1271",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -255,6 +495,30 @@
     },
     {
       "key": {
+        "uuid": "636e6c42_9bc9b8d7",
+        "filename": "telephony/java/android/telephony/ims/aidl/IRcsUcePublishStateCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2020-03-16T16:18:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "78d15457_31d703b7",
+      "range": {
+        "startLine": 20,
+        "startChar": 3,
+        "endLine": 20,
+        "endChar": 68
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8c817a50_ba1d770d",
         "filename": "telephony/java/android/telephony/ims/aidl/IRcsUcePublishStateCallback.aidl",
         "patchSetId": 2
@@ -275,6 +539,30 @@
       "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9c3c0e2e_e8641840",
+        "filename": "telephony/java/android/telephony/ims/aidl/IRcsUcePublishStateCallback.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1467491
+      },
+      "writtenOn": "2020-03-16T16:18:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8c817a50_ba1d770d",
+      "range": {
+        "startLine": 24,
+        "startChar": 17,
+        "endLine": 24,
+        "endChar": 44
+      },
+      "revId": "2684fcab5bf654674455b5f968737f67d94e54e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
