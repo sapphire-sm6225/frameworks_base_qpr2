@@ -68,6 +68,30 @@
       "revId": "2a55b35b027834d29570c78e7f26fcc0801214c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7bd79060_4c1b0766",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1395,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-17T02:39:16Z",
+      "side": 1,
+      "message": "Sorry I just noticed again that you have that in the next patch :) Please ignore this comment.",
+      "parentUuid": "b472caad_50ba34a8",
+      "range": {
+        "startLine": 1395,
+        "startChar": 4,
+        "endLine": 1395,
+        "endChar": 5
+      },
+      "revId": "2a55b35b027834d29570c78e7f26fcc0801214c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
