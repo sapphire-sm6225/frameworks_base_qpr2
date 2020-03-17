@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eaa650fa_cc2d92f1",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/Tethering.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-17T02:38:18Z",
+      "side": 1,
+      "message": "Apparently, whether this is called immediately depends on whether the telephony service is up yet. Do you have any guarantee it\u0027s the case ? Otherwise you don\u0027t have the threading right in the other file.",
+      "range": {
+        "startLine": 358,
+        "startChar": 20,
+        "endLine": 358,
+        "endChar": 53
+      },
+      "revId": "2a55b35b027834d29570c78e7f26fcc0801214c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "70c235cb_79b16e46",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-17T02:38:18Z",
+      "side": 1,
+      "message": "This might not be the right resources, right ? Don\u0027t you need to query the right subId, either by passing it to the constructor or by querying it here ? Also you\u0027ll need to initialize the right subId I guess, but as it\u0027s non-zero you can\u0027t do it in the constructor, so that means you\u0027ll need to somehow send a message to initialize it I guess ? You could do that in the constructor of Tethering, or as the first thing in startStateMachineUpdaters.",
+      "range": {
+        "startLine": 88,
+        "startChar": 17,
+        "endLine": 88,
+        "endChar": 38
+      },
+      "revId": "2a55b35b027834d29570c78e7f26fcc0801214c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b472caad_50ba34a8",
+        "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1395,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-17T02:38:18Z",
+      "side": 1,
+      "message": "Ideally (maybe in a follow-up change) you\u0027d test that the expected resource is used.",
+      "range": {
+        "startLine": 1395,
+        "startChar": 4,
+        "endLine": 1395,
+        "endChar": 5
+      },
+      "revId": "2a55b35b027834d29570c78e7f26fcc0801214c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
