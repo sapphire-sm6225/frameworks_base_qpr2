@@ -94,6 +94,30 @@
       "revId": "165230137917adb944507e7bee9b1db6eb389bef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dff14e4b_357cd1ae",
+        "filename": "core/java/android/net/LinkProperties.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 747,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-18T07:18:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2c4b80d1_6d8e406b",
+      "range": {
+        "startLine": 747,
+        "startChar": 22,
+        "endLine": 747,
+        "endChar": 36
+      },
+      "revId": "165230137917adb944507e7bee9b1db6eb389bef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
