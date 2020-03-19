@@ -156,6 +156,7 @@ void CanvasContext::setSurface(sp<Surface>&& surface, bool enableTimeout) {
         mNativeSurface = nullptr;
     }
 
+    /*
     if (mRenderAheadDepth == 0 && DeviceInfo::get()->getMaxRefreshRate() > 66.6f) {
         mFixedRenderAhead = false;
         mRenderAheadCapacity = 1;
@@ -163,6 +164,7 @@ void CanvasContext::setSurface(sp<Surface>&& surface, bool enableTimeout) {
         mFixedRenderAhead = true;
         mRenderAheadCapacity = mRenderAheadDepth;
     }
+    */
 
     ColorMode colorMode = mWideColorGamut ? ColorMode::WideColorGamut : ColorMode::SRGB;
     bool hasSurface = mRenderPipeline->setSurface(mNativeSurface.get(), mSwapBehavior, colorMode,
