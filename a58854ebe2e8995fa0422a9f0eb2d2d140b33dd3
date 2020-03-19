@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f99e91cd_2465c2ac",
+        "filename": "telephony/java/android/telephony/ims/RcsUceAdapter.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2020-03-19T17:35:44Z",
+      "side": 1,
+      "message": "Sorry for the churn here, i got more clarification from Tyler and we should use *Callback... Can you rename registerPublishStateListener-\u003eregisterPublishStateCallback?",
+      "range": {
+        "startLine": 221,
+        "startChar": 38,
+        "endLine": 221,
+        "endChar": 66
+      },
+      "revId": "a58854ebe2e8995fa0422a9f0eb2d2d140b33dd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
