@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ecdfe304_1141087b",
+        "filename": "tests/net/common/java/android/net/LinkPropertiesTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 487,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-23T11:26:55Z",
+      "side": 1,
+      "message": "Can you be a little bit more picky here ? We know this should be exactly \u003c\"clat4\"\u003e. Likewise below.",
+      "range": {
+        "startLine": 487,
+        "startChar": 31,
+        "endLine": 487,
+        "endChar": 51
+      },
+      "revId": "c0276b76a8944baa386b65a0abe70ce846ec718d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
