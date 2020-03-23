@@ -68,6 +68,29 @@
       "revId": "793aa76ac2c12e63f7c1ead265eb9757fa7f3bce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6e389d0e_c74b6e04",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-23T08:43:21Z",
+      "side": 1,
+      "message": "By the way why does this need the lock ?",
+      "range": {
+        "startLine": 192,
+        "startChar": 33,
+        "endLine": 192,
+        "endChar": 38
+      },
+      "revId": "793aa76ac2c12e63f7c1ead265eb9757fa7f3bce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
