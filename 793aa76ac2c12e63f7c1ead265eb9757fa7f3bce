@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "80d3322d_ff978246",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-23T07:31:54Z",
+      "side": 1,
+      "message": "This assignment is not synchronized, so it doesn\u0027t actually work. As you\u0027ve removed the comment about threading above I assume you want to also synchronize accesses to mDownstreamTypeMasks ? If so, you need to do the same to the assignment of mDownstreamTypesMask.",
+      "range": {
+        "startLine": 73,
+        "startChar": 35,
+        "endLine": 73,
+        "endChar": 54
+      },
+      "revId": "793aa76ac2c12e63f7c1ead265eb9757fa7f3bce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c1d5aa9_18a82365",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-23T07:31:54Z",
+      "side": 1,
+      "message": "Don\u0027t you need to annotate by @GuardedBy ? (likewise for mDownstreamTypesMask if you choose to have it guarded by the lock too)",
+      "range": {
+        "startLine": 73,
+        "startChar": 4,
+        "endLine": 73,
+        "endChar": 11
+      },
+      "revId": "793aa76ac2c12e63f7c1ead265eb9757fa7f3bce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9976ab73_5a577825",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-23T07:31:54Z",
+      "side": 1,
+      "message": "You didn\u0027t call this method *Locked but you\u0027re using the member. I think it\u0027s safest and simplest to pass the member as an argument.",
+      "range": {
+        "startLine": 154,
+        "startChar": 61,
+        "endLine": 154,
+        "endChar": 77
+      },
+      "revId": "793aa76ac2c12e63f7c1ead265eb9757fa7f3bce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

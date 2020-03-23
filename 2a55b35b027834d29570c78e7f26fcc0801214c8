@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "28db8d2a_7c60c700",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-23T07:31:54Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "2c1248e1_9e63fba3",
+      "range": {
+        "startLine": 88,
+        "startChar": 17,
+        "endLine": 88,
+        "endChar": 38
+      },
+      "revId": "2a55b35b027834d29570c78e7f26fcc0801214c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b472caad_50ba34a8",
         "filename": "packages/Tethering/tests/unit/src/com/android/server/connectivity/tethering/TetheringTest.java",
         "patchSetId": 8
