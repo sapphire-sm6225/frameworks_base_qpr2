@@ -81,6 +81,29 @@
       "revId": "22209940e8d0847d052cd5b5fbc8e4ba62fcb4e4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dd8498df_bea2770a",
+        "filename": "core/java/android/bluetooth/BluetoothManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1057683
+      },
+      "writtenOn": "2020-03-23T15:11:06Z",
+      "side": 1,
+      "message": "IMO, this is spammy. If a device doesn\u0027t have bluetooth, it\u0027s a bit silly to log this at \"error\" level. \"error\" should be reserved for unexpected cases (e.g. software bugs), but if a device doesn\u0027t have bluetooth, then the lack of bluetooth hardware is certainly expected.\n\nIn https://buganizer.corp.google.com/issues/152114556 we are explicitly ignoring this error message, but users may complain about this.",
+      "range": {
+        "startLine": 78,
+        "startChar": 16,
+        "endLine": 78,
+        "endChar": 55
+      },
+      "revId": "22209940e8d0847d052cd5b5fbc8e4ba62fcb4e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
