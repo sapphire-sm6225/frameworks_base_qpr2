@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e42e4cfd_d74beb8b",
+        "filename": "tests/net/common/java/android/net/apf/ApfCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2020-03-24T06:16:05Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "01a106d3_ef99e772",
+      "range": {
+        "startLine": 74,
+        "startChar": 11,
+        "endLine": 74,
+        "endChar": 20
+      },
+      "revId": "6afd326dc8df2e432df7656519656b95f6d98564",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "93dac737_b3a4ae87",
         "filename": "tests/net/common/java/android/net/apf/ApfCapabilitiesTest.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2020-03-24T05:08:40Z",
       "side": 1,
       "message": "This is not what the code below is doing : it\u0027s checking that the array is not empty. I don\u0027t know this API well but it does not look to me like it\u0027s wrong to have an empty array here.",
+      "range": {
+        "startLine": 75,
+        "startChar": 11,
+        "endLine": 75,
+        "endChar": 39
+      },
+      "revId": "6afd326dc8df2e432df7656519656b95f6d98564",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f35b670a_488fc855",
+        "filename": "tests/net/common/java/android/net/apf/ApfCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2020-03-24T06:16:05Z",
+      "side": 1,
+      "message": "There are some default configuration in the config.xml (frameworks/base/core/res/res/values/config.xml)\n    \u003cinteger-array translatable\u003d\"false\" name\u003d\"config_apfEthTypeBlackList\"\u003e\n        \u003citem\u003e0x88A2\u003c/item\u003e\n        \u003citem\u003e0x88A4\u003c/item\u003e\n        \u003citem\u003e0x88B8\u003c/item\u003e\n        \u003citem\u003e0x88CD\u003c/item\u003e\n        \u003citem\u003e0x88E3\u003c/item\u003e\n    \u003c/integer-array\u003e\nMaybe we only need to check the return array is not null but with empty element is not allowed?",
+      "parentUuid": "93dac737_b3a4ae87",
       "range": {
         "startLine": 75,
         "startChar": 11,
