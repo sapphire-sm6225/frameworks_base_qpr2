@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b6391786_63e91783",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1621,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-03-24T20:04:50Z",
+      "side": 1,
+      "message": "this simply hashes the Object, not the array contents. To get a reliable hash for the array, you need to use Arrays.hashCode(object[]) which will hash the values, not the reference.",
+      "range": {
+        "startLine": 1621,
+        "startChar": 16,
+        "endLine": 1621,
+        "endChar": 34
+      },
+      "revId": "19bbbccdc9fa0d0eea4beed72342c703aa589911",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
