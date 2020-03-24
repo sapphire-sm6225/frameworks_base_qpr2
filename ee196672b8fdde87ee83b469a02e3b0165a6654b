@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "97b4397d_a52d9c21",
+        "filename": "tests/net/common/java/android/net/apf/ApfCapabilitiesTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-24T06:33:27Z",
+      "side": 1,
+      "message": "blacklisted",
+      "range": {
+        "startLine": 73,
+        "startChar": 20,
+        "endLine": 73,
+        "endChar": 27
+      },
+      "revId": "ee196672b8fdde87ee83b469a02e3b0165a6654b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9ec503ce_069c2745",
+        "filename": "tests/net/common/java/android/net/apf/ApfCapabilitiesTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-03-24T06:33:27Z",
+      "side": 1,
+      "message": "For both this and the test above, can we actually fetch the resource and check that the returned value matches the resource?",
+      "range": {
+        "startLine": 79,
+        "startChar": 4,
+        "endLine": 79,
+        "endChar": 5
+      },
+      "revId": "ee196672b8fdde87ee83b469a02e3b0165a6654b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
