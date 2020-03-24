@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "01a106d3_ef99e772",
+        "filename": "tests/net/common/java/android/net/apf/ApfCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-24T05:08:40Z",
+      "side": 1,
+      "message": "overridden",
+      "range": {
+        "startLine": 74,
+        "startChar": 11,
+        "endLine": 74,
+        "endChar": 20
+      },
+      "revId": "6afd326dc8df2e432df7656519656b95f6d98564",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "93dac737_b3a4ae87",
+        "filename": "tests/net/common/java/android/net/apf/ApfCapabilitiesTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-24T05:08:40Z",
+      "side": 1,
+      "message": "This is not what the code below is doing : it\u0027s checking that the array is not empty. I don\u0027t know this API well but it does not look to me like it\u0027s wrong to have an empty array here.",
+      "range": {
+        "startLine": 75,
+        "startChar": 11,
+        "endLine": 75,
+        "endChar": 39
+      },
+      "revId": "6afd326dc8df2e432df7656519656b95f6d98564",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
