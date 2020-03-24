@@ -48,6 +48,54 @@
     },
     {
       "key": {
+        "uuid": "6545c9d9_5c92720d",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-24T07:43:19Z",
+      "side": 1,
+      "message": "Let\u0027s not do sychronizaion and this doesn\u0027t need to annotate by @GuardedBy.",
+      "parentUuid": "5c1d5aa9_18a82365",
+      "range": {
+        "startLine": 73,
+        "startChar": 4,
+        "endLine": 73,
+        "endChar": 11
+      },
+      "revId": "793aa76ac2c12e63f7c1ead265eb9757fa7f3bce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9587bbf4_66dbf0a8",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-24T07:43:19Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "80d3322d_ff978246",
+      "range": {
+        "startLine": 73,
+        "startChar": 35,
+        "endLine": 73,
+        "endChar": 54
+      },
+      "revId": "793aa76ac2c12e63f7c1ead265eb9757fa7f3bce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9976ab73_5a577825",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 9
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "6762fc6e_f73cbff7",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-24T07:43:19Z",
+      "side": 1,
+      "message": "Yes, you\u0027re right. Passing the resouces object should be better.",
+      "parentUuid": "9976ab73_5a577825",
+      "range": {
+        "startLine": 154,
+        "startChar": 61,
+        "endLine": 154,
+        "endChar": 77
+      },
+      "revId": "793aa76ac2c12e63f7c1ead265eb9757fa7f3bce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6e389d0e_c74b6e04",
         "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
         "patchSetId": 9
@@ -91,6 +163,30 @@
       "revId": "793aa76ac2c12e63f7c1ead265eb9757fa7f3bce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "21643484_ad5e5cfa",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/TetheringNotificationUpdater.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-03-24T07:43:19Z",
+      "side": 1,
+      "message": "Because all private methods should be running in the lock. So I add \"Locked\" to all private methods.\nAnyway, we have removed the sychronization, this method should rename back to showNotification().",
+      "parentUuid": "6e389d0e_c74b6e04",
+      "range": {
+        "startLine": 192,
+        "startChar": 33,
+        "endLine": 192,
+        "endChar": 38
+      },
+      "revId": "793aa76ac2c12e63f7c1ead265eb9757fa7f3bce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
