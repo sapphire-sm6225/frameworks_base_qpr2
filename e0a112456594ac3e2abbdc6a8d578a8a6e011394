@@ -22,6 +22,30 @@
       "revId": "e0a112456594ac3e2abbdc6a8d578a8a6e011394",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "79539a00_8d3b3bad",
+        "filename": "tests/net/common/java/android/net/apf/ApfCapabilitiesTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2020-03-24T13:40:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "365e7a6f_521a4fd8",
+      "range": {
+        "startLine": 79,
+        "startChar": 0,
+        "endLine": 79,
+        "endChar": 68
+      },
+      "revId": "e0a112456594ac3e2abbdc6a8d578a8a6e011394",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
