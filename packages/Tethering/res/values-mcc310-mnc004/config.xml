@@ -16,4 +16,7 @@
 <resources>
     <!-- Time(millisecond) to show no upstream notification after there's no Backhaul. -->
     <integer name="time_to_show_no_upstream_after_no_backhaul">5000</integer>
+
+    <!-- Config for showing upstream roaming notification. -->
+    <bool name="config_upstream_roaming_notification">true</bool>
 </resources>

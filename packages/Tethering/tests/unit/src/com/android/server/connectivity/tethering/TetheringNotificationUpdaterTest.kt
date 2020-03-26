@@ -24,6 +24,9 @@ import android.net.ConnectivityManager.TETHERING_BLUETOOTH
 import android.net.ConnectivityManager.TETHERING_USB
 import android.net.ConnectivityManager.TETHERING_WIFI
 import android.net.Network
+import android.net.NetworkCapabilities
+import android.net.NetworkCapabilities.NET_CAPABILITY_NOT_ROAMING
+import android.net.NetworkCapabilities.TRANSPORT_CELLULAR
 import android.os.UserHandle
 import android.telephony.SubscriptionManager.INVALID_SUBSCRIPTION_ID
 import android.telephony.TelephonyManager
@@ -36,6 +39,7 @@ import com.android.server.connectivity.tethering.TetheringNotificationUpdater.DO
 import com.android.server.connectivity.tethering.TetheringNotificationUpdater.ENABLE_NOTIFICATION_ID
 import com.android.server.connectivity.tethering.TetheringNotificationUpdater.NO_UPSTREAM_NOTIFICATION_ID
 import com.android.server.connectivity.tethering.TetheringNotificationUpdater.RESTRICTED_NOTIFICATION_ID
+import com.android.server.connectivity.tethering.TetheringNotificationUpdater.ROAMING_NOTIFICATION_ID
 import org.junit.Assert.assertEquals
 import org.junit.Before
 import org.junit.Test
@@ -65,6 +69,8 @@ const val TEST_TITTLE = "Hotspot active"
 const val TEST_MESSAGE = "Tap to set up hotspot."
 const val TEST_NO_UPSTREAM_TITLE = "Hotspot has no internet access"
 const val TEST_NO_UPSTREAM_MESSAGE = "Device cannot connect to internet."
+const val TEST_ROAMING_TITLE = "Hotspot is on"
+const val TEST_ROAMING_MESSAGE = "Additional charges may apply while roaming."
 
 @RunWith(AndroidJUnit4::class)
 @SmallTest
@@ -103,6 +109,8 @@ class TetheringNotificationUpdaterTest {
                 .getStringArray(R.array.tethering_notification_icons)
         doReturn(1).`when`(testResources)
                 .getInteger(R.integer.time_to_show_no_upstream_after_no_backhaul)
+        doReturn(true).`when`(testResources)
+                .getBoolean(R.bool.config_upstream_roaming_notification)
         doReturn(TITTLE).`when`(defaultResources).getString(R.string.tethering_notification_title)
         doReturn(MESSAGE).`when`(defaultResources)
                 .getString(R.string.tethering_notification_message)
@@ -113,6 +121,10 @@ class TetheringNotificationUpdaterTest {
                 .getString(R.string.no_upstream_notification_title)
         doReturn(TEST_NO_UPSTREAM_MESSAGE).`when`(testResources)
                 .getString(R.string.no_upstream_notification_message)
+        doReturn(TEST_ROAMING_TITLE).`when`(testResources)
+                .getString(R.string.upstream_roaming_notification_title)
+        doReturn(TEST_ROAMING_MESSAGE).`when`(testResources)
+                .getString(R.string.upstream_roaming_notification_message)
         doReturn(USB_ICON_ID).`when`(defaultResources)
                 .getIdentifier(eq("android.test:drawable/usb"), any(), any())
         doReturn(BT_ICON_ID).`when`(defaultResources)
@@ -140,12 +152,7 @@ class TetheringNotificationUpdaterTest {
     private fun Notification.title() = this.extras.getString(Notification.EXTRA_TITLE)
     private fun Notification.text() = this.extras.getString(Notification.EXTRA_TEXT)
 
-    private fun verifyNotification(
-        iconId: Int = 0,
-        title: String = "",
-        text: String = "",
-        id: Int = ENABLE_NOTIFICATION_ID
-    ) {
+    private fun verifyNotification(iconId: Int, title: String, text: String, id: Int) {
         val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
         verify(notificationManager, times(1))
                 .notify(any(), eq(id), notificationCaptor.capture())
@@ -156,17 +163,28 @@ class TetheringNotificationUpdaterTest {
         assertEquals(text, notification.text())
     }
 
-    private fun verifyNoNotification(id: Int = ENABLE_NOTIFICATION_ID) {
-        verify(notificationManager, times(1)).cancel(any(), eq(id))
+    private fun verifyNoNotification(id: Int) =
+            verify(notificationManager, times(1)).cancel(any(), eq(id))
+
+    private fun verifyClearAllNotifications() {
+        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
+        verifyNoNotification(ENABLE_NOTIFICATION_ID)
+        verifyNoNotification(ROAMING_NOTIFICATION_ID)
+        reset(notificationManager)
+    }
+
+    private fun verifyOnlyEnableNotification(iconId: Int, title: String, text: String) {
+        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
+        verifyNoNotification(ROAMING_NOTIFICATION_ID)
+        verifyNotification(iconId, title, text, ENABLE_NOTIFICATION_ID)
+        reset(notificationManager)
     }
 
     @Test
     fun testNotificationWithDownstreamChanged() {
         // Wifi downstream. No notification.
         notificationUpdater.onDownstreamChanged(WIFI_MASK)
-        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
-        verifyNoNotification()
-        reset(notificationManager)
+        verifyClearAllNotifications()
 
         // Same downstream changed. Nothing happened.
         notificationUpdater.onDownstreamChanged(WIFI_MASK)
@@ -174,30 +192,22 @@ class TetheringNotificationUpdaterTest {
 
         // Wifi and usb downstreams. Show enable notification
         notificationUpdater.onDownstreamChanged(WIFI_MASK or USB_MASK)
-        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
-        verifyNotification(GENERAL_ICON_ID, TITTLE, MESSAGE)
-        reset(notificationManager)
+        verifyOnlyEnableNotification(GENERAL_ICON_ID, TITTLE, MESSAGE)
 
         // Usb downstream. Still show enable notification.
         notificationUpdater.onDownstreamChanged(USB_MASK)
-        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
-        verifyNotification(USB_ICON_ID, TITTLE, MESSAGE)
-        reset(notificationManager)
+        verifyOnlyEnableNotification(USB_ICON_ID, TITTLE, MESSAGE)
 
         // No downstream. No notification.
         notificationUpdater.onDownstreamChanged(DOWNSTREAM_NONE)
-        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
-        verifyNoNotification()
-        reset(notificationManager)
+        verifyClearAllNotifications()
     }
 
     @Test
     fun testNotificationWithActiveDataSubscriptionIdChanged() {
         // Usb downstream. Showed enable notification with default resource.
         notificationUpdater.onDownstreamChanged(USB_MASK)
-        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
-        verifyNotification(USB_ICON_ID, TITTLE, MESSAGE)
-        reset(notificationManager)
+        verifyOnlyEnableNotification(USB_ICON_ID, TITTLE, MESSAGE)
 
         // Same subId changed. Nothing happened.
         notificationUpdater.onActiveDataSubscriptionIdChanged(INVALID_SUBSCRIPTION_ID)
@@ -205,21 +215,15 @@ class TetheringNotificationUpdaterTest {
 
         // Set test sub id. Clear notification with test resource.
         notificationUpdater.onActiveDataSubscriptionIdChanged(TEST_SUBID)
-        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
-        verifyNoNotification()
-        reset(notificationManager)
+        verifyClearAllNotifications()
 
         // Wifi downstream. Show enable notification with test resource.
         notificationUpdater.onDownstreamChanged(WIFI_MASK)
-        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
-        verifyNotification(WIFI_ICON_ID, TEST_TITTLE, TEST_MESSAGE)
-        reset(notificationManager)
+        verifyOnlyEnableNotification(WIFI_ICON_ID, TEST_TITTLE, TEST_MESSAGE)
 
         // No downstream. No notification.
         notificationUpdater.onDownstreamChanged(DOWNSTREAM_NONE)
-        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
-        verifyNoNotification()
-        reset(notificationManager)
+        verifyClearAllNotifications()
     }
 
     private fun assertIconNumbers(number: Int, configs: Array<String?>) {
@@ -286,9 +290,7 @@ class TetheringNotificationUpdaterTest {
 
         // Set test sub id. No notification.
         notificationUpdater.onActiveDataSubscriptionIdChanged(TEST_SUBID)
-        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
-        verifyNoNotification()
-        reset(notificationManager)
+        verifyClearAllNotifications()
 
         // User restrictions on again. Show restricted notification with test resource.
         notificationUpdater.notifyTetheringDisabledByRestriction()
@@ -301,19 +303,15 @@ class TetheringNotificationUpdaterTest {
     fun testNotificationWithUpstreamNetworkChanged() {
         // Set test sub id. No notification.
         notificationUpdater.onActiveDataSubscriptionIdChanged(TEST_SUBID)
-        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
-        verifyNoNotification()
-        reset(notificationManager)
+        verifyClearAllNotifications()
 
         // Wifi downstream. Show enable notification with test resource.
         notificationUpdater.onDownstreamChanged(WIFI_MASK)
-        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
-        verifyNotification(WIFI_ICON_ID, TEST_TITTLE, TEST_MESSAGE)
-        reset(notificationManager)
+        verifyOnlyEnableNotification(WIFI_ICON_ID, TEST_TITTLE, TEST_MESSAGE)
 
         // There is no upstream. Show no upstream notification.
         notificationUpdater.onUpstreamNetworkChanged(null)
-        Thread.sleep(10)
+        Thread.sleep(100)
         verifyNotification(R.drawable.stat_sys_tether_general, TEST_NO_UPSTREAM_TITLE,
                 TEST_NO_UPSTREAM_MESSAGE, NO_UPSTREAM_NOTIFICATION_ID)
         reset(notificationManager)
@@ -329,15 +327,73 @@ class TetheringNotificationUpdaterTest {
 
         // No upstream again. Show no upstream notification.
         notificationUpdater.onUpstreamNetworkChanged(null)
-        Thread.sleep(10)
+        Thread.sleep(100)
         verifyNotification(R.drawable.stat_sys_tether_general, TEST_NO_UPSTREAM_TITLE,
                 TEST_NO_UPSTREAM_MESSAGE, NO_UPSTREAM_NOTIFICATION_ID)
         reset(notificationManager)
 
         // No downstream. No notification.
         notificationUpdater.onDownstreamChanged(DOWNSTREAM_NONE)
-        verifyNoNotification(NO_UPSTREAM_NOTIFICATION_ID)
-        verifyNoNotification()
+        verifyClearAllNotifications()
+    }
+
+    @Test
+    fun testNotificationWithRoamingCapabilitiesChanged() {
+        // Set test sub id. Clear notification.
+        notificationUpdater.onActiveDataSubscriptionIdChanged(TEST_SUBID)
+        verifyClearAllNotifications()
+
+        // Wifi downstream. Show enable notification with test resource.
+        notificationUpdater.onDownstreamChanged(WIFI_MASK)
+        verifyOnlyEnableNotification(WIFI_ICON_ID, TEST_TITTLE, TEST_MESSAGE)
+
+        // Upstream network changed to roaming state. Show roaming notification.
+        notificationUpdater.onUpstreamCapabilitiesChanged(
+                NetworkCapabilities().addTransportType(TRANSPORT_CELLULAR))
+        verifyNotification(R.drawable.stat_sys_tether_general, TEST_ROAMING_TITLE,
+                TEST_ROAMING_MESSAGE, ROAMING_NOTIFICATION_ID)
         reset(notificationManager)
+
+        // Same NetworkCapabilities. Nothing happened.
+        notificationUpdater.onUpstreamCapabilitiesChanged(
+                NetworkCapabilities().addTransportType(TRANSPORT_CELLULAR))
+        verifyZeroInteractions(notificationManager)
+
+        // Upstream network changed to home state. Clear roaming notification.
+        notificationUpdater.onUpstreamCapabilitiesChanged(
+                NetworkCapabilities().addTransportType(TRANSPORT_CELLULAR)
+                        .addCapability(NET_CAPABILITY_NOT_ROAMING))
+        verifyNoNotification(ROAMING_NOTIFICATION_ID)
+        reset(notificationManager)
+
+        // Upstream network changed to roaming state again. Show roaming notification.
+        notificationUpdater.onUpstreamCapabilitiesChanged(
+                NetworkCapabilities().addTransportType(TRANSPORT_CELLULAR))
+        verifyNotification(R.drawable.stat_sys_tether_general, TEST_ROAMING_TITLE,
+                TEST_ROAMING_MESSAGE, ROAMING_NOTIFICATION_ID)
+        reset(notificationManager)
+
+        // No downstream. No notification.
+        notificationUpdater.onDownstreamChanged(DOWNSTREAM_NONE)
+        verifyClearAllNotifications()
+
+        // Upstream network changed to home state again. Clear roaming notification.
+        notificationUpdater.onUpstreamCapabilitiesChanged(
+                NetworkCapabilities().addTransportType(TRANSPORT_CELLULAR)
+                        .addCapability(NET_CAPABILITY_NOT_ROAMING))
+        verifyNoNotification(ROAMING_NOTIFICATION_ID)
+        reset(notificationManager)
+
+        // Wifi downstream again. Show enable notification with test resource.
+        notificationUpdater.onDownstreamChanged(WIFI_MASK)
+        verifyOnlyEnableNotification(WIFI_ICON_ID, TEST_TITTLE, TEST_MESSAGE)
+
+        // Set R.bool.config_upstream_roaming_notification to false and change upstream
+        // network to roaming state again. No roaming notification.
+        doReturn(false).`when`(testResources)
+                .getBoolean(R.bool.config_upstream_roaming_notification)
+        notificationUpdater.onUpstreamCapabilitiesChanged(
+                NetworkCapabilities().addTransportType(TRANSPORT_CELLULAR))
+        verifyNoNotification(ROAMING_NOTIFICATION_ID)
     }
 }
