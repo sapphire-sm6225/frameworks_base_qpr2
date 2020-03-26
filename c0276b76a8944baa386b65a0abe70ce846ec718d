@@ -22,6 +22,30 @@
       "revId": "c0276b76a8944baa386b65a0abe70ce846ec718d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "51b6fc35_e5d66d0f",
+        "filename": "tests/net/common/java/android/net/LinkPropertiesTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 487,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-03-26T11:19:20Z",
+      "side": 1,
+      "message": "This is rmnet0 actually.\nAnyway, updated.",
+      "parentUuid": "ecdfe304_1141087b",
+      "range": {
+        "startLine": 487,
+        "startChar": 31,
+        "endLine": 487,
+        "endChar": 51
+      },
+      "revId": "c0276b76a8944baa386b65a0abe70ce846ec718d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
