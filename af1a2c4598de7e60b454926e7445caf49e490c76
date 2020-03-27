@@ -143,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "493d2b67_c6ade26b",
+        "filename": "StubLibraries.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2020-03-27T12:21:19Z",
+      "side": 0,
+      "message": "To clarify on presubmit stuff. I\u0027ve added exported_plugins to java_libraries, that\u0027s how we get the metadata needed for all the targets we care about. Instead of a single catch all droidstubs and/or java_library.",
+      "parentUuid": "40f730ec_5523f5ec",
+      "range": {
+        "startLine": 340,
+        "startChar": 0,
+        "endLine": 340,
+        "endChar": 44
+      },
+      "revId": "af1a2c4598de7e60b454926e7445caf49e490c76",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "18cc2378_34df1e20",
         "filename": "StubLibraries.bp",
         "patchSetId": 3
