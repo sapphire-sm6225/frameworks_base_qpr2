@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "fd60cf1a_cbcd7b82",
+        "filename": "tests/net/common/java/android/net/netstats/NetworkStatsApiTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-03-27T06:23:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d8111ac2_61504bdf",
+      "range": {
+        "startLine": 53,
+        "startChar": 20,
+        "endLine": 53,
+        "endChar": 31
+      },
+      "revId": "4e18e57edc5932d93772f412e074a81dbd9aff3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "af9c32e4_c577e529",
         "filename": "tests/net/common/java/android/net/netstats/NetworkStatsApiTest.kt",
         "patchSetId": 3
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "5f1ba9cf_b6e0b0a3",
+        "filename": "tests/net/common/java/android/net/netstats/NetworkStatsApiTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-03-27T06:23:34Z",
+      "side": 1,
+      "message": "Done, good point.",
+      "parentUuid": "af9c32e4_c577e529",
+      "range": {
+        "startLine": 60,
+        "startChar": 24,
+        "endLine": 60,
+        "endChar": 34
+      },
+      "revId": "4e18e57edc5932d93772f412e074a81dbd9aff3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a2d8e6aa_3d859677",
         "filename": "tests/net/common/java/android/net/netstats/NetworkStatsApiTest.kt",
         "patchSetId": 3
@@ -68,6 +116,30 @@
       "revId": "4e18e57edc5932d93772f412e074a81dbd9aff3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3ae055b7_2354688f",
+        "filename": "tests/net/common/java/android/net/netstats/NetworkStatsApiTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-03-27T06:23:34Z",
+      "side": 1,
+      "message": "Done,\nagree but somehow it also depend on whether clone() works.\nBut yes this is useful.",
+      "parentUuid": "a2d8e6aa_3d859677",
+      "range": {
+        "startLine": 121,
+        "startChar": 8,
+        "endLine": 121,
+        "endChar": 20
+      },
+      "revId": "4e18e57edc5932d93772f412e074a81dbd9aff3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
