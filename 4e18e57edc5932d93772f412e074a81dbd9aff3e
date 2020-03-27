@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d8111ac2_61504bdf",
+        "filename": "tests/net/common/java/android/net/netstats/NetworkStatsApiTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-03-27T02:38:17Z",
+      "side": 1,
+      "message": "Nit: I find this a little confusing in the companion object and written uppercase, as it\u0027s not usual for tests to verify a \"constant\", and NetworkStats is not fully immutable.\nI have a slight preference for moving this to a class member that\u0027s re-initialized between each test, which would avoid possible side-effects between tests in case some test accidentally modifies the NetworkStats object.",
+      "range": {
+        "startLine": 53,
+        "startChar": 20,
+        "endLine": 53,
+        "endChar": 31
+      },
+      "revId": "4e18e57edc5932d93772f412e074a81dbd9aff3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "af9c32e4_c577e529",
+        "filename": "tests/net/common/java/android/net/netstats/NetworkStatsApiTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-03-27T02:38:17Z",
+      "side": 1,
+      "message": "supernit: it would be slightly easier to compare the entries if you break line before METERED_* for every entry",
+      "range": {
+        "startLine": 60,
+        "startChar": 24,
+        "endLine": 60,
+        "endChar": 34
+      },
+      "revId": "4e18e57edc5932d93772f412e074a81dbd9aff3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a2d8e6aa_3d859677",
+        "filename": "tests/net/common/java/android/net/netstats/NetworkStatsApiTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-03-27T02:38:17Z",
+      "side": 1,
+      "message": "For addEntry / add / subtract, another useful test would be to verify something like:\nval origStats \u003d TEST_STATS2.clone()\nstats.addEntry... // Do the test\n\nassertEquals(origStats, TEST_STATS2)\nto make sure that the methods don\u0027t mutate the object",
+      "range": {
+        "startLine": 121,
+        "startChar": 8,
+        "endLine": 121,
+        "endChar": 20
+      },
+      "revId": "4e18e57edc5932d93772f412e074a81dbd9aff3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
