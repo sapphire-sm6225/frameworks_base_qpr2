@@ -215,6 +215,30 @@
     },
     {
       "key": {
+        "uuid": "2fcccd21_41bd7720",
+        "filename": "api/system-current.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 4586,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-30T02:48:29Z",
+      "side": 1,
+      "message": "Meh, this comment was obsolete, why was it published",
+      "parentUuid": "9db1ea8d_15ccdb32",
+      "range": {
+        "startLine": 4586,
+        "startChar": 80,
+        "endLine": 4586,
+        "endChar": 122
+      },
+      "revId": "efea2665b5237adb551072faa97dafd51f392714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d744c66_f5409232",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 3
