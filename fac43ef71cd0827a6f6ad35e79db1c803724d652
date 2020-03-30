@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "62c60800_6e125a62",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 942,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-03-30T22:29:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "09c59b6d_d266d148",
+      "range": {
+        "startLine": 942,
+        "startChar": 10,
+        "endLine": 942,
+        "endChar": 31
+      },
+      "revId": "fac43ef71cd0827a6f6ad35e79db1c803724d652",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4737ce47_7cc1303d",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 17
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "6a584d18_3839c2be",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 957,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-03-30T22:29:38Z",
+      "side": 1,
+      "message": "This was present when I took over this CL - see patchset 4.\n\nUpdated the comment to clarify that the network capabilities (and administrator UIDs) must be non-overlapping.\n\nhttps://r.android.com/c/platform/frameworks/base/+/1228281/4/core/java/android/net/NetworkCapabilities.java#917",
+      "parentUuid": "4737ce47_7cc1303d",
+      "range": {
+        "startLine": 957,
+        "startChar": 17,
+        "endLine": 957,
+        "endChar": 29
+      },
+      "revId": "fac43ef71cd0827a6f6ad35e79db1c803724d652",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "130ad73f_d5ff7b3f",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 17
@@ -68,6 +116,30 @@
       "revId": "fac43ef71cd0827a6f6ad35e79db1c803724d652",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f8d55360_fbbb1cc2",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1597,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-03-30T22:29:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "130ad73f_d5ff7b3f",
+      "range": {
+        "startLine": 1597,
+        "startChar": 16,
+        "endLine": 1597,
+        "endChar": 26
+      },
+      "revId": "fac43ef71cd0827a6f6ad35e79db1c803724d652",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
