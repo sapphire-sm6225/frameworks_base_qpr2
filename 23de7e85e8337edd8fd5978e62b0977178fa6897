@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b82bcae_49d5920c",
+        "filename": "tests/net/common/java/android/net/netstats/NetworkStatsApiTest.kt",
+        "patchSetId": 5
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-03-30T08:38:58Z",
+      "side": 1,
+      "message": "FYI, I was thinking to add parameters to DevSdkIgnoreRule so one could do:\nDevSdkIgnoreRule(ignoreClassUpTo \u003d Build.VERSION_CODES.Q, ignoreClassAfter \u003d Build.VERSION_CODES.S)\n\nBut have not done it yet...",
+      "range": {
+        "startLine": 49,
+        "startChar": 21,
+        "endLine": 49,
+        "endChar": 39
+      },
+      "revId": "23de7e85e8337edd8fd5978e62b0977178fa6897",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "20dfb319_810b0d9c",
+        "filename": "tests/net/common/java/android/net/netstats/NetworkStatsApiTest.kt",
+        "patchSetId": 5
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-03-30T08:38:58Z",
+      "side": 1,
+      "message": "I remember discussing this with Jean a while ago, but apparently the class instance is recreated for each test. So instead of having this a lateinit var, you could just have the initialization here and use a val.\n\nYou should probably check that I\u0027m not lying though.",
+      "range": {
+        "startLine": 55,
+        "startChar": 4,
+        "endLine": 55,
+        "endChar": 49
+      },
+      "revId": "23de7e85e8337edd8fd5978e62b0977178fa6897",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "90c789ad_79b7d2da",
+        "filename": "tests/net/common/java/android/net/netstats/NetworkStatsApiTest.kt",
+        "patchSetId": 5
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-03-30T08:38:58Z",
+      "side": 1,
+      "message": "Nit: this is fine, but generally I just put the constants as private (to the file) outside of the class definition; I find it slightly simpler than using a companion object. Maybe that\u0027s a question of personal preferences though.",
+      "range": {
+        "startLine": 62,
+        "startChar": 14,
+        "endLine": 62,
+        "endChar": 20
+      },
+      "revId": "23de7e85e8337edd8fd5978e62b0977178fa6897",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
