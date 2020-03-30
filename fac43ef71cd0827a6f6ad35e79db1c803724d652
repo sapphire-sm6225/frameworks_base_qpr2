@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "a18a6bf8_7f65598d",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 957,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-03-30T22:30:08Z",
+      "side": 1,
+      "message": "Apologies for missing this on my initial pass.",
+      "parentUuid": "6a584d18_3839c2be",
+      "range": {
+        "startLine": 957,
+        "startChar": 17,
+        "endLine": 957,
+        "endChar": 29
+      },
+      "revId": "fac43ef71cd0827a6f6ad35e79db1c803724d652",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "130ad73f_d5ff7b3f",
         "filename": "core/java/android/net/NetworkCapabilities.java",
         "patchSetId": 17
