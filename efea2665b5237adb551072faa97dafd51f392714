@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "878936b9_b633c67f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-30T02:47:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ab8c8398_3a35d4ce",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 24
+      },
+      "revId": "efea2665b5237adb551072faa97dafd51f392714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a64f0772_7aed70ef",
         "filename": "api/current.txt",
         "patchSetId": 3
@@ -81,6 +105,30 @@
         "id": 1463964
       },
       "writtenOn": "2020-03-06T20:34:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a64f0772_7aed70ef",
+      "range": {
+        "startLine": 29148,
+        "startChar": 26,
+        "endLine": 29148,
+        "endChar": 49
+      },
+      "revId": "efea2665b5237adb551072faa97dafd51f392714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5f6d793c_01afc3a3",
+        "filename": "api/current.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 29148,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-30T02:47:00Z",
       "side": 1,
       "message": "Done",
       "parentUuid": "a64f0772_7aed70ef",
@@ -140,6 +188,30 @@
       "revId": "efea2665b5237adb551072faa97dafd51f392714",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9db1ea8d_15ccdb32",
+        "filename": "api/system-current.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 4586,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-30T02:47:00Z",
+      "side": 1,
+      "message": "Unsure. The guidelines are unclear because they are conflicting :\n\n  5.19 Prefer List over arrays as return or parameter type\n￼￼\n...which does not provide an exception for int[], only \"A natural exception to this rule is APIs that are on a performance-critical path.\" which this isn\u0027t, but conflicts with :\n\n  5.11 Take and return raw primitives instead of boxed versions\n\nNowhere in the doc (that I can find) is there an explicit recommendation for arrays of primitive types.\n\nThe existing API have both List\u003cInteger\u003e and int[] methods.\n\nJurisprudence seems to indicate https://googleplex-android-review.git.corp.google.com/c/platform/frameworks/base/+/9459941/17/api/current.txt\nspurred feedback like b/148218045.\n\nChanged to an int[] as I tend to agree it\u0027s better.",
+      "parentUuid": "3b1200dc_4c5d7ab3",
+      "range": {
+        "startLine": 4586,
+        "startChar": 80,
+        "endLine": 4586,
+        "endChar": 122
+      },
+      "revId": "efea2665b5237adb551072faa97dafd51f392714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     },
     {
       "key": {

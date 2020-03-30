@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "09c59b6d_d266d148",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 942,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-30T02:47:00Z",
+      "side": 1,
+      "message": "This is untrue : this method does enforce order.\nWith the followup patch that sorts the array it\u0027s still untrue. You could replace this with \"administrator uids are always sorted\" or something similar.",
+      "range": {
+        "startLine": 942,
+        "startChar": 10,
+        "endLine": 942,
+        "endChar": 31
+      },
+      "revId": "fac43ef71cd0827a6f6ad35e79db1c803724d652",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4737ce47_7cc1303d",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 957,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-30T02:47:00Z",
+      "side": 1,
+      "message": "Forgot to update the comment you copied ?",
+      "range": {
+        "startLine": 957,
+        "startChar": 17,
+        "endLine": 957,
+        "endChar": 29
+      },
+      "revId": "fac43ef71cd0827a6f6ad35e79db1c803724d652",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "130ad73f_d5ff7b3f",
+        "filename": "core/java/android/net/NetworkCapabilities.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 1597,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-30T02:47:00Z",
+      "side": 1,
+      "message": "I think this may be a lot more expensive than before because of all the boxing and interning that will happen. I can\u0027t be sure of it, but at this point I would prefer we don\u0027t change this that much and simply say + Arrays.hashCode(mAdministratorUids) * 59.",
+      "range": {
+        "startLine": 1597,
+        "startChar": 16,
+        "endLine": 1597,
+        "endChar": 26
+      },
+      "revId": "fac43ef71cd0827a6f6ad35e79db1c803724d652",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
