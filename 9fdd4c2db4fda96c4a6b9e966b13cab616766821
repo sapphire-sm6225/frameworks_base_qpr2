@@ -48,6 +48,54 @@
     },
     {
       "key": {
+        "uuid": "51104367_8900b06e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2020-03-31T01:42:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fedbad81_a1a84e41",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 22
+      },
+      "revId": "9fdd4c2db4fda96c4a6b9e966b13cab616766821",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b06520b8_25984f3e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2020-03-31T01:42:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8ac8af09_1d91442e",
+      "range": {
+        "startLine": 14,
+        "startChar": 35,
+        "endLine": 14,
+        "endChar": 41
+      },
+      "revId": "9fdd4c2db4fda96c4a6b9e966b13cab616766821",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7a8da678_df0aaa1b",
         "filename": "core/proto/android/stats/dnsresolver/dns_resolver.proto",
         "patchSetId": 5
@@ -68,6 +116,30 @@
       "revId": "9fdd4c2db4fda96c4a6b9e966b13cab616766821",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "02ee0c66_978753f7",
+        "filename": "core/proto/android/stats/dnsresolver/dns_resolver.proto",
+        "patchSetId": 5
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2020-03-31T01:42:32Z",
+      "side": 1,
+      "message": "I should use bionic/libc/include/arpa/nameser.h instead of others.\nCorrect it.",
+      "parentUuid": "7a8da678_df0aaa1b",
+      "range": {
+        "startLine": 64,
+        "startChar": 4,
+        "endLine": 64,
+        "endChar": 18
+      },
+      "revId": "9fdd4c2db4fda96c4a6b9e966b13cab616766821",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "a7788cb1_d9f65878",
+        "filename": "core/proto/android/stats/dnsresolver/dns_resolver.proto",
+        "patchSetId": 5
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2020-03-31T01:42:32Z",
+      "side": 1,
+      "message": "Correct it, thanks.",
+      "parentUuid": "0cfbdbf7_f445cdb4",
+      "range": {
+        "startLine": 66,
+        "startChar": 4,
+        "endLine": 66,
+        "endChar": 66
+      },
+      "revId": "9fdd4c2db4fda96c4a6b9e966b13cab616766821",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "74cf1ae9_b8f8eaa2",
         "filename": "core/proto/android/stats/dnsresolver/dns_resolver.proto",
         "patchSetId": 5
@@ -114,6 +210,30 @@
       "revId": "9fdd4c2db4fda96c4a6b9e966b13cab616766821",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "222640de_4a74d3cc",
+        "filename": "core/proto/android/stats/dnsresolver/dns_resolver.proto",
+        "patchSetId": 5
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2020-03-31T01:42:32Z",
+      "side": 1,
+      "message": "I add those 12~14 at the same time.\nIf other DNS send 12~14, we can analysis and don\u0027t need to add it.",
+      "parentUuid": "74cf1ae9_b8f8eaa2",
+      "range": {
+        "startLine": 67,
+        "startChar": 4,
+        "endLine": 67,
+        "endChar": 22
+      },
+      "revId": "9fdd4c2db4fda96c4a6b9e966b13cab616766821",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
