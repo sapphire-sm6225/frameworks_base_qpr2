@@ -46,6 +46,30 @@
       "revId": "04e8d3f998b218a4b2f1fa712ae028049c78115d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aca99a6a_0e04daf5",
+        "filename": "tests/net/common/java/android/net/netstats/NetworkStatsApiTest.kt",
+        "patchSetId": 7
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-03-31T13:11:55Z",
+      "side": 1,
+      "message": "testPureMethods or testMethodsDontModifyReceiver",
+      "parentUuid": "e55fc0dc_ab272958",
+      "range": {
+        "startLine": 199,
+        "startChar": 8,
+        "endLine": 199,
+        "endChar": 21
+      },
+      "revId": "04e8d3f998b218a4b2f1fa712ae028049c78115d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
