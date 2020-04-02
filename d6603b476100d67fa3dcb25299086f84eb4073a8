@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ff919166_92a65cb0",
+        "filename": "packages/Tethering/tests/integration/src/android/net/EthernetTetheringTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-04-02T13:55:22Z",
+      "side": 1,
+      "message": "Nit: there\u0027s v4 gateway / v6 client but not v6 gateway / v4 client",
+      "range": {
+        "startLine": 195,
+        "startChar": 8,
+        "endLine": 195,
+        "endChar": 38
+      },
+      "revId": "d6603b476100d67fa3dcb25299086f84eb4073a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "07ef2f7f_e5065117",
+        "filename": "packages/Tethering/tests/integration/src/android/net/EthernetTetheringTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-04-02T13:55:22Z",
+      "side": 1,
+      "message": "I find this a little hard to follow as checkSingleClientAddress does a lot of things (not just the check, also setup the packet reader, do DHCP to check the address matches, do it one more time to check that there is no other address...)\nSince the method is only used once, how about putting the contents here directly ?",
+      "range": {
+        "startLine": 206,
+        "startChar": 8,
+        "endLine": 206,
+        "endChar": 81
+      },
+      "revId": "d6603b476100d67fa3dcb25299086f84eb4073a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5b2d9738_e138b279",
+        "filename": "packages/Tethering/tests/integration/src/android/net/EthernetTetheringTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 332,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-04-02T13:55:22Z",
+      "side": 1,
+      "message": "It\u0027s a little strange to have this called \"makePacketReader\" but actually return the FD on which the reader was started (and not the reader itself).\nHow about returning the packet reader (not setting it on the member) and taking the FD as argument ? Callers would need to call getFileDescriptor().getFileDescriptor() but I still find it clearer.\n\nAnother error-prone part is that calling this twice would be incorrect, because only one packet reader can be created (otherwise it\u0027s not cleaned up properly)",
+      "range": {
+        "startLine": 332,
+        "startChar": 27,
+        "endLine": 332,
+        "endChar": 43
+      },
+      "revId": "d6603b476100d67fa3dcb25299086f84eb4073a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "10df6d3b_9d6e9842",
+        "filename": "packages/Tethering/tests/integration/src/android/net/EthernetTetheringTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-04-02T13:55:22Z",
+      "side": 1,
+      "message": "I think this would catch the fail() too",
+      "range": {
+        "startLine": 358,
+        "startChar": 17,
+        "endLine": 358,
+        "endChar": 31
+      },
+      "revId": "d6603b476100d67fa3dcb25299086f84eb4073a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aed05ebb_f20b59fd",
+        "filename": "packages/Tethering/tests/integration/src/android/net/EthernetTetheringTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 519,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-04-02T13:55:22Z",
+      "side": 1,
+      "message": "getInterfaceAddresses returns a List which should have a toString method, so I think the fail message can just use \"found \" + nif.getInterfaceAddresses()",
+      "range": {
+        "startLine": 519,
+        "startChar": 8,
+        "endLine": 519,
+        "endChar": 57
+      },
+      "revId": "d6603b476100d67fa3dcb25299086f84eb4073a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6f50a2e3_0ae7baa8",
+        "filename": "packages/Tethering/tests/integration/src/android/net/EthernetTetheringTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 523,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-04-02T13:55:22Z",
+      "side": 1,
+      "message": "Nit: that\u0027s a little hard to follow because of the similar naming, maybe \"expectedAddr\" for address or \"interfaceAddr\" for \"addr\" (or something similar) ?",
+      "range": {
+        "startLine": 522,
+        "startChar": 16,
+        "endLine": 523,
+        "endChar": 86
+      },
+      "revId": "d6603b476100d67fa3dcb25299086f84eb4073a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
