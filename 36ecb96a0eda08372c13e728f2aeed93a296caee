@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "cb61f866_7595e234",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1463796
+      },
+      "writtenOn": "2020-04-14T15:51:23Z",
+      "side": 1,
+      "message": "i think one of these 2 is sufficient enough to resolve the deadlock  right. i think i can go ahead for 1st case to use handler thread .Should i raise a change for review Or there is already some change in place?",
+      "parentUuid": "143b63ba_f36835ee",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 13
+      },
+      "revId": "36ecb96a0eda08372c13e728f2aeed93a296caee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "12261f1f_ccdd4a9a",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2020-04-14T13:56:37Z",
       "side": 1,
       "message": "IIUC you might acquire wakelock and prevent the system from suspending even if  mStatsLock is still not available, which might take some power that is not really necessary, right? Hence, I\u0027m not sure if this a good idea.",
+      "range": {
+        "startLine": 1138,
+        "startChar": 12,
+        "endLine": 1138,
+        "endChar": 32
+      },
+      "revId": "36ecb96a0eda08372c13e728f2aeed93a296caee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cac7f57c_5d56960c",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1138,
+      "author": {
+        "id": 1463796
+      },
+      "writtenOn": "2020-04-14T15:51:23Z",
+      "side": 1,
+      "message": "so you mean by the time mStatsLock is available to this thread screen will not be suspended and the power would be wasted ? Good thought i missed this part .",
+      "parentUuid": "12261f1f_ccdd4a9a",
       "range": {
         "startLine": 1138,
         "startChar": 12,
