@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "143b63ba_f36835ee",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-14T13:56:37Z",
+      "side": 1,
+      "message": "IIUC this is a dup of b/150418178,\nIf yes could you see if below solution is reasonable for you?\n\n-----------------\nAfter offline discussion with jchalard@, lorenzo@, below is the AI:\n\nmove the intent broadcasting code out side of the lock. Post it onto handler thread for example.\n  at android.app.ContextImpl.sendBroadcastAsUser(ContextImpl.java:1326)\n  at android.app.ContextImpl.sendBroadcastAsUser(ContextImpl.java:1298)\n  at com.android.server.net.NetworkStatsService.performPollLocked(NetworkStatsService.java:1403)\n  at com.android.server.net.NetworkStatsService.performPoll(NetworkStatsService.java:132\n2.a Use another dedicated lock when iterating through all providers.\n\n at com.android.server.net.NetworkStatsService.invokeForAllStatsProviderCallbacks(NetworkStatsService.java:1816)\n  - waiting to lock \u003c0x0984a430\u003e (a java.lang.Object) held by thread 58\n  at com.android.server.net.NetworkStatsService.getNetworkStatsFromProviders(NetworkStatsService.java:1805)\n2.b Consider removing the need of synchronize when calling invokeForAllStatsProviderCallbacks, given that it only leads to one way binder call or no binder call at all. e.g. use CopyOnWriteArrayList\n----------------\n\nIf it is better then maybe we don\u0027t need this change and you can simply dup this bug to that one?\nany thought?",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 13
+      },
+      "revId": "36ecb96a0eda08372c13e728f2aeed93a296caee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "12261f1f_ccdd4a9a",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1138,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-14T13:56:37Z",
+      "side": 1,
+      "message": "IIUC you might acquire wakelock and prevent the system from suspending even if  mStatsLock is still not available, which might take some power that is not really necessary, right? Hence, I\u0027m not sure if this a good idea.",
+      "range": {
+        "startLine": 1138,
+        "startChar": 12,
+        "endLine": 1138,
+        "endChar": 32
+      },
+      "revId": "36ecb96a0eda08372c13e728f2aeed93a296caee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
