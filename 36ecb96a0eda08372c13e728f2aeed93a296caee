@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "c8be6e2e_57c078b2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-18T00:37:02Z",
+      "side": 1,
+      "message": "As you already observed, only 2 is fixing your case.\nWe are planning to fix it in R timeframe but not yet started.\nYou could work on your local fix if it is blocking you.\nBut ideally we would like to have 1 and 2.b, if you already have ideas of how to do that, it will be appreciated if you could submit the patch for review.",
+      "parentUuid": "cb61f866_7595e234",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 13
+      },
+      "revId": "36ecb96a0eda08372c13e728f2aeed93a296caee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "12261f1f_ccdd4a9a",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 5
@@ -84,6 +108,30 @@
       "side": 1,
       "message": "so you mean by the time mStatsLock is available to this thread screen will not be suspended and the power would be wasted ? Good thought i missed this part .",
       "parentUuid": "12261f1f_ccdd4a9a",
+      "range": {
+        "startLine": 1138,
+        "startChar": 12,
+        "endLine": 1138,
+        "endChar": 32
+      },
+      "revId": "36ecb96a0eda08372c13e728f2aeed93a296caee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "10402b33_8c30f687",
+        "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1138,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-04-18T00:37:02Z",
+      "side": 1,
+      "message": "I mean power might be wasted even if mStatsLock is still not avilable and we are waiting for it. And it is not specific to screen but subject to CPU suspending.\nThat being said I\u0027m not power expert so I could be wrong.",
+      "parentUuid": "cac7f57c_5d56960c",
       "range": {
         "startLine": 1138,
         "startChar": 12,
