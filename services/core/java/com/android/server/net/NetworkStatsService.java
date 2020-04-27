@@ -1669,8 +1669,10 @@ public class NetworkStatsService extends INetworkStatsService.Stub {
         final boolean poll = argSet.contains("--poll") || argSet.contains("poll");
         final boolean checkin = argSet.contains("--checkin");
         final boolean fullHistory = argSet.contains("--full") || argSet.contains("full");
-        final boolean includeUid = argSet.contains("--uid") || argSet.contains("detail");
-        final boolean includeTag = argSet.contains("--tag") || argSet.contains("detail");
+        // Always include tag and UID data. Now that most devices don't use xt_qtaguid, the
+        // netstats service dump is the only place where these are visible.
+        final boolean includeUid = true;
+        final boolean includeTag = true;
 
         final IndentingPrintWriter pw = new IndentingPrintWriter(rawWriter, "  ");
 
