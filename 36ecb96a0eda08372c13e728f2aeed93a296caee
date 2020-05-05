@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "30d8f5bf_0220e926",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-05-05T03:30:27Z",
+      "side": 1,
+      "message": "2.b is ready.\nPlease kindly review aosp/1298477 if interested.",
+      "parentUuid": "c8be6e2e_57c078b2",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 13
+      },
+      "revId": "36ecb96a0eda08372c13e728f2aeed93a296caee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "12261f1f_ccdd4a9a",
         "filename": "services/core/java/com/android/server/net/NetworkStatsService.java",
         "patchSetId": 5
