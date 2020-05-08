@@ -16,6 +16,24 @@
       "revId": "7711719a87e807e116ec2d334c381959fd91bf7b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1ad3023a_3e02439c",
+        "filename": "packages/Shell/AndroidManifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1059872
+      },
+      "writtenOn": "2020-05-08T16:04:17Z",
+      "side": 1,
+      "message": "You said UiModeManagerTest works without this command. BatterySaverTest doesn\u0027t work without this permission. That\u0027s why I mentioned BatterySaverTest here.",
+      "parentUuid": "d394a876_443472c0",
+      "revId": "7711719a87e807e116ec2d334c381959fd91bf7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
