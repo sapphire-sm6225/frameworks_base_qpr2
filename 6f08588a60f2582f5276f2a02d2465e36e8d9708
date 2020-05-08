@@ -1,0 +1,234 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "42009cc6_11fbe26e",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothDocker.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-08T15:17:00Z",
+      "side": 1,
+      "message": "BluetoothContext?",
+      "range": {
+        "startLine": 37,
+        "startChar": 13,
+        "endLine": 37,
+        "endChar": 28
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0d6523ef_ee57a2ac",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothDocker.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-08T15:17:00Z",
+      "side": 1,
+      "message": "do we need these VisibleForTesting annotations? (can the test be in the same package so we don\u0027t need public??)",
+      "range": {
+        "startLine": 58,
+        "startChar": 4,
+        "endLine": 58,
+        "endChar": 22
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c7dfe531_b9e88dea",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothDocker.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-08T15:17:00Z",
+      "side": 1,
+      "message": "\"setting\" makes me feel it might apply to multiple settings other than bluetooth_on, e.g. \"which bluetooth setting is it?\"\n\nshould we name this something like writeBluetoothOnSetting?\n\nprefix should also be the same as the other methods below. write instead of persist and store?",
+      "range": {
+        "startLine": 103,
+        "startChar": 16,
+        "endLine": 103,
+        "endChar": 39
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34bd1aed_55ae4a8e",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothHandler.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-08T15:17:00Z",
+      "side": 1,
+      "message": "go/java-practices/visibility#fields\n\ncan we find an alternative that doesn\u0027t require widening scope? can we entirely inject them via the constructor (e.g. we don\u0027t create the BluetoothDocker here?)\n\nalso, let\u0027s only widen scope and add @VisibleForTesting if we have tests that are using it, to avoid the case where we find out we don\u0027t need it later on, but we forget to narrow the scope again.",
+      "range": {
+        "startLine": 58,
+        "startChar": 4,
+        "endLine": 59,
+        "endChar": 40
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34e77b9b_24382ca0",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothLog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-08T15:17:00Z",
+      "side": 1,
+      "message": "make this class final?",
+      "range": {
+        "startLine": 21,
+        "startChar": 6,
+        "endLine": 21,
+        "endChar": 18
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a7c1a966_84b263fa",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-08T15:17:00Z",
+      "side": 1,
+      "message": "we should probably find a different name, to avoid confusion with the BluetoothManager class in the API.\n\nBluetoothManagerStubImpl?",
+      "range": {
+        "startLine": 41,
+        "startChar": 6,
+        "endLine": 41,
+        "endChar": 22
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6c8ba030_a47d86a9",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-08T15:17:00Z",
+      "side": 1,
+      "message": "same comment about go/java-practices/visibility#fields\n\ncan we inject via the constructor instead?",
+      "range": {
+        "startLine": 46,
+        "startChar": 4,
+        "endLine": 48,
+        "endChar": 44
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c22e75c9_907e2e64",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-08T15:17:00Z",
+      "side": 1,
+      "message": "there\u0027s a lot of machinery to call the handler (obtain the message, and send it)\n\nshould we instead add a method on BluetoothHandler for this and other methods?\n\ne.g.\n\nmHandler.postBluetoothStateChange(prevState, newState);\n\nshould we also hide the handler internals from public clients, but making BluetoothHandler have-a handler instead of inherit from handler?",
+      "range": {
+        "startLine": 60,
+        "startChar": 12,
+        "endLine": 62,
+        "endChar": 38
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5fb1e967_44ed1552",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-08T15:17:00Z",
+      "side": 1,
+      "message": "should these be moved to their own class (to make testing easier?)",
+      "range": {
+        "startLine": 70,
+        "startChar": 8,
+        "endLine": 79,
+        "endChar": 93
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4065ab41_6409e686",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-08T15:17:00Z",
+      "side": 1,
+      "message": "registerIntentFilters? (since there are multiple being registered here)\n\ndoes this function need to be visible for testing? it looks like the constructor calls this directly, so can we call the constructor instead?\n\n(might need to change how we inject BluetoothManager)",
+      "range": {
+        "startLine": 111,
+        "startChar": 20,
+        "endLine": 111,
+        "endChar": 40
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
