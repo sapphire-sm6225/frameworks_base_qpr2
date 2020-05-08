@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d394a876_443472c0",
+        "filename": "packages/Shell/AndroidManifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1580202
+      },
+      "writtenOn": "2020-05-08T15:57:40Z",
+      "side": 1,
+      "message": "I think this comment might not be accurate.",
+      "revId": "7711719a87e807e116ec2d334c381959fd91bf7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
