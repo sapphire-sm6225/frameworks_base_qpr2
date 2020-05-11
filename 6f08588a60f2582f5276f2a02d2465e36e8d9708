@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b33da100_fdff8315",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothDocker.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1306903
+      },
+      "writtenOn": "2020-05-11T12:03:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "42009cc6_11fbe26e",
+      "range": {
+        "startLine": 37,
+        "startChar": 13,
+        "endLine": 37,
+        "endChar": 28
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0d6523ef_ee57a2ac",
         "filename": "services/core/java/com/android/server/bluetooth/BluetoothDocker.java",
         "patchSetId": 3
@@ -36,6 +60,30 @@
       "writtenOn": "2020-05-08T15:17:00Z",
       "side": 1,
       "message": "do we need these VisibleForTesting annotations? (can the test be in the same package so we don\u0027t need public??)",
+      "range": {
+        "startLine": 58,
+        "startChar": 4,
+        "endLine": 58,
+        "endChar": 22
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9c580691_cbb676a3",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothDocker.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1306903
+      },
+      "writtenOn": "2020-05-11T12:03:59Z",
+      "side": 1,
+      "message": "These methods need to be public for the mockito to verify/doAnswer/doReturn.\nAnd the annotations are just saying the reason of why don\u0027t use the most restrictive visibility. We can sure remove it if we think this is too verbose.",
+      "parentUuid": "0d6523ef_ee57a2ac",
       "range": {
         "startLine": 58,
         "startChar": 4,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "f708879e_86d5259c",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothDocker.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1306903
+      },
+      "writtenOn": "2020-05-11T12:03:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c7dfe531_b9e88dea",
+      "range": {
+        "startLine": 103,
+        "startChar": 16,
+        "endLine": 103,
+        "endChar": 39
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "34bd1aed_55ae4a8e",
         "filename": "services/core/java/com/android/server/bluetooth/BluetoothHandler.java",
         "patchSetId": 3
@@ -91,6 +163,30 @@
       "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b6d3e95e_e2ab03b8",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothHandler.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1306903
+      },
+      "writtenOn": "2020-05-11T12:03:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "34bd1aed_55ae4a8e",
+      "range": {
+        "startLine": 58,
+        "startChar": 4,
+        "endLine": 59,
+        "endChar": 40
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "25853e46_5f8a5bce",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothLog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1306903
+      },
+      "writtenOn": "2020-05-11T12:03:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "34e77b9b_24382ca0",
+      "range": {
+        "startLine": 21,
+        "startChar": 6,
+        "endLine": 21,
+        "endChar": 18
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a7c1a966_84b263fa",
         "filename": "services/core/java/com/android/server/bluetooth/BluetoothManager.java",
         "patchSetId": 3
@@ -137,6 +257,30 @@
       "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "67333764_ff5b1021",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1306903
+      },
+      "writtenOn": "2020-05-11T12:03:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a7c1a966_84b263fa",
+      "range": {
+        "startLine": 41,
+        "startChar": 6,
+        "endLine": 41,
+        "endChar": 22
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "38cd37c6_3a56c5f3",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1306903
+      },
+      "writtenOn": "2020-05-11T12:03:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6c8ba030_a47d86a9",
+      "range": {
+        "startLine": 46,
+        "startChar": 4,
+        "endLine": 48,
+        "endChar": 44
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c22e75c9_907e2e64",
         "filename": "services/core/java/com/android/server/bluetooth/BluetoothManager.java",
         "patchSetId": 3
@@ -183,6 +351,30 @@
       "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "11b703d5_a0740d66",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1306903
+      },
+      "writtenOn": "2020-05-11T12:03:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c22e75c9_907e2e64",
+      "range": {
+        "startLine": 60,
+        "startChar": 12,
+        "endLine": 62,
+        "endChar": 38
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "39cfecaf_22bea955",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1306903
+      },
+      "writtenOn": "2020-05-11T12:03:59Z",
+      "side": 1,
+      "message": "They are now moved to BluetoothContext",
+      "parentUuid": "5fb1e967_44ed1552",
+      "range": {
+        "startLine": 70,
+        "startChar": 8,
+        "endLine": 79,
+        "endChar": 93
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4065ab41_6409e686",
         "filename": "services/core/java/com/android/server/bluetooth/BluetoothManager.java",
         "patchSetId": 3
@@ -229,6 +445,30 @@
       "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8a7a9275_b229d09d",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1306903
+      },
+      "writtenOn": "2020-05-11T12:03:59Z",
+      "side": 1,
+      "message": "BluetoothBroadcastReceiver now has its own file to make it easier to test.",
+      "parentUuid": "4065ab41_6409e686",
+      "range": {
+        "startLine": 111,
+        "startChar": 20,
+        "endLine": 111,
+        "endChar": 40
+      },
+      "revId": "6f08588a60f2582f5276f2a02d2465e36e8d9708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
