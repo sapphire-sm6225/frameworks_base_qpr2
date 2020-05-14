@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dd9c505d_f970eb2d",
+        "filename": "core/java/android/bluetooth/BluetoothMapClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1072623
+      },
+      "writtenOn": "2020-05-14T15:02:30Z",
+      "side": 1,
+      "message": "s/read/status/",
+      "range": {
+        "startLine": 449,
+        "startChar": 14,
+        "endLine": 449,
+        "endChar": 18
+      },
+      "revId": "8a27f10107cb3d5c1b99343a06d9040333eb9e18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
