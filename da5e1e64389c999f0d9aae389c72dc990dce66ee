@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "f673997b_0245d8ee",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2020-05-16T05:09:54Z",
+      "side": 1,
+      "message": "Happy squashing the concurrent access bugs, pooo!:-)",
+      "revId": "da5e1e64389c999f0d9aae389c72dc990dce66ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "01def3d1_635305e1",
         "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
         "patchSetId": 5
