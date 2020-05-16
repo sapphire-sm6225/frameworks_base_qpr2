@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "01def3d1_635305e1",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2020-05-16T04:46:47Z",
+      "side": 1,
+      "message": "mScanInfo is the our only critical region here. And this is the only access of it that is out side of the handler thread.  Sound familiar?\n\nYes, if we post the network request to handler thread, we don\u0027t need to to lock mScanInfo :-)\nBut I double the benefit, I can not image a scenarios that requestNetworkScan is our performance bottleneck.\nAt least, not worthy to do it here :-\u003e We already have a plan to do them in S.",
+      "range": {
+        "startLine": 262,
+        "startChar": 26,
+        "endLine": 262,
+        "endChar": 35
+      },
+      "revId": "da5e1e64389c999f0d9aae389c72dc990dce66ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34313e3a_509e6f84",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 271,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2020-05-16T04:46:47Z",
+      "side": 1,
+      "message": "I am thinking why only the first scan need link to death.\nMy understanding is that, the first scan take charge in the observing and cleaning up. It is not useful any more to hear again and again \"RIL is dead\", \"RIL is dead\"...\nIs that Right?",
+      "range": {
+        "startLine": 271,
+        "startChar": 43,
+        "endLine": 271,
+        "endChar": 52
+      },
+      "revId": "da5e1e64389c999f0d9aae389c72dc990dce66ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "81aeae74_b53134d1",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2020-05-16T04:46:47Z",
+      "side": 1,
+      "message": "nit: Since you already add GuardedBy for method maybeUnlinkToDeath, it is worthy to also mark it here.",
+      "range": {
+        "startLine": 283,
+        "startChar": 17,
+        "endLine": 283,
+        "endChar": 29
+      },
+      "revId": "da5e1e64389c999f0d9aae389c72dc990dce66ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
