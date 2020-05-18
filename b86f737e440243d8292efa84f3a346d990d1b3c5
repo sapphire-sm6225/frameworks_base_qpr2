@@ -97,6 +97,30 @@
     },
     {
       "key": {
+        "uuid": "a43ccd2e_75a48ae2",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2020-05-18T22:59:04Z",
+      "side": 1,
+      "message": "If it is OK to call link multiple times, then we can completely ignore the unlink, that should make the logic simpler.",
+      "parentUuid": "52802d8e_dfa3f57d",
+      "range": {
+        "startLine": 230,
+        "startChar": 0,
+        "endLine": 236,
+        "endChar": 5
+      },
+      "revId": "b86f737e440243d8292efa84f3a346d990d1b3c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "02307a93_6aa7d74e",
         "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
         "patchSetId": 6
@@ -108,6 +132,30 @@
       "writtenOn": "2020-05-18T22:55:48Z",
       "side": 1,
       "message": "I think I can safely remove this... should I?",
+      "range": {
+        "startLine": 271,
+        "startChar": 16,
+        "endLine": 271,
+        "endChar": 43
+      },
+      "revId": "b86f737e440243d8292efa84f3a346d990d1b3c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "17b51a2e_8ff155c6",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 271,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2020-05-18T22:59:04Z",
+      "side": 1,
+      "message": "yes, we can simply call link for each new request, and never unlink...",
+      "parentUuid": "02307a93_6aa7d74e",
       "range": {
         "startLine": 271,
         "startChar": 16,
