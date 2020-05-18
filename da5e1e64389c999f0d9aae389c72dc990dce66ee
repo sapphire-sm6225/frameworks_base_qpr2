@@ -42,6 +42,30 @@
     },
     {
       "key": {
+        "uuid": "00db2f0c_ab0ddf66",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-05-18T17:01:44Z",
+      "side": 1,
+      "message": "I think it\u0027s safe to move, so I\u0027ve moved it. Done.",
+      "parentUuid": "01def3d1_635305e1",
+      "range": {
+        "startLine": 262,
+        "startChar": 26,
+        "endLine": 262,
+        "endChar": 35
+      },
+      "revId": "da5e1e64389c999f0d9aae389c72dc990dce66ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "34313e3a_509e6f84",
         "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
         "patchSetId": 5
@@ -65,6 +89,30 @@
     },
     {
       "key": {
+        "uuid": "fa0f01c2_7d9eb52a",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 271,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-05-18T17:01:44Z",
+      "side": 1,
+      "message": "Basically, we have the following constraints:\n1) we can\u0027t/shouldn\u0027t link to death until a scan is actually depending on the telephony manager (since it can just die any time).\n2) once we have linked to death, we have two choices: either don\u0027t link to death multiple times OR handle multiple binderDeath() notifications for the same event and then always link/unlink. To do the latter safely, we\u0027d have to make a new Callback object for each link because in the success case we don\u0027t want the following:\n\nStart Scan 1 - Link A\nStart Scan 2 - (fail to re-)Link A\nFinish Scan 1 - Unlink A \u003c--- at this point there would be no binder death registrant\nFinish Scan 2 - (fail to re-)unlink A\n\nThus, I felt like it was better to only do it for the first link and last unlink. Since you need the callback object reference to unlink it... I would have had to keep a reference to a new callback object in the NetworkScan (or somewhere like that), which would have just sucked.",
+      "parentUuid": "34313e3a_509e6f84",
+      "range": {
+        "startLine": 271,
+        "startChar": 43,
+        "endLine": 271,
+        "endChar": 52
+      },
+      "revId": "da5e1e64389c999f0d9aae389c72dc990dce66ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "81aeae74_b53134d1",
         "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
         "patchSetId": 5
@@ -85,6 +133,30 @@
       "revId": "da5e1e64389c999f0d9aae389c72dc990dce66ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ccf8aa6d_649acee5",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-05-18T17:01:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "81aeae74_b53134d1",
+      "range": {
+        "startLine": 283,
+        "startChar": 17,
+        "endLine": 283,
+        "endChar": 29
+      },
+      "revId": "da5e1e64389c999f0d9aae389c72dc990dce66ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
