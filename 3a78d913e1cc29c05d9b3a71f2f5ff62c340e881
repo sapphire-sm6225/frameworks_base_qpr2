@@ -22,6 +22,30 @@
       "revId": "3a78d913e1cc29c05d9b3a71f2f5ff62c340e881",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9be7dcac_6631101d",
+        "filename": "cmds/device_config/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1344584
+      },
+      "writtenOn": "2020-05-18T21:04:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5bea9363_51b55130",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 18
+      },
+      "revId": "3a78d913e1cc29c05d9b3a71f2f5ff62c340e881",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
