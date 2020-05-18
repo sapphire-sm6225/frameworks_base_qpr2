@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5bea9363_51b55130",
+        "filename": "cmds/device_config/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-05-18T18:09:29Z",
+      "side": 1,
+      "message": "this should be an sh_binary so that we don\u0027t try to strip it",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 18
+      },
+      "revId": "3a78d913e1cc29c05d9b3a71f2f5ff62c340e881",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
