@@ -46,6 +46,30 @@
       "revId": "b86f737e440243d8292efa84f3a346d990d1b3c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eb30867e_cb1297a8",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2020-05-18T22:43:30Z",
+      "side": 1,
+      "message": "That makes sense. I am wondering what will happen if we call \"linkToDeath\" multiple times without calling \"unlinkToDeath\"?  If that won\u0027t cause any harm, maybe we can call \"linkToDeath\" whenever a new scan is requested? Because whenever phone crashes, we clear all the scans, then when next scan is requested, we will call linktodeath again.",
+      "parentUuid": "69a5c9a0_c1e6a342",
+      "range": {
+        "startLine": 230,
+        "startChar": 0,
+        "endLine": 236,
+        "endChar": 5
+      },
+      "revId": "b86f737e440243d8292efa84f3a346d990d1b3c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
