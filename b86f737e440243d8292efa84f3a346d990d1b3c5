@@ -165,6 +165,30 @@
       "revId": "b86f737e440243d8292efa84f3a346d990d1b3c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b4cfa96a_f28bf806",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 271,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2020-05-18T23:06:35Z",
+      "side": 1,
+      "message": "This surprise me. Calling linkToDeath without corresponding unlink is a memory link. \nOn the other way, calling unlink the on a recipient without linked firstly should throw  NoSuchElementException.\n\nIt is really good practice to make them in pair...",
+      "parentUuid": "17b51a2e_8ff155c6",
+      "range": {
+        "startLine": 271,
+        "startChar": 16,
+        "endLine": 271,
+        "endChar": 43
+      },
+      "revId": "b86f737e440243d8292efa84f3a346d990d1b3c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
