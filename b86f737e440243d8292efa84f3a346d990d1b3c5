@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "600ca474_4aa8bb10",
+        "filename": "telephony/java/android/telephony/TelephonyScanManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1148298
+      },
+      "writtenOn": "2020-05-18T21:38:20Z",
+      "side": 1,
+      "message": "What if we only linktodeath when TelephonyScanManager is initialized and don\u0027t do unlinkToDeath?  the for loop in the listener will make sure onError() is called for each pending scan and do nothing if there is no pending scan. That should simply the logic somehow",
+      "range": {
+        "startLine": 230,
+        "startChar": 0,
+        "endLine": 236,
+        "endChar": 5
+      },
+      "revId": "b86f737e440243d8292efa84f3a346d990d1b3c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
