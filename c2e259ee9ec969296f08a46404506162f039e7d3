@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a2af2f53_0b2b185c",
+        "filename": "apex/sdkextensions/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2020-05-18T23:55:04Z",
+      "side": 1,
+      "message": "Is \"30\" ready for AOSP? api_levels.go doesn\u0027t have an entry for (R -\u003e 30) yet.\nI didn\u0027t check but, 30 would limit the API level when building native modules within APEX, which might fail because libc uses codename R (https://cs.android.com/android/platform/superproject/+/master:bionic/libc/libc.map.txt;l\u003d1483?q\u003dlibc_r).\n\nIn AOSP, R is not the same API levels with 30 yet. (R is interpreted as 9000, S as 9001, etc)\n\nThis could be fixed in many ways:\n- use \"current\" in AOSP until \"R-\u003e30\" is visible in AOSP: (I have a bug for this b/156060145)\n- use \"30\" in libc.map.txt\n- ..",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 26
+      },
+      "revId": "c2e259ee9ec969296f08a46404506162f039e7d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
