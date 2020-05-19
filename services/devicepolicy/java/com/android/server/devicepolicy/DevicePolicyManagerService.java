@@ -14176,7 +14176,7 @@ public class DevicePolicyManagerService extends BaseIDevicePolicyManager {
         enforceDeviceOwner(who);
         String currentMode = mInjector.settingsGlobalGetString(PRIVATE_DNS_MODE);
         if (currentMode == null) {
-            currentMode = ConnectivityManager.PRIVATE_DNS_DEFAULT_MODE_FALLBACK;
+            currentMode = ConnectivityManager.PRIVATE_DNS_MODE_OPPORTUNISTIC;
         }
         switch (currentMode) {
             case ConnectivityManager.PRIVATE_DNS_MODE_OFF:
