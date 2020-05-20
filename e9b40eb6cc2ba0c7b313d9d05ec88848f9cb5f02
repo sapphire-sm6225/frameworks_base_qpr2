@@ -1,0 +1,602 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8f6ef5bc_837a45b1",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothBroadcastReceiver.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "should not be an error?",
+      "range": {
+        "startLine": 30,
+        "startChar": 21,
+        "endLine": 30,
+        "endChar": 22
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ae36769e_212e95cd",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothBroadcastReceiver.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "this is never used outside of the switch, so inline it directly?\n\nswitch (intent.getAction())",
+      "range": {
+        "startLine": 43,
+        "startChar": 15,
+        "endLine": 43,
+        "endChar": 21
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1fa2ddd9_e19faca5",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothBroadcastReceiver.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "add brackets to make the contents clear\n\nif (...) {\n  return;\n}",
+      "range": {
+        "startLine": 68,
+        "startChar": 8,
+        "endLine": 68,
+        "endChar": 39
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "04c56bca_1680d3ee",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothBroadcastReceiver.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "bail early, to reduce nesting\n\nalso use .equals because \u003d\u003d in java is reference equality rather than content equality\n\nif (!name.equals(Settings.Global.BLUETOOTH_ON)) {\n  return;\n}\n\nrest of code",
+      "range": {
+        "startLine": 74,
+        "startChar": 8,
+        "endLine": 74,
+        "endChar": 51
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9a10324a_397ea818",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothContext.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "would this be BLUETOOTH_ON?",
+      "range": {
+        "startLine": 51,
+        "startChar": 21,
+        "endLine": 51,
+        "endChar": 43
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "498d0ea1_17114cc9",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothContext.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "can probably remove this comment, since the name tells us exactly this :)",
+      "range": {
+        "startLine": 100,
+        "startChar": 4,
+        "endLine": 102,
+        "endChar": 7
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3360778e_d8a09e1b",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothContext.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "should this be isHomeScreenSupported?",
+      "range": {
+        "startLine": 120,
+        "startChar": 19,
+        "endLine": 120,
+        "endChar": 33
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fdc950b0_720fddfc",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothContext.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "nit: validation",
+      "range": {
+        "startLine": 133,
+        "startChar": 27,
+        "endLine": 133,
+        "endChar": 37
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c22bbd52_2e5fb62e",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothContext.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "isAddressValidationSupported?",
+      "range": {
+        "startLine": 136,
+        "startChar": 19,
+        "endLine": 136,
+        "endChar": 38
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "30ba1044_c19fc5db",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothContext.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "very minor nit, but \"start up\" is a verb and \"startup\" is a noun.\n\ne.g.\n\n\"I will start up this computer\"\n\"This computer had a problem during startup\"\n\n(same with setup vs set up, boot up vs bootup, etc)\n\n:)",
+      "range": {
+        "startLine": 141,
+        "startChar": 16,
+        "endLine": 141,
+        "endChar": 23
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "02ad1ebc_752c0640",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothContext.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "the other functions down below are also persisting, but only say write instead of persist,\n\nshould we be consistent?\n\nmaybe call this writeBluetoothState, since write also implies persisting it?",
+      "range": {
+        "startLine": 188,
+        "startChar": 16,
+        "endLine": 188,
+        "endChar": 42
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5f3de2a7_556eadce",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothContext.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "if we didn\u0027t have this annotation here, would we only be accessing inside BluetoothContext?\n\nif not, let\u0027s remove the annotations",
+      "range": {
+        "startLine": 222,
+        "startChar": 5,
+        "endLine": 222,
+        "endChar": 22
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d2ccc35d_95bba191",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothContext.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "writeX should correspond to readX\n\nso it should be writeAddrValid/readAddrValid or writeAddressValidation/readAddressValidation.\n\nwriteAddrValid feels like it implies a true/false value (the address is valid or it is not valid)\nwriteAddressValidation feels like it implies something about the type of validation that\u0027s applied to the address.\n\nwhich are we going for here?",
+      "range": {
+        "startLine": 239,
+        "startChar": 19,
+        "endLine": 239,
+        "endChar": 40
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9d404ca6_fb5129ac",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothContext.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "should mirror the write method name",
+      "range": {
+        "startLine": 247,
+        "startChar": 15,
+        "endLine": 247,
+        "endChar": 43
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e98c3b47_6c6e5dad",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManagerStubImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "should we name this handleOnBootSystemServicesReady?\n\nfrom handleOnBootPhase it\u0027s not clear which boot phase it is - and instead of adding a comment we can clarify in the name\n\nCan probably also remove the comment, since \"Send enable message and set adapter name and address\" should be obvious from the contents, and the new name would clarify \"Called when the boot phase becomes PHASE_SYSTEM_SERVICES_READY.\"",
+      "range": {
+        "startLine": 46,
+        "startChar": 16,
+        "endLine": 46,
+        "endChar": 33
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c42ebfa5_29ec7750",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManagerStubImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "is this called before or after the user is switched?\n\nlet\u0027s clarify in the name, e.g.\n\nhandleOnUserSwitching or handleOnUserSwitched",
+      "range": {
+        "startLine": 53,
+        "startChar": 16,
+        "endLine": 53,
+        "endChar": 34
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1ed7d10a_7f965aa8",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManagerStubImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "same thing as user switch,\n\nshould be either handleOnUserUnlocked or handleOnUserUnlocking",
+      "range": {
+        "startLine": 60,
+        "startChar": 16,
+        "endLine": 60,
+        "endChar": 34
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b686bc7_10589b24",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManagerStubImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "bluetooth is probably clear from the file we\u0027re in, so simplify name to\n\nbindProfileService\n\nand unbindProfileService below",
+      "range": {
+        "startLine": 122,
+        "startChar": 19,
+        "endLine": 122,
+        "endChar": 46
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6934f412_025aaec2",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManagerStubImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "should this be uncommented?",
+      "range": {
+        "startLine": 182,
+        "startChar": 4,
+        "endLine": 182,
+        "endChar": 16
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7a84f646_5ea46a1c",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothManagerStubImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "this isn\u0027t part of the public API surface, so do we need @hide?",
+      "range": {
+        "startLine": 183,
+        "startChar": 4,
+        "endLine": 183,
+        "endChar": 16
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "828a8743_08648fa4",
+        "filename": "services/core/java/com/android/server/bluetooth/BluetoothProfileProxies.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "BluetoothProfileProxies feels like it implies this would contain a list of profile proxy objects, but I don\u0027t see that here at the moment.\n\nWould \"BluetoothProfileProxyManager\" be a better name?",
+      "range": {
+        "startLine": 28,
+        "startChar": 19,
+        "endLine": 28,
+        "endChar": 42
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0083794b_61770d75",
+        "filename": "services/tests/servicestests/src/com/android/server/bluetooth/BluetoothBroadcastReceiverTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "can you use com.google.common.truth.Truth.assertThat instead? (from go/truth)\n\nit seems to be used in a couple places in frameworks already, for example frameworks/base/tests/RollbackTest/RollbackTest/src/com/android/tests/rollback/StagedRollbackTest.java",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 24
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dfabd430_27e4ff4f",
+        "filename": "services/tests/servicestests/src/com/android/server/bluetooth/BluetoothBroadcastReceiverTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "nit: deivice -\u003e device\n\n(same below)\n\nalso, since static final, use ALL_UPPERCASE: TEST_DEVICE_NAME",
+      "range": {
+        "startLine": 45,
+        "startChar": 32,
+        "endLine": 45,
+        "endChar": 47
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "98fd07ed_41bd5e2c",
+        "filename": "services/tests/servicestests/src/com/android/server/bluetooth/BluetoothBroadcastReceiverTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "can you use ArgumentCaptors instead? https://site.mockito.org/javadoc/current/org/mockito/ArgumentCaptor.html\n\nThat would keep everything local Instead of needing to go check initializeReceiver and realize that it\u0027s saving stuff to mIntentFilter \u0026 mMessage. And it also allows you to do more complicated stuff like handle multiple invocations.\n\nIt would look something like this\n\nArgumentCaptor\u003cIntentFilter\u003e filterCaptor \u003d ArgumentCaptor.forClass(IntentFilter.class);\nverify(mContext, times(1)).registerReceiver(any(), filterCaptor.capture());\nIntentFilter filter \u003d filterCaptor.getValue();",
+      "range": {
+        "startLine": 80,
+        "startChar": 8,
+        "endLine": 82,
+        "endChar": 73
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3eae822c_0bb17947",
+        "filename": "services/tests/servicestests/src/com/android/server/bluetooth/BluetoothBroadcastReceiverTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "since expectPriority isn\u0027t used outside here, directly inline IntentFilter.SYSTEM_HIGH_PRIORITY",
+      "range": {
+        "startLine": 82,
+        "startChar": 57,
+        "endLine": 82,
+        "endChar": 71
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0c2c1322_95a19e06",
+        "filename": "services/tests/servicestests/src/com/android/server/bluetooth/BluetoothHandlerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1051483
+      },
+      "writtenOn": "2020-05-20T16:06:39Z",
+      "side": 1,
+      "message": "should this do something?",
+      "range": {
+        "startLine": 68,
+        "startChar": 3,
+        "endLine": 70,
+        "endChar": 5
+      },
+      "revId": "e9b40eb6cc2ba0c7b313d9d05ec88848f9cb5f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
