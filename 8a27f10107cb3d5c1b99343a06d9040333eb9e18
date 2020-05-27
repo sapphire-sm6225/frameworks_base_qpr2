@@ -22,6 +22,30 @@
       "revId": "8a27f10107cb3d5c1b99343a06d9040333eb9e18",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e9a7de8c_fc2c9a72",
+        "filename": "core/java/android/bluetooth/BluetoothMapClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1692631
+      },
+      "writtenOn": "2020-05-27T05:57:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dd9c505d_f970eb2d",
+      "range": {
+        "startLine": 449,
+        "startChar": 14,
+        "endLine": 449,
+        "endChar": 18
+      },
+      "revId": "8a27f10107cb3d5c1b99343a06d9040333eb9e18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
