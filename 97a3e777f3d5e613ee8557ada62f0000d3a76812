@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "420efbf2_15e6d028",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-06-01T03:46:30Z",
+      "side": 1,
+      "message": "Could you provide me a debugging sample that this log could be replaced by which log?\n\nE.g. In netpolicy log, it does not contain exact network information and request information like the removed log. It may not able to check if we get something like two unmetered networks.",
+      "range": {
+        "startLine": 10,
+        "startChar": 41,
+        "endLine": 11,
+        "endChar": 32
+      },
+      "revId": "97a3e777f3d5e613ee8557ada62f0000d3a76812",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
