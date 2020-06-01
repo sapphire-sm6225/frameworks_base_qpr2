@@ -22,6 +22,30 @@
       "revId": "97a3e777f3d5e613ee8557ada62f0000d3a76812",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8d614a65_cb029217",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-01T06:22:09Z",
+      "side": 1,
+      "message": "The blocked/unblocked log is in below session of dumpsys connectivity, e.g.\nmNetworkInfoBlockingLogs (most recent first):\n  2020-06-01T14:21:36.265 - BLOCKED 10109\n  2020-06-01T14:21:36.265 - BLOCKED 10109\n  2020-06-01T14:21:36.265 - BLOCKED 10109",
+      "parentUuid": "420efbf2_15e6d028",
+      "range": {
+        "startLine": 10,
+        "startChar": 41,
+        "endLine": 11,
+        "endChar": 32
+      },
+      "revId": "97a3e777f3d5e613ee8557ada62f0000d3a76812",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
