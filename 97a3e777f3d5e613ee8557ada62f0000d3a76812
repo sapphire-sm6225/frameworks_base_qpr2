@@ -46,6 +46,30 @@
       "revId": "97a3e777f3d5e613ee8557ada62f0000d3a76812",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4899bc14_bb4a2966",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-06-01T06:40:01Z",
+      "side": 1,
+      "message": "There is a small gap between the logs. Per offline discussed, may be add network id information into dump to help debugging.",
+      "parentUuid": "8d614a65_cb029217",
+      "range": {
+        "startLine": 10,
+        "startChar": 41,
+        "endLine": 11,
+        "endChar": 32
+      },
+      "revId": "97a3e777f3d5e613ee8557ada62f0000d3a76812",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
