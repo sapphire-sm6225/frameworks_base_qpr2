@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "545abbe7_cae55f72",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/TetheringNotificationUpdaterTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-04T09:37:49Z",
+      "side": 1,
+      "message": "Please add here a line that makes sure the intent is immutable.",
+      "range": {
+        "startLine": 163,
+        "startChar": 0,
+        "endLine": 163,
+        "endChar": 0
+      },
+      "revId": "20989eae79c5827530b6f2cdbd3a384be0d2124b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b96a3916_d2e048a9",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/TetheringNotificationUpdaterTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-04T09:37:49Z",
+      "side": 1,
+      "message": "Suggestion : this imbrication is a bit hard to follow. It\u0027s not too bad, but you can make it better. One option is to use apply instead :\n\n  val resolveInfo \u003d ResolveInfo().apply {\n    activityInfo \u003d ActivityInfo().apply {\n      name \u003d \"test\"\n      applicationInfo \u003d ApplicationInfo().apply {\n        packageName \u003d testSettingsPackageName\n      }\n    }\n  }\n\nAnother option is to name the arguments :\n\n  val resolveInfo \u003d ResolveInfo().also { resolveInfo -\u003e\n    resolveInfo.activityInfo \u003d ActivityInfo().apply { activityInfo -\u003e\n      activityInfo.name \u003d \"test\"\n      activityInfo.applicationInfo \u003d ApplicationInfo().apply { applicationInfo -\u003e\n        applicationInfo.packageName \u003d testSettingsPackageName\n      }\n    }\n  }\n\nOr you could go the DSL route, which has the most readable syntax but requires you to define three functions :\n\n  fun ResolveInfo(a: ResolveInfo.() -\u003e Unit) \u003d ResolveInfo().apply(a)\n  fun ActivityInfo(a: ActivityInfo.() -\u003e Unit) \u003d ActivityInfo().apply(a)\n  fun ApplicationInfo(a: ApplicationInfo.() -\u003e Unit) \u003d ApplicationInfo().apply(a)\n\n  val resolveInfo \u003d ResolveInfo {\n    activityInfo \u003d ActivityInfo {\n      name \u003d \"test\"\n      applicationInfo \u003d ApplicationInfo {\n        packageName \u003d testSettingsPackageName\n      }\n    }\n  }\n\n\nEither way is fine.",
+      "range": {
+        "startLine": 369,
+        "startChar": 40,
+        "endLine": 369,
+        "endChar": 44
+      },
+      "revId": "20989eae79c5827530b6f2cdbd3a384be0d2124b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
