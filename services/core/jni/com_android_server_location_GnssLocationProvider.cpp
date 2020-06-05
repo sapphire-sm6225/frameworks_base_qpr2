@@ -502,6 +502,23 @@ Return<void> GnssCallback::gnssSvStatusCb(const IGnssCallback::GnssSvStatus& svS
             carrierFreqArray);
 
     checkAndClearExceptionFromCallback(env, __FUNCTION__);
+
+    if (svidWithFlagArray) {
+        env->DeleteLocalRef(svidWithFlagArray);
+    }
+    if (cn0Array) {
+        env->DeleteLocalRef(cn0Array);
+    }
+    if (elevArray) {
+        env->DeleteLocalRef(elevArray);
+    }
+    if (azimArray) {
+        env->DeleteLocalRef(azimArray);
+    }
+    if (carrierFreqArray) {
+        env->DeleteLocalRef(carrierFreqArray);
+    }
+
     return Void();
 }
 
