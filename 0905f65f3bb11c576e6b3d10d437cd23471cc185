@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9cd4b3d6_366a5a07",
+        "filename": "services/net/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-06-09T02:48:34Z",
+      "side": 1,
+      "message": "Because of this comment I think this change is dangerous: if wifi uses the unstable version, we\u0027ll need to add jarjar rules for every new class when we add it to the aidl interface, which we will definitely forget.\n\nInstead, wifi should use a fixed version of the interface in all of its build rules, so they can bump it when they want and update their jarjar rules at that point.\n\nIs the conflict really there if wifi is jarjaring all the classes obtained from this dependency ?",
+      "range": {
+        "startLine": 46,
+        "startChar": 8,
+        "endLine": 47,
+        "endChar": 73
+      },
+      "revId": "0905f65f3bb11c576e6b3d10d437cd23471cc185",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
