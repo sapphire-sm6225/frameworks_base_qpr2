@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "110df789_9d4e62be",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfTetheringCoordinatorTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "final?",
+      "range": {
+        "startLine": 93,
+        "startChar": 4,
+        "endLine": 93,
+        "endChar": 11
+      },
+      "revId": "df13917e62b7dcead8f9e557ecc05ded5e7f2090",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a19c73f6_5ba7fda0",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfTetheringCoordinatorTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "nit: Is it possible we\u0027ll need to test singleStack upstream?\nIf so maybe add parameters for them and passed from caller?\nBut anyway if it is not used in this test we can do that when needed.",
+      "range": {
+        "startLine": 280,
+        "startChar": 33,
+        "endLine": 280,
+        "endChar": 56
+      },
+      "revId": "df13917e62b7dcead8f9e557ecc05ded5e7f2090",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

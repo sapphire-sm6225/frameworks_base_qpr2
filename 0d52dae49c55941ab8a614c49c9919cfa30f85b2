@@ -1,0 +1,372 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ddb5f9a9_2edc2dc7",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "nit testSetDataLimit maybe?",
+      "range": {
+        "startLine": 338,
+        "startChar": 16,
+        "endLine": 338,
+        "endChar": 37
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3a51661c_72917f41",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "nit: maybe just \"eth\" if we both agree it is well-known\nalso applies to other places.",
+      "range": {
+        "startLine": 343,
+        "startChar": 21,
+        "endLine": 343,
+        "endChar": 29
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2f3347fe_33d4b384",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "From the description, it seems upstream change and rule changes are independent events.\nCan fist rule change happen on non-upstream?\nIf so, what behavior is expected? set limit on non-upstream?\nIf not, maybe describe their relationship here?",
+      "range": {
+        "startLine": 361,
+        "startChar": 55,
+        "endLine": 361,
+        "endChar": 56
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6f330c63_3937e278",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "nit: go/avoidwe",
+      "range": {
+        "startLine": 361,
+        "startChar": 60,
+        "endLine": 361,
+        "endChar": 62
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f985c9d_37cf85cd",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "nit: is it better if we just say data limit?",
+      "range": {
+        "startLine": 364,
+        "startChar": 23,
+        "endLine": 364,
+        "endChar": 38
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "870fe6ca_e46ef808",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "nit: maybe final on these variables?",
+      "range": {
+        "startLine": 370,
+        "startChar": 8,
+        "endLine": 370,
+        "endChar": 26
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "47924a8d_829ddbf0",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "nit: go/avoidwe?",
+      "range": {
+        "startLine": 396,
+        "startChar": 73,
+        "endLine": 396,
+        "endChar": 75
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "361e88be_a16cdb41",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 400,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "question: Not sure why below case is necessary?\nIs it the same with first case except it is for mobile?",
+      "range": {
+        "startLine": 399,
+        "startChar": 8,
+        "endLine": 400,
+        "endChar": 18
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2cf764f5_ee6016b4",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "question: Is it possible that mobileRule added (by IpServerA) when there are still some rules for ethernet (by IpServerB)?\nIf so, do we need to test this case?",
+      "range": {
+        "startLine": 407,
+        "startChar": 20,
+        "endLine": 407,
+        "endChar": 40
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fa9d9e13_0895620c",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "Maybe also test invalid quota value?",
+      "range": {
+        "startLine": 420,
+        "startChar": 4,
+        "endLine": 420,
+        "endChar": 5
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fe224a2c_18089f10",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "1. question: Not sure what do we want to test in particular?\nIs it tetherOffloadRuleUpdate? maybe name it more specific?\n\n2. nit: it looks like the test is not related to data limit.\nmaybe use separate CL? Or update commit message?\nno strong opinion.",
+      "range": {
+        "startLine": 423,
+        "startChar": 16,
+        "endLine": 423,
+        "endChar": 37
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1c15ad47_f7ae951d",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "1. maybe add comment for this?\ngiven it is not used soon in subsequent lines.\n\n2. maybe move it to just above the line which uses it.",
+      "range": {
+        "startLine": 442,
+        "startChar": 0,
+        "endLine": 445,
+        "endChar": 87
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e4d6ccc6_3a0eb6fa",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "1. IIUC this does not really update rules but only declare them, right?",
+      "range": {
+        "startLine": 458,
+        "startChar": 7,
+        "endLine": 458,
+        "endChar": 86
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "138d0e53_be1a26ea",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "It would confuse people who don\u0027t know the rules will be generated by call of tetherOffloadRuleUpdate.\nSince you only declare them, and suddenly you can verify this without any set or add.\nMaybe add some comments somewhere?",
+      "range": {
+        "startLine": 467,
+        "startChar": 7,
+        "endLine": 467,
+        "endChar": 73
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1695f27f_12eaf30c",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "nit: Do we have specific test case for this?\nSince this is testTetherOffloadRule, maybe verify numbers is not what our focus here?",
+      "range": {
+        "startLine": 481,
+        "startChar": 7,
+        "endLine": 488,
+        "endChar": 87
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "60dd99c7_63f68365",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-09T09:19:44Z",
+      "side": 1,
+      "message": "Maybe not in this CL, do we want to test when the service polls the stats, the coordinator will give correct response ?",
+      "range": {
+        "startLine": 489,
+        "startChar": 4,
+        "endLine": 489,
+        "endChar": 5
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
