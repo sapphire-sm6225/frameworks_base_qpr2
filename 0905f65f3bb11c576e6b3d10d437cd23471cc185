@@ -22,6 +22,30 @@
       "revId": "0905f65f3bb11c576e6b3d10d437cd23471cc185",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "34f31516_937bbd6b",
+        "filename": "services/net/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2020-06-09T09:10:24Z",
+      "side": 1,
+      "message": "Ok. Perhaps then https://googleplex-android-review.git.corp.google.com/c/platform/frameworks/opt/net/wifi/+/11802008 would be the correct fix for this.",
+      "parentUuid": "9cd4b3d6_366a5a07",
+      "range": {
+        "startLine": 46,
+        "startChar": 8,
+        "endLine": 47,
+        "endChar": 73
+      },
+      "revId": "0905f65f3bb11c576e6b3d10d437cd23471cc185",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
