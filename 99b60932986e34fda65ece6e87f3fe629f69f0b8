@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b1172edd_3b831014",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-11T16:15:12Z",
+      "side": 1,
+      "message": "This code duplication isn\u0027t great.\n\nIt looks like a fair percentage of the code in this test is code that is already in IpServerTest. Instead of duplicating this code here, I wonder if it would be less code duplication to move these test cases to IpServerTest?\n\nIpServerTest already does some of the things we have here (add/remove neighbours, change upstream, call addUpstreamNameToLookupTable, etc.). So we could simply add a few more expectations to it (e.g., test that when the first rule is added, a limit is set). We could get a pointer to the stats provider in the BpfCoordinator by mocking NetworkStatsManager and using an ArgumentCaptor to capture the provider.\n\nThen, once we move the IpNeighborMonitor and neighbour event parsing code to BpfCoordinator, we can move the tests to BpfCoordinatorTest as well.",
+      "range": {
+        "startLine": 272,
+        "startChar": 0,
+        "endLine": 305,
+        "endChar": 0
+      },
+      "revId": "99b60932986e34fda65ece6e87f3fe629f69f0b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ee928c18_a36c8c32",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-06-11T16:15:12Z",
+      "side": 1,
+      "message": "Can you also test a \"normal\" value? Like 1048576000?",
+      "range": {
+        "startLine": 338,
+        "startChar": 45,
+        "endLine": 338,
+        "endChar": 63
+      },
+      "revId": "99b60932986e34fda65ece6e87f3fe629f69f0b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
