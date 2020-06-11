@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5f4290ed_47d23fe6",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ddb5f9a9_2edc2dc7",
+      "range": {
+        "startLine": 338,
+        "startChar": 16,
+        "endLine": 338,
+        "endChar": 37
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a51661c_72917f41",
         "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
         "patchSetId": 11
@@ -45,6 +69,30 @@
       "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "533ac2de_b3ed5765",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3a51661c_72917f41",
+      "range": {
+        "startLine": 343,
+        "startChar": 21,
+        "endLine": 343,
+        "endChar": 29
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -94,6 +142,54 @@
     },
     {
       "key": {
+        "uuid": "3e940c9b_109d62bb",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Removed them all because we don\u0027t test the upstream changed case anymore. As your comment at L.400",
+      "parentUuid": "2f3347fe_33d4b384",
+      "range": {
+        "startLine": 361,
+        "startChar": 55,
+        "endLine": 361,
+        "endChar": 56
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ceeda5a5_60330c4c",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Removed all description as previous comment",
+      "parentUuid": "6f330c63_3937e278",
+      "range": {
+        "startLine": 361,
+        "startChar": 60,
+        "endLine": 361,
+        "endChar": 62
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3f985c9d_37cf85cd",
         "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
         "patchSetId": 11
@@ -114,6 +210,30 @@
       "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4d8b43c9_cbaf1486",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3f985c9d_37cf85cd",
+      "range": {
+        "startLine": 364,
+        "startChar": 23,
+        "endLine": 364,
+        "endChar": 38
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "822ce0b0_b1e642ae",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "870fe6ca_e46ef808",
+      "range": {
+        "startLine": 370,
+        "startChar": 8,
+        "endLine": 370,
+        "endChar": 26
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "47924a8d_829ddbf0",
         "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
         "patchSetId": 11
@@ -160,6 +304,30 @@
       "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1cc7400d_d3a6683c",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "47924a8d_829ddbf0",
+      "range": {
+        "startLine": 396,
+        "startChar": 73,
+        "endLine": 396,
+        "endChar": 75
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -186,6 +354,30 @@
     },
     {
       "key": {
+        "uuid": "c203878a_8ececc5f",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 400,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Removed.\n\nOnce the coordinator doesn\u0027t listen the upstream change event, this is not required anymore.",
+      "parentUuid": "361e88be_a16cdb41",
+      "range": {
+        "startLine": 399,
+        "startChar": 8,
+        "endLine": 400,
+        "endChar": 18
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2cf764f5_ee6016b4",
         "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
         "patchSetId": 11
@@ -197,6 +389,30 @@
       "writtenOn": "2020-06-09T09:19:44Z",
       "side": 1,
       "message": "question: Is it possible that mobileRule added (by IpServerA) when there are still some rules for ethernet (by IpServerB)?\nIf so, do we need to test this case?",
+      "range": {
+        "startLine": 407,
+        "startChar": 20,
+        "endLine": 407,
+        "endChar": 40
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "771a0750_3085ce79",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Yes, add a TODO. This should be tested.\n\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/1311659/11..12/packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java#34",
+      "parentUuid": "2cf764f5_ee6016b4",
       "range": {
         "startLine": 407,
         "startChar": 20,
@@ -232,6 +448,30 @@
     },
     {
       "key": {
+        "uuid": "61c7da59_e703dd53",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Added. Thanks for your advice.",
+      "parentUuid": "fa9d9e13_0895620c",
+      "range": {
+        "startLine": 420,
+        "startChar": 4,
+        "endLine": 420,
+        "endChar": 5
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fe224a2c_18089f10",
         "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
         "patchSetId": 11
@@ -252,6 +492,30 @@
       "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cbd94004_14dd96f8",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "1. rename to testTetherOffloadRuleUpdateAndClear\n2. commit message has updated",
+      "parentUuid": "fe224a2c_18089f10",
+      "range": {
+        "startLine": 423,
+        "startChar": 16,
+        "endLine": 423,
+        "endChar": 37
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -278,6 +542,30 @@
     },
     {
       "key": {
+        "uuid": "8cb2e8a9_d290f2ac",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Move them to where uses.",
+      "parentUuid": "1c15ad47_f7ae951d",
+      "range": {
+        "startLine": 442,
+        "startChar": 0,
+        "endLine": 445,
+        "endChar": 87
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e4d6ccc6_3a0eb6fa",
         "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
         "patchSetId": 11
@@ -298,6 +586,30 @@
       "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "862c1850_23f489c7",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Yes, L.458 is a subtitle for L.459 - L.471",
+      "parentUuid": "e4d6ccc6_3a0eb6fa",
+      "range": {
+        "startLine": 458,
+        "startChar": 7,
+        "endLine": 458,
+        "endChar": 86
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -324,6 +636,30 @@
     },
     {
       "key": {
+        "uuid": "5ca44c47_b6e14083",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Add comments for that.",
+      "parentUuid": "138d0e53_be1a26ea",
+      "range": {
+        "startLine": 467,
+        "startChar": 7,
+        "endLine": 467,
+        "endChar": 73
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1695f27f_12eaf30c",
         "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
         "patchSetId": 11
@@ -347,6 +683,30 @@
     },
     {
       "key": {
+        "uuid": "094ca251_e79d4fe3",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "these are used for tetherOffloadGetAndClearStats. We have to make sure the last stats are received after clearing rules.",
+      "parentUuid": "1695f27f_12eaf30c",
+      "range": {
+        "startLine": 481,
+        "startChar": 7,
+        "endLine": 488,
+        "endChar": 87
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "60dd99c7_63f68365",
         "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
         "patchSetId": 11
@@ -358,6 +718,30 @@
       "writtenOn": "2020-06-09T09:19:44Z",
       "side": 1,
       "message": "Maybe not in this CL, do we want to test when the service polls the stats, the coordinator will give correct response ?",
+      "range": {
+        "startLine": 489,
+        "startChar": 4,
+        "endLine": 489,
+        "endChar": 5
+      },
+      "revId": "0d52dae49c55941ab8a614c49c9919cfa30f85b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "28793baa_ae01e813",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Per talked, use pushTetherStats as what OffloadControllerTest does.\n\nhttps://android.googlesource.com/platform/frameworks/base/+/3baefca8fe92f203c92deb7b8437bdc736072769/packages/Tethering/tests/unit/src/com/android/networkstack/tethering/OffloadControllerTest.java#506\npublic class OffloadControllerTest {\n..\n        mTetherStatsProvider.pushTetherStats();\n..\n        mTetherStatsProviderCb.expectNotifyStatsUpdated(expectedIfaceStatsDiff,\n                expectedUidStatsDiff);\n\n\nCurrently, onRequestStatsUpdate calls pushTetherStats directly and only onRequestStatsUpdate calls pushTetherStats.\n        public void onRequestStatsUpdate(int token) {\n            mHandler.post(() -\u003e pushTetherStats());\n\nAs you said, calling onRequestStatsUpdate and calling pushTetherStats have different meaning. One for poll from the service and one for poll from the provider. In BpfCoordinator, they are probably similar. Please share your thought for which one you preferred in this case.",
+      "parentUuid": "60dd99c7_63f68365",
       "range": {
         "startLine": 489,
         "startChar": 4,

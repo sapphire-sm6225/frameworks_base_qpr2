@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f3662e49_691671fd",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfTetheringCoordinatorTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "mInterfaceIndices is removed.",
+      "parentUuid": "110df789_9d4e62be",
+      "range": {
+        "startLine": 93,
+        "startChar": 4,
+        "endLine": 93,
+        "endChar": 11
+      },
+      "revId": "df13917e62b7dcead8f9e557ecc05ded5e7f2090",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a19c73f6_5ba7fda0",
         "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfTetheringCoordinatorTest.java",
         "patchSetId": 6
@@ -45,6 +69,30 @@
       "revId": "df13917e62b7dcead8f9e557ecc05ded5e7f2090",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c6488fd5_a9fd4b29",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfTetheringCoordinatorTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-11T13:10:35Z",
+      "side": 1,
+      "message": "Removed. We don\u0027t need this anymore.",
+      "parentUuid": "a19c73f6_5ba7fda0",
+      "range": {
+        "startLine": 280,
+        "startChar": 33,
+        "endLine": 280,
+        "endChar": 56
+      },
+      "revId": "df13917e62b7dcead8f9e557ecc05ded5e7f2090",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
