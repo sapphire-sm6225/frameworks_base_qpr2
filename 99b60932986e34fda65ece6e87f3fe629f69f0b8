@@ -93,6 +93,29 @@
       "revId": "99b60932986e34fda65ece6e87f3fe629f69f0b8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "08a06384_a2168a87",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-12T07:22:38Z",
+      "side": 1,
+      "message": "IIUC you can use assertThrows?\nhttps://source.corp.google.com/aosp-master/frameworks/base/tests/net/java/com/android/server/ConnectivityServiceTest.java;l\u003d2488?q\u003dassertThrows%20file:java\u0026sq\u003dpackage:aosp-master",
+      "range": {
+        "startLine": 348,
+        "startChar": 9,
+        "endLine": 355,
+        "endChar": 9
+      },
+      "revId": "99b60932986e34fda65ece6e87f3fe629f69f0b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
