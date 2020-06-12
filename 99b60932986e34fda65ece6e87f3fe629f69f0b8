@@ -140,6 +140,30 @@
       "revId": "99b60932986e34fda65ece6e87f3fe629f69f0b8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cb0bb0e3_91122049",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-06-12T10:33:11Z",
+      "side": 1,
+      "message": "I think it should be find to only check type.\nSince there is only 1 place that generate this error.\nAlso, it will be very annoying to modify test whenever modify test I think.",
+      "parentUuid": "3dd9d958_42502c6c",
+      "range": {
+        "startLine": 348,
+        "startChar": 9,
+        "endLine": 355,
+        "endChar": 9
+      },
+      "revId": "99b60932986e34fda65ece6e87f3fe629f69f0b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
