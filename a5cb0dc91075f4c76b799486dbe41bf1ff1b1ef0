@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "eaeb2779_1f98bc5a",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6821,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-06-12T10:17:16Z",
+      "side": 1,
+      "message": "Got it. Move the register() inline for both.",
+      "parentUuid": "839475d7_76b6bfc8",
+      "range": {
+        "startLine": 6815,
+        "startChar": 8,
+        "endLine": 6821,
+        "endChar": 9
+      },
+      "revId": "a5cb0dc91075f4c76b799486dbe41bf1ff1b1ef0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0277c33c_d2d57659",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "c9dca6aa_278bc09d",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6825,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-06-12T10:17:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0277c33c_d2d57659",
+      "range": {
+        "startLine": 6825,
+        "startChar": 56,
+        "endLine": 6825,
+        "endChar": 76
+      },
+      "revId": "a5cb0dc91075f4c76b799486dbe41bf1ff1b1ef0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "550b8edc_9a652976",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 1
@@ -68,6 +116,30 @@
       "revId": "a5cb0dc91075f4c76b799486dbe41bf1ff1b1ef0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8145bcc3_7f40cd44",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6834,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-06-12T10:17:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "550b8edc_9a652976",
+      "range": {
+        "startLine": 6834,
+        "startChar": 56,
+        "endLine": 6834,
+        "endChar": 76
+      },
+      "revId": "a5cb0dc91075f4c76b799486dbe41bf1ff1b1ef0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
