@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d0236da6_96fe3146",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-12T06:22:17Z",
+      "side": 1,
+      "message": "Your are right.\n\nI believe that this really needs to refactor. After aosp/1302436 changed (adding/removing rules), these test codes becomes out of date. Due to the limited time to release, keep this for basic functionality test first. I will refactor it after this release stage.\n\nThanks for your very detailed description for how to implement. This code duplication is really ugly. :(",
+      "parentUuid": "b1172edd_3b831014",
+      "range": {
+        "startLine": 272,
+        "startChar": 0,
+        "endLine": 305,
+        "endChar": 0
+      },
+      "revId": "99b60932986e34fda65ece6e87f3fe629f69f0b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ee928c18_a36c8c32",
         "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
         "patchSetId": 12
@@ -36,6 +60,30 @@
       "writtenOn": "2020-06-11T16:15:12Z",
       "side": 1,
       "message": "Can you also test a \"normal\" value? Like 1048576000?",
+      "range": {
+        "startLine": 338,
+        "startChar": 45,
+        "endLine": 338,
+        "endChar": 63
+      },
+      "revId": "99b60932986e34fda65ece6e87f3fe629f69f0b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fe8e26ae_03410579",
+        "filename": "packages/Tethering/tests/unit/src/com/android/networkstack/tethering/BpfCoordinatorTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1348424
+      },
+      "writtenOn": "2020-06-12T06:22:17Z",
+      "side": 1,
+      "message": "Yes, I will add 1048576000 (1gb) on aosp/1313802. That is the next commit which touch BpfCoordinatorTest.java in the tether offload commit stack.",
+      "parentUuid": "ee928c18_a36c8c32",
       "range": {
         "startLine": 338,
         "startChar": 45,
