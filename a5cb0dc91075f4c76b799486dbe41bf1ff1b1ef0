@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "839475d7_76b6bfc8",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6821,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-12T09:01:56Z",
+      "side": 1,
+      "message": "Is this really useful ?\nGenerally we don\u0027t think calling register() in the constructor of NetworkAgent is a good idea and we\u0027ve moved the production implementation away from it. Sure it\u0027s just a test, but it\u0027s not like it\u0027s saving you any code here, and it might give the wrong signal to readers of this code. Here you\u0027re only creating 2 agents, so I don\u0027t think calling register() inline for both is bad. If you think you want to factorize, I think a helper static function is a better idea than a constructor.",
+      "range": {
+        "startLine": 6815,
+        "startChar": 8,
+        "endLine": 6821,
+        "endChar": 9
+      },
+      "revId": "a5cb0dc91075f4c76b799486dbe41bf1ff1b1ef0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0277c33c_d2d57659",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6825,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-12T09:01:56Z",
+      "side": 1,
+      "message": "Instead of having a captor to check it\u0027s null, let\u0027s just use the isNull() matcher",
+      "range": {
+        "startLine": 6825,
+        "startChar": 56,
+        "endLine": 6825,
+        "endChar": 76
+      },
+      "revId": "a5cb0dc91075f4c76b799486dbe41bf1ff1b1ef0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "550b8edc_9a652976",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6834,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-12T09:01:56Z",
+      "side": 1,
+      "message": "Likewise, let\u0027s just say eq(\"legacyinfo\")",
+      "range": {
+        "startLine": 6834,
+        "startChar": 56,
+        "endLine": 6834,
+        "endChar": 76
+      },
+      "revId": "a5cb0dc91075f4c76b799486dbe41bf1ff1b1ef0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
