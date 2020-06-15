@@ -137,6 +137,7 @@ import android.content.pm.PackageManager;
 import android.content.pm.UserInfo;
 import android.content.res.Resources;
 import android.location.LocationManager;
+import android.net.CaptivePortal;
 import android.net.CaptivePortalData;
 import android.net.ConnectionInfo;
 import android.net.ConnectivityManager;
@@ -592,6 +593,7 @@ public class ConnectivityServiceTest {
         private int mNmValidationResult = VALIDATION_RESULT_INVALID;
         private int mProbesCompleted;
         private int mProbesSucceeded;
+        private int mDisconnectedNum;
         private String mNmValidationRedirectUrl = null;
         private boolean mNmProvNotificationRequested = false;
 
@@ -626,6 +628,7 @@ public class ConnectivityServiceTest {
             };
 
             doAnswer(validateAnswer).when(mNetworkMonitor).notifyNetworkConnected(any(), any());
+            doAnswer(inv -> mDisconnectedNum++).when(mNetworkMonitor).notifyNetworkDisconnected();
             doAnswer(validateAnswer).when(mNetworkMonitor).forceReevaluation(anyInt());
 
             final ArgumentCaptor<Network> nmNetworkCaptor = ArgumentCaptor.forClass(Network.class);
@@ -842,6 +845,10 @@ public class ConnectivityServiceTest {
             p.detectionMethod = DATA_STALL_DETECTION_METHOD;
             p.timestampMillis = DATA_STALL_TIMESTAMP;
             mNmCallbacks.notifyDataStallSuspected(p);
+        }
+
+        public int getDisconnectedNum() throws Exception {
+            return mDisconnectedNum;
         }
     }
 
@@ -7408,5 +7415,45 @@ public class ConnectivityServiceTest {
 
 
         mCm.unregisterNetworkCallback(networkCallback);
+    }
+
+    @Test
+    public void testIgnoreNetworkAndDuplicatedDisconnect() throws Exception {
+        // Bring up wifi.
+        mWiFiNetworkAgent = new TestNetworkAgentWrapper(TRANSPORT_WIFI);
+        final ConditionVariable cv = registerConnectivityBroadcast(1);
+        mWiFiNetworkAgent.connect(false);
+        waitFor(cv);
+        verifyActiveNetwork(TRANSPORT_WIFI);
+        // Start CaptivePortalLoginActivity.
+        final Network network = mWiFiNetworkAgent.getNetwork();
+        final Bundle bundle = new Bundle();
+        mServiceContext.setPermission(NetworkStack.PERMISSION_MAINLINE_NETWORK_STACK,
+                PERMISSION_GRANTED);
+        mService.startCaptivePortalAppInternal(network, bundle);
+        final int timeout = 5_000;
+        // Get the intent and verify the extra.
+        final Intent intent = mServiceContext.expectStartActivityIntent(timeout);
+        assertNotNull(intent.getParcelableExtra(ConnectivityManager.EXTRA_CAPTIVE_PORTAL));
+        assertTrue(intent.getParcelableExtra(
+                ConnectivityManager.EXTRA_CAPTIVE_PORTAL) instanceof CaptivePortal);
+        // Get the CaptivePortal and call CaptivePortal#ignoreNetwork() to disconnect the wifi.
+        final CaptivePortal captivePortal = intent.getParcelableExtra(
+                ConnectivityManager.EXTRA_CAPTIVE_PORTAL);
+        // Block the mCsHandlerThread and let the messages queue in the queue.
+        final ConditionVariable conditionVariable = new ConditionVariable();
+        mCsHandlerThread.getThreadHandler().post(() -> conditionVariable.block());
+        mWiFiNetworkAgent.disconnect();
+        captivePortal.ignoreNetwork();
+        conditionVariable.open();
+        waitForIdle();
+        // ConnectivityService#disconnectAndDestroyNetwork() will call
+        // NetworkNotificationManager#clearNotification(), so verify clearNotification can confirm
+        // that the disconnectAndDestroyNetwork() has been called or not.
+        // For duplicated disconnect, the disconnectAndDestroyNetwork() should be called once
+        // because if someone has called AsyncChannel.disconnect(), the mSrcHandler of AsyncChannel
+        // will be reset which makes the other one which calls AsyncChannel.disconnect() cannot
+        // send CMD_CHANNEL_DISCONNECTED back to ConnectivityService.
+        assertEquals(1, mWiFiNetworkAgent.getDisconnectedNum());
     }
 }
