@@ -1,0 +1,211 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "899508b4_36841848",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-22T05:15:56Z",
+      "side": 1,
+      "message": "I think you probably want to have a more expansive description of how this represents the permission and what values can go in there.",
+      "range": {
+        "startLine": 133,
+        "startChar": 42,
+        "endLine": 133,
+        "endChar": 43
+      },
+      "revId": "7d2cd92f436c7a051e59d71596e97b07d76313a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6d739775_aae69b4e",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-22T05:15:56Z",
+      "side": 1,
+      "message": "Can we make this a pure immutable data class ? This will help in RFPM07 and beyond ; it will cause some more memory allocations but that\u0027s probably okay (especially if you switch to SparseArray\u003c\u003e because HashMap is very allocation heavy for this).",
+      "range": {
+        "startLine": 147,
+        "startChar": 20,
+        "endLine": 147,
+        "endChar": 38
+      },
+      "revId": "7d2cd92f436c7a051e59d71596e97b07d76313a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7338e4ce_45083b05",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-22T05:15:56Z",
+      "side": 1,
+      "message": "It\u0027s a bit surprising we have add but not remove. Maybe it\u0027s fine if you never need it I guess.",
+      "range": {
+        "startLine": 152,
+        "startChar": 20,
+        "endLine": 152,
+        "endChar": 23
+      },
+      "revId": "7d2cd92f436c7a051e59d71596e97b07d76313a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ae0fc6b3_2748e92b",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-22T05:15:56Z",
+      "side": 1,
+      "message": "This seems strange ; if I ask whether a UID has the permission \"NONE\", then I should get \"yes\" because all UIDs have permission to do nothing",
+      "range": {
+        "startLine": 163,
+        "startChar": 16,
+        "endLine": 163,
+        "endChar": 46
+      },
+      "revId": "7d2cd92f436c7a051e59d71596e97b07d76313a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "30458fc7_989f3a81",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-22T05:15:56Z",
+      "side": 1,
+      "message": "The sparse array was a lot more economical. Can you use SparseArray\u003cUidNetdPermissionInfo\u003e ?",
+      "range": {
+        "startLine": 202,
+        "startChar": 8,
+        "endLine": 202,
+        "endChar": 44
+      },
+      "revId": "7d2cd92f436c7a051e59d71596e97b07d76313a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "65d7fc8c_3e28d934",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-22T05:15:56Z",
+      "side": 1,
+      "message": "While you\u0027re here make this final",
+      "range": {
+        "startLine": 228,
+        "startChar": 12,
+        "endLine": 228,
+        "endChar": 15
+      },
+      "revId": "7d2cd92f436c7a051e59d71596e97b07d76313a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "59a0e2a8_6c59432b",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-22T05:15:56Z",
+      "side": 1,
+      "message": "\"other\" is not appropriate any more. Either rename or inline",
+      "range": {
+        "startLine": 228,
+        "startChar": 16,
+        "endLine": 228,
+        "endChar": 21
+      },
+      "revId": "7d2cd92f436c7a051e59d71596e97b07d76313a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b2293317_37e546ba",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 669,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-22T05:15:56Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 669,
+        "startChar": 8,
+        "endLine": 669,
+        "endChar": 11
+      },
+      "revId": "7d2cd92f436c7a051e59d71596e97b07d76313a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "36da6c25_748c3c53",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 684,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-06-22T05:15:56Z",
+      "side": 1,
+      "message": "Likewise, let\u0027s make this a SparseArray\u003c\u003e",
+      "range": {
+        "startLine": 684,
+        "startChar": 44,
+        "endLine": 684,
+        "endChar": 47
+      },
+      "revId": "7d2cd92f436c7a051e59d71596e97b07d76313a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
