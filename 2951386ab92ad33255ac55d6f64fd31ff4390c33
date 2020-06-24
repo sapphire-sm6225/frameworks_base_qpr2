@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2cb2ec57_446007d6",
+        "filename": "core/java/android/bluetooth/BluetoothMapClient.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1126163
+      },
+      "writtenOn": "2020-06-24T16:50:31Z",
+      "side": 1,
+      "message": "should have a @RequiresPermission annotation. Probably READ_SMS.",
+      "range": {
+        "startLine": 456,
+        "startChar": 19,
+        "endLine": 456,
+        "endChar": 35
+      },
+      "revId": "2951386ab92ad33255ac55d6f64fd31ff4390c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
