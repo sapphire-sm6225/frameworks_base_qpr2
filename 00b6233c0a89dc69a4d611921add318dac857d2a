@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b8855512_25b185d3",
+        "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-06-25T20:19:01Z",
+      "side": 1,
+      "message": "I believe this should also have android:sharedUserId\u003d\"android.uid.networkstack\"",
+      "revId": "00b6233c0a89dc69a4d611921add318dac857d2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
