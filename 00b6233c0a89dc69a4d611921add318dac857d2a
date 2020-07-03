@@ -16,6 +16,24 @@
       "revId": "00b6233c0a89dc69a4d611921add318dac857d2a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5fdca026_c6e99fda",
+        "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-03T07:42:30Z",
+      "side": 1,
+      "message": "Could you explain more why this test need to shared the same uid as network stack ? My idea is that individually give this test necessary permissions(e.g. CAP_NET_ADMIN) instead of all of permission of network stack(if shared the same uid with network stack, this test would have all permissions networkstack have).",
+      "parentUuid": "b8855512_25b185d3",
+      "revId": "00b6233c0a89dc69a4d611921add318dac857d2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
