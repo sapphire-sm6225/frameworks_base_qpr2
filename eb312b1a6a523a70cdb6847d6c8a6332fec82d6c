@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "b910662b_e4b7db64",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1381966
+      },
+      "writtenOn": "2020-07-06T13:10:57Z",
+      "side": 1,
+      "message": "Is it possible to add a bug id here? Thanks.",
+      "revId": "eb312b1a6a523a70cdb6847d6c8a6332fec82d6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d057e866_dc176d72",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 2
