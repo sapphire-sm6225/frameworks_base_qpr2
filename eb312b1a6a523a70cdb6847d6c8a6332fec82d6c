@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d057e866_dc176d72",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060841
+      },
+      "writtenOn": "2020-07-06T12:56:54Z",
+      "side": 1,
+      "message": "Thanks Wang.\n\nI don\u0027t have +2, so I\u0027ll leave it to Joanne/TYM.",
+      "revId": "eb312b1a6a523a70cdb6847d6c8a6332fec82d6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
