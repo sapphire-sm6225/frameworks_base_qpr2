@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e938b38f_c25a8ea5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1381966
+      },
+      "writtenOn": "2020-07-07T08:57:22Z",
+      "side": 1,
+      "message": "There are some already failed tests which causes presubmit fail.\nFeel free to \"Bypass-presubmit +1\" and then submit the change if needed.",
+      "revId": "11bd793f2c725e7e66a15468817467293b92e6de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
