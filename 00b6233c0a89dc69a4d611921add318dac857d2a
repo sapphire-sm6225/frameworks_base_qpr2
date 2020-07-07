@@ -34,6 +34,24 @@
       "revId": "00b6233c0a89dc69a4d611921add318dac857d2a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "009cd238_c2f9d1e3",
+        "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-07-07T18:44:33Z",
+      "side": 1,
+      "message": "Networkstack UID was used for testing. Main issue is it needs to be associated with a UID with those permissions.",
+      "parentUuid": "5fdca026_c6e99fda",
+      "revId": "00b6233c0a89dc69a4d611921add318dac857d2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
