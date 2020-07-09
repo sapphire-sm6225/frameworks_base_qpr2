@@ -52,6 +52,24 @@
       "revId": "00b6233c0a89dc69a4d611921add318dac857d2a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d846356b_139457bb",
+        "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-09T07:55:01Z",
+      "side": 1,
+      "message": "Ohh, I see. Done. Thank you.",
+      "parentUuid": "009cd238_c2f9d1e3",
+      "revId": "00b6233c0a89dc69a4d611921add318dac857d2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
