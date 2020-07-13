@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c1df1d80_bc399aba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1110792
+      },
+      "writtenOn": "2020-07-13T23:53:31Z",
+      "side": 1,
+      "message": "Checking on the failure. Looks like internal infra issue, will update once have more details.",
+      "revId": "bc5eaa9e36e7414fd63445f0f83d0f804bdca534",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
