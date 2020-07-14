@@ -1,0 +1,211 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f35d0aa4_5e5fac9c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:05Z",
+      "side": 1,
+      "message": "Is that desirable? It is arguably better for those tests to stay only in TetheringIntegrationTests because TetheringIntegrationTests does not require any special permissions and so can run on all devices. Remi, any thoughts?",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 23
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d5c2ef5f_e6b50016",
+        "filename": "packages/Tethering/tests/integration/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:05Z",
+      "side": 1,
+      "message": "privileged",
+      "range": {
+        "startLine": 49,
+        "startChar": 52,
+        "endLine": 49,
+        "endChar": 61
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "da8892f2_0cc30b5a",
+        "filename": "packages/Tethering/tests/privilege/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:05Z",
+      "side": 1,
+      "message": "Privileged",
+      "range": {
+        "startLine": 18,
+        "startChar": 20,
+        "endLine": 18,
+        "endChar": 29
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c3e83f0d_51dd0bdc",
+        "filename": "packages/Tethering/tests/privilege/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:05Z",
+      "side": 1,
+      "message": "Should this be general-tests instead, so we can run these tests as part of mainline presubmit?",
+      "range": {
+        "startLine": 26,
+        "startChar": 9,
+        "endLine": 26,
+        "endChar": 21
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "85e07815_68ddc4c6",
+        "filename": "packages/Tethering/tests/privilege/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:05Z",
+      "side": 1,
+      "message": "This pulls in all of Tethering/tests/integration. I think that means it will run all the tethering integration tests as well. Currently that includes only EthernetTetheringTest, but still, it seems incorrect.",
+      "range": {
+        "startLine": 30,
+        "startChar": 9,
+        "endLine": 30,
+        "endChar": 37
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "40490e78_174782a5",
+        "filename": "packages/Tethering/tests/privilege/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:05Z",
+      "side": 1,
+      "message": "Do we actually need these?",
+      "range": {
+        "startLine": 32,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 6
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "394c90ce_c7fbaa4f",
+        "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:05Z",
+      "side": 1,
+      "message": "privileged",
+      "range": {
+        "startLine": 17,
+        "startChar": 60,
+        "endLine": 17,
+        "endChar": 69
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5e3b74f3_1f950d28",
+        "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:05Z",
+      "side": 1,
+      "message": "privileged",
+      "range": {
+        "startLine": 29,
+        "startChar": 72,
+        "endLine": 29,
+        "endChar": 81
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0e0e4261_a32a9834",
+        "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-07-14T16:58:05Z",
+      "side": 1,
+      "message": "privileged",
+      "range": {
+        "startLine": 30,
+        "startChar": 33,
+        "endLine": 30,
+        "endChar": 42
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
