@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "185520d4_86d2f2d1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-07-15T01:40:34Z",
+      "side": 1,
+      "message": "I would also prefer not to move these tests as it\u0027s a big advantage to be able to run them on any device (including OEM devices) given that they don\u0027t need the signature permissions.\nJust adding the tests to this suite too would work but that seems unnecessary",
+      "parentUuid": "f35d0aa4_5e5fac9c",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 23
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d5c2ef5f_e6b50016",
         "filename": "packages/Tethering/tests/integration/Android.bp",
         "patchSetId": 5
@@ -117,6 +141,30 @@
     },
     {
       "key": {
+        "uuid": "5dfefb45_0dd5f079",
+        "filename": "packages/Tethering/tests/privilege/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-07-15T01:40:34Z",
+      "side": 1,
+      "message": "That seems unnecessary to me too; is there a reason we\u0027d want the integration tests to also be run in this suite ?",
+      "parentUuid": "85e07815_68ddc4c6",
+      "range": {
+        "startLine": 30,
+        "startChar": 9,
+        "endLine": 30,
+        "endChar": 37
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "40490e78_174782a5",
         "filename": "packages/Tethering/tests/privilege/Android.bp",
         "patchSetId": 5
@@ -156,6 +204,29 @@
         "startChar": 60,
         "endLine": 17,
         "endChar": 69
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d79f0f1d_cafaeb73",
+        "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-07-15T01:40:34Z",
+      "side": 1,
+      "message": "In addition to the linter: this should probably be \"is\"",
+      "range": {
+        "startLine": 23,
+        "startChar": 18,
+        "endLine": 23,
+        "endChar": 20
       },
       "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
