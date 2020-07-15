@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c6c9e9e3_72283fc3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1203633
+      },
+      "writtenOn": "2020-07-15T18:22:32Z",
+      "side": 1,
+      "message": "New directory is missing an \u0027e\u0027 privileg*d",
+      "revId": "4c11d2a21c13b2a29c0023cab835184325b83f4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
