@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "ff9222dc_1e41b0ab",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-15T03:50:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "185520d4_86d2f2d1",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 23
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d5c2ef5f_e6b50016",
         "filename": "packages/Tethering/tests/integration/Android.bp",
         "patchSetId": 5
@@ -69,6 +93,30 @@
       "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b4818861_f731dfba",
+        "filename": "packages/Tethering/tests/integration/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-15T03:50:28Z",
+      "side": 1,
+      "message": "Just remove this visibility because integration test do not need to run in privileged test.",
+      "parentUuid": "d5c2ef5f_e6b50016",
+      "range": {
+        "startLine": 49,
+        "startChar": 52,
+        "endLine": 49,
+        "endChar": 61
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -95,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "2895570c_6c561efd",
+        "filename": "packages/Tethering/tests/privilege/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-15T03:50:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da8892f2_0cc30b5a",
+      "range": {
+        "startLine": 18,
+        "startChar": 20,
+        "endLine": 18,
+        "endChar": 29
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c3e83f0d_51dd0bdc",
         "filename": "packages/Tethering/tests/privilege/Android.bp",
         "patchSetId": 5
@@ -115,6 +187,30 @@
       "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bfddb28c_9e3b43f6",
+        "filename": "packages/Tethering/tests/privilege/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-15T03:50:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c3e83f0d_51dd0bdc",
+      "range": {
+        "startLine": 26,
+        "startChar": 9,
+        "endLine": 26,
+        "endChar": 21
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -165,6 +261,30 @@
     },
     {
       "key": {
+        "uuid": "81dc5528_11856e97",
+        "filename": "packages/Tethering/tests/privilege/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-15T03:50:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5dfefb45_0dd5f079",
+      "range": {
+        "startLine": 30,
+        "startChar": 9,
+        "endLine": 30,
+        "endChar": 37
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "40490e78_174782a5",
         "filename": "packages/Tethering/tests/privilege/Android.bp",
         "patchSetId": 5
@@ -185,6 +305,30 @@
       "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c0da6262_e47c7b85",
+        "filename": "packages/Tethering/tests/privilege/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-15T03:50:28Z",
+      "side": 1,
+      "message": "Removed, this is depend on whether we need TetheringIntegrationTestsLib.",
+      "parentUuid": "40490e78_174782a5",
+      "range": {
+        "startLine": 32,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 6
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -211,6 +355,30 @@
     },
     {
       "key": {
+        "uuid": "4d3968eb_22dcda16",
+        "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-15T03:50:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "394c90ce_c7fbaa4f",
+      "range": {
+        "startLine": 17,
+        "startChar": 60,
+        "endLine": 17,
+        "endChar": 69
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d79f0f1d_cafaeb73",
         "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
         "patchSetId": 5
@@ -231,6 +399,30 @@
       "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7e1fe65b_f6eaf214",
+        "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-15T03:50:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d79f0f1d_cafaeb73",
+      "range": {
+        "startLine": 23,
+        "startChar": 18,
+        "endLine": 23,
+        "endChar": 20
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -257,6 +449,30 @@
     },
     {
       "key": {
+        "uuid": "fa9a4d90_d7f3d3c1",
+        "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-15T03:50:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5e3b74f3_1f950d28",
+      "range": {
+        "startLine": 29,
+        "startChar": 72,
+        "endLine": 29,
+        "endChar": 81
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0e0e4261_a32a9834",
         "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
         "patchSetId": 5
@@ -277,6 +493,30 @@
       "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "23572dea_5b65e03a",
+        "filename": "packages/Tethering/tests/privilege/AndroidManifest.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-07-15T03:50:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0e0e4261_a32a9834",
+      "range": {
+        "startLine": 30,
+        "startChar": 33,
+        "endLine": 30,
+        "endChar": 42
+      },
+      "revId": "4b71c146b561fae617a0545b7bafd885841a14a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
