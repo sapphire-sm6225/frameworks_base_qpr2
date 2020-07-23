@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c8dec16f_42f78b49",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-23T03:48:49Z",
+      "side": 1,
+      "message": "Nit : when you update code like this it\u0027s good to add final modifiers (likewise below)",
+      "range": {
+        "startLine": 172,
+        "startChar": 12,
+        "endLine": 172,
+        "endChar": 19
+      },
+      "revId": "9b6e6833b9dbc80bce273c540fa3ecc692afe232",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a697d95b_b845d5cc",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-23T03:48:49Z",
+      "side": 1,
+      "message": "Nit : While you\u0027re here, suggest you rename this method into \"hasChangeNetworkPermission\"\n(hasNetworkPermission sounds to me like the INTERNET permission)",
+      "range": {
+        "startLine": 226,
+        "startChar": 12,
+        "endLine": 226,
+        "endChar": 32
+      },
+      "revId": "9b6e6833b9dbc80bce273c540fa3ecc692afe232",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "649ca625_0f85c7f5",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 351,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-23T03:48:49Z",
+      "side": 1,
+      "message": "Please make this final. Or better yet, just directly return in l.356 and l.359 and remove this variable entirely.",
+      "range": {
+        "startLine": 351,
+        "startChar": 8,
+        "endLine": 351,
+        "endChar": 11
+      },
+      "revId": "9b6e6833b9dbc80bce273c540fa3ecc692afe232",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

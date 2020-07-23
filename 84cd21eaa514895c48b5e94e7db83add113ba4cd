@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b08df8f9_1893e4cd",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-23T03:48:49Z",
+      "side": 1,
+      "message": "Given that this will return the permission rather than check it, suggest rename it\n\n  getUidPermissionLevel(permission, uid)\n\nor simply\n\n  uidPermission(permission, uid)\n\n(I know you\u0027re just mimicking ActivityManager, but I think the ActivityManager method is poorly named)",
+      "range": {
+        "startLine": 127,
+        "startChar": 19,
+        "endLine": 127,
+        "endChar": 37
+      },
+      "revId": "84cd21eaa514895c48b5e94e7db83add113ba4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1e5495e4_7128357b",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-23T03:48:49Z",
+      "side": 1,
+      "message": "For clarity maybe call this hasChangeNetworkStatePermission. Or simply remove this method and inline it – I think saying\n\n  hasPermission(CHANGE_NETWORK_STATE, uid)\n\nis actually clearer than to say\n\n  hasNetworkPermission(uid)",
+      "range": {
+        "startLine": 226,
+        "startChar": 12,
+        "endLine": 226,
+        "endChar": 32
+      },
+      "revId": "84cd21eaa514895c48b5e94e7db83add113ba4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c965a797_84ef7a58",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-23T03:48:49Z",
+      "side": 1,
+      "message": "Is this equivalent to app.applicationInfo.uid ? If so, do you really need to add this argument ?",
+      "range": {
+        "startLine": 231,
+        "startChar": 85,
+        "endLine": 231,
+        "endChar": 88
+      },
+      "revId": "84cd21eaa514895c48b5e94e7db83add113ba4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9db9020e_15b8cdc5",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 351,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-23T03:48:49Z",
+      "side": 1,
+      "message": "final (this is now initialized exactly once in all code paths)\n\nOr better : just remove it and return in ll.356 and 359",
+      "range": {
+        "startLine": 351,
+        "startChar": 8,
+        "endLine": 351,
+        "endChar": 11
+      },
+      "revId": "84cd21eaa514895c48b5e94e7db83add113ba4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "76de3fd5_2a1a0eea",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-23T03:48:49Z",
+      "side": 1,
+      "message": "Sorry I said this before on some ulterior change, but : https://android-review.googlesource.com/c/platform/frameworks/base/+/1321322/4/tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java#143",
+      "range": {
+        "startLine": 143,
+        "startChar": 20,
+        "endLine": 143,
+        "endChar": 50
+      },
+      "revId": "84cd21eaa514895c48b5e94e7db83add113ba4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a4865ebf_e8ec3d1b",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-23T03:48:49Z",
+      "side": 1,
+      "message": "Commented on this in https://android-review.googlesource.com/c/platform/frameworks/base/+/1321322/4/tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java#175",
+      "range": {
+        "startLine": 177,
+        "startChar": 17,
+        "endLine": 177,
+        "endChar": 35
+      },
+      "revId": "84cd21eaa514895c48b5e94e7db83add113ba4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cdfb5b3a_4c2334cd",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-23T03:48:49Z",
+      "side": 1,
+      "message": "Consider carefully whether you want all calls to this method to remove all previously set permissions. You have stumbled upon this multiple times in [RFPM07].",
+      "range": {
+        "startLine": 178,
+        "startChar": 32,
+        "endLine": 178,
+        "endChar": 49
+      },
+      "revId": "84cd21eaa514895c48b5e94e7db83add113ba4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cb29b025_1eca5987",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-23T03:48:49Z",
+      "side": 1,
+      "message": "See this is having big side-effects, I don\u0027t think a caller of assertBackgroundPermission would expect that calling it will cancel all its previously set permissions",
+      "range": {
+        "startLine": 300,
+        "startChar": 8,
+        "endLine": 300,
+        "endChar": 26
+      },
+      "revId": "84cd21eaa514895c48b5e94e7db83add113ba4cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
