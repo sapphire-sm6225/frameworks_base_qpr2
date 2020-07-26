@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "46738136_ac5b1c30",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-26T02:49:07Z",
+      "side": 1,
+      "message": "Is this still current ? I think reminv@ should take a look if it is",
+      "revId": "8a01333b7f2e058f21ab980cf44aa4ba81e8ca6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4b0ef6ed_5282ce12",
         "filename": "services/net/java/android/net/ip/IpClientUtil.java",
         "patchSetId": 1
