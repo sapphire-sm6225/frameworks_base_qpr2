@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ef096b95_6d2d376c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-27T12:44:06Z",
+      "side": 1,
+      "message": "LGTM when comments are addressed",
+      "revId": "5f453402acb689ed5a4fa12f5c91ee0d301434b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "86b252f6_09091faa",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-27T12:44:06Z",
+      "side": 1,
+      "message": "l.229 suggests this can be null. You might crash here.",
+      "range": {
+        "startLine": 242,
+        "startChar": 68,
+        "endLine": 242,
+        "endChar": 83
+      },
+      "revId": "5f453402acb689ed5a4fa12f5c91ee0d301434b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "45e30a1e_69791601",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-27T12:44:06Z",
+      "side": 1,
+      "message": "Can you write a short comment on top of this method to explain this will reset the permissions of the UID to the ones passed in argument ?\nFrom the name of the method, a caller would not guess such setting up would happen.",
+      "range": {
+        "startLine": 141,
+        "startChar": 20,
+        "endLine": 141,
+        "endChar": 50
+      },
+      "revId": "5f453402acb689ed5a4fa12f5c91ee0d301434b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8cd764ba_4367167b",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-27T12:44:06Z",
+      "side": 1,
+      "message": "Let\u0027s call this \"addPermissions\" now that it only adds them.",
+      "range": {
+        "startLine": 181,
+        "startChar": 17,
+        "endLine": 181,
+        "endChar": 22
+      },
+      "revId": "5f453402acb689ed5a4fa12f5c91ee0d301434b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
