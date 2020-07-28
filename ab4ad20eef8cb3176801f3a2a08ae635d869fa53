@@ -22,6 +22,30 @@
       "revId": "ab4ad20eef8cb3176801f3a2a08ae635d869fa53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a56d7d3c_b2f4faaf",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-07-28T14:59:09Z",
+      "side": 1,
+      "message": "Address it on RFPM04 commit",
+      "parentUuid": "9c32c02f_a3ad05a2",
+      "range": {
+        "startLine": 229,
+        "startChar": 28,
+        "endLine": 229,
+        "endChar": 30
+      },
+      "revId": "ab4ad20eef8cb3176801f3a2a08ae635d869fa53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
