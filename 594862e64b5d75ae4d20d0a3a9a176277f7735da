@@ -22,6 +22,23 @@
       "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8b5bcf1a_a1a4a4b2",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 931,
+      "author": {
+        "id": 1583329
+      },
+      "writtenOn": "2020-07-29T10:00:22Z",
+      "side": 1,
+      "message": "We have already use SimPhoneBook feature instead of SIM_IO to write and read the EF_ADN, and will not invoke this method when decoding the EF_ADN. \nEF_FDN will also use the same API.If EF_FDN has the same issue when decoding，this change will be needed.",
+      "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
