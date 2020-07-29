@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "605f6d76_d6d3a927",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-29T05:27:52Z",
+      "side": 1,
+      "message": "But the class is not immutable yet. You\u0027ll need to make mNetdPermissions final if you\u0027re going to make immutable. You could make the addNetdPermissions() method return a new instance of UidNetdPermissionInfo and rename it plusNetdPermissions()",
+      "parentUuid": "d7c4b438_cafa15fb",
+      "range": {
+        "startLine": 147,
+        "startChar": 20,
+        "endLine": 147,
+        "endChar": 38
+      },
+      "revId": "7d2cd92f436c7a051e59d71596e97b07d76313a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "7338e4ce_45083b05",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 2

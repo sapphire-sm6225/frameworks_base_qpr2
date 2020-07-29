@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a2c4aff7_c421091c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-29T05:27:52Z",
+      "side": 1,
+      "message": "Ideally add an aosp/ link right here, since you already have the followup patch.",
+      "range": {
+        "startLine": 12,
+        "startChar": 10,
+        "endLine": 13,
+        "endChar": 50
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "769772a5_04e62c78",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-29T05:27:52Z",
+      "side": 1,
+      "message": "This will return false if I have some permissions and I ask for PERMISSION_NONE. A package with PERMISSION_INTERNET should still get true when asking if it has the permissions to do nothing.\n\nI think you\u0027d want something more along the lines of :\n\n  if (mNetdPermissions \u003d\u003d UNINSTALLED) return false;\n  if (permissions \u003d\u003d NONE) return true;\n  return (mNetdPermissions \u0026 permissions) \u003d\u003d permissions;",
+      "range": {
+        "startLine": 157,
+        "startChar": 23,
+        "endLine": 157,
+        "endChar": 55
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f6191d0_29295800",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-29T05:27:52Z",
+      "side": 1,
+      "message": "final, as you\u0027re changing changing this line anyway",
+      "range": {
+        "startLine": 194,
+        "startChar": 8,
+        "endLine": 194,
+        "endChar": 19
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cfd34989_bc928604",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-29T05:27:52Z",
+      "side": 1,
+      "message": "maybe \"Skip already checked uid\".",
+      "range": {
+        "startLine": 216,
+        "startChar": 19,
+        "endLine": 216,
+        "endChar": 20
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e9e08f1e_971404c8",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 639,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-29T05:27:52Z",
+      "side": 1,
+      "message": "See comment below, this is not a pair",
+      "range": {
+        "startLine": 639,
+        "startChar": 46,
+        "endLine": 639,
+        "endChar": 51
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eace9951_88276f65",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-29T05:27:52Z",
+      "side": 1,
+      "message": "Not a pair any more, now you have an object",
+      "range": {
+        "startLine": 654,
+        "startChar": 35,
+        "endLine": 654,
+        "endChar": 48
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "806147ad_9dae3475",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-07-29T05:27:52Z",
+      "side": 1,
+      "message": "final while you\u0027re here",
+      "range": {
+        "startLine": 563,
+        "startChar": 8,
+        "endLine": 563,
+        "endChar": 19
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
