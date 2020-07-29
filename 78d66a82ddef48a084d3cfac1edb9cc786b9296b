@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7647146c_fed782ae",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-07-29T07:41:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a2c4aff7_c421091c",
+      "range": {
+        "startLine": 12,
+        "startChar": 10,
+        "endLine": 13,
+        "endChar": 50
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "769772a5_04e62c78",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3fd219d4_9c0df963",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-07-29T07:41:17Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "769772a5_04e62c78",
+      "range": {
+        "startLine": 157,
+        "startChar": 23,
+        "endLine": 157,
+        "endChar": 55
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "9cf4b278_ec9e3937",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-07-29T07:41:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3f6191d0_29295800",
+      "range": {
+        "startLine": 194,
+        "startChar": 8,
+        "endLine": 194,
+        "endChar": 19
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cfd34989_bc928604",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 4
@@ -91,6 +163,30 @@
       "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "12ffcc2e_9d21f44a",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-07-29T07:41:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cfd34989_bc928604",
+      "range": {
+        "startLine": 216,
+        "startChar": 19,
+        "endLine": 216,
+        "endChar": 20
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "602c6a3b_ace6a472",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 639,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-07-29T07:41:17Z",
+      "side": 1,
+      "message": "Update accordingly.",
+      "parentUuid": "e9e08f1e_971404c8",
+      "range": {
+        "startLine": 639,
+        "startChar": 46,
+        "endLine": 639,
+        "endChar": 51
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eace9951_88276f65",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 4
@@ -140,6 +260,30 @@
     },
     {
       "key": {
+        "uuid": "c403e46c_be5be727",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-07-29T07:41:17Z",
+      "side": 1,
+      "message": "Update accordingly.",
+      "parentUuid": "eace9951_88276f65",
+      "range": {
+        "startLine": 654,
+        "startChar": 35,
+        "endLine": 654,
+        "endChar": 48
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "806147ad_9dae3475",
         "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
         "patchSetId": 4
@@ -160,6 +304,30 @@
       "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4056f21c_e3e9a765",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-07-29T07:41:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "806147ad_9dae3475",
+      "range": {
+        "startLine": 563,
+        "startChar": 8,
+        "endLine": 563,
+        "endChar": 19
+      },
+      "revId": "78d66a82ddef48a084d3cfac1edb9cc786b9296b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
