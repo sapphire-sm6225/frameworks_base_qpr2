@@ -39,6 +39,24 @@
       "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "41ac9498_7b74576f",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 931,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2020-07-30T06:32:12Z",
+      "side": 1,
+      "message": "I think that TelephonyManager.setVoiceMailNumber() will also call this function though it is not a major user scenario.",
+      "parentUuid": "8b5bcf1a_a1a4a4b2",
+      "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
