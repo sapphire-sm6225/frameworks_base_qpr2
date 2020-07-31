@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5fc61021_01f6dfe4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1448820
+      },
+      "writtenOn": "2020-07-31T11:10:55Z",
+      "side": 1,
+      "message": "I don\u0027t see any files in this change apart form the commit message",
+      "revId": "3da9885c6b62d0177fd6665b6c1d1461b4f6914a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
