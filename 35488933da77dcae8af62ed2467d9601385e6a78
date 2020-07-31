@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bf83f3d2_ea3d3fd5",
+        "filename": "core/java/android/content/SyncStatusInfo.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2020-07-31T12:36:54Z",
+      "side": 1,
+      "message": "Maybe replace with something like \"quick validation\", \"consistency check\" or \"ignore invalid values\"? Otherwise you\u0027re just describing what the code is doing rather than why it\u0027s doing it.",
+      "revId": "35488933da77dcae8af62ed2467d9601385e6a78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
