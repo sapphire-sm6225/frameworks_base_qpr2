@@ -16,6 +16,24 @@
       "revId": "35488933da77dcae8af62ed2467d9601385e6a78",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "520acca5_62dd468e",
+        "filename": "core/java/android/content/SyncStatusInfo.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1659539
+      },
+      "writtenOn": "2020-07-31T12:40:31Z",
+      "side": 1,
+      "message": "Done, changed to consistency",
+      "parentUuid": "bf83f3d2_ea3d3fd5",
+      "revId": "35488933da77dcae8af62ed2467d9601385e6a78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
