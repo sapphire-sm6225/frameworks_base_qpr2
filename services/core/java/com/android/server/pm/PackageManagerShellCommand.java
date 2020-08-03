@@ -3308,7 +3308,7 @@ class PackageManagerShellCommand extends ShellCommand {
         pw.println("");
         pw.println("  move-primary-storage [internal|UUID]");
         pw.println("");
-        pw.println("  pm uninstall [-k] [--user USER_ID] [--versionCode VERSION_CODE] PACKAGE [SPLIT]");
+        pw.println("  uninstall [-k] [--user USER_ID] [--versionCode VERSION_CODE] PACKAGE [SPLIT]");
         pw.println("    Remove the given package name from the system.  May remove an entire app");
         pw.println("    if no SPLIT name is specified, otherwise will remove only the split of the");
         pw.println("    given app.  Options are:");
