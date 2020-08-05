@@ -1828,6 +1828,19 @@
      -->
     <string name="config_defaultNetworkRecommendationProviderPackage" translatable="false"></string>
 
+    <!-- Optional IPsec algorithms enabled by this device. Default to empty. OEM can override it by
+         providing a list of algorithm names in an overlay config.xml file.
+
+         OEM must only provide allowed optional algorithms and must not provide repeated algorithms
+         in this resource. The allowed optional algorithms are listed as followed:
+             * For device first launched before SDK S: "rfc3686(ctr(aes))", "xcbc(aes)",
+               "rfc7539esp(chacha20,poly1305)"
+             * For device first launched in SDK S and after: no optional algorithms allowed
+     -->
+    <string-array name="config_optionalIpSecAlgorithms" translatable="false">
+        <!-- Add algorithm here -->
+    </string-array>
+
     <!-- Whether to enable Hardware FLP overlay which allows Hardware FLP to be
          replaced by an app at run-time. When disabled, only the
          config_hardwareFlpPackageName package will be searched for Hardware Flp,
