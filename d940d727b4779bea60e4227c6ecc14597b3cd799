@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dde5f8cf_7f914a81",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T13:13:00Z",
+      "side": 1,
+      "message": "I don\u0027t understand the grammar of this",
+      "range": {
+        "startLine": 12,
+        "startChar": 23,
+        "endLine": 12,
+        "endChar": 53
+      },
+      "revId": "d940d727b4779bea60e4227c6ecc14597b3cd799",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "19507610_5c8f8f74",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T13:13:00Z",
+      "side": 1,
+      "message": "LGTM when the comments are addressed.",
+      "revId": "d940d727b4779bea60e4227c6ecc14597b3cd799",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "450d4e15_1822da02",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T13:13:00Z",
+      "side": 1,
+      "message": "isPackageUninstalled ? The permission itself is not uninstalled. (also update the comment)",
+      "range": {
+        "startLine": 155,
+        "startChar": 23,
+        "endLine": 155,
+        "endChar": 46
+      },
+      "revId": "d940d727b4779bea60e4227c6ecc14597b3cd799",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b9594902_e4012ea6",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-08-07T13:13:00Z",
+      "side": 1,
+      "message": "Nit : this will always create a new object, and throw it away if the array already has something. To avoid this, you could say :\n\n  final UidNetdPermissionInfo uidPerms \u003d netdPermsUids.get(uid);\n  if (null !\u003d uidPerms) {\n    netdPermsUids.put(uid, uidPerms.plusNetdPermissions(netdPermission));\n  } else {\n    netdPermsUids.put(uid, new UidNetdPermissionInfo(netdPermission));\n  }",
+      "range": {
+        "startLine": 249,
+        "startChar": 47,
+        "endLine": 249,
+        "endChar": 68
+      },
+      "revId": "d940d727b4779bea60e4227c6ecc14597b3cd799",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
