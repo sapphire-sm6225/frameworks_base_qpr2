@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1ca13d22_09a9b7dc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1421169
+      },
+      "writtenOn": "2020-08-10T21:18:31Z",
+      "side": 1,
+      "message": "Ping, my dear Google people?",
+      "revId": "05e0a08f9c7fac77d71d3d4f9dbb5b335beb3daf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
