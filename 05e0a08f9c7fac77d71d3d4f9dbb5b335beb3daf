@@ -16,6 +16,23 @@
       "revId": "05e0a08f9c7fac77d71d3d4f9dbb5b335beb3daf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1c4de8b9_504ea5d0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1421169
+      },
+      "writtenOn": "2020-08-10T23:20:13Z",
+      "side": 1,
+      "message": "\u003e The platform certificate fingerprint is also installed on /vendor and loaded by the GSI effectively making the vendor process part of platform\n\nThe idea is to have the possibility of differing platform and vendor signatures, by potentially differing partners.\n\nOr do you mean that signatures collected from /vendor are added to the list of \"platform\" sigs in PackageManager?",
+      "revId": "05e0a08f9c7fac77d71d3d4f9dbb5b335beb3daf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
