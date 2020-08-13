@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c96dff6e_70c5cb21",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2020-08-13T17:09:23Z",
+      "side": 1,
+      "message": "based on what we find in this bug, I wonder if we should make this fatal once the thing is at a certain API level.",
+      "revId": "1997524011620ae63fabdb3aec8f65440c26ab5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
