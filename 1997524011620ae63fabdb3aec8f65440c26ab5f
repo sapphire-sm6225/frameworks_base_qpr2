@@ -16,6 +16,24 @@
       "revId": "1997524011620ae63fabdb3aec8f65440c26ab5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a5c90bd_1627448f",
+        "filename": "core/java/android/app/ApplicationLoaders.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2020-08-13T19:54:57Z",
+      "side": 1,
+      "message": "Could probably work if we can guarantee that\u0027s not gonna cause issues with app compat.",
+      "parentUuid": "c96dff6e_70c5cb21",
+      "revId": "1997524011620ae63fabdb3aec8f65440c26ab5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
