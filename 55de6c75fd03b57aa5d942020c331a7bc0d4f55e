@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "24222c9b_3b0edd35",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2020-08-14T18:26:12Z",
+      "side": 1,
+      "message": "(old cherrypick of ag/11033687 that never got committed)",
+      "revId": "55de6c75fd03b57aa5d942020c331a7bc0d4f55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
