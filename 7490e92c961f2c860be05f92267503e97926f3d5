@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ad4fac1e_8955b3a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-08-17T19:19:25Z",
+      "side": 1,
+      "message": "jchalard@: I tried to address some of your suggestions on the previous CL. PTAL.",
+      "revId": "7490e92c961f2c860be05f92267503e97926f3d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
