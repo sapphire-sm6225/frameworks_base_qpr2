@@ -22,6 +22,30 @@
       "revId": "f0e4eaa2774281ab6606efe54700ba903ba3c6d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "39b5f7a9_464a2c97",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-08-18T09:02:59Z",
+      "side": 1,
+      "message": "Ohh sorry this is not correct that this commit message is wrote before doing the test, actually I have run unit test and cts test. And they all pass.",
+      "parentUuid": "cac98c05_c281c3d5",
+      "range": {
+        "startLine": 18,
+        "startChar": 6,
+        "endLine": 18,
+        "endChar": 7
+      },
+      "revId": "f0e4eaa2774281ab6606efe54700ba903ba3c6d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
