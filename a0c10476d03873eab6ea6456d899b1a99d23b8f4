@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0c2150f6_b2ffbc9b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1670415
+      },
+      "writtenOn": "2020-08-18T15:45:17Z",
+      "side": 1,
+      "message": "Hi googler, could you help to review this patch? Thanks.",
+      "revId": "a0c10476d03873eab6ea6456d899b1a99d23b8f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
