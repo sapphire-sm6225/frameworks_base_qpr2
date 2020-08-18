@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cac98c05_c281c3d5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-08-18T08:46:03Z",
+      "side": 1,
+      "message": "Can you also do a sanity check that tethering is fine ?\n(I didn\u0027t for CellBroadcastReceiver because I\u0027m not merging it and I don\u0027t know how to check it )",
+      "range": {
+        "startLine": 18,
+        "startChar": 6,
+        "endLine": 18,
+        "endChar": 7
+      },
+      "revId": "f0e4eaa2774281ab6606efe54700ba903ba3c6d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
