@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a38cabdf_40bec1f4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1073883
+      },
+      "writtenOn": "2020-08-20T00:04:17Z",
+      "side": 1,
+      "message": "Chalard,\n\nI don\u0027t think the presubmit errors are related. Can I skip those failures?",
+      "revId": "92bd5b10c68ce1a384273d5cf5b6097d13fd2322",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
