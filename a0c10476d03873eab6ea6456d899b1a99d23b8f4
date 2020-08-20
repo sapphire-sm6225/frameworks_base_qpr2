@@ -16,6 +16,23 @@
       "revId": "a0c10476d03873eab6ea6456d899b1a99d23b8f4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7e889fa_2466ea77",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1267775
+      },
+      "writtenOn": "2020-08-20T20:31:12Z",
+      "side": 1,
+      "message": "Thank you so much for your contribution! My stand is we will not take typo fixing patch but I will defer to the actual owners.",
+      "revId": "a0c10476d03873eab6ea6456d899b1a99d23b8f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
