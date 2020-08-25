@@ -1338,8 +1338,8 @@ public class ConnectivityServiceTest {
         when(mPackageManager.getPackageInfoAsUser(eq(testPackageName), anyInt(),
                 eq(UserHandle.getCallingUserId()))).thenReturn(testPackageInfo);
 
-        when(mPackageManager.getInstalledPackages(eq(GET_PERMISSIONS | MATCH_ANY_USER))).thenReturn(
-                Arrays.asList(new PackageInfo[] {
+        when(mPackageManager.getInstalledPackagesAsUser(eq(GET_PERMISSIONS), eq(VPN_USER)))
+                .thenReturn(Arrays.asList(new PackageInfo[] {
                         buildPackageInfo(/* SYSTEM */ false, APP1_UID),
                         buildPackageInfo(/* SYSTEM */ false, APP2_UID),
                         buildPackageInfo(/* SYSTEM */ false, VPN_UID)
@@ -2176,7 +2176,8 @@ public class ConnectivityServiceTest {
 
     private void grantUsingBackgroundNetworksPermissionForUid(final int uid) throws Exception {
         final String testPackageName = mContext.getPackageName();
-        when(mPackageManager.getPackageInfo(eq(testPackageName), eq(GET_PERMISSIONS)))
+        when(mPackageManager.getPackageInfo(
+                eq(testPackageName), eq(GET_PERMISSIONS | MATCH_ANY_USER)))
                 .thenReturn(buildPackageInfo(true, uid));
         mService.mPermissionMonitor.onPackageAdded(testPackageName, uid);
     }
