@@ -34,6 +34,7 @@ import android.os.IBinder;
 import android.os.ParcelFileDescriptor;
 import android.os.ParcelableException;
 import android.os.RemoteCallback;
+import android.os.RemoteException;
 import android.os.UserHandle;
 import android.os.UserManagerInternal;
 import android.os.storage.StorageManagerInternal;
@@ -48,6 +49,7 @@ import com.android.internal.util.Preconditions;
 import com.android.server.LocalServices;
 
 import java.io.IOException;
+import java.util.NoSuchElementException;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Map;
@@ -290,12 +292,15 @@ public final class StorageUserConnection {
             }
 
             CountDownLatch latch = new CountDownLatch(1);
+            DeathMonitor monitor = new DeathMonitor(latch, mRemote, "start_session");
             try {
                 mRemote.startSession(session.sessionId,
                         FLAG_SESSION_TYPE_FUSE | FLAG_SESSION_ATTRIBUTE_INDEXABLE,
                         fd, session.upperPath, session.lowerPath, new RemoteCallback(result ->
                                 setResultLocked(latch, result)));
+                monitor.linkToDeath();
                 waitForLatch(latch, "start_session " + session);
+                monitor.unlinkToDeath();
                 maybeThrowExceptionLocked();
             } catch (Exception e) {
                 throw new ExternalStorageServiceException("Failed to start session: " + session, e);
@@ -315,10 +320,13 @@ public final class StorageUserConnection {
             }
 
             CountDownLatch latch = new CountDownLatch(1);
+            DeathMonitor monitor = new DeathMonitor(latch, mRemote, "end_session");
             try {
                 mRemote.endSession(session.sessionId, new RemoteCallback(result ->
                         setResultLocked(latch, result)));
+                monitor.linkToDeath();
                 waitForLatch(latch, "end_session " + session);
+                monitor.unlinkToDeath();
                 maybeThrowExceptionLocked();
             } catch (Exception e) {
                 throw new ExternalStorageServiceException("Failed to end session: " + session, e);
@@ -328,14 +336,59 @@ public final class StorageUserConnection {
         public void notifyVolumeStateChangedLocked(String sessionId, StorageVolume vol) throws
                 ExternalStorageServiceException {
             CountDownLatch latch = new CountDownLatch(1);
+            DeathMonitor monitor = new DeathMonitor(latch, mRemote, "notify_volume_state_changed");
             try {
                 mRemote.notifyVolumeStateChanged(sessionId, vol, new RemoteCallback(
                         result -> setResultLocked(latch, result)));
+                monitor.linkToDeath();
                 waitForLatch(latch, "notify_volume_state_changed " + vol);
+                monitor.unlinkToDeath();
                 maybeThrowExceptionLocked();
             } catch (Exception e) {
                 throw new ExternalStorageServiceException("Failed to notify volume state changed "
                         + "for vol : " + vol, e);
+            }
+        }
+
+        private class DeathMonitor implements IBinder.DeathRecipient {
+            private CountDownLatch mLatch;
+            private IExternalStorageService mRemote;
+            private String mWhere;
+            private boolean mDiedDuringWait = false;
+
+            public DeathMonitor(CountDownLatch latch, IExternalStorageService remote, String where) {
+                mLatch = latch;
+                mRemote = remote;
+                mWhere = where;
+            }
+
+            public void linkToDeath() throws RemoteException {
+                try {
+                    mRemote.asBinder().linkToDeath(this, 0);
+                } catch (RemoteException e) {
+                    Slog.d(TAG, "remote died when linkToDeath, where = " + mWhere);
+                    throw new RemoteException("remote died before wait on latch");
+                }
+            }
+
+            public void unlinkToDeath() throws RemoteException {
+                try {
+                    mRemote.asBinder().unlinkToDeath(this, 0);
+                } catch (NoSuchElementException e) {
+                    // ignore
+                }
+                if (mDiedDuringWait) {
+                    throw new RemoteException("remote died during wait on latch");
+                }
+            }
+
+            public void binderDied() {
+                Slog.d(TAG, "remote died with latch count = "
+                        + mLatch.getCount() + ", where = " + mWhere);
+                if (mLatch.getCount() > 0) {
+                    mDiedDuringWait = true;
+                    mLatch.countDown();
+                }
             }
         }
 
