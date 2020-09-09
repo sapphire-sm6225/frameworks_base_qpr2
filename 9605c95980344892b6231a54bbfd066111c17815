@@ -22,6 +22,29 @@
       "revId": "9605c95980344892b6231a54bbfd066111c17815",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1b9a78f3_09a90805",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3818,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2020-09-09T08:00:15Z",
+      "side": 1,
+      "message": "Please update this in packages/apps/CarrierConfig/assets/carrier_config_carrierid_1581_au.xml as well.",
+      "range": {
+        "startLine": 3818,
+        "startChar": 13,
+        "endLine": 3818,
+        "endChar": 63
+      },
+      "revId": "9605c95980344892b6231a54bbfd066111c17815",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
