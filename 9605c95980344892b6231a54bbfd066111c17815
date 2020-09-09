@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1976348c_1ab85c69",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3813,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2020-09-09T07:59:07Z",
+      "side": 1,
+      "message": "can you please add \"(not user edited)\" here for clarification so that it\u0027s clear what Preset APN refers to?",
+      "range": {
+        "startLine": 3813,
+        "startChar": 48,
+        "endLine": 3813,
+        "endChar": 58
+      },
+      "revId": "9605c95980344892b6231a54bbfd066111c17815",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
