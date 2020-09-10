@@ -45,6 +45,30 @@
       "revId": "9605c95980344892b6231a54bbfd066111c17815",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f5d6ba5b_d4b5e2f7",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3818,
+      "author": {
+        "id": 1237921
+      },
+      "writtenOn": "2020-09-10T11:56:09Z",
+      "side": 1,
+      "message": "I uploaded this new CL to update the config.\nhttps://android-review.googlesource.com/c/platform/packages/apps/CarrierConfig/+/1424271",
+      "parentUuid": "1b9a78f3_09a90805",
+      "range": {
+        "startLine": 3818,
+        "startChar": 13,
+        "endLine": 3818,
+        "endChar": 63
+      },
+      "revId": "9605c95980344892b6231a54bbfd066111c17815",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
