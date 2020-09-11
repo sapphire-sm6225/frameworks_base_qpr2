@@ -22,6 +22,30 @@
       "revId": "8273cd08a6497788d262774afde8e80f96408455",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "94ed2887_7c9168b4",
+        "filename": "core/java/android/provider/Telephony.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3937,
+      "author": {
+        "id": 1237921
+      },
+      "writtenOn": "2020-09-11T13:27:53Z",
+      "side": 1,
+      "message": "The comment is not correct. It should be \"if the user manually selects an APN without apn set id, APN with NO_APN_SET_ID will be used.\"\n\nBut I think it is covered by the comment at line 3927, \"the device can only use APNs with the same set id as the selected APN.\".",
+      "parentUuid": "161ad0df_3b64c1f7",
+      "range": {
+        "startLine": 3936,
+        "startChar": 72,
+        "endLine": 3937,
+        "endChar": 47
+      },
+      "revId": "8273cd08a6497788d262774afde8e80f96408455",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
