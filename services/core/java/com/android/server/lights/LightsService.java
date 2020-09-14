@@ -556,7 +556,7 @@ public class LightsService extends SystemService {
         public synchronized ILights get() {
             if (mInstance == null) {
                 IBinder binder = Binder.allowBlocking(ServiceManager.waitForDeclaredService(
-                        "android.hardware.light.ILights/default"));
+                        ILights.DESCRIPTOR + "/default"));
                 if (binder != null) {
                     mInstance = ILights.Stub.asInterface(binder);
                     try {
