@@ -16,6 +16,29 @@
       "revId": "d0d48411c2531cf9645424d45939b9510e92b44c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8b2099e0_ccf0ad4f",
+        "filename": "core/java/android/provider/Telephony.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3960,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2020-09-15T18:28:32Z",
+      "side": 1,
+      "message": "I believe the behavior now essentially just treats 0 as another set, so let\u0027s update the wording to \"By default APNs are added to set 0.\"",
+      "range": {
+        "startLine": 3959,
+        "startChar": 77,
+        "endLine": 3960,
+        "endChar": 14
+      },
+      "revId": "d0d48411c2531cf9645424d45939b9510e92b44c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
