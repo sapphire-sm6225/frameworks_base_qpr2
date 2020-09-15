@@ -1,0 +1,31 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004940753",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1426650?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "56381a8a_d767e34f",
+        "filename": "packages/SoundPicker/src/com/android/soundpicker/RingtonePickerActivity.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 589,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-09-15T10:54:49Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 589,
+        "startChar": 71,
+        "endLine": 589,
+        "endChar": 72
+      },
+      "revId": "4fd2e17867520c29c6b001108f90e4ce01f0f206",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
