@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6c59cb27_635d593e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2020-09-16T19:02:20Z",
+      "side": 1,
+      "message": "LGTM. Takeshi, we will submit these CLs on QPR once the KDDI APNs have been updated internally (apn_set_id -1 needs to be added for KDDI APNs).",
+      "revId": "b9beb0d1afda6327b1c7645ac20a016f08e5744e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
