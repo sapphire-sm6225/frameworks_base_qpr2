@@ -16,6 +16,23 @@
       "revId": "d3a147ac787566519d5ac5458e77ee91f26e726f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1e12a809_c56fe72c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1069898
+      },
+      "writtenOn": "2020-09-17T01:36:26Z",
+      "side": 1,
+      "message": "etancohen@ could you pls advice, how this change should be adapted so that it doesn\u0027t break standalone networking tests. \n\nI imported com.android.compatibility.common.util.CpuFeatures, but apparently standalone tests cannot load it.\n\nThis is needed to fix R CTS.",
+      "revId": "d3a147ac787566519d5ac5458e77ee91f26e726f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
