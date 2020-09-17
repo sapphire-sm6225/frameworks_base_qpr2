@@ -16,6 +16,52 @@
       "revId": "b9beb0d1afda6327b1c7645ac20a016f08e5744e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f88b0901_4abe1962",
+        "filename": "core/java/android/provider/Telephony.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 3951,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-09-17T18:36:29Z",
+      "side": 1,
+      "message": "Behavior change?  Used to prioritize over the APNs in other sets, now it\u0027s saying it is only using the ones in the same set?",
+      "range": {
+        "startLine": 3951,
+        "startChar": 22,
+        "endLine": 3951,
+        "endChar": 46
+      },
+      "revId": "b9beb0d1afda6327b1c7645ac20a016f08e5744e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5835893_8e11dd04",
+        "filename": "core/java/android/provider/Telephony.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 3959,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-09-17T18:36:29Z",
+      "side": 1,
+      "message": "Isn\u0027t this changing the API contract?  The comments used to say APNs don\u0027t belong to a set and now it says they implicitly belong to set 0?  Or was that the behavior all long?",
+      "range": {
+        "startLine": 3959,
+        "startChar": 62,
+        "endLine": 3959,
+        "endChar": 96
+      },
+      "revId": "b9beb0d1afda6327b1c7645ac20a016f08e5744e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
