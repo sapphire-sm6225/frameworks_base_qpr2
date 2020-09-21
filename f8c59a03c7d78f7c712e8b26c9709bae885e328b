@@ -70,6 +70,30 @@
       "revId": "f8c59a03c7d78f7c712e8b26c9709bae885e328b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7202e3d2_30fb7ec3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-09-21T12:09:47Z",
+      "side": 1,
+      "message": "Yes, I just like to confirm the sequence. Previously, it will be removed from mVPns when user stops and no way to proceed the removal flow. After your patch, we should able to do that. I would like to verify that as well.",
+      "parentUuid": "b4874232_9a5fe42b",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 29
+      },
+      "revId": "f8c59a03c7d78f7c712e8b26c9709bae885e328b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
