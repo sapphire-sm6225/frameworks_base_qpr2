@@ -94,6 +94,30 @@
       "revId": "f8c59a03c7d78f7c712e8b26c9709bae885e328b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "41400fa9_fb2ae61f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-09-21T12:20:59Z",
+      "side": 1,
+      "message": "I see.\nI added some logs when ConnectivityService received ACTION_USER_*.\nBelow are two cases of removing a user:\n- The current user is not the one which will be removed and there is only ACTION_USER_REMOVED will be sent.\n09-21 20:10:58.459  1510  2015 D ConnectivityService: ACTION_USER_REMOVED\n\n- The current user is the one which will be removed and the ACTION_USER_STOPPED will be sent before ACTION_USER_REMOVED.\n09-21 20:13:55.978  1510  2015 D ConnectivityService: ACTION_USER_STOPPED\n09-21 20:13:56.027  1510  2015 D ConnectivityService: ACTION_USER_REMOVED",
+      "parentUuid": "7202e3d2_30fb7ec3",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 29
+      },
+      "revId": "f8c59a03c7d78f7c712e8b26c9709bae885e328b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
