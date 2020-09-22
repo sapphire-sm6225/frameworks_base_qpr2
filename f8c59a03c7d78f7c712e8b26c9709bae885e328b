@@ -118,6 +118,30 @@
       "revId": "f8c59a03c7d78f7c712e8b26c9709bae885e328b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "14301ac1_223fd30d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-09-22T04:34:31Z",
+      "side": 1,
+      "message": "Update some information.\n- Case1: If the user is created but not started(switch to that user), the ACTION_USER_STOPPED won\u0027t be sent when removing the user. (ACTION_USER_REMOVED will be sent.)\n- Case2: If the user is created and started, the ACTION_USER_STOPPED will be sent before ACTION_USER_REMOVED when removing the user.\nFor the case1, there is no difference between old design and new design because the user won\u0027t be added into mVpns, nothing will be removed when doing mVpns.delete(userId).\n\nFor the case2, in the old design, the user will be removed from mVpns when receiving ACTION_USER_STOPPED, so the restricted user doesn\u0027t have chance to remove uid ranges when receiving ACTION_USER_REMOVED.\n// User(10) started and user is added into mVpns, so the mVpns size is 2.\nConnectivityService: ACTION_USER_STARTED, userId \u003d 10\nConnectivityService: onUserStart: Try to add userId(10) into mVpns. Current mVpns size \u003d 1\nConnectivityService: onUserStart: Added userId(10) into mVpns successful. Current mVpns size \u003d 2\n// User(10) will be removed from mVpns when receiving ACTION_USER_STOPPED.\nConnectivityService: ACTION_USER_STOPPED, userId \u003d 10\nConnectivityService: onUserStop: Try to remove userId(10) from mVpns, mVpns size \u003d 2\nConnectivityService: onUserStop: Removed userId(10) from mVpns successful, mVpns size \u003d 1\n// There is nothing user(10) can do when receiving ACTION_USER_REMOVED.\nConnectivityService: ACTION_USER_REMOVED, userId \u003d 10\nConnectivityService: onUserRemoved: userId \u003d 10, mVpns size \u003d 1\nConnectivityService: onUserRemoved: final mVpns size \u003d 1\n\nIn the new design, the user will be removed from mVpns when receiving ACTION_USER_REMOVED, so the restricted user can remove uid ranges when receiving ACTION_USER_REMOVED.\n// User(10) started and user is added into mVpns, so the mVpns size is 2.\nConnectivityService: ACTION_USER_STARTED, userId \u003d 10\nConnectivityService: onUserStart: Try to add userId(10) into mVpns. Current mVpns size \u003d 1\nConnectivityService: onUserStart: Added userId(10) into mVpns successful. Current mVpns size \u003d 2\n// User(10) will be removed until receiving ACTION_USER_REMOVED.\nConnectivityService: ACTION_USER_STOPPED, userId \u003d 10\nConnectivityService: onUserStop: Begin mVpns size \u003d 2\nConnectivityService: onUserStop: End mVpns size \u003d 2\nConnectivityService: ACTION_USER_REMOVED, userId \u003d 10\nConnectivityService: onUserRemoved: userId \u003d 10, mVpns size \u003d 2\nConnectivityService: onUserRemoved: final mVpns size \u003d 1",
+      "parentUuid": "41400fa9_fb2ae61f",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 29
+      },
+      "revId": "f8c59a03c7d78f7c712e8b26c9709bae885e328b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
