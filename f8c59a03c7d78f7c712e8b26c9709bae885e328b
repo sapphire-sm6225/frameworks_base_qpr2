@@ -142,6 +142,29 @@
       "revId": "f8c59a03c7d78f7c712e8b26c9709bae885e328b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "96f0a5f7_341c6988",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5118,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-09-23T01:46:08Z",
+      "side": 1,
+      "message": "Question: Can user be restared after stopped? If so, I think the flow is changed here, updateLockdownVpn() will not be called when user starts.",
+      "range": {
+        "startLine": 5116,
+        "startChar": 12,
+        "endLine": 5118,
+        "endChar": 13
+      },
+      "revId": "f8c59a03c7d78f7c712e8b26c9709bae885e328b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
