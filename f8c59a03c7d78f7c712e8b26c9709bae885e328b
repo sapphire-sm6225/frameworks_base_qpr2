@@ -145,6 +145,23 @@
     },
     {
       "key": {
+        "uuid": "e331ab95_a88b2bee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-09-23T06:27:51Z",
+      "side": 1,
+      "message": "Thanks for your review, I think we should find a better way to deal with this case.",
+      "revId": "f8c59a03c7d78f7c712e8b26c9709bae885e328b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "96f0a5f7_341c6988",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 2
@@ -156,6 +173,30 @@
       "writtenOn": "2020-09-23T01:46:08Z",
       "side": 1,
       "message": "Question: Can user be restared after stopped? If so, I think the flow is changed here, updateLockdownVpn() will not be called when user starts.",
+      "range": {
+        "startLine": 5116,
+        "startChar": 12,
+        "endLine": 5118,
+        "endChar": 13
+      },
+      "revId": "f8c59a03c7d78f7c712e8b26c9709bae885e328b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8fba2810_2d9c2291",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5118,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-09-23T06:27:51Z",
+      "side": 1,
+      "message": "After testing, I only found a case that the user will be stopped when closing the work profile.\nFor another case that the user will be stopped is to remove the user.\n\nI think the ACTION_USER_STOP should be sent when switching the user so that the VPN of previous user will be disconnected, but it doesn\u0027t.\nThe design looks weird to me but there is no clear description describing this.\nMaybe we should change it.",
+      "parentUuid": "96f0a5f7_341c6988",
       "range": {
         "startLine": 5116,
         "startChar": 12,
