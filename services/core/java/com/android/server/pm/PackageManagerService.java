@@ -2634,6 +2634,8 @@ public class PackageManagerService extends IPackageManager.Stub
 
         injector.getCompatibility().registerListener(SELinuxMMAC.SELINUX_LATEST_CHANGES,
                 selinuxChangeListener);
+        injector.getCompatibility().registerListener(SELinuxMMAC.SELINUX_LATEST_NON_GATED_CHANGES,
+                selinuxChangeListener);
         injector.getCompatibility().registerListener(SELinuxMMAC.SELINUX_R_CHANGES,
                 selinuxChangeListener);
 

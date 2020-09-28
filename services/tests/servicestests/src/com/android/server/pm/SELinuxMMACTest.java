@@ -56,6 +56,10 @@ public class SELinuxMMACTest {
         when(mMockCompatibility.isChangeEnabledInternal(eq(SELinuxMMAC.SELINUX_LATEST_CHANGES),
                 argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
                 .thenReturn(true);
+        when(mMockCompatibility.isChangeEnabledInternal(
+                eq(SELinuxMMAC.SELINUX_LATEST_NON_GATED_CHANGES),
+                argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
+                .thenReturn(true);
         assertThat(SELinuxMMAC.getSeInfo(pkg, null, mMockCompatibility),
                 is("default:targetSdkVersion=" + LATEST_OPT_IN_VERSION));
     }
@@ -64,6 +68,10 @@ public class SELinuxMMACTest {
     public void getSeInfoOptInToR() {
         AndroidPackage pkg = makePackage(Build.VERSION_CODES.P);
         when(mMockCompatibility.isChangeEnabledInternal(eq(SELinuxMMAC.SELINUX_R_CHANGES),
+                argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
+                .thenReturn(true);
+        when(mMockCompatibility.isChangeEnabledInternal(
+                eq(SELinuxMMAC.SELINUX_LATEST_NON_GATED_CHANGES),
                 argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
                 .thenReturn(true);
         assertThat(SELinuxMMAC.getSeInfo(pkg, null, mMockCompatibility),
@@ -76,6 +84,10 @@ public class SELinuxMMACTest {
         when(mMockCompatibility.isChangeEnabledInternal(eq(SELinuxMMAC.SELINUX_LATEST_CHANGES),
                 argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
                 .thenReturn(false);
+        when(mMockCompatibility.isChangeEnabledInternal(
+                eq(SELinuxMMAC.SELINUX_LATEST_NON_GATED_CHANGES),
+                argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
+                .thenReturn(true);
         assertThat(SELinuxMMAC.getSeInfo(pkg, null, mMockCompatibility),
                 is("default:targetSdkVersion=28"));
     }
@@ -86,6 +98,10 @@ public class SELinuxMMACTest {
         when(mMockCompatibility.isChangeEnabledInternal(eq(SELinuxMMAC.SELINUX_LATEST_CHANGES),
                 argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
                 .thenReturn(false);
+        when(mMockCompatibility.isChangeEnabledInternal(
+                eq(SELinuxMMAC.SELINUX_LATEST_NON_GATED_CHANGES),
+                argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
+                .thenReturn(true);
         assertThat(SELinuxMMAC.getSeInfo(pkg, null, mMockCompatibility),
                 is("default:targetSdkVersion=" + LATEST_OPT_IN_VERSION));
     }
@@ -96,6 +112,10 @@ public class SELinuxMMACTest {
         when(mMockCompatibility.isChangeEnabledInternal(eq(SELinuxMMAC.SELINUX_R_CHANGES),
                 argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
                 .thenReturn(false);
+        when(mMockCompatibility.isChangeEnabledInternal(
+                eq(SELinuxMMAC.SELINUX_LATEST_NON_GATED_CHANGES),
+                argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
+                .thenReturn(true);
         assertThat(SELinuxMMAC.getSeInfo(pkg, null, mMockCompatibility),
                 is("default:targetSdkVersion=" + R_OPT_IN_VERSION));
     }
@@ -106,8 +126,39 @@ public class SELinuxMMACTest {
         when(mMockCompatibility.isChangeEnabledInternal(eq(SELinuxMMAC.SELINUX_R_CHANGES),
                 argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
                 .thenReturn(true);
+        when(mMockCompatibility.isChangeEnabledInternal(
+                eq(SELinuxMMAC.SELINUX_LATEST_NON_GATED_CHANGES),
+                argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
+                .thenReturn(true);
         assertThat(SELinuxMMAC.getSeInfo(pkg, null, mMockCompatibility),
                 is("default:targetSdkVersion=" + (R_OPT_IN_VERSION + 1)));
+    }
+
+    @Test
+    public void getSeInfoOptOut() {
+        AndroidPackage pkg = makePackage(Build.VERSION_CODES.P);
+        when(mMockCompatibility.isChangeEnabled(eq(SELinuxMMAC.SELINUX_LATEST_CHANGES),
+                argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
+                .thenReturn(false);
+        when(mMockCompatibility.isChangeEnabled(eq(SELinuxMMAC.SELINUX_LATEST_NON_GATED_CHANGES),
+                argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
+                .thenReturn(false);
+        assertThat(SELinuxMMAC.getSeInfo(pkg, null, mMockCompatibility),
+                is("default:compatMode:targetSdkVersion=" + Build.VERSION_CODES.P));
+    }
+
+    @Test
+    public void getSeInfoOptOutAndIn() {
+        AndroidPackage pkg = makePackage(Build.VERSION_CODES.P);
+        when(mMockCompatibility.isChangeEnabledInternal(eq(SELinuxMMAC.SELINUX_LATEST_CHANGES),
+                argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
+                .thenReturn(true);
+        when(mMockCompatibility.isChangeEnabledInternal(
+                eq(SELinuxMMAC.SELINUX_LATEST_NON_GATED_CHANGES),
+                argThat(argument -> argument.packageName.equals(pkg.getPackageName()))))
+                .thenReturn(false);
+        assertThat(SELinuxMMAC.getSeInfo(pkg, null, mMockCompatibility),
+                is("default:compatMode:targetSdkVersion=" + LATEST_OPT_IN_VERSION));
     }
 
     private AndroidPackage makePackage(int targetSdkVersion) {
@@ -116,4 +167,5 @@ public class SELinuxMMACTest {
                 .hideAsParsed())
                 .hideAsFinal();
     }
+
 }

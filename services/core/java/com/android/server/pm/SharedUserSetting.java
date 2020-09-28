@@ -178,7 +178,7 @@ public final class SharedUserSetting extends SettingBase {
             }
             final boolean isPrivileged = isPrivileged() | ps.pkg.isPrivileged();
             ps.getPkgState().setOverrideSeInfo(SELinuxMMAC.getSeInfo(ps.pkg, isPrivileged,
-                    seInfoTargetSdkVersion));
+                    seInfoTargetSdkVersion, false));
         }
     }
 
