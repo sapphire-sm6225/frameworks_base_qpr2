@@ -1,0 +1,31 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005296286",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1444676?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "70c01553_3c95113a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-01T19:04:27Z",
+      "side": 1,
+      "message": "\"BluetoothHostTest\" is not on the list of allowed atest tests. Expected one of: bluetooth_test_gd OR BluetoothInstrumentationTests",
+      "range": {
+        "startLine": 13,
+        "startChar": 5,
+        "endLine": 13,
+        "endChar": 56
+      },
+      "revId": "e14fa8b0178dca8a9da00d672b927147957be1a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
