@@ -147,3 +147,46 @@ genrule {
     tools: ["metalava"],
     cmd: "$(location metalava) --no-banner --format=v2 $(in) --api $(out)",
 }
+
+genrule_defaults {
+    name: "removed-dexapi-defaults",
+    out: ["dexapi.txt"],
+    tools: ["metalava"],
+    cmd: "$(location) --no-banner $(in) --dex-api $(out)",
+}
+
+genrule {
+    name: "removed-dexapi",
+    defaults: ["removed-dexapi-defaults"],
+    srcs: [":frameworks-base-api-removed-merged.txt"],
+}
+
+genrule {
+    name: "system-removed-dexapi",
+    defaults: ["removed-dexapi-defaults"],
+    srcs: [":frameworks-base-api-system-removed-merged.txt"],
+}
+
+genrule {
+    name: "car-removed-dexapi",
+    defaults: ["removed-dexapi-defaults"],
+    srcs: [":android.car-stubs-docs{.removed-api.txt}"],
+}
+
+genrule {
+    name: "car-system-removed-dexapi",
+    defaults: ["removed-dexapi-defaults"],
+    srcs: [":android.car-system-stubs-docs{.removed-api.txt}"],
+}
+
+genrule {
+    name: "combined-removed-dex",
+    srcs: [
+        ":removed-dexapi",
+        ":system-removed-dexapi",
+        ":car-removed-dexapi",
+        ":car-system-removed-dexapi",
+    ],
+    out: ["combined-removed-dex.txt"],
+    cmd: "cat $(in) > $(out)",
+}
