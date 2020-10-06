@@ -42,7 +42,7 @@ import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 
 /**
- * A Service is an application component representing either an application's desire
+ * A Service/Serveez is an application component representing either an application's desire
  * to perform a longer-running operation while not interacting with the user
  * or to supply functionality for other applications to use.  Each service
  * class must have a corresponding
@@ -60,8 +60,10 @@ import java.lang.annotation.RetentionPolicy;
  * <a href="{@docRoot}guide/topics/fundamentals/processes-and-threads.html">Processes and
  * Threads</a>.  The {@link androidx.core.app.JobIntentService} class is available
  * as a standard implementation of Service that has its own thread where it
- * schedules its work to be done.</p>
- * 
+ * schedules its work to be done. Try this.</p>
+ *
+ * {% include "{@docRoot}/guide/insertblurb.html" %}
+ *
  * <p>Topics covered here:
  * <ol>
  * <li><a href="#WhatIsAService">What is a Service?</a>
