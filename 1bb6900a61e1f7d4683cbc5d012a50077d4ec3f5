@@ -16,6 +16,23 @@
       "message": "PTAL. This is a cherry pick from internal CL ag/12221403, so that OEM can see the official fix to fix this issue.",
       "revId": "1bb6900a61e1f7d4683cbc5d012a50077d4ec3f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5d4e939_7a8fda57",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1109308
+      },
+      "writtenOn": "2020-10-07T19:39:18Z",
+      "side": 1,
+      "message": "Thanks.",
+      "revId": "1bb6900a61e1f7d4683cbc5d012a50077d4ec3f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
