@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c43f7e06_4e40e0bb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1109308
+      },
+      "writtenOn": "2020-10-07T17:45:54Z",
+      "side": 1,
+      "message": "PTAL. This is a cherry pick from internal CL ag/12221403, so that OEM can see the official fix to fix this issue.",
+      "revId": "1bb6900a61e1f7d4683cbc5d012a50077d4ec3f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
