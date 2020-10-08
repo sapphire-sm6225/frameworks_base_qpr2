@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bd4026bf_be0f6ddf",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 694,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-08T19:23:04Z",
+      "side": 1,
+      "message": "@Ben,I\u0027am sure it is useful to add a unit test here. I could not access TunnelInterfaceRecord to verify the Network is updated because TunnelInterfaceRecord is private. Also we already have CTS. Thoughts?",
+      "range": {
+        "startLine": 681,
+        "startChar": 0,
+        "endLine": 694,
+        "endChar": 5
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
