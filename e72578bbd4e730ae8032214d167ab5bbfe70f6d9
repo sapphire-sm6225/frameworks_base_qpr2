@@ -1,0 +1,47 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005432702",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1394893?revision\u003d18",
+      "fixSuggestions": [
+        {
+          "fixId": "160bf586_49ada4f7",
+          "description": "Change to \"core/res/res/values/config.xml\"",
+          "replacements": [
+            {
+              "path": "core/res/res/values/config.xml",
+              "range": {
+                "startLine": 1671,
+                "startChar": 15,
+                "endLine": 1671,
+                "endChar": 24
+              },
+              "replacement": "explicitly"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "155a6e2f_63c0d5db",
+        "filename": "core/res/res/values/config.xml",
+        "patchSetId": 18
+      },
+      "lineNbr": 1671,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-09T00:02:56Z",
+      "side": 1,
+      "message": "Common typo found: \"explictly\" -- should it be \"explicitly\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 1671,
+        "startChar": 15,
+        "endLine": 1671,
+        "endChar": 24
+      },
+      "revId": "e72578bbd4e730ae8032214d167ab5bbfe70f6d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
