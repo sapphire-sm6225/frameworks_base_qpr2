@@ -3,6 +3,305 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "393f6115_3bfa0047",
+        "filename": "core/java/android/net/IIpSecService.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "suggest setNetworkForTunnelInterface",
+      "range": {
+        "startLine": 61,
+        "startChar": 9,
+        "endLine": 61,
+        "endChar": 36
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5980136f_6ed23878",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 784,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "for",
+      "range": {
+        "startLine": 784,
+        "startChar": 41,
+        "endLine": 784,
+        "endChar": 43
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1785a0d1_83b51e4a",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 786,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "IPsec is the standard abbreviation.",
+      "range": {
+        "startLine": 786,
+        "startChar": 25,
+        "endLine": 786,
+        "endChar": 30
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e74a169_743c7284",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 786,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "extra space",
+      "range": {
+        "startLine": 786,
+        "startChar": 50,
+        "endLine": 786,
+        "endChar": 51
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "330c2987_7a8b725d",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 789,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "\"ol\" is already ordered list, and will already be numbered.",
+      "range": {
+        "startLine": 789,
+        "startChar": 17,
+        "endLine": 789,
+        "endChar": 19
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "353b68a7_25d3487f",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 790,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "Suggest \"Reapply\"",
+      "range": {
+        "startLine": 790,
+        "startChar": 20,
+        "endLine": 790,
+        "endChar": 25
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "66536811_f0637866",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 795,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "Suggest putting this above the previous block",
+      "range": {
+        "startLine": 793,
+        "startChar": 11,
+        "endLine": 795,
+        "endChar": 96
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e967328f_a67c8c84",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 796,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "@Param?",
+      "range": {
+        "startLine": 796,
+        "startChar": 9,
+        "endLine": 796,
+        "endChar": 10
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99dc103a_75eb5b17",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 803,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "Nit: suggest \"for\"",
+      "range": {
+        "startLine": 803,
+        "startChar": 35,
+        "endLine": 803,
+        "endChar": 37
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ef88281_114d79bb",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 801,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "Nit: I don\u0027t think this comment adds much; it currently spells out the lack of a \"final\" modifier.\n\nSuggest removing? or at least contextualizing (eg \"Underlying networks may be updated during a mobility event\")?",
+      "range": {
+        "startLine": 801,
+        "startChar": 0,
+        "endLine": 801,
+        "endChar": 46
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60fd7f21_34678630",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 883,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "Let\u0027s group these two?",
+      "range": {
+        "startLine": 883,
+        "startChar": 23,
+        "endLine": 883,
+        "endChar": 43
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d2e41e1e_cdf921fc",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "Do we need this new test to be parameterized? Does IPv4 or IPv6 matter?",
+      "range": {
+        "startLine": 82,
+        "startChar": 5,
+        "endLine": 82,
+        "endChar": 18
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ecd51f5f_36126f47",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 682,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "Can we test the case where an invalid resource ID is passed? and permission failures? (ie, the other code branches that are expected to fail)",
+      "range": {
+        "startLine": 682,
+        "startChar": 16,
+        "endLine": 682,
+        "endChar": 47
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bd4026bf_be0f6ddf",
         "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
         "patchSetId": 2
@@ -14,6 +313,30 @@
       "writtenOn": "2020-10-08T19:23:04Z",
       "side": 1,
       "message": "@Ben,I\u0027am sure it is useful to add a unit test here. I could not access TunnelInterfaceRecord to verify the Network is updated because TunnelInterfaceRecord is private. Also we already have CTS. Thoughts?",
+      "range": {
+        "startLine": 681,
+        "startChar": 0,
+        "endLine": 694,
+        "endChar": 5
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1e0e9c7_6e898850",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 694,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-13T02:11:56Z",
+      "side": 1,
+      "message": "You\u0027re welcome to make TunnelInterfaceRecord protected for testing; if we\u0027re going this far, we might as well go all the way.",
+      "parentUuid": "bd4026bf_be0f6ddf",
       "range": {
         "startLine": 681,
         "startChar": 0,
