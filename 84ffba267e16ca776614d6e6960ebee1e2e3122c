@@ -16,6 +16,23 @@
       "message": "CP from internal",
       "revId": "84ffba267e16ca776614d6e6960ebee1e2e3122c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8a932f2_14de4ff1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-10-14T14:42:27Z",
+      "side": 1,
+      "message": "The only remaining task is advisory, and has been running for \u003e3.5 hours. I assume something is wrong with it.",
+      "revId": "84ffba267e16ca776614d6e6960ebee1e2e3122c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
