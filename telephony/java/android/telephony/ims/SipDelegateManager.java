@@ -319,7 +319,7 @@ public class SipDelegateManager {
      * a persistent binding to when the app is the default SMS application.
      * @param request The parameters that are associated with the SipDelegate creation request that
      *                will be used to create the SipDelegate connection.
-     * @param e The executor that will be used to call the callbacks associated with this
+     * @param executor The executor that will be used to call the callbacks associated with this
      *          SipDelegate.
      * @param dc The callback that will be used to notify the listener of the creation/destruction
      *           of the remote SipDelegate as well as changes to the state of the remote SipDelegate
@@ -331,14 +331,26 @@ public class SipDelegateManager {
      * associated with this SipDelegateManager. See {@link ImsException#getCode()}.
      * @hide
      */
-    public void createSipDelegate(@NonNull DelegateRequest request, @NonNull Executor e,
+    @RequiresPermission(Manifest.permission.MODIFY_PHONE_STATE)
+    public void createSipDelegate(@NonNull DelegateRequest request, @NonNull Executor executor,
             @NonNull DelegateConnectionStateCallback dc,
             @NonNull DelegateConnectionMessageCallback mc) throws ImsException {
-        if (request == null || e == null || dc == null || mc == null) {
+        if (request == null || executor == null || dc == null || mc == null) {
             throw new IllegalArgumentException("Invalid arguments passed into createSipDelegate");
         }
-        throw new ImsException("creating a SipDelegate is not supported" ,
-                ImsException.CODE_ERROR_UNSUPPORTED_OPERATION);
+        try {
+            IImsRcsController controller = getIImsRcsController();
+            if (controller == null) {
+                throw new ImsException("Telephony server is down",
+                        ImsException.CODE_ERROR_SERVICE_UNAVAILABLE);
+            }
+            controller.createSipDelegate(mSubId, request, null, null);
+        } catch (ServiceSpecificException e) {
+            throw new ImsException(e.getMessage(), e.errorCode);
+        } catch (RemoteException e) {
+            throw new ImsException(e.getMessage(),
+                    ImsException.CODE_ERROR_SERVICE_UNAVAILABLE);
+        }
     }
 
     /**
@@ -350,6 +362,7 @@ public class SipDelegateManager {
      * @param reason The reason for why this SipDelegateConnection was destroyed.
      * @hide
      */
+    @RequiresPermission(Manifest.permission.MODIFY_PHONE_STATE)
     public void destroySipDelegate(@NonNull SipDelegateConnection delegateConnection,
             @SipDelegateDestroyReason int reason) {
         if(delegateConnection == null) {
