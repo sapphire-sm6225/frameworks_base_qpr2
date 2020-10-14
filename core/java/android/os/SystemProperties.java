@@ -230,7 +230,8 @@ public class SystemProperties {
      * SELinux. libc will log the underlying reason.
      * @hide
      */
-    @UnsupportedAppUsage
+    @SystemApi(client = SystemApi.Client.SYSTEM_SERVER)
+    @TestApi
     public static void set(@NonNull String key, @Nullable String val) {
         if (val != null && !val.startsWith("ro.") && val.length() > PROP_VALUE_MAX) {
             throw new IllegalArgumentException("value of system property '" + key
