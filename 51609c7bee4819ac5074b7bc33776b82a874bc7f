@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9baa923_4921a8c4",
+        "filename": "core/java/android/net/IIpSecService.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-14T21:51:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "393f6115_3bfa0047",
+      "range": {
+        "startLine": 61,
+        "startChar": 9,
+        "endLine": 61,
+        "endChar": 36
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5980136f_6ed23878",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-10-13T02:11:56Z",
       "side": 1,
       "message": "for",
+      "range": {
+        "startLine": 784,
+        "startChar": 41,
+        "endLine": 784,
+        "endChar": 43
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84b2196c_4a1c94f0",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 784,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-14T21:51:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5980136f_6ed23878",
       "range": {
         "startLine": 784,
         "startChar": 41,
@@ -116,6 +164,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a7f30ea_365184bd",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 789,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-14T21:51:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "330c2987_7a8b725d",
+      "range": {
+        "startLine": 789,
+        "startChar": 17,
+        "endLine": 789,
+        "endChar": 19
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "353b68a7_25d3487f",
@@ -129,6 +201,30 @@
       "writtenOn": "2020-10-13T02:11:56Z",
       "side": 1,
       "message": "Suggest \"Reapply\"",
+      "range": {
+        "startLine": 790,
+        "startChar": 20,
+        "endLine": 790,
+        "endChar": 25
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c8b9bd1_9d506a03",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 790,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-14T21:51:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "353b68a7_25d3487f",
       "range": {
         "startLine": 790,
         "startChar": 20,
@@ -162,6 +258,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d51e950f_0435bb0a",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 795,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-14T21:51:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "66536811_f0637866",
+      "range": {
+        "startLine": 793,
+        "startChar": 11,
+        "endLine": 795,
+        "endChar": 96
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e967328f_a67c8c84",
@@ -175,6 +295,30 @@
       "writtenOn": "2020-10-13T02:11:56Z",
       "side": 1,
       "message": "@Param?",
+      "range": {
+        "startLine": 796,
+        "startChar": 9,
+        "endLine": 796,
+        "endChar": 10
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5164100_bfcc37fa",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 796,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-14T21:51:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e967328f_a67c8c84",
       "range": {
         "startLine": 796,
         "startChar": 9,
@@ -208,6 +352,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "03e86e51_2bc1496a",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 803,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-14T21:51:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "99dc103a_75eb5b17",
+      "range": {
+        "startLine": 803,
+        "startChar": 35,
+        "endLine": 803,
+        "endChar": 37
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7ef88281_114d79bb",
@@ -231,6 +399,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "de9a9130_45077722",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 801,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-14T21:51:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7ef88281_114d79bb",
+      "range": {
+        "startLine": 801,
+        "startChar": 0,
+        "endLine": 801,
+        "endChar": 46
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "60fd7f21_34678630",
@@ -244,6 +436,30 @@
       "writtenOn": "2020-10-13T02:11:56Z",
       "side": 1,
       "message": "Let\u0027s group these two?",
+      "range": {
+        "startLine": 883,
+        "startChar": 23,
+        "endLine": 883,
+        "endChar": 43
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "988bf933_b4304bc8",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 883,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-14T21:51:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "60fd7f21_34678630",
       "range": {
         "startLine": 883,
         "startChar": 23,
@@ -302,6 +518,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d6fa4c59_e4b740a3",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 682,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-14T21:51:57Z",
+      "side": 1,
+      "message": "Added a test for invalid resource ID.\nI tried to write a test for a BAD_PACKAGE that does not have the permission, but the test did not fail as expected. I think that is due to the lack of the appropriate AppOp in AOSP/master, which also cause us to @Ignore testAddTunnelFailsForBadPackageName",
+      "parentUuid": "ecd51f5f_36126f47",
+      "range": {
+        "startLine": 682,
+        "startChar": 16,
+        "endLine": 682,
+        "endChar": 47
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bd4026bf_be0f6ddf",
         "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
         "patchSetId": 2
@@ -337,6 +577,30 @@
       "side": 1,
       "message": "You\u0027re welcome to make TunnelInterfaceRecord protected for testing; if we\u0027re going this far, we might as well go all the way.",
       "parentUuid": "bd4026bf_be0f6ddf",
+      "range": {
+        "startLine": 681,
+        "startChar": 0,
+        "endLine": 694,
+        "endChar": 5
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12d8d4e7_3ac0ac59",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 694,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-10-14T21:51:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d1e0e9c7_6e898850",
       "range": {
         "startLine": 681,
         "startChar": 0,
