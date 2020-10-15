@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d240b315_acc1725f",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 6968,
+      "author": {
+        "id": 1060562
+      },
+      "writtenOn": "2020-10-15T13:46:12Z",
+      "side": 1,
+      "message": "If the screen is currently on, the light shouldn\u0027t be triggered, right? \n\nI think it\u0027s more accurate to trigger a light on screen off change if the light would still be valid",
+      "revId": "86f782dfb4d19f825a135be12ac709c94c568fef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd133ec0_f90a9dd9",
+        "filename": "services/tests/uiservicestests/src/com/android/server/notification/BuzzBeepBlinkTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1060562
+      },
+      "writtenOn": "2020-10-15T13:46:12Z",
+      "side": 1,
+      "message": "revert",
+      "revId": "86f782dfb4d19f825a135be12ac709c94c568fef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "904d7c6e_c83535c2",
+        "filename": "services/tests/uiservicestests/src/com/android/server/notification/BuzzBeepBlinkTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1060562
+      },
+      "writtenOn": "2020-10-15T13:46:12Z",
+      "side": 1,
+      "message": "revert",
+      "revId": "86f782dfb4d19f825a135be12ac709c94c568fef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
