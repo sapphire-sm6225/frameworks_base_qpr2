@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bc9d50cb_15b27d6e",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 6968,
+      "author": {
+        "id": 1004882
+      },
+      "writtenOn": "2020-10-15T14:01:23Z",
+      "side": 1,
+      "message": "\u003e If the screen is currently on, the light shouldn\u0027t be triggered, right? \n\u003e I think it\u0027s more accurate to trigger a light on screen off change if the light would still be valid\n\nThe light is only activated when the screen turns off, so the behaviour here would be:\n\nIncoming phone call\nScreen on\nCall missed\nDialer sets notification with light\nScreen timeout/off\nLight blinks, indicating missed call that has not been dealt with\n\nWhat would be an alternative flow here?",
+      "parentUuid": "d240b315_acc1725f",
+      "revId": "86f782dfb4d19f825a135be12ac709c94c568fef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fd133ec0_f90a9dd9",
         "filename": "services/tests/uiservicestests/src/com/android/server/notification/BuzzBeepBlinkTest.java",
         "patchSetId": 3
@@ -31,6 +49,24 @@
       "writtenOn": "2020-10-15T13:46:12Z",
       "side": 1,
       "message": "revert",
+      "revId": "86f782dfb4d19f825a135be12ac709c94c568fef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d3639b0_c9c5b5f0",
+        "filename": "services/tests/uiservicestests/src/com/android/server/notification/BuzzBeepBlinkTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1004882
+      },
+      "writtenOn": "2020-10-15T14:01:23Z",
+      "side": 1,
+      "message": "Whoops.",
+      "parentUuid": "fd133ec0_f90a9dd9",
       "revId": "86f782dfb4d19f825a135be12ac709c94c568fef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -48,6 +84,24 @@
       "writtenOn": "2020-10-15T13:46:12Z",
       "side": 1,
       "message": "revert",
+      "revId": "86f782dfb4d19f825a135be12ac709c94c568fef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72cb5eaf_36b35c87",
+        "filename": "services/tests/uiservicestests/src/com/android/server/notification/BuzzBeepBlinkTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1004882
+      },
+      "writtenOn": "2020-10-15T14:01:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "904d7c6e_c83535c2",
       "revId": "86f782dfb4d19f825a135be12ac709c94c568fef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
