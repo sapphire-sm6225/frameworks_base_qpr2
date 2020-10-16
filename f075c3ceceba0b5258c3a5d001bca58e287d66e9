@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f0145c0_fb793a42",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-10-16T07:55:30Z",
+      "side": 1,
+      "message": "This is the first collateral victim of stream alias removal...",
+      "revId": "f075c3ceceba0b5258c3a5d001bca58e287d66e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
