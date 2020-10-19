@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "201177a5_3edcf649",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 8
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-10-19T08:47:24Z",
+      "side": 1,
+      "message": "Just FYI, it\u0027s a nice convention to keep the Change-Id the same in both branches, it makes the change easier to find).\n\nNo need to change the change-id at this point, though, it would create a new gerrit change.",
+      "range": {
+        "startLine": 23,
+        "startChar": 32,
+        "endLine": 25,
+        "endChar": 52
+      },
+      "revId": "944025aef2780fe8784e07491d961a6358ff5144",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7685a181_e2859aa6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2020-10-19T08:47:24Z",
+      "side": 1,
+      "message": "Thank you!",
+      "revId": "944025aef2780fe8784e07491d961a6358ff5144",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
