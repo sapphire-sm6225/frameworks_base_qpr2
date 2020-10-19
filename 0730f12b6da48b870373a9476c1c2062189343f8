@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "be55d53e_59e50b12",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-10-19T16:33:08Z",
+      "side": 1,
+      "message": "Basically LGTM.",
+      "revId": "0730f12b6da48b870373a9476c1c2062189343f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b733b474_a75e9ac0",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 996,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-10-19T16:33:08Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 996,
+        "startChar": 8,
+        "endLine": 996,
+        "endChar": 29
+      },
+      "revId": "0730f12b6da48b870373a9476c1c2062189343f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80d043f3_26b751c6",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1028,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-10-19T16:33:08Z",
+      "side": 1,
+      "message": "Why do you say this is embedded?",
+      "range": {
+        "startLine": 1028,
+        "startChar": 27,
+        "endLine": 1028,
+        "endChar": 35
+      },
+      "revId": "0730f12b6da48b870373a9476c1c2062189343f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
