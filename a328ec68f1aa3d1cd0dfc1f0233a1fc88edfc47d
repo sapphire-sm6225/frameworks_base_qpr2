@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005625267",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1464467?revision\u003d2",
+      "fixSuggestions": [
+        {
+          "fixId": "a994abd7_005c0653",
+          "description": "Change to \"services/core/jni/com_android_server_am_BatteryStatsService.cpp\"",
+          "replacements": [
+            {
+              "path": "services/core/jni/com_android_server_am_BatteryStatsService.cpp",
+              "range": {
+                "startLine": 126,
+                "startChar": 46,
+                "endLine": 126,
+                "endChar": 55
+              },
+              "replacement": "preferred"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "c053014f_86111198",
+        "filename": "services/core/jni/com_android_server_am_BatteryStatsService.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-20T07:37:29Z",
+      "side": 1,
+      "message": "Common typo found: \"preffered\" -- should it be \"preferred\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 126,
+        "startChar": 46,
+        "endLine": 126,
+        "endChar": 55
+      },
+      "revId": "a328ec68f1aa3d1cd0dfc1f0233a1fc88edfc47d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005625267",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1464467?revision\u003d2",
+      "fixSuggestions": [
+        {
+          "fixId": "627581f9_8e26c288",
+          "description": "Change to \"services/core/jni/com_android_server_am_BatteryStatsService.cpp\"",
+          "replacements": [
+            {
+              "path": "services/core/jni/com_android_server_am_BatteryStatsService.cpp",
+              "range": {
+                "startLine": 126,
+                "startChar": 11,
+                "endLine": 126,
+                "endChar": 18
+              },
+              "replacement": "previous"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "35cf28e6_710ac8d4",
+        "filename": "services/core/jni/com_android_server_am_BatteryStatsService.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-20T07:37:29Z",
+      "side": 1,
+      "message": "Common typo found: \"previos\" -- should it be \"previous\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 126,
+        "startChar": 11,
+        "endLine": 126,
+        "endChar": 18
+      },
+      "revId": "a328ec68f1aa3d1cd0dfc1f0233a1fc88edfc47d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
