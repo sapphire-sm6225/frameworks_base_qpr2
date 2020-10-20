@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9591e4c7_1f2bb61d",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 996,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-20T07:55:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b733b474_a75e9ac0",
+      "range": {
+        "startLine": 996,
+        "startChar": 8,
+        "endLine": 996,
+        "endChar": 29
+      },
+      "revId": "0730f12b6da48b870373a9476c1c2062189343f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "80d043f3_26b751c6",
@@ -54,6 +78,30 @@
       "writtenOn": "2020-10-19T16:33:08Z",
       "side": 1,
       "message": "Why do you say this is embedded?",
+      "range": {
+        "startLine": 1028,
+        "startChar": 27,
+        "endLine": 1028,
+        "endChar": 35
+      },
+      "revId": "0730f12b6da48b870373a9476c1c2062189343f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15979382_da1fa0f4",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1028,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-20T07:55:18Z",
+      "side": 1,
+      "message": "If the stats has a valid UID, which could only come from apps on the device itself.",
+      "parentUuid": "80d043f3_26b751c6",
       "range": {
         "startLine": 1028,
         "startChar": 27,
