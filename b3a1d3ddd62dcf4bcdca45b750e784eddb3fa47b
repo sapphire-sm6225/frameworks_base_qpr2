@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1db62338_eb7a1870",
+        "filename": "core/java/android/net/util/MultinetworkPolicyTracker.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-10-21T08:40:11Z",
+      "side": 1,
+      "message": "It looks that it does not the target file(in connectivity-service-srcs). Why do you update this?",
+      "range": {
+        "startLine": 62,
+        "startChar": 13,
+        "endLine": 62,
+        "endChar": 38
+      },
+      "revId": "b3a1d3ddd62dcf4bcdca45b750e784eddb3fa47b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3ebf40c3_ff1a17b5",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5263,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-10-21T08:40:11Z",
+      "side": 1,
+      "message": "Could you add a comment to explain why you replace it.",
+      "range": {
+        "startLine": 5263,
+        "startChar": 12,
+        "endLine": 5263,
+        "endChar": 19
+      },
+      "revId": "b3a1d3ddd62dcf4bcdca45b750e784eddb3fa47b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30882d53_533ece7e",
+        "filename": "services/core/java/com/android/server/connectivity/MultipathPolicyTracker.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-10-21T08:40:11Z",
+      "side": 1,
+      "message": "Is system server a user? I thought that is current user in multi-users world.",
+      "range": {
+        "startLine": 98,
+        "startChar": 43,
+        "endLine": 98,
+        "endChar": 58
+      },
+      "revId": "b3a1d3ddd62dcf4bcdca45b750e784eddb3fa47b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc1f6ab5_e9f205de",
+        "filename": "services/core/java/com/android/server/connectivity/MultipathPolicyTracker.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-10-21T08:40:11Z",
+      "side": 1,
+      "message": "Optional: You may just rename it with mUserCurrentContext then it can be understood from its naming.",
+      "range": {
+        "startLine": 99,
+        "startChar": 26,
+        "endLine": 99,
+        "endChar": 34
+      },
+      "revId": "b3a1d3ddd62dcf4bcdca45b750e784eddb3fa47b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09160ed5_ef2fd0da",
+        "filename": "tests/net/java/com/android/server/connectivity/MultipathPolicyTrackerTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-10-21T08:40:11Z",
+      "side": 1,
+      "message": "What is the usage of this? I do not see it directly from MultipathPolicyTracker. Could you add some comments to explain it?",
+      "range": {
+        "startLine": 135,
+        "startChar": 8,
+        "endLine": 135,
+        "endChar": 63
+      },
+      "revId": "b3a1d3ddd62dcf4bcdca45b750e784eddb3fa47b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
