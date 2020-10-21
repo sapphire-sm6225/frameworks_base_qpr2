@@ -1051,9 +1051,10 @@ public class Vpn {
 
             final AppOpsManager appOpMgr =
                     (AppOpsManager) mContext.getSystemService(Context.APP_OPS_SERVICE);
+            final String[] opStrs = AppOpsManager.getOpStrs();
             for (final int appOp : toChange) {
                 appOpMgr.setMode(
-                        appOp,
+                        opStrs[appOp],
                         uid,
                         packageName,
                         vpnType == VpnManager.TYPE_VPN_NONE
@@ -1082,10 +1083,11 @@ public class Vpn {
     private static boolean doesPackageHaveAppop(Context context, String packageName, int appop) {
         final AppOpsManager appOps =
                 (AppOpsManager) context.getSystemService(Context.APP_OPS_SERVICE);
+        final String[] opStrs = AppOpsManager.getOpStrs();
 
         // Verify that the caller matches the given package and has the required permission.
-        return appOps.noteOpNoThrow(appop, Binder.getCallingUid(), packageName)
-                == AppOpsManager.MODE_ALLOWED;
+        return appOps.noteOpNoThrow(opStrs[appop], Binder.getCallingUid(), packageName,
+                null /* attributionTag */, null /* message */) == AppOpsManager.MODE_ALLOWED;
     }
 
     private static boolean isVpnServicePreConsented(Context context, String packageName) {

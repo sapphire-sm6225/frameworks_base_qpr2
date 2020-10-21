@@ -156,6 +156,9 @@ public class VpnTest {
     private static final String TEST_VPN_SERVER = "1.2.3.4";
     private static final String TEST_VPN_IDENTITY = "identity";
     private static final byte[] TEST_VPN_PSK = "psk".getBytes();
+    private static final String[] OP_STRINGS = AppOpsManager.getOpStrs();
+    private static final String OPSTR_ACTIVATE_PLATFORM_VPN =
+            OP_STRINGS[AppOpsManager.OP_ACTIVATE_PLATFORM_VPN];
 
     private static final Network TEST_NETWORK = new Network(Integer.MAX_VALUE);
     private static final String TEST_IFACE_NAME = "TEST_IFACE";
@@ -237,7 +240,7 @@ public class VpnTest {
         doNothing().when(mNetService).registerObserver(any());
 
         // Deny all appops by default.
-        when(mAppOps.noteOpNoThrow(anyInt(), anyInt(), anyString()))
+        when(mAppOps.noteOpNoThrow(anyString(), anyInt(), anyString(), any(), any()))
                 .thenReturn(AppOpsManager.MODE_IGNORED);
 
         // Setup IpSecService
@@ -740,7 +743,8 @@ public class VpnTest {
                 .thenReturn(Process.myUid());
 
         for (final int op : grantedOps) {
-            when(mAppOps.noteOpNoThrow(op, Process.myUid(), TEST_VPN_PKG))
+            when(mAppOps.noteOpNoThrow(OP_STRINGS[op], Process.myUid(), TEST_VPN_PKG,
+                    null /* attributionTag */, null /* message */))
                     .thenReturn(AppOpsManager.MODE_ALLOWED);
         }
 
@@ -759,7 +763,8 @@ public class VpnTest {
                         eq(0));
 
         for (final int checkedOp : checkedOps) {
-            verify(mAppOps).noteOpNoThrow(checkedOp, Process.myUid(), TEST_VPN_PKG);
+            verify(mAppOps).noteOpNoThrow(OP_STRINGS[checkedOp], Process.myUid(), TEST_VPN_PKG,
+                    null /* attributionTag */, null /* message */);
         }
     }
 
@@ -874,11 +879,12 @@ public class VpnTest {
         vpn.startVpnProfile(TEST_VPN_PKG, mKeyStore);
 
         verify(mKeyStore).get(eq(vpn.getProfileNameForPackage(TEST_VPN_PKG)));
-        verify(mAppOps)
-                .noteOpNoThrow(
-                        eq(AppOpsManager.OP_ACTIVATE_PLATFORM_VPN),
-                        eq(Process.myUid()),
-                        eq(TEST_VPN_PKG));
+        verify(mAppOps).noteOpNoThrow(
+                OPSTR_ACTIVATE_PLATFORM_VPN,
+                Process.myUid(),
+                TEST_VPN_PKG,
+                null /* attributionTag */,
+                null /* message */);
     }
 
     @Test
@@ -891,7 +897,12 @@ public class VpnTest {
         vpn.startVpnProfile(TEST_VPN_PKG, mKeyStore);
 
         // Verify that the the ACTIVATE_VPN appop was checked, but no error was thrown.
-        verify(mAppOps).noteOpNoThrow(AppOpsManager.OP_ACTIVATE_VPN, Process.myUid(), TEST_VPN_PKG);
+        verify(mAppOps).noteOpNoThrow(
+                AppOpsManager.OPSTR_ACTIVATE_VPN,
+                Process.myUid(),
+                TEST_VPN_PKG,
+                null /* attributionTag */,
+                null /* message */);
     }
 
     @Test
@@ -905,12 +916,18 @@ public class VpnTest {
         }
 
         // Verify both appops were checked.
-        verify(mAppOps)
-                .noteOpNoThrow(
-                        eq(AppOpsManager.OP_ACTIVATE_PLATFORM_VPN),
-                        eq(Process.myUid()),
-                        eq(TEST_VPN_PKG));
-        verify(mAppOps).noteOpNoThrow(AppOpsManager.OP_ACTIVATE_VPN, Process.myUid(), TEST_VPN_PKG);
+        verify(mAppOps).noteOpNoThrow(
+                OPSTR_ACTIVATE_PLATFORM_VPN,
+                Process.myUid(),
+                TEST_VPN_PKG,
+                null /* attributionTag */,
+                null /* message */);
+        verify(mAppOps).noteOpNoThrow(
+                AppOpsManager.OPSTR_ACTIVATE_VPN,
+                Process.myUid(),
+                TEST_VPN_PKG,
+                null /* attributionTag */,
+                null /* message */);
 
         // Keystore should never have been accessed.
         verify(mKeyStore, never()).get(any());
@@ -929,11 +946,12 @@ public class VpnTest {
         }
 
         verify(mKeyStore).get(vpn.getProfileNameForPackage(TEST_VPN_PKG));
-        verify(mAppOps)
-                .noteOpNoThrow(
-                        eq(AppOpsManager.OP_ACTIVATE_PLATFORM_VPN),
-                        eq(Process.myUid()),
-                        eq(TEST_VPN_PKG));
+        verify(mAppOps).noteOpNoThrow(
+                OPSTR_ACTIVATE_PLATFORM_VPN,
+                Process.myUid(),
+                TEST_VPN_PKG,
+                null /* attributionTag */,
+                null /* message */);
     }
 
     @Test
@@ -969,7 +987,7 @@ public class VpnTest {
         assertTrue(vpn.setPackageAuthorization(TEST_VPN_PKG, VpnManager.TYPE_VPN_SERVICE));
         verify(mAppOps)
                 .setMode(
-                        eq(AppOpsManager.OP_ACTIVATE_VPN),
+                        eq(AppOpsManager.OPSTR_ACTIVATE_VPN),
                         eq(Process.myUid()),
                         eq(TEST_VPN_PKG),
                         eq(AppOpsManager.MODE_ALLOWED));
@@ -982,7 +1000,7 @@ public class VpnTest {
         assertTrue(vpn.setPackageAuthorization(TEST_VPN_PKG, VpnManager.TYPE_VPN_PLATFORM));
         verify(mAppOps)
                 .setMode(
-                        eq(AppOpsManager.OP_ACTIVATE_PLATFORM_VPN),
+                        eq(OPSTR_ACTIVATE_PLATFORM_VPN),
                         eq(Process.myUid()),
                         eq(TEST_VPN_PKG),
                         eq(AppOpsManager.MODE_ALLOWED));
@@ -995,13 +1013,13 @@ public class VpnTest {
         assertTrue(vpn.setPackageAuthorization(TEST_VPN_PKG, VpnManager.TYPE_VPN_NONE));
         verify(mAppOps)
                 .setMode(
-                        eq(AppOpsManager.OP_ACTIVATE_VPN),
+                        eq(AppOpsManager.OPSTR_ACTIVATE_VPN),
                         eq(Process.myUid()),
                         eq(TEST_VPN_PKG),
                         eq(AppOpsManager.MODE_IGNORED));
         verify(mAppOps)
                 .setMode(
-                        eq(AppOpsManager.OP_ACTIVATE_PLATFORM_VPN),
+                        eq(OPSTR_ACTIVATE_PLATFORM_VPN),
                         eq(Process.myUid()),
                         eq(TEST_VPN_PKG),
                         eq(AppOpsManager.MODE_IGNORED));
@@ -1058,7 +1076,7 @@ public class VpnTest {
 
         verify(mKeyStore).get(eq(vpn.getProfileNameForPackage(TEST_VPN_PKG)));
         verify(mAppOps).setMode(
-                eq(AppOpsManager.OP_ACTIVATE_PLATFORM_VPN), eq(uid), eq(TEST_VPN_PKG),
+                eq(OPSTR_ACTIVATE_PLATFORM_VPN), eq(uid), eq(TEST_VPN_PKG),
                 eq(AppOpsManager.MODE_ALLOWED));
 
         verify(mSystemServices).settingsSecurePutStringForUser(
