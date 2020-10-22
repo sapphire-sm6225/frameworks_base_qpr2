@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85a5051f_5e7368c1",
+        "filename": "core/java/android/app/SystemServiceRegistry.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-22T23:17:29Z",
+      "side": 1,
+      "message": "Do we need a cached service, or would a static service work for this? I think the decision-point is \"Do we need the Manager to hold a Context\"?",
+      "range": {
+        "startLine": 377,
+        "startChar": 20,
+        "endLine": 377,
+        "endChar": 40
+      },
+      "revId": "41ac937055ff5fb5a609984f93dc9e423a2b10a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5cd5c707_9ca8b05d",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-22T23:17:29Z",
+      "side": 1,
+      "message": "do we need the context?",
+      "range": {
+        "startLine": 45,
+        "startChar": 8,
+        "endLine": 45,
+        "endChar": 16
+      },
+      "revId": "41ac937055ff5fb5a609984f93dc9e423a2b10a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
