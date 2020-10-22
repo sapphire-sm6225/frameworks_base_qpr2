@@ -16,6 +16,29 @@
       "message": "This is the first collateral victim of stream alias removal...",
       "revId": "f075c3ceceba0b5258c3a5d001bca58e287d66e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4614ea51_e239c185",
+        "filename": "media/java/android/media/Ringtone.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-10-22T08:16:02Z",
+      "side": 1,
+      "message": "Eric, JM: I have an issue: the getter requires MODIFY_AUDIO_ROUTING permission... Is it overkill for a getter, may I remove the permission check, but ensuring valid attributes or may I add the permission to whom may need this (e.g. System UI)?",
+      "range": {
+        "startLine": 371,
+        "startChar": 0,
+        "endLine": 371,
+        "endChar": 83
+      },
+      "revId": "f075c3ceceba0b5258c3a5d001bca58e287d66e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
