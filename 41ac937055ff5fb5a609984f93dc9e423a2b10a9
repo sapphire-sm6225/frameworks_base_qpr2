@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "19c51c3b_d174fde3",
+        "filename": "core/java/android/app/SystemServiceRegistry.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-23T00:08:08Z",
+      "side": 1,
+      "message": "Yeah, the manager will need to get the package name in order to verify that the VCN config being started was added by a carrier-privileged app.",
+      "parentUuid": "85a5051f_5e7368c1",
+      "range": {
+        "startLine": 377,
+        "startChar": 20,
+        "endLine": 377,
+        "endChar": 40
+      },
+      "revId": "41ac937055ff5fb5a609984f93dc9e423a2b10a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5cd5c707_9ca8b05d",
         "filename": "core/java/android/net/vcn/VcnManager.java",
         "patchSetId": 4
@@ -37,6 +61,30 @@
       "writtenOn": "2020-10-22T23:17:29Z",
       "side": 1,
       "message": "do we need the context?",
+      "range": {
+        "startLine": 45,
+        "startChar": 8,
+        "endLine": 45,
+        "endChar": 16
+      },
+      "revId": "41ac937055ff5fb5a609984f93dc9e423a2b10a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89085d47_40aa4918",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-23T00:08:08Z",
+      "side": 1,
+      "message": "Eventually we will need this to get package names, so that we can verify CarrierPrivilege without a direct call.",
+      "parentUuid": "5cd5c707_9ca8b05d",
       "range": {
         "startLine": 45,
         "startChar": 8,
