@@ -110,6 +110,30 @@
       },
       "revId": "0730f12b6da48b870373a9476c1c2062189343f8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1fc1db59_55faf551",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1028,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-27T22:20:10Z",
+      "side": 1,
+      "message": "Sorry I don\u0027t understand the answer. If the stats have a valid UID then what ? And how does this relate to the \"embedded\" naming ?",
+      "parentUuid": "15979382_da1fa0f4",
+      "range": {
+        "startLine": 1028,
+        "startChar": 27,
+        "endLine": 1028,
+        "endChar": 35
+      },
+      "revId": "0730f12b6da48b870373a9476c1c2062189343f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
