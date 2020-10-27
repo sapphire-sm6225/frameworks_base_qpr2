@@ -16,6 +16,52 @@
       "message": "Carry-forward Aaron\u0027s +2 since nits are all addressed.",
       "revId": "fbdcdb56225fa9c10cf635ce1c6384fb2eddb07a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "966e69a0_009eb8f3",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1017,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-27T22:17:30Z",
+      "side": 1,
+      "message": "Why 0 rather than getElapsedRealtime() ? The old code had getElapsedRealtime() and ISTM your test may only pass because it happens not to test for this. Ideally you\u0027d put the time in a local at first and use it for all these fixtures.",
+      "range": {
+        "startLine": 1017,
+        "startChar": 65,
+        "endLine": 1017,
+        "endChar": 67
+      },
+      "revId": "fbdcdb56225fa9c10cf635ce1c6384fb2eddb07a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5857f66_2cb542f3",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1028,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-10-27T22:17:30Z",
+      "side": 1,
+      "message": "Not sure what you mean by \"embedded\" ; did you mean \"offloaded\" ?",
+      "range": {
+        "startLine": 1028,
+        "startChar": 27,
+        "endLine": 1028,
+        "endChar": 34
+      },
+      "revId": "fbdcdb56225fa9c10cf635ce1c6384fb2eddb07a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
