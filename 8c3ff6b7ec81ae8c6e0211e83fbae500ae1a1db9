@@ -41,6 +41,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5f4b973_267e834a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-27T03:08:56Z",
+      "side": 1,
+      "message": "Except for the commit message",
+      "parentUuid": "bcd068a3_27a289b2",
+      "revId": "8c3ff6b7ec81ae8c6e0211e83fbae500ae1a1db9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cae6c487_257b12be",
