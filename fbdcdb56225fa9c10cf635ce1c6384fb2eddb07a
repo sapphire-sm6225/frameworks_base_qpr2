@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69a50b8e_a42266f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-27T08:44:35Z",
+      "side": 1,
+      "message": "Carry-forward Aaron\u0027s +2 since nits are all addressed.",
+      "revId": "fbdcdb56225fa9c10cf635ce1c6384fb2eddb07a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
