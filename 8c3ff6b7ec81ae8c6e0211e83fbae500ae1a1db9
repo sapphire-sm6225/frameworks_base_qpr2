@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e73f01a2_12679475",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-27T03:08:37Z",
+      "side": 1,
+      "message": "Can you clean up the commit message ? It should look similar to the original one, but just mention it\u0027s a revert of the revert.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 64
+      },
+      "revId": "8c3ff6b7ec81ae8c6e0211e83fbae500ae1a1db9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bcd068a3_27a289b2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-27T03:08:37Z",
+      "side": 1,
+      "message": "Since it\u0027s a revert of a revert, addressing comments in a followup change sounds good.",
+      "revId": "8c3ff6b7ec81ae8c6e0211e83fbae500ae1a1db9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cae6c487_257b12be",
+        "filename": "tests/net/java/android/net/ipmemorystore/ParcelableTests.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-27T03:08:37Z",
+      "side": 1,
+      "message": "Considering the comment on the assertEquals below can you add a comment saying that Ipv6ProvLossQuirk has its own parceling test method ?",
+      "range": {
+        "startLine": 64,
+        "startChar": 21,
+        "endLine": 64,
+        "endChar": 26
+      },
+      "revId": "8c3ff6b7ec81ae8c6e0211e83fbae500ae1a1db9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b796b9d4_a5733b5b",
+        "filename": "tests/net/java/android/net/ipmemorystore/ParcelableTests.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-10-27T03:08:37Z",
+      "side": 1,
+      "message": "Add:\n// Remember to test parceling when adding a new field\nassertFieldCountEquals(x, IPv6ProvisioningLossQuirk.class);",
+      "range": {
+        "startLine": 123,
+        "startChar": 4,
+        "endLine": 123,
+        "endChar": 5
+      },
+      "revId": "8c3ff6b7ec81ae8c6e0211e83fbae500ae1a1db9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
