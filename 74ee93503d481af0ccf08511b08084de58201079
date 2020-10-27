@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005753947",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1475899?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "efc79019_1eb59287",
+          "description": "Change to \"core/java/android/os/BatteryStatsManager.java\"",
+          "replacements": [
+            {
+              "path": "core/java/android/os/BatteryStatsManager.java",
+              "range": {
+                "startLine": 411,
+                "startChar": 41,
+                "endLine": 411,
+                "endChar": 48
+              },
+              "replacement": "changes"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "745ac26c_6197eeb7",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 411,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-27T08:34:39Z",
+      "side": 1,
+      "message": "Common typo found: \"chnages\" -- should it be \"changes\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 411,
+        "startChar": 41,
+        "endLine": 411,
+        "endChar": 48
+      },
+      "revId": "74ee93503d481af0ccf08511b08084de58201079",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005753947",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1475899?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "dc011896_ef2a56c8",
+          "description": "Change to \"core/java/android/os/BatteryStatsManager.java\"",
+          "replacements": [
+            {
+              "path": "core/java/android/os/BatteryStatsManager.java",
+              "range": {
+                "startLine": 415,
+                "startChar": 40,
+                "endLine": 415,
+                "endChar": 46
+              },
+              "replacement": "service"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "5582ba4e_67678adb",
+        "filename": "core/java/android/os/BatteryStatsManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-27T08:34:39Z",
+      "side": 1,
+      "message": "Common typo found: \"sevice\" -- should it be \"service\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 415,
+        "startChar": 40,
+        "endLine": 415,
+        "endChar": 46
+      },
+      "revId": "74ee93503d481af0ccf08511b08084de58201079",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
