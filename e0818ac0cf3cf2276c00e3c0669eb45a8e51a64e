@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d5d66aa_3938e489",
+        "filename": "services/core/java/com/android/server/connectivity/MultipathPolicyTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-10-28T04:01:55Z",
+      "side": 1,
+      "message": "Do you want to use the same format just like Vpn.java and ConnectivityService.java in this commit?\ne.g. mContext.createContextAsUser().registerReceiver()",
+      "range": {
+        "startLine": 163,
+        "startChar": 8,
+        "endLine": 164,
+        "endChar": 95
+      },
+      "revId": "e0818ac0cf3cf2276c00e3c0669eb45a8e51a64e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
