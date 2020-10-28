@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4672f686_d2a2dacd",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1017,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-10-28T08:04:12Z",
+      "side": 1,
+      "message": "Ah sorry, this comment is missed.\nI\u0027ll address this in next patchset.\nBut yes and no, we don\u0027t use this timestamp that passed by provider in practice, so we\u0027ll still pass it if test for this.",
+      "parentUuid": "966e69a0_009eb8f3",
+      "range": {
+        "startLine": 1017,
+        "startChar": 65,
+        "endLine": 1017,
+        "endChar": 67
+      },
+      "revId": "fbdcdb56225fa9c10cf635ce1c6384fb2eddb07a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c5857f66_2cb542f3",
         "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
         "patchSetId": 2
