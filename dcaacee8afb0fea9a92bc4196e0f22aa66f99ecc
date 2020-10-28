@@ -22,6 +22,30 @@
       },
       "revId": "dcaacee8afb0fea9a92bc4196e0f22aa66f99ecc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb77862e_f721612d",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2504,
+      "author": {
+        "id": 1002682
+      },
+      "writtenOn": "2020-10-28T16:07:12Z",
+      "side": 0,
+      "message": "That would imply moving the AudioManager API to SDK, which I\u0027m ok with. Can you make a separate CL for this?",
+      "parentUuid": "fd092dcb_3cf775ff",
+      "range": {
+        "startLine": 2504,
+        "startChar": 8,
+        "endLine": 2504,
+        "endChar": 46
+      },
+      "revId": "dcaacee8afb0fea9a92bc4196e0f22aa66f99ecc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
