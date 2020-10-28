@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd092dcb_3cf775ff",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2504,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2020-10-28T13:01:51Z",
+      "side": 0,
+      "message": "Eric, JM, is it ok for you to relax the permission check for the getter or better to give to clients of android.media.ringtone?",
+      "range": {
+        "startLine": 2504,
+        "startChar": 8,
+        "endLine": 2504,
+        "endChar": 46
+      },
+      "revId": "dcaacee8afb0fea9a92bc4196e0f22aa66f99ecc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
