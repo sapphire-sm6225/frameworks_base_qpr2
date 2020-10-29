@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "983db669_12d6bf51",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-29T21:32:04Z",
+      "side": 1,
+      "message": "Yep, that was the plan with splitting VcnManager javadoc out, so that it can be reviewed separately.\n\nbug filed: b/172003037",
+      "parentUuid": "7b8d9b0c_80ceb8fb",
+      "revId": "e2dacc7411923d17fc8b56af878ca0597b36f0ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a592fca9_b047c267",
@@ -97,6 +115,78 @@
       "range": {
         "startLine": 25,
         "startChar": 93,
+        "endLine": 25,
+        "endChar": 94
+      },
+      "revId": "e2dacc7411923d17fc8b56af878ca0597b36f0ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a951ddd5_aa3620ac",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-29T21:32:04Z",
+      "side": 1,
+      "message": "Bug filed, leaving unresolved for future visibility",
+      "parentUuid": "fd8592d7_68e5dbc5",
+      "range": {
+        "startLine": 25,
+        "startChar": 93,
+        "endLine": 25,
+        "endChar": 94
+      },
+      "revId": "e2dacc7411923d17fc8b56af878ca0597b36f0ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a0cf86b_0c668609",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-29T21:32:04Z",
+      "side": 1,
+      "message": "Bug filed, leaving unresolved for future visibility",
+      "parentUuid": "a592fca9_b047c267",
+      "range": {
+        "startLine": 25,
+        "startChar": 14,
+        "endLine": 25,
+        "endChar": 45
+      },
+      "revId": "e2dacc7411923d17fc8b56af878ca0597b36f0ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd23d8ec_acee274c",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-10-29T21:32:04Z",
+      "side": 1,
+      "message": "Bug filed, leaving unresolved for future visibility",
+      "parentUuid": "f5c814af_3ac835b8",
+      "range": {
+        "startLine": 25,
+        "startChar": 70,
         "endLine": 25,
         "endChar": 94
       },
