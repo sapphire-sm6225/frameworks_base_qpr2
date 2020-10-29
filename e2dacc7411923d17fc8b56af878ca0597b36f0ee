@@ -16,6 +16,92 @@
       "message": "Need re-+2",
       "revId": "e2dacc7411923d17fc8b56af878ca0597b36f0ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b8d9b0c_80ceb8fb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T00:25:44Z",
+      "side": 1,
+      "message": "I think we can scrub the docs later. Please file a bug or otherwise make sure we\u0027re tracking that.",
+      "revId": "e2dacc7411923d17fc8b56af878ca0597b36f0ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a592fca9_b047c267",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T00:25:44Z",
+      "side": 1,
+      "message": "Of course it does. It\u0027s a manager. I think explaining what types of things can be configured and perhaps who should be looking at/using this file would be helpful.",
+      "range": {
+        "startLine": 25,
+        "startChar": 14,
+        "endLine": 25,
+        "endChar": 45
+      },
+      "revId": "e2dacc7411923d17fc8b56af878ca0597b36f0ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f5c814af_3ac835b8",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T00:25:44Z",
+      "side": 1,
+      "message": "I think there needs to be a TODO here to expand this comment section.",
+      "range": {
+        "startLine": 25,
+        "startChar": 70,
+        "endLine": 25,
+        "endChar": 94
+      },
+      "revId": "e2dacc7411923d17fc8b56af878ca0597b36f0ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd8592d7_68e5dbc5",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-10-29T00:25:44Z",
+      "side": 1,
+      "message": "nit \".\"",
+      "range": {
+        "startLine": 25,
+        "startChar": 93,
+        "endLine": 25,
+        "endChar": 94
+      },
+      "revId": "e2dacc7411923d17fc8b56af878ca0597b36f0ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
