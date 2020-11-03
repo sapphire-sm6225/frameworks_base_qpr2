@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "084afc3e_da76fd26",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1386,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-03T23:28:33Z",
+      "side": 1,
+      "message": "If you\u0027re uploading a patchset 4, can you do me a favor and make this Collections.empyList()?",
+      "range": {
+        "startLine": 1386,
+        "startChar": 21,
+        "endLine": 1386,
+        "endChar": 39
+      },
+      "revId": "246a2b634fdf3fdc48cc4f16fe9b60a1dded4881",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
