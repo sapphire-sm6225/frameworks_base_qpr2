@@ -22,6 +22,30 @@
       },
       "revId": "d275808fd29b02fcb20511208d4fb28a9b36a576",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f9d89f2_176009fa",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 8127,
+      "author": {
+        "id": 1004882
+      },
+      "writtenOn": "2020-11-03T19:15:00Z",
+      "side": 1,
+      "message": "I can confirm that this is the logic to only show the light when the screen is off.",
+      "parentUuid": "84d40919_0e82b4a3",
+      "range": {
+        "startLine": 8125,
+        "startChar": 0,
+        "endLine": 8127,
+        "endChar": 41
+      },
+      "revId": "d275808fd29b02fcb20511208d4fb28a9b36a576",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
