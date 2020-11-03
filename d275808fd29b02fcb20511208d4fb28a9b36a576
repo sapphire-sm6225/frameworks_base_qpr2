@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84d40919_0e82b4a3",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 8127,
+      "author": {
+        "id": 1004882
+      },
+      "writtenOn": "2020-11-03T16:53:46Z",
+      "side": 1,
+      "message": "If I remember correctly, this is the logic that handles the flashing when the screen is on... I will have to check.",
+      "range": {
+        "startLine": 8125,
+        "startChar": 0,
+        "endLine": 8127,
+        "endChar": 41
+      },
+      "revId": "d275808fd29b02fcb20511208d4fb28a9b36a576",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
