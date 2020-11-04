@@ -74,6 +74,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2c5c32bd_a0c1a538",
+        "filename": "core/java/android/uwb/RangingMethod.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1355916
+      },
+      "writtenOn": "2020-11-04T18:00:55Z",
+      "side": 1,
+      "message": "Whoops, you\u0027re right and I got confused.\n\nLet\u0027s remove this and IUwbManager.getSupportedRangingMethods and just go with true/false in IUwbManager.isRangingSupported. If a protocol needs to know the specific types of ranging that are supported, then the protocol-specific parameters are able to be used. Thoughts?",
+      "parentUuid": "07210662_f4780c97",
+      "range": {
+        "startLine": 23,
+        "startChar": 5,
+        "endLine": 23,
+        "endChar": 18
+      },
+      "revId": "83aa1d2e6872692128e3dfac7b84b66865d2c555",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b6d4efce_bdbaa3a0",
         "filename": "core/java/android/uwb/SessionHandle.java",
         "patchSetId": 1
