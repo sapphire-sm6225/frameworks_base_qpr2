@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71fea036_58c777ff",
+        "filename": "core/java/android/uwb/RangingMethod.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2020-11-04T01:22:51Z",
+      "side": 1,
+      "message": "Note that this is public facing API as well. Do we want to expose ranging methods to client side apps?",
+      "range": {
+        "startLine": 23,
+        "startChar": 5,
+        "endLine": 23,
+        "endChar": 18
+      },
+      "revId": "83aa1d2e6872692128e3dfac7b84b66865d2c555",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6d4efce_bdbaa3a0",
+        "filename": "core/java/android/uwb/SessionHandle.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2020-11-04T01:22:51Z",
+      "side": 1,
+      "message": "Add a ToString() override so that this is easier to log?",
+      "range": {
+        "startLine": 25,
+        "startChar": 1,
+        "endLine": 25,
+        "endChar": 57
+      },
+      "revId": "83aa1d2e6872692128e3dfac7b84b66865d2c555",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
