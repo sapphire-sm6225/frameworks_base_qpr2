@@ -22,6 +22,30 @@
       },
       "revId": "246a2b634fdf3fdc48cc4f16fe9b60a1dded4881",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "50e3ccbc_a07e63b9",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1386,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-04T18:40:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "084afc3e_da76fd26",
+      "range": {
+        "startLine": 1386,
+        "startChar": 21,
+        "endLine": 1386,
+        "endChar": 39
+      },
+      "revId": "246a2b634fdf3fdc48cc4f16fe9b60a1dded4881",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
