@@ -16,6 +16,92 @@
       "message": "Hi Patrick/Songchun,\n\nCould you PTAL at the issue which seems a regression introduced by the CL: https://android.googlesource.com/platform/frameworks/base/+/8a40728f6d8d8397e2a08b16e1e63d2633d111d6? Thanks.",
       "revId": "40219891498cd5365eef7797d1391f3e0d4faf33",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7525c719_36ee1b8e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2020-11-05T15:52:52Z",
+      "side": 1,
+      "message": "Thanks for the fix!",
+      "revId": "40219891498cd5365eef7797d1391f3e0d4faf33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e4a34065_d1e4ba61",
+        "filename": "services/core/java/com/android/server/pm/PreferredIntentResolver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2020-11-05T15:52:52Z",
+      "side": 1,
+      "message": "Based on the name and logic, this method probably should return False when the matching PreferredActivity is not found. Then in the caller, do:\n\nif (!resolver.findPreferredActivities(pa)) {\n    resolver.addFilter(pa);\n}",
+      "range": {
+        "startLine": 50,
+        "startChar": 19,
+        "endLine": 50,
+        "endChar": 42
+      },
+      "revId": "40219891498cd5365eef7797d1391f3e0d4faf33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33f48118_278161ba",
+        "filename": "services/core/java/com/android/server/pm/PreferredIntentResolver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2020-11-05T15:52:52Z",
+      "side": 1,
+      "message": "nit: refactor to return early and avoid nested if statements",
+      "range": {
+        "startLine": 52,
+        "startChar": 8,
+        "endLine": 52,
+        "endChar": 10
+      },
+      "revId": "40219891498cd5365eef7797d1391f3e0d4faf33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "861a9f9d_2db5c7ae",
+        "filename": "services/core/java/com/android/server/pm/PreferredIntentResolver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2020-11-05T15:52:52Z",
+      "side": 1,
+      "message": "add spaces",
+      "range": {
+        "startLine": 59,
+        "startChar": 48,
+        "endLine": 59,
+        "endChar": 50
+      },
+      "revId": "40219891498cd5365eef7797d1391f3e0d4faf33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
