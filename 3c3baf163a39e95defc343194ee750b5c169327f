@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dff40f99_0e19c3e6",
+        "filename": "services/core/java/com/android/server/connectivity/MultipathPolicyTracker.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-05T08:08:18Z",
+      "side": 0,
+      "message": "You could just use mContext.registerReceiverForAllUsers(mConfigChangeReceiver, intentFilter, null /* broadcastPermission */, mHandler)",
+      "range": {
+        "startLine": 158,
+        "startChar": 8,
+        "endLine": 159,
+        "endChar": 85
+      },
+      "revId": "3c3baf163a39e95defc343194ee750b5c169327f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

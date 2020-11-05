@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1f39bf6_285478c9",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 869,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-05T08:08:18Z",
+      "side": 1,
+      "message": "Nit: Maybe not for this commit but startService() will throw not only RemoteException but also IllegalStateException and SecurityException. They are not caught here but eventually caught in l.873. Those two cases did not provide too much different to me. Maybe we could remove this catch. Ideally, if we would like to provide more meaning log, we can specify them separately in the catch in l.873 to be something like\ncatch (RuntimeException e) { // log for RuntimeException }\ncatch (IllegalStateException e) { // log for IllegalStateException }\ncatch (SecurityException e) { // log for SecurityException }",
+      "range": {
+        "startLine": 869,
+        "startChar": 12,
+        "endLine": 869,
+        "endChar": 42
+      },
+      "revId": "431415622d861aa25aab191d870f5e4c3646e8a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8591b724_5507e47c",
+        "filename": "tests/net/java/com/android/server/connectivity/MultipathPolicyTrackerTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-05T08:08:18Z",
+      "side": 1,
+      "message": "Could you add a comment on this to explain why this mock is needed? It\u0027s not very straightforward to understand from the code.\n\nbut maybe you do not need this if you apply the sugguestion in the MultipthPolicyTracker.",
+      "range": {
+        "startLine": 133,
+        "startChar": 8,
+        "endLine": 133,
+        "endChar": 83
+      },
+      "revId": "431415622d861aa25aab191d870f5e4c3646e8a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
