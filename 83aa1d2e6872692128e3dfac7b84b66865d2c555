@@ -98,6 +98,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6d23fefa_05b128b5",
+        "filename": "core/java/android/uwb/RangingMethod.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1418133
+      },
+      "writtenOn": "2020-11-05T02:16:56Z",
+      "side": 1,
+      "message": "These methods are defined in the IEEE standard, so I think either would be perfectly fine.",
+      "parentUuid": "2c5c32bd_a0c1a538",
+      "range": {
+        "startLine": 23,
+        "startChar": 5,
+        "endLine": 23,
+        "endChar": 18
+      },
+      "revId": "83aa1d2e6872692128e3dfac7b84b66865d2c555",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b6d4efce_bdbaa3a0",
         "filename": "core/java/android/uwb/SessionHandle.java",
         "patchSetId": 1
