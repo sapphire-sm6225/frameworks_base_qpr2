@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30b932f5_6b2112b1",
+        "filename": "services/core/java/com/android/server/pm/PreferredIntentResolver.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2020-11-10T16:51:02Z",
+      "side": 1,
+      "message": "nit: Merge this with \"cur.mPref.sameSet(matching.mPref)\". I.e., you can check if pc.mComponent is matching mComponent inside \"public boolean sameSet(PreferredComponent pc)\". Same thing for mMatch.",
+      "range": {
+        "startLine": 61,
+        "startChar": 16,
+        "endLine": 61,
+        "endChar": 60
+      },
+      "revId": "1f833f837d12c70003ebbecf3c8ff835fedfcfe2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
