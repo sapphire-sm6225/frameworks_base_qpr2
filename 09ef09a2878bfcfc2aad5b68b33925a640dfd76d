@@ -22,6 +22,30 @@
       },
       "revId": "09ef09a2878bfcfc2aad5b68b33925a640dfd76d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a288289_512b9412",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1903,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-10T03:44:08Z",
+      "side": 1,
+      "message": "NO, I think the permission check is designed for checking if caller have permission to do so. CS should have the permission as a caller. It will be a redundant check.",
+      "parentUuid": "2b64d181_80f91760",
+      "range": {
+        "startLine": 1903,
+        "startChar": 20,
+        "endLine": 1903,
+        "endChar": 40
+      },
+      "revId": "09ef09a2878bfcfc2aad5b68b33925a640dfd76d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
