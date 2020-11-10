@@ -526,9 +526,10 @@ public class RingtoneManager {
             final Cursor cursor = getCursor();
             cursor.moveToPosition(-1);
             while (cursor.moveToNext()) {
-                if (ringtoneId == cursor.getLong(ID_COLUMN_INDEX)) {
-                    return cursor.getPosition();
-                }
+              Uri uriCursor=  getUriFromCursor(mContext, cursor);
+              if (ringtoneId == cursor.getLong(ID_COLUMN_INDEX) && ringtoneUri.equals(uriCursor)) {
+                return cursor.getPosition();
+              }
             }
         } catch (NumberFormatException e) {
             Log.e(TAG, "NumberFormatException while getting ringtone position, returning -1", e);
