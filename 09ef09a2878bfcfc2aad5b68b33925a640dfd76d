@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b64d181_80f91760",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1903,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-11-10T03:34:17Z",
+      "side": 1,
+      "message": "To follow the behavior of NetworkManagementService#addLegacyRouteForNetId(), I think we should do this check \"NetworkStack.checkNetworkStackPermission(mContext);\".",
+      "range": {
+        "startLine": 1903,
+        "startChar": 20,
+        "endLine": 1903,
+        "endChar": 40
+      },
+      "revId": "09ef09a2878bfcfc2aad5b68b33925a640dfd76d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
