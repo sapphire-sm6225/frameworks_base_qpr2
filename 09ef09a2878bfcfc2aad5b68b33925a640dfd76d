@@ -70,6 +70,52 @@
       },
       "revId": "09ef09a2878bfcfc2aad5b68b33925a640dfd76d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2dac1a9c_f33fd6b3",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1921,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-10T06:26:22Z",
+      "side": 1,
+      "message": "Nit: This is duplicated with l.1908 and only l.1926 is using this. Maybe just inline it.",
+      "range": {
+        "startLine": 1921,
+        "startChar": 8,
+        "endLine": 1921,
+        "endChar": 54
+      },
+      "revId": "09ef09a2878bfcfc2aad5b68b33925a640dfd76d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16f3375f_9c9d60e5",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1927,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-10T06:26:22Z",
+      "side": 1,
+      "message": "Update this to catch exception more precisely.",
+      "range": {
+        "startLine": 1927,
+        "startChar": 17,
+        "endLine": 1927,
+        "endChar": 28
+      },
+      "revId": "09ef09a2878bfcfc2aad5b68b33925a640dfd76d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
