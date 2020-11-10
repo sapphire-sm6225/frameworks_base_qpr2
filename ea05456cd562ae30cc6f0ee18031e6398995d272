@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36962f31_f73cbcc7",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-10T11:34:42Z",
+      "side": 1,
+      "message": "I think it should limit the usage to MODULE_LIB at least.",
+      "range": {
+        "startLine": 32,
+        "startChar": 0,
+        "endLine": 32,
+        "endChar": 10
+      },
+      "revId": "ea05456cd562ae30cc6f0ee18031e6398995d272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2be5a1e8_21811726",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-10T11:34:42Z",
+      "side": 1,
+      "message": "Add?",
+      "range": {
+        "startLine": 42,
+        "startChar": 7,
+        "endLine": 42,
+        "endChar": 13
+      },
+      "revId": "ea05456cd562ae30cc6f0ee18031e6398995d272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "86456e84_fa6c8ce1",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-10T11:34:42Z",
+      "side": 1,
+      "message": "Can this be null? If so, we should handle that mNMS is null case. Or you can use Objects.requireNonNull() to ensure that mNMS should not be null on constructor.",
+      "range": {
+        "startLine": 57,
+        "startChar": 12,
+        "endLine": 57,
+        "endChar": 16
+      },
+      "revId": "ea05456cd562ae30cc6f0ee18031e6398995d272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44e2506d_cf88eebe",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-10T11:34:42Z",
+      "side": 1,
+      "message": "You only catch RemoteException and rethrow it here, this method will not throw the IllegalStateException as your doc description.",
+      "range": {
+        "startLine": 58,
+        "startChar": 17,
+        "endLine": 58,
+        "endChar": 32
+      },
+      "revId": "ea05456cd562ae30cc6f0ee18031e6398995d272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "889a7293_d0f8c92d",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-10T11:34:42Z",
+      "side": 1,
+      "message": "Ditto.",
+      "range": {
+        "startLine": 76,
+        "startChar": 17,
+        "endLine": 76,
+        "endChar": 32
+      },
+      "revId": "ea05456cd562ae30cc6f0ee18031e6398995d272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
