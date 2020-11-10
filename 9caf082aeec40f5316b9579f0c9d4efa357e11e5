@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "860de475_b5d98393",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 787,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-10T01:47:12Z",
+      "side": 1,
+      "message": "nit: {@link IpSecTransform}(s)",
+      "range": {
+        "startLine": 787,
+        "startChar": 24,
+        "endLine": 787,
+        "endChar": 39
+      },
+      "revId": "9caf082aeec40f5316b9579f0c9d4efa357e11e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "063baed0_10f42437",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 787,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-10T01:47:12Z",
+      "side": 1,
+      "message": "What happens when if they are not migrated?",
+      "range": {
+        "startLine": 787,
+        "startChar": 40,
+        "endLine": 787,
+        "endChar": 58
+      },
+      "revId": "9caf082aeec40f5316b9579f0c9d4efa357e11e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "008b776a_a3fae1fa",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 798,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2020-11-10T01:47:12Z",
+      "side": 1,
+      "message": "Suggest \"This Network MUST never be the Network exposing this IpSecTrunnelInterface",
+      "range": {
+        "startLine": 798,
+        "startChar": 15,
+        "endLine": 798,
+        "endChar": 97
+      },
+      "revId": "9caf082aeec40f5316b9579f0c9d4efa357e11e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
