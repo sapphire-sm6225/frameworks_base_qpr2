@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e65dbc85_9a1c66dc",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-10T13:02:14Z",
+      "side": 1,
+      "message": "Why do you think it has to be module-lib? I think it\u0027s ok to leave it to system api level.\n\nI cannot think a strong reason that why this is limited to module-lib. Class itself should be fine to leave it system api level. We may able to keep integrating other network activity related API to this surface if possible. If we think we would like to restrict parts of API usage. I think the restriction should be added in specific APIs, not class. I add in-process API to idle timer APIs though I think it\u0027s a little redundant since these two APIs requires \nNETWORK_STACK permission which is only allowed for connectivity and wifi service.",
+      "parentUuid": "36962f31_f73cbcc7",
+      "range": {
+        "startLine": 32,
+        "startChar": 0,
+        "endLine": 32,
+        "endChar": 10
+      },
+      "revId": "ea05456cd562ae30cc6f0ee18031e6398995d272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2be5a1e8_21811726",
         "filename": "core/java/android/net/NetworkActivityWrapper.java",
         "patchSetId": 1
@@ -37,6 +61,30 @@
       "writtenOn": "2020-11-10T11:34:42Z",
       "side": 1,
       "message": "Add?",
+      "range": {
+        "startLine": 42,
+        "startChar": 7,
+        "endLine": 42,
+        "endChar": 13
+      },
+      "revId": "ea05456cd562ae30cc6f0ee18031e6398995d272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "955b9894_cee7b0da",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-10T13:02:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2be5a1e8_21811726",
       "range": {
         "startLine": 42,
         "startChar": 7,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fe3c1a80_8527acd5",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-10T13:02:14Z",
+      "side": 1,
+      "message": "protection added",
+      "parentUuid": "86456e84_fa6c8ce1",
+      "range": {
+        "startLine": 57,
+        "startChar": 12,
+        "endLine": 57,
+        "endChar": 16
+      },
+      "revId": "ea05456cd562ae30cc6f0ee18031e6398995d272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "44e2506d_cf88eebe",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad94edfe_2eb214d7",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-10T13:02:14Z",
+      "side": 1,
+      "message": "IllegalStateException extend RemoteException. IllegalStateException could not be rethrown. It has to catch and rethrow its parent class(RemoteException).",
+      "parentUuid": "44e2506d_cf88eebe",
+      "range": {
+        "startLine": 58,
+        "startChar": 17,
+        "endLine": 58,
+        "endChar": 32
+      },
+      "revId": "ea05456cd562ae30cc6f0ee18031e6398995d272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "889a7293_d0f8c92d",
@@ -106,6 +202,30 @@
       "writtenOn": "2020-11-10T11:34:42Z",
       "side": 1,
       "message": "Ditto.",
+      "range": {
+        "startLine": 76,
+        "startChar": 17,
+        "endLine": 76,
+        "endChar": 32
+      },
+      "revId": "ea05456cd562ae30cc6f0ee18031e6398995d272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62478a2f_5aa56e51",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-10T13:02:14Z",
+      "side": 1,
+      "message": "Refer comment above.",
+      "parentUuid": "889a7293_d0f8c92d",
       "range": {
         "startLine": 76,
         "startChar": 17,
