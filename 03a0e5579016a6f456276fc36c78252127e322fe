@@ -22,6 +22,30 @@
       },
       "revId": "03a0e5579016a6f456276fc36c78252127e322fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "270592bb_48266948",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-11T07:01:32Z",
+      "side": 1,
+      "message": "oh, sorry, the check should be removed from constructor. updated.",
+      "parentUuid": "6debd54c_1025cbcb",
+      "range": {
+        "startLine": 46,
+        "startChar": 22,
+        "endLine": 46,
+        "endChar": 48
+      },
+      "revId": "03a0e5579016a6f456276fc36c78252127e322fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
