@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ebeb76d2_d532e6a1",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-11-11T11:21:20Z",
+      "side": 1,
+      "message": "How come?\nAccording to the sequence in SystemServer, the NMS should be starting up earlier than CS.\nDid you meet this problem when testing?",
+      "range": {
+        "startLine": 44,
+        "startChar": 8,
+        "endLine": 45,
+        "endChar": 49
+      },
+      "revId": "6027f91757852f4a150f3749823ada77c884da0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "baba3382_8d7ead4b",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-11-11T11:21:20Z",
+      "side": 1,
+      "message": "I think we should figure out why mNMS might be null, otherwise getting it twice may still meet the same problem.\nMy main concern here is that it seems like we don\u0027t need to worry about this problem before, but now we do.",
+      "range": {
+        "startLine": 45,
+        "startChar": 50,
+        "endLine": 46,
+        "endChar": 20
+      },
+      "revId": "6027f91757852f4a150f3749823ada77c884da0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53d5256c_e96ad80f",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-11-11T11:21:20Z",
+      "side": 1,
+      "message": "If I read the code correctly, here will rethrow RuntimeException, but in CS, you don\u0027t catch it.",
+      "range": {
+        "startLine": 77,
+        "startChar": 12,
+        "endLine": 77,
+        "endChar": 39
+      },
+      "revId": "6027f91757852f4a150f3749823ada77c884da0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3573f4f_0618fcaa",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2376,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-11-11T11:21:20Z",
+      "side": 1,
+      "message": "Try to catch exception precisely is fine, but the previos comment said: You shall not crash!\nHow can we make sure that there is no new exception will be thrown in the future?\nTo prevent the surprise, I think it\u0027s better to keep the previous design.",
+      "range": {
+        "startLine": 2376,
+        "startChar": 21,
+        "endLine": 2376,
+        "endChar": 67
+      },
+      "revId": "6027f91757852f4a150f3749823ada77c884da0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28baa0c5_89695df2",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2394,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2020-11-11T11:21:20Z",
+      "side": 1,
+      "message": "nit: extra space.",
+      "range": {
+        "startLine": 2394,
+        "startChar": 66,
+        "endLine": 2394,
+        "endChar": 67
+      },
+      "revId": "6027f91757852f4a150f3749823ada77c884da0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
