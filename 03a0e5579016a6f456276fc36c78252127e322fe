@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6debd54c_1025cbcb",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-11T06:48:37Z",
+      "side": 1,
+      "message": "I think this description is incorrect. Because you have l.41 to check that NMS should not be null.",
+      "range": {
+        "startLine": 46,
+        "startChar": 22,
+        "endLine": 46,
+        "endChar": 48
+      },
+      "revId": "03a0e5579016a6f456276fc36c78252127e322fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ceca643_47ddae2c",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-11T06:48:37Z",
+      "side": 1,
+      "message": "Sorry, my comment is not inaccurate here, my intention is to limit the usage for mainline module only. But it should be the class but apis.",
+      "parentUuid": "e65dbc85_9a1c66dc",
+      "range": {
+        "startLine": 32,
+        "startChar": 0,
+        "endLine": 32,
+        "endChar": 10
+      },
+      "revId": "ea05456cd562ae30cc6f0ee18031e6398995d272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2be5a1e8_21811726",
@@ -179,6 +203,30 @@
       "side": 1,
       "message": "IllegalStateException extend RemoteException. IllegalStateException could not be rethrown. It has to catch and rethrow its parent class(RemoteException).",
       "parentUuid": "44e2506d_cf88eebe",
+      "range": {
+        "startLine": 58,
+        "startChar": 17,
+        "endLine": 58,
+        "endChar": 32
+      },
+      "revId": "ea05456cd562ae30cc6f0ee18031e6398995d272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fdc6ea4_960650c4",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-11T06:48:37Z",
+      "side": 1,
+      "message": "ACK.",
+      "parentUuid": "ad94edfe_2eb214d7",
       "range": {
         "startLine": 58,
         "startChar": 17,
