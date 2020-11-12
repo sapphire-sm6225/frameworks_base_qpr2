@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e57da868_d8637b8c",
+        "filename": "services/core/java/com/android/server/pm/PreferredComponent.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2020-11-12T16:40:19Z",
+      "side": 1,
+      "message": "private",
+      "range": {
+        "startLine": 285,
+        "startChar": 4,
+        "endLine": 285,
+        "endChar": 10
+      },
+      "revId": "0856dd1b443747c8ab00b7cd7c9840bc1b567b99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
