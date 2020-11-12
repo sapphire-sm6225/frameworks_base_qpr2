@@ -22,6 +22,30 @@
       },
       "revId": "b2dd11d9df9a71a2ae30331465ad568b16ec1eea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33a68be6_1e612842",
+        "filename": "core/java/android/uwb/IUwbAdapter.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1355916
+      },
+      "writtenOn": "2020-11-12T01:21:36Z",
+      "side": 1,
+      "message": "Yes, good catch.",
+      "parentUuid": "098c0d7c_710d4c0e",
+      "range": {
+        "startLine": 136,
+        "startChar": 32,
+        "endLine": 136,
+        "endChar": 45
+      },
+      "revId": "b2dd11d9df9a71a2ae30331465ad568b16ec1eea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
