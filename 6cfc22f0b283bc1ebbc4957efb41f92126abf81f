@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d404018_3f874df4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-11-12T23:58:58Z",
+      "side": 1,
+      "message": "super nit: long line",
+      "range": {
+        "startLine": 13,
+        "startChar": 72,
+        "endLine": 13,
+        "endChar": 73
+      },
+      "revId": "6cfc22f0b283bc1ebbc4957efb41f92126abf81f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c7a039b_60c9cc99",
+        "filename": "tests/vcn/java/com/android/server/vcn/util/PersistableBundleUtilsTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-11-12T23:58:58Z",
+      "side": 1,
+      "message": "nit: PersistableBundle",
+      "range": {
+        "startLine": 100,
+        "startChar": 46,
+        "endLine": 100,
+        "endChar": 62
+      },
+      "revId": "6cfc22f0b283bc1ebbc4957efb41f92126abf81f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b3ea857_e7da93b5",
+        "filename": "tests/vcn/java/com/android/server/vcn/util/PersistableBundleUtilsTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2020-11-12T23:58:58Z",
+      "side": 1,
+      "message": "nit: even though this is arbitrary, suggest moving to a class constant",
+      "range": {
+        "startLine": 116,
+        "startChar": 28,
+        "endLine": 116,
+        "endChar": 29
+      },
+      "revId": "6cfc22f0b283bc1ebbc4957efb41f92126abf81f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
