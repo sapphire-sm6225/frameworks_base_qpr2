@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8d5e5b5c_aca6c2aa",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 790,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-11-12T02:13:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2fb0f3bb_e410d493",
+      "range": {
+        "startLine": 790,
+        "startChar": 52,
+        "endLine": 790,
+        "endChar": 55
+      },
+      "revId": "052939ead9aebcf51be9fabb4dd2b34e3dc3ab75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6968e6ac_a30a082e",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "120cb151_911da549",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 794,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-11-12T02:13:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6968e6ac_a30a082e",
+      "range": {
+        "startLine": 794,
+        "startChar": 13,
+        "endLine": 794,
+        "endChar": 17
+      },
+      "revId": "052939ead9aebcf51be9fabb4dd2b34e3dc3ab75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ae73016f_3fe3c268",
@@ -60,6 +108,30 @@
       "writtenOn": "2020-11-10T01:47:12Z",
       "side": 1,
       "message": "new Network",
+      "range": {
+        "startLine": 797,
+        "startChar": 39,
+        "endLine": 797,
+        "endChar": 40
+      },
+      "revId": "052939ead9aebcf51be9fabb4dd2b34e3dc3ab75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b42741f_9d4169e3",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 797,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-11-12T02:13:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ae73016f_3fe3c268",
       "range": {
         "startLine": 797,
         "startChar": 39,
