@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "098c0d7c_710d4c0e",
+        "filename": "core/java/android/uwb/IUwbAdapter.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2020-11-12T00:49:23Z",
+      "side": 1,
+      "message": "Do we want to change this since RangingParams are removed from a different CL?",
+      "range": {
+        "startLine": 136,
+        "startChar": 32,
+        "endLine": 136,
+        "endChar": 45
+      },
+      "revId": "b2dd11d9df9a71a2ae30331465ad568b16ec1eea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
