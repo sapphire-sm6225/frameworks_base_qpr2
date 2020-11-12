@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a46aee1a_4bb27334",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-12T03:31:40Z",
+      "side": 1,
+      "message": "NMS bring up earlier than CS in current design but I am not sure if it\u0027s always guaranteed. If the sequence is updated and cause corner case. It will break CS. This design is to prevent rarely case. We do not need to acquire again in normal case.\n\nthen ok, let me remove this first and wait until we see this problem.",
+      "parentUuid": "ebeb76d2_d532e6a1",
+      "range": {
+        "startLine": 44,
+        "startChar": 8,
+        "endLine": 45,
+        "endChar": 49
+      },
+      "revId": "6027f91757852f4a150f3749823ada77c884da0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "baba3382_8d7ead4b",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-11-11T11:21:20Z",
       "side": 1,
       "message": "I think we should figure out why mNMS might be null, otherwise getting it twice may still meet the same problem.\nMy main concern here is that it seems like we don\u0027t need to worry about this problem before, but now we do.",
+      "range": {
+        "startLine": 45,
+        "startChar": 50,
+        "endLine": 46,
+        "endChar": 20
+      },
+      "revId": "6027f91757852f4a150f3749823ada77c884da0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02764d65_f53ed394",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-12T03:31:40Z",
+      "side": 1,
+      "message": "I think my concern is that it\u0027s becoming a module. The module bring up timing may be changed so  I add this protection.",
+      "parentUuid": "baba3382_8d7ead4b",
       "range": {
         "startLine": 45,
         "startChar": 50,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2dc03ad8_5a196801",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-12T03:31:40Z",
+      "side": 1,
+      "message": "RuntimeException is a superclass. The exact exception gotten in CS is IllegalStateException/NullPointerException.",
+      "parentUuid": "53d5256c_e96ad80f",
+      "range": {
+        "startLine": 77,
+        "startChar": 12,
+        "endLine": 77,
+        "endChar": 39
+      },
+      "revId": "6027f91757852f4a150f3749823ada77c884da0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e3573f4f_0618fcaa",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5aee749f_0d4bf8b4",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2376,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-12T03:31:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e3573f4f_0618fcaa",
+      "range": {
+        "startLine": 2376,
+        "startChar": 21,
+        "endLine": 2376,
+        "endChar": 67
+      },
+      "revId": "6027f91757852f4a150f3749823ada77c884da0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "28baa0c5_89695df2",
@@ -106,6 +202,30 @@
       "writtenOn": "2020-11-11T11:21:20Z",
       "side": 1,
       "message": "nit: extra space.",
+      "range": {
+        "startLine": 2394,
+        "startChar": 66,
+        "endLine": 2394,
+        "endChar": 67
+      },
+      "revId": "6027f91757852f4a150f3749823ada77c884da0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "de5665c3_fc7716db",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2394,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-12T03:31:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "28baa0c5_89695df2",
       "range": {
         "startLine": 2394,
         "startChar": 66,
