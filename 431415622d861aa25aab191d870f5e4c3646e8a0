@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "af4100b0_72c44e23",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 869,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-12T08:37:54Z",
+      "side": 1,
+      "message": "I think you are talking about RuntimeException not RemoteException. And IllegalStateException and SecurityException are all extended from RuntimeException, they can be caught on l.869. Besides, catching Exception on l.873 should not change because we don\u0027t want to any exception that would cause VPN crashed here.",
+      "parentUuid": "d1f39bf6_285478c9",
+      "range": {
+        "startLine": 869,
+        "startChar": 12,
+        "endLine": 869,
+        "endChar": 42
+      },
+      "revId": "431415622d861aa25aab191d870f5e4c3646e8a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8591b724_5507e47c",
         "filename": "tests/net/java/com/android/server/connectivity/MultipathPolicyTrackerTest.java",
         "patchSetId": 5
@@ -37,6 +61,30 @@
       "writtenOn": "2020-11-05T08:08:18Z",
       "side": 1,
       "message": "Could you add a comment on this to explain why this mock is needed? It\u0027s not very straightforward to understand from the code.\n\nbut maybe you do not need this if you apply the sugguestion in the MultipthPolicyTracker.",
+      "range": {
+        "startLine": 133,
+        "startChar": 8,
+        "endLine": 133,
+        "endChar": 83
+      },
+      "revId": "431415622d861aa25aab191d870f5e4c3646e8a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4300002_0d8c369f",
+        "filename": "tests/net/java/com/android/server/connectivity/MultipathPolicyTrackerTest.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-11-12T08:37:54Z",
+      "side": 1,
+      "message": "Address it on follow up commit aosp/1495899",
+      "parentUuid": "8591b724_5507e47c",
       "range": {
         "startLine": 133,
         "startChar": 8,
