@@ -237,6 +237,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ba1c18b_4e778536",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2020-11-13T02:31:53Z",
+      "side": 1,
+      "message": "Sorry, update typo in my reply. IllegalStateException extend RuntimeException.\n\nBut as discuss in chat offline, IllegalStateException comes from NMS. RemoteException caught here is for exception from the binder.",
+      "parentUuid": "3fdc6ea4_960650c4",
+      "range": {
+        "startLine": 58,
+        "startChar": 17,
+        "endLine": 58,
+        "endChar": 32
+      },
+      "revId": "ea05456cd562ae30cc6f0ee18031e6398995d272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "889a7293_d0f8c92d",
