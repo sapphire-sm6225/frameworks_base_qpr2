@@ -82,6 +82,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0898fa52_02f10558",
+        "filename": "services/core/java/com/android/server/pm/PreferredIntentResolver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1226402
+      },
+      "writtenOn": "2020-11-16T02:59:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5581b995_a657a979",
+      "range": {
+        "startLine": 50,
+        "startChar": 19,
+        "endLine": 50,
+        "endChar": 42
+      },
+      "revId": "40219891498cd5365eef7797d1391f3e0d4faf33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "33f48118_278161ba",
@@ -95,6 +119,30 @@
       "writtenOn": "2020-11-05T15:52:52Z",
       "side": 1,
       "message": "nit: refactor to return early and avoid nested if statements",
+      "range": {
+        "startLine": 52,
+        "startChar": 8,
+        "endLine": 52,
+        "endChar": 10
+      },
+      "revId": "40219891498cd5365eef7797d1391f3e0d4faf33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "453251d8_092d0853",
+        "filename": "services/core/java/com/android/server/pm/PreferredIntentResolver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1226402
+      },
+      "writtenOn": "2020-11-16T02:59:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "33f48118_278161ba",
       "range": {
         "startLine": 52,
         "startChar": 8,
@@ -128,6 +176,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e06a718e_e5244c1c",
+        "filename": "services/core/java/com/android/server/pm/PreferredIntentResolver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1226402
+      },
+      "writtenOn": "2020-11-16T02:59:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4c55304d_4ea8c945",
+      "range": {
+        "startLine": 54,
+        "startChar": 21,
+        "endLine": 54,
+        "endChar": 46
+      },
+      "revId": "40219891498cd5365eef7797d1391f3e0d4faf33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0d372eb7_c70faa16",
@@ -151,6 +223,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1214c62f_6ae74529",
+        "filename": "services/core/java/com/android/server/pm/PreferredIntentResolver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1226402
+      },
+      "writtenOn": "2020-11-16T02:59:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0d372eb7_c70faa16",
+      "range": {
+        "startLine": 55,
+        "startChar": 24,
+        "endLine": 58,
+        "endChar": 76
+      },
+      "revId": "40219891498cd5365eef7797d1391f3e0d4faf33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "861a9f9d_2db5c7ae",
@@ -164,6 +260,30 @@
       "writtenOn": "2020-11-05T15:52:52Z",
       "side": 1,
       "message": "add spaces",
+      "range": {
+        "startLine": 59,
+        "startChar": 48,
+        "endLine": 59,
+        "endChar": 50
+      },
+      "revId": "40219891498cd5365eef7797d1391f3e0d4faf33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db084a83_23fd08c1",
+        "filename": "services/core/java/com/android/server/pm/PreferredIntentResolver.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1226402
+      },
+      "writtenOn": "2020-11-16T02:59:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "861a9f9d_2db5c7ae",
       "range": {
         "startLine": 59,
         "startChar": 48,
