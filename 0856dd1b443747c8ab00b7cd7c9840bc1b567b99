@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "95340d82_297bcedf",
+        "filename": "services/core/java/com/android/server/pm/PreferredComponent.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1226402
+      },
+      "writtenOn": "2020-11-16T02:56:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d5c7f438_daf49a0f",
+      "range": {
+        "startLine": 258,
+        "startChar": 12,
+        "endLine": 260,
+        "endChar": 42
+      },
+      "revId": "0856dd1b443747c8ab00b7cd7c9840bc1b567b99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e57da868_d8637b8c",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "50069b8a_b3728ca9",
+        "filename": "services/core/java/com/android/server/pm/PreferredComponent.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1226402
+      },
+      "writtenOn": "2020-11-16T02:56:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e57da868_d8637b8c",
+      "range": {
+        "startLine": 285,
+        "startChar": 4,
+        "endLine": 285,
+        "endChar": 10
+      },
+      "revId": "0856dd1b443747c8ab00b7cd7c9840bc1b567b99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8de809de_0a5f3725",
@@ -60,6 +108,30 @@
       "writtenOn": "2020-11-12T16:52:16Z",
       "side": 1,
       "message": "nit: Put these on the same line. Line break is unnecessary here.",
+      "range": {
+        "startLine": 286,
+        "startChar": 7,
+        "endLine": 287,
+        "endChar": 32
+      },
+      "revId": "0856dd1b443747c8ab00b7cd7c9840bc1b567b99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "43c1f0dc_bdc1663d",
+        "filename": "services/core/java/com/android/server/pm/PreferredComponent.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 287,
+      "author": {
+        "id": 1226402
+      },
+      "writtenOn": "2020-11-16T02:56:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8de809de_0a5f3725",
       "range": {
         "startLine": 286,
         "startChar": 7,
