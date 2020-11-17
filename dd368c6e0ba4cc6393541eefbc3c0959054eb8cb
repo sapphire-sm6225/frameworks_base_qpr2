@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b69e90e6_874a5423",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-17T07:19:06Z",
+      "side": 1,
+      "message": "via ?",
+      "range": {
+        "startLine": 11,
+        "startChar": 38,
+        "endLine": 11,
+        "endChar": 41
+      },
+      "revId": "dd368c6e0ba4cc6393541eefbc3c0959054eb8cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70a0d76b_a3bd0417",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-17T07:19:06Z",
+      "side": 1,
+      "message": "I\u0027m not sure what this means with the verb \"to track\" ; tracking something is an intransitive verb and I don\u0027t understand what netd has to do with it.",
+      "range": {
+        "startLine": 11,
+        "startChar": 30,
+        "endLine": 11,
+        "endChar": 37
+      },
+      "revId": "dd368c6e0ba4cc6393541eefbc3c0959054eb8cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fe68b527_7db0b136",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-17T07:19:06Z",
+      "side": 1,
+      "message": "I don\u0027t think this is going in the right direction.\n• It creates a wrapper over a wrapper\n• It makes the little logic in the existing wrapper non-updatable instead of updatable\n• It enshrines the network types, which have been deprecated a very long time ago, further in the API.\n\nINetd is already stable AIDL, and CS already has a reference to an instance of INetd. Why not use INetd directly ?",
+      "revId": "dd368c6e0ba4cc6393541eefbc3c0959054eb8cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d5271289_4d1daf33",
+        "filename": "api/system-current.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 6211,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-17T07:19:06Z",
+      "side": 1,
+      "message": "I don\u0027t think we should expose something called \"wrapper\" because by definition, something being a wrapper is an implementation detail. What does this class *do* ?",
+      "range": {
+        "startLine": 6211,
+        "startChar": 30,
+        "endLine": 6211,
+        "endChar": 38
+      },
+      "revId": "dd368c6e0ba4cc6393541eefbc3c0959054eb8cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "56d1b9e6_3967f54c",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-17T07:19:06Z",
+      "side": 1,
+      "message": "This doesn\u0027t make a lot of sense. IllegalStateException describes an illegal state, so it\u0027s a programming error. Error codes are for clients to recover, and you don\u0027t recover from a programming error.",
+      "range": {
+        "startLine": 52,
+        "startChar": 57,
+        "endLine": 53,
+        "endChar": 36
+      },
+      "revId": "dd368c6e0ba4cc6393541eefbc3c0959054eb8cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "14079875_d95b6795",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-17T07:19:06Z",
+      "side": 1,
+      "message": "...what is a client supposed to do ? You don\u0027t suggest they catch NPE do you ?\nIf this is supposed to be impossible, just let it crash and don\u0027t document it.",
+      "range": {
+        "startLine": 54,
+        "startChar": 36,
+        "endLine": 54,
+        "endChar": 95
+      },
+      "revId": "dd368c6e0ba4cc6393541eefbc3c0959054eb8cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c48b0388_ba42240e",
+        "filename": "core/java/android/net/NetworkActivityWrapper.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-17T07:19:06Z",
+      "side": 1,
+      "message": "You can\u0027t have @SystemApi(client \u003d SYSTEM_SERVER) outside of frameworks/base. Does this class belong in the system server only (in which case, move it) ? Or do you think it should be accessible to modules that don\u0027t live inside the system server (in which case, change the client argument) ?",
+      "range": {
+        "startLine": 58,
+        "startChar": 4,
+        "endLine": 58,
+        "endChar": 55
+      },
+      "revId": "dd368c6e0ba4cc6393541eefbc3c0959054eb8cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
