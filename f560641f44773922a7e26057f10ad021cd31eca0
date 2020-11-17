@@ -52,6 +52,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "49792e8a_f7d48f0d",
+        "filename": "tests/net/common/java/android/net/LinkAddressTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2020-11-17T20:33:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "501c69e8_e05f3b00",
+      "revId": "f560641f44773922a7e26057f10ad021cd31eca0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3e658bb1_dd7cdfc0",
@@ -65,6 +83,24 @@
       "writtenOn": "2020-11-17T08:51:04Z",
       "side": 1,
       "message": "Not sure how this got deleted too, will restore in next revision",
+      "revId": "f560641f44773922a7e26057f10ad021cd31eca0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3bb70fd7_ad72796a",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4773,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2020-11-17T20:33:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3e658bb1_dd7cdfc0",
       "revId": "f560641f44773922a7e26057f10ad021cd31eca0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
