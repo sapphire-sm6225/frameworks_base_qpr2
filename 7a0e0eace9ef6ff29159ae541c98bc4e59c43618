@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a8ad400_4c84a55b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-11-17T02:55:56Z",
+      "side": 1,
+      "message": "Nit: I think commit title (first line) needs to be at most 65 characters, and other lines 75",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 86
+      },
+      "revId": "7a0e0eace9ef6ff29159ae541c98bc4e59c43618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c813bf4_b8cea540",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-11-17T02:55:56Z",
+      "side": 1,
+      "message": "Nit: specify which ones (so \"atest FrameworksNetTests\" maybe ?)",
+      "range": {
+        "startLine": 10,
+        "startChar": 6,
+        "endLine": 10,
+        "endChar": 10
+      },
+      "revId": "7a0e0eace9ef6ff29159ae541c98bc4e59c43618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f904535a_94748732",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-11-17T02:55:56Z",
+      "side": 1,
+      "message": "Prefer using android.net.InetAddresses.parseNumericAddress: it is a public API, so avoids depending on the @CorePlatformApi which has less stability guarantees. We actually can\u0027t mainline code that depends on @CorePlatformApi: only public, @SystemApi, and some variations of @SystemApi for modules.",
+      "range": {
+        "startLine": 321,
+        "startChar": 28,
+        "endLine": 321,
+        "endChar": 44
+      },
+      "revId": "7a0e0eace9ef6ff29159ae541c98bc4e59c43618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dad7f9ae_ed6f40a3",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-11-17T02:55:56Z",
+      "side": 1,
+      "message": "This is really ugly but preexisting... One cleaner way might have been to create a byte[128], fill it in a loop that calls Integer.parse(str, 16), and return InetAddress.getByAddress.\n\nNo need to refactor now though.",
+      "range": {
+        "startLine": 318,
+        "startChar": 27,
+        "endLine": 318,
+        "endChar": 33
+      },
+      "revId": "7a0e0eace9ef6ff29159ae541c98bc4e59c43618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
