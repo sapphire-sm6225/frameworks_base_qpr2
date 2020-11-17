@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "070b03aa_224e9bd2",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-17T08:05:04Z",
+      "side": 0,
+      "message": "We can\u0027t actually remove functions tagged with @UnsupportedAppUsage.\n\nThis tag is metadata for ART ; it means the reflection buster will let apps (the ones that target \u003c\u003d P anyway, in this case) call this function through reflection. This has been done as a backward compatibility measure to avoid breaking existing apps that were using this method when ART gained the reflection buster.\n\nSo : let\u0027s leave this method as is. We can\u0027t remove it :(",
+      "range": {
+        "startLine": 243,
+        "startChar": 4,
+        "endLine": 243,
+        "endChar": 62
+      },
+      "revId": "caf6c158bb0b731c0b47d4550ef061d9a4a85074",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -47,6 +47,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8bb8cf8e_c076affb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-17T08:05:04Z",
+      "side": 1,
+      "message": "LGTM when comments addressed.",
+      "revId": "7a0e0eace9ef6ff29159ae541c98bc4e59c43618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f904535a_94748732",
@@ -88,6 +105,29 @@
         "startChar": 27,
         "endLine": 318,
         "endChar": 33
+      },
+      "revId": "7a0e0eace9ef6ff29159ae541c98bc4e59c43618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1602c75b_e9c11f8a",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-17T08:05:04Z",
+      "side": 1,
+      "message": "Generally, please keep the local style unless checkstyle complains or you\u0027re changing a place that was a stylistic exception in a file. In this case I don\u0027t know that we have any code formatted like in your new patchset.",
+      "range": {
+        "startLine": 371,
+        "startChar": 26,
+        "endLine": 371,
+        "endChar": 34
       },
       "revId": "7a0e0eace9ef6ff29159ae541c98bc4e59c43618",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
