@@ -16,6 +16,23 @@
       "message": "Hi Denis, please mark the comments as resolved if those have been addressed by your new patchset.",
       "revId": "da90fd9871ee128a127e32280475279360c61f66",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "19ac95af_b9e5dfee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1352498
+      },
+      "writtenOn": "2020-11-17T03:52:54Z",
+      "side": 1,
+      "message": "the presubmit failure (warning) was there prior to this change and I think is unrelevant.\n\n@Patrick/Songchun, could you double check and perhaps submit this one manually?",
+      "revId": "da90fd9871ee128a127e32280475279360c61f66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
