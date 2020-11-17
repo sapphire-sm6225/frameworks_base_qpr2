@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "879c8bd4_c000cd3c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2020-11-17T08:44:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5a8ad400_4c84a55b",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 86
+      },
+      "revId": "7a0e0eace9ef6ff29159ae541c98bc4e59c43618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6c813bf4_b8cea540",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-11-17T02:55:56Z",
       "side": 1,
       "message": "Nit: specify which ones (so \"atest FrameworksNetTests\" maybe ?)",
+      "range": {
+        "startLine": 10,
+        "startChar": 6,
+        "endLine": 10,
+        "endChar": 10
+      },
+      "revId": "7a0e0eace9ef6ff29159ae541c98bc4e59c43618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dcacc3da_71a4aaf7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2020-11-17T08:44:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6c813bf4_b8cea540",
       "range": {
         "startLine": 10,
         "startChar": 6,
@@ -89,6 +137,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "b6abe84a_7dff6a1d",
+        "filename": "core/java/android/net/IpSecTransform.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2020-11-17T08:44:08Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "f904535a_94748732",
+      "range": {
+        "startLine": 321,
+        "startChar": 28,
+        "endLine": 321,
+        "endChar": 44
+      },
+      "revId": "7a0e0eace9ef6ff29159ae541c98bc4e59c43618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "dad7f9ae_ed6f40a3",
         "filename": "core/java/android/net/NetworkUtils.java",
         "patchSetId": 2
@@ -100,6 +172,30 @@
       "writtenOn": "2020-11-17T02:55:56Z",
       "side": 1,
       "message": "This is really ugly but preexisting... One cleaner way might have been to create a byte[128], fill it in a loop that calls Integer.parse(str, 16), and return InetAddress.getByAddress.\n\nNo need to refactor now though.",
+      "range": {
+        "startLine": 318,
+        "startChar": 27,
+        "endLine": 318,
+        "endChar": 33
+      },
+      "revId": "7a0e0eace9ef6ff29159ae541c98bc4e59c43618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5715e856_068893c7",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2020-11-17T08:44:08Z",
+      "side": 1,
+      "message": "Refactored lightly to look slightly better.",
+      "parentUuid": "dad7f9ae_ed6f40a3",
       "range": {
         "startLine": 318,
         "startChar": 27,
@@ -123,6 +219,30 @@
       "writtenOn": "2020-11-17T08:05:04Z",
       "side": 1,
       "message": "Generally, please keep the local style unless checkstyle complains or you\u0027re changing a place that was a stylistic exception in a file. In this case I don\u0027t know that we have any code formatted like in your new patchset.",
+      "range": {
+        "startLine": 371,
+        "startChar": 26,
+        "endLine": 371,
+        "endChar": 34
+      },
+      "revId": "7a0e0eace9ef6ff29159ae541c98bc4e59c43618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "79239dcb_74f95917",
+        "filename": "services/core/java/com/android/server/connectivity/DnsManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2020-11-17T08:44:08Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1602c75b_e9c11f8a",
       "range": {
         "startLine": 371,
         "startChar": 26,

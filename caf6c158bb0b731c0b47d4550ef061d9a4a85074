@@ -22,6 +22,30 @@
       },
       "revId": "caf6c158bb0b731c0b47d4550ef061d9a4a85074",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "48a9115a_cb143715",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2020-11-17T08:44:08Z",
+      "side": 0,
+      "message": "I will keep that in mind. Restoring",
+      "parentUuid": "070b03aa_224e9bd2",
+      "range": {
+        "startLine": 243,
+        "startChar": 4,
+        "endLine": 243,
+        "endChar": 62
+      },
+      "revId": "caf6c158bb0b731c0b47d4550ef061d9a4a85074",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
