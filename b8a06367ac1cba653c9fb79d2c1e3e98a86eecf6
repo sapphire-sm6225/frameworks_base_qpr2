@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c71d7329_b6ee3f87",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 788,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-11-18T00:15:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8186f1d5_c6383bee",
+      "range": {
+        "startLine": 788,
+        "startChar": 53,
+        "endLine": 788,
+        "endChar": 89
+      },
+      "revId": "b8a06367ac1cba653c9fb79d2c1e3e98a86eecf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c7f3473f_8f5f5de4",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-11-13T00:13:16Z",
       "side": 1,
       "message": "Nit periods after each bullet.",
+      "range": {
+        "startLine": 795,
+        "startChar": 36,
+        "endLine": 795,
+        "endChar": 37
+      },
+      "revId": "b8a06367ac1cba653c9fb79d2c1e3e98a86eecf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9ab37da_97613d55",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 795,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-11-18T00:15:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c7f3473f_8f5f5de4",
       "range": {
         "startLine": 795,
         "startChar": 36,
@@ -72,6 +120,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "8a8c56a6_6414bda3",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-11-18T00:15:20Z",
+      "side": 1,
+      "message": "Ack. Will keep that in mind",
+      "parentUuid": "8d4ba911_3a44c7a6",
+      "range": {
+        "startLine": 347,
+        "startChar": 73,
+        "endLine": 347,
+        "endChar": 88
+      },
+      "revId": "b8a06367ac1cba653c9fb79d2c1e3e98a86eecf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "71ba3434_ceaba6a0",
         "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
         "patchSetId": 8
@@ -83,6 +155,30 @@
       "writtenOn": "2020-11-13T00:13:16Z",
       "side": 1,
       "message": "Not strictly necessary, but fine as is.",
+      "range": {
+        "startLine": 698,
+        "startChar": 0,
+        "endLine": 698,
+        "endChar": 65
+      },
+      "revId": "b8a06367ac1cba653c9fb79d2c1e3e98a86eecf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d7e75a6_7229d4b9",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 698,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2020-11-18T00:15:20Z",
+      "side": 1,
+      "message": "ack",
+      "parentUuid": "71ba3434_ceaba6a0",
       "range": {
         "startLine": 698,
         "startChar": 0,
