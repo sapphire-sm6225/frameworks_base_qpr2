@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74db002d_4a083ba9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-20T01:18:10Z",
+      "side": 1,
+      "message": "In general, I\u0027d prefer that cosmetic changes be done separately from business CLs.",
+      "revId": "22eb4dd73260740f5b14c76b62c3c62e968cb041",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "14205d84_6532ed1e",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1448,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2020-11-20T01:18:10Z",
+      "side": 1,
+      "message": "A couple years later these places where we assume non-null objects being returned and there\u0027s no annotations scare me. I checked, it\u0027s fine though.",
+      "range": {
+        "startLine": 1448,
+        "startChar": 16,
+        "endLine": 1448,
+        "endChar": 51
+      },
+      "revId": "22eb4dd73260740f5b14c76b62c3c62e968cb041",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
