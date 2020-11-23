@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f46346cd_ffbc8b00",
+        "filename": "telephony/java/android/telephony/PhoneNumberUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-23T16:57:11Z",
+      "side": 1,
+      "message": "We should @deprecate this method in favor of the new one.\n\n    /**\n     * Compare phone numbers a and b, return true if they\u0027re identical enough for caller ID purposes.\n     * @deprecated use {@link #newMethod} instead\n     */\n    @Deprecated",
+      "range": {
+        "startLine": 479,
+        "startChar": 4,
+        "endLine": 481,
+        "endChar": 7
+      },
+      "revId": "6cd2f4c6b838f1430b600b599e101347ea017a47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e962641_f81ee370",
+        "filename": "telephony/java/android/telephony/PhoneNumberUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 492,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-23T16:57:11Z",
+      "side": 1,
+      "message": "Same here",
+      "range": {
+        "startLine": 492,
+        "startChar": 4,
+        "endLine": 492,
+        "endChar": 7
+      },
+      "revId": "6cd2f4c6b838f1430b600b599e101347ea017a47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b223633_175452d4",
+        "filename": "telephony/java/android/telephony/PhoneNumberUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3260,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2020-11-23T16:57:11Z",
+      "side": 1,
+      "message": "Let\u0027s add a bit more to the API docs to make it more clear what is different:\n\nDetermines if two phone numbers are the same.\n\u003cp\u003e\nMatching is based on \u003ca href\u003d\"https://github.com/google/libphonenumber\"\u003elibphonenumber\u003c/a\u003e.  Unlike {@link #compare(string, string)}, matching takes into account national dialing plans rather than simply matching the last 7 digits of the two phone numbers.  As a result, it is expected that some numbers which would match using the previous method will no longer match using this new approach.\n\nAlso, let\u0027s add for the defaultCountryIso param:\n@param defaultCountryIso The lowercase two letter ISO 3166-1 country code.  Used when parsing the phone numbers where it is not possible to determine the country associated with a phone number based on the phone number alone.  It is recommended to pass in {@link TelephonyManager#getNetworkCountryIso()}.",
+      "range": {
+        "startLine": 3259,
+        "startChar": 7,
+        "endLine": 3260,
+        "endChar": 14
+      },
+      "revId": "6cd2f4c6b838f1430b600b599e101347ea017a47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
