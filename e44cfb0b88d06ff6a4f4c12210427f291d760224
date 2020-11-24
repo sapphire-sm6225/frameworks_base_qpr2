@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "994c66ab_5114082a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1004882
+      },
+      "writtenOn": "2020-11-24T09:51:51Z",
+      "side": 1,
+      "message": "These tests seemed reasonable (looking at what had been used before in other commits) but perhaps there is something better?",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 59
+      },
+      "revId": "e44cfb0b88d06ff6a4f4c12210427f291d760224",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
