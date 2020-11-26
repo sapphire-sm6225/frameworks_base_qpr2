@@ -1,0 +1,56 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000006410738",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1511334?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "2f532630_08f893a0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-11-26T17:50:10Z",
+      "side": 1,
+      "message": "Change must include a \"Sponsor:\" stanza indicating who at Google has personally signed up to take responsibility in case of any potential fallout.",
+      "range": {
+        "startLine": 6,
+        "startChar": 0,
+        "endLine": 6,
+        "endChar": 0
+      },
+      "revId": "5e3cc5b8aeae00e901d575ad94ae56028368fbe5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000006410738",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1511334?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "7bb02a46_0a50e930",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-11-26T17:50:10Z",
+      "side": 1,
+      "message": "\"compilation\" is not a valid test stanza. Expected one of: gd/cert/run (--host|--rust|--rhost) (\u003cfilter\u003e) OR gd/fuzz/run (--host) \u003ctest\u003e OR atest (--host) \u003ctest\u003e",
+      "range": {
+        "startLine": 12,
+        "startChar": 5,
+        "endLine": 12,
+        "endChar": 17
+      },
+      "revId": "5e3cc5b8aeae00e901d575ad94ae56028368fbe5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
