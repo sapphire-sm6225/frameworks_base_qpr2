@@ -41,6 +41,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3602385d_111ea02e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1346941
+      },
+      "writtenOn": "2020-11-27T10:00:04Z",
+      "side": 1,
+      "message": "There are also some other race conditions SMS-Vold communications. Is that something you\u0027d be interested to look into? \n\nCopying from internal bug: b/144696460\n\n\"Now, some vold callbacks like onVolumeCreated are eventually posted to the handler thread. Others like onVolumeDestroyed are handled on the binder thread. This can cause a race where an event that happened later from vold is processed before an earlier event still siting on the handler thread.\n\nConsider moving all Vold callbacks to the handler thread\"",
+      "revId": "e44cfb0b88d06ff6a4f4c12210427f291d760224",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "49a59997_b35399a1",
