@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e2de0a1b_4e0519b7",
+        "filename": "services/net/java/android/net/util/KeepalivePacketDataUtil.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-27T08:15:49Z",
+      "side": 1,
+      "message": "Maybe move this out of the try {} as it can\u0027t actually throw.",
+      "range": {
+        "startLine": 179,
+        "startChar": 0,
+        "endLine": 192,
+        "endChar": 21
+      },
+      "revId": "f1d1c22d4207da468c0121b1fdb7bf18f46efcda",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
