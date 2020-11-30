@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1aeb8781_81c66d0b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 12
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2020-11-30T14:39:38Z",
+      "side": 1,
+      "message": "add tests performed",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 5
+      },
+      "revId": "fcb1e6f5af48bc339be183cc83f2710b5b79a1ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74aad645_eaae58da",
+        "filename": "media/java/android/media/AudioSystem.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1452,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2020-11-30T14:39:38Z",
+      "side": 1,
+      "message": "SUCCESS if intentional to return no error in this case despite the error message?",
+      "range": {
+        "startLine": 1452,
+        "startChar": 19,
+        "endLine": 1452,
+        "endChar": 20
+      },
+      "revId": "fcb1e6f5af48bc339be183cc83f2710b5b79a1ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7f22853_f8e20416",
+        "filename": "media/java/android/media/AudioSystem.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1467,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2020-11-30T14:39:38Z",
+      "side": 1,
+      "message": "ERROR",
+      "range": {
+        "startLine": 1467,
+        "startChar": 19,
+        "endLine": 1467,
+        "endChar": 20
+      },
+      "revId": "fcb1e6f5af48bc339be183cc83f2710b5b79a1ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
