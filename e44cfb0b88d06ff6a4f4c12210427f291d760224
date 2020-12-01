@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "c9efa0dc_fac52fc8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1346941
+      },
+      "writtenOn": "2020-12-01T10:52:17Z",
+      "side": 1,
+      "message": "Should be sufficient",
+      "parentUuid": "994c66ab_5114082a",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 59
+      },
+      "revId": "e44cfb0b88d06ff6a4f4c12210427f291d760224",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "1f815e85_fdb38aaa",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
