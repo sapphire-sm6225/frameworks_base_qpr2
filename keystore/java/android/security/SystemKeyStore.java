@@ -22,6 +22,7 @@ import android.os.FileUtils;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
+import java.io.OutputStream;
 import java.security.NoSuchAlgorithmException;
 import java.security.SecureRandom;
 
@@ -82,6 +83,7 @@ public class SystemKeyStore {
 
         SecretKey sk = skg.generateKey();
         byte[] retKey = sk.getEncoded();
+        FileOutputStream fos = null;
 
         try {
             // Store the key
@@ -89,17 +91,31 @@ public class SystemKeyStore {
                 throw new IllegalArgumentException();
             }
 
-            FileOutputStream fos = new FileOutputStream(keyFile);
+            fos = new FileOutputStream(keyFile);
             fos.write(retKey);
             fos.flush();
             FileUtils.sync(fos);
-            fos.close();
             FileUtils.setPermissions(keyFile.getName(), (FileUtils.S_IRUSR | FileUtils.S_IWUSR),
-                -1, -1);
+                    -1, -1);
         } catch (IOException ioe) {
-            return null;
+            retKey = null;
+            if (!finalizeOutputStream(fos)) {
+                return null;
+            }
+
         }
         return retKey;
+    }
+
+    private boolean finalizeOutputStream(OutputStream fos) {
+        try {
+            if (fos != null) {
+                fos.close();
+            }
+        } catch (IOException e) {
+            return false;
+        }
+        return true;
     }
 
     private File getKeyFile(String keyName) {
