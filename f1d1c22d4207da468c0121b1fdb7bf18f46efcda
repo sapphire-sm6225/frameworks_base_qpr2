@@ -22,6 +22,30 @@
       },
       "revId": "f1d1c22d4207da468c0121b1fdb7bf18f46efcda",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e735130c_3b41af47",
+        "filename": "services/net/java/android/net/util/KeepalivePacketDataUtil.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-12-01T10:50:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e2de0a1b_4e0519b7",
+      "range": {
+        "startLine": 179,
+        "startChar": 0,
+        "endLine": 192,
+        "endChar": 21
+      },
+      "revId": "f1d1c22d4207da468c0121b1fdb7bf18f46efcda",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
