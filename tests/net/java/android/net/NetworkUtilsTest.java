@@ -32,6 +32,8 @@ import android.system.Os;
 
 import androidx.test.runner.AndroidJUnit4;
 
+import com.android.internal.net.NetworkUtilsInternal;
+
 import libcore.io.IoUtils;
 
 import org.junit.Test;
@@ -180,9 +182,9 @@ public class NetworkUtilsTest {
     @Test
     public void testSetAllowNetworkingForProcess() {
         expectHasNetworking();
-        NetworkUtils.setAllowNetworkingForProcess(false);
+        NetworkUtilsInternal.setAllowNetworkingForProcess(false);
         expectNoNetworking();
-        NetworkUtils.setAllowNetworkingForProcess(true);
+        NetworkUtilsInternal.setAllowNetworkingForProcess(true);
         expectHasNetworking();
     }
 }
