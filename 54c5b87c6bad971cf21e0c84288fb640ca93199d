@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d071a28_f8119dc5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-02T06:26:28Z",
+      "side": 1,
+      "message": "typo",
+      "range": {
+        "startLine": 15,
+        "startChar": 5,
+        "endLine": 15,
+        "endChar": 12
+      },
+      "revId": "54c5b87c6bad971cf21e0c84288fb640ca93199d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07eabda8_a554ec9f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-02T06:26:28Z",
+      "side": 1,
+      "message": "LGTM except naming.",
+      "revId": "54c5b87c6bad971cf21e0c84288fb640ca93199d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53d5f118_5208c262",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6361,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-02T06:26:28Z",
+      "side": 1,
+      "message": "I can understand what you are doing but naming confuses to me.\nI think it might be more clear if we name the network that support underlying networks.\nOne idea is \"overlay network\".\nThus, nai.supportsUnderlyingNetworks becomes nai.isOverlayNetwork.\nAnd this function would be something like\nvoid applyUnderlyingCapabilities(@Nullable Network[] underlyingNetworks,\n            @NonNull NetworkCapabilities overlayCaps, @NonNull NetworkCapabilities targetCaps)\n\nWDYT?",
+      "range": {
+        "startLine": 6361,
+        "startChar": 41,
+        "endLine": 6361,
+        "endChar": 88
+      },
+      "revId": "54c5b87c6bad971cf21e0c84288fb640ca93199d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1809e766_a9787509",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-02T06:26:28Z",
+      "side": 1,
+      "message": "I like the idea to genealize it instead of put lots of declaredXyz.\nBut from this naming, I can imagine someone might mistakenly get this when they need the capabilities sent last time from agent instead of getting from networkCapabilities.\nMaybe consider:\n  declaredCapabilities\n  initCapabilities\n  agentInitCapabilities\n  ...\n To prevent bike shedding, leave it as is also fine to me.",
+      "range": {
+        "startLine": 144,
+        "startChar": 31,
+        "endLine": 144,
+        "endChar": 48
+      },
+      "revId": "54c5b87c6bad971cf21e0c84288fb640ca93199d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
