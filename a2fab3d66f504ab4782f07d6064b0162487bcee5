@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1be982ce_5a860dd7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-02T06:11:14Z",
+      "side": 1,
+      "message": "LGTM but see inline comments.",
+      "revId": "a2fab3d66f504ab4782f07d6064b0162487bcee5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8c8c526_f86c4034",
+        "filename": "services/net/java/android/net/util/KeepalivePacketDataUtil.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-02T06:11:14Z",
+      "side": 1,
+      "message": "Consider adding a comment explaining that it\u0027s not worth using a Struct subclass to parse this packet because most of the data is already in superclass members.",
+      "range": {
+        "startLine": 178,
+        "startChar": 8,
+        "endLine": 178,
+        "endChar": 25
+      },
+      "revId": "a2fab3d66f504ab4782f07d6064b0162487bcee5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad3139b8_f12b9a9a",
+        "filename": "services/net/java/android/net/util/KeepalivePacketDataUtil.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-02T06:11:14Z",
+      "side": 1,
+      "message": "If IPv6 can\u0027t currently happen, but might happen in the future, please support IPv6 as well. If it can *never* happen because this code will actually never run except on Q and Q will never support IPv6, then no need to support it, just add a comment to explain that it can never happen.",
+      "range": {
+        "startLine": 184,
+        "startChar": 0,
+        "endLine": 186,
+        "endChar": 63
+      },
+      "revId": "a2fab3d66f504ab4782f07d6064b0162487bcee5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cb27ae31_46f121fa",
+        "filename": "services/net/java/android/net/util/KeepalivePacketDataUtil.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-02T06:11:14Z",
+      "side": 1,
+      "message": "Isn\u0027t this BufferUnderflowException?",
+      "range": {
+        "startLine": 189,
+        "startChar": 17,
+        "endLine": 189,
+        "endChar": 42
+      },
+      "revId": "a2fab3d66f504ab4782f07d6064b0162487bcee5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "becd0d10_5d77dd7f",
+        "filename": "tests/net/java/android/net/KeepalivePacketDataUtilTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-02T06:11:14Z",
+      "side": 1,
+      "message": "rcv",
+      "range": {
+        "startLine": 184,
+        "startChar": 45,
+        "endLine": 184,
+        "endChar": 48
+      },
+      "revId": "a2fab3d66f504ab4782f07d6064b0162487bcee5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
