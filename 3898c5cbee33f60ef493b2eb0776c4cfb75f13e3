@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8fb88ae9_1dcd354e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-12-07T09:59:07Z",
+      "side": 1,
+      "message": "Done, add more description in commit message.",
+      "parentUuid": "82e96a31_a871c3b1",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 38
+      },
+      "revId": "3898c5cbee33f60ef493b2eb0776c4cfb75f13e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d4a1c218_f52a7152",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "260030b0_49e3ecc4",
+        "filename": "services/core/java/com/android/server/connectivity/PacProxyInstaller.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-12-07T09:59:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d4a1c218_f52a7152",
+      "range": {
+        "startLine": 175,
+        "startChar": 11,
+        "endLine": 175,
+        "endChar": 21
+      },
+      "revId": "3898c5cbee33f60ef493b2eb0776c4cfb75f13e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "90306ded_9afcf512",
@@ -60,6 +108,30 @@
       "writtenOn": "2020-12-04T01:32:14Z",
       "side": 1,
       "message": "also here",
+      "range": {
+        "startLine": 176,
+        "startChar": 7,
+        "endLine": 176,
+        "endChar": 17
+      },
+      "revId": "3898c5cbee33f60ef493b2eb0776c4cfb75f13e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ab641cf_2584f770",
+        "filename": "services/core/java/com/android/server/connectivity/PacProxyInstaller.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-12-07T09:59:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "90306ded_9afcf512",
       "range": {
         "startLine": 176,
         "startChar": 7,
