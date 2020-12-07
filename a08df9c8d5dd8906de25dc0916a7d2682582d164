@@ -1,0 +1,82 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000006588583",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1519637?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "13debf03_bdbb980c",
+        "filename": "core/api/current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 46667,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-12-07T11:26:53Z",
+      "side": 1,
+      "message": "This file contains a set of conflict markers.If this is a false alarm, add IGNORE_MERGE_CONFLICT_CHECK\u003d\u003d\u003creason\u003e to your commit message.",
+      "range": {
+        "startLine": 46667,
+        "startChar": 1,
+        "endLine": 46667,
+        "endChar": 7
+      },
+      "revId": "a08df9c8d5dd8906de25dc0916a7d2682582d164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000006588583",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1519637?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1f60555c_4082fc97",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 9756,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-12-07T11:26:53Z",
+      "side": 1,
+      "message": "This file contains a set of conflict markers.If this is a false alarm, add IGNORE_MERGE_CONFLICT_CHECK\u003d\u003d\u003creason\u003e to your commit message.",
+      "range": {
+        "startLine": 9756,
+        "startChar": 1,
+        "endLine": 9756,
+        "endChar": 7
+      },
+      "revId": "a08df9c8d5dd8906de25dc0916a7d2682582d164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000006588583",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1519637?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "26ca8f4d_0bdcd004",
+        "filename": "core/java/android/telephony/TelephonyRegistryManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 774,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-12-07T11:26:53Z",
+      "side": 1,
+      "message": "This file contains a set of conflict markers.If this is a false alarm, add IGNORE_MERGE_CONFLICT_CHECK\u003d\u003d\u003creason\u003e to your commit message.",
+      "range": {
+        "startLine": 774,
+        "startChar": 1,
+        "endLine": 774,
+        "endChar": 7
+      },
+      "revId": "a08df9c8d5dd8906de25dc0916a7d2682582d164",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
