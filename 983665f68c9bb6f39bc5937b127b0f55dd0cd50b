@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce6a0824_5d4367fa",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-08T08:05:59Z",
+      "side": 1,
+      "message": "Since this would be a submodule of NPMS.\nWe might want to move it to the folder where NPMS is located",
+      "range": {
+        "startLine": 239,
+        "startChar": 39,
+        "endLine": 239,
+        "endChar": 61
+      },
+      "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
