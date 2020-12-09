@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8e35e8fd_cfc6ba98",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 869,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-09T11:59:21Z",
+      "side": 1,
+      "message": "Agree with Paul. I don\u0027t think it changes much, and Chiachang is right that this makes no practical difference, but I do think it makes the code a little bit clearer to split and it also makes sense to some extent to separate catch{} causes by expectations.",
+      "parentUuid": "af4100b0_72c44e23",
+      "range": {
+        "startLine": 869,
+        "startChar": 12,
+        "endLine": 869,
+        "endChar": 42
+      },
+      "revId": "431415622d861aa25aab191d870f5e4c3646e8a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8591b724_5507e47c",
