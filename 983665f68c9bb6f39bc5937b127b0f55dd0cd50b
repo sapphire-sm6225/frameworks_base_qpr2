@@ -1,6 +1,46 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1c35c11_fe82f352",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-09T11:21:33Z",
+      "side": 1,
+      "message": "The order of initialization is broken.",
+      "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "111fdd35_c509b8be",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2314,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-09T11:21:33Z",
+      "side": 1,
+      "message": "You seem to have missed this essential comment.\n① The comment needs to be updated.\n② Your new code is in contravention of the constraint explained in this comment.",
+      "range": {
+        "startLine": 2311,
+        "startChar": 0,
+        "endLine": 2314,
+        "endChar": 86
+      },
+      "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7e396111_a276fcce",
@@ -26,6 +66,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "76ee37e2_81ae9817",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4226,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-09T11:21:33Z",
+      "side": 1,
+      "message": "Why keep this event at all if we do nothing inside ?",
+      "range": {
+        "startLine": 4224,
+        "startChar": 15,
+        "endLine": 4226,
+        "endChar": 17
+      },
+      "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ce6a0824_5d4367fa",
         "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
         "patchSetId": 1
@@ -42,6 +105,29 @@
         "startChar": 39,
         "endLine": 239,
         "endChar": 61
+      },
+      "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6686e49b_214af2b7",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 906,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-09T11:21:33Z",
+      "side": 1,
+      "message": "This is running on a handler that\u0027s completely separate from the call sequence in SystemService. This is posted in networkScoreAndNetworkManagementServiceReady and can run arbitrarily early after that call.\n\nHowever ConnectivityService.systemReady is called after networkScoreAndNetworkManagementServiceReady. You seem to have missed the comment in ConnectivityService.java:2311 that says that MultipathPolicyTracker#start *MUST* be called after PermissionMonitor#startMonitoring. With your new code, it may be called before, and then the tracking code will be initialized wrongly.",
+      "range": {
+        "startLine": 906,
+        "startChar": 12,
+        "endLine": 906,
+        "endChar": 35
       },
       "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
