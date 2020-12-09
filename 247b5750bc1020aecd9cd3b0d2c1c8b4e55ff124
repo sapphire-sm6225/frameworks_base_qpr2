@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca191d45_3034b8a0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-09T16:20:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7d881aa8_bd072f13",
+      "range": {
+        "startLine": 15,
+        "startChar": 5,
+        "endLine": 15,
+        "endChar": 12
+      },
+      "revId": "247b5750bc1020aecd9cd3b0d2c1c8b4e55ff124",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4aaecb25_89a1d2fd",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-12-07T13:22:55Z",
       "side": 1,
       "message": "While I understand why you\u0027re putting this after l.6360, this makes \"agentCapability\" kind of a misnomer. Suggest adding a comment about this.",
+      "range": {
+        "startLine": 6362,
+        "startChar": 0,
+        "endLine": 6362,
+        "endChar": 60
+      },
+      "revId": "247b5750bc1020aecd9cd3b0d2c1c8b4e55ff124",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1845f30d_5b284128",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 6362,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-09T16:20:14Z",
+      "side": 1,
+      "message": "I thought about this but I\u0027m not sure what such a comment should say. Could you suggest some text?",
+      "parentUuid": "4aaecb25_89a1d2fd",
       "range": {
         "startLine": 6362,
         "startChar": 0,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4deafda7_5b399ade",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 6368,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-09T16:20:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8a7cd71a_03cdc806",
+      "range": {
+        "startLine": 6368,
+        "startChar": 41,
+        "endLine": 6368,
+        "endChar": 53
+      },
+      "revId": "247b5750bc1020aecd9cd3b0d2c1c8b4e55ff124",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "92fc914d_398a2f14",
@@ -83,6 +155,30 @@
       "writtenOn": "2020-12-07T13:22:55Z",
       "side": 1,
       "message": "While this works now, I don\u0027t think this is what we need to test for. The VCN will have underlying networks but apps will also be able to run VPNs on top of it, which means we\u0027ll have a network with underlying networks that needs to propagate its caps to another running on top of it. Or at least, 3rd party VPN apps will try to do that, and Bridge wants to do that too.\n\nAlso this makes things more confusing, because while the old rule \"only VPNs can have underlying networks, and a VPN can\u0027t be an underlying network for another VPN\" was externally observable by asking for the transports of a network, the new rule \"only networks that don\u0027t support underlying networks can underly other networks\" is not AFAICT. This is harder to enforce and to understand, as there is no public way to query whether a network supports underlying networks, so VPN apps can\u0027t actually ask for the right piece of information to know whether a given network can be used as underlying.",
+      "range": {
+        "startLine": 6567,
+        "startChar": 12,
+        "endLine": 6567,
+        "endChar": 45
+      },
+      "revId": "247b5750bc1020aecd9cd3b0d2c1c8b4e55ff124",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e2860040_23d8d2de",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 6567,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-09T16:20:14Z",
+      "side": 1,
+      "message": "Good point, thanks. I reworked this. Instead of deciding whether to propagate based on whether the network is a VPN or not, etc., the code now only propagates changes *from a specific network* to the network(s) that have it as underlying. This means that propagation can be done unconditionally.\n\nCurrently the propagation is only done one layer deep, but whether to propagate or not is a decision taken by a method that can later on be extended to behave differently (e.g., look two layers deep, walk the graph of all the underlying networks for all nais to see if there\u0027s a loop, etc.)\n\nPTAL.",
+      "parentUuid": "92fc914d_398a2f14",
       "range": {
         "startLine": 6567,
         "startChar": 12,
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c327bf73_3dba6dd8",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 7345,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-09T16:20:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e3aa60a4_be224bdb",
+      "range": {
+        "startLine": 7345,
+        "startChar": 29,
+        "endLine": 7345,
+        "endChar": 34
+      },
+      "revId": "247b5750bc1020aecd9cd3b0d2c1c8b4e55ff124",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9a5a0b0f_8f105f6f",
@@ -129,6 +249,30 @@
       "writtenOn": "2020-12-07T13:22:55Z",
       "side": 1,
       "message": "@Nullable",
+      "range": {
+        "startLine": 144,
+        "startChar": 4,
+        "endLine": 144,
+        "endChar": 10
+      },
+      "revId": "247b5750bc1020aecd9cd3b0d2c1c8b4e55ff124",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fdcdf3a7_f92a1e0d",
+        "filename": "services/core/java/com/android/server/connectivity/NetworkAgentInfo.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-12-09T16:20:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9a5a0b0f_8f105f6f",
       "range": {
         "startLine": 144,
         "startChar": 4,
