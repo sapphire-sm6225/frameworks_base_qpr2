@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c59276f_8fcc5a28",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2020-12-09T05:35:14Z",
+      "side": 1,
+      "message": "Nit: The name in ProxyInfo constructor doc should update as well.\nhttps://source.corp.google.com/aosp-master/frameworks/base/core/java/android/net/ProxyInfo.java;l\u003d130",
+      "revId": "015bbcd512b595987dd45f38cc35f4bda4ad3a0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
