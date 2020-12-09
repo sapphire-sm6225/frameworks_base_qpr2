@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fabd188d_bc577e82",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2020-12-09T23:46:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce4e3558_5ac7de77",
+      "revId": "f560641f44773922a7e26057f10ad021cd31eca0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "00cac75c_c4dea5cd",
@@ -31,6 +49,24 @@
       "writtenOn": "2020-11-17T08:47:10Z",
       "side": 1,
       "message": "I will restore this too",
+      "revId": "f560641f44773922a7e26057f10ad021cd31eca0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "85c32f62_7347a516",
+        "filename": "core/java/android/net/NetworkUtils.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1403265
+      },
+      "writtenOn": "2020-12-09T23:46:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "00cac75c_c4dea5cd",
       "revId": "f560641f44773922a7e26057f10ad021cd31eca0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
