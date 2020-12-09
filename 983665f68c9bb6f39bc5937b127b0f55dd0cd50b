@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7e396111_a276fcce",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4117,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-09T08:15:44Z",
+      "side": 1,
+      "message": "Let\u0027s have ConnectivityManager call directly to Network Policy instead of going through ConnectivityService.",
+      "range": {
+        "startLine": 4114,
+        "startChar": 8,
+        "endLine": 4117,
+        "endChar": 85
+      },
+      "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ce6a0824_5d4367fa",
         "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
         "patchSetId": 1
