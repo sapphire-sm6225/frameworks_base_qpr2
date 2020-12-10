@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e17d1c25_93cb9026",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 4809,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-10T08:53:56Z",
+      "side": 1,
+      "message": "Style : suggest returning the value immediately instead of assigning it.\n(recent languages including Kotlin, Swift and Rust forbid reassigning arguments on the widespread belief that it\u0027s confusing, and it\u0027s also more consistent with the return-early style in these precincts)",
+      "range": {
+        "startLine": 4809,
+        "startChar": 12,
+        "endLine": 4809,
+        "endChar": 32
+      },
+      "revId": "d8829036966f4114570a1f1b226d8863059996d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "261cabed_70fa327b",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 4832,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-10T08:53:56Z",
+      "side": 1,
+      "message": "I think this is better folded into hasUnderlyingNetworks, as it would make that method correct including when called on a network that does not support underlying networks (right now it would return an array of the default network, which is arguably incorrect)",
+      "range": {
+        "startLine": 4832,
+        "startChar": 12,
+        "endLine": 4832,
+        "endChar": 60
+      },
+      "revId": "d8829036966f4114570a1f1b226d8863059996d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3dbd4901_3a4978fc",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 6900,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-10T08:53:56Z",
+      "side": 1,
+      "message": "Want to update this comment ?",
+      "range": {
+        "startLine": 6900,
+        "startChar": 8,
+        "endLine": 6900,
+        "endChar": 93
+      },
+      "revId": "d8829036966f4114570a1f1b226d8863059996d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

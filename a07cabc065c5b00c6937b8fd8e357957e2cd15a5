@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9604c0ef_ce6e7107",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 7396,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-10T08:53:56Z",
+      "side": 0,
+      "message": "Removing this will, IIUC, break the case where a network is declared underlying before it is connected. I don\u0027t think this matters in practice but I thought you added a test for it recently ?",
+      "range": {
+        "startLine": 7393,
+        "startChar": 0,
+        "endLine": 7396,
+        "endChar": 0
+      },
+      "revId": "a07cabc065c5b00c6937b8fd8e357957e2cd15a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
