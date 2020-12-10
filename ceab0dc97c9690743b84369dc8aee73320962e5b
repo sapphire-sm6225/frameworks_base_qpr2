@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2bc8870_2643c608",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-12-10T04:22:28Z",
+      "side": 1,
+      "message": "Only nit.",
+      "revId": "ceab0dc97c9690743b84369dc8aee73320962e5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b939783d_847812fe",
+        "filename": "tests/net/java/com/android/server/net/NetworkStatsServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1327,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-12-10T04:22:28Z",
+      "side": 1,
+      "message": "nit: Camel-Case, NonDefault_Traffic or nonDefault_traffic..",
+      "range": {
+        "startLine": 1327,
+        "startChar": 35,
+        "endLine": 1327,
+        "endChar": 53
+      },
+      "revId": "ceab0dc97c9690743b84369dc8aee73320962e5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
