@@ -131,6 +131,30 @@
       },
       "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "107d3131_caccd079",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 906,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-12-11T07:28:48Z",
+      "side": 1,
+      "message": "Ｗhat about move this line after l.928?",
+      "parentUuid": "6686e49b_214af2b7",
+      "range": {
+        "startLine": 906,
+        "startChar": 12,
+        "endLine": 906,
+        "endChar": 35
+      },
+      "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
