@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "67ae55e4_3667055c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1112033
+      },
+      "writtenOn": "2020-12-11T18:22:04Z",
+      "side": 1,
+      "message": "Bypass presubmit: This OWNERS change is not causing the boot failures.",
+      "revId": "4e6d60100aa132e45a95ac229e13e84da97866f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
