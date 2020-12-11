@@ -3,6 +3,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "a2633fc2_cb874ed7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-11T06:11:44Z",
+      "side": 1,
+      "message": "Still not a fan of current namings.\nDo you missed the comment in patchset 1?",
+      "revId": "d8829036966f4114570a1f1b226d8863059996d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "e17d1c25_93cb9026",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 11
