@@ -71,6 +71,7 @@ public abstract class UsbDescriptor implements Reporting {
     public static final byte DESCRIPTORTYPE_STRING = 0x03;            // 3
     public static final byte DESCRIPTORTYPE_INTERFACE = 0x04;         // 4
     public static final byte DESCRIPTORTYPE_ENDPOINT = 0x05;          // 5
+    public static final byte DESCRIPTORTYPE_OTG = 0x09;               // 11
     public static final byte DESCRIPTORTYPE_INTERFACEASSOC = 0x0B;    // 11
     public static final byte DESCRIPTORTYPE_BOS = 0x0F;               // 15
     public static final byte DESCRIPTORTYPE_CAPABILITY = 0x10;        // 16

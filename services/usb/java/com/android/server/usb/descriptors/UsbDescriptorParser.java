@@ -175,6 +175,13 @@ public final class UsbDescriptorParser {
                 break;
 
             /*
+             * OTG
+             */
+            case UsbDescriptor.DESCRIPTORTYPE_OTG:
+                descriptor = new UsbOTGDescriptor(length, type);
+                break;
+
+            /*
              * HID
              */
             case UsbDescriptor.DESCRIPTORTYPE_HID:
