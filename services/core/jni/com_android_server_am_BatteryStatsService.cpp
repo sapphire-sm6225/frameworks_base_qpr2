@@ -207,24 +207,31 @@ static jint nativeWaitWakeup(JNIEnv *env, jobject clazz, jobject outBuf)
         char* pos = reasonline;
         char* endPos;
         int len;
+        const size_t abortPrefixLen = strlen("Abort:");
+        const size_t unknownPrefixLen = strlen("unknown");
         // First field is the index or 'Abort'.
         int irq = (int)strtol(pos, &endPos, 10);
         if (pos != endPos) {
             // Write the irq number to the merged reason string.
             len = snprintf(mergedreasonpos, remainreasonlen, i == 0 ? "%d" : ":%d", irq);
-        } else {
-            // The first field is not an irq, it may be the word Abort.
-            const size_t abortPrefixLen = strlen("Abort:");
-            if (strncmp(pos, "Abort:", abortPrefixLen) != 0) {
-                // Ooops.
-                ALOGE("Bad reason line: %s", reasonline);
-                continue;
-            }
+        } else if (strncmp(pos, "Abort:", abortPrefixLen) == 0) {
+            // The first field is not an irq, it may be the word Abort
 
             // Write 'Abort' to the merged reason string.
             len = snprintf(mergedreasonpos, remainreasonlen, i == 0 ? "Abort" : ":Abort");
             endPos = pos + abortPrefixLen;
+        } else if (strncmp(pos, "unknown", unknownPrefixLen) == 0) {
+            // The first field is not an irq, or the word Abort, it may be an unknown wakeup
+
+            // Write 'unknown' to the merged reason string.
+            len = snprintf(mergedreasonpos, remainreasonlen, i == 0 ? "unknown" : ":unknown");
+            endPos = pos + unknownPrefixLen;
+        } else {
+            // Ooops.
+            ALOGE("Bad reason line: %s", reasonline);
+            continue;
         }
+
         pos = endPos;
 
         if (len >= 0 && len < remainreasonlen) {
