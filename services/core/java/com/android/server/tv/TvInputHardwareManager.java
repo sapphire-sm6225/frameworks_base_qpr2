@@ -202,7 +202,7 @@ class TvInputHardwareManager implements TvInputHal.Callback {
     }
 
     @Override
-    public void onStreamConfigurationChanged(int deviceId, TvStreamConfig[] configs) {
+    public void onStreamConfigurationChanged(int deviceId, TvStreamConfig[] configs, int cableConnectionStatus) {
         synchronized (mLock) {
             Connection connection = mConnections.get(deviceId);
             if (connection == null) {
@@ -210,11 +210,12 @@ class TvInputHardwareManager implements TvInputHal.Callback {
                         + deviceId);
                 return;
             }
-            int previousConfigsLength = connection.getConfigsLengthLocked();
+            int previousCableConnectionStatus = connection.getInputStateLocked();
             connection.updateConfigsLocked(configs);
+            connection.updateCableConnectionStatus(cableConnectionStatus);
             String inputId = mHardwareInputIdMap.get(deviceId);
             if (inputId != null
-                    && (previousConfigsLength == 0) != (connection.getConfigsLengthLocked() == 0)) {
+                    && (previousCableConnectionStatus != connection.getInputStateLocked() )) {
                 mHandler.obtainMessage(ListenerHandler.STATE_CHANGED,
                     connection.getInputStateLocked(), 0, inputId).sendToTarget();
             }
@@ -624,7 +625,7 @@ class TvInputHardwareManager implements TvInputHal.Callback {
     }
 
     private class Connection implements IBinder.DeathRecipient {
-        private final TvInputHardwareInfo mHardwareInfo;
+        private TvInputHardwareInfo mHardwareInfo;
         private TvInputInfo mInfo;
         private TvInputHardwareImpl mHardware = null;
         private ITvInputHardwareCallback mCallback;
@@ -633,6 +634,7 @@ class TvInputHardwareManager implements TvInputHal.Callback {
         private Integer mResolvedUserId = null;
         private Runnable mOnFirstFrameCaptured;
         private ResourceClientProfile mResourceClientProfile = null;
+        private boolean mIsCableConnectionStatusUpdated = false;
 
         public Connection(TvInputHardwareInfo hardwareInfo) {
             mHardwareInfo = hardwareInfo;
@@ -735,13 +737,22 @@ class TvInputHardwareManager implements TvInputHal.Callback {
                     + " }";
         }
 
+        public void updateCableConnectionStatus(int cableConnectionStatus) {
+            if (cableConnectionStatus == TvInputHardwareInfo.CABLE_CONNECTION_STATUS_UNKNOWN &&
+                mIsCableConnectionStatusUpdated == false) {
+                return;
+            }
+            mIsCableConnectionStatusUpdated = true;
+            mHardwareInfo.setCableConnectionStatus(cableConnectionStatus);
+        }
+
         private int getConfigsLengthLocked() {
             return mConfigs == null ? 0 : mConfigs.length;
         }
 
         private int getInputStateLocked() {
             int configsLength = getConfigsLengthLocked();
-            if (configsLength > 0) {
+            if (configsLength > 0 && mIsCableConnectionStatusUpdated == false) {
                 return INPUT_STATE_CONNECTED;
             }
             switch (mHardwareInfo.getCableConnectionStatus()) {
