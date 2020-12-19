@@ -116,6 +116,7 @@ import com.android.server.net.BaseNetworkObserver;
 
 import libcore.io.IoUtils;
 
+import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.io.IOException;
 import java.io.InputStream;
@@ -126,11 +127,14 @@ import java.net.InetAddress;
 import java.net.UnknownHostException;
 import java.nio.charset.StandardCharsets;
 import java.security.GeneralSecurityException;
+import java.security.cert.CertificateFactory;
+import java.security.cert.X509Certificate;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.List;
+import java.util.Locale;
 import java.util.Objects;
 import java.util.Set;
 import java.util.SortedSet;
@@ -2013,6 +2017,18 @@ public class Vpn {
         }
     }
 
+    private static String byteArrayToHexString(byte[] data) {
+        if (data == null || data.length == 0) {
+            return "";
+        }
+
+        StringBuilder sb = new StringBuilder();
+        for (byte b : data) {
+            sb.append(String.format(Locale.US, "%02X", b));
+        }
+        return sb.toString();
+    }
+
     /**
      * Like {@link #startLegacyVpn(VpnProfile, KeyStore, LinkProperties)}, but does not check
      * permissions under the assumption that the caller is the system.
@@ -2044,6 +2060,20 @@ public class Vpn {
         }
         if (!profile.ipsecCaCert.isEmpty()) {
             byte[] value = keyStore.get(Credentials.CA_CERTIFICATE + profile.ipsecCaCert);
+            android.util.Log.d(
+                    "Vpn", "profile.ipsecCaCert bytes raw " + byteArrayToHexString(value));
+            try {
+                CertificateFactory certFactory = CertificateFactory.getInstance("X509");
+                InputStream in = new ByteArrayInputStream(value);
+                X509Certificate cert = (X509Certificate) certFactory.generateCertificate(in);
+                value = Credentials.convertToPem(cert);
+            } catch (Exception e) {
+                android.util.Log.d("Vpn", "Cannot install CA certificate");
+                throw new IllegalStateException("Cannot load CA certificates");
+            }
+
+            android.util.Log.d(
+                    "Vpn", "profile.ipsecCaCert bytes PEM " + byteArrayToHexString(value));
             caCert = (value == null) ? null : new String(value, StandardCharsets.UTF_8);
         }
         if (!profile.ipsecServerCert.isEmpty()) {
@@ -3190,6 +3220,12 @@ public class Vpn {
                 case VpnProfile.TYPE_IKEV2_IPSEC_RSA:
                     mVpnRunner =
                             new IkeV2VpnRunner(Ikev2VpnProfile.fromVpnProfile(profile, keyStore));
+                    android.util.Log.d(
+                            "Vpn",
+                            "new IkeV2VpnRunner(Ikev2VpnProfile.fromVpnProfile(profile,"
+                                    + " keyStore));");
+                    android.util.Log.d("Vpn", "profile.ipsecCaCert " + profile.ipsecCaCert);
+
                     mVpnRunner.start();
                     break;
                 default:
@@ -3198,6 +3234,7 @@ public class Vpn {
                     break;
             }
         } catch (IOException | GeneralSecurityException e) {
+            android.util.Log.d("Vpn", "failed " + e.toString());
             // Reset mConfig
             mConfig = null;
 

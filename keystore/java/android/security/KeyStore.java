@@ -48,6 +48,9 @@ import android.util.Log;
 import com.android.org.bouncycastle.asn1.ASN1InputStream;
 import com.android.org.bouncycastle.asn1.pkcs.PrivateKeyInfo;
 
+import sun.security.util.ObjectIdentifier;
+import sun.security.x509.AlgorithmId;
+
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.math.BigInteger;
@@ -58,9 +61,6 @@ import java.util.List;
 import java.util.Locale;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ExecutionException;
-
-import sun.security.util.ObjectIdentifier;
-import sun.security.x509.AlgorithmId;
 
 /**
  * @hide This should not be made public in its present form because it
@@ -228,6 +228,7 @@ public class KeyStore {
     }
 
     public byte[] get(String key, int uid, boolean suppressKeyNotFoundWarning) {
+        // android.util.Log.d(TAG, "Keystore#get key " + key);
         try {
             key = key != null ? key : "";
             return mBinder.get(key, uid);
@@ -252,6 +253,8 @@ public class KeyStore {
     }
 
     public int insert(String key, byte[] value, int uid, int flags) {
+        android.util.Log.d(TAG, "Keystore#insert key " + key);
+        android.util.Log.d(TAG, "Keystore#insert key ", (new IllegalArgumentException()));
         try {
             if (value == null) {
                 value = new byte[0];

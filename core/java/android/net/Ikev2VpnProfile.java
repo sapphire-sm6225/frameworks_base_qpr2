@@ -456,6 +456,7 @@ public final class Ikev2VpnProfile extends PlatformVpnProfile {
     public static Ikev2VpnProfile fromVpnProfile(
             @NonNull VpnProfile profile, @Nullable KeyStore keyStore)
             throws IOException, GeneralSecurityException {
+        android.util.Log.d("Ikev2VpnProfile", "before certificateFromPemString");
         final Builder builder = new Builder(profile.server, profile.ipsecIdentifier);
         builder.setProxy(profile.proxy);
         builder.setAllowedAlgorithms(profile.getAllowedAlgorithms());
@@ -468,10 +469,12 @@ public final class Ikev2VpnProfile extends PlatformVpnProfile {
 
         switch (profile.type) {
             case TYPE_IKEV2_IPSEC_USER_PASS:
+                android.util.Log.d("Ikev2VpnProfile", "before certificateFromPemString");
                 builder.setAuthUsernamePassword(
                         profile.username,
                         profile.password,
                         certificateFromPemString(profile.ipsecCaCert));
+                android.util.Log.d("Ikev2VpnProfile", "done certificateFromPemString");
                 break;
             case TYPE_IKEV2_IPSEC_PSK:
                 builder.setAuthPsk(decodeFromIpsecSecret(profile.ipsecSecret));
@@ -567,10 +570,13 @@ public final class Ikev2VpnProfile extends PlatformVpnProfile {
         }
 
         try {
+            android.util.Log.d("Ikev2VpnProfile", "before convertFromPem certStr " + certStr);
             final List<X509Certificate> certs =
                     Credentials.convertFromPem(certStr.getBytes(StandardCharsets.US_ASCII));
+            android.util.Log.d("Ikev2VpnProfile", "certs.size() " + certs.size());
             return certs.isEmpty() ? null : certs.get(0);
-        } catch (IOException e) {
+        } catch (Exception e) {
+            android.util.Log.d("Ikev2VpnProfile", "CertificateException " + e.toString());
             throw new CertificateException(e);
         }
     }
