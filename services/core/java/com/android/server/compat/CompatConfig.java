@@ -26,6 +26,7 @@ import android.text.TextUtils;
 import android.util.LongArray;
 import android.util.LongSparseArray;
 import android.util.Slog;
+import android.util.Xml;
 
 import com.android.internal.annotations.GuardedBy;
 import com.android.internal.annotations.VisibleForTesting;
@@ -34,18 +35,25 @@ import com.android.internal.compat.CompatibilityChangeConfig;
 import com.android.internal.compat.CompatibilityChangeInfo;
 import com.android.internal.compat.IOverrideValidator;
 import com.android.internal.compat.OverrideAllowedState;
+import com.android.internal.util.FastXmlSerializer;
+import com.android.internal.util.XmlUtils;
 import com.android.server.compat.config.Change;
 import com.android.server.compat.config.XmlParser;
 import com.android.server.pm.ApexManager;
 
+import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;
+import org.xmlpull.v1.XmlSerializer;
 
 import java.io.BufferedInputStream;
 import java.io.File;
 import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.FileReader;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.PrintWriter;
+import java.nio.charset.StandardCharsets;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
@@ -61,11 +69,17 @@ import javax.xml.datatype.DatatypeConfigurationException;
 final class CompatConfig {
 
     private static final String TAG = "CompatConfig";
+    private static final String APP_COMPAT_DATA_DIR = "/data/misc/appcompat";
+    private static final String OVERRIDES_FILE = "compat_framework_overrides.xml";
+    private static final String TAG_OVERRIDES = "overrides";
+    private static final String TAG_CHANGE = "change";
+    private static final String ATTR_ID = "id";
 
     @GuardedBy("mChanges")
     private final LongSparseArray<CompatChange> mChanges = new LongSparseArray<>();
 
     private IOverrideValidator mOverrideValidator;
+    private File mOverridesFile;
 
     @VisibleForTesting
     CompatConfig(AndroidBuildClassifier androidBuildClassifier, Context context) {
@@ -174,6 +188,7 @@ final class CompatConfig {
                 addChange(c);
             }
             c.addPackageOverride(packageName, enabled);
+            saveOverrides();
             invalidateCache();
         }
         return alreadyKnown;
@@ -262,6 +277,7 @@ final class CompatConfig {
                 // Should never occur, since validator is in the same process.
                 throw new RuntimeException("Unable to call override validator!", e);
             }
+            saveOverrides();
             invalidateCache();
         }
         return overrideExists;
@@ -285,6 +301,7 @@ final class CompatConfig {
                 addOverride(changeId, packageName, false);
 
             }
+            saveOverrides();
             invalidateCache();
         }
     }
@@ -317,6 +334,7 @@ final class CompatConfig {
                     throw new RuntimeException("Unable to call override validator!", e);
                 }
             }
+            saveOverrides();
             invalidateCache();
         }
     }
@@ -469,6 +487,8 @@ final class CompatConfig {
             config.initConfigFromLib(Environment.buildPath(
                     apex.apexDirectory, "etc", "compatconfig"));
         }
+        File overridesFile = new File(APP_COMPAT_DATA_DIR, OVERRIDES_FILE);
+        config.initOverrides(overridesFile);
         config.invalidateCache();
         return config;
     }
@@ -493,6 +513,91 @@ final class CompatConfig {
             }
         } catch (IOException | DatatypeConfigurationException | XmlPullParserException e) {
             Slog.e(TAG, "Encountered an error while reading/parsing compat config file", e);
+        }
+    }
+
+    void initOverrides(File overridesFile) {
+        if (!overridesFile.exists()) {
+            mOverridesFile = overridesFile;
+            // There have not been any overrides added yet.
+            return;
+        }
+
+        try (FileReader overridesReader = new FileReader(overridesFile)) {
+            XmlPullParser parser = Xml.newPullParser();
+            parser.setInput(overridesReader);
+            int type;
+            do {
+                type = parser.next();
+            } while(type != XmlPullParser.START_TAG && type != XmlPullParser.END_DOCUMENT);
+
+            if (type == XmlPullParser.END_DOCUMENT) {
+                return;
+            }
+
+            if (!TAG_OVERRIDES.equals(parser.getName())) {
+                Slog.e(TAG, "Unexpected overrides config start tag!");
+                return;
+            }
+            final int depth = parser.getDepth();
+            Slog.i(TAG, "Depth " + depth);
+            synchronized (mChanges) {
+                while (XmlUtils.nextElementWithin(parser, depth)) {
+                    if (parser.getEventType() != XmlPullParser.START_TAG) {
+                        continue;
+                    }
+                    Slog.i(TAG, "Tag " + parser.getName());
+                    if (TAG_CHANGE.equals(parser.getName())) {
+                        long changeId = Long.parseLong(parser.getAttributeValue(null, ATTR_ID));
+                        CompatChange c = mChanges.get(changeId);
+                        if (c == null) {
+                            Slog.w(TAG, "Change id " + changeId + " has saved overrides, but is "
+                                    + "unknown.");
+                            XmlUtils.skipCurrentTag(parser);
+                            continue;
+                        }
+                        Slog.i(TAG, "Change id " + changeId + " has saved overrides.");
+                        c.readOverridesFromXml(parser);
+                    }
+                    XmlUtils.skipCurrentTag(parser);
+                }
+            }
+        } catch (IOException | XmlPullParserException e) {
+            Slog.w(TAG, "Error processing " + overridesFile + " " + e.toString());
+            return;
+        }
+        mOverridesFile = overridesFile;
+    }
+
+    void saveOverrides() {
+        if (mOverridesFile == null) {
+            return;
+        }
+        // Create the file if it doesn't already exist
+        try {
+            mOverridesFile.createNewFile();
+        } catch (IOException e) {
+            Slog.e(TAG, "Could not create override config file: " + e.toString());
+            return;
+        }
+        synchronized (mChanges) {
+            try (FileOutputStream fos = new FileOutputStream(mOverridesFile)) {
+                final XmlSerializer out = new FastXmlSerializer();
+                out.setOutput(fos, StandardCharsets.UTF_8.name());
+                out.startDocument(null, true);
+                out.startTag(null, TAG_OVERRIDES);
+                for (int i = 0; i < mChanges.size(); ++i) {
+                    CompatChange c = mChanges.valueAt(i);
+                    out.startTag(null, TAG_CHANGE);
+                    XmlUtils.writeLongAttribute(out, ATTR_ID, c.getId());
+                    c.writeOverridesToXml(out);
+                    out.endTag(null, TAG_CHANGE);
+                }
+                out.endTag(null, TAG_OVERRIDES);
+                out.endDocument();
+            } catch (IOException e) {
+                Slog.e(TAG, e.toString());
+            }
         }
     }
 

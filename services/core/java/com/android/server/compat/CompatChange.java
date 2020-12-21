@@ -22,8 +22,14 @@ import android.compat.annotation.EnabledSince;
 import android.content.pm.ApplicationInfo;
 
 import com.android.internal.compat.CompatibilityChangeInfo;
+import com.android.internal.util.XmlUtils;
 import com.android.server.compat.config.Change;
 
+import org.xmlpull.v1.XmlPullParser;
+import org.xmlpull.v1.XmlPullParserException;
+import org.xmlpull.v1.XmlSerializer;
+
+import java.io.IOException;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -38,6 +44,10 @@ import java.util.Map;
  * <p>Note, this class is not thread safe so callers must ensure thread safety.
  */
 public final class CompatChange extends CompatibilityChangeInfo {
+
+    private static final String TAG_OVERRIDE = "override";
+    private static final String ATTR_PACKAGE = "package-name";
+    private static final String ATTR_ENABLED = "enabled";
 
     /**
      * A change ID to be used only in the CTS test for this SystemApi
@@ -162,6 +172,34 @@ public final class CompatChange extends CompatibilityChangeInfo {
      */
     boolean hasOverride(String packageName) {
         return mPackageOverrides != null && mPackageOverrides.containsKey(packageName);
+    }
+
+    void readOverridesFromXml(XmlPullParser in) throws IOException, XmlPullParserException {
+        final int depth = in.getDepth();
+        if (mPackageOverrides == null) {
+            mPackageOverrides = new HashMap<>();
+        }
+        mPackageOverrides.clear();
+        while (XmlUtils.nextElementWithin(in, depth)) {
+            if (TAG_OVERRIDE.equals(in.getName())) {
+                String packageName = in.getAttributeValue(null, ATTR_PACKAGE);
+                Boolean enabled = Boolean.parseBoolean(
+                        in.getAttributeValue(null, ATTR_ENABLED));
+                addPackageOverride(packageName, enabled);
+            }
+        }
+    }
+
+    void writeOverridesToXml(XmlSerializer out) throws IOException {
+        if (mPackageOverrides == null || mPackageOverrides.isEmpty()) {
+            return;
+        }
+        for (Map.Entry<String, Boolean> entry : mPackageOverrides.entrySet()) {
+            out.startTag(null, TAG_OVERRIDE);
+            XmlUtils.writeStringAttribute(out, ATTR_PACKAGE, entry.getKey());
+            XmlUtils.writeBooleanAttribute(out, ATTR_ENABLED, entry.getValue());
+            out.endTag(null, TAG_OVERRIDE);
+        }
     }
 
     @Override
