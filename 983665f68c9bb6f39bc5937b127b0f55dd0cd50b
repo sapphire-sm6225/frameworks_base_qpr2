@@ -66,6 +66,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3cb250a3_24bef925",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4117,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-12-22T17:31:56Z",
+      "side": 1,
+      "message": "I discussed our solution with Junyu, l.4108 ~ l.4120 can be moved to ConnectivityManager but l.4121 is not easy to be moved.\nIf only move l.4108 ~ l.4120 to CM, that cannot compile because it may have no return value.\n\nl.4121 is to get metered multipath preference from MultinetworkPolicyTracker whcih is about bad wifi avoidance.\n\nBasically keep it going through ConnectivityService. Original patch has test failure here. I fix it so new patch has a bit difference.",
+      "parentUuid": "7e396111_a276fcce",
+      "range": {
+        "startLine": 4114,
+        "startChar": 8,
+        "endLine": 4117,
+        "endChar": 85
+      },
+      "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "76ee37e2_81ae9817",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 1
@@ -77,6 +101,30 @@
       "writtenOn": "2020-12-09T11:21:33Z",
       "side": 1,
       "message": "Why keep this event at all if we do nothing inside ?",
+      "range": {
+        "startLine": 4224,
+        "startChar": 15,
+        "endLine": 4226,
+        "endChar": 17
+      },
+      "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a356a41f_612d10f6",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4226,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-12-22T17:31:56Z",
+      "side": 1,
+      "message": "Done. Removed.",
+      "parentUuid": "76ee37e2_81ae9817",
       "range": {
         "startLine": 4224,
         "startChar": 15,
@@ -147,6 +195,30 @@
       "side": 1,
       "message": "Ｗhat about move this line after l.928?",
       "parentUuid": "6686e49b_214af2b7",
+      "range": {
+        "startLine": 906,
+        "startChar": 12,
+        "endLine": 906,
+        "endChar": 35
+      },
+      "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9641c3f8_a27e51d0",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 906,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-12-22T17:31:56Z",
+      "side": 1,
+      "message": "Move this after l.928 as discussed.",
+      "parentUuid": "107d3131_caccd079",
       "range": {
         "startLine": 906,
         "startChar": 12,
