@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "15af60dc_8d90accb",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2308,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-23T08:21:13Z",
+      "side": 1,
+      "message": "You still need to update this comment.",
+      "range": {
+        "startLine": 2306,
+        "startChar": 9,
+        "endLine": 2308,
+        "endChar": 0
+      },
+      "revId": "41f455e845390609125030880a69eb50a581a66a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f733b79b_c0a70e64",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4177,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-23T08:21:13Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 4177,
+        "startChar": 8,
+        "endLine": 4177,
+        "endChar": 11
+      },
+      "revId": "41f455e845390609125030880a69eb50a581a66a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "11ff0336_79eba579",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3468,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-23T08:21:13Z",
+      "side": 1,
+      "message": "final",
+      "range": {
+        "startLine": 3468,
+        "startChar": 8,
+        "endLine": 3468,
+        "endChar": 15
+      },
+      "revId": "41f455e845390609125030880a69eb50a581a66a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

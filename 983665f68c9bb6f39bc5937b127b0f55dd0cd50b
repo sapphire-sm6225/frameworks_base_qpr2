@@ -90,6 +90,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b5d06dbf_ddee9be3",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4117,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-23T08:21:13Z",
+      "side": 1,
+      "message": "I think we can move mMeteredMultipathPreference to NPMS. Ideally, there would be a new class that would stay in the framework that would simply update the metered multipath preference. Then MultinetworkPolicyTracker no longer has to do it, and it can move to the module.\n\nTo do this you will need to listen to the same events as today for all calls to reevaluateInternal.\n\nPlease do this in a followup.",
+      "parentUuid": "3cb250a3_24bef925",
+      "range": {
+        "startLine": 4114,
+        "startChar": 8,
+        "endLine": 4117,
+        "endChar": 85
+      },
+      "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "76ee37e2_81ae9817",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 1
@@ -218,6 +242,30 @@
       "writtenOn": "2020-12-22T17:31:56Z",
       "side": 1,
       "message": "Move this after l.928 as discussed.",
+      "parentUuid": "107d3131_caccd079",
+      "range": {
+        "startLine": 906,
+        "startChar": 12,
+        "endLine": 906,
+        "endChar": 35
+      },
+      "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9cdf11ab_9de309d0",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 906,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-12-23T08:21:13Z",
+      "side": 1,
+      "message": "Yes, I think this works.",
       "parentUuid": "107d3131_caccd079",
       "range": {
         "startLine": 906,
