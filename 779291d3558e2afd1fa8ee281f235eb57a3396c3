@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc19a2d3_2a380165",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-12-24T02:01:42Z",
+      "side": 1,
+      "message": "This is addressing the comments at https://r.android.com/1394342. PTAL.",
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
