@@ -16,6 +16,253 @@
       "message": "This is addressing the comments at https://r.android.com/1394342. PTAL.",
       "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e7b915c_f6bb98c8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-24T03:14:04Z",
+      "side": 1,
+      "message": "Only nits",
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d3a2d1b_306ce908",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1307,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-24T03:14:04Z",
+      "side": 1,
+      "message": "nit: allowedlist?",
+      "range": {
+        "startLine": 1307,
+        "startChar": 61,
+        "endLine": 1307,
+        "endChar": 70
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e5a0a1e_1ec0d854",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 687,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-24T03:14:04Z",
+      "side": 1,
+      "message": "nit: allowedlist or allowed list?",
+      "range": {
+        "startLine": 687,
+        "startChar": 49,
+        "endLine": 687,
+        "endChar": 58
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "26adbc5e_31dcf0d9",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2234,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-24T03:14:04Z",
+      "side": 1,
+      "message": "nit: maybe not for this CL.\nBut IIUC we are using Data Saver to replace restrict background, right?\nIf so do we want to change all the internal naming to dataSaverXyz",
+      "range": {
+        "startLine": 2234,
+        "startChar": 37,
+        "endLine": 2234,
+        "endChar": 55
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09851be2_99eb2785",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2389,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-24T03:14:04Z",
+      "side": 1,
+      "message": "nit: do we want to change this to\nallowedlist or allowedUids?",
+      "range": {
+        "startLine": 2389,
+        "startChar": 24,
+        "endLine": 2389,
+        "endChar": 39
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d2d3cca_539a08e7",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2398,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-24T03:14:04Z",
+      "side": 1,
+      "message": "do we also want to change this?",
+      "range": {
+        "startLine": 2398,
+        "startChar": 24,
+        "endLine": 2398,
+        "endChar": 37
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a6a200d5_66b480f6",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4297,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-24T03:14:04Z",
+      "side": 1,
+      "message": "deniedlist?",
+      "range": {
+        "startLine": 4297,
+        "startChar": 19,
+        "endLine": 4297,
+        "endChar": 27
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f5c9bbc3_7724ff45",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4299,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-24T03:14:04Z",
+      "side": 1,
+      "message": "allowedlist?",
+      "range": {
+        "startLine": 4299,
+        "startChar": 39,
+        "endLine": 4299,
+        "endChar": 48
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6a6cdc5_f937d464",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4305,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-24T03:14:04Z",
+      "side": 1,
+      "message": "deniedlist and allowedlist?",
+      "range": {
+        "startLine": 4303,
+        "startChar": 72,
+        "endLine": 4305,
+        "endChar": 87
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec1f18e0_d952ae76",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4314,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-24T03:14:04Z",
+      "side": 1,
+      "message": "nit: previously I know it is in the denylist so it was clear.\nBut was restricted is not that clear to me since it does not say who restrict it.\nMaybe describe more or have a {@code} reference to the list?",
+      "range": {
+        "startLine": 4314,
+        "startChar": 33,
+        "endLine": 4314,
+        "endChar": 47
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c88ab621_6465fe6c",
+        "filename": "services/tests/servicestests/src/com/android/server/net/NetworkPolicyManagerServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2046,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-24T03:14:04Z",
+      "side": 1,
+      "message": "nit: DataSaver?",
+      "range": {
+        "startLine": 2046,
+        "startChar": 23,
+        "endLine": 2046,
+        "endChar": 41
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
