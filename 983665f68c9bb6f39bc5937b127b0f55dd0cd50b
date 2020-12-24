@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed190357_96d2bd8f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2314,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2020-12-24T03:49:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "111fdd35_c509b8be",
+      "range": {
+        "startLine": 2311,
+        "startChar": 0,
+        "endLine": 2314,
+        "endChar": 86
+      },
+      "revId": "983665f68c9bb6f39bc5937b127b0f55dd0cd50b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7e396111_a276fcce",
