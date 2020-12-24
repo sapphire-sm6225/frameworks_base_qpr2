@@ -60,6 +60,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2edec541_445702b0",
+        "filename": "services/core/java/com/android/server/NetworkManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1307,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-12-24T04:05:03Z",
+      "side": 1,
+      "message": "This is a flag to indicate whether to use allowlist or not which seems okay to me but let me know if you know strongly about this.",
+      "parentUuid": "0d3a2d1b_306ce908",
+      "range": {
+        "startLine": 1307,
+        "startChar": 61,
+        "endLine": 1307,
+        "endChar": 70
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9e5a0a1e_1ec0d854",
         "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
         "patchSetId": 4
@@ -71,6 +95,30 @@
       "writtenOn": "2020-12-24T03:14:04Z",
       "side": 1,
       "message": "nit: allowedlist or allowed list?",
+      "range": {
+        "startLine": 687,
+        "startChar": 49,
+        "endLine": 687,
+        "endChar": 58
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c6409cd_9f73eda3",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 687,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-12-24T04:05:03Z",
+      "side": 1,
+      "message": "I think nouns are fine. The feedback was that verb forms (allowlisted and denylisted) sounded unnatural.",
+      "parentUuid": "9e5a0a1e_1ec0d854",
       "range": {
         "startLine": 687,
         "startChar": 49,
@@ -106,6 +154,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6cd112cd_70d10527",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2234,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-12-24T04:05:03Z",
+      "side": 1,
+      "message": "Yeah, that\u0027s a good point. Right now, we mainly use RestrictBackground in NPMS and DataSaver in the rest of the code base. We can change NPMS to use DataSaver to keep it consistent. I\u0027ll handle it in a follow-up.",
+      "parentUuid": "26adbc5e_31dcf0d9",
+      "range": {
+        "startLine": 2234,
+        "startChar": 37,
+        "endLine": 2234,
+        "endChar": 55
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "09851be2_99eb2785",
         "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
         "patchSetId": 4
@@ -117,6 +189,30 @@
       "writtenOn": "2020-12-24T03:14:04Z",
       "side": 1,
       "message": "nit: do we want to change this to\nallowedlist or allowedUids?",
+      "range": {
+        "startLine": 2389,
+        "startChar": 24,
+        "endLine": 2389,
+        "endChar": 39
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "199d938b_03d778ba",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2389,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-12-24T04:05:03Z",
+      "side": 1,
+      "message": "Hmm, this seems okay to me. As I mentioned, the main issue was the verb forms but if you feel strongly about this, let me know, I can update it.",
+      "parentUuid": "09851be2_99eb2785",
       "range": {
         "startLine": 2389,
         "startChar": 24,
@@ -152,6 +248,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b8287134_1d72db7f",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2398,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-12-24T04:05:03Z",
+      "side": 1,
+      "message": "Yes, there are other instances of \"whitelist\" as well in this code. I haven\u0027t changed everything yet. I\u0027m going to make another pass at this later.",
+      "parentUuid": "9d2d3cca_539a08e7",
+      "range": {
+        "startLine": 2398,
+        "startChar": 24,
+        "endLine": 2398,
+        "endChar": 37
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a6a200d5_66b480f6",
         "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
         "patchSetId": 4
@@ -163,6 +283,30 @@
       "writtenOn": "2020-12-24T03:14:04Z",
       "side": 1,
       "message": "deniedlist?",
+      "range": {
+        "startLine": 4297,
+        "startChar": 19,
+        "endLine": 4297,
+        "endChar": 27
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a5975f3a_2be73052",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4297,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-12-24T04:05:03Z",
+      "side": 1,
+      "message": "noun forms are fine.",
+      "parentUuid": "a6a200d5_66b480f6",
       "range": {
         "startLine": 4297,
         "startChar": 19,
@@ -198,6 +342,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4982a349_f27cf13d",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4299,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-12-24T04:05:03Z",
+      "side": 1,
+      "message": "ditto.",
+      "parentUuid": "f5c9bbc3_7724ff45",
+      "range": {
+        "startLine": 4299,
+        "startChar": 39,
+        "endLine": 4299,
+        "endChar": 48
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b6a6cdc5_f937d464",
         "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
         "patchSetId": 4
@@ -209,6 +377,30 @@
       "writtenOn": "2020-12-24T03:14:04Z",
       "side": 1,
       "message": "deniedlist and allowedlist?",
+      "range": {
+        "startLine": 4303,
+        "startChar": 72,
+        "endLine": 4305,
+        "endChar": 87
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53f32be1_5d1138bf",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4305,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-12-24T04:05:03Z",
+      "side": 1,
+      "message": "ditto.",
+      "parentUuid": "b6a6cdc5_f937d464",
       "range": {
         "startLine": 4303,
         "startChar": 72,
@@ -244,6 +436,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e280e5da_54db32de",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4314,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-12-24T04:05:03Z",
+      "side": 1,
+      "message": "Updated it. Please let me know if it is not clear yet.",
+      "parentUuid": "ec1f18e0_d952ae76",
+      "range": {
+        "startLine": 4314,
+        "startChar": 33,
+        "endLine": 4314,
+        "endChar": 47
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c88ab621_6465fe6c",
         "filename": "services/tests/servicestests/src/com/android/server/net/NetworkPolicyManagerServiceTest.java",
         "patchSetId": 4
@@ -255,6 +471,30 @@
       "writtenOn": "2020-12-24T03:14:04Z",
       "side": 1,
       "message": "nit: DataSaver?",
+      "range": {
+        "startLine": 2046,
+        "startChar": 23,
+        "endLine": 2046,
+        "endChar": 41
+      },
+      "revId": "779291d3558e2afd1fa8ee281f235eb57a3396c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ba22f59_15d9be1a",
+        "filename": "services/tests/servicestests/src/com/android/server/net/NetworkPolicyManagerServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2046,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2020-12-24T04:05:03Z",
+      "side": 1,
+      "message": "Ack but as I mentioned earlier for now, I\u0027m going to leave this as is.",
+      "parentUuid": "c88ab621_6465fe6c",
       "range": {
         "startLine": 2046,
         "startChar": 23,
