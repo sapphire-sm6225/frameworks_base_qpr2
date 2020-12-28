@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a85d504f_e2034db1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-12-28T07:03:40Z",
+      "side": 1,
+      "message": "Carry-forward +2 from Jean since trivial comment was addressed.",
+      "revId": "decbf9f64aeedf8b9c267a04bf0d52746ff00939",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
