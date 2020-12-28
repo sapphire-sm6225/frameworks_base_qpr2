@@ -13744,13 +13744,22 @@ public class ActivityManagerService extends IActivityManager.Stub
                 // set on ION VMAs, therefore consider the entire ION heap as used kernel memory
                 kernelUsed += ionHeap;
             }
-            final long gpuUsage = Debug.getGpuTotalUsageKb();
-            if (gpuUsage >= 0) {
-                pw.print("      GPU: "); pw.println(stringifyKBSize(gpuUsage));
+            final long gpuTotalUsage = Debug.getGpuTotalUsageKb();
+            if (gpuTotalUsage >= 0) {
+                pw.print("      GPU: ");
+                pw.println(stringifyKBSize(gpuTotalUsage));
             }
+
+            long gpuUsage = 0;
+            final long gpuDmaBufUsage = Debug.getGpuDmaBufUsageKb();
+            if (gpuTotalUsage >= 0 && gpuDmaBufUsage >= 0) {
+                gpuUsage = gpuTotalUsage - gpuDmaBufUsage;
+            }
+
             final long lostRAM = memInfo.getTotalSizeKb() - (totalPss - totalSwapPss)
                     - memInfo.getFreeSizeKb() - memInfo.getCachedSizeKb()
-                    - kernelUsed - memInfo.getZramTotalSizeKb();
+                    - kernelUsed - memInfo.getZramTotalSizeKb()
+                    - gpuUsage;
             if (!opts.isCompact) {
                 pw.print(" Used RAM: "); pw.print(stringifyKBSize(totalPss - cachedPss
                         + kernelUsed)); pw.print(" (");
