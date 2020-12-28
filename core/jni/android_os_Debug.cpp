@@ -33,6 +33,7 @@
 #include <string>
 #include <vector>
 
+#include <aidl/android/hardware/memtrack/DeviceInfo.h>
 #include <android-base/logging.h>
 #include <bionic/malloc.h>
 #include <debuggerd/client.h>
@@ -813,6 +814,25 @@ static jlong android_os_Debug_getIonPoolsSizeKb(JNIEnv* env, jobject clazz) {
     return poolsSizeKb;
 }
 
+static jlong android_os_Debug_getGpuDmaBufUsageKb(JNIEnv* env, jobject clazz) {
+    jlong sizeKb = -1;
+
+    std::vector<aidl::android::hardware::memtrack::DeviceInfo> gpu_device_info;
+    if (!memtrack_gpu_device_info(&gpu_device_info)) {
+        return sizeKb;
+    }
+
+    for (auto dev_info : gpu_device_info) {
+        uint64_t size;
+
+        if (meminfo::ReadDeviceDmaBufUsageKb(dev_info.name, &size)) {
+            sizeKb += size;
+        }
+    }
+
+    return sizeKb;
+}
+
 static jlong android_os_Debug_getIonMappedSizeKb(JNIEnv* env, jobject clazz) {
     jlong ionPss = 0;
     std::vector<dmabufinfo::DmaBuffer> dmabufs;
@@ -908,6 +928,8 @@ static const JNINativeMethod gMethods[] = {
             (void*)android_os_Debug_getFreeZramKb },
     { "getIonHeapsSizeKb", "()J",
             (void*)android_os_Debug_getIonHeapsSizeKb },
+    { "getGpuDmaBufUsageKb", "()J",
+            (void*)android_os_Debug_getGpuDmaBufUsageKb },
     { "getIonPoolsSizeKb", "()J",
             (void*)android_os_Debug_getIonPoolsSizeKb },
     { "getIonMappedSizeKb", "()J",
