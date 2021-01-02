@@ -175,6 +175,7 @@ import android.content.pm.IPackageDeleteObserver;
 import android.content.pm.IPackageDeleteObserver2;
 import android.content.pm.IPackageInstallObserver2;
 import android.content.pm.IPackageInstaller;
+import android.content.pm.IPackageListUpdateCallback;
 import android.content.pm.IPackageManager;
 import android.content.pm.IPackageManagerNative;
 import android.content.pm.IPackageMoveObserver;
@@ -424,6 +425,7 @@ import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
 import java.util.concurrent.Future;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicBoolean;
@@ -25692,6 +25694,74 @@ public class PackageManagerService extends IPackageManager.Stub
     @Override
     public List<String> getMimeGroup(String packageName, String mimeGroup) {
         return mSettings.mPackages.get(packageName).getMimeGroup(mimeGroup);
+    }
+
+    private class PackageListObserverCallback implements PackageListObserver {
+        private final IPackageListUpdateCallback mCallback;
+        private final ExecutorService mExecutor;
+
+        PackageListObserverCallback(IPackageListUpdateCallback callback) {
+            mCallback = callback;
+            mExecutor = Executors.newSingleThreadExecutor();
+        }
+
+        @Override
+        public void onPackageAdded(String packageName, int appId) {
+            long ident = Binder.clearCallingIdentity();
+            try {
+                mExecutor.execute(() -> {
+                    try {
+                        mCallback.onPackageAdded(packageName, appId);
+                    } catch (RemoteException e) { } //Ignore
+                });
+            } finally {
+                Binder.restoreCallingIdentity(ident);
+            }
+        }
+
+        @Override
+        public void onPackageChanged(String packageName, int appId) {
+            long ident = Binder.clearCallingIdentity();
+            try {
+                mExecutor.execute(() -> {
+                    try {
+                        mCallback.onPackageChanged(packageName, appId);
+                    } catch (RemoteException e) { } //Ignore
+                });
+            } finally {
+                Binder.restoreCallingIdentity(ident);
+            }
+        }
+
+        @Override
+        public void onPackageRemoved(String packageName, int appId) {
+            long ident = Binder.clearCallingIdentity();
+            try {
+                mExecutor.execute(() -> {
+                    try {
+                        mCallback.onPackageRemoved(packageName, appId);
+                    } catch (RemoteException e) { } //Ignore
+                });
+            } finally {
+                Binder.restoreCallingIdentity(ident);
+            }
+        }
+    }
+
+    @Override
+    public void registerPackageListUpdateCallback(IPackageListUpdateCallback callback) {
+        mContext.enforceCallingOrSelfPermission(Manifest.permission.OBSERVE_PACKAGE_LIST_UPDATE,
+                "registerPackageListUpdateCallback");
+        final PackageListObserverCallback observer = new PackageListObserverCallback(callback);
+        mPmInternal.getPackageList(observer);
+    }
+
+    @Override
+    public void unregisterPackageListUpdateCallback(IPackageListUpdateCallback callback) {
+        mContext.enforceCallingOrSelfPermission(Manifest.permission.OBSERVE_PACKAGE_LIST_UPDATE,
+                "unregisterPackageListUpdateCallback");
+        final PackageListObserverCallback observer = new PackageListObserverCallback(callback);
+        mPmInternal.removePackageListObserver(observer);
     }
 
     static class ActiveInstallSession {
