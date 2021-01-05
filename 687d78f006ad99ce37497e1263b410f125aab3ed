@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3e114a9_2b20fcb8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-05T08:01:26Z",
+      "side": 1,
+      "message": "C",
+      "revId": "687d78f006ad99ce37497e1263b410f125aab3ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40663360_a6752016",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-05T08:01:26Z",
+      "side": 1,
+      "message": "Description? that or remove if self explanatory",
+      "range": {
+        "startLine": 190,
+        "startChar": 32,
+        "endLine": 190,
+        "endChar": 33
+      },
+      "revId": "687d78f006ad99ce37497e1263b410f125aab3ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "90974cfe_a168e8ba",
+        "filename": "tests/vcn/java/com/android/server/VcnManagementServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-05T08:01:26Z",
+      "side": 1,
+      "message": "Nit caps",
+      "range": {
+        "startLine": 124,
+        "startChar": 20,
+        "endLine": 124,
+        "endChar": 21
+      },
+      "revId": "687d78f006ad99ce37497e1263b410f125aab3ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc3343b7_676c67e0",
+        "filename": "tests/vcn/java/com/android/server/VcnManagementServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-05T08:01:26Z",
+      "side": 1,
+      "message": "Suggest just checking non-null; we shouldn\u0027t enforce stub behavior",
+      "range": {
+        "startLine": 133,
+        "startChar": 0,
+        "endLine": 134,
+        "endChar": 64
+      },
+      "revId": "687d78f006ad99ce37497e1263b410f125aab3ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
