@@ -64,6 +64,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "61ee1de2_91e2ba42",
+        "filename": "tests/vcn/java/com/android/server/VcnManagementServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-01-06T00:57:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "90974cfe_a168e8ba",
+      "range": {
+        "startLine": 124,
+        "startChar": 20,
+        "endLine": 124,
+        "endChar": 21
+      },
+      "revId": "687d78f006ad99ce37497e1263b410f125aab3ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dc3343b7_676c67e0",
@@ -77,6 +101,30 @@
       "writtenOn": "2021-01-05T08:01:26Z",
       "side": 1,
       "message": "Suggest just checking non-null; we shouldn\u0027t enforce stub behavior",
+      "range": {
+        "startLine": 133,
+        "startChar": 0,
+        "endLine": 134,
+        "endChar": 64
+      },
+      "revId": "687d78f006ad99ce37497e1263b410f125aab3ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3bf62a0c_4d560057",
+        "filename": "tests/vcn/java/com/android/server/VcnManagementServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-01-06T00:57:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dc3343b7_676c67e0",
       "range": {
         "startLine": 133,
         "startChar": 0,
