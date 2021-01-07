@@ -34,6 +34,24 @@
       "parentUuid": "14a3ea83_1f954a0a",
       "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04641545_6c3ba05e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-01-07T16:38:21Z",
+      "side": 1,
+      "message": "Sure, but is that work blocking the Android S release?  The bug linked from this CL does not appear to be a feature approved for Android S.",
+      "parentUuid": "f180c766_2096df84",
+      "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
