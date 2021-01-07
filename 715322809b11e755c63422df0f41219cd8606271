@@ -16,6 +16,47 @@
       "message": "Fix conflict and Paul\u0027s comment.",
       "revId": "715322809b11e755c63422df0f41219cd8606271",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64e889cb_e27b564b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-07T04:45:55Z",
+      "side": 1,
+      "message": "I also see references in PacProxySelector, ProxyServer and ProxyService (in comments and strings). Can you please also update these ?",
+      "revId": "715322809b11e755c63422df0f41219cd8606271",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "86da2f3b_4f93dd4f",
+        "filename": "services/core/java/com/android/server/connectivity/PacProxyInstaller.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-07T04:45:55Z",
+      "side": 1,
+      "message": "\u003e Prefer to use mContext.getSystemService(AlarmManager.class) instead to avoid the cast.\n\nWhile you\u0027re here can you please address this ?",
+      "parentUuid": "62e77afe_f8eb1f89",
+      "range": {
+        "startLine": 167,
+        "startChar": 28,
+        "endLine": 167,
+        "endChar": 69
+      },
+      "revId": "715322809b11e755c63422df0f41219cd8606271",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
