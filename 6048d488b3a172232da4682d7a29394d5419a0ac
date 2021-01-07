@@ -16,6 +16,24 @@
       "message": "Hmm, is this work part of a feature/bug that is blocking the Android S release?",
       "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f180c766_2096df84",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2021-01-07T16:35:18Z",
+      "side": 1,
+      "message": "I\u0027m working on Connectivity mainline module and Build.VERSION.FIRST_SDK_INT is using by PermissionMonitor who is in the moudle. So this will block Connectivity mainline module release exactly.",
+      "parentUuid": "14a3ea83_1f954a0a",
+      "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
