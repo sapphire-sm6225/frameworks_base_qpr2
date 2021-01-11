@@ -33,7 +33,7 @@
 #include <utils/misc.h>
 
 #include "android-base/unique_fd.h"
-#include "bpf/BpfUtils.h"
+#include "bpf/utils//BpfUtils.h"
 #include "netdbpf/BpfNetworkStats.h"
 
 using android::bpf::parseBpfNetworkStatsDetail;
