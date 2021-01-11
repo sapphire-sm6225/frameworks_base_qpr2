@@ -52,6 +52,24 @@
       "parentUuid": "f180c766_2096df84",
       "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e539fce4_8164af42",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2021-01-11T15:36:40Z",
+      "side": 1,
+      "message": "Yeah, we are trying to make the Connectivity mainline can be released on Android S. To make it happen, the @hide APIs must be fixed first, the bug lists the android.os @hide APIs that we need to clean up.",
+      "parentUuid": "04641545_6c3ba05e",
+      "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
