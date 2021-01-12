@@ -16,6 +16,52 @@
       "message": "Adding Tomasz so that he can make sure there are no major red flags or issues to help with the code review process.",
       "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05110bd5_067e82cc",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 3717,
+      "author": {
+        "id": 1135107
+      },
+      "writtenOn": "2021-01-12T18:32:48Z",
+      "side": 1,
+      "message": "nit: just DDBG? DDBG is always true if VDBG is",
+      "range": {
+        "startLine": 3717,
+        "startChar": 16,
+        "endLine": 3717,
+        "endChar": 28
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2090abdf_58b27b4a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 6967,
+      "author": {
+        "id": 1135107
+      },
+      "writtenOn": "2021-01-12T18:32:48Z",
+      "side": 1,
+      "message": "nit: is there a reason for expanding this one-liner (here and everywhere else)?",
+      "range": {
+        "startLine": 6965,
+        "startChar": 0,
+        "endLine": 6967,
+        "endChar": 17
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
