@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fe11a58_562c5628",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 3717,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-12T19:14:23Z",
+      "side": 1,
+      "message": "This was actually added as part of this change:\nhttps://r.android.com/792080\n\nI\u0027m not entirely sure what the intent was here but it looks to be intentional so I\u0027ll leave as-is.",
+      "parentUuid": "05110bd5_067e82cc",
+      "range": {
+        "startLine": 3717,
+        "startChar": 16,
+        "endLine": 3717,
+        "endChar": 28
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fd75f581_395f51d5",
@@ -149,6 +173,30 @@
       "range": {
         "startLine": 6965,
         "startChar": 16,
+        "endLine": 6967,
+        "endChar": 17
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6acb48a8_88f3c0cf",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 6967,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-12T19:14:23Z",
+      "side": 1,
+      "message": "It\u0027s a defensive coding practice and also in the formatting style guide:\ngo/java-style#s4.1.1-braces-always-used\n\nI only updated the areas of code I touched but generally a good practice.",
+      "parentUuid": "2090abdf_58b27b4a",
+      "range": {
+        "startLine": 6965,
+        "startChar": 0,
         "endLine": 6967,
         "endChar": 17
       },
