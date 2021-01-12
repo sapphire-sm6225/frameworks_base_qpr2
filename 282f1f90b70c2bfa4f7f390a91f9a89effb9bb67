@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5431060_5d57b7a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 21
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T18:54:03Z",
+      "side": 1,
+      "message": "I\u0027m not sure I understand how callbacks are supposed to work with this.\nIf an NRI has two REQUEST layers, it must still only fire one callback for the NRI, but IIUC this has no provision for lining this up and will simply call callbacks independently.\n\nAlso, this really needs unit tests to make sure the rematch and the callbacks are behaving correctly : are they in some other patch ?",
+      "revId": "282f1f90b70c2bfa4f7f390a91f9a89effb9bb67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -43,6 +43,75 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "fd75f581_395f51d5",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 5444,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T18:54:03Z",
+      "side": 1,
+      "message": "In fact I think mSatisfier and mActiveRequest MUST never be out of sync.\n\nIf that\u0027s the case I think we should have a small data class to make it impossible to update one without updating the other. The ref to that data class should only ever be touched on the handler thread.",
+      "range": {
+        "startLine": 5444,
+        "startChar": 8,
+        "endLine": 5444,
+        "endChar": 38
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60a99394_6d120180",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 5444,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T18:54:03Z",
+      "side": 1,
+      "message": "Let\u0027s add accessors for this variable. What is the threading model for this ? Where can it be read, written, and does accessing code need to hold any lock ?\n\nISTM that this replaces getSatisfiedRequest, which had the strong constraint that it must only be accessed on the handler thread. This needs to be at least documented. The rest of my review is assuming this must only ever be accessed on the handler thread.",
+      "range": {
+        "startLine": 5444,
+        "startChar": 23,
+        "endLine": 5444,
+        "endChar": 37
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b7240ba_22b6cc23",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 6791,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T18:54:03Z",
+      "side": 1,
+      "message": "This is disputable, but I think this here is the right call. The question is the following : what should happen if an application files a multi-layer request with a PendingIntent ?\n\nWell of course today they can\u0027t because there is no such API. If there was, I expect we\u0027d have to give them a way to give the list of requests, and then a way to figure out both what list that was and what request was satisfied.\n\nIn this respect they would definitely need to see mActiveRequest in EXTRA_NETWORK_REQUEST, and I guess we\u0027d have an ID or something on top of it, which we don\u0027t have now. So I think what you have is the right call.\n\nLet\u0027s maybe add a comment. Suggested wording :\n\n  // If apps could file multi-layer requests with PendingIntents, they\u0027d need to know which\n  // of the layer is satisfied alongside with some ID for the request. Hence, if such an API\n  // is ever implemented, there is no doubt the right request to send in EXTRA_NETWORK_REQUEST\n  // is mActiveRequest, and whatever ID would be added would need to be sent as a separate\n  // extra.",
+      "range": {
+        "startLine": 6791,
+        "startChar": 75,
+        "endLine": 6791,
+        "endChar": 89
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2090abdf_58b27b4a",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 20
@@ -58,6 +127,144 @@
         "startLine": 6965,
         "startChar": 0,
         "endLine": 6967,
+        "endChar": 17
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7fc2aa4d_048ef8a6",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 6967,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T18:54:03Z",
+      "side": 1,
+      "message": "This means we will send onLost for listens that are part of multilayer NRIs. I don\u0027t think this is correct. In fact, I don\u0027t understand what a multi-layer LISTEN means. A request with priorities/fallbacks only makes sense if there is only one satisfier. LISTENs don\u0027t have satisfiers ; they just match whatever satisfy them.\n\nI think the correct way to handle this is to keep the old implementation and simply start with if (isMultilayerRequest()) return; The same applies to processNewlySatisfied.",
+      "range": {
+        "startLine": 6965,
+        "startChar": 16,
+        "endLine": 6967,
+        "endChar": 17
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8147cb2_8cd79156",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7014,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T18:54:03Z",
+      "side": 1,
+      "message": "I think this name is not descriptive enough. At this point in the code review (without reading the code for the rematch) I don\u0027t understand what it represents.",
+      "range": {
+        "startLine": 7014,
+        "startChar": 49,
+        "endLine": 7014,
+        "endChar": 64
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8206de54_990ff081",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7121,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T18:54:03Z",
+      "side": 1,
+      "message": "Not really. This function is triggered when something can affect what network should satisfy what request, and it computes the network reassignment from the current global request ↔ network match to the one that the system should now have. That data is encoded in an object that is a list of changes, each of them having an NRI, and old satisfier, and a new satisfier.\n\nAfter the reassignment is computed, it is applied to the state objects.\n\nThe argument descriptions are accurate.",
+      "range": {
+        "startLine": 7120,
+        "startChar": 7,
+        "endLine": 7121,
+        "endChar": 45
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf567f4a_b8188ac6",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7128,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T18:54:03Z",
+      "side": 1,
+      "message": "This no longer makes sense now that you have a collection of networkRequests passed as an argument. This check is here because the method touches mNetworkRequests. Now that it takes an argument (which is cleaner), the check should be in the caller that passes the argument, namely in l.7173.",
+      "range": {
+        "startLine": 7128,
+        "startChar": 8,
+        "endLine": 7128,
+        "endChar": 48
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "603066a0_948b68e9",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7156,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T18:54:03Z",
+      "side": 1,
+      "message": "If bestNetwork !\u003d null, then we need to take note of that, and we may have to remove the previous satisfier from a lower layer.\n\nE.g. there is a request for UNMETERED (listen) then OEM_PAID (request), and no unmetered network is present so the NRI is satisfied by the OEM_PAID network.\n\nNow unmetered wifi connects. The UNMETERED request is satisfied. We need to remove the satisfier from the OEM_PAID request, don\u0027t we ? And to note that this NRI is now satisfied by the unmetered network.",
+      "range": {
+        "startLine": 7156,
+        "startChar": 20,
+        "endLine": 7156,
+        "endChar": 26
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48326cb4_b1670caa",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7162,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T18:54:03Z",
+      "side": 1,
+      "message": "There seem to be something missing here too. Indeed if bestNetwork !\u003d nri.mSatisfier we have to take note. But also, if it\u0027s not-null we have to remove satisfiers from lower layers don\u0027t we ?",
+      "range": {
+        "startLine": 7162,
+        "startChar": 16,
+        "endLine": 7162,
         "endChar": 17
       },
       "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",

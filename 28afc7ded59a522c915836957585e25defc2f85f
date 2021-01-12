@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44b8d020_8dabfb97",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 5439,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T18:54:03Z",
+      "side": 1,
+      "message": "Would this be harder to get right if mSatisfier and mActiveRequest were in the same object ? IIUC they must always be either both null or both non-null, but having both members means there is a risk of setting only one of them and forgetting about the other.\n\nIf we had something like :\n\n  private data class Satisfier(@NonNull NetworkAgentInfo satisfier, @NonNull NetworkRequest activeRequest)\n\nand replace these two members with\n\n  @Nullable Satisfier mSatisfier\n\nMaybe that\u0027d help ?",
+      "range": {
+        "startLine": 5438,
+        "startChar": 0,
+        "endLine": 5439,
+        "endChar": 38
+      },
+      "revId": "28afc7ded59a522c915836957585e25defc2f85f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d5053a10_2a8606e8",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 6770,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T18:54:03Z",
+      "side": 1,
+      "message": "Hm, interesting. I think this warrants a comment. Example wording :\n\n  If an intent-based NRI is multilayer, send whichever request inside it is being satisfied\n  by the network to the requesting app. This is enough information for it to figure out\n  both what NRI is relevant if it needs to, and which of the layers is being satisfied.",
+      "range": {
+        "startLine": 6770,
+        "startChar": 75,
+        "endLine": 6770,
+        "endChar": 89
+      },
+      "revId": "28afc7ded59a522c915836957585e25defc2f85f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "732ba6df_373aaf24",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 6959,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-12T18:54:03Z",
+      "side": 1,
+      "message": "I don\u0027t think this logic is correct. Consider the following multilayer NRI :\nLISTEN for UNMETERED\nREQUEST for OEM_PAID\n\nIf this NRI is being satisfied by an unmetered network, and that network disconnects but the OEM_PAID network is present, then the NRI is still being satisfied by a network, and we should be sending onCapabilitiesChanged and onLinkPropertiesChanged, not onLost. But this code will send onLost and onAvailable, I\u0027m not even sure in what order.",
+      "range": {
+        "startLine": 6941,
+        "startChar": 8,
+        "endLine": 6959,
+        "endChar": 0
+      },
+      "revId": "28afc7ded59a522c915836957585e25defc2f85f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
