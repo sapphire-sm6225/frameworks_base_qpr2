@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ff5598f1_1787a409",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 20
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-12T18:22:10Z",
+      "side": 1,
+      "message": "Adding Tomasz so that he can make sure there are no major red flags or issues to help with the code review process.",
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
