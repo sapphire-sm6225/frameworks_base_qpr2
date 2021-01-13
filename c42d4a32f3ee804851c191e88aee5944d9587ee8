@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e6adf55_9213c353",
+        "filename": "services/core/java/com/android/server/connectivity/PacProxyInstaller.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-13T02:56:43Z",
+      "side": 1,
+      "message": "You don\u0027t need this cast. That\u0027s in fact the point of using the version taking a class. It\u0027s declared as\n\n  T getSystemService(Class\u003cT\u003e)\n\n...so that the compiler knows it returns an instance of AlarmManager, because the argument AlarmManager.class is of type Class\u003cAlarmManager\u003e and the compiler infers the type.\n\nTH has approved this patch, so please don\u0027t bother changing this now, just sumbit as is. But if you have a chance to fix it opportunistically in a followup, please do so.",
+      "range": {
+        "startLine": 167,
+        "startChar": 28,
+        "endLine": 167,
+        "endChar": 41
+      },
+      "revId": "c42d4a32f3ee804851c191e88aee5944d9587ee8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
