@@ -1,0 +1,82 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007247834",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1519637?revision\u003d13",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "87c7c88c_bec88977",
+        "filename": "services/core/java/com/android/server/TelephonyRegistry.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-13T05:56:22Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 313,
+        "startChar": 0,
+        "endLine": 313,
+        "endChar": 4
+      },
+      "revId": "1974e6a0beb43fbb612902608e17949e5ff44e7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007247834",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1519637?revision\u003d13",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "d9c73751_f4864bf1",
+        "filename": "services/core/java/com/android/server/TelephonyRegistry.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 2362,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-13T05:56:22Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 2362,
+        "startChar": 0,
+        "endLine": 2362,
+        "endChar": 4
+      },
+      "revId": "1974e6a0beb43fbb612902608e17949e5ff44e7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007247834",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1519637?revision\u003d13",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ec07ede8_a1d677ad",
+        "filename": "services/core/java/com/android/server/TelephonyRegistry.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 2451,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-13T05:56:22Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 2451,
+        "startChar": 0,
+        "endLine": 2451,
+        "endChar": 12
+      },
+      "revId": "1974e6a0beb43fbb612902608e17949e5ff44e7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
