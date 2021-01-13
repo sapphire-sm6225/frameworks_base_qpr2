@@ -70,6 +70,23 @@
       "parentUuid": "04641545_6c3ba05e",
       "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2274038_0ea91f93",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-01-13T02:11:17Z",
+      "side": 1,
+      "message": "Could you elaborate more about how the Connectivity stack is using this value?  Perhaps instead new PackageManager.FEATURE_* flags should be added to help the stack determine the presence or absence of system internals that a device may or may not have.",
+      "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
