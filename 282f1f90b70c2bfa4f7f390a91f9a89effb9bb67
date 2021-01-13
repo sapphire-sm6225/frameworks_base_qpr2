@@ -16,6 +16,24 @@
       "message": "I\u0027m not sure I understand how callbacks are supposed to work with this.\nIf an NRI has two REQUEST layers, it must still only fire one callback for the NRI, but IIUC this has no provision for lining this up and will simply call callbacks independently.\n\nAlso, this really needs unit tests to make sure the rematch and the callbacks are behaving correctly : are they in some other patch ?",
       "revId": "282f1f90b70c2bfa4f7f390a91f9a89effb9bb67",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37720d24_aff5e6c4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 21
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-13T01:26:37Z",
+      "side": 1,
+      "message": "Hopefully as per your other comments on this CL we address the first part of your statement above.\n\nAs for the second part, agreed. I believe the existing test automation has good coverage on the existing functionality to help protect against regressions as I did get some test failures initially as part of development.\n\nFor coverage on new multilayer functionality, I wasn\u0027t sure which particular method I could use to add a multilayer requests to test against since we hadn\u0027t implemented the forward facing API yet.\n\nOn that note, I am actually writing unit tests now as part of this CL https://r.android.com/1546371 where I implement the forward facing API to give us coverage on these new flows.",
+      "parentUuid": "e5431060_5d57b7a5",
+      "revId": "282f1f90b70c2bfa4f7f390a91f9a89effb9bb67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

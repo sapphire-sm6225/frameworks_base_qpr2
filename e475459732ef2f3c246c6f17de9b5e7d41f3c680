@@ -111,6 +111,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8c365d4_dd63a83b",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 5444,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-13T01:26:37Z",
+      "side": 1,
+      "message": "Done and you\u0027re correct in that it is only accessed on the handler thread. I\u0027ve added a comment as suggested.",
+      "parentUuid": "60a99394_6d120180",
+      "range": {
+        "startLine": 5444,
+        "startChar": 23,
+        "endLine": 5444,
+        "endChar": 37
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3fd6187_5d2cb8c3",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 5444,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-13T01:26:37Z",
+      "side": 1,
+      "message": "Sent response on the other comment on this subject. I\u0027ll resolve this comment to continue the discussion on the other thread. Also, currently we only access this on the handler thread so we are good there. Thanks!",
+      "parentUuid": "fd75f581_395f51d5",
+      "range": {
+        "startLine": 5444,
+        "startChar": 8,
+        "endLine": 5444,
+        "endChar": 38
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3b7240ba_22b6cc23",
@@ -124,6 +172,30 @@
       "writtenOn": "2021-01-12T18:54:03Z",
       "side": 1,
       "message": "This is disputable, but I think this here is the right call. The question is the following : what should happen if an application files a multi-layer request with a PendingIntent ?\n\nWell of course today they can\u0027t because there is no such API. If there was, I expect we\u0027d have to give them a way to give the list of requests, and then a way to figure out both what list that was and what request was satisfied.\n\nIn this respect they would definitely need to see mActiveRequest in EXTRA_NETWORK_REQUEST, and I guess we\u0027d have an ID or something on top of it, which we don\u0027t have now. So I think what you have is the right call.\n\nLet\u0027s maybe add a comment. Suggested wording :\n\n  // If apps could file multi-layer requests with PendingIntents, they\u0027d need to know which\n  // of the layer is satisfied alongside with some ID for the request. Hence, if such an API\n  // is ever implemented, there is no doubt the right request to send in EXTRA_NETWORK_REQUEST\n  // is mActiveRequest, and whatever ID would be added would need to be sent as a separate\n  // extra.",
+      "range": {
+        "startLine": 6791,
+        "startChar": 75,
+        "endLine": 6791,
+        "endChar": 89
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8218a78c_eaf089fe",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 6791,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-13T01:26:37Z",
+      "side": 1,
+      "message": "ok awesome SGTM.",
+      "parentUuid": "3b7240ba_22b6cc23",
       "range": {
         "startLine": 6791,
         "startChar": 75,
@@ -206,6 +278,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e3bf37f6_98e76c1c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 6967,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-13T01:26:37Z",
+      "side": 1,
+      "message": "We actually need these methods to account for multilayer requests. I discuss onLost callbacks for Listens in another comment review thread so I won\u0027t focus on that here.\n\nThe other responsibility here is that say for processNewlyLostListenRequests(), we had this setup:\n\n UNMETERED\n OEM_PAID\n\nWhen the loss occurs on UNMETERED, we would then start the process to evaluate any other lower priority requests as part of that method. Similarly for processNewlySatisfiedListenRequests(), if a higher priority LISTEN request makes itself available, we\u0027ll account for any cleanup for any currently active lower priority request.\n\nIn other words, when LISTEN requests are lost or satisfied, we also in turn need to account for lower priority requests as part of their respective methods to satisfy the multilayer request functionality.",
+      "parentUuid": "7fc2aa4d_048ef8a6",
+      "range": {
+        "startLine": 6965,
+        "startChar": 16,
+        "endLine": 6967,
+        "endChar": 17
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e8147cb2_8cd79156",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 20
@@ -217,6 +313,30 @@
       "writtenOn": "2021-01-12T18:54:03Z",
       "side": 1,
       "message": "I think this name is not descriptive enough. At this point in the code review (without reading the code for the rematch) I don\u0027t understand what it represents.",
+      "range": {
+        "startLine": 7014,
+        "startChar": 49,
+        "endLine": 7014,
+        "endChar": 64
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21f262c5_86ab9278",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7014,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-13T01:26:37Z",
+      "side": 1,
+      "message": "Ack. I changed the name for mRequest (right above it) as well to more clearly differentiate between the two.",
+      "parentUuid": "e8147cb2_8cd79156",
       "range": {
         "startLine": 7014,
         "startChar": 49,
@@ -250,6 +370,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7ba237c_02c54f91",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7121,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-13T01:26:37Z",
+      "side": 1,
+      "message": "SGTM. I updated to use your description above.",
+      "parentUuid": "8206de54_990ff081",
+      "range": {
+        "startLine": 7120,
+        "startChar": 7,
+        "endLine": 7121,
+        "endChar": 45
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cf567f4a_b8188ac6",
@@ -263,6 +407,30 @@
       "writtenOn": "2021-01-12T18:54:03Z",
       "side": 1,
       "message": "This no longer makes sense now that you have a collection of networkRequests passed as an argument. This check is here because the method touches mNetworkRequests. Now that it takes an argument (which is cleaner), the check should be in the caller that passes the argument, namely in l.7173.",
+      "range": {
+        "startLine": 7128,
+        "startChar": 8,
+        "endLine": 7128,
+        "endChar": 48
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "accce872_d05b755f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7128,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-13T01:26:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cf567f4a_b8188ac6",
       "range": {
         "startLine": 7128,
         "startChar": 8,
@@ -296,6 +464,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7cfa0497_3bfe6ca1",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7156,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-13T01:26:37Z",
+      "side": 1,
+      "message": "We actually account for that in the processNewlySatisfiedListenRequests() flow. In there (line:6999), if a higher priority listen request is satisfied, we remove the satisfier from lower requests. Feel free to reopen for further discussion but I believe we are good on this one.",
+      "parentUuid": "603066a0_948b68e9",
+      "range": {
+        "startLine": 7156,
+        "startChar": 20,
+        "endLine": 7156,
+        "endChar": 26
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "48326cb4_b1670caa",
@@ -309,6 +501,30 @@
       "writtenOn": "2021-01-12T18:54:03Z",
       "side": 1,
       "message": "There seem to be something missing here too. Indeed if bestNetwork !\u003d nri.mSatisfier we have to take note. But also, if it\u0027s not-null we have to remove satisfiers from lower layers don\u0027t we ?",
+      "range": {
+        "startLine": 7162,
+        "startChar": 16,
+        "endLine": 7162,
+        "endChar": 17
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40dcd2e7_e6616ef6",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7162,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-13T01:26:37Z",
+      "side": 1,
+      "message": "The only way this would occur would be for something of type REQUEST as LISTEN requests are processed elsewhere (as per my comment from the thread directly above).\n\nAt this point, the only type of request we\u0027d have to potentially remove would be type REQUEST and once we process the NetworkReassignment, that will in turn update the mSatisfier and mActiveRequest objects thus overwriting the lower priority request\u0027s info with the higher priority one.\n\nThat said, your intuition is correct. The scenario I did not account for was how we handle multiple LISTEN requests. Currently with this patch, if a lower priority LISTEN request is being satisfied but a higher priority LISTEN request is then satisfied, we don\u0027t update NAIs to account for this.\n\nThis is updated in processNewlySatisfiedListenRequests() in the latest patch.",
+      "parentUuid": "48326cb4_b1670caa",
       "range": {
         "startLine": 7162,
         "startChar": 16,
