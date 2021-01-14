@@ -1,6 +1,7 @@
 {
   "comments": [
     {
+      "unresolved": true,
       "key": {
         "uuid": "b9101518_a9a64a84",
         "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
@@ -20,10 +21,10 @@
         "endChar": 26
       },
       "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "8b5bcf1a_a1a4a4b2",
         "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
@@ -37,10 +38,10 @@
       "side": 1,
       "message": "We have already use SimPhoneBook feature instead of SIM_IO to write and read the EF_ADN, and will not invoke this method when decoding the EF_ADN. \nEF_FDN will also use the same API.If EF_FDN has the same issue when decoding，this change will be needed.",
       "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": false
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "41ac9498_7b74576f",
         "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
@@ -55,8 +56,30 @@
       "message": "I think that TelephonyManager.setVoiceMailNumber() will also call this function though it is not a major user scenario.",
       "parentUuid": "8b5bcf1a_a1a4a4b2",
       "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a5c04901_645f9e11",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 950,
+      "author": {
+        "id": 1501806
+      },
+      "writtenOn": "2021-01-14T02:24:18Z",
+      "side": 1,
+      "message": "Is this only considering the length of alphaTagBytes is 2 case? If it is, I think that this API further needs to consider the length which is bigger than 2 and also consider 1st byte of ret is 0x81, 0x82 cases.\n\nPlease refer my patch.\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/970364/9/telephony/java/com/android/internal/telephony/uicc/IccUtils.java#453",
+      "range": {
+        "startLine": 950,
+        "startChar": 8,
+        "endLine": 950,
+        "endChar": 11
+      },
+      "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
