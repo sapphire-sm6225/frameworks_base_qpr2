@@ -161,6 +161,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "26360ec8_9005cfed",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 5444,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-14T10:04:23Z",
+      "side": 1,
+      "message": "How about the other point in the comment, that if I\u0027m correct that the two members (mSatisfier and mActiveRequest) always must be in sync, then we should have a small data class to hold them both so that it\u0027s impossible to forget to update one ?",
+      "parentUuid": "c3fd6187_5d2cb8c3",
+      "range": {
+        "startLine": 5444,
+        "startChar": 8,
+        "endLine": 5444,
+        "endChar": 38
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3b7240ba_22b6cc23",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 20
@@ -302,6 +326,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "73248289_79518042",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 6967,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-14T10:04:23Z",
+      "side": 1,
+      "message": "Ah sorry I had missed the new call to rematch. This method really is about sending callbacks, I really don\u0027t want to have it have side effects, and rematching is the biggest side effect you can have. Worse : this is called inside rematch, so you\u0027ll have an infinite recursion here.\n\nI think a LISTEN can only lose a network because of a rematch (in which case it\u0027s in the reassignment process, the reassignment object tells you everything you need to know), or through the special case carved out in updateCapabilities where a network might lose a capability without actually triggering a rematch. I *hope* the comment there is actually out of date and there is now no code path calling updateCapabilities from the rematch. I tried to look for one, and could not find one (well really, there is one, but it requires a VPN to declare itself as an underlying network of itself, or a similar loop of underlying networks).\n\nSo I think we should really not process this here. When a capability is lost, we should have a rematch. To avoid taking too much risk at this point, I think you could instead add a condition in l.6660 that tests whether this NAI is currently the satisfier of any multilayer request, and if so enter the code path that rematches. Then you can simply follow the suggestion in my original comment.\n\nThoughts ?",
+      "parentUuid": "e3bf37f6_98e76c1c",
+      "range": {
+        "startLine": 6965,
+        "startChar": 16,
+        "endLine": 6967,
+        "endChar": 17
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e8147cb2_8cd79156",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 20
@@ -337,6 +385,30 @@
       "side": 1,
       "message": "Ack. I changed the name for mRequest (right above it) as well to more clearly differentiate between the two.",
       "parentUuid": "e8147cb2_8cd79156",
+      "range": {
+        "startLine": 7014,
+        "startChar": 49,
+        "endLine": 7014,
+        "endChar": 64
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99025b4a_d3745757",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7014,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-14T10:04:23Z",
+      "side": 1,
+      "message": "So is this the same as mRequest.mActiveRequest ?\n\nI think something must be amiss here. This RequestReassignment describes, about one NRI, what was the old satisfier and what is the new one. I expect you\u0027re adding this member because in the case of a multilayer NRI, you may see that the request satisfied after the rematch is not the same as the request satisfied before the rematch ? If that\u0027s the case, this object needs to contain a ref to both the old and the new requests I think. If the code is using this as one and the live object as the other, I think we need to add this new member to make sure the rematching system remains stateless (I spent 2 months and 70 patches making it so last year after the bugs became impossible to manage).",
+      "parentUuid": "21f262c5_86ab9278",
       "range": {
         "startLine": 7014,
         "startChar": 49,
@@ -488,6 +560,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "de28d4a2_99fd3754",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7156,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-14T10:04:23Z",
+      "side": 1,
+      "message": "I see the reasoning, but with my new comments on that one above, I think this one still stands. Also reading this makes me realize that under the current patchset, the reassignment is only partial in a way that\u0027s really difficult to grasp ; it contains all reassignments except the ones that happen to affect a multilayer request where a higher-prio LISTEN loses its network, which will be done later when we send callbacks. I don\u0027t think anyone will be able to remember this kind of quirk.",
+      "parentUuid": "7cfa0497_3bfe6ca1",
+      "range": {
+        "startLine": 7156,
+        "startChar": 20,
+        "endLine": 7156,
+        "endChar": 26
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "48326cb4_b1670caa",
@@ -525,6 +621,30 @@
       "side": 1,
       "message": "The only way this would occur would be for something of type REQUEST as LISTEN requests are processed elsewhere (as per my comment from the thread directly above).\n\nAt this point, the only type of request we\u0027d have to potentially remove would be type REQUEST and once we process the NetworkReassignment, that will in turn update the mSatisfier and mActiveRequest objects thus overwriting the lower priority request\u0027s info with the higher priority one.\n\nThat said, your intuition is correct. The scenario I did not account for was how we handle multiple LISTEN requests. Currently with this patch, if a lower priority LISTEN request is being satisfied but a higher priority LISTEN request is then satisfied, we don\u0027t update NAIs to account for this.\n\nThis is updated in processNewlySatisfiedListenRequests() in the latest patch.",
       "parentUuid": "48326cb4_b1670caa",
+      "range": {
+        "startLine": 7162,
+        "startChar": 16,
+        "endLine": 7162,
+        "endChar": 17
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "93d58f0e_9e459c92",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7162,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-14T10:04:23Z",
+      "side": 1,
+      "message": "Right. But unfortunately I think the same problem applies here.",
+      "parentUuid": "40dcd2e7_e6616ef6",
       "range": {
         "startLine": 7162,
         "startChar": 16,
