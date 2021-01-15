@@ -22,6 +22,30 @@
       },
       "revId": "28f9d0077a04e405ec12f15e994ff864280470bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "88b7cff8_0c061867",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 7271,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-15T00:27:17Z",
+      "side": 1,
+      "message": "Oh, yeah, good catch :) Updated.",
+      "parentUuid": "3059e9ca_e2936ee9",
+      "range": {
+        "startLine": 7271,
+        "startChar": 74,
+        "endLine": 7271,
+        "endChar": 80
+      },
+      "revId": "28f9d0077a04e405ec12f15e994ff864280470bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

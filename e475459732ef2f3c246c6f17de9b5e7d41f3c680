@@ -185,6 +185,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2c5dcfa2_a63d40ad",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 5444,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-15T00:27:17Z",
+      "side": 1,
+      "message": "Oh yeah sure, I thought I addressed that in the other comment thread from patch 8 so my apologies if that wasn\u0027t the case. This is the comment thread I was referencing:\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/1516036/8..24/services/core/java/com/android/server/ConnectivityService.java#b5439\n\nDid I address the question there? I think maybe you had some old comments in patch 8 that may have been missed? Thanks!",
+      "parentUuid": "26360ec8_9005cfed",
+      "range": {
+        "startLine": 5444,
+        "startChar": 8,
+        "endLine": 5444,
+        "endChar": 38
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3b7240ba_22b6cc23",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 20
@@ -350,6 +374,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4dcdad37_39f4f2bf",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 6967,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-15T00:27:17Z",
+      "side": 1,
+      "message": "Yeah, I noticed the recursive calls and wasn\u0027t too happy about it however I didn\u0027t think that we\u0027d have an infinite loop due to the code starting at l.6968 here:\n\n    if (nai.isSatisfyingRequest(nr.requestId) \u0026\u0026 !nai.satisfies(nr)) {\n        nai.removeRequest(nr.requestId);\n        ...\n        rematchNetworksAndRequests(Collections.singleton(nri));\n        ...\n    }\n\nThe second time this method gets called, the IF statement won\u0027t be true as  nai.isSatisfyingRequest(nr.requestId) will be false.\n\nAgain, not super happy about that flow but I did notice the recursion and didn\u0027t think that an infinite loop would be an issue. I also noticed that updateCapabilities seems to call back into itself as part of rematch as per that comment you mentioned:\n\n   updateCapabilities -\u003e rematchAllNetworksAndRequests -\u003e ...applyNetworkReassignment -\u003e makeDefault -\u003e propagateUnderlyingNetworkCapabilities -\u003e ...updateCapabilities\n   \nThere is actually a much more direct path where updateCapabilities calls back into itself:\n\n    updateCapabilities -\u003e propagateUnderlyingNetworkCapabilities -\u003e ...updateCapabilities\n\nThat said, there is some additional complexity. In both processLost/Satisfied, I handle setting the multilayer active request for LISTEN requests and we also update the NAI via nai.removeRequest()/addRequest(). Example code from below for processNewlyLostListenRequests starting at l.6969:\n\n    nai.removeRequest(nr.requestId);\n    ...\n    nri.setActiveRequest(null);\n\nDue to those items, we\u0027d have to have some level of multilayer processing in each method to account for setting the active request as well as updating the NAI for whichever requests that NAI is currently satisfying. \n\nI did look into how we could refactor this a bit as you suggested however by moving some logic into updateCapabilities out of processLost (since we couldn\u0027t move all the logic), but it didn\u0027t solve the issue of updateCapabilities calling back into itself and also ended up with some more code duplication since we need to account for those items above (set active and add/remove to NAI) for multilayer requests in any case.\n\nWhat do you think given my finding in the paragraph above? Maybe we extend the responsibility of processLost/Satisfied? Current naming of those methods seems appropriate to do so. Thanks, as you well know, these flows are a bit complex.",
+      "parentUuid": "73248289_79518042",
+      "range": {
+        "startLine": 6965,
+        "startChar": 16,
+        "endLine": 6967,
+        "endChar": 17
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e8147cb2_8cd79156",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 20
@@ -409,6 +457,30 @@
       "side": 1,
       "message": "So is this the same as mRequest.mActiveRequest ?\n\nI think something must be amiss here. This RequestReassignment describes, about one NRI, what was the old satisfier and what is the new one. I expect you\u0027re adding this member because in the case of a multilayer NRI, you may see that the request satisfied after the rematch is not the same as the request satisfied before the rematch ? If that\u0027s the case, this object needs to contain a ref to both the old and the new requests I think. If the code is using this as one and the live object as the other, I think we need to add this new member to make sure the rematching system remains stateless (I spent 2 months and 70 patches making it so last year after the bugs became impossible to manage).",
       "parentUuid": "21f262c5_86ab9278",
+      "range": {
+        "startLine": 7014,
+        "startChar": 49,
+        "endLine": 7014,
+        "endChar": 64
+      },
+      "revId": "e475459732ef2f3c246c6f17de9b5e7d41f3c680",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "254fca2f_0f8cc377",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 7014,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-15T00:27:17Z",
+      "side": 1,
+      "message": "We\u0027re actually using this in order to set what will ultimately become the active request for a REQUEST type here l.7209:\n\n    updateSatisfiersForRematchRequest(event.mRequest, event.mNetworkRequest,\n\nWe also use it again at l.7243 where we iterate over the changes:\n\n    sendUpdatedScoreToFactories(event.mNetworkRequest, event.mNewNetwork);\n\nIn both cases we don\u0027t care about what the previous active request was so that isn\u0027t a consideration.",
+      "parentUuid": "99025b4a_d3745757",
       "range": {
         "startLine": 7014,
         "startChar": 49,
