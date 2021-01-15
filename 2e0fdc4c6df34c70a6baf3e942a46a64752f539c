@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a50f3ad_5a674eda",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1339996
+      },
+      "writtenOn": "2021-01-15T21:56:40Z",
+      "side": 1,
+      "message": "This does not work in presubmit for reasons I have not yet determined:\nAction exited with: com.android.tradefed.device.DeviceUnresponsiveException[DEVICE_UNRESPONSIVE|520751|LOST_SYSTEM_UNDER_TEST]: Attempted push /tmp/tradefed-invocation-workfolder4450937503470524392/tests-zip_6686782606071164067/target/testcases/OverlayDeviceTests/x86_64/OverlayDeviceTests.apk to /system/app/OverlayDeviceTests.apk multiple times on device 127.0.0.1:38019 without communication success. Aborting. at com.android.tradefed.device.NativeDevice.performDeviceAction(NativeDevice.java:2157) at com.android.tradefed.device.NativeDevice.pushFile(NativeDevice.java:1276) at com.android.tradefed.targetprep.PushFilePreparer.evaluatePushingPair(PushFilePreparer.java:453) at com.android.tradefed.targetprep.PushFilePreparer.setUp(PushFilePreparer.java:369) at com.android.tradefed.testtype.suite.ModuleDefinition.runPreparerSetup(ModuleDefinition.java:850) at com.android.tradefed.testtype.suite.ModuleDefinition.runTargetPreparation(ModuleDefinition.java:1150) at com.android.tradefed.testtype.suite.ModuleDefinition.runPreparation(ModuleDefinition.java:813) at com.android.tradefed.testtype.suite.ModuleDefinition.run(ModuleDefinition.java:420) at com.android.tradefed.testtype.suite.ITestSuite.runSingleModule(ITestSuite.java:837) at com.android.tradefed.testtype.suite.ITestSuite.run(ITestSuite.java:724) at com.android.tradefed.invoker.InvocationExecution.runTest(InvocationExecution.java:747) at com.android.tradefed.invoker.InvocationExecution.runTests(InvocationExecution.java:599) at com.android.tradefed.invoker.TestInvocation.prepareAndRun(TestInvocation.java:450) at com.android.tradefed.invoker.TestInvocation.performInvocation(TestInvocation.java:241) at com.android.tradefed.invoker.TestInvocation.invoke(TestInvocation.java:956) at com.android.tradefed.command.CommandScheduler$InvocationThread.run(CommandScheduler.java:611)\n\nThe devices are running userdebug which should allow them to be remounted. Will ask around do determine the best approach.",
+      "revId": "2e0fdc4c6df34c70a6baf3e942a46a64752f539c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
