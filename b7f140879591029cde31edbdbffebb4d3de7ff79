@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c07436e0_eb993fc9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-01-15T11:29:40Z",
+      "side": 1,
+      "message": "Generally LGTM but see inline comment. I think there\u0027s either a bug in the new code or a bug in the existing code.",
+      "revId": "b7f140879591029cde31edbdbffebb4d3de7ff79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c970bb3_65042300",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1391,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-01-15T11:29:40Z",
+      "side": 1,
+      "message": "Why do we need to redact the subscriber ID here, but not other things like the SSID, network specifier, etc.? Does that mean there is a bug in the redaction of those things? Or does it mean that this redaction is unnecessary? Or...?",
+      "range": {
+        "startLine": 1391,
+        "startChar": 8,
+        "endLine": 1391,
+        "endChar": 56
+      },
+      "revId": "b7f140879591029cde31edbdbffebb4d3de7ff79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
