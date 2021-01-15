@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "dfa7989d_b133140a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1391,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-01-15T14:40:06Z",
+      "side": 1,
+      "message": "This redaction is unnecessary here since we did not actually return the NetworkState.\nBut I think a simple mistake might cause the IMSI leak, for example a developer thinks it is safe to publish whatever filtered by filterNetworkStateForUid and does not aware the IMSI is still inside the structure.\nWDYT?",
+      "parentUuid": "5c970bb3_65042300",
+      "range": {
+        "startLine": 1391,
+        "startChar": 8,
+        "endLine": 1391,
+        "endChar": 56
+      },
+      "revId": "b7f140879591029cde31edbdbffebb4d3de7ff79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a364d2d6_4304f315",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 2
@@ -54,6 +78,30 @@
       "writtenOn": "2021-01-15T13:06:43Z",
       "side": 1,
       "message": "It should be possible for apps to see this if they have signature permission? The subscriber ID is not entirely off limits to apps, for example it can be fetched using TelephonyManager#getSubscriberId by apps that have READ_PRIVILEGED_PHONE_STATE, carrier privilege apps, SMS apps, etc. So I would suggest putting this into the \"if (!checkSettingsPermission(...))\" above.",
+      "range": {
+        "startLine": 1670,
+        "startChar": 8,
+        "endLine": 1670,
+        "endChar": 36
+      },
+      "revId": "b7f140879591029cde31edbdbffebb4d3de7ff79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e88b0a98_5ea288ee",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1670,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-01-15T14:40:06Z",
+      "side": 1,
+      "message": "Should we put this condition when it is absolutely needed?\nIIUC no one should get and use it from here except NetworkStatsService.\nIf they can get it from TelephonyManager, then it is fine for them to do that, right?\nWDYT?",
+      "parentUuid": "a364d2d6_4304f315",
       "range": {
         "startLine": 1670,
         "startChar": 8,
