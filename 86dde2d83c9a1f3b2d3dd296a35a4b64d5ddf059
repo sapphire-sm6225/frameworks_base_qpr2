@@ -1,0 +1,176 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007361894",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1546371?revision\u003d12",
+      "fixSuggestions": [
+        {
+          "fixId": "67e05ed3_12b95468",
+          "description": "Change to \"tests/net/java/com/android/server/ConnectivityServiceTest.java\"",
+          "replacements": [
+            {
+              "path": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+              "range": {
+                "startLine": 8785,
+                "startChar": 54,
+                "endLine": 8785,
+                "endChar": 63
+              },
+              "replacement": "Successful"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "5748b84b_fbc0114d",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 8785,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-17T23:57:34Z",
+      "side": 1,
+      "message": "Common typo found: \"Succesful\" -- should it be \"Successful\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 8785,
+        "startChar": 54,
+        "endLine": 8785,
+        "endChar": 63
+      },
+      "revId": "86dde2d83c9a1f3b2d3dd296a35a4b64d5ddf059",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007361894",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1546371?revision\u003d12",
+      "fixSuggestions": [
+        {
+          "fixId": "23b75c52_76a55f54",
+          "description": "Change to \"tests/net/java/com/android/server/ConnectivityServiceTest.java\"",
+          "replacements": [
+            {
+              "path": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+              "range": {
+                "startLine": 8785,
+                "startChar": 38,
+                "endLine": 8785,
+                "endChar": 47
+              },
+              "replacement": "Successful"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "33a99a3a_5acc9040",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 8785,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-17T23:57:34Z",
+      "side": 1,
+      "message": "Common typo found: \"Succesful\" -- should it be \"Successful\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 8785,
+        "startChar": 38,
+        "endLine": 8785,
+        "endChar": 47
+      },
+      "revId": "86dde2d83c9a1f3b2d3dd296a35a4b64d5ddf059",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007361894",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1546371?revision\u003d12",
+      "fixSuggestions": [
+        {
+          "fixId": "8ab13665_a59cde8d",
+          "description": "Change to \"tests/net/java/com/android/server/ConnectivityServiceTest.java\"",
+          "replacements": [
+            {
+              "path": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+              "range": {
+                "startLine": 8800,
+                "startChar": 54,
+                "endLine": 8800,
+                "endChar": 63
+              },
+              "replacement": "Successful"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "dea54a8a_5776efe6",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 8800,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-17T23:57:34Z",
+      "side": 1,
+      "message": "Common typo found: \"Succesful\" -- should it be \"Successful\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 8800,
+        "startChar": 54,
+        "endLine": 8800,
+        "endChar": 63
+      },
+      "revId": "86dde2d83c9a1f3b2d3dd296a35a4b64d5ddf059",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007361894",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1546371?revision\u003d12",
+      "fixSuggestions": [
+        {
+          "fixId": "e1c322d2_069eac13",
+          "description": "Change to \"tests/net/java/com/android/server/ConnectivityServiceTest.java\"",
+          "replacements": [
+            {
+              "path": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+              "range": {
+                "startLine": 8800,
+                "startChar": 38,
+                "endLine": 8800,
+                "endChar": 47
+              },
+              "replacement": "Successful"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "79be3a18_bde09ece",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 8800,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-17T23:57:34Z",
+      "side": 1,
+      "message": "Common typo found: \"Succesful\" -- should it be \"Successful\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 8800,
+        "startChar": 38,
+        "endLine": 8800,
+        "endChar": 47
+      },
+      "revId": "86dde2d83c9a1f3b2d3dd296a35a4b64d5ddf059",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
