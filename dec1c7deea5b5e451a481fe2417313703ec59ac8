@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "be8f044c_f1c6f000",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 14
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-18T12:28:33Z",
+      "side": 1,
+      "message": "I am mostly not qualified to review this (especially the tests), but wrote what I could. Do check you threading model around the member, because I\u0027m pretty sure it\u0027s broken. Are you sure you need my review, as there is no API in this patch ?",
+      "revId": "dec1c7deea5b5e451a481fe2417313703ec59ac8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "475a782f_63453f3c",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 875,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-18T12:28:33Z",
+      "side": 1,
+      "message": "You are removing final from a member : you need VERY precise documentation on the threading model. This is, in fact, very likely to be broken, at least without careful documentation of how threads/locks must be used around this member.\n\nWant an example ? You can\u0027t correctly call getUnderlyingNetwork() on any thread other than the one that called the constructor. Did you think of this ?",
+      "range": {
+        "startLine": 875,
+        "startChar": 20,
+        "endLine": 875,
+        "endChar": 40
+      },
+      "revId": "dec1c7deea5b5e451a481fe2417313703ec59ac8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "238484bf_dd45d6f2",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 1444,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-18T12:28:33Z",
+      "side": 1,
+      "message": "Don\u0027t make future implementors think : make your vars final",
+      "range": {
+        "startLine": 1444,
+        "startChar": 8,
+        "endLine": 1444,
+        "endChar": 18
+      },
+      "revId": "dec1c7deea5b5e451a481fe2417313703ec59ac8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ad588c5_3d8655a4",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 670,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-18T12:28:33Z",
+      "side": 1,
+      "message": "While all these changes are good, ideally they would have been part of a separate, no-op change. (don\u0027t bother separating this now)",
+      "range": {
+        "startLine": 670,
+        "startChar": 71,
+        "endLine": 670,
+        "endChar": 86
+      },
+      "revId": "dec1c7deea5b5e451a481fe2417313703ec59ac8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac838628_81909d4b",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 691,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-18T12:28:33Z",
+      "side": 1,
+      "message": "Supernit : Use a value between 100 and 60000 for realism",
+      "range": {
+        "startLine": 691,
+        "startChar": 51,
+        "endLine": 691,
+        "endChar": 52
+      },
+      "revId": "dec1c7deea5b5e451a481fe2417313703ec59ac8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
