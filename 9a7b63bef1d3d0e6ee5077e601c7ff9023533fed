@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007369275",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1552467?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "0b63f7eb_cf25563f",
+        "filename": "libs/hwui/pipeline/skia/SkiaRecordingCanvas.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-18T09:48:59Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 304,
+        "startChar": 0,
+        "endLine": 304,
+        "endChar": 123
+      },
+      "revId": "9a7b63bef1d3d0e6ee5077e601c7ff9023533fed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
