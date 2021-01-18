@@ -105,6 +105,24 @@
       "parentUuid": "f2274038_0ea91f93",
       "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c45991ef_935d82e5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-18T04:22:21Z",
+      "side": 1,
+      "message": "A few releases ago, vendor packages had a blanket exemption to access restricted networks without so much as declaring the permission. Some SoC vendors were using this liberally. Some of their binaries run in the system UID, others in their own UID.\n\nIn Q, we removed this exception, and moved the binaries out of the system server UID. However, per Treble rules vendor binaries in the vendor/ partition do not have to be updated when upgrading a device, and we could not obtain that they update their packages to request the permission. We had to carve out an exception in the code (you can see the exact code in the usage of the function that Paul linked to, you can even see the explicit check for vendor/ partition).\n\nSo since Q, PermissionMonitor has an exception for vendor binaries when the device released with before-Q. We did not want to give these programs the out of simply declaring an older target SDK. So this has nothing to do with availability of a feature.\n\nIf we have any better idea to accomplish this, we\u0027d be all ears. We can also replace the constant with an accessor, or we could work around this by reading the system property directly (after all, hopefully we can eventually remove the exception).",
+      "parentUuid": "597cb09e_19a9b81a",
+      "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
