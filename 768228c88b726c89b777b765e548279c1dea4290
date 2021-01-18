@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007369346",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/968224?revision\u003d21",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "0c261071_39d2a251",
+        "filename": "services/core/java/com/android/server/hdmi/HdmiCecLocalDeviceTv.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 922,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-18T09:51:53Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 922,
+        "startChar": 0,
+        "endLine": 922,
+        "endChar": 103
+      },
+      "revId": "768228c88b726c89b777b765e548279c1dea4290",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
