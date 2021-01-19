@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63cbdc33_e289721f",
+        "filename": "core/java/android/net/Network.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-01-19T08:34:55Z",
+      "side": 1,
+      "message": "This returns a ParcelFileDescriptor that goes out of scope immediately after the method returns.\nThis causes the ParcelFileDescriptor to call finalize() at some random point later:\nhttps://cs.android.com/android/platform/superproject/+/master:frameworks/base/core/java/android/os/ParcelFileDescriptor.java;drc\u003df5eebf9fe6caeaf80fdc716e22e5536e21943167;l\u003d1046\n\nWhich closes the FileDescriptor returned by getFileDescriptor; so bindSocket bound to a closed socket.\n\nOne problem with ParcelFileDescriptor is tends to dup() FDs, and expect the caller to keep track of its lifetime. This can\u0027t be done easily here since this method just relays a call. There\u0027s ParcelFileDescriptor.detach(), but if the FD was dup()ed, it needs to be closed too.\n\nMaybe adding a DatagramSocket.getFileDescriptor() and Socket.getFileDescriptor() API would help ? Not sure what\u0027s appropriate, but authors / reviewers of aosp/772521 may be good contacts.",
+      "range": {
+        "startLine": 384,
+        "startChar": 19,
+        "endLine": 384,
+        "endChar": 66
+      },
+      "revId": "266e7746b72189f3a2bcb4b8b13480cc9f86e3d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
