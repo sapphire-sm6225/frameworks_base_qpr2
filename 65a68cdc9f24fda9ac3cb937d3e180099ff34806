@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e937317_c791629c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 9
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-01-19T17:37:54Z",
+      "side": 1,
+      "message": "makes sense - my b for not making the distinction on first pass\n\nDone.",
+      "parentUuid": "ef513acc_4cb432d9",
+      "range": {
+        "startLine": 7,
+        "startChar": 6,
+        "endLine": 7,
+        "endChar": 10
+      },
+      "revId": "65a68cdc9f24fda9ac3cb937d3e180099ff34806",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "352c8eb2_6d157e76",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-01-15T08:06:19Z",
       "side": 1,
       "message": "Suggest a bit more documentation on what the expected usage is. A suggestion below, but maybe there\u0027s more we should add\n\n\u003cp\u003ePrior to a new NetworkAgent being registered, or upon notification that Carrier VCN policy may have changed via {@link VcnUnderlyingNetworkPolicyListener}, a Network Provider MUST poll for the updated policy for the Network\u0027s capabilities and properties.",
+      "range": {
+        "startLine": 229,
+        "startChar": 0,
+        "endLine": 229,
+        "endChar": 6
+      },
+      "revId": "65a68cdc9f24fda9ac3cb937d3e180099ff34806",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "161a347e_4d93a728",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-01-19T17:37:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "352c8eb2_6d157e76",
       "range": {
         "startLine": 229,
         "startChar": 0,
