@@ -16,11 +16,27 @@
 
 package android.net.vcn;
 
+import static android.net.ipsec.ike.SaProposal.DH_GROUP_2048_BIT_MODP;
+import static android.net.ipsec.ike.SaProposal.ENCRYPTION_ALGORITHM_AES_GCM_12;
+import static android.net.ipsec.ike.SaProposal.PSEUDORANDOM_FUNCTION_AES128_XCBC;
+
 import static org.junit.Assert.assertArrayEquals;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.fail;
+import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.mock;
 
+import android.content.Context;
+import android.net.ConnectivityManager;
+import android.net.Network;
 import android.net.NetworkCapabilities;
+import android.net.ipsec.ike.ChildSaProposal;
+import android.net.ipsec.ike.IkeFqdnIdentification;
+import android.net.ipsec.ike.IkeSaProposal;
+import android.net.ipsec.ike.IkeSessionParams;
+import android.net.ipsec.ike.SaProposal;
+import android.net.ipsec.ike.TunnelModeChildSessionParams;
+import android.net.ipsec.ike.vcn.VcnIkeGatewayConnectionConfig;
 
 import androidx.test.filters.SmallTest;
 import androidx.test.runner.AndroidJUnit4;
@@ -50,11 +66,47 @@ public class VcnGatewayConnectionConfigTest {
             };
     public static final int MAX_MTU = 1360;
 
+    private static IkeSessionParams buildIkeSessionParams() {
+        IkeSaProposal saProposal =
+                new IkeSaProposal.Builder()
+                        .addEncryptionAlgorithm(
+                                ENCRYPTION_ALGORITHM_AES_GCM_12, SaProposal.KEY_LEN_AES_128)
+                        .addDhGroup(DH_GROUP_2048_BIT_MODP)
+                        .addPseudorandomFunction(PSEUDORANDOM_FUNCTION_AES128_XCBC)
+                        .build();
+
+        Context mockContext = mock(Context.class);
+        ConnectivityManager mockConnectManager = mock(ConnectivityManager.class);
+        doReturn(mockConnectManager)
+                .when(mockContext)
+                .getSystemService(Context.CONNECTIVITY_SERVICE);
+        doReturn(mock(Network.class)).when(mockConnectManager).getActiveNetwork();
+
+        return new IkeSessionParams.Builder(mockContext)
+                .setServerHostname("10.10.10.1")
+                .addSaProposal(saProposal)
+                .setLocalIdentification(new IkeFqdnIdentification("test.com"))
+                .setRemoteIdentification(new IkeFqdnIdentification("client.com"))
+                .setAuthPsk("IKE_PSK".getBytes())
+                .build();
+    }
+
+    private static TunnelModeChildSessionParams buildChildSessionParams() {
+        ChildSaProposal saProposal =
+                new ChildSaProposal.Builder()
+                        .addEncryptionAlgorithm(
+                                ENCRYPTION_ALGORITHM_AES_GCM_12, SaProposal.KEY_LEN_AES_128)
+                        .build();
+
+        return new TunnelModeChildSessionParams.Builder().addSaProposal(saProposal).build();
+    }
+
     // Public for use in VcnGatewayConnectionTest
     public static VcnGatewayConnectionConfig buildTestConfig() {
-        final VcnGatewayConnectionConfig.Builder builder =
-                new VcnGatewayConnectionConfig.Builder()
-                        .setRetryInterval(RETRY_INTERVALS_MS)
+        final VcnIkeGatewayConnectionConfig.Builder builder =
+                new VcnIkeGatewayConnectionConfig.Builder(
+                                buildIkeSessionParams(), buildChildSessionParams())
+                        .setRetryIntervalsMs(RETRY_INTERVALS_MS)
                         .setMaxMtu(MAX_MTU);
 
         for (int caps : EXPOSED_CAPS) {
@@ -71,7 +123,8 @@ public class VcnGatewayConnectionConfigTest {
     @Test
     public void testBuilderRequiresNonEmptyExposedCaps() {
         try {
-            new VcnGatewayConnectionConfig.Builder()
+            new VcnIkeGatewayConnectionConfig.Builder(
+                            buildIkeSessionParams(), buildChildSessionParams())
                     .addRequiredUnderlyingCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
                     .build();
 
@@ -83,7 +136,8 @@ public class VcnGatewayConnectionConfigTest {
     @Test
     public void testBuilderRequiresNonEmptyUnderlyingCaps() {
         try {
-            new VcnGatewayConnectionConfig.Builder()
+            new VcnIkeGatewayConnectionConfig.Builder(
+                            buildIkeSessionParams(), buildChildSessionParams())
                     .addExposedCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
                     .build();
 
@@ -95,7 +149,9 @@ public class VcnGatewayConnectionConfigTest {
     @Test
     public void testBuilderRequiresNonNullRetryInterval() {
         try {
-            new VcnGatewayConnectionConfig.Builder().setRetryInterval(null);
+            new VcnIkeGatewayConnectionConfig.Builder(
+                            buildIkeSessionParams(), buildChildSessionParams())
+                    .setRetryIntervalsMs(null);
             fail("Expected exception due to invalid retryIntervalMs");
         } catch (IllegalArgumentException e) {
         }
@@ -104,7 +160,9 @@ public class VcnGatewayConnectionConfigTest {
     @Test
     public void testBuilderRequiresNonEmptyRetryInterval() {
         try {
-            new VcnGatewayConnectionConfig.Builder().setRetryInterval(new long[0]);
+            new VcnIkeGatewayConnectionConfig.Builder(
+                            buildIkeSessionParams(), buildChildSessionParams())
+                    .setRetryIntervalsMs(new long[0]);
             fail("Expected exception due to invalid retryIntervalMs");
         } catch (IllegalArgumentException e) {
         }
@@ -113,7 +171,8 @@ public class VcnGatewayConnectionConfigTest {
     @Test
     public void testBuilderRequiresValidMtu() {
         try {
-            new VcnGatewayConnectionConfig.Builder()
+            new VcnIkeGatewayConnectionConfig.Builder(
+                            buildIkeSessionParams(), buildChildSessionParams())
                     .setMaxMtu(VcnGatewayConnectionConfig.MIN_MTU_V6 - 1);
             fail("Expected exception due to invalid mtu");
         } catch (IllegalArgumentException e) {
@@ -139,6 +198,8 @@ public class VcnGatewayConnectionConfigTest {
     public void testPersistableBundle() {
         final VcnGatewayConnectionConfig config = buildTestConfig();
 
-        assertEquals(config, new VcnGatewayConnectionConfig(config.toPersistableBundle()));
+        assertEquals(
+                config,
+                VcnGatewayConnectionConfig.fromPersistableBundle(config.toPersistableBundle()));
     }
 }

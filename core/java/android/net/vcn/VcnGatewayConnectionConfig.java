@@ -31,8 +31,12 @@ import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.util.Preconditions;
 import com.android.server.vcn.util.PersistableBundleUtils;
 
+import dalvik.system.PathClassLoader;
+
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
+import java.lang.reflect.InvocationTargetException;
+import java.lang.reflect.Method;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
@@ -182,6 +186,9 @@ public abstract class VcnGatewayConnectionConfig {
     private static final String CONFIG_TYPE_KEY = "mConfigType";
     private final int mConfigType;
 
+    private static final String IKE_LIB_PATH =
+            "/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar";
+
     /** @hide */
     @SystemApi(client = Client.MODULE_LIBRARIES)
     public VcnGatewayConnectionConfig(
@@ -202,8 +209,39 @@ public abstract class VcnGatewayConnectionConfig {
     /** @hide */
     @VisibleForTesting(visibility = Visibility.PRIVATE)
     public static VcnGatewayConnectionConfig fromPersistableBundle(@NonNull PersistableBundle in) {
-        // TODO: build VcnIkeGatewayConnectionConfig from PersistableBundle
-        throw new UnsupportedOperationException("Not implemented");
+        int configType = in.getInt(CONFIG_TYPE_KEY);
+        switch (configType) {
+            case CONFIG_TYPE_IKE:
+                try {
+                    // VCN needs to dynamically load VcnGatewayConnectionConfig because
+                    // VcnGatewayConnectionConfig, as part of in IPsec mainline module, is not
+                    // loaded in boot class path as VCN, as part of "framework" jar. This dynamic
+                    // loading and reflection will work on all Android devices because IPsec module
+                    // is a mandatory module since Android R.
+                    PathClassLoader classLoader =
+                            new PathClassLoader(
+                                    IKE_LIB_PATH,
+                                    VcnGatewayConnectionConfig.class.getClassLoader());
+                    Class<?> vcnIkeClass =
+                            Class.forName(
+                                    "android.net.ipsec.ike.vcn.VcnIkeGatewayConnectionConfig",
+                                    true,
+                                    classLoader);
+                    Method method =
+                            vcnIkeClass.getMethod("fromPersistableBundle", PersistableBundle.class);
+
+                    return (VcnGatewayConnectionConfig)
+                            method.invoke(null /*underlying obj; unsused */, in);
+                } catch (ClassNotFoundException
+                        | NoSuchMethodException
+                        | IllegalAccessException
+                        | InvocationTargetException
+                        | ExceptionInInitializerError e) {
+                    throw new IllegalStateException("Failed to load or invoke method", e);
+                }
+            default:
+                throw new IllegalStateException("Unrecognized configType: " + configType);
+        }
     }
 
     private void validate() {
@@ -217,7 +255,7 @@ public abstract class VcnGatewayConnectionConfig {
         Preconditions.checkArgument(
                 mUnderlyingCapabilities != null && !mUnderlyingCapabilities.isEmpty(),
                 "underlyingCapabilities was null or empty");
-        for (Integer cap : getAllUnderlyingCapabilities()) {
+        for (Integer cap : getAllRequiredUnderlyingCapabilities()) {
             checkValidCapability(cap);
         }
 
@@ -287,7 +325,7 @@ public abstract class VcnGatewayConnectionConfig {
      * @hide
      */
     @NonNull
-    public Set<Integer> getAllUnderlyingCapabilities() {
+    public Set<Integer> getAllRequiredUnderlyingCapabilities() {
         return Collections.unmodifiableSet(mUnderlyingCapabilities);
     }
 
