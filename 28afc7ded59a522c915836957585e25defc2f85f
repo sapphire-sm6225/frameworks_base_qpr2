@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cdc76e26_68cf9b35",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 5439,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-19T07:36:35Z",
+      "side": 1,
+      "message": "I went ahead and put something like this in. Instead of a class though, I used a  method since the fields are nullable and it is in internal class. My thought was it communicated intent while keeping things simple. Feel free to reopen if you want to discuss more.",
+      "parentUuid": "ecc21d78_2ff4feb2",
+      "range": {
+        "startLine": 5438,
+        "startChar": 0,
+        "endLine": 5439,
+        "endChar": 38
+      },
+      "revId": "28afc7ded59a522c915836957585e25defc2f85f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d5053a10_2a8606e8",
@@ -132,6 +156,30 @@
       "side": 1,
       "message": "You do bring up a good point.\n\nWhat I was going off of was existing behavior. E.g., if you look at processListenRequests():\n\n    private void processListenRequests(@NonNull final NetworkAgentInfo nai) {\n        // For consistency with previous behaviour, send onLost callbacks before onAvailable.\n        processNewlyLostListenRequests(nai);\n        notifyNetworkCallbacks(nai, ConnectivityManager.CALLBACK_CAP_CHANGED);\n        processNewlySatisfiedListenRequests(nai);\n    }\n\nBased off of that (and callCallbackForRequest()), it looks like callbacks for onLost and onAvailable are NAI based and not so much NRI? E.g., a particular NRI would have onLost and onAvailable triggering each time NAI changes occur whether it was already being satisfied or not.\n\nTherefore even if a particular request can be satisfied by more than one NAI as could happen in the scenario you have above, we still send onLost and onAvailable when the NAI for those requests change. Also, I believe the order would still be onLost and then onAvailable so I\u0027m guessing we are good on that front.",
       "parentUuid": "732ba6df_373aaf24",
+      "range": {
+        "startLine": 6941,
+        "startChar": 8,
+        "endLine": 6959,
+        "endChar": 0
+      },
+      "revId": "28afc7ded59a522c915836957585e25defc2f85f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "08e11b46_0ccea5e0",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 6959,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-19T07:36:35Z",
+      "side": 1,
+      "message": "This code is more or less reverted now based off of your feedback in a separate comment.",
+      "parentUuid": "e75ecea1_21926cee",
       "range": {
         "startLine": 6941,
         "startChar": 8,
