@@ -16,6 +16,29 @@
       "message": "Hi Lorenzo,\nCan you take a look since you have more context in IPsec?",
       "revId": "b8bf6540a4a205110bb4a28d00cd17a47e030dea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "080acd30_d87c777d",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 804,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T10:12:20Z",
+      "side": 1,
+      "message": "Whoa. So all callers need to hold a lock that\u0027s global to the service to call anything in here ?\n\nI would suggest at the very least mark all these methods @GuardedBy(\"IpSecService.this\") and suffix them with \"Locked\".\n\nAlso peruse http://go/synchronized-this-considered-harmful.",
+      "range": {
+        "startLine": 804,
+        "startChar": 56,
+        "endLine": 804,
+        "endChar": 87
+      },
+      "revId": "b8bf6540a4a205110bb4a28d00cd17a47e030dea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
