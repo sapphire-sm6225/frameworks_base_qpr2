@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5cfa7417_205d4faf",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 875,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-01-20T01:26:18Z",
+      "side": 1,
+      "message": "Adding documentation in this class.\n\nThis class is a similar case as UserResourceTracker and ResourceTracker. Except for testing, the setUnderlyingNetwork and getUnderlyingNetwork will only be called by an entrypoint of IpSecService.  According to the IpSecService doc: Synchronization in IpSecService is done on all entrypoints due to potential race conditions at the kernel/xfrm level. Thus the code paths to call setUnderlyingNetwork and getUnderlyingNetwork are safe.",
+      "parentUuid": "475a782f_63453f3c",
+      "range": {
+        "startLine": 875,
+        "startChar": 20,
+        "endLine": 875,
+        "endChar": 40
+      },
+      "revId": "dec1c7deea5b5e451a481fe2417313703ec59ac8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "238484bf_dd45d6f2",
         "filename": "services/core/java/com/android/server/IpSecService.java",
         "patchSetId": 14
@@ -54,6 +78,30 @@
       "writtenOn": "2021-01-18T12:28:33Z",
       "side": 1,
       "message": "Don\u0027t make future implementors think : make your vars final",
+      "range": {
+        "startLine": 1444,
+        "startChar": 8,
+        "endLine": 1444,
+        "endChar": 18
+      },
+      "revId": "dec1c7deea5b5e451a481fe2417313703ec59ac8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "951f6216_e02355a1",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 1444,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-01-20T01:26:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "238484bf_dd45d6f2",
       "range": {
         "startLine": 1444,
         "startChar": 8,
@@ -87,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "aea2991d_1af8dc2c",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 670,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-01-20T01:26:18Z",
+      "side": 1,
+      "message": "Ack. Will keep that in mind.",
+      "parentUuid": "9ad588c5_3d8655a4",
+      "range": {
+        "startLine": 670,
+        "startChar": 71,
+        "endLine": 670,
+        "endChar": 86
+      },
+      "revId": "dec1c7deea5b5e451a481fe2417313703ec59ac8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ac838628_81909d4b",
@@ -100,6 +172,30 @@
       "writtenOn": "2021-01-18T12:28:33Z",
       "side": 1,
       "message": "Supernit : Use a value between 100 and 60000 for realism",
+      "range": {
+        "startLine": 691,
+        "startChar": 51,
+        "endLine": 691,
+        "endChar": 52
+      },
+      "revId": "dec1c7deea5b5e451a481fe2417313703ec59ac8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c4ea1e60_1f4206c0",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 691,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-01-20T01:26:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ac838628_81909d4b",
       "range": {
         "startLine": 691,
         "startChar": 51,
