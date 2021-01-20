@@ -89,6 +89,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "301fec12_6ba93555",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1391,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-01-20T01:08:44Z",
+      "side": 1,
+      "message": "Point taken,",
+      "parentUuid": "2460d529_23151911",
+      "range": {
+        "startLine": 1391,
+        "startChar": 8,
+        "endLine": 1391,
+        "endChar": 56
+      },
+      "revId": "b7f140879591029cde31edbdbffebb4d3de7ff79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a364d2d6_4304f315",
