@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3be7543_55d90e60",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 580,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-20T19:01:07Z",
+      "side": 1,
+      "message": "We may need CallingOrSelfPermission here, since Wifi runs in the system server. Unfortunately, because the SystemServer is the one that grants permissions, it doesn\u0027t itself have permissions. Why it isn\u0027t auto-granted, idk, but it devolves into we need a check for calling-or-self permissions",
+      "range": {
+        "startLine": 580,
+        "startChar": 17,
+        "endLine": 580,
+        "endChar": 41
+      },
+      "revId": "ecd8d15766db0ad3d6640919484913dab6781e1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
