@@ -34,6 +34,24 @@
       "parentUuid": "e5431060_5d57b7a5",
       "revId": "282f1f90b70c2bfa4f7f390a91f9a89effb9bb67",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acc7d5a7_77d8545d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 21
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T04:30:14Z",
+      "side": 1,
+      "message": "Thanks, this addresses the comments appropriately. The tests for this new logic don\u0027t necessarily need to be in this very patch.",
+      "parentUuid": "37720d24_aff5e6c4",
+      "revId": "282f1f90b70c2bfa4f7f390a91f9a89effb9bb67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

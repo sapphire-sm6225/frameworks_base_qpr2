@@ -72,6 +72,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e48b4ed7_1f3bbcd7",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 5439,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T04:30:14Z",
+      "side": 1,
+      "message": "Fair enough. It\u0027s not great, but this will do for now and will call for some refactoring later I guess, after IC are passed or some future year.",
+      "parentUuid": "ecc21d78_2ff4feb2",
+      "range": {
+        "startLine": 5438,
+        "startChar": 0,
+        "endLine": 5439,
+        "endChar": 38
+      },
+      "revId": "28afc7ded59a522c915836957585e25defc2f85f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d5053a10_2a8606e8",

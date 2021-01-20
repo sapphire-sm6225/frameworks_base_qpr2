@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8f7a2c13_acf392c8",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 2765,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T04:30:14Z",
+      "side": 1,
+      "message": "getNrisFromGlobalRequests(mNetworkRequests).toArray()",
+      "range": {
+        "startLine": 2765,
+        "startChar": 19,
+        "endLine": 2765,
+        "endChar": 35
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e560621_846d8c05",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 3728,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T04:30:14Z",
+      "side": 1,
+      "message": "Can you please move the remove logic into this patch, so that we don\u0027t leave dangling NRIs in mNetworkRequests ?",
+      "range": {
+        "startLine": 3728,
+        "startChar": 8,
+        "endLine": 3728,
+        "endChar": 24
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d46b1f85_e1559867",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 5630,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T04:30:14Z",
+      "side": 1,
+      "message": "// mNetworkRequests may contain the same value multiple times in case of\n// multilayer requests. It won\u0027t matter in this case because the thresholds\n// will then be the same and be deduplicated as they enter the `thresholds` set.\n// TODO : have mNetworkRequests be a Set\u003cNetworkRequestInfo\u003e or something",
+      "range": {
+        "startLine": 5630,
+        "startChar": 48,
+        "endLine": 5630,
+        "endChar": 64
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "299a77a7_c631ef67",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 7269,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T04:30:14Z",
+      "side": 1,
+      "message": "We have to do this on the request that used to be satisfied",
+      "range": {
+        "startLine": 7269,
+        "startChar": 34,
+        "endLine": 7269,
+        "endChar": 47
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4ba1ed9_ad63ae00",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 7274,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T04:30:14Z",
+      "side": 1,
+      "message": "(and this one is the newly satisfied one)\n(and it\u0027s fine if it\u0027s the same one)",
+      "range": {
+        "startLine": 7274,
+        "startChar": 41,
+        "endLine": 7274,
+        "endChar": 48
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "678c5bc7_0204c4b6",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 7335,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T04:30:14Z",
+      "side": 1,
+      "message": "How about something like :\n\nfor (final NetworkRequestInfo nri : networkRequests) {\n  if (!isMultiLayer \u0026\u0026 get(0).isListen) continue;\n  NetworkAgentInfo bestNetwork \u003d null;\n  NetworkRequest bestRequest \u003d null;\n  for ((final NetworkRequest req : nri.mRequests) {\n    final NetworkAgentInfo bestNetwork \u003d mNetworkRanker.getBestNetwork(nri.request, nais);\n    if (null !\u003d bestNetwork) {\n      bestRequest \u003d req;\n      break;\n    }\n  }\n  if (bestNetwork !\u003d nri.mSatisfier) {\n    changes.addRequestReassignment(new NetworkReassignment.RequestReassignment(\n     nri, nri.mActiveRequest, bestRequest, nri.getSatisfier(), bestNetwork))\n  }\n}",
+      "range": {
+        "startLine": 7314,
+        "startChar": 12,
+        "endLine": 7335,
+        "endChar": 13
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea5a8db1_63cbdc4a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 7345,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T04:30:14Z",
+      "side": 1,
+      "message": "return new HashSet\u003c\u003e(mNetworkRequests.values());",
+      "range": {
+        "startLine": 7341,
+        "startChar": 0,
+        "endLine": 7345,
+        "endChar": 28
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d114cb0_8ceb3ce2",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 7444,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T04:30:14Z",
+      "side": 1,
+      "message": "You musn\u0027t do this if the satisfied network request is a listen",
+      "range": {
+        "startLine": 7444,
+        "startChar": 11,
+        "endLine": 7444,
+        "endChar": 91
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
