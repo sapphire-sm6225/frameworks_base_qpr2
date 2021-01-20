@@ -18,6 +18,41 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2463aefc_05b6add4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 15
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2021-01-20T17:28:29Z",
+      "side": 1,
+      "message": "\u003e There are no tests for the new functionality in this patch I think ? Only updates to let the existing ones build.\n\nSince most of the changes here is simple plumbing of a new param via existing methods, I did not add new tests. The existing connectivity service tests are modified to ensure that the attribution tag has been plumbed correctly (we were already verifying the package name correctness in those tests) to app-ops from the API surface. Are there other tests that you recommend?\n\n\n\u003e • Is this worth the complexity in our code at this time ?\n\nI think this is important especially for large apps like gmscore. Without this, there is no way for them to drill down to which component within the app is using the location data. We have had previous bugs filed against us for not correctly attributing this info. Since OEM\u0027s like Pixel are going to start surfacing the location access by apps to users, apps will need to debug/drill down their usages. Look at b/161443749 for reference. GmsCore is planning to switch over to this connectivity API surface to fetch wifi info in S+ devices. So, if this attribution is not correct, they will notice it. \n\n\u003e • This looks like only a partial implementation (e.g. it doesn\u0027t attribute for uses to pending intent, or a number of other use cases). I\u0027m not convinced it\u0027s better to have only a fragment of a full implementation than no support at all.\n\nI fixed the pending intent usages. Are there others which I missed?",
+      "parentUuid": "5d482c5c_cf63588f",
+      "revId": "733b82124863e3bee1451873cb57a60bef46d1d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62eeb93b_a6e0016b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 15
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2021-01-20T17:28:29Z",
+      "side": 1,
+      "message": "Addressed the comments. PTAL, Thanks!",
+      "revId": "733b82124863e3bee1451873cb57a60bef46d1d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c6005ad8_9b758905",
@@ -31,6 +66,30 @@
       "writtenOn": "2021-01-20T10:23:29Z",
       "side": 1,
       "message": "Tag ?",
+      "range": {
+        "startLine": 1666,
+        "startChar": 47,
+        "endLine": 1666,
+        "endChar": 51
+      },
+      "revId": "733b82124863e3bee1451873cb57a60bef46d1d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c8acf8ac_48658b60",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1666,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2021-01-20T17:28:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c6005ad8_9b758905",
       "range": {
         "startLine": 1666,
         "startChar": 47,
@@ -64,6 +123,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f954e86d_222ca239",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 5488,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2021-01-20T17:28:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "39555fa9_f4454f4c",
+      "range": {
+        "startLine": 5488,
+        "startChar": 14,
+        "endLine": 5488,
+        "endChar": 20
+      },
+      "revId": "733b82124863e3bee1451873cb57a60bef46d1d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c8968322_f9ce6bd5",
@@ -77,6 +160,30 @@
       "writtenOn": "2021-01-20T10:23:29Z",
       "side": 1,
       "message": "The API taking a PendingIntent should also have this set correctly, shouldn\u0027t it ?",
+      "range": {
+        "startLine": 5499,
+        "startChar": 37,
+        "endLine": 5499,
+        "endChar": 40
+      },
+      "revId": "733b82124863e3bee1451873cb57a60bef46d1d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74bc70bd_d825001e",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 5499,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2021-01-20T17:28:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c8968322_f9ce6bd5",
       "range": {
         "startLine": 5499,
         "startChar": 37,
