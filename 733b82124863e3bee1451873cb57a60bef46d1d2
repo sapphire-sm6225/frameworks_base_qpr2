@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5d482c5c_cf63588f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 15
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T10:23:29Z",
+      "side": 1,
+      "message": "There are no tests for the new functionality in this patch I think ? Only updates to let the existing ones build.\n\nHow important is this ? I\u0027ve never actually seen the attribution tags used and I wonder two things :\n• Is this worth the complexity in our code at this time ?\n• This looks like only a partial implementation (e.g. it doesn\u0027t attribute for uses to pending intent, or a number of other use cases). I\u0027m not convinced it\u0027s better to have only a fragment of a full implementation than no support at all.\n",
+      "revId": "733b82124863e3bee1451873cb57a60bef46d1d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6005ad8_9b758905",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 1666,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T10:23:29Z",
+      "side": 1,
+      "message": "Tag ?",
+      "range": {
+        "startLine": 1666,
+        "startChar": 47,
+        "endLine": 1666,
+        "endChar": 51
+      },
+      "revId": "733b82124863e3bee1451873cb57a60bef46d1d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39555fa9_f4454f4c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 5488,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T10:23:29Z",
+      "side": 1,
+      "message": "Nullability",
+      "range": {
+        "startLine": 5488,
+        "startChar": 14,
+        "endLine": 5488,
+        "endChar": 20
+      },
+      "revId": "733b82124863e3bee1451873cb57a60bef46d1d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8968322_f9ce6bd5",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 5499,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-20T10:23:29Z",
+      "side": 1,
+      "message": "The API taking a PendingIntent should also have this set correctly, shouldn\u0027t it ?",
+      "range": {
+        "startLine": 5499,
+        "startChar": 37,
+        "endLine": 5499,
+        "endChar": 40
+      },
+      "revId": "733b82124863e3bee1451873cb57a60bef46d1d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
