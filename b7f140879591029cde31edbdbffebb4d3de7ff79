@@ -67,6 +67,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2460d529_23151911",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1391,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-01-20T00:31:09Z",
+      "side": 1,
+      "message": "I think we should get rid of all the methods that use NetworkState internally because it\u0027s hard to use for exactly this reason: it contains an intermediate representation that we pass around, and it\u0027s hard to know exactly what\u0027s in it. I have pending CLs to do that.\n\nI continue to think we should remove this redaction because of the reasons stated in the original comment: the redaction is only partial, and that\u0027s confusing and potentially could create a security problem.",
+      "parentUuid": "dfa7989d_b133140a",
+      "range": {
+        "startLine": 1391,
+        "startChar": 8,
+        "endLine": 1391,
+        "endChar": 56
+      },
+      "revId": "b7f140879591029cde31edbdbffebb4d3de7ff79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a364d2d6_4304f315",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 2
