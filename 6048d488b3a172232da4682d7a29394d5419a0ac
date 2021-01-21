@@ -140,6 +140,23 @@
       "message": "Per an IM thread, I\u0027m still trying to determine what S approved feature this work is associated with; removing myself from attention set until we have clarity there.",
       "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecac42ff_6fadbfc7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-01-21T17:06:35Z",
+      "side": 1,
+      "message": "I\u0027ve had a separate discussion where it sounds like the team is tentatively making progress in the hope that this can land for S, and that it might be reverted late in the release if the feature is punted.\n\nBased on that, offering API+1 and OWNERS+1.",
+      "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
