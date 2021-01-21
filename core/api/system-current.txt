@@ -1461,6 +1461,8 @@ package android.bluetooth {
 
   public final class BluetoothDevice implements android.os.Parcelable {
     method @RequiresPermission(android.Manifest.permission.BLUETOOTH_PRIVILEGED) public boolean cancelBondProcess();
+    method @RequiresPermission(android.Manifest.permission.BLUETOOTH_ADMIN) public boolean createBondOutOfBand(int, @Nullable android.bluetooth.OobData);
+    method @Nullable @RequiresPermission(android.Manifest.permission.BLUETOOTH_ADMIN) public android.bluetooth.OobData getLocalOutOfBandData(int);
     method @Nullable @RequiresPermission(android.Manifest.permission.BLUETOOTH_PRIVILEGED) public byte[] getMetadata(int);
     method @RequiresPermission(android.Manifest.permission.BLUETOOTH) public int getSimAccessPermission();
     method @RequiresPermission(android.Manifest.permission.BLUETOOTH) public boolean isConnected();
@@ -1619,6 +1621,24 @@ package android.bluetooth {
     method public void writeToParcel(@NonNull android.os.Parcel, int);
     field public static final int BUFFER_CODEC_MAX_NUM = 32; // 0x20
     field @NonNull public static final android.os.Parcelable.Creator<android.bluetooth.BufferConstraints> CREATOR;
+  }
+
+  public final class OobData implements android.os.Parcelable {
+    method @NonNull public String getAddress();
+    method @NonNull public byte[] getConfirmation();
+    method @Nullable public byte[] getLeDeviceAddress();
+    method @NonNull public byte[] getRandom();
+    method @Nullable public byte[] getTemporaryKey();
+  }
+
+  public static final class OobData.Builder {
+    ctor public OobData.Builder();
+    method @Nullable public android.bluetooth.OobData build();
+    method @NonNull public android.bluetooth.OobData.Builder setAddress(@NonNull String);
+    method @NonNull public android.bluetooth.OobData.Builder setConfirmation(@NonNull byte[]);
+    method @NonNull public android.bluetooth.OobData.Builder setLeDeviceAddress(@NonNull byte[]);
+    method @NonNull public android.bluetooth.OobData.Builder setRandom(@NonNull byte[]);
+    method @NonNull public android.bluetooth.OobData.Builder setTemporaryKey(@NonNull byte[]);
   }
 
 }

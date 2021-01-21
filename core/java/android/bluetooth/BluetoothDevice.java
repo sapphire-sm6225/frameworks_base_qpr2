@@ -1175,6 +1175,7 @@ public final class BluetoothDevice implements Parcelable {
      * @hide
      */
     @UnsupportedAppUsage
+    @RequiresPermission(Manifest.permission.BLUETOOTH_ADMIN)
     public boolean createBond(int transport) {
         return createBondOutOfBand(transport, null);
     }
@@ -1193,22 +1194,50 @@ public final class BluetoothDevice implements Parcelable {
      * <p>Requires {@link android.Manifest.permission#BLUETOOTH_ADMIN}.
      *
      * @param transport - Transport to use
-     * @param oobData - Out Of Band data
+     * @param remoteOobData - Out Of Band data or null
      * @return false on immediate error, true if bonding will begin
      * @hide
      */
-    public boolean createBondOutOfBand(int transport, OobData oobData) {
+    @SystemApi
+    @RequiresPermission(Manifest.permission.BLUETOOTH_ADMIN)
+    public boolean createBondOutOfBand(int transport, @Nullable OobData remoteOobData) {
         final IBluetooth service = sService;
         if (service == null) {
             Log.w(TAG, "BT not enabled, createBondOutOfBand failed");
             return false;
         }
         try {
-            return service.createBond(this, transport, oobData);
+            return service.createBond(this, transport, remoteOobData);
         } catch (RemoteException e) {
-            Log.e(TAG, "", e);
+            Log.e(TAG, "Bluetooth service call failed", e);
         }
         return false;
+    }
+
+    /**
+     * Fetches the out of band data from the bluetooth host stack.
+     *
+     * @param transport - provide type of transport (e.g. LE or Classic)
+     *
+     * @return {@link OobData} populated with values or null if a failure occurred
+     *
+     * @hide
+     */
+    @SystemApi
+    @RequiresPermission(Manifest.permission.BLUETOOTH_ADMIN)
+    @Nullable
+    public OobData getLocalOutOfBandData(int transport) {
+        final IBluetooth service = sService;
+        if (service == null) {
+            Log.w(TAG, "BT not enabled, getLocalOutOfBandData failed");
+            return null;
+        }
+        try {
+            return service.getLocalOutOfBandData();
+        } catch (RemoteException e) {
+            Log.e(TAG, "Bluetooth service call failed", e);
+        }
+        return null;
     }
 
     /**
@@ -1231,27 +1260,6 @@ public final class BluetoothDevice implements Parcelable {
         } catch (RemoteException e) {
             Log.e(TAG, "", e);
         }
-        return false;
-    }
-
-    /**
-     * Set the Out Of Band data for a remote device to be used later
-     * in the pairing mechanism. Users can obtain this data through other
-     * trusted channels
-     *
-     * <p>Requires {@link android.Manifest.permission#BLUETOOTH_ADMIN}.
-     *
-     * @param hash Simple Secure pairing hash
-     * @param randomizer The random key obtained using OOB
-     * @return false on error; true otherwise
-     * @hide
-     */
-    public boolean setDeviceOutOfBandData(byte[] hash, byte[] randomizer) {
-        //TODO(BT)
-      /*
-      try {
-        return sService.setDeviceOutOfBandData(this, hash, randomizer);
-      } catch (RemoteException e) {Log.e(TAG, "", e);} */
         return false;
     }
 

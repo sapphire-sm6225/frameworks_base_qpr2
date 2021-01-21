@@ -9118,6 +9118,15 @@ package android.bluetooth {
     field public static final int TYPE_SCO = 2; // 0x2
   }
 
+  public final class OobData implements android.os.Parcelable {
+    method public int describeContents();
+    method public void writeToParcel(@NonNull android.os.Parcel, int);
+    field public static final int ADDRESS_LEN = 6; // 0x6
+    field @NonNull public static final android.os.Parcelable.Creator<android.bluetooth.OobData> CREATOR;
+    field public static final int LE_DEVICE_ADDRESS_LEN = 7; // 0x7
+    field public static final int TEMPORARY_KEY_LEN = 16; // 0x10
+  }
+
 }
 
 package android.bluetooth.le {
