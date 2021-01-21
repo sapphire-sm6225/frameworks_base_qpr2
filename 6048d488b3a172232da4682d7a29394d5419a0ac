@@ -157,6 +157,24 @@
       "message": "I\u0027ve had a separate discussion where it sounds like the team is tentatively making progress in the hope that this can land for S, and that it might be reverted late in the release if the feature is punted.\n\nBased on that, offering API+1 and OWNERS+1.",
       "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3d47b58_11013540",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-01-21T17:06:44Z",
+      "side": 1,
+      "message": "The approved feature bug is b/167533214.\n\nPaul: does this need to be SystemApi or is it sufficient to make it @SystemApi(client\u003dMODULE_LIBRARIES), which would put it into module-lib-current.txt instead of system-current.txt?",
+      "parentUuid": "00347a76_a2128b66",
+      "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
