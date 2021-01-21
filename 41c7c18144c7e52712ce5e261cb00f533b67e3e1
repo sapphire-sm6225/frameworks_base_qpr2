@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007491457",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1556655?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "3d4af438_a2393fba",
+        "filename": "core/java/android/content/pm/ProcessInfo.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-21T23:43:46Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 206,
+        "startChar": 0,
+        "endLine": 206,
+        "endChar": 693
+      },
+      "revId": "41c7c18144c7e52712ce5e261cb00f533b67e3e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007491457",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1556655?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "3d86ae71_9b65cd27",
+        "filename": "core/java/android/content/pm/parsing/component/ParsedProcess.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-21T23:43:46Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 195,
+        "startChar": 0,
+        "endLine": 195,
+        "endChar": 682
+      },
+      "revId": "41c7c18144c7e52712ce5e261cb00f533b67e3e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007491456",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1556655?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "c6653eb4_f162721e",
+          "description": "Change to \"services/core/java/com/android/server/am/ProcessList.java\"",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/am/ProcessList.java",
+              "range": {
+                "startLine": 1716,
+                "startChar": 23,
+                "endLine": 1716,
+                "endChar": 33
+              },
+              "replacement": "application"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "bcecd9e6_f927b9dd",
+        "filename": "services/core/java/com/android/server/am/ProcessList.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1716,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-21T23:43:46Z",
+      "side": 1,
+      "message": "Common typo found: \"applicaton\" -- should it be \"application\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 1716,
+        "startChar": 23,
+        "endLine": 1716,
+        "endChar": 33
+      },
+      "revId": "41c7c18144c7e52712ce5e261cb00f533b67e3e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007491456",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1556655?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "67fae1d8_fa15d8fd",
+          "description": "Change to \"services/core/java/com/android/server/am/ProcessList.java\"",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/am/ProcessList.java",
+              "range": {
+                "startLine": 1787,
+                "startChar": 23,
+                "endLine": 1787,
+                "endChar": 33
+              },
+              "replacement": "application"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "2ed12d1f_8d4c5b96",
+        "filename": "services/core/java/com/android/server/am/ProcessList.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1787,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-21T23:43:46Z",
+      "side": 1,
+      "message": "Common typo found: \"applicaton\" -- should it be \"application\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 1787,
+        "startChar": 23,
+        "endLine": 1787,
+        "endChar": 33
+      },
+      "revId": "41c7c18144c7e52712ce5e261cb00f533b67e3e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
