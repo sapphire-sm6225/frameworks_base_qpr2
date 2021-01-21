@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ce2b0d7_9973617a",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 2765,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-21T01:54:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8f7a2c13_acf392c8",
+      "range": {
+        "startLine": 2765,
+        "startChar": 19,
+        "endLine": 2765,
+        "endChar": 35
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4e560621_846d8c05",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-01-20T04:30:14Z",
       "side": 1,
       "message": "Can you please move the remove logic into this patch, so that we don\u0027t leave dangling NRIs in mNetworkRequests ?",
+      "range": {
+        "startLine": 3728,
+        "startChar": 8,
+        "endLine": 3728,
+        "endChar": 24
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b71a3c6f_f97c22b7",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 3728,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-21T01:54:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4e560621_846d8c05",
       "range": {
         "startLine": 3728,
         "startChar": 8,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "41fbb086_530de988",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 5630,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-21T01:54:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d46b1f85_e1559867",
+      "range": {
+        "startLine": 5630,
+        "startChar": 48,
+        "endLine": 5630,
+        "endChar": 64
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "299a77a7_c631ef67",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-01-20T04:30:14Z",
       "side": 1,
       "message": "We have to do this on the request that used to be satisfied",
+      "range": {
+        "startLine": 7269,
+        "startChar": 34,
+        "endLine": 7269,
+        "endChar": 47
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ef24425_75520ad9",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 7269,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-21T01:54:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "299a77a7_c631ef67",
       "range": {
         "startLine": 7269,
         "startChar": 34,
@@ -139,6 +235,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e2c9f8e7_dfefca12",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 7335,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-21T01:54:48Z",
+      "side": 1,
+      "message": "Yep, this is good.",
+      "parentUuid": "678c5bc7_0204c4b6",
+      "range": {
+        "startLine": 7314,
+        "startChar": 12,
+        "endLine": 7335,
+        "endChar": 13
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ea5a8db1_63cbdc4a",
@@ -162,6 +282,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e365c6e3_56e6d774",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 7345,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-21T01:54:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea5a8db1_63cbdc4a",
+      "range": {
+        "startLine": 7341,
+        "startChar": 0,
+        "endLine": 7345,
+        "endChar": 28
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3d114cb0_8ceb3ce2",
@@ -175,6 +319,30 @@
       "writtenOn": "2021-01-20T04:30:14Z",
       "side": 1,
       "message": "You musn\u0027t do this if the satisfied network request is a listen",
+      "range": {
+        "startLine": 7444,
+        "startChar": 11,
+        "endLine": 7444,
+        "endChar": 91
+      },
+      "revId": "9003682d3ea6143f1313ee14e17cc7b3c0a74b4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b9539ad_3453fa43",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 29
+      },
+      "lineNbr": 7444,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-21T01:54:48Z",
+      "side": 1,
+      "message": "Done but I had to make a minor change. event.mSatisfiedNetworkRequest can be null in the case where mNewNetwork. Previously we would send whatever request was on the NRI. Now, we\u0027ll send what was the \"oldNetworkRequest\" which should be equivalent to the previous behavior while also accounting for multilayer requests.\n\nWe\u0027ll only send the request if it is isRequest() as well.",
+      "parentUuid": "3d114cb0_8ceb3ce2",
       "range": {
         "startLine": 7444,
         "startChar": 11,
