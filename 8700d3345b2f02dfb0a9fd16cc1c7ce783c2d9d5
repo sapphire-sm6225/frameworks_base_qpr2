@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "169583c0_2910d9ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-01-21T05:16:51Z",
+      "side": 1,
+      "message": "Hopefully the discussion in API council will allow us to make these TestApis again even though they\u0027re defined in the module. But even if we can\u0027t, I think we can live with module-lib-current.",
+      "revId": "8700d3345b2f02dfb0a9fd16cc1c7ce783c2d9d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
