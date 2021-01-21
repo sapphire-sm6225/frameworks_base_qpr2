@@ -39,6 +39,30 @@
       },
       "revId": "b8bf6540a4a205110bb4a28d00cd17a47e030dea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1875d49_fefe0c1b",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 804,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-01-21T02:19:13Z",
+      "side": 1,
+      "message": "Thanks for sharing the doc.\n\nI have synced with Nathan to understand how we decided this threading model. The current threading model was approved by Lorenzo in aosp/537552. And the decision was made based on the consideration that this service is a singleton with low utilization and the current threading model is simple and works well in this case. Thus I want to follow the convention and avoid making big change to the entire file.\n\nI added @GuardedBy(\"IpSecService.this\") to follow the example of RefcountedResource.\n\nAs for adding the suffix, I\u0027m concerning that adding suffix only to methods in this class may make people think that other methods in similar classes (e.g. TransformRecord) do not have a lock in its call stack. And I also want to avoid creating a CL to rename all these methods.",
+      "parentUuid": "080acd30_d87c777d",
+      "range": {
+        "startLine": 804,
+        "startChar": 56,
+        "endLine": 804,
+        "endChar": 87
+      },
+      "revId": "b8bf6540a4a205110bb4a28d00cd17a47e030dea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
