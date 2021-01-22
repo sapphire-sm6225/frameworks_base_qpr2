@@ -5310,4 +5310,7 @@
 
     <!-- Whether this device should support taking app snapshots on closure -->
     <bool name="config_disableTaskSnapshots">false</bool>
+
+    <!-- Whether to dim a split-screen task when the other is the IME target -->
+    <bool name="config_dim_tasks">true</bool>
 </resources>

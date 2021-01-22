@@ -4488,4 +4488,5 @@
   <java-symbol type="array" name="config_builtInDisplayIsRoundArray" />
   <java-symbol type="bool" name="config_disableTaskSnapshots" />
 
+  <java-symbol type="bool" name="config_dim_tasks" />
 </resources>
