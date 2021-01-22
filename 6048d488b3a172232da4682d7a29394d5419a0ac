@@ -175,6 +175,24 @@
       "parentUuid": "00347a76_a2128b66",
       "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7cc4672a_05620955",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2021-01-22T07:45:03Z",
+      "side": 1,
+      "message": "I think we can make it module-lib api that Connectivity mainline still can use it. The other componenets  or modules which are using this flag are also no impact because they are tests(has @TestApi) or in the frameworks. Update it to module-lib api accordingly.",
+      "parentUuid": "b3d47b58_11013540",
+      "revId": "6048d488b3a172232da4682d7a29394d5419a0ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
