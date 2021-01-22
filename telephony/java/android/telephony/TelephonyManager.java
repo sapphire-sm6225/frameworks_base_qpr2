@@ -70,6 +70,7 @@ import android.telecom.InCallService;
 import android.telecom.PhoneAccount;
 import android.telecom.PhoneAccountHandle;
 import android.telecom.TelecomManager;
+import android.telephony.AccessNetworkConstants.AccessNetworkType;
 import android.telephony.Annotation.ApnType;
 import android.telephony.Annotation.CallState;
 import android.telephony.Annotation.CarrierPrivilegeStatus;
@@ -97,7 +98,6 @@ import android.util.Pair;
 
 import com.android.internal.annotations.GuardedBy;
 import com.android.internal.annotations.VisibleForTesting;
-import com.android.internal.telephony.CellNetworkScanResult;
 import com.android.internal.telephony.IBooleanConsumer;
 import com.android.internal.telephony.ICallForwardingInfoCallback;
 import com.android.internal.telephony.IIntegerConsumer;
@@ -109,7 +109,6 @@ import com.android.internal.telephony.ISms;
 import com.android.internal.telephony.ISub;
 import com.android.internal.telephony.ITelephony;
 import com.android.internal.telephony.IUpdateAvailableNetworksCallback;
-import com.android.internal.telephony.OperatorInfo;
 import com.android.internal.telephony.PhoneConstants;
 import com.android.internal.telephony.RILConstants;
 import com.android.internal.telephony.SmsApplication;
@@ -120,12 +119,10 @@ import java.lang.annotation.RetentionPolicy;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
-import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Objects;
-import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.Executor;
 import java.util.function.Consumer;
@@ -7851,46 +7848,6 @@ public class TelephonyManager {
     }
 
     /**
-     * Perform a radio scan and return the list of available networks.
-     *
-     * <p>If this object has been created with {@link #createForSubscriptionId}, applies to the
-     * given subId. Otherwise, applies to {@link SubscriptionManager#getDefaultSubscriptionId()}
-     *
-     * <p> Note that this scan can take a long time (sometimes minutes) to happen.
-     *
-     * <p>Requires Permissions:
-     * {@link android.Manifest.permission#MODIFY_PHONE_STATE} or that the calling app has carrier
-     * privileges (see {@link #hasCarrierPrivileges})
-     * and {@link android.Manifest.permission#ACCESS_COARSE_LOCATION}.
-     *
-     * @return {@link CellNetworkScanResult} with the status
-     * {@link CellNetworkScanResult#STATUS_SUCCESS} and a list of
-     * {@link com.android.internal.telephony.OperatorInfo} if it's available. Otherwise, the failure
-     * caused will be included in the result.
-     *
-     * @hide
-     */
-    @RequiresPermission(allOf = {
-            android.Manifest.permission.MODIFY_PHONE_STATE,
-            Manifest.permission.ACCESS_COARSE_LOCATION
-    })
-    public CellNetworkScanResult getAvailableNetworks() {
-        try {
-            ITelephony telephony = getITelephony();
-            if (telephony != null) {
-                return telephony.getCellNetworkScanResults(getSubId(), getOpPackageName(),
-                        getAttributionTag());
-            }
-        } catch (RemoteException ex) {
-            Rlog.e(TAG, "getAvailableNetworks RemoteException", ex);
-        } catch (NullPointerException ex) {
-            Rlog.e(TAG, "getAvailableNetworks NPE", ex);
-        }
-        return new CellNetworkScanResult(
-                CellNetworkScanResult.STATUS_UNKNOWN_ERROR, null /* OperatorInfo */);
-    }
-
-    /**
      * Request a network scan.
      *
      * This method is asynchronous, so the network scan results will be returned by callback.
@@ -7973,9 +7930,7 @@ public class TelephonyManager {
     @RequiresPermission(android.Manifest.permission.MODIFY_PHONE_STATE)
     public boolean setNetworkSelectionModeManual(String operatorNumeric, boolean persistSelection) {
         return setNetworkSelectionModeManual(
-                new OperatorInfo(
-                        "" /* operatorAlphaLong */, "" /* operatorAlphaShort */, operatorNumeric),
-                persistSelection);
+                operatorNumeric, persistSelection, AccessNetworkType.UNKNOWN);
     }
 
     /**
@@ -8002,36 +7957,11 @@ public class TelephonyManager {
     @RequiresPermission(android.Manifest.permission.MODIFY_PHONE_STATE)
     public boolean setNetworkSelectionModeManual(@NonNull String operatorNumeric,
             boolean persistSelection, @AccessNetworkConstants.RadioAccessNetworkType int ran) {
-        return setNetworkSelectionModeManual(new OperatorInfo("" /* operatorAlphaLong */,
-                "" /* operatorAlphaShort */, operatorNumeric, ran), persistSelection);
-    }
-
-    /**
-     * Ask the radio to connect to the input network and change selection mode to manual.
-     *
-     * <p>If this object has been created with {@link #createForSubscriptionId}, applies to the
-     * given subId. Otherwise, applies to {@link SubscriptionManager#getDefaultSubscriptionId()}
-     *
-     * <p>Requires Permission:
-     * {@link android.Manifest.permission#MODIFY_PHONE_STATE MODIFY_PHONE_STATE} or that the calling
-     * app has carrier privileges (see {@link #hasCarrierPrivileges}).
-     *
-     * @param operatorInfo included the PLMN id, long name, short name of the operator to attach to.
-     * @param persistSelection whether the selection will persist until reboot. If true, only allows
-     * attaching to the selected PLMN until reboot; otherwise, attach to the chosen PLMN and resume
-     * normal network selection next time.
-     * @return {@code true} on success; {@code true} on any failure.
-     *
-     * @hide
-     */
-    @RequiresPermission(android.Manifest.permission.MODIFY_PHONE_STATE)
-    public boolean setNetworkSelectionModeManual(
-            OperatorInfo operatorInfo, boolean persistSelection) {
         try {
             ITelephony telephony = getITelephony();
             if (telephony != null) {
                 return telephony.setNetworkSelectionModeManual(
-                        getSubId(), operatorInfo, persistSelection);
+                        getSubId(), operatorNumeric, ran, persistSelection);
             }
         } catch (RemoteException ex) {
             Rlog.e(TAG, "setNetworkSelectionModeManual RemoteException", ex);

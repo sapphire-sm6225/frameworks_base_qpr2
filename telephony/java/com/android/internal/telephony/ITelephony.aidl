@@ -68,7 +68,6 @@ import com.android.internal.telephony.IBooleanConsumer;
 import com.android.internal.telephony.ICallForwardingInfoCallback;
 import com.android.internal.telephony.IIntegerConsumer;
 import com.android.internal.telephony.INumberVerificationCallback;
-import com.android.internal.telephony.OperatorInfo;
 
 import java.util.List;
 import java.util.Map;
@@ -893,17 +892,6 @@ interface ITelephony {
     void setNetworkSelectionModeAutomatic(int subId);
 
     /**
-     * Perform a radio scan and return the list of avialble networks.
-     *
-     * @param subId the id of the subscription.
-     * @param callingPackage the calling package
-     * @param callingFeatureId The feature in the package
-     * @return CellNetworkScanResult containing status of scan and networks.
-     */
-    CellNetworkScanResult getCellNetworkScanResults(int subId, String callingPackage,
-            String callingFeatureId);
-
-    /**
      * Perform a radio network scan and return the id of this scan.
      *
      * @param subId the id of the subscription.
@@ -937,7 +925,7 @@ interface ITelephony {
      * @return {@code true} on success; {@code true} on any failure.
      */
     boolean setNetworkSelectionModeManual(
-            int subId, in OperatorInfo operatorInfo, boolean persisSelection);
+            int subId, in String plmnId, int optionalRan, boolean persistSelection);
 
     /**
      * Get the allowed network types that store in the telephony provider.
