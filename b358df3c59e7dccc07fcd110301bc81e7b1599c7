@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fcad970a_390f4620",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 7456,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-22T08:22:20Z",
+      "side": 1,
+      "message": "go/avoidwe (fine to update in an followup, if at all)",
+      "range": {
+        "startLine": 7456,
+        "startChar": 18,
+        "endLine": 7456,
+        "endChar": 20
+      },
+      "revId": "b358df3c59e7dccc07fcd110301bc81e7b1599c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d41ca608_1a0aaef0",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 7460,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-22T08:22:20Z",
+      "side": 1,
+      "message": "I don\u0027t think this is correct. Factories need to know what happens which each request sent to them. What this means for multilayer requests is, here they need to handle both the old and new request. I think it\u0027s as simple as doing l.7462~64 for both old and new request, unless they are the same.\n\nE.g. a multilayer NRI has req RA and req RB, and some network NA satisfies RA with score SA. Consider the following scenarios :\n\n• NA disconnects, and NB satisfies RA it its stead. Or, NA is outscored by NB on RA.\n  → We need to update the score for RA to SB.\n• NA disconnects, and NB satisfies RB\n  → We need to update the score of RA to 0, and the score of RB to SB\n• NA disconnects, and no network satisfies NB\n  → We need to update the score of RA to 0.\n\nConversely, if initially some network NB satisfies RB with score SB and then :\n• NB disconnects.\n → We need to update the score of RB to 0.\n• NA connects and satisfies RB with a better score than SB.\n → We need to update RB with score SA.\n• NA connects and satisfies RA.\n → We need to update RA with score SA, and RB with score 0.\n\nI think code like :\n\n  sendUpdatedScoreToFactories(reqToSend, event.mOldNetworkRequest);\n  if (event.mOldNetworkRequest !\u003d event.mNewNetworkRequets) {\n    sendUpdatedScoreToFactories(reqToSend, event.mNewNetwork);\n  }\n\n...will behave as I described above.\n\nThis leaves us in a place where we only update the factories with the *requests* that need to be satisfied, ignoring listens. Arguably this is the best behavior but it\u0027s a bit complex to understand, even if the code is not too hard. Hopefully I have a refactoring coming up very soon that will remove this code and replace it with something much easier to understand.",
+      "range": {
+        "startLine": 7460,
+        "startChar": 33,
+        "endLine": 7460,
+        "endChar": 42
+      },
+      "revId": "b358df3c59e7dccc07fcd110301bc81e7b1599c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
