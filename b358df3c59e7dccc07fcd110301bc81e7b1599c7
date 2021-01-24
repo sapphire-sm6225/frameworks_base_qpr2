@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "09bc9b35_950ba0d2",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 7456,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-24T01:53:58Z",
+      "side": 1,
+      "message": "Done. I actually removed this comment altogether based off of your other comments on this patch.",
+      "parentUuid": "fcad970a_390f4620",
+      "range": {
+        "startLine": 7456,
+        "startChar": 18,
+        "endLine": 7456,
+        "endChar": 20
+      },
+      "revId": "b358df3c59e7dccc07fcd110301bc81e7b1599c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d41ca608_1a0aaef0",
@@ -61,6 +85,30 @@
       "side": 1,
       "message": "Sorry the behavior I described above is actually incorrect. We want :\n\nInitially a multilayer NRI has req RA and req RB, and some network NA satisfies RA with score SA and then :\n• NA disconnects, and NB satisfies RA it its stead. Or, NA is outscored by NB on RA.\n → We need to update the score for RA to SB.\n• NA disconnects, and NB satisfies RB\n  → We need to update the score of RA to 0, and the score of RB to SB\n• NA disconnects, and no network satisfies NB\n  → We need to update the score of RA to 0, and the score of SB to 0 (because the factory didn\u0027t know about RB).\nConversely, if initially some network NB satisfies RB with score SB and then :\n• NB disconnects.\n → We need to update the score of RB to 0.\n• NA connects and satisfies RB with a better score than SB.\n → We need to update RB with score SA.\n• NA connects and satisfies RA.\n → We need to update RA with score SA, and to *withdraw* request RB (NetworkProviderInfo#cancelRequest).\n\nSo the code above doesn\u0027t work – it will never withdraw the request. We actually need to know which of these is the highest ranking :/",
       "parentUuid": "d41ca608_1a0aaef0",
+      "range": {
+        "startLine": 7460,
+        "startChar": 33,
+        "endLine": 7460,
+        "endChar": 42
+      },
+      "revId": "b358df3c59e7dccc07fcd110301bc81e7b1599c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09a885a2_360fd277",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 7460,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-24T01:53:58Z",
+      "side": 1,
+      "message": "Thanks Jean for the detailed write-up.\n\nI updated the latest patch to handle the above scenarios and it isn\u0027t too terribly complex. That said, the one item I didn\u0027t include was the NetworkProviderInfo#cancelRequest. Do you think we still need that based off of the latest patch?\n\nAlso, on a positive note, the unit tests I am working on currently seem to have caught whatever issues we\u0027ve been fixing for sending request to factories. Reason being, one of the tests was failing on something which is now fixed after the latest round of patches. This gives me increased confidence in the direction we\u0027re going.",
+      "parentUuid": "67d8d938_dec9d7d0",
       "range": {
         "startLine": 7460,
         "startChar": 33,
