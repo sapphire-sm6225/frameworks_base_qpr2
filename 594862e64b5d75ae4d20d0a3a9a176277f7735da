@@ -80,6 +80,30 @@
       },
       "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe4bed25_6c3cc171",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 950,
+      "author": {
+        "id": 1594916
+      },
+      "writtenOn": "2021-01-25T07:29:48Z",
+      "side": 1,
+      "message": "Agreed, we are currently only considering 0x80 in this gerrit. Are you working on getting your\npatch merged?",
+      "parentUuid": "a5c04901_645f9e11",
+      "range": {
+        "startLine": 950,
+        "startChar": 8,
+        "endLine": 950,
+        "endChar": 11
+      },
+      "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
