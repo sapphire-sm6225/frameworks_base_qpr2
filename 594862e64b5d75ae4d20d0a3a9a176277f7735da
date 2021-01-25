@@ -104,6 +104,30 @@
       },
       "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34cf42c5_aefd60b3",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 950,
+      "author": {
+        "id": 1501760
+      },
+      "writtenOn": "2021-01-25T09:23:07Z",
+      "side": 1,
+      "message": "Yes, I\u0027m working on it. So.. I added Bug information, 23044962, to my patch. Even if google engineers don\u0027t allow my patch is merged, please consider other case except 0x80.",
+      "parentUuid": "fe4bed25_6c3cc171",
+      "range": {
+        "startLine": 950,
+        "startChar": 8,
+        "endLine": 950,
+        "endChar": 11
+      },
+      "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
