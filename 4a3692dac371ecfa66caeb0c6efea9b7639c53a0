@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbcc526d_09477c29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-26T07:54:06Z",
+      "side": 1,
+      "message": "+2 after the bug is fixed",
+      "revId": "4a3692dac371ecfa66caeb0c6efea9b7639c53a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fcd19102_7fb7750c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1077,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-26T07:54:06Z",
+      "side": 1,
+      "message": "Let\u0027s create and register the object after the legacy activity tracker is called (otherwise you might NPE in the callback)",
+      "range": {
+        "startLine": 1077,
+        "startChar": 12,
+        "endLine": 1077,
+        "endChar": 66
+      },
+      "revId": "4a3692dac371ecfa66caeb0c6efea9b7639c53a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
