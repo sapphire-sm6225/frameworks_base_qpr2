@@ -141,6 +141,30 @@
       },
       "revId": "b358df3c59e7dccc07fcd110301bc81e7b1599c7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8f9c74c3_706ef691",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 7460,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-01-26T21:23:12Z",
+      "side": 1,
+      "message": "Ok cool, thank you for confirming about NetworkProviderInfo#cancelRequest. I included that as part of this flow. \n\nSending cancellations for all the lower priority requests was straightforward. Let me know if this works. I think the alternative sounds intriguing, however introduces a lot of uncertainty due to the nature of the change so let\u0027s see if we can avoid that if possible. Thanks!",
+      "parentUuid": "99062a24_224c5103",
+      "range": {
+        "startLine": 7460,
+        "startChar": 33,
+        "endLine": 7460,
+        "endChar": 42
+      },
+      "revId": "b358df3c59e7dccc07fcd110301bc81e7b1599c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
