@@ -117,6 +117,30 @@
       },
       "revId": "b358df3c59e7dccc07fcd110301bc81e7b1599c7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99062a24_224c5103",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 7460,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-01-26T13:10:24Z",
+      "side": 1,
+      "message": "I like how clever and simple your new solution is, but I don\u0027t think it\u0027s possible to make this work if you don\u0027t call #cancelRequest.\n\nFactories will try to bring up a network to satisfy any outstanding request. If a request is outscored by a layer above it, but we don\u0027t cancel it with the factories, the factories will continue to try bringing up a network to satisfy it. Unfortunately, that network will never in fact satisfy any request, and be torn down immediately, but factories will bring it up again.\n\nIn fact, I believe the same reasoning will in fact happen to listens. So we probably need to have that behavior where we save power but take more time to reconnect, which makes it even harder ; when sending the updated scores, we in fact do need to consider whether a LISTEN on top of it is satisfied. This is because the behavior is to tear down any network that doesn\u0027t satisfy any NRI.\n\n\nNow, wn alternative we could have would be to always send all requests to factories, and to modify unneeded() so that it keeps any network that satisfies any REQUEST-typed layer of an NRI. However that would mean we\u0027d have to rank all requests individually, independently of the NRIs, and to decide the satisfiers of the NRIs separately. Maybe that is easier to achieve ?",
+      "parentUuid": "09a885a2_360fd277",
+      "range": {
+        "startLine": 7460,
+        "startChar": 33,
+        "endLine": 7460,
+        "endChar": 42
+      },
+      "revId": "b358df3c59e7dccc07fcd110301bc81e7b1599c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
