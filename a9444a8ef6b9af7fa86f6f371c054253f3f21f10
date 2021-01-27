@@ -22,6 +22,30 @@
       },
       "revId": "a9444a8ef6b9af7fa86f6f371c054253f3f21f10",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "91f42e19_e4c7c510",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsEcbmImplBase.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2021-01-27T20:18:09Z",
+      "side": 1,
+      "message": "Listener should not change between \"listener !\u003d null\" and \"listener.enteredECBM\" check, since it is being set as a temp variable in the above synchronized block",
+      "parentUuid": "8943b5e1_078af33b",
+      "range": {
+        "startLine": 96,
+        "startChar": 15,
+        "endLine": 96,
+        "endChar": 24
+      },
+      "revId": "a9444a8ef6b9af7fa86f6f371c054253f3f21f10",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
