@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8943b5e1_078af33b",
+        "filename": "telephony/java/android/telephony/ims/stub/ImsEcbmImplBase.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1087703
+      },
+      "writtenOn": "2021-01-27T20:13:18Z",
+      "side": 1,
+      "message": "should this be in the synchronized block as well? if setListener gets called with null, this\u0027ll trigger a NPE when you call enteredECBM",
+      "range": {
+        "startLine": 96,
+        "startChar": 15,
+        "endLine": 96,
+        "endChar": 24
+      },
+      "revId": "a9444a8ef6b9af7fa86f6f371c054253f3f21f10",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
