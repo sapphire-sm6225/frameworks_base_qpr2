@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "436eae83_0b38b06a",
+        "filename": "tests/net/integration/util/com/android/server/NetworkAgentWrapper.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-01-28T16:06:24Z",
+      "side": 1,
+      "message": "Why do you need to set the subscriber ID in the NAC if it\u0027s already in the NetworkCapabilities? Don\u0027t we want to delete the subscriber ID from the NAC anyway?",
+      "range": {
+        "startLine": 136,
+        "startChar": 28,
+        "endLine": 136,
+        "endChar": 58
+      },
+      "revId": "7b80038965a8b13d2d7616e1bf045cfc04498f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ef9c5fe_893d07c0",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 695,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-01-28T16:06:24Z",
+      "side": 1,
+      "message": "I don\u0027t think it\u0027s reasonable for all the networks in this entire test to have the same IMSI. If you do want to hardcode a single test IMSI for the whole test, we should at least make sure that only cellular networks have it and non-cellular networks don\u0027t. That way we can cover both cases. Easiest for now would be to hardcode it into the TestNetworkAgentWrapper or NetworkAgentWrapper constructors only for cell networks.",
+      "range": {
+        "startLine": 695,
+        "startChar": 36,
+        "endLine": 695,
+        "endChar": 45
+      },
+      "revId": "7b80038965a8b13d2d7616e1bf045cfc04498f64",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
