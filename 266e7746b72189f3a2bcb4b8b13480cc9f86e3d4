@@ -22,6 +22,30 @@
       },
       "revId": "266e7746b72189f3a2bcb4b8b13480cc9f86e3d4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "119da590_c7720243",
+        "filename": "core/java/android/net/Network.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-01-28T04:38:16Z",
+      "side": 1,
+      "message": "I update it based on our latest discussion. The design is quite similar to the first patch except the fd is closed in the patchset 4.",
+      "parentUuid": "63cbdc33_e289721f",
+      "range": {
+        "startLine": 384,
+        "startChar": 19,
+        "endLine": 384,
+        "endChar": 66
+      },
+      "revId": "266e7746b72189f3a2bcb4b8b13480cc9f86e3d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
