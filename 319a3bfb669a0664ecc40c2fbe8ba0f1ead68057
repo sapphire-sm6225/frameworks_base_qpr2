@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6688139_86046731",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-28T19:26:31Z",
+      "side": 1,
+      "message": "Nit: First paragraph should be one line.\n\nPerhaps \"Queries the underlying network policy for a network with the given parameters\"",
+      "range": {
+        "startLine": 227,
+        "startChar": 7,
+        "endLine": 228,
+        "endChar": 55
+      },
+      "revId": "319a3bfb669a0664ecc40c2fbe8ba0f1ead68057",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
