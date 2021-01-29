@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1a5ca3ee_3c97ce29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-01-29T07:58:34Z",
+      "side": 1,
+      "message": "Feel free to change javadoc in API exposing CL",
+      "revId": "7de2e8443cd2aa050e5ac6a945396cddc7c09005",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
