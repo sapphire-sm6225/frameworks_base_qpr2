@@ -1,0 +1,246 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007728271",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1566052?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1338f77d_b1de69f6",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3049,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-29T08:08:54Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 3049,
+        "startChar": 0,
+        "endLine": 3049,
+        "endChar": 102
+      },
+      "revId": "c7408a3626a48309b4ecbfe3015bd87185c18c68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007728271",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1566052?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "d556f58c_d5446efb",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7593,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-29T08:08:54Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 7593,
+        "startChar": 0,
+        "endLine": 7593,
+        "endChar": 106
+      },
+      "revId": "c7408a3626a48309b4ecbfe3015bd87185c18c68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007728271",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1566052?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "72401b75_b86160f7",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7659,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-29T08:08:54Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 7659,
+        "startChar": 0,
+        "endLine": 7659,
+        "endChar": 114
+      },
+      "revId": "c7408a3626a48309b4ecbfe3015bd87185c18c68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007728276",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1566052?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "d31f4bf1_89fbfa15",
+          "description": "Change to \"services/core/java/com/android/server/audio/AudioService.java\"",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/audio/AudioService.java",
+              "range": {
+                "startLine": 7682,
+                "startChar": 76,
+                "endLine": 7682,
+                "endChar": 83
+              },
+              "replacement": "enabled"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "21a544de_10ca03e6",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7682,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-29T08:08:54Z",
+      "side": 1,
+      "message": "Common typo found: \"enalbed\" -- should it be \"enabled\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 7682,
+        "startChar": 76,
+        "endLine": 7682,
+        "endChar": 83
+      },
+      "revId": "c7408a3626a48309b4ecbfe3015bd87185c18c68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007728271",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1566052?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "23d13524_c5f2dcb8",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7682,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-29T08:08:54Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 7682,
+        "startChar": 0,
+        "endLine": 7682,
+        "endChar": 101
+      },
+      "revId": "c7408a3626a48309b4ecbfe3015bd87185c18c68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007728271",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1566052?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c69afa1e_72dee7af",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7687,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-29T08:08:54Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 7687,
+        "startChar": 0,
+        "endLine": 7687,
+        "endChar": 101
+      },
+      "revId": "c7408a3626a48309b4ecbfe3015bd87185c18c68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007728276",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1566052?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "9cf4043d_f234f363",
+          "description": "Change to \"services/core/java/com/android/server/audio/AudioService.java\"",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/audio/AudioService.java",
+              "range": {
+                "startLine": 7733,
+                "startChar": 59,
+                "endLine": 7733,
+                "endChar": 65
+              },
+              "replacement": "support"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "77a81684_b3fc45a0",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7733,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-29T08:08:54Z",
+      "side": 1,
+      "message": "Common typo found: \"suport\" -- should it be \"support\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 7733,
+        "startChar": 59,
+        "endLine": 7733,
+        "endChar": 65
+      },
+      "revId": "c7408a3626a48309b4ecbfe3015bd87185c18c68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007728271",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1566052?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "04c7ae86_b4e2a486",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7755,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-01-29T08:08:54Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 7755,
+        "startChar": 0,
+        "endLine": 7755,
+        "endChar": 125
+      },
+      "revId": "c7408a3626a48309b4ecbfe3015bd87185c18c68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
