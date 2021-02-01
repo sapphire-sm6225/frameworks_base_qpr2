@@ -1,0 +1,183 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2e5bce1_98db8daf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-01T07:37:58Z",
+      "side": 1,
+      "message": "LGTM assuming comments addressed.",
+      "revId": "75a742658c88b9c8a9d9c748fcf937efaf68ffd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ba07c85_5f9016c2",
+        "filename": "core/java/android/app/SystemServiceRegistry.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1299,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-01T07:37:58Z",
+      "side": 1,
+      "message": "Is there a reason you moved this here instead of leaving it where it is around line 394?\n\nToday, any time a system component (or apps? can apps be running at this time?) that calls getSystemService() on any one of the services registered in the ~900 lines between there and gets non-null is guaranteed to see a non-null ConnectivityManager. That CL removes that guarantee.\n\nI suppose you could say that any component relying on that guarantee is by definition buggy because it\u0027s dependent on implementation details, and should instead block or do whatever else until all its dependencies are available.",
+      "range": {
+        "startLine": 1299,
+        "startChar": 12,
+        "endLine": 1299,
+        "endChar": 71
+      },
+      "revId": "75a742658c88b9c8a9d9c748fcf937efaf68ffd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1db3aaea_93c48eb0",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityFrameworkInitializer.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-01T07:37:58Z",
+      "side": 1,
+      "message": "2021?",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "75a742658c88b9c8a9d9c748fcf937efaf68ffd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cb768afd_ce931e82",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityFrameworkInitializer.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-01T07:37:58Z",
+      "side": 1,
+      "message": "Why @SystemApi and not @SystemApi(client\u003dMODULE_LIBRARIES) or even @SystemApi(client\u003dSYSTEM_SERVER)?",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 10
+      },
+      "revId": "75a742658c88b9c8a9d9c748fcf937efaf68ffd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c79d0bc1_f1c27d74",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityFrameworkInitializer.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-01T07:37:58Z",
+      "side": 1,
+      "message": "Nit: does it really? How does the code know whether it\u0027s being called by SystemServiceRegistry?",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 37
+      },
+      "revId": "75a742658c88b9c8a9d9c748fcf937efaf68ffd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b06dac8_3b32c3a7",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityFrameworkInitializer.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-01T07:37:58Z",
+      "side": 1,
+      "message": "This is going to move out of this JAR, right? Can you add a TODO to do that?",
+      "range": {
+        "startLine": 50,
+        "startChar": 0,
+        "endLine": 51,
+        "endChar": 47
+      },
+      "revId": "75a742658c88b9c8a9d9c748fcf937efaf68ffd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "03ccaaca_059b65c7",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityFrameworkInitializer.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-01T07:37:58Z",
+      "side": 1,
+      "message": "\u003e Prefer to use context.getSystemService(ConnectivityManager.class) instead to avoid the cast.\n\nIs this something that can be fixed here? I assume so, since the registerContextAwareService(Context.CONNECTIVITY_SERVICE, ...) in line 41 will have already populated SystemServiceRegistry.SYSTEM_SERVICE_NAMES?",
+      "parentUuid": "12ac8ebf_d764b57b",
+      "range": {
+        "startLine": 54,
+        "startChar": 51,
+        "endLine": 54,
+        "endChar": 98
+      },
+      "revId": "75a742658c88b9c8a9d9c748fcf937efaf68ffd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e471691d_ba6438c3",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4832,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-01T07:37:58Z",
+      "side": 1,
+      "message": "Any reason this throws IllegalStateException instead of the ServiceNotFoundException that (I think) it used to throw? I don\u0027t think this matters to much since this is not an app-visible service.",
+      "range": {
+        "startLine": 4832,
+        "startChar": 12,
+        "endLine": 4832,
+        "endChar": 46
+      },
+      "revId": "75a742658c88b9c8a9d9c748fcf937efaf68ffd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
