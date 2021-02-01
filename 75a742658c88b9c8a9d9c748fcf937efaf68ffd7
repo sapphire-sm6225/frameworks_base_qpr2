@@ -65,6 +65,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "55e58bfa_98ed302b",
+        "filename": "core/java/android/app/SystemServiceRegistry.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1299,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-01T08:34:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "ca20136e_c9e48e50",
+      "range": {
+        "startLine": 1299,
+        "startChar": 12,
+        "endLine": 1299,
+        "endChar": 71
+      },
+      "revId": "75a742658c88b9c8a9d9c748fcf937efaf68ffd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1db3aaea_93c48eb0",
@@ -338,6 +362,30 @@
       "side": 1,
       "message": "Looking at it now, I think it makes more sense to use IllegalStateException for this call: startOrGetTestNetworkService throwing could throw for reasons other than the service not being found, so ServiceNotFoundException would be confusing.",
       "parentUuid": "e471691d_ba6438c3",
+      "range": {
+        "startLine": 4832,
+        "startChar": 12,
+        "endLine": 4832,
+        "endChar": 46
+      },
+      "revId": "75a742658c88b9c8a9d9c748fcf937efaf68ffd7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf02bfeb_c79b3113",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 4832,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-01T08:34:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "d637b236_dc35c469",
       "range": {
         "startLine": 4832,
         "startChar": 12,
