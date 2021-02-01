@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51b1272c_0b3e8f49",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 883,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-01T08:18:12Z",
+      "side": 1,
+      "message": "Don\u0027t you need to perform any actual networking here? For example, shouldn\u0027t this code change the output mark on the IPSec SA?",
+      "range": {
+        "startLine": 883,
+        "startChar": 12,
+        "endLine": 883,
+        "endChar": 51
+      },
+      "revId": "d9c243933463d193be1a9fd29d8bf06baf032179",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c220a33_a99442ef",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 1459,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-01T08:18:12Z",
+      "side": 1,
+      "message": "What protects against this being an invalid value?\n- I don\u0027t see any check for null, and this is marked @NonNull in the API surface; the two should be consistent.\n- I don\u0027t see any check that the network exists, or is valid, or even that the network is not the network being exposed by this tunnel.",
+      "range": {
+        "startLine": 1459,
+        "startChar": 49,
+        "endLine": 1459,
+        "endChar": 66
+      },
+      "revId": "d9c243933463d193be1a9fd29d8bf06baf032179",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
