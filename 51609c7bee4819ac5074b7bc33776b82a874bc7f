@@ -541,6 +541,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ea3e148_8f77f947",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-02T01:21:49Z",
+      "side": 1,
+      "message": "v4 or v6 does not matter. Making this test parameterized does not hurt and can give us better coverage.",
+      "parentUuid": "d2e41e1e_cdf921fc",
+      "range": {
+        "startLine": 82,
+        "startChar": 5,
+        "endLine": 82,
+        "endChar": 18
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ecd51f5f_36126f47",
@@ -578,6 +602,30 @@
       "side": 1,
       "message": "Added a test for invalid resource ID.\nI tried to write a test for a BAD_PACKAGE that does not have the permission, but the test did not fail as expected. I think that is due to the lack of the appropriate AppOp in AOSP/master, which also cause us to @Ignore testAddTunnelFailsForBadPackageName",
       "parentUuid": "ecd51f5f_36126f47",
+      "range": {
+        "startLine": 682,
+        "startChar": 16,
+        "endLine": 682,
+        "endChar": 47
+      },
+      "revId": "51609c7bee4819ac5074b7bc33776b82a874bc7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3c617d3_5cede75f",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 682,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-02T01:21:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6fa4c59_e4b740a3",
       "range": {
         "startLine": 682,
         "startChar": 16,
