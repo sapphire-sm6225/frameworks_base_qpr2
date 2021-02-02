@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba118ff6_528efa4b",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 883,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-02T02:31:48Z",
+      "side": 1,
+      "message": "When we apply the IpSecTransform to the tunnel interface we will update the output mark to the new underlying network.",
+      "parentUuid": "51b1272c_0b3e8f49",
+      "range": {
+        "startLine": 883,
+        "startChar": 12,
+        "endLine": 883,
+        "endChar": 51
+      },
+      "revId": "d9c243933463d193be1a9fd29d8bf06baf032179",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8c220a33_a99442ef",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-02-01T08:18:12Z",
       "side": 1,
       "message": "What protects against this being an invalid value?\n- I don\u0027t see any check for null, and this is marked @NonNull in the API surface; the two should be consistent.\n- I don\u0027t see any check that the network exists, or is valid, or even that the network is not the network being exposed by this tunnel.",
+      "range": {
+        "startLine": 1459,
+        "startChar": 49,
+        "endLine": 1459,
+        "endChar": 66
+      },
+      "revId": "d9c243933463d193be1a9fd29d8bf06baf032179",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e5c7a9f_8d793b43",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 1459,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-02T02:31:48Z",
+      "side": 1,
+      "message": "Added a check for @NonNull, and a check that ensure the underlying network is not the network exposed by the tunnel.\n\nAs for checking the network exists or valid, I noticed there was a same discussion in b/72316676 and aosp/645430 about validating the underlying network when creating the ipsec tunnel interface and our decision was this check is unnecessary. Do we want to revisit that?",
+      "parentUuid": "8c220a33_a99442ef",
       "range": {
         "startLine": 1459,
         "startChar": 49,
