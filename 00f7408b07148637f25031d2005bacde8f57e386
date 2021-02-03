@@ -16,6 +16,24 @@
       "message": "Friendly ping!",
       "revId": "00f7408b07148637f25031d2005bacde8f57e386",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4291a1de_d10a06dd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2021-02-03T23:15:10Z",
+      "side": 1,
+      "message": "Missed this one. Sorry about the delay.",
+      "parentUuid": "f511642d_7865fbf4",
+      "revId": "00f7408b07148637f25031d2005bacde8f57e386",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
