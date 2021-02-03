@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f72f51a8_7fef3abe",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 12
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2021-02-03T15:33:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1aeb8781_81c66d0b",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 5
+      },
+      "revId": "fcb1e6f5af48bc339be183cc83f2710b5b79a1ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "74aad645_eaae58da",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0b51d61_41ffa00a",
+        "filename": "media/java/android/media/AudioSystem.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1452,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2021-02-03T15:33:29Z",
+      "side": 1,
+      "message": "Nope, not intentional, fixed. Done",
+      "parentUuid": "74aad645_eaae58da",
+      "range": {
+        "startLine": 1452,
+        "startChar": 19,
+        "endLine": 1452,
+        "endChar": 20
+      },
+      "revId": "fcb1e6f5af48bc339be183cc83f2710b5b79a1ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b7f22853_f8e20416",
@@ -60,6 +108,30 @@
       "writtenOn": "2020-11-30T14:39:38Z",
       "side": 1,
       "message": "ERROR",
+      "range": {
+        "startLine": 1467,
+        "startChar": 19,
+        "endLine": 1467,
+        "endChar": 20
+      },
+      "revId": "fcb1e6f5af48bc339be183cc83f2710b5b79a1ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a127f740_2aa34d52",
+        "filename": "media/java/android/media/AudioSystem.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1467,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2021-02-03T15:33:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b7f22853_f8e20416",
       "range": {
         "startLine": 1467,
         "startChar": 19,
