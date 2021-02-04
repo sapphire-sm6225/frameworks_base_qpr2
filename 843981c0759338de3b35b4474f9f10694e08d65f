@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c5af9e76_b4571963",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1673,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-02-04T01:16:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "23276082_0bcb67e6",
+      "range": {
+        "startLine": 1670,
+        "startChar": 0,
+        "endLine": 1673,
+        "endChar": 60
+      },
+      "revId": "843981c0759338de3b35b4474f9f10694e08d65f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "040648df_cc8efb75",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-02-03T04:01:56Z",
       "side": 1,
       "message": "We\u0027ll need this to be the default network applying to the owner of the NAI. You can know that because it\u0027s in the ownerUid field in NetworkCapabilities which are stashed in the nai.\n\nand call this in l.5055 :\n\n  underlyingNetworksOrDefault(nai.networkCapabilities.ownerUid, nai.declaredUN)",
+      "range": {
+        "startLine": 5042,
+        "startChar": 50,
+        "endLine": 5042,
+        "endChar": 68
+      },
+      "revId": "843981c0759338de3b35b4474f9f10694e08d65f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8fdd23e5_50b7515c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 5042,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-02-04T01:16:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "040648df_cc8efb75",
       "range": {
         "startLine": 5042,
         "startChar": 50,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "213873f1_b7ef1e12",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 6239,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-02-04T01:16:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "008638cd_4199e1f9",
+      "range": {
+        "startLine": 6239,
+        "startChar": 22,
+        "endLine": 6239,
+        "endChar": 32
+      },
+      "revId": "843981c0759338de3b35b4474f9f10694e08d65f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c21fe9a2_6d10c50c",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-02-03T04:01:56Z",
       "side": 1,
       "message": "As we spoke, please make sure to survey all uses of getFallbackNetwork to make sure they don\u0027t have to be replaced with a call to getDefaultNetwork(uid)",
+      "range": {
+        "startLine": 6268,
+        "startChar": 22,
+        "endLine": 6268,
+        "endChar": 40
+      },
+      "revId": "843981c0759338de3b35b4474f9f10694e08d65f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b11ba41_e046610c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 6268,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-02-04T01:16:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c21fe9a2_6d10c50c",
       "range": {
         "startLine": 6268,
         "startChar": 22,
