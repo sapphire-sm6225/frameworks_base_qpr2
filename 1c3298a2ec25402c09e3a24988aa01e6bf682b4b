@@ -1,0 +1,47 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000007900032",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1575891?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "88a979d6_0ee56c6d",
+          "description": "Change to \"core/java/com/android/internal/os/ZygoteInit.java\"",
+          "replacements": [
+            {
+              "path": "core/java/com/android/internal/os/ZygoteInit.java",
+              "range": {
+                "startLine": 796,
+                "startChar": 16,
+                "endLine": 796,
+                "endChar": 21
+              },
+              "replacement": " */"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "56d83aa5_96723544",
+        "filename": "core/java/com/android/internal/os/ZygoteInit.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 796,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-02-04T17:41:56Z",
+      "side": 1,
+      "message": "Common typo found: \" * */\" -- should it be \" */\"?\nMalformatted comment.\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 796,
+        "startChar": 16,
+        "endLine": 796,
+        "endChar": 21
+      },
+      "revId": "1c3298a2ec25402c09e3a24988aa01e6bf682b4b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
