@@ -18,7 +18,9 @@ package android.net.vcn;
 import static java.util.Objects.requireNonNull;
 
 import android.annotation.NonNull;
+import android.annotation.Nullable;
 import android.annotation.RequiresPermission;
+import android.annotation.SystemApi;
 import android.annotation.SystemService;
 import android.content.Context;
 import android.net.LinkProperties;
@@ -65,6 +67,7 @@ import java.util.concurrent.Executor;
  *
  * @hide
  */
+@SystemApi
 @SystemService(Context.VCN_MANAGEMENT_SERVICE)
 public class VcnManager {
     @NonNull private static final String TAG = VcnManager.class.getSimpleName();
@@ -162,19 +165,20 @@ public class VcnManager {
         }
     }
 
-    // TODO: make VcnUnderlyingNetworkPolicyListener @SystemApi
     /**
      * VcnUnderlyingNetworkPolicyListener is the interface through which internal system components
      * can register to receive updates for VCN-underlying Network policies from the System Server.
      *
      * @hide
      */
+    @SystemApi
     public interface VcnUnderlyingNetworkPolicyListener {
         /**
          * Notifies the implementation that the VCN's underlying Network policy has changed.
          *
-         * <p>After receiving this callback, implementations MUST poll VcnManager for the updated
-         * VcnUnderlyingNetworkPolicy via VcnManager#getUnderlyingNetworkPolicy.
+         * <p>After receiving this callback, implementations MUST poll VcnManager for the Network's
+         * current {@link NetworkCapabilities} via {@link
+         * VcnManager#getMergedCapabilitiesOrTearDown(NetworkCapabilities, LinkProperties)}.
          */
         void onPolicyChanged();
     }
@@ -190,6 +194,7 @@ public class VcnManager {
      *     already registered
      * @hide
      */
+    @SystemApi
     @RequiresPermission(android.Manifest.permission.NETWORK_FACTORY)
     public void addVcnUnderlyingNetworkPolicyListener(
             @NonNull Executor executor, @NonNull VcnUnderlyingNetworkPolicyListener listener) {
@@ -219,6 +224,7 @@ public class VcnManager {
      * @param listener the VcnUnderlyingNetworkPolicyListener that will be removed
      * @hide
      */
+    @SystemApi
     public void removeVcnUnderlyingNetworkPolicyListener(
             @NonNull VcnUnderlyingNetworkPolicyListener listener) {
         requireNonNull(listener, "listener must not be null");
@@ -237,31 +243,37 @@ public class VcnManager {
     }
 
     /**
-     * Queries the underlying network policy for a network with the given parameters.
+     * Gets the merged NetworkCapabilities for a Network with the given parameters.
+     *
+     * <p>If VcnManagementService is not able to provide merged NetworkCapabilities for the Network
+     * (based on the given parameters), a teardown of the Network is requested. This is indicated by
+     * a {@code null} return value.
      *
      * <p>Prior to a new NetworkAgent being registered, or upon notification that Carrier VCN policy
      * may have changed via {@link VcnUnderlyingNetworkPolicyListener#onPolicyChanged()}, a Network
-     * Provider MUST poll for the updated Network policy based on that Network's capabilities and
-     * properties.
+     * Provider MUST poll for the updated NetworkCapabilities based on that Network's capabilities
+     * and properties.
      *
      * @param networkCapabilities the NetworkCapabilities to be used in determining the Network
      *     policy for this Network.
      * @param linkProperties the LinkProperties to be used in determining the Network policy for
      *     this Network.
      * @throws SecurityException if the caller does not have permission NETWORK_FACTORY
-     * @return the VcnUnderlyingNetworkPolicy to be used for this Network.
+     * @return the NetworkCapabilities to be used for this Network, or {@code null} if Network
+     *     teardown is requested
      * @hide
      */
-    @NonNull
+    @SystemApi
+    @Nullable
     @RequiresPermission(android.Manifest.permission.NETWORK_FACTORY)
-    public VcnUnderlyingNetworkPolicy getUnderlyingNetworkPolicy(
+    public NetworkCapabilities getMergedCapabilitiesOrTearDown(
             @NonNull NetworkCapabilities networkCapabilities,
             @NonNull LinkProperties linkProperties) {
         requireNonNull(networkCapabilities, "networkCapabilities must not be null");
         requireNonNull(linkProperties, "linkProperties must not be null");
 
         try {
-            return mService.getUnderlyingNetworkPolicy(networkCapabilities, linkProperties);
+            return mService.getMergedCapabilitiesOrTearDown(networkCapabilities, linkProperties);
         } catch (RemoteException e) {
             throw e.rethrowFromSystemServer();
         }
@@ -273,7 +285,8 @@ public class VcnManager {
      *
      * @hide
      */
-    private static class VcnUnderlyingNetworkPolicyListenerBinder
+    @VisibleForTesting(visibility = Visibility.PRIVATE)
+    public static class VcnUnderlyingNetworkPolicyListenerBinder
             extends IVcnUnderlyingNetworkPolicyListener.Stub {
         @NonNull private final Executor mExecutor;
         @NonNull private final VcnUnderlyingNetworkPolicyListener mListener;

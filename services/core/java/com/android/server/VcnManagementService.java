@@ -22,6 +22,7 @@ import static com.android.server.vcn.TelephonySubscriptionTracker.TelephonySubsc
 import static java.util.Objects.requireNonNull;
 
 import android.annotation.NonNull;
+import android.annotation.Nullable;
 import android.app.AppOpsManager;
 import android.content.Context;
 import android.net.ConnectivityManager;
@@ -31,7 +32,6 @@ import android.net.TelephonyNetworkSpecifier;
 import android.net.vcn.IVcnManagementService;
 import android.net.vcn.IVcnUnderlyingNetworkPolicyListener;
 import android.net.vcn.VcnConfig;
-import android.net.vcn.VcnUnderlyingNetworkPolicy;
 import android.net.wifi.WifiInfo;
 import android.os.Binder;
 import android.os.Handler;
@@ -609,12 +609,12 @@ public class VcnManagementService extends IVcnManagementService.Stub {
     }
 
     /**
-     * Gets the UnderlyingNetworkPolicy as determined by the provided NetworkCapabilities and
-     * LinkProperties.
+     * Gets the merged NetworkCapabilities for a Network determined by the provided
+     * NetworkCapabilities and LinkProperties.
      */
-    @NonNull
+    @Nullable
     @Override
-    public VcnUnderlyingNetworkPolicy getUnderlyingNetworkPolicy(
+    public NetworkCapabilities getMergedCapabilitiesOrTearDown(
             @NonNull NetworkCapabilities networkCapabilities,
             @NonNull LinkProperties linkProperties) {
         requireNonNull(networkCapabilities, "networkCapabilities was null");
@@ -626,7 +626,7 @@ public class VcnManagementService extends IVcnManagementService.Stub {
                         + " Network policies");
 
         // Defensive copy in case this call is in-process and the given NetworkCapabilities mutates
-        networkCapabilities = new NetworkCapabilities(networkCapabilities);
+        NetworkCapabilities mergedCapabilities = new NetworkCapabilities(networkCapabilities);
 
         int subId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
         if (networkCapabilities.hasTransport(NetworkCapabilities.TRANSPORT_CELLULAR)
@@ -652,11 +652,10 @@ public class VcnManagementService extends IVcnManagementService.Stub {
             }
         }
         if (isVcnManagedNetwork) {
-            networkCapabilities.removeCapability(
-                    NetworkCapabilities.NET_CAPABILITY_NOT_VCN_MANAGED);
+            mergedCapabilities.removeCapability(NetworkCapabilities.NET_CAPABILITY_NOT_VCN_MANAGED);
         }
 
-        return new VcnUnderlyingNetworkPolicy(false /* isTearDownRequested */, networkCapabilities);
+        return mergedCapabilities;
     }
 
     /** Callback for signalling when a Vcn has entered Safemode. */
