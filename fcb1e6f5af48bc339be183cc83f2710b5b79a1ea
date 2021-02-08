@@ -95,6 +95,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb364786_59a87e37",
+        "filename": "media/java/android/media/AudioSystem.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1452,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2021-02-08T10:35:30Z",
+      "side": 1,
+      "message": "I now remember, this change was intentional to avoid a change in AudioService. In our configuration, some streams are not attached to any strategy/groups, so init would fail, AS would restart in loop. Howerver, I will bypass for orphans stream the init of stream volume just before the delivery CL of switch to VolumeGroup in AudioService.",
+      "parentUuid": "f0b51d61_41ffa00a",
+      "range": {
+        "startLine": 1452,
+        "startChar": 19,
+        "endLine": 1452,
+        "endChar": 20
+      },
+      "revId": "fcb1e6f5af48bc339be183cc83f2710b5b79a1ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b7f22853_f8e20416",
