@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3722ab19_67412da5",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityManager.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 2144,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-08T06:01:16Z",
+      "side": 1,
+      "message": "Did you mean S ? R has been pushed to AOSP some time ago.",
+      "range": {
+        "startLine": 2144,
+        "startChar": 61,
+        "endLine": 2144,
+        "endChar": 62
+      },
+      "revId": "69c8710afec36ba550af1ad1bf9603c77c0bf773",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
