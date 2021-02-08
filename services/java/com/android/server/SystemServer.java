@@ -97,6 +97,8 @@ import com.android.internal.util.FrameworkStatsLog;
 import com.android.internal.widget.ILockSettings;
 import com.android.server.am.ActivityManagerService;
 import com.android.server.appbinding.AppBindingService;
+import com.android.server.art.ArtManagerLocal;
+import com.android.server.art.IArtManagerLocal;
 import com.android.server.attention.AttentionManagerService;
 import com.android.server.audio.AudioService;
 import com.android.server.biometrics.AuthService;
@@ -2325,6 +2327,10 @@ public final class SystemServer {
             }
             t.traceEnd();
         }
+        t.traceEnd();
+
+        t.traceBegin("ArtManagerLocal");
+        LocalManagerRegistry.addManager(IArtManagerLocal.class, new ArtManagerLocal());
         t.traceEnd();
 
         t.traceBegin("StartBootPhaseDeviceSpecificServicesReady");
