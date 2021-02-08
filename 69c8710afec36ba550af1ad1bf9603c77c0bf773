@@ -22,6 +22,30 @@
       },
       "revId": "69c8710afec36ba550af1ad1bf9603c77c0bf773",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "638600f6_2c34e55c",
+        "filename": "packages/Connectivity/framework/src/android/net/ConnectivityManager.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 2144,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2021-02-08T16:11:02Z",
+      "side": 1,
+      "message": "No, this is R. This is a stale TODO from last year. We need to remove it. But, i\u0027ll do it in a different CL since if I do it in the same CL, it will cause a merge conflict with internal master.",
+      "parentUuid": "3722ab19_67412da5",
+      "range": {
+        "startLine": 2144,
+        "startChar": 61,
+        "endLine": 2144,
+        "endChar": 62
+      },
+      "revId": "69c8710afec36ba550af1ad1bf9603c77c0bf773",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
