@@ -111,6 +111,30 @@
       },
       "revId": "b8bf6540a4a205110bb4a28d00cd17a47e030dea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c436b579_1aa31d07",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 804,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-10T22:59:09Z",
+      "side": 1,
+      "message": "Yeah I agree that in general case we should avoid using synchronized(this). But in this specific case I will follow the current threading model.",
+      "parentUuid": "4dacc81d_8649c052",
+      "range": {
+        "startLine": 804,
+        "startChar": 56,
+        "endLine": 804,
+        "endChar": 87
+      },
+      "revId": "b8bf6540a4a205110bb4a28d00cd17a47e030dea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

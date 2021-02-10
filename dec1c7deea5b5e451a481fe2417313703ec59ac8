@@ -131,6 +131,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a920a304_90c5701a",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 875,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-10T22:59:09Z",
+      "side": 1,
+      "message": "All the code paths of accessing this object (constructor, setter, getter) are under the IpSecService lock. This TunnelInterfaceRecord class is a inner class of IpSecService. All accesses to this class need to go through a IpSecService entrypoint, which will be under the lock.",
+      "parentUuid": "ed7a1acf_89140094",
+      "range": {
+        "startLine": 875,
+        "startChar": 20,
+        "endLine": 875,
+        "endChar": 40
+      },
+      "revId": "dec1c7deea5b5e451a481fe2417313703ec59ac8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "238484bf_dd45d6f2",

@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac415fe2_2581a7ae",
+        "filename": "core/java/android/net/IIpSecService.aidl",
+        "patchSetId": 21
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-10T22:59:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c72ed76f_589d7f70",
+      "range": {
+        "startLine": 62,
+        "startChar": 16,
+        "endLine": 62,
+        "endChar": 26
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6ec2639e_ff15bca6",
@@ -54,6 +78,30 @@
       "writtenOn": "2021-02-10T05:53:48Z",
       "side": 1,
       "message": "Is there a reason these two steps are separate? Is it to ensure in-flight received packets are not dropped? Is the receive-side SA removed when the transform is applied?\n\nWould be good to add a comment.",
+      "range": {
+        "startLine": 796,
+        "startChar": 0,
+        "endLine": 798,
+        "endChar": 38
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab55f7a7_e945123c",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 798,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-10T22:59:09Z",
+      "side": 1,
+      "message": "Added some comments.\n\nCurrently when we apply the new inbound tunnel mode transform , the old inbound transform will not work. But we want to open the possibility to support multiple inbound tunnel mode transform, like we support multiple inbound transport mode transform. I believe that\u0027s also the reason that applyTunnelModeTransform only takes one transform.",
+      "parentUuid": "6ec2639e_ff15bca6",
       "range": {
         "startLine": 796,
         "startChar": 0,
@@ -87,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "05b1181f_6611cbb4",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 802,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-10T22:59:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7fd0841c_94baf61c",
+      "range": {
+        "startLine": 802,
+        "startChar": 15,
+        "endLine": 802,
+        "endChar": 89
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6219ff76_6c77f2ec",
@@ -100,6 +172,30 @@
       "writtenOn": "2021-02-10T05:53:48Z",
       "side": 1,
       "message": "Why compare interface names instead of simply comparing the Network objects?\n\n    if (tunnelInterfaceInfo.mUnderlyingNetwork.equals(underlyingNetwork)) {\n        ...\n\nThere is no need to use Objects.equals since it\u0027s known that both underlyingNetwork and tunnelInterfaceInfo.mUnderlyingNetwork are non-null.",
+      "range": {
+        "startLine": 1465,
+        "startChar": 12,
+        "endLine": 1465,
+        "endChar": 89
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "10a74349_19a142ce",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 1465,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-10T22:59:09Z",
+      "side": 1,
+      "message": "The return value of getInterfaceName() is not the interface name of the mUnderlyingNetwork. It is the interface  name of the virtual IPsec tunnel network. mUnderlyingNetwork is the physical network (e.g. WiFi) under that virtual network.\n\nWhat we want to verify here is that the input network is not the virtual IPsec network that is exposing this tunnel interface",
+      "parentUuid": "6219ff76_6c77f2ec",
       "range": {
         "startLine": 1465,
         "startChar": 12,
@@ -146,6 +242,30 @@
       "writtenOn": "2021-02-10T05:53:48Z",
       "side": 1,
       "message": "I think Nathan already said this, but it would be better to leave this sort of style fix to its own CL. It actually makes both CLs easier to review. No need to separate this CL now though.",
+      "range": {
+        "startLine": 168,
+        "startChar": 0,
+        "endLine": 171,
+        "endChar": 59
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "979042f9_ec622a62",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-10T22:59:09Z",
+      "side": 1,
+      "message": "Sorry about that. I will keep that in mind.",
+      "parentUuid": "7c5997f6_d4bb8cfb",
       "range": {
         "startLine": 168,
         "startChar": 0,
