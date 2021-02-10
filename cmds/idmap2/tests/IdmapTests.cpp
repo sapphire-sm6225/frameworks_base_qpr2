@@ -60,6 +60,14 @@ TEST(IdmapTests, TestCanonicalIdmapPathFor) {
             "/foo/vendor@overlay@bar.apk@idmap");
 }
 
+TEST(IdmapTests, IsIdmapPath) {
+  ASSERT_TRUE(Idmap::IsIdmapPath("foo/vendor@overlay@foo.apk@idmap"));
+  ASSERT_TRUE(Idmap::IsIdmapPath("vendor@overlay@foo.apk@idmap"));
+  ASSERT_FALSE(Idmap::IsIdmapPath("vendor@overlay@foo.apk@idmap@1"));
+  ASSERT_FALSE(Idmap::IsIdmapPath("vendor@overlay@foo.apk"));
+  ASSERT_FALSE(Idmap::IsIdmapPath(""));
+}
+
 TEST(IdmapTests, CreateIdmapHeaderFromBinaryStream) {
   std::string raw(reinterpret_cast<const char*>(idmap_raw_data), idmap_raw_data_len);
   std::istringstream stream(raw);

@@ -269,6 +269,8 @@ class Idmap {
   static std::string CanonicalIdmapPathFor(const std::string& absolute_dir,
                                            const std::string& absolute_apk_path);
 
+  static bool IsIdmapPath(const std::string& absolute_path);
+
   static Result<std::unique_ptr<const Idmap>> FromBinaryStream(std::istream& stream);
 
   // In the current version of idmap, the first package in each resources.arsc

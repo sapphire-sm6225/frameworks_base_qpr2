@@ -42,6 +42,8 @@ namespace android::idmap2 {
 
 namespace {
 
+constexpr const char* kIdmapFileSuffix = "@idmap";
+
 bool WARN_UNUSED Read8(std::istream& stream, uint8_t* out) {
   uint8_t value;
   if (stream.read(reinterpret_cast<char*>(&value), sizeof(uint8_t))) {
@@ -277,7 +279,11 @@ std::string Idmap::CanonicalIdmapPathFor(const std::string& absolute_dir,
   assert(absolute_apk_path.size() > 0 && absolute_apk_path[0] == "/");
   std::string copy(++absolute_apk_path.cbegin(), absolute_apk_path.cend());
   replace(copy.begin(), copy.end(), '/', '@');
-  return absolute_dir + "/" + copy + "@idmap";
+  return absolute_dir + "/" + copy + kIdmapFileSuffix;
+}
+
+bool Idmap::IsIdmapPath(const std::string& path) {
+  return path.rfind(kIdmapFileSuffix) == path.size() - strlen(kIdmapFileSuffix);
 }
 
 Result<std::unique_ptr<const Idmap>> Idmap::FromBinaryStream(std::istream& stream) {
