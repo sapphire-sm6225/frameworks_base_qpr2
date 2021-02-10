@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "97d9533a_45f3b63b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1371254
+      },
+      "writtenOn": "2021-02-10T02:59:53Z",
+      "side": 1,
+      "message": "hi\n\nwhat about CTS testcase BluetoothHostTest#testCodecMethodsAccessible?\nrevert will cause it fail",
+      "revId": "04ad6171ca9ad2d81fb0e04329b697d3af55fe39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
