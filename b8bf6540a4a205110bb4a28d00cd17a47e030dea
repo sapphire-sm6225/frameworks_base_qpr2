@@ -87,6 +87,30 @@
       },
       "revId": "b8bf6540a4a205110bb4a28d00cd17a47e030dea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4dacc81d_8649c052",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 804,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-10T05:53:48Z",
+      "side": 1,
+      "message": "I\u0027d say that for this CL it seems reasonable to be consistent with existing practice in this class, unless there are other reasons why this particular method might need different treatment (e.g., slower operation, or hotter codepath, or...).\n\nBeyond the scope of this CL, Jean\u0027s points are valid, but obviously there\u0027s a trade-off, because finer-grained locking introduces more complexity. If these locks are pretty much never contended, then one big lock is not going to impact performance or responsiveness much and the resulting simplicity might be a good trade-off. But that\u0027s something to discuss in future CLs I\u0027d say.\n\nOn the other point: I agree that synchronized(this) should be avoided and you should synchronize on an internal object instead, especially if other entities running in this process might have a direct pointer to this class and could acquire its lock by simply calling .lock() on it.",
+      "parentUuid": "43deb4c8_be78693c",
+      "range": {
+        "startLine": 804,
+        "startChar": 56,
+        "endLine": 804,
+        "endChar": 87
+      },
+      "revId": "b8bf6540a4a205110bb4a28d00cd17a47e030dea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

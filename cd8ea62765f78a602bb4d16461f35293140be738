@@ -1,0 +1,205 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d38cb6fd_a728c2da",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 21
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-10T05:53:48Z",
+      "side": 1,
+      "message": "LGTM except when checking whether the underlying network is the one exposed by the tunnel itself we should check the Network not the interface name (see inline). Other comments less important, but should be trivial to fix.\n\n\nI personally don\u0027t have objections to the locking you have here, assuming it\u0027s correct, but if Jean spots concrete issues or has concerns, please do address them.",
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c72ed76f_589d7f70",
+        "filename": "core/java/android/net/IIpSecService.aidl",
+        "patchSetId": 21
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-10T05:53:48Z",
+      "side": 1,
+      "message": "Nit: tunnelResourceId for consistency with the methods above?",
+      "range": {
+        "startLine": 62,
+        "startChar": 16,
+        "endLine": 62,
+        "endChar": 26
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ec2639e_ff15bca6",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 798,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-10T05:53:48Z",
+      "side": 1,
+      "message": "Is there a reason these two steps are separate? Is it to ensure in-flight received packets are not dropped? Is the receive-side SA removed when the transform is applied?\n\nWould be good to add a comment.",
+      "range": {
+        "startLine": 796,
+        "startChar": 0,
+        "endLine": 798,
+        "endChar": 38
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7fd0841c_94baf61c",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 802,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-10T05:53:48Z",
+      "side": 1,
+      "message": "Say that that this throws IAE, or, if you don\u0027t want to be specific, you should at least say that it will throw \"an exception\" or that \"an exception\" will be thrown.",
+      "range": {
+        "startLine": 802,
+        "startChar": 15,
+        "endLine": 802,
+        "endChar": 89
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6219ff76_6c77f2ec",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 1465,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-10T05:53:48Z",
+      "side": 1,
+      "message": "Why compare interface names instead of simply comparing the Network objects?\n\n    if (tunnelInterfaceInfo.mUnderlyingNetwork.equals(underlyingNetwork)) {\n        ...\n\nThere is no need to use Objects.equals since it\u0027s known that both underlyingNetwork and tunnelInterfaceInfo.mUnderlyingNetwork are non-null.",
+      "range": {
+        "startLine": 1465,
+        "startChar": 12,
+        "endLine": 1465,
+        "endChar": 89
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8886d514_e643fbea",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-10T05:53:48Z",
+      "side": 1,
+      "message": "I don\u0027t think you\u0027ll need this any more if you compare Networks instead of interface names.",
+      "range": {
+        "startLine": 116,
+        "startChar": 4,
+        "endLine": 116,
+        "endChar": 79
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c5997f6_d4bb8cfb",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-10T05:53:48Z",
+      "side": 1,
+      "message": "I think Nathan already said this, but it would be better to leave this sort of style fix to its own CL. It actually makes both CLs easier to review. No need to separate this CL now though.",
+      "range": {
+        "startLine": 168,
+        "startChar": 0,
+        "endLine": 171,
+        "endChar": 59
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40174c62_711d4878",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 704,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-10T05:53:48Z",
+      "side": 1,
+      "message": "You might not need this.",
+      "range": {
+        "startLine": 704,
+        "startChar": 8,
+        "endLine": 704,
+        "endChar": 89
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "111c6f4e_daa29057",
+        "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 751,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-10T05:53:48Z",
+      "side": 1,
+      "message": "Update to cause the collision on the Network instead of on the interface name.",
+      "range": {
+        "startLine": 750,
+        "startChar": 0,
+        "endLine": 751,
+        "endChar": 84
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
