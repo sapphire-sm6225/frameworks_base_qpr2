@@ -16,6 +16,24 @@
       "message": "From an API shape perspective, I\u0027m a little fussy about having a VcnControlPlaneConfig and no VcnDataPlaneConfig.\n\n\nShould the gatewayconnectionconfigs be encapsulated as part of a DataplaneConfig? Maybe we can take a holistic look at the API again post-IC?\n\nI suspect that a lot of small churn might have led to some disjoint API naming/shaping.",
       "revId": "998e3c83af4a3a4812170540248a22815b9f20b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a9c4dbe_9b49cf26",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-11T22:15:47Z",
+      "side": 1,
+      "message": "\u003e From an API shape perspective, I\u0027m a little fussy about having a VcnControlPlaneConfig and no VcnDataPlaneConfig.\n\nTechnically the current VcnControlPlaneConfig contains both control plane and data plane configuration. Maybe we can name it something else? VcnTunnelConfig?\n\n\u003e Should the gatewayconnectionconfigs be encapsulated as part of a DataplaneConfig?\n\nIf it means we have VcnControlPlaneConfig and VcnDataPlaneConfig, and store IkeSessionParams and ChildSessionParams separately in these two objects, the API shape is not that clear to me. Because it looks like caller can use an IKE type control plane, but a different type of data plane. But it is not true.\n\nI think the current shape is clear. IKE library is a dependency of VCN. We encapsulate the dependency configuration as part of the VCN configuration.\n\nI suggest we go with this shape and revisit it post IC.",
+      "parentUuid": "735fcd7f_89ed75bc",
+      "revId": "998e3c83af4a3a4812170540248a22815b9f20b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
