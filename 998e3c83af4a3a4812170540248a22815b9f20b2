@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "735fcd7f_89ed75bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-11T01:27:38Z",
+      "side": 1,
+      "message": "From an API shape perspective, I\u0027m a little fussy about having a VcnControlPlaneConfig and no VcnDataPlaneConfig.\n\n\nShould the gatewayconnectionconfigs be encapsulated as part of a DataplaneConfig? Maybe we can take a holistic look at the API again post-IC?\n\nI suspect that a lot of small churn might have led to some disjoint API naming/shaping.",
+      "revId": "998e3c83af4a3a4812170540248a22815b9f20b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
