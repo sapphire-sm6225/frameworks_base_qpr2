@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc51ffd0_b3e6504a",
+        "filename": "core/api/current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 26097,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-12T23:51:12Z",
+      "side": 1,
+      "message": "The API council seems to actually be OK with using reflection for htis. As in... I\u0027m not sure we need / want a method if someone could do if (foo instanceof VcnControlPlaneIkeConfig);",
+      "range": {
+        "startLine": 26097,
+        "startChar": 24,
+        "endLine": 26097,
+        "endChar": 45
+      },
+      "revId": "7d4a4811b3f6d253abca4987877553bdd9fcc019",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
