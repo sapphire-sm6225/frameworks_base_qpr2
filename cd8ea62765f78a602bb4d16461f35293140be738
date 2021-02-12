@@ -230,6 +230,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "653a5774_1e5cb000",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 1465,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-12T21:23:18Z",
+      "side": 1,
+      "message": "Have done the experiment.\nAfter setting the underlying network to the IPsec network that is exposing this tunnel interface:\n- outbound packets will be dropped\n- inbound packets will still be received and correctly decrypted.\n- other tunnel interfaces and on-device networking still work.\n\nAlso if we set the underlying network back to a physical network and reapply the transform, this tunnel interface can work again in sending traffic.\n\nWill update the documentation in a separate CL.",
+      "parentUuid": "902ba5d5_f5bfb35f",
+      "range": {
+        "startLine": 1465,
+        "startChar": 12,
+        "endLine": 1465,
+        "endChar": 89
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8886d514_e643fbea",
