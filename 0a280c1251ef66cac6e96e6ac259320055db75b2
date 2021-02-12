@@ -22,6 +22,30 @@
       },
       "revId": "0a280c1251ef66cac6e96e6ac259320055db75b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7f84572_ed0ac808",
+        "filename": "core/java/android/hardware/OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1074038
+      },
+      "writtenOn": "2021-02-12T17:27:56Z",
+      "side": 1,
+      "message": "whoops. Didn\u0027t realize I could just put a comma to separate the regex.",
+      "parentUuid": "a9c4f732_84337799",
+      "range": {
+        "startLine": 9,
+        "startChar": 21,
+        "endLine": 9,
+        "endChar": 83
+      },
+      "revId": "0a280c1251ef66cac6e96e6ac259320055db75b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
