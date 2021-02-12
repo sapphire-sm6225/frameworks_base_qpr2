@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72f3acaf_c9312ed7",
+        "filename": "core/java/android/bluetooth/BluetoothMapClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 429,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-02-12T00:14:06Z",
+      "side": 1,
+      "message": "Minor, but can we add an annotation indicating that this API requires the SEND_SMS permission (as per service-side enforcement)?",
+      "revId": "6c00156ac463521b966d844f15fbc7a593314be3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
