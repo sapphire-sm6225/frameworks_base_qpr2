@@ -4,3 +4,7 @@ mstogaitis@google.com
 wyattriley@google.com
 etn@google.com
 weiwa@google.com
+
+# ContextHub team
+per-file *ContextHub* = file:platform/system/chre:/OWNERS
+per-file *NanoApp* = file:platform/system/chre:/OWNERS
