@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec5ff81c_329fd33f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 23
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-12T02:13:47Z",
+      "side": 1,
+      "message": "LGTM assuming that the failure mode when routing loops are created is not really bad and just drops packets. See inline.",
+      "revId": "b2d0ef2dd435eaab9d7f3809ab452742fdc381a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3f3b41f_ed23a015",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 803,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-12T02:13:47Z",
+      "side": 1,
+      "message": ". If the IpSecTunnelInterface is later added to this network, all traffic will be blackholed.",
+      "range": {
+        "startLine": 802,
+        "startChar": 90,
+        "endLine": 803,
+        "endChar": 74
+      },
+      "revId": "b2d0ef2dd435eaab9d7f3809ab452742fdc381a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

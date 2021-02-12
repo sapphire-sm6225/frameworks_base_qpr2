@@ -208,6 +208,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "902ba5d5_f5bfb35f",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 1465,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-12T02:13:47Z",
+      "side": 1,
+      "message": "Hmm... but then this is not really a strong guarantee of anything then, because an incorrect caller could:\n\n1. Create ipsec0.\n2. Create a NetworkAgent with a given interface (say, wlan0) and be assigned Network 101.\n3. Set Network 101 as underlying ipsec0.\n4. Update the properties of Network 101 so that ipsec0 is in it. \n\nWhat happens if the caller does this? Does the system fail very badly (e.g., loop packets, ...) or do things simply not work well (e.g., packets are dropped).\n\nIt may be that the architecture of the system simply doesn\u0027t allow us to prevent this situation, because the parts of the system that know about the linkproperties of the underlying network don\u0027t share enough state with the parts of the system that know about the tunnel interfaces.\n\nCan we try to find out what happens when we do this? If there is no major disruption, and other tunnel interfaces and the rest of on-device networking works, then it might be OK to just go with this CL, as long as we clearly write in the documentation that if the network later contains this interfaces, packets will be dropped.",
+      "parentUuid": "10a74349_19a142ce",
+      "range": {
+        "startLine": 1465,
+        "startChar": 12,
+        "endLine": 1465,
+        "endChar": 89
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8886d514_e643fbea",
         "filename": "tests/net/java/com/android/server/IpSecServiceParameterizedTest.java",
         "patchSetId": 21
