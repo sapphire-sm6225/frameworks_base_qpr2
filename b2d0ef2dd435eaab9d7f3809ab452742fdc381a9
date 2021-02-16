@@ -39,6 +39,30 @@
       },
       "revId": "b2d0ef2dd435eaab9d7f3809ab452742fdc381a9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b5432b7_7873ef57",
+        "filename": "core/java/android/net/IpSecManager.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 803,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-16T19:55:16Z",
+      "side": 1,
+      "message": "Done in aosp/1590415",
+      "parentUuid": "e3f3b41f_ed23a015",
+      "range": {
+        "startLine": 802,
+        "startChar": 90,
+        "endLine": 803,
+        "endChar": 74
+      },
+      "revId": "b2d0ef2dd435eaab9d7f3809ab452742fdc381a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
