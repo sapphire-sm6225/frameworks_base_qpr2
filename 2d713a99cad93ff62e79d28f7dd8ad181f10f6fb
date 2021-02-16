@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "19ff5d3e_b7b47a43",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-16T20:04:12Z",
+      "side": 1,
+      "message": "nit: make update-api \u0026\u0026 make ?",
+      "range": {
+        "startLine": 14,
+        "startChar": 6,
+        "endLine": 14,
+        "endChar": 12
+      },
+      "revId": "2d713a99cad93ff62e79d28f7dd8ad181f10f6fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
