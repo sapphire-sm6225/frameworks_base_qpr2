@@ -278,6 +278,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2479dad_feec4049",
+        "filename": "services/core/java/com/android/server/IpSecService.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 1465,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-16T01:05:56Z",
+      "side": 1,
+      "message": "I did see a warning \"5106 ipsec105: Local routing loop detected!\" in logcat.\nBut when I checked /proc/net/xfrm_stat on the device, all counters, including XfrmOutBundleGenError, are 0.",
+      "parentUuid": "a8f8bdd2_15855928",
+      "range": {
+        "startLine": 1465,
+        "startChar": 12,
+        "endLine": 1465,
+        "endChar": 89
+      },
+      "revId": "cd8ea62765f78a602bb4d16461f35293140be738",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8886d514_e643fbea",
