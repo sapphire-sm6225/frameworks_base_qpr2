@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "906d7028_f28ca331",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-17T05:14:59Z",
+      "side": 1,
+      "message": "Who is that meant to be ?",
+      "range": {
+        "startLine": 10,
+        "startChar": 61,
+        "endLine": 10,
+        "endChar": 68
+      },
+      "revId": "6a0399f0442971a779eff45ef70301c849e709fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db03f723_6e610e14",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-17T05:14:59Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 379,
+        "startChar": 5,
+        "endLine": 379,
+        "endChar": 46
+      },
+      "revId": "6a0399f0442971a779eff45ef70301c849e709fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "38e08be2_c69c3fb8",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 400,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-17T05:14:59Z",
+      "side": 1,
+      "message": "I can very easily see carrier apps simply doing this whenever they receive this call.\n\nShould this be rate-limited, or at least this doc line removed to avoid encouraging such behavior ?",
+      "range": {
+        "startLine": 399,
+        "startChar": 0,
+        "endLine": 400,
+        "endChar": 60
+      },
+      "revId": "6a0399f0442971a779eff45ef70301c849e709fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b2642f77_ad2ea55a",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-17T05:14:59Z",
+      "side": 1,
+      "message": "Please detail the link with the caps stored in NC",
+      "range": {
+        "startLine": 408,
+        "startChar": 38,
+        "endLine": 412,
+        "endChar": 21
+      },
+      "revId": "6a0399f0442971a779eff45ef70301c849e709fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1bb3d0f4_41bdb7d6",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-17T05:14:59Z",
+      "side": 1,
+      "message": "Let\u0027s merge these",
+      "range": {
+        "startLine": 419,
+        "startChar": 0,
+        "endLine": 420,
+        "endChar": 44
+      },
+      "revId": "6a0399f0442971a779eff45ef70301c849e709fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5441c39_87244868",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-17T05:14:59Z",
+      "side": 1,
+      "message": "Guarantees of calls upon registration ?",
+      "range": {
+        "startLine": 434,
+        "startChar": 5,
+        "endLine": 434,
+        "endChar": 6
+      },
+      "revId": "6a0399f0442971a779eff45ef70301c849e709fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
