@@ -68,6 +68,30 @@
       },
       "revId": "e4553509aed67e4b2789e7abc01dbd3a833ffdbe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52d40e11_69ad1b86",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-18T19:27:54Z",
+      "side": 1,
+      "message": "I think this fits the same model as the connectivity diagnostics and the network callbacks. In those cases, if the callback is valid but incorrectly configured, you\u0027d have no way of knowing. But... I like the suggestion.\n\nPerhaps we should have a series of VCN statuses and always report matching ones upon registering the callback, assuming we can enumerate them in a well-bounded manner. Off the top of my head:\n\n1) ABSENT / NOT_CONFIGURED (this is the hint that your callback is wrong or possibly that you lack privileges to see the subscription group???)\n2) INACTIVE (no underlying network candidates) \u003c-- I\u0027m not sure in this case whether a caller should be able to receive a callback; there might be some subtlety there.\n4) ACTIVE\n5) DISABLED (safe mode)\n\nWe could also have \"ACTIVATING / DEACTIVATING\" states, but tracking transient / non-terminal states can be nasty business, so I\u0027d prefer to keep this to terminal states unless there\u0027s a use case. Thoughts?\n\n\nThere\u0027s another possibility though, which would be to not allow a callback to be registered at all for a SubscriptionGroup that doesn\u0027t have a configured VCN, in which case someone that successfully registers a callback can be confident that:\n1) The config exists\n2) it\u0027s a config for which the caller has carrier privileges (as in... it\u0027s theirs)",
+      "parentUuid": "4b9e5c5b_2985475b",
+      "range": {
+        "startLine": 434,
+        "startChar": 32,
+        "endLine": 434,
+        "endChar": 78
+      },
+      "revId": "e4553509aed67e4b2789e7abc01dbd3a833ffdbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
