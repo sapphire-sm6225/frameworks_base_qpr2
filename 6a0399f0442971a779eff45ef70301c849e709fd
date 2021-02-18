@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "01a0587a_604c700f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-18T03:12:02Z",
+      "side": 1,
+      "message": "clarified that this is for carrier apps",
+      "parentUuid": "906d7028_f28ca331",
+      "range": {
+        "startLine": 10,
+        "startChar": 61,
+        "endLine": 10,
+        "endChar": 68
+      },
+      "revId": "6a0399f0442971a779eff45ef70301c849e709fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "db03f723_6e610e14",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-02-17T05:14:59Z",
       "side": 1,
       "message": "remove",
+      "range": {
+        "startLine": 379,
+        "startChar": 5,
+        "endLine": 379,
+        "endChar": 46
+      },
+      "revId": "6a0399f0442971a779eff45ef70301c849e709fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a67501f_64a31c8a",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-18T03:12:02Z",
+      "side": 1,
+      "message": "Removed",
+      "parentUuid": "db03f723_6e610e14",
       "range": {
         "startLine": 379,
         "startChar": 5,
@@ -72,6 +120,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9566211c_f16ced6f",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 400,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-18T03:12:02Z",
+      "side": 1,
+      "message": "Good point on carrier apps simply calling with the current configs. However, this is currently the only way for a VCN to exit safe mode, so I believe it is important to direct consumers of this API to the fix.\n\nUpdated the documentation to reflect this.",
+      "parentUuid": "38e08be2_c69c3fb8",
+      "range": {
+        "startLine": 399,
+        "startChar": 0,
+        "endLine": 400,
+        "endChar": 60
+      },
+      "revId": "6a0399f0442971a779eff45ef70301c849e709fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b2642f77_ad2ea55a",
         "filename": "core/java/android/net/vcn/VcnManager.java",
         "patchSetId": 5
@@ -83,6 +155,30 @@
       "writtenOn": "2021-02-17T05:14:59Z",
       "side": 1,
       "message": "Please detail the link with the caps stored in NC",
+      "range": {
+        "startLine": 408,
+        "startChar": 38,
+        "endLine": 412,
+        "endChar": 21
+      },
+      "revId": "6a0399f0442971a779eff45ef70301c849e709fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "944d7629_c03e37fc",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-18T03:12:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b2642f77_ad2ea55a",
       "range": {
         "startLine": 408,
         "startChar": 38,
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "eb56054c_bdbb758d",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-18T03:12:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1bb3d0f4_41bdb7d6",
+      "range": {
+        "startLine": 419,
+        "startChar": 0,
+        "endLine": 420,
+        "endChar": 44
+      },
+      "revId": "6a0399f0442971a779eff45ef70301c849e709fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b5441c39_87244868",
@@ -129,6 +249,30 @@
       "writtenOn": "2021-02-17T05:14:59Z",
       "side": 1,
       "message": "Guarantees of calls upon registration ?",
+      "range": {
+        "startLine": 434,
+        "startChar": 5,
+        "endLine": 434,
+        "endChar": 6
+      },
+      "revId": "6a0399f0442971a779eff45ef70301c849e709fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fdb4e216_50230157",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-18T03:12:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b5441c39_87244868",
       "range": {
         "startLine": 434,
         "startChar": 5,
