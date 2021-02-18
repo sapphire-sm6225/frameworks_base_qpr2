@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30fec8f4_3c189e6a",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-18T06:43:40Z",
+      "side": 1,
+      "message": "Not underlying, right ? (otherwise you could just send a ref to that Network).",
+      "range": {
+        "startLine": 406,
+        "startChar": 50,
+        "endLine": 406,
+        "endChar": 60
+      },
+      "revId": "e4553509aed67e4b2789e7abc01dbd3a833ffdbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04d7c958_c7432b9b",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-18T06:43:40Z",
+      "side": 1,
+      "message": "This is not public, you should not be able to refer to it in public documentation.\n\n(typically we say NetworkCapabilities.NET_CAPABILITY_*",
+      "range": {
+        "startLine": 407,
+        "startChar": 35,
+        "endLine": 407,
+        "endChar": 48
+      },
+      "revId": "e4553509aed67e4b2789e7abc01dbd3a833ffdbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b9e5c5b_2985475b",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-18T06:43:40Z",
+      "side": 1,
+      "message": "So how long should an implementation wait ?\n\nImportantly : if I register a callback and nothing ever happens, how do I tell whether it\u0027s because everything is working or because I messed up my callback ?",
+      "range": {
+        "startLine": 434,
+        "startChar": 32,
+        "endLine": 434,
+        "endChar": 78
+      },
+      "revId": "e4553509aed67e4b2789e7abc01dbd3a833ffdbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
