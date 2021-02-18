@@ -3,6 +3,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "79a68b7e_dc723a4d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 15
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-18T22:57:50Z",
+      "side": 1,
+      "message": "Failed presubmit targets were already broken before this CL and this CL did not cause new breakage.",
+      "revId": "afc550f30be0b0cc0bf7722ad1269491c7a9eca1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "a286ab60_53fea49d",
         "filename": "core/api/current.txt",
         "patchSetId": 15
