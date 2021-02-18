@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a286ab60_53fea49d",
+        "filename": "core/api/current.txt",
+        "patchSetId": 15
+      },
+      "lineNbr": 26132,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-02-18T03:54:51Z",
+      "side": 1,
+      "message": "Additional line since Jean gave API +1 in patchset 9",
+      "range": {
+        "startLine": 26132,
+        "startChar": 0,
+        "endLine": 26132,
+        "endChar": 99
+      },
+      "revId": "afc550f30be0b0cc0bf7722ad1269491c7a9eca1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
