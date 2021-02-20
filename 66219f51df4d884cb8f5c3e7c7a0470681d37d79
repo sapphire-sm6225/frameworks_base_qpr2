@@ -51,6 +51,24 @@
       "message": "Do you mind answering these questions I posted above? I think you answered the \"does this mean that our tests must pass on auto devices\", but not the others.\n\n\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\nCan you explain somewhere (in the commit message, in a design doc, ...) what effect you expect this CL will have on day-to-day development?\n\nIn particular, what will be the impact of these changes on the reliability of presubmits? For example: does this mean that our tests must pass on auto devices? Is the code on those devices different than on a phone or cuttlefish build? If so that could be a problem because I don\u0027t think anyone on the team has such a device. If the code is the same, then why is it necessary to run these tests in a different environment? Wouldn\u0027t they just pass or fail in exactly the same way? Presubmit flakes are already a non-trivial time drain, and adding more targets makes it more likely that presubmit will fail.\n\nAre these tests supported to the same level as tests running on phones and cuttlefish? Is there a risk that they might not run due to lack of capacity (like the quota errors we\u0027re seeing today) and fail presubmit?",
       "revId": "66219f51df4d884cb8f5c3e7c7a0470681d37d79",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "25124d6c_c726468d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-02-20T03:24:11Z",
+      "side": 1,
+      "message": "Thanks Sumanth and Lorenzo.\n\nSumanth, to clarify, whey you say \"auto device\" you only mean cf_x86_auto-userdebug as you mentioned and not other physical hardware? If so, I think that would satisfy Lorenzo\u0027s concern about lack of hardware as that\u0027s CF.",
+      "parentUuid": "37a15fa4_8d31e0cf",
+      "revId": "66219f51df4d884cb8f5c3e7c7a0470681d37d79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
