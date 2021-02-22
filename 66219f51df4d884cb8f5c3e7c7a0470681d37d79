@@ -87,6 +87,24 @@
       "parentUuid": "25124d6c_c726468d",
       "revId": "66219f51df4d884cb8f5c3e7c7a0470681d37d79",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8f91f2b3_3bcffa21",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-02-22T23:15:39Z",
+      "side": 1,
+      "message": "Thanks for confirming Sumanth. \n\nLorenzo, you bring up some good points so I synced with Sumanth offline and updated the design doc here in the \"Pre/Post-Submit Tests\" paragraph which I believe addresses all of your questions:\nhttps://docs.google.com/document/d/1vrngahsYlbu3UshefBZyf9q3tmxvCTzFDpY6ArPjr3Y/edit#heading\u003dh.p09wxtl233yj\n\nLet me know what you think. Thanks!",
+      "parentUuid": "edbb16d8_c53eebc7",
+      "revId": "66219f51df4d884cb8f5c3e7c7a0470681d37d79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
