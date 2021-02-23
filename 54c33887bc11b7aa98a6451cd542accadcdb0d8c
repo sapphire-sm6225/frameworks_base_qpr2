@@ -16,6 +16,24 @@
       "message": "I removed my +2 as I didn\u0027t fully understand what this was doing.\n\nIt seems as though we are basically making CorePlatformApi(status \u003d STABLE) equivalent to SystemApi(client\u003dMODULE_LIBRARIES).\n\nI am not sure that is appropriate, it seems as though CorePlatformApi is closer to the system API than module lib API.\n\nAnton, what do you think?",
       "revId": "54c33887bc11b7aa98a6451cd542accadcdb0d8c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04a42ab9_1a67c2d4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-02-23T10:09:30Z",
+      "side": 1,
+      "message": "The plan of record is that libcore should stop using CorePlatformApi and migrate to SystemApi in its place. \n\nAnother ongoing conversation is that art-team is planning on adding system-server only APIs into the CorePlatformApi surface, which is definitely not something we want in the module libs stub.\n\nWe should not submit this",
+      "parentUuid": "cd1e9aa7_6f8ce382",
+      "revId": "54c33887bc11b7aa98a6451cd542accadcdb0d8c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
