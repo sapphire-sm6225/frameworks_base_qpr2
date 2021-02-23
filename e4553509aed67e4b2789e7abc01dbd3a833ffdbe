@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "63b687f4_b37b3b89",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-23T02:23:00Z",
+      "side": 1,
+      "message": "Updated to clarify that this matches the \"VcnGatewayConnectionConfig#getRequiredUnderlyingCapabilities\" for a connection config set in VcnConfig.",
+      "parentUuid": "30fec8f4_3c189e6a",
+      "range": {
+        "startLine": 406,
+        "startChar": 50,
+        "endLine": 406,
+        "endChar": 60
+      },
+      "revId": "e4553509aed67e4b2789e7abc01dbd3a833ffdbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "04d7c958_c7432b9b",
         "filename": "core/java/android/net/vcn/VcnManager.java",
         "patchSetId": 16
@@ -37,6 +61,30 @@
       "writtenOn": "2021-02-18T06:43:40Z",
       "side": 1,
       "message": "This is not public, you should not be able to refer to it in public documentation.\n\n(typically we say NetworkCapabilities.NET_CAPABILITY_*",
+      "range": {
+        "startLine": 407,
+        "startChar": 35,
+        "endLine": 407,
+        "endChar": 48
+      },
+      "revId": "e4553509aed67e4b2789e7abc01dbd3a833ffdbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c77a679a_3a378db8",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-23T02:23:00Z",
+      "side": 1,
+      "message": "Apologies - misunderstood your previous comment. Done.",
+      "parentUuid": "04d7c958_c7432b9b",
       "range": {
         "startLine": 407,
         "startChar": 35,
@@ -84,6 +132,30 @@
       "side": 1,
       "message": "I think this fits the same model as the connectivity diagnostics and the network callbacks. In those cases, if the callback is valid but incorrectly configured, you\u0027d have no way of knowing. But... I like the suggestion.\n\nPerhaps we should have a series of VCN statuses and always report matching ones upon registering the callback, assuming we can enumerate them in a well-bounded manner. Off the top of my head:\n\n1) ABSENT / NOT_CONFIGURED (this is the hint that your callback is wrong or possibly that you lack privileges to see the subscription group???)\n2) INACTIVE (no underlying network candidates) \u003c-- I\u0027m not sure in this case whether a caller should be able to receive a callback; there might be some subtlety there.\n4) ACTIVE\n5) DISABLED (safe mode)\n\nWe could also have \"ACTIVATING / DEACTIVATING\" states, but tracking transient / non-terminal states can be nasty business, so I\u0027d prefer to keep this to terminal states unless there\u0027s a use case. Thoughts?\n\n\nThere\u0027s another possibility though, which would be to not allow a callback to be registered at all for a SubscriptionGroup that doesn\u0027t have a configured VCN, in which case someone that successfully registers a callback can be confident that:\n1) The config exists\n2) it\u0027s a config for which the caller has carrier privileges (as in... it\u0027s theirs)",
       "parentUuid": "4b9e5c5b_2985475b",
+      "range": {
+        "startLine": 434,
+        "startChar": 32,
+        "endLine": 434,
+        "endChar": 78
+      },
+      "revId": "e4553509aed67e4b2789e7abc01dbd3a833ffdbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "982b60a1_e2f33b07",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-02-23T02:23:00Z",
+      "side": 1,
+      "message": "Updated our implementation (and documentation) to invoke on registration. As documented, we will allow un-privileged callbacks to be registered and they will receive the status NOT_CONFIGURED.",
+      "parentUuid": "52d40e11_69ad1b86",
       "range": {
         "startLine": 434,
         "startChar": 32,
