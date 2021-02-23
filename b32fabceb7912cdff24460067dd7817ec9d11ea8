@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3dd92de6_ad1b31ff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2021-02-23T07:53:27Z",
+      "side": 1,
+      "message": "TH cannot be passed because there is a merge conflict in sc-dev, and the conflict is caused by aosp/1513051 hasn\u0027t merged into sc-dev.\nMonitor it, once aosp/1513051 has merged into sc-dev, then re-trigger TH.",
+      "revId": "b32fabceb7912cdff24460067dd7817ec9d11ea8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
