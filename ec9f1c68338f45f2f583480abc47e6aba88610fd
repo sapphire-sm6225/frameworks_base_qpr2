@@ -22,6 +22,30 @@
       },
       "revId": "ec9f1c68338f45f2f583480abc47e6aba88610fd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3140f75e_d9c8853e",
+        "filename": "StubLibraries.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2021-02-23T10:06:41Z",
+      "side": 0,
+      "message": "stable.art.module.platform.api.stubs is a super set of the public APIs.",
+      "parentUuid": "10096fae_8bbe3a5c",
+      "range": {
+        "startLine": 404,
+        "startChar": 30,
+        "endLine": 404,
+        "endChar": 36
+      },
+      "revId": "ec9f1c68338f45f2f583480abc47e6aba88610fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
