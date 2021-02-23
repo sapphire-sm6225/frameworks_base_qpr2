@@ -34,6 +34,24 @@
       "parentUuid": "cd1e9aa7_6f8ce382",
       "revId": "54c33887bc11b7aa98a6451cd542accadcdb0d8c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0f1ce830_4e16a5ef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2021-02-23T12:12:19Z",
+      "side": 1,
+      "message": "Thanks for the review. I am going to abandon this.\n\nI was following the comment http://b/157636981#comment6, but I think the comment is outdated. I am only trying to obtain the API coverage of @CorePlatformApi before we migrate to the @SystemApi.\n\nI think I can get a number offline without changing AOSP.",
+      "parentUuid": "04a42ab9_1a67c2d4",
+      "revId": "54c33887bc11b7aa98a6451cd542accadcdb0d8c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
