@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba419470_3f824c5a",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 329,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-23T02:18:30Z",
+      "side": 1,
+      "message": "nit, should this be called \"isRequest...\"?",
+      "range": {
+        "startLine": 329,
+        "startChar": 20,
+        "endLine": 329,
+        "endChar": 21
+      },
+      "revId": "92c19c5befcde07c28d54d543daecfe439a87662",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
