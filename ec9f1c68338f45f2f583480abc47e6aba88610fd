@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10096fae_8bbe3a5c",
+        "filename": "StubLibraries.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1604402
+      },
+      "writtenOn": "2021-02-23T09:05:42Z",
+      "side": 0,
+      "message": "are we excluding public APIs this way? or is stable.art.module.platform.api.stubs superset of ART apis?",
+      "range": {
+        "startLine": 404,
+        "startChar": 30,
+        "endLine": 404,
+        "endChar": 36
+      },
+      "revId": "ec9f1c68338f45f2f583480abc47e6aba88610fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
