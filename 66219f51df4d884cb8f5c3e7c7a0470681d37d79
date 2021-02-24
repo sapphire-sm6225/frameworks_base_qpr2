@@ -123,6 +123,24 @@
       "parentUuid": "8f91f2b3_3bcffa21",
       "revId": "66219f51df4d884cb8f5c3e7c7a0470681d37d79",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3d99276_cfb7bd55",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-02-24T23:28:41Z",
+      "side": 1,
+      "message": "Realized we missed the TEST_MAPPING at the root; went ahead and included it for Auto but only as post-submit.",
+      "parentUuid": "88856e4b_ea243aa5",
+      "revId": "66219f51df4d884cb8f5c3e7c7a0470681d37d79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
