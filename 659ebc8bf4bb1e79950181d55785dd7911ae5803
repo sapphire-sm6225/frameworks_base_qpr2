@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f1e6f7f_6b5b7eba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-02-24T17:39:26Z",
+      "side": 1,
+      "message": "Can you create topic and add unit tests of the new encodings to this change?\n\nThe unit tests are here:\nframeworks/opt/telephony/tests/telephonytests/src/com/android/internal/telephony/uicc/IccUtilsTest.java\n",
+      "revId": "659ebc8bf4bb1e79950181d55785dd7911ae5803",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70b357f6_fa1d111d",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-02-24T17:39:26Z",
+      "side": 1,
+      "message": "Can you explain how this is possible? If it\u0027s always masked by 0xffff how can it be negative?",
+      "range": {
+        "startLine": 311,
+        "startChar": 24,
+        "endLine": 311,
+        "endChar": 32
+      },
+      "revId": "659ebc8bf4bb1e79950181d55785dd7911ae5803",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22503ed6_c1b1f07a",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-02-24T17:39:26Z",
+      "side": 1,
+      "message": "Does this byte sometimes need to be encoded? For example \u0027^\u0027 in UTF16BE is 0x00,0x5E so it would fall into this condition but in GSM 0x5E is \u0027Ü\u0027. Encoding \u0027^\u0027 in GSM requires an escape sequence and so would get encoded as 0x1B,0x54",
+      "range": {
+        "startLine": 356,
+        "startChar": 20,
+        "endLine": 356,
+        "endChar": 80
+      },
+      "revId": "659ebc8bf4bb1e79950181d55785dd7911ae5803",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
