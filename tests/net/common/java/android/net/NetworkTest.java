@@ -153,8 +153,8 @@ public class NetworkTest {
     @Test
     public void testGetPrivateDnsBypassingCopy() {
         final Network copy = mNetwork.getPrivateDnsBypassingCopy();
-        assertEquals(mNetwork.netId, copy.netId);
-        assertNotEquals(copy.netId, copy.getNetIdForResolv());
+        assertEquals(mNetwork.getNetId(), copy.getNetId());
+        assertNotEquals(copy.getNetId(), copy.getNetIdForResolv());
         assertNotEquals(mNetwork.getNetIdForResolv(), copy.getNetIdForResolv());
     }
 }
