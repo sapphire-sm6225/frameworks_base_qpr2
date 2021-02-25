@@ -16,6 +16,29 @@
       "message": "TH cannot be passed because there is a merge conflict in sc-dev, and the conflict is caused by aosp/1513051 hasn\u0027t merged into sc-dev.\nMonitor it, once aosp/1513051 has merged into sc-dev, then re-trigger TH.",
       "revId": "b32fabceb7912cdff24460067dd7817ec9d11ea8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac8112ac_300f1227",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 8660,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-25T05:00:07Z",
+      "side": 1,
+      "message": "timerLabel ? Why is this going into an argument named transportType ?",
+      "range": {
+        "startLine": 8660,
+        "startChar": 74,
+        "endLine": 8660,
+        "endChar": 84
+      },
+      "revId": "b32fabceb7912cdff24460067dd7817ec9d11ea8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
