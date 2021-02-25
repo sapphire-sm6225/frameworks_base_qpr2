@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a336a0b_45b4f765",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-02-25T14:59:43Z",
+      "side": 1,
+      "message": "LGTM. I\u0027m not a fan of how the API surface forces us to re-create a new mNetworkCapabilities every time we want to change something. NetworkCapabilities was designed as a mutable object, and it clearly shows. But that\u0027s out of scope for this CL.",
+      "revId": "5dda1deebb22eb3c6cc6c785db84678e2b7aa7e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
