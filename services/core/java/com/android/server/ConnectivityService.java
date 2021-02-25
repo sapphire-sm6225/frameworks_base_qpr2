@@ -96,6 +96,7 @@ import android.net.INetworkMonitor;
 import android.net.INetworkMonitorCallbacks;
 import android.net.INetworkPolicyListener;
 import android.net.INetworkStatsService;
+import android.net.IOnCompleteListener;
 import android.net.IOnSetOemNetworkPreferenceListener;
 import android.net.IQosCallback;
 import android.net.ISocketKeepaliveCallback;
@@ -8976,6 +8977,22 @@ public class ConnectivityService extends IConnectivityManager.Stub
             throw new UnsupportedOperationException(
                     "setOemNetworkPreference() is only available on automotive devices.");
         }
+    }
+
+    /**
+     * Require that a work profile uses the enterprise slice as its default network, if available.
+     *
+     * If the enterprise slice is not available, the apps in the work profile will use the
+     * default network instead, if available.
+     *
+     * @param profile the work profile concerned.
+     * @param useSlice whether to use the enterprise slice.
+     * @param listener an optional listener to listen for completion of the operation.
+     */
+    @Override
+    public void setEnterpriseSlice(@NonNull final UserHandle profile, final boolean useSlice,
+            @Nullable final IOnCompleteListener listener) {
+        throw new UnsupportedOperationException("Not implemented yet");
     }
 
     /**
