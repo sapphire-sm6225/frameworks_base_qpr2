@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "88b52227_0c9d91fe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1501806
+      },
+      "writtenOn": "2021-02-25T00:46:04Z",
+      "side": 1,
+      "message": "Hello, I uploaded test code commit.\n\nhttps://android-review.googlesource.com/c/platform/frameworks/opt/telephony/+/1606514",
+      "parentUuid": "3f1e6f7f_6b5b7eba",
+      "revId": "659ebc8bf4bb1e79950181d55785dd7911ae5803",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "70b357f6_fa1d111d",
         "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
         "patchSetId": 1
