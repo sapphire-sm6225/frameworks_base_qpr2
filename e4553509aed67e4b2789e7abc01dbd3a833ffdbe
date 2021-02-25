@@ -164,6 +164,30 @@
       },
       "revId": "e4553509aed67e4b2789e7abc01dbd3a833ffdbe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "127a7503_d16fd8b5",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-02-25T13:37:04Z",
+      "side": 1,
+      "message": "NetworkCallback lets you set a timeout, so you know how long you should wait.\n\nConnDiags had the specific wrinkle that you can lose permission to learn about the diagnostics of this network at any time, and importantly gain it, and it was essential that you could file the callback and gain the permission later. I think there was a reason we decided not to send a callback for \"no permission\"... I can\u0027t remember.\n\nI like the suggestion. Thanks.",
+      "parentUuid": "982b60a1_e2f33b07",
+      "range": {
+        "startLine": 434,
+        "startChar": 32,
+        "endLine": 434,
+        "endChar": 78
+      },
+      "revId": "e4553509aed67e4b2789e7abc01dbd3a833ffdbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
