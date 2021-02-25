@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "638413ea_aaef32a5",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1501806
+      },
+      "writtenOn": "2021-02-25T00:28:59Z",
+      "side": 1,
+      "message": "If characters are include in Additional Chinese, Japanese, and Korean or historic characters, musical symbols, and mathematical symbols (Supplementary characters) for UTF-8 Character Codes, its first byte can be 0xFxxx and its length also can be 3~4 bytes. So, this value can be negative.\n\nI refered to UTF-8 code table in below link.\nhttp://titus.uni-frankfurt.de/unicode/unitestx.htm",
+      "parentUuid": "70b357f6_fa1d111d",
+      "range": {
+        "startLine": 311,
+        "startChar": 24,
+        "endLine": 311,
+        "endChar": 32
+      },
+      "revId": "659ebc8bf4bb1e79950181d55785dd7911ae5803",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "22503ed6_c1b1f07a",
         "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
         "patchSetId": 1
@@ -54,6 +78,30 @@
       "writtenOn": "2021-02-24T17:39:26Z",
       "side": 1,
       "message": "Does this byte sometimes need to be encoded? For example \u0027^\u0027 in UTF16BE is 0x00,0x5E so it would fall into this condition but in GSM 0x5E is \u0027Ü\u0027. Encoding \u0027^\u0027 in GSM requires an escape sequence and so would get encoded as 0x1B,0x54",
+      "range": {
+        "startLine": 356,
+        "startChar": 20,
+        "endLine": 356,
+        "endChar": 80
+      },
+      "revId": "659ebc8bf4bb1e79950181d55785dd7911ae5803",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d60defb8_bbd03371",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1501806
+      },
+      "writtenOn": "2021-02-25T00:28:59Z",
+      "side": 1,
+      "message": "Um, I think the case you said will be handled above \u00270x80\u0027 case, because its length is 2. So it has no problem. This case is for a with length 2 or more.",
+      "parentUuid": "22503ed6_c1b1f07a",
       "range": {
         "startLine": 356,
         "startChar": 20,
