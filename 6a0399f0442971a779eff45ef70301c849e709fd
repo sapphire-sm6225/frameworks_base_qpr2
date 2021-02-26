@@ -168,6 +168,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f78b4b35_619e80e2",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 400,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-02-26T00:47:01Z",
+      "side": 1,
+      "message": "Even if rate limiting were theoretically helpful (I don\u0027t actually think it is), I don\u0027t think it would be justifiable to do that at this point in the release cycle on a hypothetical value per effort basis.\n\nIf a carrier wants to fail safe and then immediately re-enable VCN, that\u0027s their business. There are a thousand ways a carrier can break a user\u0027s connectivity, and creating a rate-limiting scheme to prevent one of them doesn\u0027t help since it\u0027s not even preventing the easiest one(s), it just adds complexity.\n\nA carrier can already, for example, disable a user\u0027s cell data or turn it back on at will. A carrier can update the APNs configurations or meddle with various carrier configs... all far easier than creating a VCN that goes in and out of safe mode. That says nothing of the options server-side for most carriers / PoPs.\n\nThere\u0027s also nothing wrong with a carrier re-enabling a VCN with the same parameters that were used before. A server outage is a perfect (and probably the most likely) reason for safe mode, so when the server comes back, everything should be the same.",
+      "parentUuid": "0958f96b_2cc38d54",
+      "range": {
+        "startLine": 399,
+        "startChar": 0,
+        "endLine": 400,
+        "endChar": 60
+      },
+      "revId": "6a0399f0442971a779eff45ef70301c849e709fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b2642f77_ad2ea55a",
         "filename": "core/java/android/net/vcn/VcnManager.java",
         "patchSetId": 5
