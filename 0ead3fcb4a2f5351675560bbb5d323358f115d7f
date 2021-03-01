@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "99b982dc_75087e19",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-01T07:28:11Z",
+      "side": 1,
+      "message": "Changes to tests/net LGTM assuming the comment is addressed.\n\nI cannot +1 this CL without giving it OWNERS approval for FrameworksUiServicesTests,ExtServicesUnitTests, TestablesTests, FrameworksCoreTests, or FrameworksServicesTests, which I can\u0027t really comment on.\n\nIf you\u0027re adding these tests to TEST_MAPPING, I assume it\u0027s because these tests may fail differently on auto devices, or may fail on due to changes in auto-specific code. If so, then you should probably get the teams that maintain those tests to look at this CL as well.\n\nAlternatively, if you split out the tests/net changes to their own CL, I can approve that one.",
+      "revId": "0ead3fcb4a2f5351675560bbb5d323358f115d7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e22be85_fb2291bc",
+        "filename": "tests/net/TEST_MAPPING",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-01T07:28:11Z",
+      "side": 1,
+      "message": "Can you add a comment here explaining that these should not be added to presubmit because doing so would increase presubmit time and failures? Might want to add a TODO to determine which tests are different on auto, and support auto use cases in those tests.",
+      "range": {
+        "startLine": 13,
+        "startChar": 32,
+        "endLine": 13,
+        "endChar": 33
+      },
+      "revId": "0ead3fcb4a2f5351675560bbb5d323358f115d7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
