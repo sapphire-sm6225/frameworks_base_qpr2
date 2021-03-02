@@ -28,4 +28,7 @@ android_test {
     platform_apis: true,
     static_libs: ["android-support-test"],
     test_suites: ["device-tests"],
+    optimize: {
+        proguard_flags_files: ["proguard.flags"],
+    }
 }
