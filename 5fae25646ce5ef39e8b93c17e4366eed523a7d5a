@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8d4a8de_04a7d77d",
+        "filename": "tests/net/TEST_MAPPING",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-03-02T04:48:54Z",
+      "side": 1,
+      "message": "Lorenzo, I noticed FrameworksNetTests wasn\u0027t in the TEST_MAPPING file but we\u0027ll want to execute these in post-submit. Not sure why it isn\u0027t included here in the \u0027presubmit\u0027 tag but in any case, if you see any issues with this, let us know. Thanks!",
+      "range": {
+        "startLine": 19,
+        "startChar": 15,
+        "endLine": 19,
+        "endChar": 33
+      },
+      "revId": "5fae25646ce5ef39e8b93c17e4366eed523a7d5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

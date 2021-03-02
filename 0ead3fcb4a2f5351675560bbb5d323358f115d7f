@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "00540e02_92882da1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-03-02T04:48:54Z",
+      "side": 1,
+      "message": "Yep, fair enough. I\u0027ve backed out the changes to the tests above and will have a separate CL submitted as you suggest for those changes. Thanks!",
+      "parentUuid": "99b982dc_75087e19",
+      "revId": "0ead3fcb4a2f5351675560bbb5d323358f115d7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7e22be85_fb2291bc",
@@ -31,6 +49,30 @@
       "writtenOn": "2021-03-01T07:28:11Z",
       "side": 1,
       "message": "Can you add a comment here explaining that these should not be added to presubmit because doing so would increase presubmit time and failures? Might want to add a TODO to determine which tests are different on auto, and support auto use cases in those tests.",
+      "range": {
+        "startLine": 13,
+        "startChar": 32,
+        "endLine": 13,
+        "endChar": 33
+      },
+      "revId": "0ead3fcb4a2f5351675560bbb5d323358f115d7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc45a7a9_38529757",
+        "filename": "tests/net/TEST_MAPPING",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-03-02T04:48:54Z",
+      "side": 1,
+      "message": "Done. I met with smara@ and dshi@ (both on this CL) in EngProd and Test Infra to find out why this new tag was needed and updated the comments based off of those and your inputs.",
+      "parentUuid": "7e22be85_fb2291bc",
       "range": {
         "startLine": 13,
         "startChar": 32,
