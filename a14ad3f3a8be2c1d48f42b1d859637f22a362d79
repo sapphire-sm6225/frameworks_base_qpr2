@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5db4222_80095476",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-03-03T20:26:12Z",
+      "side": 1,
+      "message": "Suggest having ACTIVE | SAFE MODE signals come exclusively from the Vcn.java class, rather than splitting with VcnManagementService",
+      "range": {
+        "startLine": 488,
+        "startChar": 8,
+        "endLine": 488,
+        "endChar": 50
+      },
+      "revId": "a14ad3f3a8be2c1d48f42b1d859637f22a362d79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99844068_dfda574c",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-03-03T20:26:12Z",
+      "side": 1,
+      "message": "Let\u0027s not codify that the VCN will only ever exit safe mode if a config is updated. That\u0027s true ATM, but we\u0027ll want to do a soft restart if possible in future.",
+      "range": {
+        "startLine": 499,
+        "startChar": 16,
+        "endLine": 499,
+        "endChar": 28
+      },
+      "revId": "a14ad3f3a8be2c1d48f42b1d859637f22a362d79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20c68746_39ec354a",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 505,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-03-03T20:26:12Z",
+      "side": 1,
+      "message": "Does this get called when the VCN class also exits safe mode? afaict, this should probably just be handed by the Vcn.java class, so that it gets to decide whether it wants to exit safe mode.",
+      "range": {
+        "startLine": 502,
+        "startChar": 0,
+        "endLine": 505,
+        "endChar": 13
+      },
+      "revId": "a14ad3f3a8be2c1d48f42b1d859637f22a362d79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bf4ab955_7dfb0a6f",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-03-03T20:26:12Z",
+      "side": 1,
+      "message": "Do we need to fire a NOT_CONFIGURED callback?",
+      "range": {
+        "startLine": 549,
+        "startChar": 16,
+        "endLine": 549,
+        "endChar": 30
+      },
+      "revId": "a14ad3f3a8be2c1d48f42b1d859637f22a362d79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
