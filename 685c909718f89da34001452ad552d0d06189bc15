@@ -16,6 +16,23 @@
       "message": "Resolved merged conflicts, needs re-+2",
       "revId": "685c909718f89da34001452ad552d0d06189bc15",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "779911e6_b1683e22",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-03-03T03:22:38Z",
+      "side": 1,
+      "message": "No diffs since last +2 (rebase only I presume)? If something changed, please LMK.",
+      "revId": "685c909718f89da34001452ad552d0d06189bc15",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
