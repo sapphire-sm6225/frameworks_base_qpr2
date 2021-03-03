@@ -22,6 +22,30 @@
       },
       "revId": "0750847dbf3ad8431c715c016bd0e616a6bed19f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "afa9ffe5_8e2aaa7c",
+        "filename": "core/tests/coretests/src/android/app/usage/OWNERS",
+        "patchSetId": 3
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1376883
+      },
+      "writtenOn": "2021-03-03T17:09:21Z",
+      "side": 1,
+      "message": "done, thanks!",
+      "parentUuid": "f91dc4b7_c43390b2",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 0
+      },
+      "revId": "0750847dbf3ad8431c715c016bd0e616a6bed19f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
