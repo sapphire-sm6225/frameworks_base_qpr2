@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b592bdd9_d2603831",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-03T16:25:55Z",
+      "side": 1,
+      "message": "LGTM but I think there are tricky questions around initialization order that we need to consider.",
+      "revId": "67b6d3748942a7bb83df4fc5fb295516e3d63f07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3a4608d6_c2479d68",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 803,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-03T16:25:55Z",
+      "side": 1,
+      "message": "This will cause mConnManager to be set much later than it currently is. At the moment it is set as soon as ConnectivityService is created. In this CL, it is initialized by a runnable that is posted to the NPMS handler thread when SystemServer calls networkScoreAndNetworkManagementServiceReady.\n\nHave you tried initializing mConnManager inline inside networkScoreAndNetworkManagementServiceReady? If so, we should probably do that. If not, I think we have two problems:\n\n1. If getSystemService(ConnectivityManager.class) returns null during networkScoreAndNetworkManagementServiceReady, then I think there is no guarantee that it will return non-null here. This code is posted to the NPMS handler thread by networkScoreAndNetworkManagementServiceReady, and thus races with whatever other code causes getSystemService(ConnectivityManager.class) to start returning non-null. If this code wins the race and gets null, then mConnManager will be null until reboot and NPMS will be completely broken.\n\n\n2. Even assuming that this code is guaranteed to get a non-null mConnManager, then other services could call into NPMS before mConnManager is set, likely causing the system to crash.\n\nAt the moment it looks like the only use of mConnManager is in updateNetworkRulesNL(), so it might be enough to make that method just return early if mConnManager is null.\n\n(Or, if mConnManager is null, run the method anyway with an empty list of NetworkStateSnapshots. But it\u0027s likely that updateNetworkRulesNL won\u0027t actually do anything if there are no networks, in which case just \"return\" is fine.)\n\nThe other uses of ConnectivityManager in this class seem unaffected by this CL.",
+      "range": {
+        "startLine": 801,
+        "startChar": 0,
+        "endLine": 803,
+        "endChar": 51
+      },
+      "revId": "67b6d3748942a7bb83df4fc5fb295516e3d63f07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
