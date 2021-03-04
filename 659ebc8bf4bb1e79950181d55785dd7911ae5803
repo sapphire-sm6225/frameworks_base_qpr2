@@ -107,6 +107,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "be72eb44_05ef6a4b",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1501806
+      },
+      "writtenOn": "2021-03-04T05:39:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "192bc127_ff291abe",
+      "range": {
+        "startLine": 311,
+        "startChar": 24,
+        "endLine": 311,
+        "endChar": 32
+      },
+      "revId": "659ebc8bf4bb1e79950181d55785dd7911ae5803",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "22503ed6_c1b1f07a",
@@ -144,6 +168,54 @@
       "side": 1,
       "message": "Um, I think the case you said will be handled above \u00270x80\u0027 case, because its length is 2. So it has no problem. This case is for a with length 2 or more.",
       "parentUuid": "22503ed6_c1b1f07a",
+      "range": {
+        "startLine": 356,
+        "startChar": 20,
+        "endLine": 356,
+        "endChar": 80
+      },
+      "revId": "659ebc8bf4bb1e79950181d55785dd7911ae5803",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0de8ae05_52997fb7",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1501806
+      },
+      "writtenOn": "2021-03-04T05:39:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d60defb8_bbd03371",
+      "range": {
+        "startLine": 356,
+        "startChar": 20,
+        "endLine": 356,
+        "endChar": 80
+      },
+      "revId": "659ebc8bf4bb1e79950181d55785dd7911ae5803",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbeee470_1cdd3ce2",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1501806
+      },
+      "writtenOn": "2021-03-04T05:39:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d60defb8_bbd03371",
       "range": {
         "startLine": 356,
         "startChar": 20,
