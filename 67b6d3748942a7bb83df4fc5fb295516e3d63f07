@@ -39,6 +39,30 @@
       },
       "revId": "67b6d3748942a7bb83df4fc5fb295516e3d63f07",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "10cf284c_001f9002",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 803,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-03-04T10:13:33Z",
+      "side": 1,
+      "message": "1. Put in networkScoreAndNetworkManagementServiceReady can boot.\nBut it looks like not the function we should put initialization code.\nThus I put in bindConnectivityManager instead, that is what we do today.\nSee if it works for you.\n\n2. After consulting with Remi,\nthe system service is available after\nConnectivityServiceInitializer#onStart().\nSo I think any line after  mSystemServiceManager.startServiceFromJar(CONNECTIVITY_SERVICE_INITIALIZER_CLASS,\nShould be fine to get systemService.\nIf so we don\u0027t have any problem if get mConnManager early.\n\n3. As for getting mConnManager lately.\nmHandler.post(() -\u003e initService(initCompleteSignal));\nShould be the first thing we put in the handler thread.\nOnce it grabs the locks, no one can access updateNetworkRulesNL during that time.\nBut who knows when will it grab the locks, it\u0027s running on a different thread. 😞\nThere is a lot of service will be ready at that moment.\nSo ....  you are right it is not safe.",
+      "parentUuid": "3a4608d6_c2479d68",
+      "range": {
+        "startLine": 801,
+        "startChar": 0,
+        "endLine": 803,
+        "endChar": 51
+      },
+      "revId": "67b6d3748942a7bb83df4fc5fb295516e3d63f07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
