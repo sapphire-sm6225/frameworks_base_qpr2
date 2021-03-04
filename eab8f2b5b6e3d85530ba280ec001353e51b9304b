@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "12a112fc_41078998",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-03-04T22:15:33Z",
+      "side": 1,
+      "message": "Given that the rest of the function uses shorts it would probably be cleaner to use StandardCharsets.UTF_16BE.encode(alphaTag). Then ByteBuffer.asShortBuffer() can be called on the result to be able to read shorts directly rather than use bitwise operations to calculate them. Likewise ByteBuffer.asCharBuffer() to make it easier to read characters for the methods that need them such as the GsmAlphabet methods.",
+      "range": {
+        "startLine": 290,
+        "startChar": 8,
+        "endLine": 290,
+        "endChar": 76
+      },
+      "revId": "eab8f2b5b6e3d85530ba280ec001353e51b9304b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f90eee0f_8e4b3a31",
         "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
         "patchSetId": 5
@@ -14,6 +37,30 @@
       "writtenOn": "2021-03-04T17:57:56Z",
       "side": 1,
       "message": "I don\u0027t think this is sufficient because the lower byte might not be encodable in GSM. I think it should be replaced with GmsAlphabet.isGsmSeptets(alphaTagBytes[index]). Please add a test case that includes a string with characters in the range 128-255. Some examples include: \u0027\u0027, \u0027£\u0027 and \u0027®\u0027.",
+      "range": {
+        "startLine": 309,
+        "startChar": 20,
+        "endLine": 309,
+        "endChar": 45
+      },
+      "revId": "eab8f2b5b6e3d85530ba280ec001353e51b9304b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10fb6650_bf91d56c",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-03-04T22:15:33Z",
+      "side": 1,
+      "message": "Alternatively you can use GsmAlphabet.charToGsm instead. It will return \u0027 \u0027 (a space) if it is not encodable. It will also return GsmAlphabet.GSM_EXTENDED_ESCAPE if the character needs to be escped. This would allow this loop to keep track how many additional bytes need to be allocated in the ret array for these escape characters.",
+      "parentUuid": "f90eee0f_8e4b3a31",
       "range": {
         "startLine": 309,
         "startChar": 20,
