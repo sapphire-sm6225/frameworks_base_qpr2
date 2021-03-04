@@ -1,0 +1,913 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "4a5851ef_508d3920",
+        "filename": "telephony/java/com/android/internal/telephony/CardSubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 435,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 435,
+        "startChar": 0,
+        "endLine": 435,
+        "endChar": 105
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "7934f749_835c6f74",
+        "filename": "telephony/java/com/android/internal/telephony/CardSubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 452,
+        "startChar": 0,
+        "endLine": 452,
+        "endChar": 103
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c654038b_b96cdd08",
+        "filename": "telephony/java/com/android/internal/telephony/CardSubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 478,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 478,
+        "startChar": 0,
+        "endLine": 478,
+        "endChar": 122
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "6670da2e_18062dd0",
+        "filename": "telephony/java/com/android/internal/telephony/CardSubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 481,
+        "startChar": 0,
+        "endLine": 481,
+        "endChar": 122
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "6c000f3e_e71ca4d3",
+        "filename": "telephony/java/com/android/internal/telephony/CardSubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 482,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 482,
+        "startChar": 0,
+        "endLine": 482,
+        "endChar": 121
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ff9a2979_bfed581d",
+        "filename": "telephony/java/com/android/internal/telephony/CardSubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 484,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 484,
+        "startChar": 0,
+        "endLine": 484,
+        "endChar": 111
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "e58655fb_b6d3ef8f",
+        "filename": "telephony/java/com/android/internal/telephony/CardSubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 485,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 485,
+        "startChar": 0,
+        "endLine": 485,
+        "endChar": 119
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "14e72b87_429a86c2",
+        "filename": "telephony/java/com/android/internal/telephony/CardSubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 486,
+        "startChar": 0,
+        "endLine": 486,
+        "endChar": 122
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "208d0174_9f021dd4",
+        "filename": "telephony/java/com/android/internal/telephony/MSimDefaultPhoneNotifier.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 112,
+        "startChar": 0,
+        "endLine": 112,
+        "endChar": 102
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ee154022_5e6768cc",
+        "filename": "telephony/java/com/android/internal/telephony/MSimPhoneFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 103
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "fc83a444_aba7e492",
+        "filename": "telephony/java/com/android/internal/telephony/MSimPhoneFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 134,
+        "startChar": 0,
+        "endLine": 134,
+        "endChar": 109
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "a20dab25_b8d86ae6",
+        "filename": "telephony/java/com/android/internal/telephony/MSimPhoneFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 135,
+        "startChar": 0,
+        "endLine": 135,
+        "endChar": 101
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "4d86a965_9828399b",
+        "filename": "telephony/java/com/android/internal/telephony/MSimPhoneFactory.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 149,
+        "startChar": 0,
+        "endLine": 149,
+        "endChar": 109
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5e8f5f1e_84dbabd3",
+        "filename": "telephony/java/com/android/internal/telephony/MSimProxyManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 109,
+        "startChar": 0,
+        "endLine": 109,
+        "endChar": 102
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "091fbf04_7d4f8f5d",
+        "filename": "telephony/java/com/android/internal/telephony/Subscription.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 66,
+        "startChar": 0,
+        "endLine": 66,
+        "endChar": 4
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "8b64ba3d_2c93bc79",
+        "filename": "telephony/java/com/android/internal/telephony/Subscription.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 165,
+        "startChar": 0,
+        "endLine": 165,
+        "endChar": 124
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "cd245581_cd794e6f",
+        "filename": "telephony/java/com/android/internal/telephony/Subscription.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 255,
+        "startChar": 0,
+        "endLine": 255,
+        "endChar": 102
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "3a8fef62_6970be01",
+        "filename": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 57,
+        "startChar": 0,
+        "endLine": 57,
+        "endChar": 104
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "933942c7_ca63a5fb",
+        "filename": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 180,
+        "startChar": 0,
+        "endLine": 180,
+        "endChar": 105
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "270fb475_1e3edeb5",
+        "filename": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 181,
+        "startChar": 0,
+        "endLine": 181,
+        "endChar": 111
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "2bc6ca2d_a15742d3",
+        "filename": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 187,
+        "startChar": 0,
+        "endLine": 187,
+        "endChar": 113
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664699",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [
+        {
+          "fixId": "ee4e91ca_358531a3",
+          "description": "Change to \"telephony/java/com/android/internal/telephony/SubscriptionManager.java\"",
+          "replacements": [
+            {
+              "path": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+              "range": {
+                "startLine": 345,
+                "startChar": 22,
+                "endLine": 345,
+                "endChar": 28
+              },
+              "replacement": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "1ee44716_d09c5a1e",
+        "filename": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Common typo found: \"UNKOWN\" -- should it be \"UNKNOWN\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 345,
+        "startChar": 22,
+        "endLine": 345,
+        "endChar": 28
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664699",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [
+        {
+          "fixId": "20717fde_dae0145b",
+          "description": "Change to \"telephony/java/com/android/internal/telephony/SubscriptionManager.java\"",
+          "replacements": [
+            {
+              "path": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+              "range": {
+                "startLine": 369,
+                "startChar": 22,
+                "endLine": 369,
+                "endChar": 28
+              },
+              "replacement": "UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "3f61a6a3_70301180",
+        "filename": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Common typo found: \"UNKOWN\" -- should it be \"UNKNOWN\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 369,
+        "startChar": 22,
+        "endLine": 369,
+        "endChar": 28
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "974bc6e5_f5bd3187",
+        "filename": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 633,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 633,
+        "startChar": 0,
+        "endLine": 633,
+        "endChar": 102
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "0c533d27_604abb65",
+        "filename": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 710,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 710,
+        "startChar": 0,
+        "endLine": 710,
+        "endChar": 102
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "e64f4644_5abbcab1",
+        "filename": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 864,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 864,
+        "startChar": 0,
+        "endLine": 864,
+        "endChar": 114
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "3dac44ba_c19e7be2",
+        "filename": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 868,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 868,
+        "startChar": 0,
+        "endLine": 868,
+        "endChar": 101
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664699",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [
+        {
+          "fixId": "d20dc023_aee3b4d9",
+          "description": "Change to \"telephony/java/com/android/internal/telephony/SubscriptionManager.java\"",
+          "replacements": [
+            {
+              "path": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+              "range": {
+                "startLine": 958,
+                "startChar": 11,
+                "endLine": 958,
+                "endChar": 18
+              },
+              "replacement": "the"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "e9fb22b5_6b5f3036",
+        "filename": "telephony/java/com/android/internal/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 958,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Common typo found: \"the the\" -- should it be \"the\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 958,
+        "startChar": 11,
+        "endLine": 958,
+        "endChar": 18
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "8362826d_d4a93cde",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/CdmaServiceStateTracker.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1302,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 1302,
+        "startChar": 0,
+        "endLine": 1302,
+        "endChar": 103
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "667ed6e7_75238ba6",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/MSimCDMAPhone.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Prefer to use context.getSystemService(PowerManager.class) instead to avoid the cast.",
+      "range": {
+        "startLine": 115,
+        "startChar": 14,
+        "endLine": 115,
+        "endChar": 54
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "32ea8ff0_8524f5aa",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/MSimCdmaServiceStateTracker.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 40,
+        "startChar": 0,
+        "endLine": 40,
+        "endChar": 119
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "2829a398_a1add0a3",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/MSimGSMPhone.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 166,
+        "startChar": 0,
+        "endLine": 166,
+        "endChar": 111
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008664700",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/33470?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "8dd98ba9_ff051d93",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/MSimGsmServiceStateTracker.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:22:24Z",
+      "side": 1,
+      "message": "Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details.",
+      "range": {
+        "startLine": 38,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 118
+      },
+      "revId": "0cc8c58425fa8b422dafbd3014cd044beb3894b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
