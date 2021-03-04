@@ -224,6 +224,30 @@
       },
       "revId": "659ebc8bf4bb1e79950181d55785dd7911ae5803",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa43f299_d8180681",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-03-04T17:57:56Z",
+      "side": 1,
+      "message": "I still don\u0027t think this is right. The loop is iterating over by 2s so the \u0027^\u0027 will end up in this condition and get encoded incorrectly. This is true of several other characters as well. For these lowest 128 characters UTF16 and the GSM alphabet line up for the latin alphabetic and the numeric characters but not for many of the punctuation symbols and control characters. See:\nhttps://en.wikipedia.org/wiki/GSM_03.38#GSM_7-bit_default_alphabet_and_extension_table_of_3GPP_TS_23.038_/_GSM_03.38\n\nI checked this by patching in this change and modifying the stringToAdnStringField_81format test to used \"杜杜杜^\" and it does end up decoding to \"杜杜杜Ü\".\n\nPlease add test cases that cover this by checking strings that will be encoded with the 81 and 82 encodings and also include GSM alphabet characters that don\u0027t have the same value as the corresponding UTF16 character. Some good examples include \u0027@\u0027, \u0027$\u0027, \u0027`\u0027, \u0027^\u0027 \u0027{\u0027, \u0027]\u0027, \u0027~\u0027.",
+      "parentUuid": "cbeee470_1cdd3ce2",
+      "range": {
+        "startLine": 356,
+        "startChar": 20,
+        "endLine": 356,
+        "endChar": 80
+      },
+      "revId": "659ebc8bf4bb1e79950181d55785dd7911ae5803",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

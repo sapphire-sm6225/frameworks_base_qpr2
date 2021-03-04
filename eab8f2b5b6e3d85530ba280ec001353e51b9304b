@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f90eee0f_8e4b3a31",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-03-04T17:57:56Z",
+      "side": 1,
+      "message": "I don\u0027t think this is sufficient because the lower byte might not be encodable in GSM. I think it should be replaced with GmsAlphabet.isGsmSeptets(alphaTagBytes[index]). Please add a test case that includes a string with characters in the range 128-255. Some examples include: \u0027\u0027, \u0027£\u0027 and \u0027®\u0027.",
+      "range": {
+        "startLine": 309,
+        "startChar": 20,
+        "endLine": 309,
+        "endChar": 45
+      },
+      "revId": "eab8f2b5b6e3d85530ba280ec001353e51b9304b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
