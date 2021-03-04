@@ -1,0 +1,125 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008665307",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/378354?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ae58de4a_86453a95",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:26:02Z",
+      "side": 1,
+      "message": "Change must include a \"Sponsor:\" stanza indicating who at Google has personally signed up to take responsibility in case of any potential fallout.",
+      "range": {
+        "startLine": 6,
+        "startChar": 0,
+        "endLine": 6,
+        "endChar": 0
+      },
+      "revId": "ae3727e70e2daa3129977e3e338662b9f233c23d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008665307",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/378354?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c8ca15a3_6b365b06",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:26:02Z",
+      "side": 1,
+      "message": "Change must include a \"Tag:\" stanza. Valid tags are #compatibility #stability #security #feature #floss #gd-refactor #refactor",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 0
+      },
+      "revId": "ae3727e70e2daa3129977e3e338662b9f233c23d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008665307",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/378354?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "60ccb8c3_401bfe68",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:26:02Z",
+      "side": 1,
+      "message": "\"manual\" is not a valid test stanza. Expected one of: gd/cert/run (--device|--rust|--rhost) (\u003cfilter\u003e) OR gd/fuzz/run (--host) \u003ctest\u003e OR atest (--host) \u003ctest\u003e",
+      "range": {
+        "startLine": 19,
+        "startChar": 5,
+        "endLine": 19,
+        "endChar": 12
+      },
+      "revId": "ae3727e70e2daa3129977e3e338662b9f233c23d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008665313",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/378354?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "a49348f2_1a45d856",
+          "description": "Change to \"core/java/android/bluetooth/BluetoothDevice.java\"",
+          "replacements": [
+            {
+              "path": "core/java/android/bluetooth/BluetoothDevice.java",
+              "range": {
+                "startLine": 1777,
+                "startChar": 45,
+                "endLine": 1777,
+                "endChar": 56
+              },
+              "replacement": "successfully"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "b3ee2ed0_4a33c610",
+        "filename": "core/java/android/bluetooth/BluetoothDevice.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1777,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:26:02Z",
+      "side": 1,
+      "message": "Common typo found: \"succesfully\" -- should it be \"successfully\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 1777,
+        "startChar": 45,
+        "endLine": 1777,
+        "endChar": 56
+      },
+      "revId": "ae3727e70e2daa3129977e3e338662b9f233c23d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
