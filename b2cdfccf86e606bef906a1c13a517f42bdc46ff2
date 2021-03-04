@@ -1,0 +1,47 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008665410",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/336356?revision\u003d7",
+      "fixSuggestions": [
+        {
+          "fixId": "335b0c6b_5c1253f4",
+          "description": "Change to \"core/java/android/nfc/NdefMessageSignatureVerifier.java\"",
+          "replacements": [
+            {
+              "path": "core/java/android/nfc/NdefMessageSignatureVerifier.java",
+              "range": {
+                "startLine": 257,
+                "startChar": 54,
+                "endLine": 257,
+                "endChar": 61
+              },
+              "replacement": "occurred"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "969fefcd_40e4a550",
+        "filename": "core/java/android/nfc/NdefMessageSignatureVerifier.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-04T13:26:43Z",
+      "side": 1,
+      "message": "Common typo found: \"occured\" -- should it be \"occurred\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 257,
+        "startChar": 54,
+        "endLine": 257,
+        "endChar": 61
+      },
+      "revId": "b2cdfccf86e606bef906a1c13a517f42bdc46ff2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
