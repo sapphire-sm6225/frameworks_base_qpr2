@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c10cca70_394f9ffe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1351609
+      },
+      "writtenOn": "2021-03-05T17:30:54Z",
+      "side": 1,
+      "message": "We are using AtomicFile which lets us write to a .new file, sync, and rename() to overwrite the old file atomically, and this is standard practice on Linux. So the corruption here suggests that the phone you are testing has a FS bug regarding checkpoints that broke that mechanism. We shouldn\u0027t simply sweep the issue under the carpet in role, but should use it to find what\u0027s really going wrong under the hood and fix that thing instead.",
+      "revId": "64d9db946d668830a06998a1bada7c133107b654",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "eb92f76a_46a84d72",
