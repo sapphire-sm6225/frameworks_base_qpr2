@@ -1,0 +1,56 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008748241",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1620983?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "9a6167a0_e1bb6b4f",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1043,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-08T01:52:37Z",
+      "side": 1,
+      "message": "Prefer to use context.getSystemService(IBinder.class) instead to avoid the cast.",
+      "range": {
+        "startLine": 1043,
+        "startChar": 39,
+        "endLine": 1043,
+        "endChar": 74
+      },
+      "revId": "4f973101effe0f3528dfbfeefdf7c441ddf23033",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000008748241",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1620983?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "215296e6_d684814a",
+        "filename": "services/core/java/com/android/server/TestNetworkService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-03-08T01:52:37Z",
+      "side": 1,
+      "message": "Prefer to use context.getSystemService(IBinder.class) instead to avoid the cast.",
+      "range": {
+        "startLine": 89,
+        "startChar": 39,
+        "endLine": 89,
+        "endChar": 74
+      },
+      "revId": "4f973101effe0f3528dfbfeefdf7c441ddf23033",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
