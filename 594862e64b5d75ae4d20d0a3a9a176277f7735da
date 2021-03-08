@@ -128,6 +128,30 @@
       },
       "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45a92aef_f47e327f",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 950,
+      "author": {
+        "id": 1163305
+      },
+      "writtenOn": "2021-03-08T23:25:05Z",
+      "side": 1,
+      "message": "Sorry for cutting into the conversation. How about trying to merge this simple change which supports only 0x80 first? It does not support 0x81 and 0x82, but can fix the issue. Supporting 0x81 and 0x82 can be treated as a separate change for further improvement.",
+      "parentUuid": "34cf42c5_aefd60b3",
+      "range": {
+        "startLine": 950,
+        "startChar": 8,
+        "endLine": 950,
+        "endChar": 11
+      },
+      "revId": "594862e64b5d75ae4d20d0a3a9a176277f7735da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
