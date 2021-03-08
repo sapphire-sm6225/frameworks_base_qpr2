@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd9faef8_5abd0d7e",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-08T03:30:23Z",
+      "side": 1,
+      "message": "Presumably we need to use an all-user context so that we listen to package installs for all users",
+      "range": {
+        "startLine": 159,
+        "startChar": 8,
+        "endLine": 159,
+        "endChar": 15
+      },
+      "revId": "31670ebff4ee1ff0ba59f101c81dfa823a29e9ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "03b4a2c1_1fb26212",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-08T03:30:23Z",
+      "side": 1,
+      "message": "The doc says if you pass null then it will use the main thread of the process, which IIRC for the system server is the foreground thread. You can\u0027t run anything long or expensive or the foreground thread, so you probably need to have this run on some other thread.\n\nYou can either make a new HandlerThread for this or use the system server background thread (BackgroundThread.getHandler())",
+      "range": {
+        "startLine": 160,
+        "startChar": 48,
+        "endLine": 160,
+        "endChar": 52
+      },
+      "revId": "31670ebff4ee1ff0ba59f101c81dfa823a29e9ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "afccf47c_a78d2543",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 376,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-08T03:30:23Z",
+      "side": 1,
+      "message": "Maybe for now add a small comment saying sendPackagePermissionForUid in fact takes an appId",
+      "range": {
+        "startLine": 376,
+        "startChar": 37,
+        "endLine": 376,
+        "endChar": 56
+      },
+      "revId": "31670ebff4ee1ff0ba59f101c81dfa823a29e9ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30a1596b_07a2cc30",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-08T03:30:23Z",
+      "side": 1,
+      "message": "You should have a test to make sure that the functions are called when the broadcast is sent",
+      "range": {
+        "startLine": 763,
+        "startChar": 0,
+        "endLine": 763,
+        "endChar": 1
+      },
+      "revId": "31670ebff4ee1ff0ba59f101c81dfa823a29e9ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
