@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c2f10327_9b80a14f",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-08T06:40:24Z",
+      "side": 1,
+      "message": "How does PACKAGE_CHANGED interact with PACKAGE_ADDED and PACKAGE_REMOVED?\n\nIIRC it used to be that when a package was updated, we\u0027d receive a PACKAGE_REMOVED, immediately followed by a PACKAGE_ADDED for the same package with EXTRA_REPLACING set to true. Have you checked what happens now?\n\nIIRC the old (pre-Q) code did not listen to PACKAGE_CHANGED, so maybe we don\u0027t need to listen to that now either?",
+      "range": {
+        "startLine": 120,
+        "startChar": 30,
+        "endLine": 120,
+        "endChar": 52
+      },
+      "revId": "31670ebff4ee1ff0ba59f101c81dfa823a29e9ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fd9faef8_5abd0d7e",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 1
@@ -49,6 +72,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8c2eba2d_463342c4",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-08T06:40:24Z",
+      "side": 1,
+      "message": "Is this operation actually expensive, though? Given that it was previously blocking the PackageManager operations, and we didn\u0027t actually see any problems with that, it seems fine to do it on the main thread?",
+      "parentUuid": "03b4a2c1_1fb26212",
+      "range": {
+        "startLine": 160,
+        "startChar": 48,
+        "endLine": 160,
+        "endChar": 52
+      },
+      "revId": "31670ebff4ee1ff0ba59f101c81dfa823a29e9ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "afccf47c_a78d2543",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 1
@@ -83,6 +130,30 @@
       "writtenOn": "2021-03-08T03:30:23Z",
       "side": 1,
       "message": "You should have a test to make sure that the functions are called when the broadcast is sent",
+      "range": {
+        "startLine": 763,
+        "startChar": 0,
+        "endLine": 763,
+        "endChar": 1
+      },
+      "revId": "31670ebff4ee1ff0ba59f101c81dfa823a29e9ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a307e734_657ba11f",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-08T06:40:24Z",
+      "side": 1,
+      "message": "+1",
+      "parentUuid": "30a1596b_07a2cc30",
       "range": {
         "startLine": 763,
         "startChar": 0,
