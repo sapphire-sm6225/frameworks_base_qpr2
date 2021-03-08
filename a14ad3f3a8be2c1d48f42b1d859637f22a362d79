@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f474547_be5f9d79",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-03-08T18:33:01Z",
+      "side": 1,
+      "message": "per our conversation offline, let\u0027s update these signals to all go through Vcn.java and come back through a VcnCallback#onStatusChanged(int) method. b/181789060 is filed to track this as a followup",
+      "parentUuid": "c5db4222_80095476",
+      "range": {
+        "startLine": 488,
+        "startChar": 8,
+        "endLine": 488,
+        "endChar": 50
+      },
+      "revId": "a14ad3f3a8be2c1d48f42b1d859637f22a362d79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "99844068_dfda574c",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-03-03T20:26:12Z",
       "side": 1,
       "message": "Let\u0027s not codify that the VCN will only ever exit safe mode if a config is updated. That\u0027s true ATM, but we\u0027ll want to do a soft restart if possible in future.",
+      "range": {
+        "startLine": 499,
+        "startChar": 16,
+        "endLine": 499,
+        "endChar": 28
+      },
+      "revId": "a14ad3f3a8be2c1d48f42b1d859637f22a362d79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1de798b7_467ebe45",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-03-08T18:33:01Z",
+      "side": 1,
+      "message": "thanks for the clarification - it was my understanding that this was finalized.\n\nFrom our discussion offline last week, this works for the time being but will be fixed to go through Vcn.java after IC (b/181789060)",
+      "parentUuid": "99844068_dfda574c",
       "range": {
         "startLine": 499,
         "startChar": 16,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f080cc3_ac625b5f",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 505,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-03-08T18:33:01Z",
+      "side": 1,
+      "message": "currently this is done here - will be moved to a Vcn.java mandated approach in b/181789060 as a followup",
+      "parentUuid": "20c68746_39ec354a",
+      "range": {
+        "startLine": 502,
+        "startChar": 0,
+        "endLine": 505,
+        "endChar": 13
+      },
+      "revId": "a14ad3f3a8be2c1d48f42b1d859637f22a362d79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bf4ab955_7dfb0a6f",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-03-03T20:26:12Z",
       "side": 1,
       "message": "Do we need to fire a NOT_CONFIGURED callback?",
+      "range": {
+        "startLine": 549,
+        "startChar": 16,
+        "endLine": 549,
+        "endChar": 30
+      },
+      "revId": "a14ad3f3a8be2c1d48f42b1d859637f22a362d79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0f5e431_ddff938b",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-03-08T18:33:01Z",
+      "side": 1,
+      "message": "previously implemented in stopVcnLocked(). Moved to call directly in clearVcnConfig(). Same done for startOrUpdateVcnLocked().",
+      "parentUuid": "bf4ab955_7dfb0a6f",
       "range": {
         "startLine": 549,
         "startChar": 16,
