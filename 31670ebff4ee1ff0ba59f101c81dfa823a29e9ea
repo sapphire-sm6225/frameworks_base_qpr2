@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7bdceed8_497c90b5",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2021-03-08T16:21:03Z",
+      "side": 1,
+      "message": "\u003e How does PACKAGE_CHANGED interact with PACKAGE_ADDED and PACKAGE_REMOVED?\nThere is no interationn. PACKAGE_CHANGED intent broadcast when package has been changed like disabled/enabled.\n\n\u003e IIRC it used to be that when a package was updated, we\u0027d receive a PACKAGE_REMOVED, immediately followed by a PACKAGE_ADDED for the same package with EXTRA_REPLACING set to true. Have you checked what happens now?\nNo, it\u0027s used to be that when a package was changed not updated. I have checked that.\n\n\u003e IIRC the old (pre-Q) code did not listen to PACKAGE_CHANGED, so maybe we don\u0027t need to listen to that now either?\nNo, we don\u0027t listen to PACKAGE_CHANGED before but PermissionMnoiter listen package changed callback from PackageManagerInternal. However, I checked that the permissions(INTERNET, UPDATE_DEVICE_STATS) didn\u0027t change after receive PACKAGE_CHANGED. Thus, I think we don\u0027t need to listen to PACKAGE_CHANGED actually.",
+      "parentUuid": "c2f10327_9b80a14f",
+      "range": {
+        "startLine": 120,
+        "startChar": 30,
+        "endLine": 120,
+        "endChar": 52
+      },
+      "revId": "31670ebff4ee1ff0ba59f101c81dfa823a29e9ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fd9faef8_5abd0d7e",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 1
@@ -37,6 +61,30 @@
       "writtenOn": "2021-03-08T03:30:23Z",
       "side": 1,
       "message": "Presumably we need to use an all-user context so that we listen to package installs for all users",
+      "range": {
+        "startLine": 159,
+        "startChar": 8,
+        "endLine": 159,
+        "endChar": 15
+      },
+      "revId": "31670ebff4ee1ff0ba59f101c81dfa823a29e9ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "27887d92_d5c4f87b",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2021-03-08T16:21:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fd9faef8_5abd0d7e",
       "range": {
         "startLine": 159,
         "startChar": 8,
@@ -96,6 +144,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2f6c810d_2ae9e510",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2021-03-08T16:21:03Z",
+      "side": 1,
+      "message": "BackgroundThread.getHandler() is not formal API, so it shouldn\u0027t use on PermissionMonitor.\nI just measured the time of completing onPackageAdded/onPackageRemoved operation, it only took few milliseconds(1~3 ms on Pixel4). So looks like it\u0027s fine to do it on the main thread.",
+      "parentUuid": "8c2eba2d_463342c4",
+      "range": {
+        "startLine": 160,
+        "startChar": 48,
+        "endLine": 160,
+        "endChar": 52
+      },
+      "revId": "31670ebff4ee1ff0ba59f101c81dfa823a29e9ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "afccf47c_a78d2543",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 1
@@ -107,6 +179,30 @@
       "writtenOn": "2021-03-08T03:30:23Z",
       "side": 1,
       "message": "Maybe for now add a small comment saying sendPackagePermissionForUid in fact takes an appId",
+      "range": {
+        "startLine": 376,
+        "startChar": 37,
+        "endLine": 376,
+        "endChar": 56
+      },
+      "revId": "31670ebff4ee1ff0ba59f101c81dfa823a29e9ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed8ae17f_4c2eb13d",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 376,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2021-03-08T16:21:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "afccf47c_a78d2543",
       "range": {
         "startLine": 376,
         "startChar": 37,
@@ -154,6 +250,30 @@
       "side": 1,
       "message": "+1",
       "parentUuid": "30a1596b_07a2cc30",
+      "range": {
+        "startLine": 763,
+        "startChar": 0,
+        "endLine": 763,
+        "endChar": 1
+      },
+      "revId": "31670ebff4ee1ff0ba59f101c81dfa823a29e9ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f99434ab_2f5eb529",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2021-03-08T16:21:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a307e734_657ba11f",
       "range": {
         "startLine": 763,
         "startChar": 0,
