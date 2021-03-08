@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "222dd900_9a4de3c5",
+        "filename": "tests/net/TEST_MAPPING",
+        "patchSetId": 5
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-08T06:49:26Z",
+      "side": 1,
+      "message": "Can we remove this text? Per previous discussions, I think any presubmit testing we want to do should instead be done by ensuring that the existing tests properly cover auto use cases. Those existing tests are already in presubmit.",
+      "range": {
+        "startLine": 14,
+        "startChar": 26,
+        "endLine": 14,
+        "endChar": 69
+      },
+      "revId": "e3239e01cbdc9afb71fcbeec29ae5dfb7dbc1166",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

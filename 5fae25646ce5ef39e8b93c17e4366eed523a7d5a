@@ -22,6 +22,30 @@
       },
       "revId": "5fae25646ce5ef39e8b93c17e4366eed523a7d5a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71d98aae_5862f1ef",
+        "filename": "tests/net/TEST_MAPPING",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-08T06:49:26Z",
+      "side": 1,
+      "message": "I believe it\u0027s not in there because it has its own APCT target (networking_framework_unit_test). This is probably fine for postsubmit.",
+      "parentUuid": "a8d4a8de_04a7d77d",
+      "range": {
+        "startLine": 19,
+        "startChar": 15,
+        "endLine": 19,
+        "endChar": 33
+      },
+      "revId": "5fae25646ce5ef39e8b93c17e4366eed523a7d5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
