@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c11e785b_9108ac86",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-03-09T17:02:58Z",
+      "side": 1,
+      "message": "I was thinking this would replace the alphaTagBytes instead of having both. Encoding it twice and then looping over both in each loop is probably more messy than just using bitwise operations. So it\u0027s probably better to switch back to the way it was before if the rest of the code can\u0027t be updated to use just the alphaTagShorts array.",
+      "range": {
+        "startLine": 306,
+        "startChar": 8,
+        "endLine": 306,
+        "endChar": 77
+      },
+      "revId": "fd469584aaf2dcebce85979c81e9431512c2c1a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e4cc300_3f25e6ec",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-03-09T17:02:58Z",
+      "side": 1,
+      "message": "The method has @NonNull so it shouldn\u0027t return null here.",
+      "range": {
+        "startLine": 309,
+        "startChar": 12,
+        "endLine": 309,
+        "endChar": 24
+      },
+      "revId": "fd469584aaf2dcebce85979c81e9431512c2c1a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0f860eb_0304ff8a",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-03-09T17:02:58Z",
+      "side": 1,
+      "message": "I think this branch should be removed since it\u0027s no longer possible and so keeping it just makes the code more confusing.",
+      "range": {
+        "startLine": 384,
+        "startChar": 16,
+        "endLine": 386,
+        "endChar": 18
+      },
+      "revId": "fd469584aaf2dcebce85979c81e9431512c2c1a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
