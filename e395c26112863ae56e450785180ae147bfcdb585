@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20b2e5c4_50448a50",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-03-09T14:05:48Z",
+      "side": 1,
+      "message": "The test is now broken again without anyone touches it.\nSo this cannot be verified.\n\nhttps://dashboards.corp.google.com/_e36dc4d1_a480_40e4_9443_a5fc36e4f695?f\u003dtest_name:eq:testRequestBackgroundNetwork\u0026f\u003dclass_name:eq:android.net.cts.ConnectivityManagerTest\u0026f\u003dmodule_name:eq:CtsNetTestCases\u0026p\u003dNUM_PARAM_DEFAULT_VALUE:-1\u0026p\u003dNUM_QUERY_DAYS:100\u0026p\u003dNUM_THRESHOLD_RUNS:100\u0026p\u003dTESTSUITE:cts\n\nIt looks like TestNetworkService loses the permission that needed to register provider.\nStill not get to the bottom of this...\n\nCaused by: java.lang.SecurityException: Requires one of the following permissions: android.permission.NETWORK_SETTINGS, android.permission.NETWORK_FACTORY, android.permission.MAINLINE_NETWORK_STACK.\n...\n\tat android.net.ConnectivityManager.registerNetworkProvider(ConnectivityManager.java:3154)\n\tat com.android.server.TestNetworkService.\u003cinit\u003e(TestNetworkService.java:93)\n",
+      "revId": "e395c26112863ae56e450785180ae147bfcdb585",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
