@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f911aa10_7a920e56",
+        "filename": "packages/Connectivity/service/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-03-10T02:35:35Z",
+      "side": 1,
+      "message": "The library also needs jarjar rules, can you add this to the jarjar-rules.txt file ?\n\n  rule android.sysprop.** com.android.connectivity.sysprop.@1",
+      "range": {
+        "startLine": 58,
+        "startChar": 19,
+        "endLine": 58,
+        "endChar": 35
+      },
+      "revId": "8cc5c06ab5c6e5f51b89abdb84b105d4a1f8a3db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
