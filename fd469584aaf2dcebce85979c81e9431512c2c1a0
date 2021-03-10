@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e29ba0ce_d9f1aa84",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1501806
+      },
+      "writtenOn": "2021-03-10T01:35:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c11e785b_9108ac86",
+      "range": {
+        "startLine": 306,
+        "startChar": 8,
+        "endLine": 306,
+        "endChar": 77
+      },
+      "revId": "fd469584aaf2dcebce85979c81e9431512c2c1a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2e4cc300_3f25e6ec",
@@ -60,6 +84,30 @@
       "writtenOn": "2021-03-09T17:02:58Z",
       "side": 1,
       "message": "I think this branch should be removed since it\u0027s no longer possible and so keeping it just makes the code more confusing.",
+      "range": {
+        "startLine": 384,
+        "startChar": 16,
+        "endLine": 386,
+        "endChar": 18
+      },
+      "revId": "fd469584aaf2dcebce85979c81e9431512c2c1a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f931c2d7_e2b3d3ad",
+        "filename": "telephony/java/com/android/internal/telephony/uicc/IccUtils.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1501806
+      },
+      "writtenOn": "2021-03-10T01:35:56Z",
+      "side": 1,
+      "message": "I agree with you, so removed this branch.",
+      "parentUuid": "c0f860eb_0304ff8a",
       "range": {
         "startLine": 384,
         "startChar": 16,
