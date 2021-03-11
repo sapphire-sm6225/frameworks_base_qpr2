@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7bbcbd7_489bc4e2",
+        "filename": "tests/net/java/com/android/server/connectivity/PermissionMonitorTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 775,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-11T03:56:26Z",
+      "side": 1,
+      "message": "test",
+      "range": {
+        "startLine": 775,
+        "startChar": 16,
+        "endLine": 775,
+        "endChar": 20
+      },
+      "revId": "8366fccf00a995e4980da096919ceb39117a283a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
