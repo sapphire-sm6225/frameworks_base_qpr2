@@ -39,6 +39,30 @@
       },
       "revId": "fcc5accda1a7d4aa2c88b151a8aaeaefd8a2b022",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3eb50d7_7a44ae1d",
+        "filename": "services/tests/servicestests/src/com/android/server/apphibernation/AppHibernationServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1293785
+      },
+      "writtenOn": "2021-03-11T20:39:40Z",
+      "side": 1,
+      "message": "LocalServices are generally used in a static context to register an interface to be used by other system services as part of the service\u0027s initialization. Because it\u0027s static, if you don\u0027t remove it after each test, you end up registering a local service every time as part of test set-up which throws an exception since it expects only one registration. Hope that helps explain the rationale!",
+      "parentUuid": "9eab0524_703b0e63",
+      "range": {
+        "startLine": 97,
+        "startChar": 8,
+        "endLine": 97,
+        "endChar": 80
+      },
+      "revId": "fcc5accda1a7d4aa2c88b151a8aaeaefd8a2b022",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
