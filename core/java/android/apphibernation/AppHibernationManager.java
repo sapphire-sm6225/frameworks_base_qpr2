@@ -106,4 +106,19 @@ public final class AppHibernationManager {
             throw e.rethrowFromSystemServer();
         }
     }
+
+    /**
+     * Get the number of hibernating packages for the user. This is equivalent to the number of
+     * packages for the user that return true for {@link #isHibernatingForUser}.
+     *
+     * @hide
+     */
+    @SystemApi
+    public int getHibernatingPackagesCountForUser() {
+        try {
+            return mIAppHibernationService.getHibernatingPackagesCountForUser(mContext.getUserId());
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
 }
