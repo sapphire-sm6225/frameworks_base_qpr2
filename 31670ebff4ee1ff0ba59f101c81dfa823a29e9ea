@@ -74,6 +74,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "10ddeb48_590bf544",
+        "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2021-03-11T07:16:49Z",
+      "side": 1,
+      "message": "PACKAGE_CHANGED will happen when package are changed(application or components are enabled/diabled) and only runtime permissions will be revoked/granted during package changed. And INTERNET \u0026 UPDATE_DEVICE_STATS are not runtime permission. So I think it\u0027s not possible that OEM can changed the INTERNET permission to be deniable.\n\nBut if any of permission that we are listening change to be runtime permission, then we should go back to listen the PACKAGE_CHANGED.",
+      "parentUuid": "4c1f3390_bd1ec22f",
+      "range": {
+        "startLine": 120,
+        "startChar": 30,
+        "endLine": 120,
+        "endChar": 52
+      },
+      "revId": "31670ebff4ee1ff0ba59f101c81dfa823a29e9ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fd9faef8_5abd0d7e",
         "filename": "services/core/java/com/android/server/connectivity/PermissionMonitor.java",
         "patchSetId": 1
