@@ -16,6 +16,29 @@
       "message": "Turns out these tests weren\u0027t actually running in presubmit...",
       "revId": "fcc5accda1a7d4aa2c88b151a8aaeaefd8a2b022",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9eab0524_703b0e63",
+        "filename": "services/tests/servicestests/src/com/android/server/apphibernation/AppHibernationServiceTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1561157
+      },
+      "writtenOn": "2021-03-11T20:08:33Z",
+      "side": 1,
+      "message": "Sorry, not so familiar with the local services. Just wonder why we would remove it in the test.",
+      "range": {
+        "startLine": 97,
+        "startChar": 8,
+        "endLine": 97,
+        "endChar": 80
+      },
+      "revId": "fcc5accda1a7d4aa2c88b151a8aaeaefd8a2b022",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
