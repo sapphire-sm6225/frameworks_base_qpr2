@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4f05ed8_98005be3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2021-03-11T02:38:28Z",
+      "side": 1,
+      "message": "LGTM except comments in other topic commit which may need to be solved internally.",
+      "revId": "0c4e4a205906a6549682e8b7279922ffe11a6016",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
