@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed331e3a_2fc7c9bf",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-03-12T02:14:46Z",
+      "side": 1,
+      "message": "This is also @hide\nNetworkRequests used here should not have unwanted capabilities, since this is a (rarely used) internal mechanism that does not have an external API. So I think just using 0 for backwards compatibility with the XML format would be enough.\n(also justify it with a comment)",
+      "range": {
+        "startLine": 551,
+        "startChar": 28,
+        "endLine": 551,
+        "endChar": 49
+      },
+      "revId": "7e658439a1648b151900fe0bbec3537beffa7052",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
