@@ -97,17 +97,22 @@ public final class IpSecTransform implements AutoCloseable {
     /**
      * Starts migrating this tunnel mode transform to new source/destination addresses.
      *
-     * <p>This call only marks this transform as "going to be migrated". The actual migration
-     * happens when this transform is applied to an {@link IpSecManager#IpSecTunnelInterface}.
+     * <p>This call marks a transform for migration. A transform being migrated will be updated to
+     * use new addresses without changing the underlying keys, SPIs or sequence numbers.
      *
-     * <p>This call only applies to tunnel mode transform. Otherwise it will throw {@code
-     * UnsupportedOperationException}.
+     * <p>Callers are expected re-apply the transforms to their {@link IpSecTunnelInterface} via
+     * IpSecManager#applyTunnelModeTransform(IpSecTunnelInterface, int, IpSecTransform) immediately
+     * following this call.
+     *
+     * <p>Only MODE_TUNNEL transforms may be migrated. Attempting to migrate any other transforms
+     * will throw an {@link UnsupportedOperationException}.
      *
      * @see {@link IpSecManager#IpSecTunnelInterface#setUnderlyingNetwork(Network)}
      * @param newSourceAddress the new source address
      * @param newDestinationAddress the new destination address
      * @hide
      */
+    @SystemApi
     @RequiresFeature(PackageManager.FEATURE_IPSEC_TUNNEL_MIGRATION)
     @RequiresPermission(android.Manifest.permission.MANAGE_IPSEC_TUNNELS)
     public void migrate(
