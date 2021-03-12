@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dcee17b6_30ec80db",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-03-12T12:57:03Z",
+      "side": 1,
+      "message": "I think Jean should have a look as he\u0027s more familiar with the interaction with JobScheduler",
+      "revId": "e76ddc040feaf41b957c4c8e0f742b593acad85d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "26a6696a_e8d5b85c",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 548,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-03-12T12:57:03Z",
+      "side": 1,
+      "message": "You probably don\u0027t need a method for this, this can just be at the call site with the comment",
+      "range": {
+        "startLine": 548,
+        "startChar": 21,
+        "endLine": 548,
+        "endChar": 51
+      },
+      "revId": "e76ddc040feaf41b957c4c8e0f742b593acad85d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
