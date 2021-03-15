@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1a786b2a_a88c1a58",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1799639
+      },
+      "writtenOn": "2021-03-15T03:27:57Z",
+      "side": 1,
+      "message": "In this test case, the content of \"roles.xml\" is garbled and cannot be recognized. which will cause the system_server to restart repeatedly.",
+      "parentUuid": "c10cca70_394f9ffe",
+      "revId": "64d9db946d668830a06998a1bada7c133107b654",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "eb92f76a_46a84d72",
