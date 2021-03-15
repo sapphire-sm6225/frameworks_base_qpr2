@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70ce43ed_4cfd7487",
+        "filename": "packages/Connectivity/service/Android.bp",
+        "patchSetId": 9
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-03-15T06:11:44Z",
+      "side": 1,
+      "message": "This was fixed in the original commit (space added), I think it should be done to avoid introducing conflicts",
+      "range": {
+        "startLine": 80,
+        "startChar": 4,
+        "endLine": 80,
+        "endChar": 17
+      },
+      "revId": "46ab20b9c0c76f303a909a6c30411191a01119c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
