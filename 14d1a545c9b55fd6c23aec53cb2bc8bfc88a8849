@@ -16,6 +16,23 @@
       "message": "Hello.\nCould you please have a look on my CL?\nThanks.",
       "revId": "14d1a545c9b55fd6c23aec53cb2bc8bfc88a8849",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "79fe0e24_f9eb1aa0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1259532
+      },
+      "writtenOn": "2021-03-15T12:03:52Z",
+      "side": 1,
+      "message": "Hello,\nCan you please have a look on my CL?\nThanks.",
+      "revId": "14d1a545c9b55fd6c23aec53cb2bc8bfc88a8849",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
