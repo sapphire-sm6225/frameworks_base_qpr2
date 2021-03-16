@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d5069029_c5dbe6a7",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 538,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-16T05:29:46Z",
+      "side": 1,
+      "message": "Please avoid depending on such implementation details.\n\nCan you please instead add a int[] getTransportTypes and a int[] getCapabilities methods to NetworkRequest, that will simply call the eponymous methods in the NetworkCapabilities member ? Then you can persist the array.",
+      "range": {
+        "startLine": 533,
+        "startChar": 12,
+        "endLine": 538,
+        "endChar": 9
+      },
+      "revId": "91bba23d04962a1c804cf760970143ba74896616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e052c789_d2887f3e",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 560,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-16T05:29:46Z",
+      "side": 1,
+      "message": "So I think you have a problem here because this depends on the capabilities/tranports being actually different bits, which you can\u0027t really assume going forward.\n\nI think when you write the file you should instead write an array, e.g. a comma-separated list of ints.\n\nBut for backward compatibility, you\u0027ll need to give it a new name, and be able to read the old format.\n\nI know it\u0027s annoying, but reading the old format is necessary (and not dangerous, as old platforms won\u0027t change), while not depending on non-public details like interaction between the specific values is required for us to be able to change the module code.",
+      "range": {
+        "startLine": 560,
+        "startChar": 24,
+        "endLine": 560,
+        "endChar": 46
+      },
+      "revId": "91bba23d04962a1c804cf760970143ba74896616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d38cd95_6b760ecd",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-16T05:29:46Z",
+      "side": 1,
+      "message": "Two questions :\n❶\nUnwanted capabilities are not public API, but some OEMs might have used them with JobScheduler in their code. Are you sure such usage is impossible ? If you are not sure, you may need to keep the backward compatibility here.\n\n❷\nIs job scheduler part of a mainline module that can be rolled back ?\n\nIf it can\u0027t be rolled back (and you don\u0027t need to keep compatibility for ❶), then you don\u0027t need to write this at all – you\u0027re removing the code that reads it anyway.\n\nIf it can be rolled back, then you will need to write it, but it\u0027s worse than this because you\u0027ll also need to write both the old and new format so that the old module can re-read the XML on downgrade.",
+      "range": {
+        "startLine": 564,
+        "startChar": 36,
+        "endLine": 564,
+        "endChar": 69
+      },
+      "revId": "91bba23d04962a1c804cf760970143ba74896616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
