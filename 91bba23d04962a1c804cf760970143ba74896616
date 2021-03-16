@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b9bf5a1_f10416d8",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 538,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2021-03-16T14:27:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d5069029_c5dbe6a7",
+      "range": {
+        "startLine": 533,
+        "startChar": 12,
+        "endLine": 538,
+        "endChar": 9
+      },
+      "revId": "91bba23d04962a1c804cf760970143ba74896616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e052c789_d2887f3e",
@@ -71,6 +95,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d81970dc_7783d55b",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 560,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2021-03-16T14:27:35Z",
+      "side": 1,
+      "message": "Yes, you are right. I didn\u0027t think about the way of backward compatibility.\nIt looks like your proposal is safer and easier",
+      "parentUuid": "1ed9aac7_ee8b00ab",
+      "range": {
+        "startLine": 560,
+        "startChar": 24,
+        "endLine": 560,
+        "endChar": 46
+      },
+      "revId": "91bba23d04962a1c804cf760970143ba74896616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9d38cd95_6b760ecd",
@@ -84,6 +132,30 @@
       "writtenOn": "2021-03-16T05:29:46Z",
       "side": 1,
       "message": "Two questions :\n❶\nUnwanted capabilities are not public API, but some OEMs might have used them with JobScheduler in their code. Are you sure such usage is impossible ? If you are not sure, you may need to keep the backward compatibility here.\n\n❷\nIs job scheduler part of a mainline module that can be rolled back ?\n\nIf it can\u0027t be rolled back (and you don\u0027t need to keep compatibility for ❶), then you don\u0027t need to write this at all – you\u0027re removing the code that reads it anyway.\n\nIf it can be rolled back, then you will need to write it, but it\u0027s worse than this because you\u0027ll also need to write both the old and new format so that the old module can re-read the XML on downgrade.",
+      "range": {
+        "startLine": 564,
+        "startChar": 36,
+        "endLine": 564,
+        "endChar": 69
+      },
+      "revId": "91bba23d04962a1c804cf760970143ba74896616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "abfcebf6_7222f91c",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2021-03-16T14:27:35Z",
+      "side": 1,
+      "message": "1) answer:\n   \u003d\u003e Actually, I\u0027m not sure the usage \"Unwanted capabilities\". Therefore, I added \n   the \"UnwantedCapabilities\" related code back.\n2) answer: \n   \u003d\u003ejob scheduler is not mainline module before android T.\n     (We are done with the S-targeted work, but the feature itself is now targeting \n      T. From b/144513719)",
+      "parentUuid": "9d38cd95_6b760ecd",
       "range": {
         "startLine": 564,
         "startChar": 36,
