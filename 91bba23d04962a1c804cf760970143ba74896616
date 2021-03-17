@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1341cfe_8161b0f7",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 538,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-17T13:58:30Z",
+      "side": 1,
+      "message": "Not done. Please persist the array instead of using BitUtils.packBits.",
+      "parentUuid": "3b9bf5a1_f10416d8",
+      "range": {
+        "startLine": 533,
+        "startChar": 12,
+        "endLine": 538,
+        "endChar": 9
+      },
+      "revId": "91bba23d04962a1c804cf760970143ba74896616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e052c789_d2887f3e",
@@ -119,6 +143,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "51086bb7_69224249",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 560,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-17T13:58:30Z",
+      "side": 1,
+      "message": "Sure, but you did not implement it ; you just continued doing what JS was doing before. But what JS was doing before is now dangerous in a mainline world.\n\nWe can\u0027t ever change the value of an existing public constant, but we have no structural limitation that forces capabilities to all be a single non-overlapping bit. If we ever introduce a capability with a value that\u0027s not a single bit, this code will break. If we ever introduce a capability that doesn\u0027t fit into a long, this code will break (and we\u0027re likely to do this eventually).\n\nPlease persist an array instead. You\u0027ll have to be backward-compatible – persist the array in a different node in the XML, try to read the new node first, and if it\u0027s not there read the old node and reconstruct the new data from the old one.\n\nAlso, we\u0027ll need some more checking on the NetworkCapabilites side. There are OEMs with private constants in NetworkCapabilities. These will have been persisted because of the old code. I\u0027m not even sure how to handle this.",
+      "parentUuid": "d81970dc_7783d55b",
+      "range": {
+        "startLine": 560,
+        "startChar": 24,
+        "endLine": 560,
+        "endChar": 46
+      },
+      "revId": "91bba23d04962a1c804cf760970143ba74896616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9d38cd95_6b760ecd",
@@ -156,6 +204,30 @@
       "side": 1,
       "message": "1) answer:\n   \u003d\u003e Actually, I\u0027m not sure the usage \"Unwanted capabilities\". Therefore, I added \n   the \"UnwantedCapabilities\" related code back.\n2) answer: \n   \u003d\u003ejob scheduler is not mainline module before android T.\n     (We are done with the S-targeted work, but the feature itself is now targeting \n      T. From b/144513719)",
       "parentUuid": "9d38cd95_6b760ecd",
+      "range": {
+        "startLine": 564,
+        "startChar": 36,
+        "endLine": 564,
+        "endChar": 69
+      },
+      "revId": "91bba23d04962a1c804cf760970143ba74896616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c5ce638_68a763b3",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-17T13:58:30Z",
+      "side": 1,
+      "message": "Okay so that means that immediately we only have to deal with rollbacks of the CS mainline module.\n\nWe can change the code in NetworkCapabilities#addCapability to emit a log instead of crashing when passed an unknown value. But I think we may need to also catch exceptions here when reconstructing, for safety.",
+      "parentUuid": "abfcebf6_7222f91c",
       "range": {
         "startLine": 564,
         "startChar": 36,
