@@ -167,6 +167,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "eb393c1d_d948615e",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 560,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-17T14:20:22Z",
+      "side": 1,
+      "message": "\u003e Also, we\u0027ll need some more checking on the NetworkCapabilites side. There are OEMs with private constants in NetworkCapabilities. These will have been persisted because of the old code. I\u0027m not even sure how to handle this.\n\nI know what we can do : once you have a different tag with a different format, when reading the old format this code can restrict the capabilities to the ones that were available in R. That way, if you find the tag at the old format with capabilities that didn\u0027t exist in R, they will be ignored instead of mistaken for a different one. It\u0027s not perfect : it won\u0027t keep backward compability with a private flag, but that\u0027s impossible anyway.",
+      "parentUuid": "51086bb7_69224249",
+      "range": {
+        "startLine": 560,
+        "startChar": 24,
+        "endLine": 560,
+        "endChar": 46
+      },
+      "revId": "91bba23d04962a1c804cf760970143ba74896616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9d38cd95_6b760ecd",
