@@ -22,6 +22,30 @@
       },
       "revId": "54b88080fe2c5fe077de640aaf7be4c18e4399b3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2848d580_5bf690b8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1168158
+      },
+      "writtenOn": "2021-03-18T19:29:58Z",
+      "side": 1,
+      "message": "I am thinking maybe we can use the total size of the APK as an estimate. Wdyt?",
+      "parentUuid": "c5cf1be3_43943490",
+      "range": {
+        "startLine": 10,
+        "startChar": 1,
+        "endLine": 10,
+        "endChar": 62
+      },
+      "revId": "54b88080fe2c5fe077de640aaf7be4c18e4399b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
