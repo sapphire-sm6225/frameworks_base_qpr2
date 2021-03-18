@@ -46,6 +46,30 @@
       },
       "revId": "54b88080fe2c5fe077de640aaf7be4c18e4399b3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "53f13787_88eedbe5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-03-18T19:36:19Z",
+      "side": 1,
+      "message": "It\u0027s not good enough imo. Some apps are heavy on resources and there\u0027s no correlation between the apk size and the dex size that we can make statistically. Especially since some have compressed code and some don\u0027t",
+      "parentUuid": "2848d580_5bf690b8",
+      "range": {
+        "startLine": 10,
+        "startChar": 1,
+        "endLine": 10,
+        "endChar": 62
+      },
+      "revId": "54b88080fe2c5fe077de640aaf7be4c18e4399b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
