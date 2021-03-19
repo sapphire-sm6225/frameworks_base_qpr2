@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6347174_86004ab7",
+        "filename": "core/java/android/net/NetworkIdentity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-03-19T03:29:52Z",
+      "side": 1,
+      "message": "Is it easier to implement if we use something like\nhttps://osscs.corp.google.com/android/platform/superproject/+/master:frameworks/libs/net/common/framework/com/android/net/module/util/NetworkCapabilitiesUtils.java;drc\u003dmaster;l\u003d85 ?\nIf yes, maybe refactor that to a more common place and use that.",
+      "revId": "6fd5c3e38d23978cd5a602ea796735cbb7acea87",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d50d1fe6_4888e9db",
+        "filename": "core/java/android/net/NetworkIdentity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-03-19T03:29:52Z",
+      "side": 1,
+      "message": "prefer not to mix unpack logic with the function that supply the name string.",
+      "range": {
+        "startLine": 147,
+        "startChar": 20,
+        "endLine": 148,
+        "endChar": 46
+      },
+      "revId": "6fd5c3e38d23978cd5a602ea796735cbb7acea87",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
