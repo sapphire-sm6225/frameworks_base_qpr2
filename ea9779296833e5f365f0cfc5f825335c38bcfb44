@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6993bb7_bbcafc94",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2021-03-21T12:16:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3a084121_a2848a9e",
+      "range": {
+        "startLine": 546,
+        "startChar": 47,
+        "endLine": 551,
+        "endChar": 73
+      },
+      "revId": "ea9779296833e5f365f0cfc5f825335c38bcfb44",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8897ca37_6beab26e",
@@ -85,6 +109,30 @@
       "side": 1,
       "message": "Yes, I think yes. we will expose the addUnwantedCapability api.\n\nHi,Jean,\nPlease help to confirm and review it again.",
       "parentUuid": "8897ca37_6beab26e",
+      "range": {
+        "startLine": 986,
+        "startChar": 28,
+        "endLine": 986,
+        "endChar": 49
+      },
+      "revId": "ea9779296833e5f365f0cfc5f825335c38bcfb44",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b226bd0_bd0d5341",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 986,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2021-03-21T12:16:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aea866bb_ca7fcac8",
       "range": {
         "startLine": 986,
         "startChar": 28,
