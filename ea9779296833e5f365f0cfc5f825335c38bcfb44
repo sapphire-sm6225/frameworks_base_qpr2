@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3a084121_a2848a9e",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2021-03-21T12:09:21Z",
+      "side": 1,
+      "message": "CS will be the mainline module, so in order to reduce dependency problems, we must expose as few APIs as possible. And only publish useful and meaningful APIs. This will make our modules easier to control and keep healthy. Sharing all objects as an API will not be different from our goal of reducing dependencies, which will make it difficult for our modules to move forward.",
+      "parentUuid": "91336edc_ebf9154a",
+      "range": {
+        "startLine": 546,
+        "startChar": 47,
+        "endLine": 551,
+        "endChar": 73
+      },
+      "revId": "ea9779296833e5f365f0cfc5f825335c38bcfb44",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8897ca37_6beab26e",
         "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
         "patchSetId": 14
@@ -37,6 +61,30 @@
       "writtenOn": "2021-03-19T17:25:59Z",
       "side": 1,
       "message": "Question comes from the same vein as the other CL (https://r.android.com/1645292). addUnwantedCapability is still hidden, so right now, this change just reformats the code to be slightly more acceptable, but it doesn\u0027t fix the \"hidden API usages\". What is the end state for this? Is addUnwantedCapability going to be exposed as well?",
+      "range": {
+        "startLine": 986,
+        "startChar": 28,
+        "endLine": 986,
+        "endChar": 49
+      },
+      "revId": "ea9779296833e5f365f0cfc5f825335c38bcfb44",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aea866bb_ca7fcac8",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 986,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2021-03-21T12:09:21Z",
+      "side": 1,
+      "message": "Yes, I think yes. we will expose the addUnwantedCapability api.\n\nHi,Jean,\nPlease help to confirm and review it again.",
+      "parentUuid": "8897ca37_6beab26e",
       "range": {
         "startLine": 986,
         "startChar": 28,
