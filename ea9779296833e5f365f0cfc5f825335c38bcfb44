@@ -72,6 +72,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5bb9c1f_360cbe56",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-22T05:35:51Z",
+      "side": 1,
+      "message": "The NetworkCapabilities object is not persistable. This is the same reason we used to only persist the list of capabilities (NC contains a lot more).\n\nInterestingly, upstream/downstream bandwidth and signal strength are also not persisted, but are apparently accepted. There is documentation and a check about NetworkSpecifier being not supported if the request is persisted, but not about up/downstrem bandwidth and signal strength. Our preferred solution would be to forbid them rather than persist them.",
+      "parentUuid": "a6993bb7_bbcafc94",
+      "range": {
+        "startLine": 546,
+        "startChar": 47,
+        "endLine": 551,
+        "endChar": 73
+      },
+      "revId": "ea9779296833e5f365f0cfc5f825335c38bcfb44",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8897ca37_6beab26e",
@@ -133,6 +157,30 @@
       "side": 1,
       "message": "Done",
       "parentUuid": "aea866bb_ca7fcac8",
+      "range": {
+        "startLine": 986,
+        "startChar": 28,
+        "endLine": 986,
+        "endChar": 49
+      },
+      "revId": "ea9779296833e5f365f0cfc5f825335c38bcfb44",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "90750320_8c627bf0",
+        "filename": "apex/jobscheduler/service/java/com/android/server/job/JobStore.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 986,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-22T05:35:51Z",
+      "side": 1,
+      "message": "The intended end state is described in b/183071974. The big problem here is backward compatibility.\n\nSome OEMs have custom network capabilities that they have been maintaining manually. They have changed their numeric values over the versions as we have been adding new values, so I think we used to already have backward compatibility problems, but the important considerations are :\n• We need to be able to add capabilities past the 64th. NetworkCapabilities has no public API that would let a client assume this will fit into a long, and we know pretty much for sure that some day it will overflow, so dumping a Long will not do. We will add capabilities in Mainline updates, and we can\u0027t rule out the 65th being one of those.\n• The mainline module can be rolled back automatically. Today using addCapability or addTransportType with an unknown cap or transport will throw, which would break this code. We will change that, but I think the code here should also be hardened against exceptions being thrown in there.\n• When the system upgrades it needs to understand the old format of the old persisted requests.\n• As capabilities values are public API, they can never be changed once published. We are also forbidden from exposing non-public bits to apps in getCapabilities() and the like.\n• For private bits of OEMs, there is nothing we can do – we may not have an equivalent for their old capability, and it may have the same numeric value as that from a different OEM. It\u0027s also essentially infeasible for us to be sure of exactly what numeric values have been used, and in any case infeasible for them to keep using that same value. As I explain in the bug I think the safest thing to do is to clip the existing values to the ones present in S if we find the old format.\n\nDoes this explain this a little bit better ?\n\nSorry this here patch doesn\u0027t implement the full end solution yet, we\u0027re very much on the clock for the API here. I added a meeting in your calendar on your Monday night to discuss any point that needs clarifying or agreement on.",
+      "parentUuid": "9b226bd0_bd0d5341",
       "range": {
         "startLine": 986,
         "startChar": 28,
