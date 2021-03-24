@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "287b8fa7_614254cb",
+        "filename": "core/java/android/provider/SimPhonebookContract.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-03-24T21:04:39Z",
+      "side": 1,
+      "message": "Should just say 1; the error case isn\u0027t the normal expected range.",
+      "range": {
+        "startLine": 337,
+        "startChar": 25,
+        "endLine": 337,
+        "endChar": 47
+      },
+      "revId": "eb0893947f01e603c8e890e716b93b7974c54dda",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
