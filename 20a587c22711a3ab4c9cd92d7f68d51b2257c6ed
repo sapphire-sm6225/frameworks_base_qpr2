@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4a0dbee8_3f7f2dd3",
+        "filename": "graphics/java/android/graphics/RecordingCanvas.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2021-03-24T22:18:47Z",
+      "side": 1,
+      "message": "Actually thinking on it more I think I like the sysprop better, but the sysprop should be `ro.hwui.max_texture_allocation_size` and then this can just be MAX_BITMAP_SIZE \u003d SystemProperties.getInt(ro.hwui.max_texture_allocation_size, 100 * 1024 * 1024);\n\nGoing forward we can internally at some point replace the sysprop with Vulkan\u0027s maxMemoryAllocationSize to get this dynamically from the GPU driver instead, but the sysprop can at least align with that direction in the interim.",
+      "parentUuid": "92cd756a_34c84089",
+      "revId": "20a587c22711a3ab4c9cd92d7f68d51b2257c6ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fd8d59c0_9ff80895",
         "filename": "graphics/java/android/graphics/RecordingCanvas.java",
         "patchSetId": 1
