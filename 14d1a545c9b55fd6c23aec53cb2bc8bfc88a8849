@@ -33,6 +33,23 @@
       "message": "Hello,\nCan you please have a look on my CL?\nThanks.",
       "revId": "14d1a545c9b55fd6c23aec53cb2bc8bfc88a8849",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c349b84f_b48675c4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2021-03-24T16:59:05Z",
+      "side": 1,
+      "message": "This LGTM. Note that in S, Intent.ACTION_CLOSE_SYSTEM_DIALOGS is deprecated for 3p app usage and only privileged callers will be able to call that, check https://developer.android.com/about/versions/12/behavior-changes-all#close-system-dialogs for more details.",
+      "revId": "14d1a545c9b55fd6c23aec53cb2bc8bfc88a8849",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
