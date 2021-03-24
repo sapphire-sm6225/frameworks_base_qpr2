@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "92cd756a_34c84089",
+        "filename": "graphics/java/android/graphics/RecordingCanvas.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2021-03-24T22:06:05Z",
+      "side": 1,
+      "message": "Instead of this I think what is a reasonable alternative is to get the max area display mode \u0026 set the MAX_BITMAP_SIZE to some multiple of that.\n\nSo find the biggest display mode, and set MAX_BITMAP_SIZE to width * height * 4 (bpp) * 3 (arbitrary multiplier).\n\nThe ultimate ideal is really if this can just be the actual max 2D texture size the GPU supports. There isn\u0027t a way to query that in GLES, though.",
+      "revId": "20a587c22711a3ab4c9cd92d7f68d51b2257c6ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fd8d59c0_9ff80895",
         "filename": "graphics/java/android/graphics/RecordingCanvas.java",
         "patchSetId": 1
