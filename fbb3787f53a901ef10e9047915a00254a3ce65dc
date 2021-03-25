@@ -16,6 +16,23 @@
       "message": "It\u0027s a cherry-pick commit.",
       "revId": "fbb3787f53a901ef10e9047915a00254a3ce65dc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "614e9e49_0188d7af",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2021-03-25T11:01:30Z",
+      "side": 1,
+      "message": "It\u0027s a clean cherry-pick.",
+      "revId": "fbb3787f53a901ef10e9047915a00254a3ce65dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
