@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c4af379d_2f3ec756",
+        "filename": "graphics/java/android/graphics/RecordingCanvas.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1580654
+      },
+      "writtenOn": "2021-03-25T08:18:34Z",
+      "side": 1,
+      "message": "Thanks John. \n\nHarris, can you make this change and re-propose the patch?",
+      "parentUuid": "4a0dbee8_3f7f2dd3",
+      "revId": "20a587c22711a3ab4c9cd92d7f68d51b2257c6ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fd8d59c0_9ff80895",
         "filename": "graphics/java/android/graphics/RecordingCanvas.java",
         "patchSetId": 1
