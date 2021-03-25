@@ -75,6 +75,30 @@
       },
       "revId": "20a587c22711a3ab4c9cd92d7f68d51b2257c6ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c79bdd8e_65da9edc",
+        "filename": "graphics/java/android/graphics/RecordingCanvas.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1580654
+      },
+      "writtenOn": "2021-03-25T15:22:39Z",
+      "side": 1,
+      "message": "resolved",
+      "parentUuid": "fd8d59c0_9ff80895",
+      "range": {
+        "startLine": 297,
+        "startChar": 1,
+        "endLine": 297,
+        "endChar": 43
+      },
+      "revId": "20a587c22711a3ab4c9cd92d7f68d51b2257c6ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
