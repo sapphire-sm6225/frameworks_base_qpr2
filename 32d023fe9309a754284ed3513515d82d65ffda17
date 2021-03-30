@@ -51,6 +51,24 @@
       "parentUuid": "0b29bdd7_5f09046d",
       "revId": "32d023fe9309a754284ed3513515d82d65ffda17",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65e466e0_cc597adf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1574221
+      },
+      "writtenOn": "2021-03-30T16:29:39Z",
+      "side": 1,
+      "message": "Can\u0027t you call this internally inside the HAL if you need to? It is not the framework\u0027s contract to call this at specific times?\nEven though this call will happen in Android T, I strongly encourage you to not rely on it as it may change in the future if we so decide.",
+      "parentUuid": "7adfcbf3_858efac0",
+      "revId": "32d023fe9309a754284ed3513515d82d65ffda17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
