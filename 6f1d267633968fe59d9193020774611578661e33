@@ -16,6 +16,23 @@
       "message": "Probably should remove aidl_mapping build rule from soong and source maps functionality from the aidl compiler as well, eventually (although those changes will become more difficult to re-add over time)",
       "revId": "6f1d267633968fe59d9193020774611578661e33",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2458138_dd7794d7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2021-03-30T10:47:09Z",
+      "side": 1,
+      "message": "Nice! I thought we deleted it long ago, apparently not..",
+      "revId": "6f1d267633968fe59d9193020774611578661e33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
