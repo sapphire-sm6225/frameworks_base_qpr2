@@ -33,6 +33,29 @@
       "message": "+2 for clean cherry-pick.",
       "revId": "7fa8d8f4fa800ad70f6cbe29ec9080f3d652017e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "925d06db_af05b2ce",
+        "filename": "packages/Connectivity/framework/api/current.txt",
+        "patchSetId": 17
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-03-30T07:19:23Z",
+      "side": 1,
+      "message": "This is now unused in sc-dev and master. Can you remove it from the API surface in sc-dev and master?",
+      "range": {
+        "startLine": 71,
+        "startChar": 111,
+        "endLine": 71,
+        "endChar": 133
+      },
+      "revId": "7fa8d8f4fa800ad70f6cbe29ec9080f3d652017e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
