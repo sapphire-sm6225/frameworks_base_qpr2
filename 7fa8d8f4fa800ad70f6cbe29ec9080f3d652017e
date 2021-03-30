@@ -56,6 +56,30 @@
       },
       "revId": "7fa8d8f4fa800ad70f6cbe29ec9080f3d652017e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "03aad24d_99408568",
+        "filename": "packages/Connectivity/framework/api/current.txt",
+        "patchSetId": 17
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2021-03-30T07:22:32Z",
+      "side": 1,
+      "message": "Ok, I will do it in another cl.",
+      "parentUuid": "925d06db_af05b2ce",
+      "range": {
+        "startLine": 71,
+        "startChar": 111,
+        "endLine": 71,
+        "endChar": 133
+      },
+      "revId": "7fa8d8f4fa800ad70f6cbe29ec9080f3d652017e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
