@@ -33,6 +33,24 @@
       "message": "Can you please explain the purpose for this?\nI already have a change that does pretty much that. It should be released with T. I just want to make sure that it covers whatever you\u0027re trying to achieve.",
       "revId": "32d023fe9309a754284ed3513515d82d65ffda17",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7adfcbf3_858efac0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1711948
+      },
+      "writtenOn": "2021-03-30T06:47:12Z",
+      "side": 1,
+      "message": "When the ST server is up, it will obtain some information that the ST server through the stdev-\u003edevice.get_properties_extended of STHAL, such as concurrentCapture. However, when the audio server crashes and restarts, the ST server will not re-acquire information, and the hotword version or other information in STHAL cannot be initialized. Add a re-acquisition step here to obtain relevant information for STHAL(at least on MTK and Qualcomm platforms) .Thanks.",
+      "parentUuid": "0b29bdd7_5f09046d",
+      "revId": "32d023fe9309a754284ed3513515d82d65ffda17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
