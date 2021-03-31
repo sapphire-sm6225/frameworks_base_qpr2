@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ef8aa551_64cc4dd6",
+        "filename": "graphics/java/android/graphics/RecordingCanvas.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1241863
+      },
+      "writtenOn": "2021-03-31T14:13:19Z",
+      "side": 1,
+      "message": "MTK made the change to use ro.hwui.max_texture_allocation_size",
+      "parentUuid": "c4af379d_2f3ec756",
+      "revId": "20a587c22711a3ab4c9cd92d7f68d51b2257c6ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fd8d59c0_9ff80895",
         "filename": "graphics/java/android/graphics/RecordingCanvas.java",
         "patchSetId": 1
