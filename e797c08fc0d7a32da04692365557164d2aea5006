@@ -49,6 +49,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a03b01e1_58213227",
+        "filename": "core/java/android/nfc/NfcControllerAlwaysOnStateListener.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2021-03-31T05:27:37Z",
+      "side": 1,
+      "message": "The concept is user register a ControllerAlwaysOnStateCallback into this NfcControllerAlwaysOnStateListener and collect into callbacks here.\nHere we register a \nsingle NfcControllerAlwaysOnStateListener which includes\nControllerAlwaysOnStateCallback\"s\" to mAdapter(NfcService).\n\nI copy the structure from AdapterStateListener.java\n\nhttps://cs.android.com/android/platform/superproject/+/master:frameworks/base/core/java/android/uwb/AdapterStateListener.java;l\u003d65;drc\u003d93964f8f80dbe429e98dc71faccf485097157d5c",
+      "parentUuid": "becb5ce1_62176430",
+      "range": {
+        "startLine": 63,
+        "startChar": 29,
+        "endLine": 63,
+        "endChar": 69
+      },
+      "revId": "e797c08fc0d7a32da04692365557164d2aea5006",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "94d47649_42d4a86d",
         "filename": "core/java/android/nfc/NfcControllerAlwaysOnStateListener.java",
         "patchSetId": 1
