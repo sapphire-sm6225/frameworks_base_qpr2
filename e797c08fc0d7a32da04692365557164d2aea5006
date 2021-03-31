@@ -26,6 +26,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "55f40b40_3055ae80",
+        "filename": "core/java/android/nfc/INfcControllerAlwaysOnStateCallbacks.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1576846
+      },
+      "writtenOn": "2021-03-31T22:15:54Z",
+      "side": 1,
+      "message": "Please specify the interface as \"oneway\" since it is called from the synchronized code.",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 9
+      },
+      "revId": "e797c08fc0d7a32da04692365557164d2aea5006",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "becb5ce1_62176430",
         "filename": "core/java/android/nfc/NfcControllerAlwaysOnStateListener.java",
         "patchSetId": 1
