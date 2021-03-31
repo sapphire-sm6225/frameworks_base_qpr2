@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "acb96cfe_a5c39dc9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-31T03:23:04Z",
+      "side": 1,
+      "message": "Let\u0027s make this test API, we can\u0027t submit new system API right now and it\u0027s a better match anyway.",
+      "revId": "4e123b7720370cbc1711f149721d64c88b7d99ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c14ec1b_a36f4626",
+        "filename": "packages/Connectivity/framework/src/android/net/OemNetworkPreferences.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-03-31T03:23:04Z",
+      "side": 1,
+      "message": "It\u0027s too late to add system API, but you can @hide this and add @TestApi to the value",
+      "range": {
+        "startLine": 46,
+        "startChar": 4,
+        "endLine": 46,
+        "endChar": 7
+      },
+      "revId": "4e123b7720370cbc1711f149721d64c88b7d99ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
