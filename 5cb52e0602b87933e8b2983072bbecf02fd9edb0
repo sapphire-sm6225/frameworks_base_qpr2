@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "677248eb_965629b4",
+        "filename": "graphics/java/android/graphics/RecordingCanvas.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2021-03-31T15:36:49Z",
+      "side": 1,
+      "message": "the property should just contain the bitmap size to use itself. So this function should just be:\n\nprivate static int getPanelFrameSize() {\n    final DefaultSize \u003d 100 * 1024 * 1024; // 100 MB;\n    return Math.max(SystemProperties.getInt(\"ro.hwui.max_texture_allocation_size\", DefaultSize), DefaultSize);\n}",
+      "range": {
+        "startLine": 50,
+        "startChar": 8,
+        "endLine": 50,
+        "endChar": 17
+      },
+      "revId": "5cb52e0602b87933e8b2983072bbecf02fd9edb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
