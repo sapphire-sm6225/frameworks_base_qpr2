@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3817c5cc_8f8e17ad",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e0fee98e_15af7655",
+      "range": {
+        "startLine": 100,
+        "startChar": 42,
+        "endLine": 100,
+        "endChar": 50
+      },
+      "revId": "37975c5960dd951588d3328819afd946dc6abb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f917a9ac_497a4311",
@@ -49,6 +73,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "80064a11_9034616c",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:47Z",
+      "side": 1,
+      "message": "Not really; we expect that there may be a bunch of messages in queue when we shut down a Vcn instance, and logging them would be very noisy.\n\nThat\u0027s also the reason why in teardownAsynchronously(), we push to the front of the queue; so we can avoid processing things we don\u0027t care about.",
+      "parentUuid": "f917a9ac_497a4311",
+      "range": {
+        "startLine": 242,
+        "startChar": 12,
+        "endLine": 242,
+        "endChar": 19
+      },
+      "revId": "37975c5960dd951588d3328819afd946dc6abb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "162abea5_a2a4a396",
         "filename": "services/core/java/com/android/server/vcn/Vcn.java",
         "patchSetId": 7
@@ -60,6 +108,30 @@
       "writtenOn": "2021-04-01T19:13:30Z",
       "side": 1,
       "message": "nit: we can also be in safe mode here, right? I\u0027m wary of overloading the term \u0027active\u0027",
+      "range": {
+        "startLine": 275,
+        "startChar": 26,
+        "endLine": 275,
+        "endChar": 32
+      },
+      "revId": "37975c5960dd951588d3328819afd946dc6abb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b29c14d2_58493d1e",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "162abea5_a2a4a396",
       "range": {
         "startLine": 275,
         "startChar": 26,
@@ -95,6 +167,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6151e22e_4e619e91",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:47Z",
+      "side": 1,
+      "message": "for loops generally aren\u0027t final\u0027d.",
+      "parentUuid": "6b7e58a2_2378248e",
+      "range": {
+        "startLine": 313,
+        "startChar": 13,
+        "endLine": 313,
+        "endChar": 51
+      },
+      "revId": "37975c5960dd951588d3328819afd946dc6abb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f1dba37c_e614450d",
         "filename": "services/core/java/com/android/server/vcn/Vcn.java",
         "patchSetId": 7
@@ -106,6 +202,30 @@
       "writtenOn": "2021-04-01T19:13:30Z",
       "side": 1,
       "message": "nit: once we find a gateway connection in safe mode, do we need to look at the rest? thoughts on this instead\n```\nif (gatewayConnection.isInSafeMode()) {\n  hasSafeMode \u003d true;\n  break;\n}\n```",
+      "range": {
+        "startLine": 314,
+        "startChar": 12,
+        "endLine": 314,
+        "endChar": 77
+      },
+      "revId": "37975c5960dd951588d3328819afd946dc6abb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "76a892f2_448b6d55",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f1dba37c_e614450d",
       "range": {
         "startLine": 314,
         "startChar": 12,
@@ -139,6 +259,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "959f9571_6ff4545e",
+        "filename": "tests/vcn/java/com/android/server/VcnManagementServiceTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 923,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "49794257_56444a99",
+      "range": {
+        "startLine": 923,
+        "startChar": 56,
+        "endLine": 923,
+        "endChar": 60
+      },
+      "revId": "37975c5960dd951588d3328819afd946dc6abb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ea15aa46_00be43e9",
@@ -162,6 +306,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1076d722_a66c081a",
+        "filename": "tests/vcn/java/com/android/server/VcnManagementServiceTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 928,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea15aa46_00be43e9",
+      "range": {
+        "startLine": 928,
+        "startChar": 56,
+        "endLine": 928,
+        "endChar": 61
+      },
+      "revId": "37975c5960dd951588d3328819afd946dc6abb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d2a08ed7_1b8a8715",
@@ -175,6 +343,30 @@
       "writtenOn": "2021-04-01T19:13:30Z",
       "side": 1,
       "message": "nit: /* isInSafeMode */",
+      "range": {
+        "startLine": 954,
+        "startChar": 47,
+        "endLine": 954,
+        "endChar": 51
+      },
+      "revId": "37975c5960dd951588d3328819afd946dc6abb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3799584c_65b67665",
+        "filename": "tests/vcn/java/com/android/server/VcnManagementServiceTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 954,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d2a08ed7_1b8a8715",
       "range": {
         "startLine": 954,
         "startChar": 47,
@@ -210,6 +402,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "33e6999f_fcbff00f",
+        "filename": "tests/vcn/java/com/android/server/vcn/VcnTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:47Z",
+      "side": 1,
+      "message": "as before; for loops usually not final\u0027d",
+      "parentUuid": "17a9d5ad_776bfd5f",
+      "range": {
+        "startLine": 201,
+        "startChar": 13,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "37975c5960dd951588d3328819afd946dc6abb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e31c0730_d382bb33",
         "filename": "tests/vcn/java/com/android/server/vcn/VcnTest.java",
         "patchSetId": 7
@@ -221,6 +437,30 @@
       "writtenOn": "2021-04-01T19:13:30Z",
       "side": 1,
       "message": "nit: can we use \u0027gatewayConnections\u0027 above for this?",
+      "range": {
+        "startLine": 221,
+        "startChar": 16,
+        "endLine": 221,
+        "endChar": 47
+      },
+      "revId": "37975c5960dd951588d3328819afd946dc6abb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "36a205b0_dabd3854",
+        "filename": "tests/vcn/java/com/android/server/vcn/VcnTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e31c0730_d382bb33",
       "range": {
         "startLine": 221,
         "startChar": 16,
@@ -244,6 +484,30 @@
       "writtenOn": "2021-04-01T19:13:30Z",
       "side": 1,
       "message": "nit: /* expectInSafeMode */",
+      "range": {
+        "startLine": 227,
+        "startChar": 60,
+        "endLine": 227,
+        "endChar": 64
+      },
+      "revId": "37975c5960dd951588d3328819afd946dc6abb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55ecc55b_e644f5bd",
+        "filename": "tests/vcn/java/com/android/server/vcn/VcnTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "79cf7ad6_408601be",
       "range": {
         "startLine": 227,
         "startChar": 60,
@@ -279,6 +543,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "869b17b2_3be67b49",
+        "filename": "tests/vcn/java/com/android/server/vcn/VcnTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:47Z",
+      "side": 1,
+      "message": "That\u0027s identical to the tested case above, where one is in safe mode; the codepath is identical:\n\nTriggered by onSafeModeStatusChanged()\nQueries isInSafeMode for all gatewayConnections",
+      "parentUuid": "826b5855_2d7816d8",
+      "range": {
+        "startLine": 229,
+        "startChar": 8,
+        "endLine": 230,
+        "endChar": 63
+      },
+      "revId": "37975c5960dd951588d3328819afd946dc6abb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6787a433_bc86a92c",
         "filename": "tests/vcn/java/com/android/server/vcn/VcnTest.java",
         "patchSetId": 7
@@ -290,6 +578,30 @@
       "writtenOn": "2021-04-01T19:13:30Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 234,
+        "startChar": 60,
+        "endLine": 234,
+        "endChar": 65
+      },
+      "revId": "37975c5960dd951588d3328819afd946dc6abb2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ffe20bca_5baddaa2",
+        "filename": "tests/vcn/java/com/android/server/vcn/VcnTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6787a433_bc86a92c",
       "range": {
         "startLine": 234,
         "startChar": 60,
