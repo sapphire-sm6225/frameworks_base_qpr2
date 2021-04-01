@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8765dfef_fab8f673",
+        "filename": "tests/vcn/java/com/android/server/VcnManagementServiceTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 801,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-04-01T23:17:28Z",
+      "side": 1,
+      "message": "nit: final",
+      "range": {
+        "startLine": 801,
+        "startChar": 8,
+        "endLine": 801,
+        "endChar": 46
+      },
+      "revId": "82e2d6aff9fe2d0d6ba34be29da9ec0d34cc8cce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
