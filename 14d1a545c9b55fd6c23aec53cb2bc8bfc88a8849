@@ -50,6 +50,23 @@
       "message": "This LGTM. Note that in S, Intent.ACTION_CLOSE_SYSTEM_DIALOGS is deprecated for 3p app usage and only privileged callers will be able to call that, check https://developer.android.com/about/versions/12/behavior-changes-all#close-system-dialogs for more details.",
       "revId": "14d1a545c9b55fd6c23aec53cb2bc8bfc88a8849",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "489f5b91_d8c2bb8d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1182749
+      },
+      "writtenOn": "2021-04-01T13:23:09Z",
+      "side": 1,
+      "message": "Hello Bernardo, unfortunately we don\u0027t have power for \"Submit\", \"Autosubmit\" and \"Presubmit-Ready\". Could you help us with the further proceed this CL?",
+      "revId": "14d1a545c9b55fd6c23aec53cb2bc8bfc88a8849",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
