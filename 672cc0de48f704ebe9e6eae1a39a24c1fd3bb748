@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5de929f3_433a9446",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T01:42:55Z",
+      "side": 1,
+      "message": "It\u0027s used exactly once, so doesn\u0027t seem like it needs to be.",
+      "parentUuid": "acde11f5_bdc9ae57",
+      "range": {
+        "startLine": 369,
+        "startChar": 24,
+        "endLine": 369,
+        "endChar": 80
+      },
+      "revId": "672cc0de48f704ebe9e6eae1a39a24c1fd3bb748",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2ec7ac78_80787210",
         "filename": "services/core/java/com/android/server/VcnManagementService.java",
         "patchSetId": 1
@@ -37,6 +61,30 @@
       "writtenOn": "2021-03-31T23:47:25Z",
       "side": 1,
       "message": "nit: can we add testing for this?",
+      "range": {
+        "startLine": 971,
+        "startChar": 24,
+        "endLine": 971,
+        "endChar": 53
+      },
+      "revId": "672cc0de48f704ebe9e6eae1a39a24c1fd3bb748",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbf37a85_eb25c487",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 971,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T01:42:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2ec7ac78_80787210",
       "range": {
         "startLine": 971,
         "startChar": 24,
