@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6536b8e8_e330dddd",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 955,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "656499fe_51ec1d94",
+      "range": {
+        "startLine": 955,
+        "startChar": 4,
+        "endLine": 955,
+        "endChar": 87
+      },
+      "revId": "f18f6e624921e03582a344b324943a052b982f91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4b1d2e33_3d27d8ef",
@@ -49,6 +73,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2ea5e3cf_6dd9bf4e",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 978,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:19Z",
+      "side": 1,
+      "message": "These we generally don\u0027t do finals, in the for blocks; the scope is small enough that the final isn\u0027t necessarily useful. Sometimes the linter will even yell at you that this is unnecessary.",
+      "parentUuid": "4b1d2e33_3d27d8ef",
+      "range": {
+        "startLine": 978,
+        "startChar": 21,
+        "endLine": 978,
+        "endChar": 49
+      },
+      "revId": "f18f6e624921e03582a344b324943a052b982f91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a739d56c_a97524c2",
         "filename": "services/core/java/com/android/server/VcnManagementService.java",
         "patchSetId": 2
@@ -60,6 +108,30 @@
       "writtenOn": "2021-04-01T19:28:40Z",
       "side": 1,
       "message": "can we check this above to possibly exit early?",
+      "range": {
+        "startLine": 980,
+        "startChar": 28,
+        "endLine": 980,
+        "endChar": 55
+      },
+      "revId": "f18f6e624921e03582a344b324943a052b982f91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5abd9087_11768012",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 980,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-01T21:52:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a739d56c_a97524c2",
       "range": {
         "startLine": 980,
         "startChar": 28,
