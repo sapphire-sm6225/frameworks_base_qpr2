@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "27966b91_b89f1e30",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-04-01T19:28:40Z",
+      "side": 1,
+      "message": "ack - I slightly prefer a constant as I feel it can capture the meaning behind this a bit better, but will defer to your preferences",
+      "parentUuid": "5de929f3_433a9446",
+      "range": {
+        "startLine": 369,
+        "startChar": 24,
+        "endLine": 369,
+        "endChar": 80
+      },
+      "revId": "672cc0de48f704ebe9e6eae1a39a24c1fd3bb748",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2ec7ac78_80787210",
