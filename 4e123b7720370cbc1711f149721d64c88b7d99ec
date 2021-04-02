@@ -39,6 +39,30 @@
       },
       "revId": "4e123b7720370cbc1711f149721d64c88b7d99ec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3adb2219_a1109250",
+        "filename": "packages/Connectivity/framework/src/android/net/OemNetworkPreferences.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-04-02T00:33:29Z",
+      "side": 1,
+      "message": "Done. I actually made them hidden APIs as per http://goto/allow-test-api-access.",
+      "parentUuid": "2c14ec1b_a36f4626",
+      "range": {
+        "startLine": 46,
+        "startChar": 4,
+        "endLine": 46,
+        "endChar": 7
+      },
+      "revId": "4e123b7720370cbc1711f149721d64c88b7d99ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
