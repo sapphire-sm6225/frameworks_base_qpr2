@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33aa7bc9_8b4e1689",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-04-02T00:06:22Z",
+      "side": 1,
+      "message": "LGTM with one small question",
+      "revId": "7d985699266f2a916ffa4184d9c4ef180f8a0203",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4102383_4e193058",
+        "filename": "services/core/java/com/android/server/vcn/Vcn.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-04-02T00:06:22Z",
+      "side": 1,
+      "message": "(thought I left this comment previously but can\u0027t seem to find it)\n\nshould we be notifying for every safe mode status change? If two gateway connections are in safe mode and only one has exited, I\u0027m not sure we should notify VcnMgmtSvc (and VcnStatusCallbacks) - thoughts?",
+      "range": {
+        "startLine": 320,
+        "startChar": 8,
+        "endLine": 322,
+        "endChar": 75
+      },
+      "revId": "7d985699266f2a916ffa4184d9c4ef180f8a0203",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
