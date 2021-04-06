@@ -20,6 +20,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d56b64b1_24827c5b",
+        "filename": "packages/Connectivity/framework/src/android/net/OemNetworkPreferences.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-04-06T01:48:12Z",
+      "side": 1,
+      "message": "Let\u0027s add comment : \"Valid production preferences must be \u003e 0, negative values reserved for testing\" or so (on top)",
+      "range": {
+        "startLine": 43,
+        "startChar": 4,
+        "endLine": 43,
+        "endChar": 6
+      },
+      "revId": "4e123b7720370cbc1711f149721d64c88b7d99ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2c14ec1b_a36f4626",
         "filename": "packages/Connectivity/framework/src/android/net/OemNetworkPreferences.java",
         "patchSetId": 1
