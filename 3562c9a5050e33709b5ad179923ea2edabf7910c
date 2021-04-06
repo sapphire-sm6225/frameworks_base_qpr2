@@ -16,6 +16,23 @@
       "message": "Hi Jim,\nCould you help to review AndroidManifest.xml change?",
       "revId": "3562c9a5050e33709b5ad179923ea2edabf7910c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f11a53cd_626432d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2021-04-06T02:59:07Z",
+      "side": 1,
+      "message": "Hi Michael,\nCould you help me review the AndroidManifest.xml?",
+      "revId": "3562c9a5050e33709b5ad179923ea2edabf7910c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
