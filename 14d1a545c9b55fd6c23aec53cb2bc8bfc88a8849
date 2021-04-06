@@ -67,6 +67,23 @@
       "message": "Hello Bernardo, unfortunately we don\u0027t have power for \"Submit\", \"Autosubmit\" and \"Presubmit-Ready\". Could you help us with the further proceed this CL?",
       "revId": "14d1a545c9b55fd6c23aec53cb2bc8bfc88a8849",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9dd81293_ed0d4bbe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2021-04-06T13:25:19Z",
+      "side": 1,
+      "message": "Owners, PTAL",
+      "revId": "14d1a545c9b55fd6c23aec53cb2bc8bfc88a8849",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
