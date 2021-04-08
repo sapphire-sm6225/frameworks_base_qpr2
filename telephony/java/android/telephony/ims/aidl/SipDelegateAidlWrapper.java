@@ -79,7 +79,7 @@ public class SipDelegateAidlWrapper implements DelegateStateCallback, DelegateMe
         }
 
         @Override
-        public void closeDialog(String callId)  {
+        public void closeSession(String callId)  {
             SipDelegate d = mDelegate;
             final long token = Binder.clearCallingIdentity();
             try {
