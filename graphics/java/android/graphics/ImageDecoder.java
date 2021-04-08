@@ -804,6 +804,9 @@ public final class ImageDecoder implements AutoCloseable {
 
     private PostProcessor          mPostProcessor;
     private OnPartialImageListener mOnPartialImageListener;
+    //Mediatek Android Patch Begin, {HDR info}
+    private ColorInfoListener      mOnColorInfoListener;
+    //Mediatek Android Patch End
 
     // Objects for interacting with the input.
     private InputStream         mInputStream;
@@ -1137,6 +1140,21 @@ public final class ImageDecoder implements AutoCloseable {
         mDesiredHeight = height;
     }
 
+    //Mediatek Android Patch Begin, {enable HDR effect}
+    /**
+     *
+     * enable HDR effect.
+     *  @return {Null}
+     */
+    @NonNull
+    public void enableHdr() {
+        if (mNativePtr == 0) {
+            throw new IllegalStateException("ImageDecoder is closed!");
+        }
+        nEnableHdr(mNativePtr);
+    }
+    //Mediatek Android Patch End
+
     /** @removed
      * @deprecated Renamed to {@link #setTargetSampleSize}.
      */
@@ -1378,6 +1396,23 @@ public final class ImageDecoder implements AutoCloseable {
     public OnPartialImageListener getOnPartialImageListener() {
         return mOnPartialImageListener;
     }
+
+    //Mediatek Android Patch Begin, {HDR info}
+    /**
+     * Set HDR color info Listener.
+     */
+    public void setColorInfoListener(@Nullable ColorInfoListener listener) {
+        mOnColorInfoListener = listener;
+    }
+
+    /**
+     * Get HDR color info Listener.
+     */
+    @NonNull
+    public ColorInfoListener getColorInfoListener() {
+        return mOnColorInfoListener;
+    }
+    //Mediatek Android Patch End
 
     /**
      *  Crop the output to {@code subset} of the (possibly) scaled image.
@@ -1986,6 +2021,21 @@ public final class ImageDecoder implements AutoCloseable {
         }
     }
 
+    //Mediatek Android Patch Begin, {HDR info}
+    /**
+     * Private method called by JNI.
+     */
+    @SuppressWarnings("unused")
+    private void PostColorInfo(@NonNull ImageColorInfo colorinfo) {
+        try {
+            if (mOnColorInfoListener != null) {
+                mOnColorInfoListener.onColorInfoListener(colorinfo);
+            }
+        } finally {
+        }
+    }
+    //Mediatek Android Patch End
+
     private static native ImageDecoder nCreate(long asset,
             boolean preferAnimation, Source src) throws IOException;
     private static native ImageDecoder nCreate(ByteBuffer buffer, int position, int limit,
@@ -2013,4 +2063,8 @@ public final class ImageDecoder implements AutoCloseable {
     private static native void nClose(long nativePtr);
     private static native String nGetMimeType(long nativePtr);
     private static native ColorSpace nGetColorSpace(long nativePtr);
+    //Mediatek Android Patch Begin, {enable HDR effect}
+    private static native void nEnableHdr(long nativePtr);
+    //Mediatek Android Patch End
+
 }

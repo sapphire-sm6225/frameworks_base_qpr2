@@ -37,6 +37,12 @@ sk_sp<SkColorSpace> ImageDecoder::getDefaultColorSpace() const {
     return SkColorSpace::MakeSRGB();
 }
 
+//Mediatek Android Patch Begin, {for saving plugin instance}
+ImageDecoder::ImageDecoder(uint64_t nativePlugin) {
+    mNativePlugin = nativePlugin;
+}
+//Mediatek Android Patch End
+
 ImageDecoder::ImageDecoder(std::unique_ptr<SkAndroidCodec> codec, sk_sp<SkPngChunkReader> peeker)
     : mCodec(std::move(codec))
     , mPeeker(std::move(peeker))

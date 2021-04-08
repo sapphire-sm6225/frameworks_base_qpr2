@@ -32,7 +32,10 @@ class ANDROID_API ImageDecoder {
 public:
     std::unique_ptr<SkAndroidCodec> mCodec;
     sk_sp<SkPngChunkReader> mPeeker;
-
+    //Mediatek Android Patch Begin, {for saving plugin instance}
+    uint64_t mNativePlugin;
+    ImageDecoder(uint64_t nativePlugin);
+    //Mediatek Android Patch End
     ImageDecoder(std::unique_ptr<SkAndroidCodec> codec,
                  sk_sp<SkPngChunkReader> peeker = nullptr);
 
