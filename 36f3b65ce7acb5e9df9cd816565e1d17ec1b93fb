@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "983f30ee_f2c3c2cc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2021-04-08T20:52:36Z",
+      "side": 1,
+      "message": "Note: The \"API-Review -1\" is an old artifact when there were API changes in this CL. This API changes were removed but it looks like the old score was still left in place.",
+      "revId": "36f3b65ce7acb5e9df9cd816565e1d17ec1b93fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
