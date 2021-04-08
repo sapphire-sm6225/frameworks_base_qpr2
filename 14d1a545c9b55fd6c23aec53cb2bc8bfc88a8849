@@ -84,6 +84,23 @@
       "message": "Owners, PTAL",
       "revId": "14d1a545c9b55fd6c23aec53cb2bc8bfc88a8849",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef5f23cc_7acf3694",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1259532
+      },
+      "writtenOn": "2021-04-08T12:53:31Z",
+      "side": 1,
+      "message": "Hello Shubhangi,\nI think this CL is ready to be submitted. Could you please help to submit?\nThanks",
+      "revId": "14d1a545c9b55fd6c23aec53cb2bc8bfc88a8849",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
