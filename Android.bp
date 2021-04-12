@@ -333,6 +333,7 @@ java_library {
         // in favor of an API stubs dependency in java_library "framework" below.
         "mimemap",
         "modules-utils-os",
+        "ota_metadata_proto_java",
     ],
     // For backwards compatibility.
     stem: "framework",
