@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98613ef4_c339d44c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-04-12T14:23:13Z",
+      "side": 1,
+      "message": "Channeling feedback from engprod: they\u0027re actively looking to turn down PREUPLOAD.cfg files soon, so I\u0027d recommend implementing this using AyeAye instead, as it will stop working at some point.  😞",
+      "revId": "661c3e3e8bd53faaa432b6af6a5336611fc8709a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
