@@ -16,6 +16,24 @@
       "message": "Channeling feedback from engprod: they\u0027re actively looking to turn down PREUPLOAD.cfg files soon, so I\u0027d recommend implementing this using AyeAye instead, as it will stop working at some point.  😞",
       "revId": "661c3e3e8bd53faaa432b6af6a5336611fc8709a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db90152a_da8ef801",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2021-04-12T15:16:16Z",
+      "side": 1,
+      "message": "This just enables the general bpfmt enforcement mechanism. I would hope that before support for PREUPLOAD.cfg is removed that they put in place solutions to at least handle that. Either way this is not something that I have time for and am only enabling it because without it we end up with inconsistent formatting which makes making changes across repos a little more fiddly than they need to be.",
+      "parentUuid": "98613ef4_c339d44c",
+      "revId": "661c3e3e8bd53faaa432b6af6a5336611fc8709a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
