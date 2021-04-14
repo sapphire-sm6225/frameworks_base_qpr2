@@ -172,6 +172,9 @@ public class HandlerThread extends Thread {
 
     /**
      * Returns the identifier of this thread. See Process.myTid().
+     *
+     * @return the identifier of this thread, <em>if the {@link run()} method</em> is currently
+     * running, otherwise -1 for a started (but not yet running) or stopped thread.
      */
     public int getThreadId() {
         return mTid;
