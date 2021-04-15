@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f199be7_a9a3c11c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-04-15T14:28:03Z",
+      "side": 1,
+      "message": "Moved the defaults to packages/modules/common",
+      "revId": "e71d73ce5629298e13cb57271f7ae89b8fd8a1a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
