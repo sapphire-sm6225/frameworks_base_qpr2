@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72de26cc_35a8c0aa",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 6120,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-04-15T05:41:53Z",
+      "side": 1,
+      "message": "Rather than fail silently, I think it would be better to crash the caller. This would ensure that we don\u0027t have invalid calls that we don\u0027t know about, and should be safe since we crashed anyway.\nThis needs to do in the method called in the binder call though, not the one that handles the message on the handler.\n\nSo here it would be something like Objects.requireNonNull(..., messenger) in registerNetworkProvider(Messenger, String)",
+      "range": {
+        "startLine": 6120,
+        "startChar": 8,
+        "endLine": 6120,
+        "endChar": 34
+      },
+      "revId": "72411ccb320d26ca4ae3ec672603f0bece2d146e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1495555b_93bf4c94",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 8884,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-04-15T05:41:53Z",
+      "side": 1,
+      "message": "Similarly, could you handle it in unregisterConnectivityDiagnosticsCallback by throwing there ?",
+      "range": {
+        "startLine": 8884,
+        "startChar": 12,
+        "endLine": 8884,
+        "endChar": 14
+      },
+      "revId": "72411ccb320d26ca4ae3ec672603f0bece2d146e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12f765f7_d96d8fa4",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 9443,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-04-15T05:41:53Z",
+      "side": 1,
+      "message": "Nit: Objects.requireNonNull(\"callback must be non-null\", callback) should be equivalent, but this is fine too.",
+      "range": {
+        "startLine": 9443,
+        "startChar": 8,
+        "endLine": 9443,
+        "endChar": 94
+      },
+      "revId": "72411ccb320d26ca4ae3ec672603f0bece2d146e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
