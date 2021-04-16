@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d28aa1e2_3d2f8afd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1651020
+      },
+      "writtenOn": "2021-04-16T13:15:56Z",
+      "side": 1,
+      "message": "Can MTK confirm/verify that this change will resolve the reported issue?",
+      "revId": "05ae91b916998da4c4689b4e98cda2e17dd8078d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
