@@ -4,6 +4,7 @@ import static android.net.NetworkCapabilities.NET_CAPABILITY_IMS;
 import static android.net.NetworkCapabilities.NET_CAPABILITY_OEM_PAID;
 import static android.net.NetworkCapabilities.TRANSPORT_WIFI;
 
+import static org.junit.Assert.assertArrayEquals;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
 import static org.junit.Assert.fail;
@@ -99,6 +100,25 @@ public class JobStoreTest {
     private void waitForPendingIo() throws Exception {
         assertTrue("Timed out waiting for persistence I/O to complete",
                 mTaskStoreUnderTest.waitForWriteToCompleteForTesting(5_000L));
+    }
+
+    @Test
+    public void teststringToIntArrayAndintArrayToString() {
+        final int[] netCapabilitiesIntArray = { 1, 3, 5, 7, 9 };
+        final String netCapabilitiesStr = "1,3,5,7,9";
+        final String netCapabilitiesStrWithErrorInt1 = "1,3,a,7,9";
+        final int[] netCapabilitiesIntArrayWithErrorInt1 = { 1, 3, 7, 9 };
+        final String netCapabilitiesStrWithErrorInt2 = "1,3,a,X,9";
+        final int[] netCapabilitiesIntArrayWithErrorInt2 = { 1, 3, 9 };
+        final String emptyString = "";
+        final String str1 = JobStore.intArrayToString(netCapabilitiesIntArray);
+        assertArrayEquals(JobStore.stringToIntArray(str1), netCapabilitiesIntArray);
+        assertEquals(JobStore.stringToIntArray(emptyString).length, 0);
+        assertArrayEquals(JobStore.stringToIntArray(netCapabilitiesStrWithErrorInt1),
+                netCapabilitiesIntArrayWithErrorInt1);
+        assertArrayEquals(JobStore.stringToIntArray(netCapabilitiesStrWithErrorInt2),
+                netCapabilitiesIntArrayWithErrorInt2);
+        assertEquals(JobStore.intArrayToString(netCapabilitiesIntArray), netCapabilitiesStr);
     }
 
     @Test
