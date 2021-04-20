@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "92a683db_da4968fe",
+        "filename": "tests/vcn/java/com/android/server/vcn/VcnGatewayConnectionConnectedStateTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-04-20T23:58:40Z",
+      "side": 1,
+      "message": "nit: may be worth testing that this direction is NOT applied when !expectForwardTransform, but will defer to your domain knowledge here",
+      "range": {
+        "startLine": 156,
+        "startChar": 12,
+        "endLine": 158,
+        "endChar": 13
+      },
+      "revId": "b04713ec8f660460a8b651cb943f90efffa3f24b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
