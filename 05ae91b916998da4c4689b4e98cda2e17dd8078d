@@ -16,6 +16,24 @@
       "message": "Can MTK confirm/verify that this change will resolve the reported issue?",
       "revId": "05ae91b916998da4c4689b4e98cda2e17dd8078d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b4460d47_8b8191c7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1328424
+      },
+      "writtenOn": "2021-04-20T03:47:00Z",
+      "side": 1,
+      "message": "Requested MTK testing in b/172631355 and got response",
+      "parentUuid": "d28aa1e2_3d2f8afd",
+      "revId": "05ae91b916998da4c4689b4e98cda2e17dd8078d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
