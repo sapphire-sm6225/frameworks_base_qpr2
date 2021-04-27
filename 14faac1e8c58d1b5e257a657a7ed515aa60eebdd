@@ -46,6 +46,30 @@
       },
       "revId": "14faac1e8c58d1b5e257a657a7ed515aa60eebdd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1fe52521_e1f6273b",
+        "filename": "core/java/android/hardware/biometrics/BiometricManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1060907
+      },
+      "writtenOn": "2021-04-27T19:56:26Z",
+      "side": 1,
+      "message": "Fixed in aosp/1688605",
+      "parentUuid": "0d4fe296_1d9140e0",
+      "range": {
+        "startLine": 338,
+        "startChar": 35,
+        "endLine": 338,
+        "endChar": 64
+      },
+      "revId": "14faac1e8c58d1b5e257a657a7ed515aa60eebdd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
