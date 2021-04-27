@@ -22,6 +22,30 @@
       },
       "revId": "14faac1e8c58d1b5e257a657a7ed515aa60eebdd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d4fe296_1d9140e0",
+        "filename": "core/java/android/hardware/biometrics/BiometricManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1060907
+      },
+      "writtenOn": "2021-04-27T15:08:07Z",
+      "side": 1,
+      "message": "We should land this CL as is because it is a cherry-pick, and fix this in a followup CL.",
+      "parentUuid": "5ef38fb0_be35700a",
+      "range": {
+        "startLine": 338,
+        "startChar": 35,
+        "endLine": 338,
+        "endChar": 64
+      },
+      "revId": "14faac1e8c58d1b5e257a657a7ed515aa60eebdd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
