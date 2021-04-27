@@ -16,6 +16,29 @@
       "message": "Hey John, would you be the correct reviewer to take a look at this. go/android-hugepages (Userspace Changes -\u003e Libraries for more context)",
       "revId": "a635077254e56397d69d1170a2e6131ace4c16d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40ce6eb8_387f3724",
+        "filename": "libs/hwui/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2021-04-27T00:52:58Z",
+      "side": 1,
+      "message": "can this be stuck in a build-defined defaults or flag or similar so that HWUI\u0027s Android.bp doesn\u0027t need to have this special arch list \u0026 magic page-size number \u0026 instead just says `enable_hugewhatever: true` or defaults: [ \"android_hugepages\", hwuis-other-defaults, etc... ]` ?",
+      "range": {
+        "startLine": 533,
+        "startChar": 4,
+        "endLine": 540,
+        "endChar": 6
+      },
+      "revId": "a635077254e56397d69d1170a2e6131ace4c16d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
