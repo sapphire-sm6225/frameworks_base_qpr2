@@ -39,6 +39,30 @@
       },
       "revId": "a635077254e56397d69d1170a2e6131ace4c16d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e60543fd_eb1f6c1c",
+        "filename": "libs/hwui/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1558410
+      },
+      "writtenOn": "2021-04-28T20:18:50Z",
+      "side": 1,
+      "message": "Pulling this out into its own defaults section definitely seems like a good call. Unfortunately there doesn\u0027t seem to be a way to capture libart, lib-compiler, and libhwui with the same implementation, so we\u0027ll need to have this twice.\n\nAre there options here other than planting this in the core frameworks/base/Android.bp or the libhwui one? I\u0027d prefer to put this as far up as is reasonable, but I\u0027m unsure the top-level bp file is a good fit.",
+      "parentUuid": "40ce6eb8_387f3724",
+      "range": {
+        "startLine": 533,
+        "startChar": 4,
+        "endLine": 540,
+        "endChar": 6
+      },
+      "revId": "a635077254e56397d69d1170a2e6131ace4c16d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
