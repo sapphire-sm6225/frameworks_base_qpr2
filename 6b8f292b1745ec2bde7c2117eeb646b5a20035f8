@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee9b0776_3488efed",
+        "filename": "core/java/android/hardware/biometrics/BiometricManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-04-28T01:56:43Z",
+      "side": 0,
+      "message": "For some reason removing this unused import broke the docs build with:\nout/soong/.intermediates/frameworks/base/hidden-docs/android_common/srcjars/android/hardware/biometrics/BiometricManager.java:148: lint: Unresolved link/see tag \"KeyGenParameterSpec.Builder#setUserAuthenticationParameters(int, int)\" in android.hardware.biometrics.BiometricManager.Authenticators [101]\nout/soong/.intermediates/frameworks/base/hidden-docs/android_common/srcjars/android/hardware/biometrics/BiometricManager.java:174: lint: Unresolved link/see tag \"KeyGenParameterSpec.Builder#setUserAuthenticationParameters(int, int)\" in android.hardware.biometrics.BiometricManager.Authenticators [101]",
+      "revId": "6b8f292b1745ec2bde7c2117eeb646b5a20035f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
