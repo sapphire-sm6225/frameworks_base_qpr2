@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c513fd59_4f8aaedb",
+        "filename": "tests/vcn/java/com/android/server/vcn/VcnGatewayConnectionConnectedStateTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1463964
+      },
+      "writtenOn": "2021-04-28T00:54:45Z",
+      "side": 1,
+      "message": "nit: I find the following slightly more readable, but feel free to ignore / only change if further revs are needed\n\n```\nexpectForwardTransform ? times(1) : never()\n```",
+      "range": {
+        "startLine": 164,
+        "startChar": 26,
+        "endLine": 164,
+        "endChar": 63
+      },
+      "revId": "3bbebbd3395d123f4eec853cb7b213737118332d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
