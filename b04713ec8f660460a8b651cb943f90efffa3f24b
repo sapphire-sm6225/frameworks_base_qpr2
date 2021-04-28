@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c661f67_0a7f4ada",
+        "filename": "tests/vcn/java/com/android/server/vcn/VcnGatewayConnectionConnectedStateTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-28T00:25:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "92a683db_da4968fe",
+      "range": {
+        "startLine": 156,
+        "startChar": 12,
+        "endLine": 158,
+        "endChar": 13
+      },
+      "revId": "b04713ec8f660460a8b651cb943f90efffa3f24b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0c1939da_07236925",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-04-21T00:00:15Z",
       "side": 1,
       "message": "per conversation offline, this shouldn\u0027t be called for DIRECTION_FWD",
+      "range": {
+        "startLine": 160,
+        "startChar": 38,
+        "endLine": 160,
+        "endChar": 61
+      },
+      "revId": "b04713ec8f660460a8b651cb943f90efffa3f24b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "80404f17_f9e6eb29",
+        "filename": "tests/vcn/java/com/android/server/vcn/VcnGatewayConnectionConnectedStateTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-04-28T00:25:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0c1939da_07236925",
       "range": {
         "startLine": 160,
         "startChar": 38,
