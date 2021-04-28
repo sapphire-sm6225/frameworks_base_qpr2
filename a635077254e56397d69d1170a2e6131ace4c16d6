@@ -87,6 +87,30 @@
       },
       "revId": "a635077254e56397d69d1170a2e6131ace4c16d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d0fb9ec_ac4be773",
+        "filename": "libs/hwui/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-04-28T20:41:03Z",
+      "side": 1,
+      "message": "A defaults module can go anywhere, but I don\u0027t have a good suggestion on where to put it.  Under build/ doesn\u0027t seem quite right.  Maybe system/core/hugepages/Android.bp?  Or in frameworks/native/Android.bp if that is present in the aosp-master-art manifest?",
+      "parentUuid": "fbf2dd80_b21858ac",
+      "range": {
+        "startLine": 533,
+        "startChar": 4,
+        "endLine": 540,
+        "endChar": 6
+      },
+      "revId": "a635077254e56397d69d1170a2e6131ace4c16d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
