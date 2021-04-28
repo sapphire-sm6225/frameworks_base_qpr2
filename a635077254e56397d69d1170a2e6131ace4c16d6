@@ -63,6 +63,30 @@
       },
       "revId": "a635077254e56397d69d1170a2e6131ace4c16d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbf2dd80_b21858ac",
+        "filename": "libs/hwui/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2021-04-28T20:27:34Z",
+      "side": 1,
+      "message": "you should probably ask ccross or someone on build side for their recommendation. I think to have this be a cross-Android.bp-shared-thing it needs to go somewhere in build/",
+      "parentUuid": "e60543fd_eb1f6c1c",
+      "range": {
+        "startLine": 533,
+        "startChar": 4,
+        "endLine": 540,
+        "endChar": 6
+      },
+      "revId": "a635077254e56397d69d1170a2e6131ace4c16d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
