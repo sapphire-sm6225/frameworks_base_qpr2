@@ -87,6 +87,7 @@ stubs_defaults {
     high_mem: true, // Lots of sources => high memory use, see b/170701554
     installable: false,
     annotations_enabled: true,
+    exclude_annotations: ["androidx.annotation.RequiresApi"],
     previous_api: ":android.api.public.latest",
     merge_annotations_dirs: [
         "metalava-manual",
@@ -512,6 +513,7 @@ droidstubs {
     installable: false,
     sdk_version: "core_platform",
     annotations_enabled: true,
+    exclude_annotations: ["androidx.annotation.RequiresApi"],
     previous_api: ":android.api.public.latest",
     merge_annotations_dirs: [
         "metalava-manual",
