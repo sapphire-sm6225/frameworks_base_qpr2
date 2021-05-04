@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0317444e_4c230ea8",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 7724,
+      "author": {
+        "id": 1060562
+      },
+      "writtenOn": "2021-05-04T16:20:55Z",
+      "side": 1,
+      "message": "add flag PendingIntent.FLAG_IMMUTABLE for DeviceBootTest to pass",
+      "revId": "94ab418686da1c76f422f43cb11ab391ebe3b6bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
