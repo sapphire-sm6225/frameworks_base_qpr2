@@ -16,6 +16,24 @@
       "message": "add flag PendingIntent.FLAG_IMMUTABLE for DeviceBootTest to pass",
       "revId": "94ab418686da1c76f422f43cb11ab391ebe3b6bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d88e1c66_bd85af51",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 7724,
+      "author": {
+        "id": 1004424
+      },
+      "writtenOn": "2021-05-04T19:39:09Z",
+      "side": 1,
+      "message": "Adding the PendingIntent.FLAG_IMMUTABLE changes the intent, and trying to \nretrieve it with getBroadcast will always return null. \n\nSnippet of documentation from PendingIntent class:\n\u003e Also note that flags like {@link #FLAG_ONE_SHOT} or {@link #FLAG_IMMUTABLE} describe the\n\u003e PendingIntent instance and thus, are used to identify it. Any calls to retrieve or modify a\n\u003e PendingIntent created with these flags will also require these flags to be supplied in\n\u003e conjunction with others.\n\nSo I guess we also need to add FLAG_IMMUTABLE when creating this intent. According to docs the creator of the intent can still change it if that is needed.\n\n\u003e FLAG_UPDATE_CURRENT still works even if FLAG_IMMUTABLE is set - \n\u003e the creator of the PendingIntent can always update the PendingIntent\n\u003e itself. The IMMUTABLE flag only limits the ability to alter the \n\u003e semantics of the intent that is sent by send() by the invoker of send().\n\nWill update and test with FLAG_IMMUTABLE on the PendingIntent used in call\nALarmManager.",
+      "parentUuid": "0317444e_4c230ea8",
+      "revId": "94ab418686da1c76f422f43cb11ab391ebe3b6bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
