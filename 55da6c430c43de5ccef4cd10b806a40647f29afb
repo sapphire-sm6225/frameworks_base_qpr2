@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a74573c7_17dcd7a4",
+        "filename": "core/java/android/net/NetworkIdentity.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-05-05T09:04:05Z",
+      "side": 1,
+      "message": "With these 2 functions copied and modified from other place, I don\u0027t really feel comfortable to add that much code just because we want to do some dump.\n\n1. It looks to me this function is a copy of appendStringRepresentationOfBitMaskToStringBuilder but with few modifications to fit our bit mask definition.\nIs it better if we re-define these constants just like the caps in NetworkCapabilties(1, 2 ,3 ....), and shift it to bit mask when use it?\nIf so we can move appendStringRepresentationOfBitMaskToStringBuilder to a common Util class and reuse the function.\n\n2. An alternative way is to use simpler approach.\nSuch as Arrays.toString(list.toArray())\nThe output might not be that pretty but it will contain all information we need, right?\n\nNot sure which one is better, but if you want to go with option 1 I think opinion from Jean is needed to double confirm.",
+      "range": {
+        "startLine": 138,
+        "startChar": 16,
+        "endLine": 138,
+        "endChar": 33
+      },
+      "revId": "55da6c430c43de5ccef4cd10b806a40647f29afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59c9fbc7_d92589f0",
+        "filename": "core/java/android/net/NetworkTemplate.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 643,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-05-05T09:04:05Z",
+      "side": 1,
+      "message": "Names?",
+      "range": {
+        "startLine": 643,
+        "startChar": 26,
+        "endLine": 643,
+        "endChar": 43
+      },
+      "revId": "55da6c430c43de5ccef4cd10b806a40647f29afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b37d4264_f61097a4",
+        "filename": "core/java/android/net/NetworkIdentity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-05-05T09:04:05Z",
+      "side": 1,
+      "message": "I think we need to test this if we want to use this function.\nBut don\u0027t create function like this would be better.\nIt\u0027s more effort to maintain.\n\nLike I said in previous comment, can we use the function in NetworkCapabilitiesUtil?\nIt looks to me that we can reuse that.\nBut instead of pass that directly into nameOfOemManaged, you just need to convert the output of unpackBits to bit mask, right? \n  e.g. nameOfOemManaged(1 \u003c\u003c oemManagedValue)\nOr is there anything I missed?",
+      "parentUuid": "2f89bd03_87f91d69",
+      "revId": "6fd5c3e38d23978cd5a602ea796735cbb7acea87",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d50d1fe6_4888e9db",
         "filename": "core/java/android/net/NetworkIdentity.java",
         "patchSetId": 1
