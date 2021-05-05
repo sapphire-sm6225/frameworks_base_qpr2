@@ -34,6 +34,24 @@
       "parentUuid": "0317444e_4c230ea8",
       "revId": "94ab418686da1c76f422f43cb11ab391ebe3b6bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7aa66f17_fee5c83e",
+        "filename": "services/core/java/com/android/server/notification/NotificationManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 7724,
+      "author": {
+        "id": 1060562
+      },
+      "writtenOn": "2021-05-05T17:33:50Z",
+      "side": 1,
+      "message": "Ah, yeah, sorry, it\u0027s marked with FLAG_IMMUTABLE in S so it ought to be safe to add here too",
+      "parentUuid": "d88e1c66_bd85af51",
+      "revId": "94ab418686da1c76f422f43cb11ab391ebe3b6bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
