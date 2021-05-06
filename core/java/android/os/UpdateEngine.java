@@ -424,6 +424,14 @@ public class UpdateEngine {
         }
     }
 
+    public void setBootSlot(boolean switchToOther) {
+        try {
+            mUpdateEngine.setBootSlot(switchToOther);
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
     /**
      * Unbinds the last bound callback function.
      */
