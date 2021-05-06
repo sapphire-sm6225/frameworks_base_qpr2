@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "91243bb4_5adfdd79",
+        "filename": "core/java/android/net/NetworkIdentity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1565997
+      },
+      "writtenOn": "2021-05-06T15:59:58Z",
+      "side": 1,
+      "message": "I think I see what you\u0027re getting at. I used the NetworkCapabilitiesUtils.unpackBits() function instead here. My thought had been to avoid passing an extra array when I didn\u0027t need to, but I can see how adding extra code would be undesirable.",
+      "parentUuid": "b37d4264_f61097a4",
+      "revId": "6fd5c3e38d23978cd5a602ea796735cbb7acea87",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d50d1fe6_4888e9db",

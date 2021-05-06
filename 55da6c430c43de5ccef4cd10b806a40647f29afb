@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d58be046_f6acafb1",
+        "filename": "core/java/android/net/NetworkIdentity.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1565997
+      },
+      "writtenOn": "2021-05-06T15:59:58Z",
+      "side": 1,
+      "message": "String-ifying a list is fine in my opinion, since it just needs to be human readable for debugging purposes.",
+      "parentUuid": "a74573c7_17dcd7a4",
+      "range": {
+        "startLine": 138,
+        "startChar": 16,
+        "endLine": 138,
+        "endChar": 33
+      },
+      "revId": "55da6c430c43de5ccef4cd10b806a40647f29afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "59c9fbc7_d92589f0",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-05-05T09:04:05Z",
       "side": 1,
       "message": "Names?",
+      "range": {
+        "startLine": 643,
+        "startChar": 26,
+        "endLine": 643,
+        "endChar": 43
+      },
+      "revId": "55da6c430c43de5ccef4cd10b806a40647f29afb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c88fe43a_cc1c50bc",
+        "filename": "core/java/android/net/NetworkTemplate.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 643,
+      "author": {
+        "id": 1565997
+      },
+      "writtenOn": "2021-05-06T15:59:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59c9fbc7_d92589f0",
       "range": {
         "startLine": 643,
         "startChar": 26,
