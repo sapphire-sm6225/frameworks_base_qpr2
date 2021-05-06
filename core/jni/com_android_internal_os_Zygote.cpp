@@ -2294,13 +2294,14 @@ static void com_android_internal_os_Zygote_nativeSpecializeAppProcess(
  * of the environment variable storing the file descriptors.
  */
 static void com_android_internal_os_Zygote_nativeInitNativeState(JNIEnv* env, jclass,
-                                                                 jboolean is_primary) {
+                                                                 jboolean is_primary,
+                                                                 jboolean is_tertiary) {
   /*
    * Obtain file descriptors created by init from the environment.
    */
 
   gZygoteSocketFD =
-      android_get_control_socket(is_primary ? "zygote" : "zygote_secondary");
+      android_get_control_socket(is_tertiary ? "zygote_tertiary" : is_primary ? "zygote" : "zygote_secondary");
   if (gZygoteSocketFD >= 0) {
     ALOGV("Zygote:zygoteSocketFD = %d", gZygoteSocketFD);
   } else {
@@ -2548,7 +2549,7 @@ static const JNINativeMethod gMethods[] = {
          "(II[II[[IILjava/lang/String;Ljava/lang/String;ZLjava/lang/String;Ljava/lang/"
          "String;Z[Ljava/lang/String;[Ljava/lang/String;ZZ)V",
          (void*)com_android_internal_os_Zygote_nativeSpecializeAppProcess},
-        {"nativeInitNativeState", "(Z)V",
+        {"nativeInitNativeState", "(ZZ)V",
          (void*)com_android_internal_os_Zygote_nativeInitNativeState},
         {"nativeGetUsapPipeFDs", "()[I",
          (void*)com_android_internal_os_Zygote_nativeGetUsapPipeFDs},

@@ -273,6 +273,12 @@ public final class Zygote {
     public static final String SECONDARY_SOCKET_NAME = "zygote_secondary";
 
     /**
+     * @hide for internal use only.
+     */
+    public static final String TERTIARY_SOCKET_NAME = "zygote_tertiary";
+
+
+    /**
      * @hide for internal use only
      */
     public static final String USAP_POOL_PRIMARY_SOCKET_NAME = "usap_pool_primary";
@@ -510,11 +516,11 @@ public final class Zygote {
      *
      * @param isPrimary  True if this is the zygote process, false if it is zygote_secondary
      */
-    static void initNativeState(boolean isPrimary) {
-        nativeInitNativeState(isPrimary);
+    static void initNativeState(boolean isPrimary, boolean isTertiary) {
+        nativeInitNativeState(isPrimary, isTertiary);
     }
 
-    protected static native void nativeInitNativeState(boolean isPrimary);
+    protected static native void nativeInitNativeState(boolean isPrimary, boolean isTertiary);
 
     /**
      * Returns the raw string value of a system property.

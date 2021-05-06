@@ -169,22 +169,27 @@ class ZygoteServer {
      *
      * @param isPrimaryZygote  If this is the primary Zygote or not.
      */
-    ZygoteServer(boolean isPrimaryZygote) {
+    ZygoteServer(boolean isPrimaryZygote, boolean isTertiaryZygote) {
         mUsapPoolEventFD = Zygote.getUsapPoolEventFD();
 
-        if (isPrimaryZygote) {
+        if (isTertiaryZygote) {
+            mZygoteSocket = Zygote.createManagedSocketFromInitSocket(Zygote.TERTIARY_SOCKET_NAME);
+            mUsapPoolSocket = null;
+            mUsapPoolSupported = false;
+        } else if (isPrimaryZygote) {
             mZygoteSocket = Zygote.createManagedSocketFromInitSocket(Zygote.PRIMARY_SOCKET_NAME);
             mUsapPoolSocket =
                     Zygote.createManagedSocketFromInitSocket(
                             Zygote.USAP_POOL_PRIMARY_SOCKET_NAME);
+            mUsapPoolSupported = true;
         } else {
             mZygoteSocket = Zygote.createManagedSocketFromInitSocket(Zygote.SECONDARY_SOCKET_NAME);
             mUsapPoolSocket =
                     Zygote.createManagedSocketFromInitSocket(
                             Zygote.USAP_POOL_SECONDARY_SOCKET_NAME);
+            mUsapPoolSupported = true;
         }
 
-        mUsapPoolSupported = true;
         fetchUsapPoolPolicyProps();
     }
 
