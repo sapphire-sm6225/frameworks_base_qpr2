@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "63b08736_280fc0b1",
+        "filename": "core/java/android/net/Ikev2VpnProfile.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-05-06T00:58:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d502a4e1_dfd5e414",
+      "range": {
+        "startLine": 85,
+        "startChar": 36,
+        "endLine": 85,
+        "endChar": 40
+      },
+      "revId": "9729062fa1471ec348123f81698a8e34000a6d0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3595e565_05a51f15",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-05-05T20:44:13Z",
       "side": 1,
       "message": "This will break backward compatibility",
+      "range": {
+        "startLine": 57,
+        "startChar": 61,
+        "endLine": 57,
+        "endChar": 62
+      },
+      "revId": "9729062fa1471ec348123f81698a8e34000a6d0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c724b81a_35c72e53",
+        "filename": "core/java/com/android/internal/net/VpnProfile.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-05-06T00:58:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3595e565_05a51f15",
       "range": {
         "startLine": 57,
         "startChar": 61,
