@@ -22,6 +22,30 @@
       },
       "revId": "3bbebbd3395d123f4eec853cb7b213737118332d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8aafd44_69f19b97",
+        "filename": "tests/vcn/java/com/android/server/vcn/VcnGatewayConnectionConnectedStateTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-05-07T19:06:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c513fd59_4f8aaedb",
+      "range": {
+        "startLine": 164,
+        "startChar": 26,
+        "endLine": 164,
+        "endChar": 63
+      },
+      "revId": "3bbebbd3395d123f4eec853cb7b213737118332d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
