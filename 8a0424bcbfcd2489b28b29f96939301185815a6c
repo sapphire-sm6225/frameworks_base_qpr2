@@ -58,6 +58,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f9c69c9_5079a3a3",
+        "filename": "core/java/android/net/NetworkIdentity.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1565997
+      },
+      "writtenOn": "2021-05-07T18:24:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4cd86f74_dd05eee4",
+      "range": {
+        "startLine": 139,
+        "startChar": 8,
+        "endLine": 139,
+        "endChar": 17
+      },
+      "revId": "8a0424bcbfcd2489b28b29f96939301185815a6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "037e6922_51739984",
@@ -71,6 +95,30 @@
       "writtenOn": "2021-05-07T03:33:32Z",
       "side": 1,
       "message": "nit: since this is the value before shifting, it is not the exact oem managed value we are expecting right?\nIf so, is it better to rename it to something clearer?\ne.g. positionIndex or position, etc?\nThis comment also applies to oemManagedValues.",
+      "range": {
+        "startLine": 140,
+        "startChar": 17,
+        "endLine": 140,
+        "endChar": 32
+      },
+      "revId": "8a0424bcbfcd2489b28b29f96939301185815a6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "754f67ef_3f03ba6e",
+        "filename": "core/java/android/net/NetworkIdentity.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1565997
+      },
+      "writtenOn": "2021-05-07T18:24:59Z",
+      "side": 1,
+      "message": "Good point, I changed the names to be more clear.",
+      "parentUuid": "037e6922_51739984",
       "range": {
         "startLine": 140,
         "startChar": 17,
