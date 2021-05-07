@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4efcde30_c35b4d81",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-05-07T20:29:15Z",
+      "side": 1,
+      "message": "This minimizes misattribution of location access for networks that an app is not administering.",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 24
+      },
+      "revId": "a68be37b9288aa3d640f226ad4ef9f5f8958453c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
