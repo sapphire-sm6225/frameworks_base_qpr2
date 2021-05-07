@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c241fed9_d5c46ea2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-05-07T03:33:32Z",
+      "side": 1,
+      "message": "LGTM with 2 nits that can be ignored.",
+      "revId": "8a0424bcbfcd2489b28b29f96939301185815a6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4cd86f74_dd05eee4",
+        "filename": "core/java/android/net/NetworkIdentity.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-05-07T03:33:32Z",
+      "side": 1,
+      "message": "nit: final",
+      "range": {
+        "startLine": 139,
+        "startChar": 8,
+        "endLine": 139,
+        "endChar": 17
+      },
+      "revId": "8a0424bcbfcd2489b28b29f96939301185815a6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "037e6922_51739984",
+        "filename": "core/java/android/net/NetworkIdentity.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-05-07T03:33:32Z",
+      "side": 1,
+      "message": "nit: since this is the value before shifting, it is not the exact oem managed value we are expecting right?\nIf so, is it better to rename it to something clearer?\ne.g. positionIndex or position, etc?\nThis comment also applies to oemManagedValues.",
+      "range": {
+        "startLine": 140,
+        "startChar": 17,
+        "endLine": 140,
+        "endChar": 32
+      },
+      "revId": "8a0424bcbfcd2489b28b29f96939301185815a6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
