@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b949b19f_b768f80d",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1002,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2021-05-07T16:58:16Z",
+      "side": 1,
+      "message": "Should you modify shouldRecreateAudioPatch based on sinkUpdated ||sourceUpdated \nand keep logical here untouched ?",
+      "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
