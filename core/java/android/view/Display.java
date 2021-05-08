@@ -1384,6 +1384,8 @@ public final class Display {
         private final int mModeId;
         private final int mWidth;
         private final int mHeight;
+        private final float mXDpi;
+        private final float mYDpi;
         private final float mRefreshRate;
 
         /**
@@ -1394,6 +1396,21 @@ public final class Display {
             mModeId = modeId;
             mWidth = width;
             mHeight = height;
+            mRefreshRate = refreshRate;
+            mXDpi = 0;
+            mYDpi = 0;
+        }
+
+        /**
+         * @hide
+         */
+        @UnsupportedAppUsage
+        public Mode(int modeId, int width, int height, float xdpi, float ydpi, float refreshRate) {
+            mModeId = modeId;
+            mWidth = width;
+            mHeight = height;
+            mXDpi = xdpi;
+            mYDpi = ydpi;
             mRefreshRate = refreshRate;
         }
 
@@ -1434,6 +1451,20 @@ public final class Display {
          */
         public int getPhysicalHeight() {
             return mHeight;
+        }
+
+        /**
+         * @hide
+         */
+        public float getXDpi() {
+            return mXDpi;
+        }
+
+        /**
+         * @hide
+         */
+        public float getYDpi() {
+            return mYDpi;
         }
 
         /**

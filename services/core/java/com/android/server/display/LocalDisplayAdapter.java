@@ -1033,7 +1033,7 @@ final class LocalDisplayAdapter extends DisplayAdapter {
         public final Display.Mode mMode;
 
         DisplayModeRecord(SurfaceControl.DisplayConfig config) {
-            mMode = createMode(config.width, config.height, config.refreshRate);
+            mMode = createMode(config.width, config.height, config.xDpi, config.yDpi, config.refreshRate);
         }
 
         /**
@@ -1048,6 +1048,8 @@ final class LocalDisplayAdapter extends DisplayAdapter {
             int configRefreshRate = Float.floatToIntBits(config.refreshRate);
             return mMode.getPhysicalWidth() == config.width
                     && mMode.getPhysicalHeight() == config.height
+                    && mMode.getXDpi() == config.xDpi
+                    && mMode.getYDpi() == config.yDpi
                     && modeRefreshRate == configRefreshRate;
         }
 

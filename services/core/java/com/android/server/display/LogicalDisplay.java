@@ -316,6 +316,11 @@ final class LogicalDisplay {
 
             mPrimaryDisplayDeviceInfo = deviceInfo;
             mInfo.set(null);
+
+            if (mOverrideDisplayInfo != null) {
+                mOverrideDisplayInfo.physicalXDpi = deviceInfo.xDpi;
+                mOverrideDisplayInfo.physicalYDpi = deviceInfo.yDpi;
+            }
         }
     }
 

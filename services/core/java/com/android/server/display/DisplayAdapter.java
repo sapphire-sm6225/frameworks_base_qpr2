@@ -124,6 +124,11 @@ abstract class DisplayAdapter {
                 NEXT_DISPLAY_MODE_ID.getAndIncrement(), width, height, refreshRate);
     }
 
+    public static Display.Mode createMode(int width, int height, float xdpi, float ydpi, float refreshRate) {
+        return new Display.Mode(
+                NEXT_DISPLAY_MODE_ID.getAndIncrement(), width, height, xdpi, ydpi, refreshRate);
+    }
+
     public interface Listener {
         void onDisplayDeviceEvent(DisplayDevice device, int event);
         void onTraversalRequested();
