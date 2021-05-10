@@ -111,6 +111,30 @@
       },
       "revId": "a635077254e56397d69d1170a2e6131ace4c16d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aea53034_79d32fa3",
+        "filename": "libs/hwui/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1558410
+      },
+      "writtenOn": "2021-05-10T17:07:04Z",
+      "side": 1,
+      "message": "Moved under bionic.",
+      "parentUuid": "9d0fb9ec_ac4be773",
+      "range": {
+        "startLine": 533,
+        "startChar": 4,
+        "endLine": 540,
+        "endChar": 6
+      },
+      "revId": "a635077254e56397d69d1170a2e6131ace4c16d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
