@@ -340,6 +340,12 @@ public class NotificationHistoryDatabase {
         }
     }
 
+    public void unregisterFileCleaupReceiver() {
+        if(mContext != null) {
+            mContext.unregisterReceiver(mFileCleaupReceiver);
+        }
+    }
+
     private final BroadcastReceiver mFileCleaupReceiver = new BroadcastReceiver() {
         @Override
         public void onReceive(Context context, Intent intent) {
