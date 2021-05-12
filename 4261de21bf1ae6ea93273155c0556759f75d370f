@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0f4ebb9_2872d8c8",
+        "filename": "keystore/tests/src/android/security/keystore2/AndroidKeyStoreSpiTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2021-05-12T23:53:58Z",
+      "side": 1,
+      "message": "I don\u0027t know mockito, so this is a naive question:\n\nShould you verify that the mock was actually called here?",
+      "range": {
+        "startLine": 49,
+        "startChar": 2,
+        "endLine": 49,
+        "endChar": 5
+      },
+      "revId": "4261de21bf1ae6ea93273155c0556759f75d370f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
