@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e52ea86_10f4e512",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1043738
+      },
+      "writtenOn": "2021-05-12T00:46:11Z",
+      "side": 1,
+      "message": "Please help to merge it into GSI branch, too.",
+      "revId": "170a04a20342ff302925ca4e5eab003ee1da2595",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
