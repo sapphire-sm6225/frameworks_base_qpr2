@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c6604377_5a6b9ce4",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 9072,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-05-13T11:35:47Z",
+      "side": 1,
+      "message": "Now you\u0027ll do the check multiple times if it\u0027s a VPN app that doesn\u0027t have location permission. Well... not really, that\u0027s only true if it manages multiple VPN. Unlikely, but still. Or it could be a VPN without location permission that also happens to be in the admins.\n\nI think you could structure the code like this :\n\n  // The app has permission if it has location permission, and it is either\n  // • An app managing a virtual network whose underlying networks contain the\n  //   network in question\n  // • An app administrating the network\n  // However the location check must be done last, to avoid blaming apps before\n  // it\u0027s necessary.\n  boolean matchesCriterion \u003d false;\n  for (NAI virtual : ...) {\n    if () {\n      matchesCriterion \u003d true;\n      break;\n    }\n  }\n\n  if (!matchesCriterion) {\n    matchesCriterion \u003d contains(admins, uid);\n  }\n \n  if (!matchesCriterion) return false;\n\n  do location check\n\nOr if you think it\u0027s more readable you can even cut out helpers and write :\n\n  if (!ownsVpnRunningOverNetwork(callbackUid, nai.network) \u0026\u0026\n      isAdministrator(callbackUid, nai)) return false\n  do location check",
+      "parentUuid": "dda22147_d1964945",
+      "range": {
+        "startLine": 9072,
+        "startChar": 23,
+        "endLine": 9072,
+        "endChar": 27
+      },
+      "revId": "f57a1540baf6ee83194e5dba97654dacb5c70b7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "804f5b97_1b3f4bc0",
         "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
         "patchSetId": 3
@@ -85,6 +109,30 @@
       "side": 1,
       "message": "This was done to ensure that the permission returned is only due to the condition under test. Looking at this again, this should technically be myUid() + 1 to match the call below.\n\nI have also filed b/187868165 to clean up these tests and avoid redundancy in T.",
       "parentUuid": "804f5b97_1b3f4bc0",
+      "range": {
+        "startLine": 9692,
+        "startChar": 0,
+        "endLine": 9693,
+        "endChar": 61
+      },
+      "revId": "f57a1540baf6ee83194e5dba97654dacb5c70b7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1236998_68b2570b",
+        "filename": "tests/net/java/com/android/server/ConnectivityServiceTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 9693,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-05-13T11:35:47Z",
+      "side": 1,
+      "message": "I see, thanks.",
+      "parentUuid": "1ac61c57_7fcfa844",
       "range": {
         "startLine": 9692,
         "startChar": 0,
