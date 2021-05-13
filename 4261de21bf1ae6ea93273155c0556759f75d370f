@@ -22,6 +22,30 @@
       },
       "revId": "4261de21bf1ae6ea93273155c0556759f75d370f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c012d8e5_030971e9",
+        "filename": "keystore/tests/src/android/security/keystore2/AndroidKeyStoreSpiTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1092085
+      },
+      "writtenOn": "2021-05-13T00:32:37Z",
+      "side": 1,
+      "message": "This actually revealed that\n\n assert ()\n\ndid not do anything.\n\nGood catch!",
+      "parentUuid": "e0f4ebb9_2872d8c8",
+      "range": {
+        "startLine": 49,
+        "startChar": 2,
+        "endLine": 49,
+        "endChar": 5
+      },
+      "revId": "4261de21bf1ae6ea93273155c0556759f75d370f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
