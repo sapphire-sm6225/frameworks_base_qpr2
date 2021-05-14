@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cff0b59e_ef1c9aa8",
+        "filename": "packages/Connectivity/service/src/com/android/server/ConnectivityService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2188,
+      "author": {
+        "id": 1385042
+      },
+      "writtenOn": "2021-05-14T12:10:35Z",
+      "side": 1,
+      "message": "Is it time to address this TODO?",
+      "range": {
+        "startLine": 2188,
+        "startChar": 4,
+        "endLine": 2188,
+        "endChar": 74
+      },
+      "revId": "a081acd610911e85a5f07940b5bd4fb8f9f912fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
