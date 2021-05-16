@@ -52,6 +52,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc56af82_52d1fbbd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1879515
+      },
+      "writtenOn": "2021-05-16T19:34:18Z",
+      "side": 1,
+      "message": "1620859: [FUI29] Migrate ConnectivityService to use getAllNetworkStateSnapshots | https://android-review.googlesource.com/c/platform/frameworks/base/+/1620859",
+      "revId": "a081acd610911e85a5f07940b5bd4fb8f9f912fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cff0b59e_ef1c9aa8",
