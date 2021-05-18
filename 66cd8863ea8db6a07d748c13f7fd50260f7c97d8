@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e80155e_61c60145",
+        "filename": "core/java/com/android/internal/net/VpnProfile.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-05-18T22:49:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f137c755_a488757b",
+      "revId": "66cd8863ea8db6a07d748c13f7fd50260f7c97d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9a20038f_4ff3e6fa",
@@ -31,6 +49,30 @@
       "writtenOn": "2021-05-18T01:46:26Z",
       "side": 1,
       "message": "Instead of replacing this, is it easier to just encode EVERYTHING as URL encoding? Similar to how we encode a certificate to serialize it?\n\nThen we might be able to entirely avoid any restrictions on the encodings",
+      "range": {
+        "startLine": 197,
+        "startChar": 33,
+        "endLine": 197,
+        "endChar": 47
+      },
+      "revId": "66cd8863ea8db6a07d748c13f7fd50260f7c97d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "857159e3_27ff964f",
+        "filename": "core/java/com/android/internal/net/VpnProfile.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2021-05-18T22:49:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9a20038f_4ff3e6fa",
       "range": {
         "startLine": 197,
         "startChar": 33,
