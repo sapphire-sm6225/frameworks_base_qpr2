@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d356e241_80b160ae",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 13
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-05-19T22:40:44Z",
+      "side": 1,
+      "message": "Suggest adding a bit about why it is safe to remove the algorithm name validation\n\nSomething like \"All algorithm names are URL Encoded to ensure no special characters create problems due to their use by VpnProfile for list or field delimiting\"",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 29
+      },
+      "revId": "bf8773c213c1d774bdc6003d606b06c86a0c0fde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9269d97a_5d02b06e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-05-19T22:40:44Z",
+      "side": 1,
+      "message": "Send to Lorenzo?",
+      "revId": "bf8773c213c1d774bdc6003d606b06c86a0c0fde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
