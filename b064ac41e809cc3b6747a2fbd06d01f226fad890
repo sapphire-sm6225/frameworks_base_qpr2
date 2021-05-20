@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d70acf61_1d484029",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 14
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-05-20T15:18:15Z",
+      "side": 1,
+      "message": "Code LGTM. Maciej, any thoughts on the actual algorithms being added?",
+      "revId": "b064ac41e809cc3b6747a2fbd06d01f226fad890",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95bae44c_1101f949",
+        "filename": "core/java/com/android/internal/net/VpnProfile.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2021-05-20T15:18:15Z",
+      "side": 1,
+      "message": "StandardCharsets.UTF_8.name()",
+      "range": {
+        "startLine": 81,
+        "startChar": 51,
+        "endLine": 81,
+        "endChar": 58
+      },
+      "revId": "b064ac41e809cc3b6747a2fbd06d01f226fad890",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
