@@ -50,6 +50,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "208cdb62_165d827a",
+        "filename": "core/java/com/android/server/BootReceiver.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 266,
+      "author": {
+        "id": 1079148
+      },
+      "writtenOn": "2021-05-20T00:22:13Z",
+      "side": 1,
+      "message": "(marking as resolved)",
+      "parentUuid": "ebf2a3dc_fdc31084",
+      "range": {
+        "startLine": 266,
+        "startChar": 23,
+        "endLine": 266,
+        "endChar": 28
+      },
+      "revId": "1f657599564ccb72dfe6659cff0e9d3146777f04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "9276f621_8b7c4f96",
         "filename": "core/java/com/android/server/BootReceiver.java",
         "patchSetId": 1
