@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "280c9e22_84a48167",
+        "filename": "services/core/java/com/android/server/vcn/UnderlyingNetworkTracker.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 680,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-05-22T00:15:28Z",
+      "side": 1,
+      "message": "nit: suggest to stringify this",
+      "range": {
+        "startLine": 680,
+        "startChar": 30,
+        "endLine": 680,
+        "endChar": 52
+      },
+      "revId": "fba03780122cb400c1d30aa13f6e6cc072aa8c1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
