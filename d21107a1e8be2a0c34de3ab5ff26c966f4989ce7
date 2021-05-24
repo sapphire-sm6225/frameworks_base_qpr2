@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0d11ede_4f0f929a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2021-05-24T14:50:23Z",
+      "side": 1,
+      "message": "I think it may be due to the outdated prebuilt SDK. I am trying to update the prebuilts in the CL https://r.android.com/q/topic:art-module-update-7380563, but still blocked by a downstream issue.",
+      "parentUuid": "e81846b4_3d2ed379",
+      "revId": "d21107a1e8be2a0c34de3ab5ff26c966f4989ce7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8047f259_e5128da8",
