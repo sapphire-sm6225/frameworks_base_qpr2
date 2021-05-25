@@ -22,6 +22,30 @@
       },
       "revId": "a3d862137b89fa9e061afa1e87f5b980b9ee0b53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3586bac_9d1c40e1",
+        "filename": "services/core/java/com/android/server/vcn/UnderlyingNetworkTracker.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 694,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-05-25T00:39:16Z",
+      "side": 1,
+      "message": "nvm, SparseArray is null safe.",
+      "parentUuid": "7ffaf5d0_52a9290a",
+      "range": {
+        "startLine": 694,
+        "startChar": 68,
+        "endLine": 694,
+        "endChar": 81
+      },
+      "revId": "a3d862137b89fa9e061afa1e87f5b980b9ee0b53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
