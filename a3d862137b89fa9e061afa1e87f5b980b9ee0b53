@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ffaf5d0_52a9290a",
+        "filename": "services/core/java/com/android/server/vcn/UnderlyingNetworkTracker.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 694,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-05-25T00:23:29Z",
+      "side": 1,
+      "message": "This will blow up the moment that we add a priority class and forget to update. Suggest that we support \"unknown\" / \"unrecognized\".",
+      "range": {
+        "startLine": 694,
+        "startChar": 68,
+        "endLine": 694,
+        "endChar": 81
+      },
+      "revId": "a3d862137b89fa9e061afa1e87f5b980b9ee0b53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
