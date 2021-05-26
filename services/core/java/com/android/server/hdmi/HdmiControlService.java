@@ -3183,15 +3183,23 @@ public class HdmiControlService extends SystemService {
 
     @ServiceThreadOnly
     private void enableHdmiControlService() {
-        mCecController.setOption(OptionKey.ENABLE_CEC, true);
-        mCecController.setOption(OptionKey.SYSTEM_CEC_CONTROL, true);
-        mMhlController.setOption(OPTION_MHL_ENABLE, ENABLED);
+
+        synchronized (mLock) {
+            mCecController.setOption(OptionKey.ENABLE_CEC, true);
+            mCecController.setOption(OptionKey.SYSTEM_CEC_CONTROL, true);
+            mMhlController.setOption(OPTION_MHL_ENABLE, ENABLED);
+        }
 
         initializeCec(INITIATED_BY_ENABLE_CEC);
     }
 
     @ServiceThreadOnly
     private void disableHdmiControlService() {
+        synchronized (mLock) {
+            mCecController.setOption(OptionKey.ENABLE_CEC, false);
+            mCecController.setOption(OptionKey.SYSTEM_CEC_CONTROL, false);
+            mMhlController.setOption(OPTION_MHL_ENABLE, DISABLED);
+        }
         disableDevices(new PendingActionClearedCallback() {
             @Override
             public void onCleared(HdmiCecLocalDevice device) {
@@ -3199,9 +3207,6 @@ public class HdmiControlService extends SystemService {
                 mCecController.flush(new Runnable() {
                     @Override
                     public void run() {
-                        mCecController.setOption(OptionKey.ENABLE_CEC, false);
-                        mCecController.setOption(OptionKey.SYSTEM_CEC_CONTROL, false);
-                        mMhlController.setOption(OPTION_MHL_ENABLE, DISABLED);
                         clearLocalDevices();
                     }
                 });
