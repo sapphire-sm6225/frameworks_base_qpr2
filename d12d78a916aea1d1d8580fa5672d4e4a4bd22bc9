@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ecd6414_7a1a4e5e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-05-26T23:04:59Z",
+      "side": 1,
+      "message": "I think that makes sense. It\u0027s also within dex2oat to make the reasoning that verify \u003d speed-profile w/o profile. \n\nSimpler and better: https://android-review.googlesource.com/c/platform/art/+/1719833",
+      "parentUuid": "d7aaa423_20a78edf",
+      "revId": "d12d78a916aea1d1d8580fa5672d4e4a4bd22bc9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b5a1bbc6_eb8bf39e",
