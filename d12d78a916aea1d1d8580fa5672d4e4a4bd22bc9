@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "659ca577_0f41bcff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1022077
+      },
+      "writtenOn": "2021-05-26T15:08:58Z",
+      "side": 1,
+      "message": "You know I had a good reason, cause that was my first attempt, but I really can\u0027t remember now. Which maybe it\u0027s an indication that it was not a good reason...\n\n\"At the point where we call dex2oat\". That would be installd (cause system server can\u0027t check things in all cases).\n\nThe shortcomings I see:\n- it\u0027s a bit less flexible cause that will apply to all compilations and not only to dex-metadata installs \n- layering violation: installd can now change something that the PM gives to it (instead of blindly following commands), which is an issue as it adds extra complexity to that layer.\n\nI think the later could have been the reason that sway me to do things in the PM. Can be convinced otherwise.",
+      "parentUuid": "19cd7f55_d0e7bac3",
+      "revId": "d12d78a916aea1d1d8580fa5672d4e4a4bd22bc9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b5a1bbc6_eb8bf39e",
         "filename": "core/java/android/content/pm/dex/DexMetadataHelper.java",
         "patchSetId": 1
