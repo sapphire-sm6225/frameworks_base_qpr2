@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3e7a67fc_9ab77cac",
+        "filename": "api/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-05-26T16:23:51Z",
+      "side": 1,
+      "message": "when did you last sync? r.android.com/1675506",
+      "parentUuid": "f634adb5_0b5a4b29",
+      "revId": "0cbdc10c4c1eeb932ca5bbf1712177b0995d5257",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8776a179_85ca170e",
         "filename": "api/Android.bp",
         "patchSetId": 1
