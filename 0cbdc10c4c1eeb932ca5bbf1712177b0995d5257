@@ -16,6 +16,23 @@
       "message": "I didn\u0027t want to make these changes... But the presubmit complained the format wasn\u0027t valid.",
       "revId": "0cbdc10c4c1eeb932ca5bbf1712177b0995d5257",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8776a179_85ca170e",
+        "filename": "api/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 408,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-05-26T16:22:18Z",
+      "side": 1,
+      "message": "we might want to change this line to use module-lib (does this make sense?) but that implies changing the droidstub I created in a parent change",
+      "revId": "0cbdc10c4c1eeb932ca5bbf1712177b0995d5257",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
