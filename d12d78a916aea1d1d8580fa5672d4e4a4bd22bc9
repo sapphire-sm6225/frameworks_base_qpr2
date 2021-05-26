@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "19cd7f55_d0e7bac3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2021-05-26T08:37:21Z",
+      "side": 1,
+      "message": "High-level comment: why don\u0027t we check that the profile is empty at the point we\u0027re invoking dex2oat, and switch the filter to \"verify\" in that case?",
+      "revId": "d12d78a916aea1d1d8580fa5672d4e4a4bd22bc9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5a1bbc6_eb8bf39e",
+        "filename": "core/java/android/content/pm/dex/DexMetadataHelper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2021-05-26T08:37:21Z",
+      "side": 1,
+      "message": "if and only if",
+      "range": {
+        "startLine": 309,
+        "startChar": 20,
+        "endLine": 309,
+        "endChar": 23
+      },
+      "revId": "d12d78a916aea1d1d8580fa5672d4e4a4bd22bc9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
