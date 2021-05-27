@@ -22,6 +22,30 @@
       },
       "revId": "8558dbbf626eeac203a8d62816587743f92af8b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "088be6a0_f4f7da0e",
+        "filename": "services/core/java/com/android/server/audio/PlaybackActivityMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1673919
+      },
+      "writtenOn": "2021-05-27T13:20:26Z",
+      "side": 1,
+      "message": "because audio flinger did not save the last unique id on disk, so when audioserver crashed and restart, the new unique id will be based on the initial value again, just like the phone reboot.",
+      "parentUuid": "65badb83_00055ff2",
+      "range": {
+        "startLine": 161,
+        "startChar": 0,
+        "endLine": 161,
+        "endChar": 57
+      },
+      "revId": "8558dbbf626eeac203a8d62816587743f92af8b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
