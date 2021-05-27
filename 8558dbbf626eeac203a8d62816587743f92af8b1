@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65badb83_00055ff2",
+        "filename": "services/core/java/com/android/server/audio/PlaybackActivityMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2021-05-27T13:03:01Z",
+      "side": 1,
+      "message": "did you diagnose the root cause of why newAudioPlayerId() can return the same value twice. I would rather fix this than implementing a workaround here.",
+      "range": {
+        "startLine": 161,
+        "startChar": 0,
+        "endLine": 161,
+        "endChar": 57
+      },
+      "revId": "8558dbbf626eeac203a8d62816587743f92af8b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
