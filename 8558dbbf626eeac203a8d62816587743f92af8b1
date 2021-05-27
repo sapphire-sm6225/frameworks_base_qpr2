@@ -46,6 +46,30 @@
       },
       "revId": "8558dbbf626eeac203a8d62816587743f92af8b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7ea934e_60e51f56",
+        "filename": "services/core/java/com/android/server/audio/PlaybackActivityMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2021-05-27T13:29:06Z",
+      "side": 1,
+      "message": "we have recently fixed the unique ID generator in AudioFlinger for audio session IDs. See commit f43be0c7ab7b85034c244e70bb6e862282c51458 in frameworks/av project.\nThe proper fix here would be to extend this fix to AUDIO_UNIQUE_ID_USE_CLIENT",
+      "parentUuid": "088be6a0_f4f7da0e",
+      "range": {
+        "startLine": 161,
+        "startChar": 0,
+        "endLine": 161,
+        "endChar": 57
+      },
+      "revId": "8558dbbf626eeac203a8d62816587743f92af8b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
