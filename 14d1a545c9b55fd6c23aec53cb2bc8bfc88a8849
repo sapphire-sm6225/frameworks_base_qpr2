@@ -118,6 +118,23 @@
       "message": "Hello everyone, could you help us with further proceed this CL? We don\u0027t have enough power for \"Autosubmit\" and \"Presubmit-Ready\". Thank in advance!",
       "revId": "14d1a545c9b55fd6c23aec53cb2bc8bfc88a8849",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0fce654d_6f322dab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1182749
+      },
+      "writtenOn": "2021-06-02T12:02:22Z",
+      "side": 1,
+      "message": "Hello Bernardo, thank you for your support!",
+      "revId": "14d1a545c9b55fd6c23aec53cb2bc8bfc88a8849",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
