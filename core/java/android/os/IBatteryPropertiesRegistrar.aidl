@@ -22,6 +22,7 @@ import android.os.BatteryProperty;
  * {@hide}
  */
 
+@NoPermissionRequired
 interface IBatteryPropertiesRegistrar {
     int getProperty(in int id, out BatteryProperty prop);
     oneway void scheduleUpdate();
