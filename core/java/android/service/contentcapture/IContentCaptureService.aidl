@@ -34,6 +34,7 @@ import java.util.List;
  *
  * @hide
  */
+@Enforce(permission="android.Manifest.permission.BIND_CONTENT_CAPTURE_SERVICE")
 oneway interface IContentCaptureService {
     void onConnected(IBinder callback, boolean verbose, boolean debug);
     void onDisconnected();
