@@ -351,7 +351,7 @@ public final class SELinuxMMAC {
         }
         if (compatibility.isChangeEnabledInternal(SELINUX_LATEST_CHANGES,
                 pkg.toAppInfoWithoutState())) {
-            return android.os.Build.VERSION_CODES.R;
+            return android.os.Build.VERSION_CODES.CUR_DEVELOPMENT;
         }
 
         return pkg.getTargetSdkVersion();
