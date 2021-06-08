@@ -73,6 +73,30 @@
       },
       "revId": "c51efbe68fab370321f662c71d8dce76a3a226e1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "302464e1_4cfd996d",
+        "filename": "services/core/jni/com_android_server_am_CachedAppOptimizer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1562839
+      },
+      "writtenOn": "2021-06-08T21:38:42Z",
+      "side": 1,
+      "message": "this is already handled in aosp/1730082",
+      "parentUuid": "fb39df86_742820cc",
+      "range": {
+        "startLine": 87,
+        "startChar": 0,
+        "endLine": 87,
+        "endChar": 49
+      },
+      "revId": "c51efbe68fab370321f662c71d8dce76a3a226e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
