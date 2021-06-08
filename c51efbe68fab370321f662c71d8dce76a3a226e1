@@ -16,6 +16,46 @@
       "message": "+jeff for OWNER approval",
       "revId": "c51efbe68fab370321f662c71d8dce76a3a226e1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5abbe995_1695c61d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-06-08T21:35:26Z",
+      "side": 1,
+      "message": "See note inline about getting pidfd_open(2) added to bionic instead of making raw syscalls.",
+      "revId": "c51efbe68fab370321f662c71d8dce76a3a226e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb39df86_742820cc",
+        "filename": "services/core/jni/com_android_server_am_CachedAppOptimizer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-06-08T21:35:26Z",
+      "side": 1,
+      "message": "Could you work with the bionic team to get first-class support for this added, instead of making raw syscalls?",
+      "range": {
+        "startLine": 87,
+        "startChar": 0,
+        "endLine": 87,
+        "endChar": 49
+      },
+      "revId": "c51efbe68fab370321f662c71d8dce76a3a226e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
