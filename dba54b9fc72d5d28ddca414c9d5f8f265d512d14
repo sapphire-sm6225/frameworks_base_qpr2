@@ -1,0 +1,273 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb05b7ff_d30ba969",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-09T15:58:24Z",
+      "side": 1,
+      "message": "looks good, just nitpicky comments",
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb485f95_2472fad0",
+        "filename": "api/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-09T15:58:24Z",
+      "side": 1,
+      "message": "Add some comments about what this module is for? why we need it, basically",
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c17f44bd_cef2624c",
+        "filename": "api/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-09T15:58:24Z",
+      "side": 1,
+      "message": "maybe api-versions-xml-public-filtered",
+      "range": {
+        "startLine": 419,
+        "startChar": 11,
+        "endLine": 419,
+        "endChar": 30
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "318ffdb8_fccbf58f",
+        "filename": "api/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-09T15:58:24Z",
+      "side": 1,
+      "message": "Make a note that the order srcs are specified in here is relied upon below: framework-doc-stubs must come first",
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a784e17c_7f550547",
+        "filename": "api/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-09T15:58:24Z",
+      "side": 1,
+      "message": "Can you add a comment above this line that this is a list of all modules that export an API surface except ART",
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "edbe69d2_bdadbc7a",
+        "filename": "api/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-09T15:58:24Z",
+      "side": 1,
+      "message": "This list is different in internal and aosp. I\u0027d suggest submitting in sc-dev first and then aosp to get all branches correct",
+      "range": {
+        "startLine": 424,
+        "startChar": 0,
+        "endLine": 432,
+        "endChar": 71
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8171bef3_397787ce",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-09T15:58:24Z",
+      "side": 1,
+      "message": "maybe python3, to remove any doubt?",
+      "range": {
+        "startLine": 1,
+        "startChar": 15,
+        "endLine": 1,
+        "endChar": 21
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f0870c8_555d96a2",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-09T15:58:24Z",
+      "side": 1,
+      "message": "Script",
+      "range": {
+        "startLine": 17,
+        "startChar": 3,
+        "endLine": 17,
+        "endChar": 9
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59b79629_b81db05f",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-09T15:58:24Z",
+      "side": 1,
+      "message": "module",
+      "range": {
+        "startLine": 17,
+        "startChar": 20,
+        "endLine": 17,
+        "endChar": 28
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "419ccca7_aa561fb6",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-09T15:58:24Z",
+      "side": 1,
+      "message": "I was curious what happens to inner classes, but it looks from your unit test like they\u0027re represented the same way in the lint DB as the class filename and would match correctly? Could you add a comment to clarify that (if it\u0027s true?)\n\nDitto for paths vs packagename (/ vs dot)",
+      "range": {
+        "startLine": 24,
+        "startChar": 28,
+        "endLine": 26,
+        "endChar": 22
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08236d24_ae7362e8",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-09T15:58:24Z",
+      "side": 1,
+      "message": "maybe wrap this in set(), in case there are dupe parameter types",
+      "range": {
+        "startLine": 61,
+        "startChar": 12,
+        "endLine": 61,
+        "endChar": 45
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e53e88c8_57352573",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-09T15:58:24Z",
+      "side": 1,
+      "message": "Comment what c[1:] achieves here? Are you trimming the L?",
+      "range": {
+        "startLine": 63,
+        "startChar": 7,
+        "endLine": 63,
+        "endChar": 12
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "448ce132_09ae3433",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-09T15:58:24Z",
+      "side": 1,
+      "message": "how long does this take, ish?",
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
