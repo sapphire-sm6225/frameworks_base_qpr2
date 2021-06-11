@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ee48c4c_9c8a5ab5",
+        "filename": "api/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-11T13:40:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eb485f95_2472fad0",
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c17f44bd_cef2624c",
@@ -48,6 +66,30 @@
       "writtenOn": "2021-06-09T15:58:24Z",
       "side": 1,
       "message": "maybe api-versions-xml-public-filtered",
+      "range": {
+        "startLine": 419,
+        "startChar": 11,
+        "endLine": 419,
+        "endChar": 30
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ac76fe3_68215621",
+        "filename": "api/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-11T13:40:02Z",
+      "side": 1,
+      "message": "Done.\nAlso renamed the output to api-versions-public-filtered.xml",
+      "parentUuid": "c17f44bd_cef2624c",
       "range": {
         "startLine": 419,
         "startChar": 11,
@@ -75,6 +117,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f6ed0d0_aeb6e6b2",
+        "filename": "api/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-11T13:40:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "318ffdb8_fccbf58f",
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a784e17c_7f550547",
@@ -88,6 +148,24 @@
       "writtenOn": "2021-06-09T15:58:24Z",
       "side": 1,
       "message": "Can you add a comment above this line that this is a list of all modules that export an API surface except ART",
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2678b3d4_fc5ce78d",
+        "filename": "api/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-11T13:40:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a784e17c_7f550547",
       "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -128,6 +206,30 @@
       "writtenOn": "2021-06-09T15:58:24Z",
       "side": 1,
       "message": "maybe python3, to remove any doubt?",
+      "range": {
+        "startLine": 1,
+        "startChar": 15,
+        "endLine": 1,
+        "endChar": 21
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2cdfd5dc_51b114d8",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-11T13:40:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8171bef3_397787ce",
       "range": {
         "startLine": 1,
         "startChar": 15,
@@ -184,6 +286,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9234414_484ced7d",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-11T13:40:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f0870c8_555d96a2",
+      "range": {
+        "startLine": 17,
+        "startChar": 3,
+        "endLine": 17,
+        "endChar": 9
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1bfe6e5f_b546395c",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-11T13:40:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59b79629_b81db05f",
+      "range": {
+        "startLine": 17,
+        "startChar": 20,
+        "endLine": 17,
+        "endChar": 28
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "419ccca7_aa561fb6",
@@ -197,6 +347,30 @@
       "writtenOn": "2021-06-09T15:58:24Z",
       "side": 1,
       "message": "I was curious what happens to inner classes, but it looks from your unit test like they\u0027re represented the same way in the lint DB as the class filename and would match correctly? Could you add a comment to clarify that (if it\u0027s true?)\n\nDitto for paths vs packagename (/ vs dot)",
+      "range": {
+        "startLine": 24,
+        "startChar": 28,
+        "endLine": 26,
+        "endChar": 22
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "419afd9e_0d3e7a0e",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-11T13:40:02Z",
+      "side": 1,
+      "message": "Example of an inner class in a jar file:\n\n```\nandroid/net/wifi/p2p/WifiP2pManager$ActionListener.class\n```\n\nExample of an inner class in api-versions.xml:\n```\nandroid/Manifest$permission\n```",
+      "parentUuid": "419ccca7_aa561fb6",
       "range": {
         "startLine": 24,
         "startChar": 28,
@@ -230,6 +404,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3ad80e4_c89113e7",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-11T13:40:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "08236d24_ae7362e8",
+      "range": {
+        "startLine": 61,
+        "startChar": 12,
+        "endLine": 61,
+        "endChar": 45
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e53e88c8_57352573",
@@ -253,6 +451,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f7f0b9b_e51d946a",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-11T13:40:02Z",
+      "side": 1,
+      "message": "Yes, I wrote a comment saying that.",
+      "parentUuid": "e53e88c8_57352573",
+      "range": {
+        "startLine": 63,
+        "startChar": 7,
+        "endLine": 63,
+        "endChar": 12
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "448ce132_09ae3433",
@@ -266,6 +488,24 @@
       "writtenOn": "2021-06-09T15:58:24Z",
       "side": 1,
       "message": "how long does this take, ish?",
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bfae2eba_1282b2eb",
+        "filename": "api/api_versions_trimmer.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-11T13:40:02Z",
+      "side": 1,
+      "message": "0.6s :D \n\nMeasured once all the inputs have been built.",
+      "parentUuid": "448ce132_09ae3433",
       "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
