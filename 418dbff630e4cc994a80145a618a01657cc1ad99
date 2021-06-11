@@ -16,6 +16,24 @@
       "message": "This is to verify that presubmit is actually running these unit tests!",
       "revId": "418dbff630e4cc994a80145a618a01657cc1ad99",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87aca0b8_9f408678",
+        "filename": "api/api_versions_trimmer_unittests.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2021-06-11T15:33:18Z",
+      "side": 1,
+      "message": "ha, assume you are removing before submitting then. 😊\n\nIt should be visible in the presubmit results which functions were actually run. Not sure if that\u0027s true for python tests though, let\u0027s see",
+      "parentUuid": "cef6270e_a64e459d",
+      "revId": "418dbff630e4cc994a80145a618a01657cc1ad99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
