@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9e9c93a_a26b9d24",
+        "filename": "api/Android.bp",
+        "patchSetId": 8
+      },
+      "lineNbr": 429,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-14T17:10:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d9433d5_b7413e76",
+      "range": {
+        "startLine": 429,
+        "startChar": 3,
+        "endLine": 429,
+        "endChar": 4
+      },
+      "revId": "4fcf9618b48a2fa3551c68682cf26eb37bc947c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "219b7582_cc4c978f",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b48e022_19605feb",
+        "filename": "api/Android.bp",
+        "patchSetId": 8
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-14T17:10:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "219b7582_cc4c978f",
+      "range": {
+        "startLine": 429,
+        "startChar": 3,
+        "endLine": 430,
+        "endChar": 19
+      },
+      "revId": "4fcf9618b48a2fa3551c68682cf26eb37bc947c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "798d5b50_fd1e5b57",
@@ -60,6 +108,30 @@
       "writtenOn": "2021-06-11T15:33:18Z",
       "side": 1,
       "message": "maybe \"java libraries that compile against the module SDK\"",
+      "range": {
+        "startLine": 431,
+        "startChar": 15,
+        "endLine": 431,
+        "endChar": 31
+      },
+      "revId": "4fcf9618b48a2fa3551c68682cf26eb37bc947c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f7d61503_68a549ba",
+        "filename": "api/Android.bp",
+        "patchSetId": 8
+      },
+      "lineNbr": 431,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-14T17:10:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "798d5b50_fd1e5b57",
       "range": {
         "startLine": 431,
         "startChar": 15,

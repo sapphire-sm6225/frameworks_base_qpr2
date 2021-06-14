@@ -195,6 +195,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6b38498d_1d464fc8",
+        "filename": "api/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-14T17:10:41Z",
+      "side": 1,
+      "message": "Once we are happy with this CL I will create a new one against sc-dev",
+      "parentUuid": "edbe69d2_bdadbc7a",
+      "range": {
+        "startLine": 424,
+        "startChar": 0,
+        "endLine": 432,
+        "endChar": 71
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8171bef3_397787ce",
         "filename": "api/api_versions_trimmer.py",
         "patchSetId": 5
