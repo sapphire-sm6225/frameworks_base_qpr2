@@ -1,0 +1,133 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000011827650",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/974086?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "c2d2abca_c844b7c8",
+          "description": "Change to \"services/core/java/com/android/server/wm/WindowContainer.java\"",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/wm/WindowContainer.java",
+              "range": {
+                "startLine": 81,
+                "startChar": 38,
+                "endLine": 81,
+                "endChar": 45
+              },
+              "replacement": "DESTROY"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "401b50c6_dbc43ef4",
+        "filename": "services/core/java/com/android/server/wm/WindowContainer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-06-16T10:56:00Z",
+      "side": 1,
+      "message": "Common typo found: \"DESTORY\" -- should it be \"DESTROY\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 81,
+        "startChar": 38,
+        "endLine": 81,
+        "endChar": 45
+      },
+      "revId": "bf29c30599c368684f0b1dd265e8db903945fe36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000011827650",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/974086?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "59aab22d_b01993ab",
+          "description": "Change to \"services/core/java/com/android/server/wm/WindowContainer.java\"",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/wm/WindowContainer.java",
+              "range": {
+                "startLine": 132,
+                "startChar": 36,
+                "endLine": 132,
+                "endChar": 43
+              },
+              "replacement": "destroy"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "7cb4aa98_21280cae",
+        "filename": "services/core/java/com/android/server/wm/WindowContainer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-06-16T10:56:00Z",
+      "side": 1,
+      "message": "Common typo found: \"destory\" -- should it be \"destroy\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 132,
+        "startChar": 36,
+        "endLine": 132,
+        "endChar": 43
+      },
+      "revId": "bf29c30599c368684f0b1dd265e8db903945fe36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000011827650",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/974086?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "6d78c31f_5711aa71",
+          "description": "Change to \"services/core/java/com/android/server/wm/WindowContainer.java\"",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/wm/WindowContainer.java",
+              "range": {
+                "startLine": 1025,
+                "startChar": 65,
+                "endLine": 1025,
+                "endChar": 72
+              },
+              "replacement": "DESTROY"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "eef71c33_44d589ab",
+        "filename": "services/core/java/com/android/server/wm/WindowContainer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1025,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-06-16T10:56:00Z",
+      "side": 1,
+      "message": "Common typo found: \"DESTORY\" -- should it be \"DESTROY\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 1025,
+        "startChar": 65,
+        "endLine": 1025,
+        "endChar": 72
+      },
+      "revId": "bf29c30599c368684f0b1dd265e8db903945fe36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
