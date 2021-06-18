@@ -2599,13 +2599,16 @@ public class Vpn {
                         return; // VPN has been shut down.
                     }
 
-                    // Without MOBIKE, we have no way to seamlessly migrate. Close on old
-                    // (non-default) network, and start the new one.
-                    resetIkeState();
                     mActiveNetwork = network;
 
+                    if (mSession != null) {
+                        // If we already have an active session, update the network and continue
+                        mSession.setNetwork(network);
+                        return;
+                    }
+
                     final IkeSessionParams ikeSessionParams =
-                            VpnIkev2Utils.buildIkeSessionParams(mContext, mProfile, network);
+                            VpnIkev2Utils.buildIkeSessionParams(mContext, mProfile, mActiveNetwork);
                     final ChildSessionParams childSessionParams =
                             VpnIkev2Utils.buildChildSessionParams(mProfile.getAllowedAlgorithms());
 
