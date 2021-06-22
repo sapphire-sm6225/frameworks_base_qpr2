@@ -219,6 +219,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "50f9152e_4a7c6212",
+        "filename": "api/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-22T17:14:12Z",
+      "side": 1,
+      "message": "This is done now. This CL is now a cherry pick of the sc-dev work.",
+      "parentUuid": "6b38498d_1d464fc8",
+      "range": {
+        "startLine": 424,
+        "startChar": 0,
+        "endLine": 432,
+        "endChar": 71
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8171bef3_397787ce",
         "filename": "api/api_versions_trimmer.py",
         "patchSetId": 5

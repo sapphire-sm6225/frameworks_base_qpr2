@@ -1,6 +1,40 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "7143009e_a84f9805",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 12
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-22T17:14:12Z",
+      "side": 1,
+      "message": "Is there anything I should do to make it obvious that this CL is a cherry pick? e.g. starting the commit message with \"Cherry-pick: ...\"? Is it worth it?",
+      "revId": "5428fb007244c2a4bf93f7d369d3ab2ed476c484",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0f11757b_51838fa6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 12
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-22T17:14:12Z",
+      "side": 1,
+      "message": "I added this by hand",
+      "revId": "5428fb007244c2a4bf93f7d369d3ab2ed476c484",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "81a137cd_8080c484",
