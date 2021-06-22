@@ -142,6 +142,30 @@
       },
       "revId": "8558dbbf626eeac203a8d62816587743f92af8b1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40b2e92e_fba1bf9b",
+        "filename": "services/core/java/com/android/server/audio/PlaybackActivityMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1673919
+      },
+      "writtenOn": "2021-06-22T07:11:35Z",
+      "side": 1,
+      "message": "I think this fix can still be used as a double check in PlaybackActivityMonitor, because PlaybackActivityMonitor and audio flinger are not in the same process, it should not be completely dependent on audio flinger. In addition, the containsKey() method in HashMap needs not much performance cost. Please help to reassess this fix again, thanks!",
+      "parentUuid": "325b7c03_ac38bc6e",
+      "range": {
+        "startLine": 161,
+        "startChar": 0,
+        "endLine": 161,
+        "endChar": 57
+      },
+      "revId": "8558dbbf626eeac203a8d62816587743f92af8b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
