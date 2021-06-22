@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "81a137cd_8080c484",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-22T17:10:51Z",
+      "side": 1,
+      "message": "Note: \n\nFirst this CL had the initial work. \n\nThen this CL was cherry-picked (locally on my machine) to sc-dev and ag/14964831 was created and submitted.\n\nI abandoned this CL but had to reopen it now as we want to cherry-pick the sc-dev CL and make some changes for it to work on aosp. (because the change id is still the same, it has to be done here)\n\nSo this is effectively a cherry-pick now.",
+      "revId": "5428fb007244c2a4bf93f7d369d3ab2ed476c484",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
