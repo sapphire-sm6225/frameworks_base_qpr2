@@ -267,6 +267,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a3c97aaa_24f2a8c8",
+        "filename": "api/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-23T08:57:05Z",
+      "side": 1,
+      "message": "Yes, sc-dev has a few more modules that are not available in aosp. \n\nThe plain cherry-pick failed to build on aosp.",
+      "parentUuid": "6edd4c4c_55a3ffec",
+      "range": {
+        "startLine": 424,
+        "startChar": 0,
+        "endLine": 432,
+        "endChar": 71
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8171bef3_397787ce",
         "filename": "api/api_versions_trimmer.py",
         "patchSetId": 5
