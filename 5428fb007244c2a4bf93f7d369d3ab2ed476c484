@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dca55048_38396c4b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 12
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2021-06-23T06:52:40Z",
+      "side": 1,
+      "message": "You can add a line like \"This is a cherry-pick of \u003cSHA\u003e\" but it\u0027s optional. Fine as is too.",
+      "parentUuid": "7143009e_a84f9805",
+      "revId": "5428fb007244c2a4bf93f7d369d3ab2ed476c484",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0f11757b_51838fa6",
@@ -31,6 +49,24 @@
       "writtenOn": "2021-06-22T17:14:12Z",
       "side": 1,
       "message": "I added this by hand",
+      "revId": "5428fb007244c2a4bf93f7d369d3ab2ed476c484",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "335f0d70_fb368158",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 12
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1010681
+      },
+      "writtenOn": "2021-06-23T06:52:40Z",
+      "side": 1,
+      "message": "LGTM. this is expected.",
+      "parentUuid": "0f11757b_51838fa6",
       "revId": "5428fb007244c2a4bf93f7d369d3ab2ed476c484",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
