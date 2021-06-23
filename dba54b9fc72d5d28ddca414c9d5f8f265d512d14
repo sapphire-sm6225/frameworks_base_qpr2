@@ -289,6 +289,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f7b4376_f8f7afef",
+        "filename": "api/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1787007
+      },
+      "writtenOn": "2021-06-23T15:01:06Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "a3c97aaa_24f2a8c8",
+      "range": {
+        "startLine": 424,
+        "startChar": 0,
+        "endLine": 432,
+        "endChar": 71
+      },
+      "revId": "dba54b9fc72d5d28ddca414c9d5f8f265d512d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8171bef3_397787ce",
