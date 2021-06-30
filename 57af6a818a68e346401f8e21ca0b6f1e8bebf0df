@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29c72279_4b2e1773",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1591,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-06-30T16:37:53Z",
+      "side": 1,
+      "message": "libutils threads",
+      "range": {
+        "startLine": 1591,
+        "startChar": 35,
+        "endLine": 1591,
+        "endChar": 42
+      },
+      "revId": "57af6a818a68e346401f8e21ca0b6f1e8bebf0df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0dbcdc4c_72e055a1",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1593,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2021-06-30T16:37:53Z",
+      "side": 1,
+      "message": "shouldn\u0027t we be moving in _this_ direction instead? not least because we\u0027d much rather have new code use std::thread than libutils...",
+      "range": {
+        "startLine": 1592,
+        "startChar": 33,
+        "endLine": 1593,
+        "endChar": 19
+      },
+      "revId": "57af6a818a68e346401f8e21ca0b6f1e8bebf0df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
