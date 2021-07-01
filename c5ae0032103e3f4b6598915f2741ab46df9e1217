@@ -22,6 +22,30 @@
       },
       "revId": "c5ae0032103e3f4b6598915f2741ab46df9e1217",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "726a1fe1_04d5062f",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 928,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2021-07-01T20:41:32Z",
+      "side": 1,
+      "message": "It can only happen from external calls into the GatewayConnection instance, so onSelectedUnderlyingNetworkChanged() and on the NetworkAgent\u0027s validation state changes.\n\nChanged UNT.reevaluateNetworks() and the NetworkAgent validation to not fire when quitting.\n\nI\u0027m leaving this here for consistency; all other uses to getHandler() null-check, except this one. Added some logging so we know if we hit this.",
+      "parentUuid": "4894c97c_34228c50",
+      "range": {
+        "startLine": 928,
+        "startChar": 26,
+        "endLine": 928,
+        "endChar": 46
+      },
+      "revId": "c5ae0032103e3f4b6598915f2741ab46df9e1217",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
