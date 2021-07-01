@@ -46,6 +46,30 @@
       },
       "revId": "c5ae0032103e3f4b6598915f2741ab46df9e1217",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c62c67a_8f9480c5",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 928,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-07-01T20:46:10Z",
+      "side": 1,
+      "message": "This is great. I wouldn\u0027t suggest we don\u0027t do the defensive check (especially at this point in the cycle). I just was hoping we wouldn\u0027t rely on them for normal program flow. Now if it turns out we don\u0027t understand the behavior, there will be a visible difference.",
+      "parentUuid": "726a1fe1_04d5062f",
+      "range": {
+        "startLine": 928,
+        "startChar": 26,
+        "endLine": 928,
+        "endChar": 46
+      },
+      "revId": "c5ae0032103e3f4b6598915f2741ab46df9e1217",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
