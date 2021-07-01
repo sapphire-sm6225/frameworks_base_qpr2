@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8fecedce_8dc8cbbf",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1591,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-07-01T01:29:54Z",
+      "side": 1,
+      "message": "Since I am not touching this code, I\u0027ll leave it as-is.\n\nThough I agree, it should say libutils threads here.",
+      "parentUuid": "29c72279_4b2e1773",
+      "range": {
+        "startLine": 1591,
+        "startChar": 35,
+        "endLine": 1591,
+        "endChar": 42
+      },
+      "revId": "57af6a818a68e346401f8e21ca0b6f1e8bebf0df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0dbcdc4c_72e055a1",
@@ -61,6 +85,30 @@
       "side": 1,
       "message": "Oh wait - I\u0027ll correct myself in other comments. The idea of these hooks was so that you can use libandroid_runtime\u0027s logic (if it is installed, start JVM thread) even if you use std::thread OR if you didn\u0027t create the thread yourself (but you call join). With the existing code, there are only hooks to attach the JVM if you start a thread. By having these hooks, we can also attach the JVM to threads we don\u0027t start, yeah.",
       "parentUuid": "0dbcdc4c_72e055a1",
+      "range": {
+        "startLine": 1592,
+        "startChar": 33,
+        "endLine": 1593,
+        "endChar": 19
+      },
+      "revId": "57af6a818a68e346401f8e21ca0b6f1e8bebf0df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c026b718_021bb64f",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1593,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-07-01T01:29:54Z",
+      "side": 1,
+      "message": "Resolving, using weak symbols now",
+      "parentUuid": "42855bf8_0e09d346",
       "range": {
         "startLine": 1592,
         "startChar": 33,
