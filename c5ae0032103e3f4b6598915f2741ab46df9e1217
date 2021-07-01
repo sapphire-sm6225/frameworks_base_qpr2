@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4894c97c_34228c50",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 928,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-07-01T18:51:26Z",
+      "side": 1,
+      "message": "Under what circumstances could we be creating an alarm after the state machine has torn down?\n\nI see this being called from:\n\n1) DisconnectingState::enterState()\n2) onSelectedUnderlyingNetworkChanged()\n3) RetryTimeoutState::enterState()\n\nLooks like perhaps #2?\n\nIn that case, should UnderlyingNetworkTracker#reevalutateNetworks() return if mIsQuitting \u003d\u003d true?\n\nI think that UNT#tearDown() will set that, so hopefully takes care of it?\n\nWhat I\u0027m trying to get to is how we can treat this as an abnormal case and flag it with (at least) a warning.",
+      "range": {
+        "startLine": 928,
+        "startChar": 26,
+        "endLine": 928,
+        "endChar": 46
+      },
+      "revId": "c5ae0032103e3f4b6598915f2741ab46df9e1217",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
