@@ -33,6 +33,24 @@
       "message": "It is illegal to hold locks while invoking callbacks, as this may result in deadlocks.\nPlease see my comment on the bug.\nIf you want to backport the fix to R, please use the same patch that has been used to fix this for S (change ID Ib5c5f81463d51e0f1bacae3a689fd9c8515cecc9)",
       "revId": "0603174616efd9ec5b28772c8c358eae276bda05",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5dff422_c7397b17",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1390168
+      },
+      "writtenOn": "2021-07-05T12:17:53Z",
+      "side": 1,
+      "message": "\u003e It is illegal to hold locks while invoking callbacks, as this may result in deadlocks.\n\u003e Please see my comment on the bug.\n\u003e If you want to backport the fix to R, please use the same patch that has been used to fix this for S (change ID Ib5c5f81463d51e0f1bacae3a689fd9c8515cecc9)\n\nokay,thank you for review.",
+      "parentUuid": "8eff3aa8_d17846dc",
+      "revId": "0603174616efd9ec5b28772c8c358eae276bda05",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
