@@ -33,6 +33,24 @@
       "message": "Sorry for joining late the discussion, but why are we not using JNI\u0027s AttachCurrentThread / DetachCurrentThread instead?",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f317976_78fd121b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-07-08T00:27:25Z",
+      "side": 1,
+      "message": "Hi Nicolas,\n\nSee CL:1751413. libbinder needs to attach / detach threads to the JVM only when libandroid_runtime is present (for system_server). For other processes, libbinder does not need to call these functions.\n\nHence, I need to have libandroid_runtime expose wrappers to these functions, and let libbinder automatically detect whether the current process has a JVM or not. If yes, then attach / detach threads when necessary.",
+      "parentUuid": "b0f9186c_668ef616",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
