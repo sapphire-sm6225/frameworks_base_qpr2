@@ -51,6 +51,24 @@
       "parentUuid": "b0f9186c_668ef616",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8eabb17_0f3ceaab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2021-07-08T07:37:39Z",
+      "side": 1,
+      "message": "OK, but you could pass or fetch the JNI Env to libbinder and then use AttachCurrentThread from it.",
+      "parentUuid": "3f317976_78fd121b",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
