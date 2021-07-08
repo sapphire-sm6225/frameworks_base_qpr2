@@ -69,6 +69,24 @@
       "parentUuid": "3f317976_78fd121b",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa795ff5_602031a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-07-08T18:55:26Z",
+      "side": 1,
+      "message": "The problem is that the creation of threads aren\u0027t invoked from libandroid_runtime, but from inside libbinder itself. Threads are created when there\u0027s an incoming call to this binder service, which can happen at any time. So, libandroid_runtime has to expose these thread creation hooks, so that threads created without libutils can still call these hooks.\n\nI don\u0027t have libbinder to call libnativehelper directly to avoid linkage to these static libraries. It is not ideal to increasing memory in the common case for a project that are only used for debugging. In CL:1751413 I used dlsym to avoid such linkages.",
+      "parentUuid": "e8eabb17_0f3ceaab",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
