@@ -1740,6 +1740,7 @@ public class TaskStack extends WindowContainer<Task> implements
         final DisplayContent displayContent = getDisplayContent();
         @BoundsAnimationController.AnimationType int intendedAnimationType =
                 displayContent.mBoundsAnimationController.getAnimationType();
+        intendedAnimationType = displayContent.mBoundsAnimationController.getAnimationType();
         if (intendedAnimationType == FADE_IN) {
             if (fromFullscreen) {
                 setPinnedStackAlpha(0f);
