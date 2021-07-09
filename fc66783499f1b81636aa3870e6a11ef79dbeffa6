@@ -87,6 +87,24 @@
       "parentUuid": "e8eabb17_0f3ceaab",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fcd960fd_f2310007",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2021-07-09T07:43:26Z",
+      "side": 1,
+      "message": "I\u0027m not a big fan of these special purpose built interfaces, especially if they end up only useful for a debugging feature. Are you saying attaching/detaching threads from libbinder is only used for debugging?",
+      "parentUuid": "fa795ff5_602031a9",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
