@@ -159,6 +159,24 @@
       "parentUuid": "f978b5e6_3746ad32",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eafe5026_a01d9314",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-07-12T19:16:20Z",
+      "side": 1,
+      "message": "+1 to what Steven says. The example you are showing is still within libandroid_runtime. \n\nThe problem I am trying to solve is that libbinder can\u0027t strongly link to libandroid_runtime to avoid increasing memory consumption of many other processes. So it has to be a weak linkage.\n\nAlso, it has to resolve the symbol via dlsym, not weak symbols. libandroid_runtime depends on libbinder, so when system_server loads libraries, it loads libbinder before libandroid_runtime. Hence libbinder can\u0027t resolve weak symbols from libandroid_runtime.\n\nHence two functions are exposed as extern \"C\" functions. AndroidRuntime::getJNIEnv / getJavaVM and JavaVM::AttachCurrentThread are mangled.",
+      "parentUuid": "ed4c9caa_32a1384d",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
