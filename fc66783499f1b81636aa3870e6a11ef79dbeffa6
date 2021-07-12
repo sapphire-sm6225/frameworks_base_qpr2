@@ -141,6 +141,24 @@
       "parentUuid": "faca8691_c339ecd0",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed4c9caa_32a1384d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-07-12T18:23:48Z",
+      "side": 1,
+      "message": "I would tend to agree, but the thing about this path is that we don\u0027t actually have strong linkage to libandroid_runtime (libbinder needs to be loaded in many native-only processes). So, we need some layer/indirection built.\n\nThis CL should be taking the existing way this is exposed, and making it slightly more general.",
+      "parentUuid": "f978b5e6_3746ad32",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
