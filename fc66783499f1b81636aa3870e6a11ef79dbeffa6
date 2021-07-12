@@ -123,6 +123,24 @@
       "parentUuid": "fcd960fd_f2310007",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f978b5e6_3746ad32",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2021-07-12T08:53:52Z",
+      "side": 1,
+      "message": "Ack, but still, it seems to me you can use GetJniEnv like all the other places in Android, eg:\nhttps://source.corp.google.com/android/frameworks/base/media/jni/android_media_ImageWriter.cpp;l\u003d251\n\nAnd that we don\u0027t need new methods being exposed.",
+      "parentUuid": "faca8691_c339ecd0",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
