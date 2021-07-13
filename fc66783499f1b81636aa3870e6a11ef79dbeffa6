@@ -177,6 +177,24 @@
       "parentUuid": "ed4c9caa_32a1384d",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db73a244_66c0ba99",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2021-07-13T08:27:05Z",
+      "side": 1,
+      "message": "That means, you can expose a \"C\" function GetJniENV, no? The calls on it are virtual calls, so should be ok thereafter?\n\nAdding mast@ and oth@ as well who have dealt with lazy loading of libandroid_runtime.",
+      "parentUuid": "eafe5026_a01d9314",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
