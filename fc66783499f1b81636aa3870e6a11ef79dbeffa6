@@ -213,6 +213,24 @@
       "parentUuid": "db73a244_66c0ba99",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "acdbf2ae_4101223c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2021-07-13T15:34:46Z",
+      "side": 1,
+      "message": "\u003e libnativehelper_lazy fixes this, but it\u0027s pretty icky that it\u0027s needed rather than fixing the dependencies of bootanimation: http://b/179115178\n\nFTR, b/124250621 tracks getting rid of the lazy shims by restructuring dependencies to avoid the layer inversion, but it\u0027s not likely to happen anytime soon.",
+      "parentUuid": "75d62ac3_327aead5",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
