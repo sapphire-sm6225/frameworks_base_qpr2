@@ -195,6 +195,24 @@
       "parentUuid": "eafe5026_a01d9314",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75d62ac3_327aead5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1071150
+      },
+      "writtenOn": "2021-07-13T12:52:06Z",
+      "side": 1,
+      "message": "This CL seems okay: if the Android Runtime did anything else with thread initialization that that\u0027d be taken care of here.\n\nThere are a couple of other routes via libnativehelper that wouldn\u0027t require this CL:\n\ni) jni.h is part of jni_headers header library and decoupled from libnativehelper libraries so the caller could dlsym the necessary symbols from jni.h. This removes a layer of indirection but would lose any additional thread initialization that the Android Runtime did.\n\nii) use jni.h and link against libnativehelper.so (~140kB). Space overhead, but requires no machinations.\n\n[TL;DR The lazy loading support in libnativehelper_lazy is different. That is for things like bootanimation that depend on libandroid_runtime.so which depends on libnativehelper, but libnativehelper is not bootstrap available so not available to bootanimation. This is because ART changed from being bootstrap APEX to non-bootstrap APEX for (i) sanity and (ii) to enable compression of ART apex images. libnativehelper_lazy fixes this, but it\u0027s pretty icky that it\u0027s needed rather than fixing the dependencies of bootanimation: http://b/179115178]",
+      "parentUuid": "db73a244_66c0ba99",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
