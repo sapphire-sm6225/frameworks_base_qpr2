@@ -231,6 +231,24 @@
       "parentUuid": "75d62ac3_327aead5",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b45cadee_25516a50",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-07-13T16:45:22Z",
+      "side": 1,
+      "message": "Wait it sounds good then, can you help provide owner review? FWIW, adding a dependency to libbinder for any library is too expensive, since it\u0027ll load it into \u003e40 processes. Even if the library has no global variables, just for the linker stuff (b/c ASLR) we\u0027re talking about 2 pages of memory per-process (so third of a MB of RAM). We just don\u0027t do this kind of thing :(",
+      "parentUuid": "acdbf2ae_4101223c",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
