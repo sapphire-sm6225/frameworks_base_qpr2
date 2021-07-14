@@ -267,6 +267,24 @@
       "parentUuid": "b45cadee_25516a50",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9d601c9_71232d04",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-07-14T18:17:35Z",
+      "side": 1,
+      "message": "Orion\u0027s comment should answer your question:\n\n\u003e i) jni.h is part of jni_headers header library and decoupled from libnativehelper libraries so the caller could dlsym the necessary symbols from jni.h. This removes a layer of indirection but would lose any additional thread initialization that the Android Runtime did.",
+      "parentUuid": "500d05e8_c1e89f7e",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
