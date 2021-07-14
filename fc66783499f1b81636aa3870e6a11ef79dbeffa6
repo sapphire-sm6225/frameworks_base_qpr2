@@ -249,6 +249,24 @@
       "parentUuid": "acdbf2ae_4101223c",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "500d05e8_c1e89f7e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2021-07-14T07:33:16Z",
+      "side": 1,
+      "message": "What about my suggestion: \"That means, you can expose a \"C\" function GetJniENV, no? The calls on it are virtual calls, so should be ok thereafter?\"",
+      "parentUuid": "b45cadee_25516a50",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
