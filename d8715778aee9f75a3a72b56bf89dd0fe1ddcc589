@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e8bb77e_63209e3b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010103
+      },
+      "writtenOn": "2021-07-15T18:47:30Z",
+      "side": 1,
+      "message": "Cherry-pick to AOSP of internal master CL",
+      "revId": "d8715778aee9f75a3a72b56bf89dd0fe1ddcc589",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
