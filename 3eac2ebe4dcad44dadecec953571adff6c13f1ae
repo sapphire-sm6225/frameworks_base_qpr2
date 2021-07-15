@@ -22,6 +22,30 @@
       },
       "revId": "3eac2ebe4dcad44dadecec953571adff6c13f1ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e78b5601_def366b0",
+        "filename": "core/java/android/net/VpnService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-07-15T06:59:51Z",
+      "side": 1,
+      "message": "We think implementing this is not a priority considering the prospective use, complexity, risk of bugs, availability of alternatives for VPN developers and cost of opportunity of the time to implement this. Simply said, we think our time is better spent on more things that will benefit more people.\n\nBut I don\u0027t think it\u0027s helpful to explain this in documentation, so I think we should keep this simple and matter-of-fact.",
+      "parentUuid": "daa4b105_1ddcafc9",
+      "range": {
+        "startLine": 532,
+        "startChar": 61,
+        "endLine": 532,
+        "endChar": 91
+      },
+      "revId": "3eac2ebe4dcad44dadecec953571adff6c13f1ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
