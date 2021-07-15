@@ -302,6 +302,24 @@
       "message": "This is breaking aosp_master/build_test and aosp_master/ndk because it is missing an apex_available property.",
       "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee66b535_2da52452",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2021-07-15T07:26:29Z",
+      "side": 1,
+      "message": "I don\u0027t think that answers it. You only need the JNI Attach/DetachCurrentThread functionality, and the methods you are using in AndroidRuntime only implement that.",
+      "parentUuid": "b9d601c9_71232d04",
+      "revId": "fc66783499f1b81636aa3870e6a11ef79dbeffa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
