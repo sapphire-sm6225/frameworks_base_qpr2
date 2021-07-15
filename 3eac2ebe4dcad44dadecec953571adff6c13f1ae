@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "daa4b105_1ddcafc9",
+        "filename": "core/java/android/net/VpnService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2021-07-15T06:51:51Z",
+      "side": 1,
+      "message": "I\u0027m not sure if we need to explain the reason that why we don\u0027t support PAC here, I don\u0027t have strong opinion though.",
+      "range": {
+        "startLine": 532,
+        "startChar": 61,
+        "endLine": 532,
+        "endChar": 91
+      },
+      "revId": "3eac2ebe4dcad44dadecec953571adff6c13f1ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
