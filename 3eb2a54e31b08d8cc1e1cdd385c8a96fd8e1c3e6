@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b2fd964_4cdb96bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2021-07-30T06:26:19Z",
+      "side": 1,
+      "message": "It\u0027s a clean cherry-pick.",
+      "revId": "3eb2a54e31b08d8cc1e1cdd385c8a96fd8e1c3e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
