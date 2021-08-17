@@ -414,25 +414,13 @@ public final class SystemServer {
     private static final String SYSPROP_FDTRACK_INTERVAL =
             "persist.sys.debug.fdtrack_interval";
 
-    private static int getMaxFd() {
-        FileDescriptor fd = null;
-        try {
-            fd = Os.open("/dev/null", O_RDONLY | O_CLOEXEC, 0);
-            return fd.getInt$();
-        } catch (ErrnoException ex) {
-            Slog.e("System", "Failed to get maximum fd: " + ex);
-        } finally {
-            if (fd != null) {
-                try {
-                    Os.close(fd);
-                } catch (ErrnoException ex) {
-                    // If Os.close threw, something went horribly wrong.
-                    throw new RuntimeException(ex);
-                }
-            }
+    private static int getFdCount() {
+        File fd = new File("/proc/self/fd");
+        int fdCount = -1;
+        if (fd.exists()) {
+            fdCount = fd.list().length;
         }
-
-        return Integer.MAX_VALUE;
+        return fdCount;
     }
 
     private static native void fdtrackAbort();
@@ -448,19 +436,19 @@ public final class SystemServer {
         new Thread(() -> {
             boolean enabled = false;
             while (true) {
-                int maxFd = getMaxFd();
-                if (maxFd > enableThreshold) {
+                int fdCount = getFdCount();
+                if (fdCount > enableThreshold) {
                     // Do a manual GC to clean up fds that are hanging around as garbage.
                     System.gc();
                     System.runFinalization();
-                    maxFd = getMaxFd();
+                    fdCount = getFdCount();
                 }
 
-                if (maxFd > enableThreshold && !enabled) {
+                if (fdCount > enableThreshold && !enabled) {
                     Slog.i("System", "fdtrack enable threshold reached, enabling");
                     System.loadLibrary("fdtrack");
                     enabled = true;
-                } else if (maxFd > abortThreshold) {
+                } else if (fdCount > abortThreshold) {
                     Slog.i("System", "fdtrack abort threshold reached, dumping and aborting");
                     fdtrackAbort();
                 }
