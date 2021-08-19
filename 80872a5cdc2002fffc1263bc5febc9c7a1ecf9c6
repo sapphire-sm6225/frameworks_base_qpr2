@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000014586986",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1790356?revision\u003d3",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "47026c88_e4609e49",
+        "filename": "services/tests/servicestests/src/com/android/server/bluetooth/BluetoothBroadcastReceiverTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-08-19T03:36:33Z",
+      "side": 1,
+      "message": "Import specific classes instead of wildcard imports",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 36
+      },
+      "revId": "80872a5cdc2002fffc1263bc5febc9c7a1ecf9c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
