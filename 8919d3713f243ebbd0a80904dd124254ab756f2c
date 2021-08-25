@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "634c71e8_baf36fae",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 1518,
+      "author": {
+        "id": 1106424
+      },
+      "writtenOn": "2021-08-25T16:39:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce181fe8_3e9f1d5c",
+      "revId": "8919d3713f243ebbd0a80904dd124254ab756f2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "98531ca2_6da7f7ec",
@@ -31,6 +49,24 @@
       "writtenOn": "2021-08-24T22:14:15Z",
       "side": 1,
       "message": "We can remove the @UnsupportedAppUsage annotation as its function (allowing 3P apps to call via reflection) is matched and exceeded with the @SystemApi annotation.",
+      "revId": "8919d3713f243ebbd0a80904dd124254ab756f2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "108f9f02_65479099",
+        "filename": "core/java/android/bluetooth/BluetoothDevice.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1330,
+      "author": {
+        "id": 1106424
+      },
+      "writtenOn": "2021-08-25T16:39:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "98531ca2_6da7f7ec",
       "revId": "8919d3713f243ebbd0a80904dd124254ab756f2c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
