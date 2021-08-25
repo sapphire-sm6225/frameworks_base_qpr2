@@ -79,13 +79,14 @@ interface ILockSettings {
     void setSnapshotCreatedPendingIntent(in PendingIntent intent);
     void setServerParams(in byte[] serverParams);
     void setRecoveryStatus(in String alias, int status);
-    Map getRecoveryStatus();
+    @SuppressWarnings(value={"untyped-collection"})
+    Map/*<String, Integer>*/ getRecoveryStatus();
     void setRecoverySecretTypes(in int[] secretTypes);
     int[] getRecoverySecretTypes();
     byte[] startRecoverySessionWithCertPath(in String sessionId, in String rootCertificateAlias,
             in RecoveryCertPath verifierCertPath, in byte[] vaultParams, in byte[] vaultChallenge,
             in List<KeyChainProtectionParams> secrets);
-    Map/*<String, String>*/ recoverKeyChainSnapshot(
+    Map<String, String> recoverKeyChainSnapshot(
             in String sessionId,
             in byte[] recoveryKeyBlob,
             in List<WrappedApplicationKey> applicationKeys);
