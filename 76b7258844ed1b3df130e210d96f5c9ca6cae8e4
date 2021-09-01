@@ -22,6 +22,30 @@
       },
       "revId": "76b7258844ed1b3df130e210d96f5c9ca6cae8e4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2f510db_eb434d61",
+        "filename": "core/java/android/hardware/hdmi/HdmiClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2021-09-01T09:51:50Z",
+      "side": 1,
+      "message": "We\u0027ll need an API review for the change. Let\u0027s review the change internally first and then add the required API reviewers.",
+      "parentUuid": "da79561b_94092a2f",
+      "range": {
+        "startLine": 95,
+        "startChar": 0,
+        "endLine": 115,
+        "endChar": 5
+      },
+      "revId": "76b7258844ed1b3df130e210d96f5c9ca6cae8e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
