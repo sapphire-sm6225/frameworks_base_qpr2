@@ -747,7 +747,9 @@ public final class PlaybackActivityMonitor
 
     @Override
     public void forgetUid(int uid) {
-        mFadingManager.forgetUid(uid);
+        synchronized (mPlayerLock) {
+            mFadingManager.unfadeOutUid(uid, mPlayers);
+        }
     }
 
     //=================================================================

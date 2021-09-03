@@ -1196,6 +1196,12 @@ public class MediaFocusControl implements PlayerFocusEnforcer {
      */
     private static final int MSG_L_FOCUS_LOSS_AFTER_FADE = 1;
 
+    /**
+     *  unfade all players after focus dispatched
+     */
+    private static final int MSG_RESTORE_APP_FADE_OUT = 2;
+
+
     private void initFocusThreading() {
         mFocusThread = new HandlerThread(TAG);
         mFocusThread.start();
@@ -1213,9 +1219,18 @@ public class MediaFocusControl implements PlayerFocusEnforcer {
                             if (loser.isInFocusLossLimbo()) {
                                 loser.dispatchFocusChange(AudioManager.AUDIOFOCUS_LOSS);
                                 loser.release();
-                                mFocusEnforcer.forgetUid(loser.getClientUid());
+                                sendMessageDelayed(obtainMessage(MSG_RESTORE_APP_FADE_OUT,
+                                        loser), FadeOutManager.RESTORE_FADE_OUT_MS);
                             }
                         }
+                        break;
+                    case MSG_RESTORE_APP_FADE_OUT:
+                        if (DEBUG) {
+                            Log.d(TAG, "MSG_RESTORE_APP_FADE_OUT loser="
+                                    + ((FocusRequester) msg.obj).getPackageName());
+                        }
+                        final FocusRequester loser = (FocusRequester) msg.obj;
+                        mFocusEnforcer.forgetUid(loser.getClientUid());
                         break;
                     default:
                         break;

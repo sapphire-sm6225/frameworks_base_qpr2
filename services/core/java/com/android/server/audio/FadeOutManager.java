@@ -38,6 +38,8 @@ public final class FadeOutManager {
 
     /*package*/ static final long FADE_OUT_DURATION_MS = 2000;
 
+    /*package*/ static final long RESTORE_FADE_OUT_MS = 500;
+
     private static final boolean DEBUG = PlaybackActivityMonitor.DEBUG;
 
     private static final VolumeShaper.Configuration FADEOUT_VSHAPE =
