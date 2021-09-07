@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d13a30f_d49230b8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-09-07T21:13:59Z",
+      "side": 1,
+      "message": "Clean CP of previously reviewed API surface from internal.",
+      "revId": "22bd2c41ef78660d62f31d6f049bd8482d0c4fd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
