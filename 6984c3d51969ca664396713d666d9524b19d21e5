@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "aa268a50_91b1916f",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 522,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-08T22:25:14Z",
+      "side": 1,
+      "message": "There isn\u0027t an error currently (or at the native layer), but I could add one.",
+      "parentUuid": "03d68933_97241a6b",
+      "range": {
+        "startLine": 522,
+        "startChar": 33,
+        "endLine": 522,
+        "endChar": 90
+      },
+      "revId": "6984c3d51969ca664396713d666d9524b19d21e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6d871e38_5bbb3c9d",
         "filename": "core/java/android/os/Parcel.java",
         "patchSetId": 1
@@ -77,6 +101,30 @@
       "writtenOn": "2021-09-08T15:10:55Z",
       "side": 1,
       "message": "What are your thoughts on adjusting this method signature:\n\n  public static Parcel obtain(@NonNull IBinder binder);\n\nThis design pattern would avoid the extra method call, and ensure that it\u0027s only tagged once, avoiding any weirdness with marking after data is already written, or marking a parcel twice.",
+      "range": {
+        "startLine": 527,
+        "startChar": 16,
+        "endLine": 527,
+        "endChar": 29
+      },
+      "revId": "6984c3d51969ca664396713d666d9524b19d21e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75c3a664_f57357c5",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-08T22:25:14Z",
+      "side": 1,
+      "message": "It would make this API different than the native API, and I can\u0027t move native APIs to the constructors, because it would no longer work with things like Parcel.obtain",
+      "parentUuid": "f0f05b3c_2cba641b",
       "range": {
         "startLine": 527,
         "startChar": 16,
