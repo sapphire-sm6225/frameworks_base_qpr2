@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f1bc29d_ebb16942",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-09-08T15:10:55Z",
+      "side": 1,
+      "message": "See design feedback inside about using obtain() to avoid two issues.",
+      "revId": "6984c3d51969ca664396713d666d9524b19d21e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "03d68933_97241a6b",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 522,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-09-08T15:10:55Z",
+      "side": 1,
+      "message": "What happens if it\u0027s called after?  Can we have it throw an IllegalStateException?",
+      "range": {
+        "startLine": 522,
+        "startChar": 33,
+        "endLine": 522,
+        "endChar": 90
+      },
+      "revId": "6984c3d51969ca664396713d666d9524b19d21e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6d871e38_5bbb3c9d",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 523,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-09-08T15:10:55Z",
+      "side": 1,
+      "message": "Can you confirm any association cleared upon Parcel.recycle(), and if so add docs to that effect?",
+      "range": {
+        "startLine": 523,
+        "startChar": 10,
+        "endLine": 523,
+        "endChar": 31
+      },
+      "revId": "6984c3d51969ca664396713d666d9524b19d21e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f0f05b3c_2cba641b",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-09-08T15:10:55Z",
+      "side": 1,
+      "message": "What are your thoughts on adjusting this method signature:\n\n  public static Parcel obtain(@NonNull IBinder binder);\n\nThis design pattern would avoid the extra method call, and ensure that it\u0027s only tagged once, avoiding any weirdness with marking after data is already written, or marking a parcel twice.",
+      "range": {
+        "startLine": 527,
+        "startChar": 16,
+        "endLine": 527,
+        "endChar": 29
+      },
+      "revId": "6984c3d51969ca664396713d666d9524b19d21e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
