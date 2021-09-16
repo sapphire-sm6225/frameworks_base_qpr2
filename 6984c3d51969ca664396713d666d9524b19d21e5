@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6964bc30_829329d1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-16T16:48:09Z",
+      "side": 1,
+      "message": "friend",
+      "revId": "6984c3d51969ca664396713d666d9524b19d21e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "03d68933_97241a6b",
@@ -125,6 +142,30 @@
       "side": 1,
       "message": "It would make this API different than the native API, and I can\u0027t move native APIs to the constructors, because it would no longer work with things like Parcel.obtain",
       "parentUuid": "f0f05b3c_2cba641b",
+      "range": {
+        "startLine": 527,
+        "startChar": 16,
+        "endLine": 527,
+        "endChar": 29
+      },
+      "revId": "6984c3d51969ca664396713d666d9524b19d21e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1f193727_68be8b7b",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-16T16:48:09Z",
+      "side": 1,
+      "message": "Friendly ping on this one, Jeff?",
+      "parentUuid": "75c3a664_f57357c5",
       "range": {
         "startLine": 527,
         "startChar": 16,
