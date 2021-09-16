@@ -181,6 +181,11 @@ public class HdmiControlService extends SystemService {
     @GuardedBy("mLock")
     protected final ActiveSource mActiveSource = new ActiveSource();
 
+
+    // Whether system is in EARC_ENABLED mode or not.
+    @GuardedBy("mLock")
+    private int mEarcMode = Constants.HDMI_EARC_IDLE;
+
     // Whether HDMI CEC volume control is enabled or not.
     @GuardedBy("mLock")
     private boolean mHdmiCecVolumeControlEnabled;
@@ -664,6 +669,7 @@ public class HdmiControlService extends SystemService {
         ContentResolver resolver = getContext().getContentResolver();
         String[] settings = new String[] {
                 Global.HDMI_CONTROL_ENABLED,
+                Global.HDMI_EARC_CONNECTED,
                 Global.HDMI_CONTROL_VOLUME_CONTROL_ENABLED,
                 Global.HDMI_CONTROL_AUTO_WAKEUP_ENABLED,
                 Global.HDMI_CONTROL_AUTO_DEVICE_OFF_ENABLED,
@@ -692,6 +698,19 @@ public class HdmiControlService extends SystemService {
             switch (option) {
                 case Global.HDMI_CONTROL_ENABLED:
                     setControlEnabled(enabled);
+                case Global.HDMI_EARC_CONNECTED:
+                    int flag = readIntSetting(option, Constants.HDMI_EARC_ENABLED);
+                    setEarcMode(flag);
+                    Slog.i(TAG,"setEarcMode:" + flag);
+                    if (isTvDeviceEnabled() && (tv().getAvrDeviceInfo() != null)) {
+                        if (flag == Constants.HDMI_EARC_NOT_ENABLED) {
+                            Slog.i(TAG,"eARC disconnected, need to re-create ARC.");
+                            tv().startArcAction(true);
+                        } else if (flag == Constants.HDMI_EARC_ENABLED) {
+                            Slog.i(TAG,"eARC connected, need to request SAM.");
+                            tv().onNewAvrAdded(tv().getAvrDeviceInfo());
+                        }
+                    }
                     break;
                 case Global.HDMI_CONTROL_VOLUME_CONTROL_ENABLED:
                     setHdmiCecVolumeControlEnabled(enabled);
@@ -2325,6 +2344,7 @@ public class HdmiControlService extends SystemService {
             pw.println("mMhlInputChangeEnabled: " + mMhlInputChangeEnabled);
             pw.println("mSystemAudioActivated: " + isSystemAudioActivated());
             pw.println("mHdmiCecVolumeControlEnabled " + mHdmiCecVolumeControlEnabled);
+            pw.println("mEarcMode: " + mEarcMode);
             pw.decreaseIndent();
 
             pw.println("mMhlController: ");
@@ -2808,6 +2828,18 @@ public class HdmiControlService extends SystemService {
     boolean isControlEnabled() {
         synchronized (mLock) {
             return mHdmiControlEnabled;
+        }
+    }
+
+    void setEarcMode(int earcMode) {
+        synchronized (mLock) {
+            mEarcMode = earcMode;
+        }
+    }
+
+    int getEarcMode() {
+        synchronized (mLock) {
+            return mEarcMode;
         }
     }
 
