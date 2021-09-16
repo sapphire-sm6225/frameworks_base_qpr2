@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c6874fe_24a47c0c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2021-09-16T09:14:03Z",
+      "side": 1,
+      "message": "Please also add unit tests, testing the functionality.",
+      "revId": "1f6e227efe685aed1012344a93b6d4d81e4fcaca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0f214eca_c760884f",
+        "filename": "core/java/android/hardware/hdmi/HdmiClient.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2021-09-16T09:14:03Z",
+      "side": 1,
+      "message": "Where is this specified?",
+      "range": {
+        "startLine": 104,
+        "startChar": 35,
+        "endLine": 105,
+        "endChar": 40
+      },
+      "revId": "1f6e227efe685aed1012344a93b6d4d81e4fcaca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
