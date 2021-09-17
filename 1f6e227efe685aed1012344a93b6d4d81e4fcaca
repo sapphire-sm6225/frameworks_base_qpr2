@@ -39,6 +39,30 @@
       },
       "revId": "1f6e227efe685aed1012344a93b6d4d81e4fcaca",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "342a9fe7_1fa91da5",
+        "filename": "core/java/android/hardware/hdmi/HdmiClient.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1068291
+      },
+      "writtenOn": "2021-09-17T11:53:57Z",
+      "side": 1,
+      "message": "It is not correct, since the HDMI spec mentions `\"0x000000≤N≤0xFFFFFF (n is the 24-bit unique company ID [ref. 3i] obtained from the IEEE Registration Authority\nCommittee (RAC)).\"` for the range validity of vendor ID.\n\nWe would have to use some vendor ID to translate the old API to the new one. Could we use 0xFFFFFFFF (https://www.kernel.org/doc/html/v4.15/media/uapi/cec/cec-header.html)",
+      "parentUuid": "0f214eca_c760884f",
+      "range": {
+        "startLine": 104,
+        "startChar": 35,
+        "endLine": 105,
+        "endChar": 40
+      },
+      "revId": "1f6e227efe685aed1012344a93b6d4d81e4fcaca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
