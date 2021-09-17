@@ -16,6 +16,24 @@
       "message": "Should you modify shouldRecreateAudioPatch based on sinkUpdated ||sourceUpdated \nand keep logical here untouched ?",
       "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "809873b0_1e1c16cf",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1002,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2021-09-17T07:38:40Z",
+      "side": 1,
+      "message": "Sorry，we can\u0027t find a way to modify shouldRecreateAudioPatch based on sinkUpdated ||sourceUpdated. Because from code we can see, shouldRecreateAudioPatch not only needs sinkUpdated ||sourceUpdated:\n               boolean shouldRecreateAudioPatch \u003d sourceUpdated || sinkUpdated;\n \nbut also depends on this two logic:\n                if (sinkConfig \u003d\u003d null\n                        || sinkConfig.samplingRate() !\u003d sinkSamplingRate\n                        || sinkConfig.channelMask() !\u003d sinkChannelMask\n                        || sinkConfig.format() !\u003d sinkFormat) {\n                       ......\n                    shouldRecreateAudioPatch \u003d true;\n                }\n \n      if (sourceConfig \u003d\u003d null || sourceGainConfig !\u003d null) {                \n                .......\n                shouldRecreateAudioPatch \u003d true;\n            }\n \nSo could you please give us some suggestion?",
+      "parentUuid": "b949b19f_b768f80d",
+      "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
