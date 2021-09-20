@@ -34,6 +34,47 @@
       "parentUuid": "b949b19f_b768f80d",
       "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "830c825e_a98dc541",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1002,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2021-09-20T23:06:55Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "809873b0_1e1c16cf",
+      "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc571d8d_9d6f9cdb",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1017,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2021-09-20T23:06:55Z",
+      "side": 1,
+      "message": "why move this statement out of if (shouldRecreateAudioPatch) {}",
+      "range": {
+        "startLine": 1015,
+        "startChar": 0,
+        "endLine": 1017,
+        "endChar": 13
+      },
+      "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
