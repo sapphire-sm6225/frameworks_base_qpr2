@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd16ba00_6e6a7d0e",
+        "filename": "core/java/android/bluetooth/BluetoothHeadset.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 829,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-09-20T20:36:02Z",
+      "side": 1,
+      "message": "We should add the @RequiresPermission annotations for each API",
+      "revId": "220507f85fa3e9c26827370d6909a38e4792c949",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8391a1d0_1cd9f709",
+        "filename": "core/java/android/bluetooth/BluetoothHeadset.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 830,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-09-20T20:36:02Z",
+      "side": 1,
+      "message": "I don\u0027t love the idea of exposing this as-is. Ideally, an operation like this should be gated with CDM association. We should discuss further for this API.",
+      "revId": "220507f85fa3e9c26827370d6909a38e4792c949",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dac3b7d0_be2b70a2",
+        "filename": "core/java/android/bluetooth/BluetoothHeadset.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 918,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-09-20T20:36:02Z",
+      "side": 1,
+      "message": "While we\u0027re adding permission annotations, let\u0027s remove any permission requirements from JavaDocs",
+      "revId": "220507f85fa3e9c26827370d6909a38e4792c949",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0378d9a_ee74edec",
+        "filename": "core/java/android/bluetooth/BluetoothHeadset.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 958,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-09-20T20:36:02Z",
+      "side": 1,
+      "message": "Same with connectAudio \u0026 disconnectAudio - I\u0027m not sure if we want to just move straight to @SystemApi. I would like to see these gated with something like CDM association with the active device.",
+      "revId": "220507f85fa3e9c26827370d6909a38e4792c949",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
