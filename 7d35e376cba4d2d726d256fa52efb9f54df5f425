@@ -99,6 +99,30 @@
       },
       "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc6641e2_97326db4",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1017,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2021-09-22T22:44:13Z",
+      "side": 1,
+      "message": "The original code only update it inside if (shouldRecreateAudioPatch) {}.\nIf you have some bug against it, we can move it out.\nOtherwise, it\u0027s better not to change the behavior.",
+      "parentUuid": "04dc2414_52530123",
+      "range": {
+        "startLine": 1015,
+        "startChar": 0,
+        "endLine": 1017,
+        "endChar": 13
+      },
+      "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
