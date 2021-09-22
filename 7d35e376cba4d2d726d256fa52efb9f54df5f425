@@ -75,6 +75,30 @@
       },
       "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04dc2414_52530123",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1017,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2021-09-22T07:26:33Z",
+      "side": 1,
+      "message": "We think sourceGainConfig should update to audio hal every time when it recalculate in this updateAudioConfigLocked() function. \nwhat\u0027s more, could you please tell us why this statement should in of if (shouldRecreateAudioPatch)?  Thanks very much~",
+      "parentUuid": "bc571d8d_9d6f9cdb",
+      "range": {
+        "startLine": 1015,
+        "startChar": 0,
+        "endLine": 1017,
+        "endChar": 13
+      },
+      "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
