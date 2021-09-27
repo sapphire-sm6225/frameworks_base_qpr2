@@ -539,6 +539,28 @@ InternalField: android.telephony.ims.ImsConferenceState#mParticipants:
     
 
 
+InvalidNullability: android.app.blob.LeaseInfo#writeToParcel(android.os.Parcel, int) parameter #0:
+    Invalid nullability on parameter `dest` in method `writeToParcel`. Parameters of overrides cannot be NonNull if the super parameter is unannotated.
+InvalidNullability: android.content.pm.ProviderInfoList#writeToParcel(android.os.Parcel, int) parameter #0:
+    Invalid nullability on parameter `dest` in method `writeToParcel`. Parameters of overrides cannot be NonNull if the super parameter is unannotated.
+InvalidNullability: android.hardware.soundtrigger.KeyphraseMetadata#writeToParcel(android.os.Parcel, int) parameter #0:
+    Invalid nullability on parameter `dest` in method `writeToParcel`. Parameters of overrides cannot be NonNull if the super parameter is unannotated.
+InvalidNullability: android.service.autofill.CompositeUserData#getFieldClassificationAlgorithm():
+    Invalid nullability on method `getFieldClassificationAlgorithm` return. Overrides of unannotated super method cannot be Nullable.
+InvalidNullability: android.service.autofill.CompositeUserData#getFieldClassificationAlgorithmForCategory(String):
+    Invalid nullability on method `getFieldClassificationAlgorithmForCategory` return. Overrides of unannotated super method cannot be Nullable.
+InvalidNullability: android.service.autofill.CompositeUserData#getFieldClassificationAlgorithmForCategory(String) parameter #0:
+    Invalid nullability on parameter `categoryId` in method `getFieldClassificationAlgorithmForCategory`. Parameters of overrides cannot be NonNull if the super parameter is unannotated.
+InvalidNullability: android.telephony.ModemActivityInfo#writeToParcel(android.os.Parcel, int) parameter #0:
+    Invalid nullability on parameter `dest` in method `writeToParcel`. Parameters of overrides cannot be NonNull if the super parameter is unannotated.
+InvalidNullability: android.window.DisplayAreaInfo#writeToParcel(android.os.Parcel, int) parameter #0:
+    Invalid nullability on parameter `dest` in method `writeToParcel`. Parameters of overrides cannot be NonNull if the super parameter is unannotated.
+InvalidNullability: android.window.WindowContainerToken#writeToParcel(android.os.Parcel, int) parameter #0:
+    Invalid nullability on parameter `dest` in method `writeToParcel`. Parameters of overrides cannot be NonNull if the super parameter is unannotated.
+InvalidNullability: android.window.WindowContainerTransaction#writeToParcel(android.os.Parcel, int) parameter #0:
+    Invalid nullability on parameter `dest` in method `writeToParcel`. Parameters of overrides cannot be NonNull if the super parameter is unannotated.
+
+
 KotlinOperator: android.os.WorkSource#get(int):
     
 KotlinOperator: android.util.SparseArrayMap#get(int, String):
