@@ -18,6 +18,7 @@ package android.telephony;
 
 import android.annotation.IntDef;
 import android.annotation.NonNull;
+import android.annotation.SuppressLint;
 import android.os.Parcel;
 import android.os.Parcelable;
 
@@ -537,7 +538,7 @@ public final class SignalThresholdInfo implements Parcelable {
     }
 
     @Override
-    public void writeToParcel(@NonNull Parcel out, int flags) {
+    public void writeToParcel(@SuppressLint("InvalidNullability") @NonNull Parcel out, int flags) {
         out.writeInt(mRan);
         out.writeInt(mSignalMeasurementType);
         out.writeInt(mHysteresisMs);

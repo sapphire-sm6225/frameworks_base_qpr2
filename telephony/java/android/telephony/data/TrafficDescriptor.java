@@ -18,6 +18,7 @@ package android.telephony.data;
 
 import android.annotation.NonNull;
 import android.annotation.Nullable;
+import android.annotation.SuppressLint;
 import android.os.Parcel;
 import android.os.Parcelable;
 
@@ -78,7 +79,7 @@ public final class TrafficDescriptor implements Parcelable {
     }
 
     @Override
-    public void writeToParcel(@NonNull Parcel dest, int flags) {
+    public void writeToParcel(@SuppressLint("InvalidNullability") @NonNull Parcel dest, int flags) {
         dest.writeString(mDnn);
         dest.writeString(mOsAppId);
     }
