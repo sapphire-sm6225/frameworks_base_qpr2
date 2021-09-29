@@ -82,6 +82,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "83627867_37f257b2",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 522,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-29T19:49:28Z",
+      "side": 1,
+      "message": "obsolete",
+      "parentUuid": "aa268a50_91b1916f",
+      "range": {
+        "startLine": 522,
+        "startChar": 33,
+        "endLine": 522,
+        "endChar": 90
+      },
+      "revId": "6984c3d51969ca664396713d666d9524b19d21e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13b81bcb_43d50bbc",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 522,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-29T19:49:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aa268a50_91b1916f",
+      "range": {
+        "startLine": 522,
+        "startChar": 33,
+        "endLine": 522,
+        "endChar": 90
+      },
+      "revId": "6984c3d51969ca664396713d666d9524b19d21e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6d871e38_5bbb3c9d",
@@ -95,6 +143,30 @@
       "writtenOn": "2021-09-08T15:10:55Z",
       "side": 1,
       "message": "Can you confirm any association cleared upon Parcel.recycle(), and if so add docs to that effect?",
+      "range": {
+        "startLine": 523,
+        "startChar": 10,
+        "endLine": 523,
+        "endChar": 31
+      },
+      "revId": "6984c3d51969ca664396713d666d9524b19d21e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb0ef644_832f5b85",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 523,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-29T19:49:28Z",
+      "side": 1,
+      "message": "Yes, it does. Though also, this must be the case for every Parcel API, and I think it should be implicit, given that there is a pool. Maybe it is also more clear, now that obtain is used?",
+      "parentUuid": "6d871e38_5bbb3c9d",
       "range": {
         "startLine": 523,
         "startChar": 10,
@@ -166,6 +238,30 @@
       "side": 1,
       "message": "Friendly ping on this one, Jeff?",
       "parentUuid": "75c3a664_f57357c5",
+      "range": {
+        "startLine": 527,
+        "startChar": 16,
+        "endLine": 527,
+        "endChar": 29
+      },
+      "revId": "6984c3d51969ca664396713d666d9524b19d21e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "91b08503_124374a3",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-09-29T19:49:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1f193727_68be8b7b",
       "range": {
         "startLine": 527,
         "startChar": 16,
