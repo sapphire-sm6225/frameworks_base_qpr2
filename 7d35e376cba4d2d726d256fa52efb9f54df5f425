@@ -123,6 +123,30 @@
       },
       "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65de3ab2_bfd4290a",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1017,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2021-09-30T01:48:49Z",
+      "side": 1,
+      "message": "Yes，we have some bug against it，please help move it out.",
+      "parentUuid": "bc6641e2_97326db4",
+      "range": {
+        "startLine": 1015,
+        "startChar": 0,
+        "endLine": 1017,
+        "endChar": 13
+      },
+      "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
