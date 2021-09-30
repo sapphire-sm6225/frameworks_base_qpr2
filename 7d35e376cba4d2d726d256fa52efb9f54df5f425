@@ -147,6 +147,30 @@
       },
       "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "47f3056b_9079267d",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1017,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2021-09-30T16:48:48Z",
+      "side": 1,
+      "message": "Can you add bug# into upload message ?",
+      "parentUuid": "65de3ab2_bfd4290a",
+      "range": {
+        "startLine": 1015,
+        "startChar": 0,
+        "endLine": 1017,
+        "endChar": 13
+      },
+      "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
