@@ -16,6 +16,24 @@
       "message": "Could you also add CTS to cover the new API you\u0027ve added?",
       "revId": "36f8a397f873b983060e237d28b0a9027ec8182b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89dda4e7_238920fb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-10-01T18:17:37Z",
+      "side": 1,
+      "message": "What about including FrameworksCoreTests in CTS? I thought it would have been.",
+      "parentUuid": "5a6e4d3e_6809906e",
+      "revId": "36f8a397f873b983060e237d28b0a9027ec8182b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
