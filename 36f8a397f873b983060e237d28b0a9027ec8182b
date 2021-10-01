@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a6e4d3e_6809906e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-10-01T14:24:21Z",
+      "side": 1,
+      "message": "Could you also add CTS to cover the new API you\u0027ve added?",
+      "revId": "36f8a397f873b983060e237d28b0a9027ec8182b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
