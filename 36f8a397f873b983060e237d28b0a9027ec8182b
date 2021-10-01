@@ -52,6 +52,24 @@
       "parentUuid": "89dda4e7_238920fb",
       "revId": "36f8a397f873b983060e237d28b0a9027ec8182b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10909fdc_b43b73df",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-10-01T20:32:45Z",
+      "side": 1,
+      "message": "That\u0027s the suggested convention, one which I\u0027ve long argued against - here is a search for existing exceptions: https://cs.android.com/search?q\u003df:bp$%20-f:%5Ects%20test_suites%20%5C%22cts%5C%22\u0026sq\u003d\n\ntl;dr: test suites should be lists of tests, and tests should be adjacent to the code they are relevant to. For instance, if we want to move a test from MTS to CTS, we shouldn\u0027t have to change it\u0027s directory and destroy history. Some of the historical reasons against this have to do with ACL/making it easier to fix tests (so that the test release branches could be thin branches), I don\u0027t think they matter anymore.\n\nThough, I note now, FrameworksCoreTests is platform_apis: true. I should have added the test added here directly to CTS. Will do so before submitting this",
+      "parentUuid": "1e2669d9_409b87d5",
+      "revId": "36f8a397f873b983060e237d28b0a9027ec8182b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
