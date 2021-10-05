@@ -16,6 +16,7 @@
 package com.android.server.pm;
 import static android.Manifest.permission.CONFIGURE_INTERACT_ACROSS_PROFILES;
 import static android.Manifest.permission.INTERACT_ACROSS_PROFILES;
+import static android.Manifest.permission.INTERACT_ACROSS_PROFILES_LIMITED;
 import static android.Manifest.permission.INTERACT_ACROSS_USERS;
 import static android.Manifest.permission.INTERACT_ACROSS_USERS_FULL;
 import static android.Manifest.permission.MANAGE_APP_OPS_MODES;
@@ -160,7 +161,14 @@ public class CrossProfileAppsServiceImpl extends ICrossProfileApps.Stub {
                         callingPid,
                         callingUid,
                         callingPackage);
-                if (permissionFlag != PermissionChecker.PERMISSION_GRANTED
+                final int limitedPermissionFlag =  PermissionChecker.checkPermissionForPreflight(
+                        mContext,
+                        INTERACT_ACROSS_PROFILES_LIMITED,
+                        callingPid,
+                        callingUid,
+                        callingPackage);
+                if ((permissionFlag != PermissionChecker.PERMISSION_GRANTED
+                        && limitedPermissionFlag != PermissionChecker.PERMISSION_GRANTED)
                         || !isSameProfileGroup(callerUserId, userId)) {
                     throw new SecurityException("Attempt to launch activity without required "
                             + INTERACT_ACROSS_PROFILES
