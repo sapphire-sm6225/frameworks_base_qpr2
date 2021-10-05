@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aca7e1f0_aaa203bf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061057
+      },
+      "writtenOn": "2021-10-05T01:01:18Z",
+      "side": 1,
+      "message": "Do we need to apply this CL to android12 GSI too?",
+      "revId": "3ddc164cb6f9e0ffd7ab4a2f95f331ac16993d37",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
