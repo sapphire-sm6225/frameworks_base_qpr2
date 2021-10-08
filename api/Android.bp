@@ -37,6 +37,39 @@ bootstrap_go_package {
     pluginFor: ["soong_build"],
 }
 
+art_module = "art.module.public.api"
+
+framework_modules = [
+    art_module,
+    "android.net.ipsec.ike",
+    "framework-appsearch",
+    "framework-connectivity",
+    "framework-graphics",
+    "framework-media",
+    "framework-mediaprovider",
+    "framework-permission",
+    "framework-permission-s",
+    "framework-scheduling",
+    "framework-sdkextensions",
+    "framework-statsd",
+    "framework-tethering",
+    "framework-wifi",
+]
+
+public_only_modules = [
+    "conscrypt.module.public.api",
+    "i18n.module.public.api",
+]
+system_server_modules = ["service-permission"]
+
+combined_apis {
+    name: "frameworks-base-api2",
+    public: framework_modules + public_only_modules,
+    system: framework_modules,
+    module_lib: framework_modules,
+    system_server: system_server_modules,
+}
+
 python_defaults {
     name: "python3_version_defaults",
     version: {
