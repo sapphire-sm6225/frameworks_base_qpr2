@@ -171,6 +171,30 @@
       },
       "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2025f7f8_501697e3",
+        "filename": "services/core/java/com/android/server/tv/TvInputHardwareManager.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1017,
+      "author": {
+        "id": 1501832
+      },
+      "writtenOn": "2021-10-13T01:45:05Z",
+      "side": 1,
+      "message": "Sorry we don\u0027t have bug id of this, but we add debug log to sort out this flow, and we find when adjust volume in Live TV, shouldRecreateAudioPatch is always false. It means we may not setAudioPortGain when we move this statement in if(shouldRecreateAudioPatch).\n\nWhat\u0027s more, adjusting the volume gain may not combined with recreate audio patch,do you think so?",
+      "parentUuid": "47f3056b_9079267d",
+      "range": {
+        "startLine": 1015,
+        "startChar": 0,
+        "endLine": 1017,
+        "endChar": 13
+      },
+      "revId": "7d35e376cba4d2d726d256fa52efb9f54df5f425",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
