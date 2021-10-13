@@ -16,6 +16,24 @@
       "message": "@Rickywai and all, \n\nIt seems that Google has already made some similar patches here? Thanks.\n\nhttps://cs.android.com/android/_/android/platform/frameworks/base/+/7d3246a195171989836859f298ac38a9e3092925\n\nowner: rickywai@google.com",
       "revId": "61376ecc7bd6573577432bedc68c515ebd2cc0ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "614a6432_5f1b96fa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1142029
+      },
+      "writtenOn": "2021-10-13T16:34:48Z",
+      "side": 1,
+      "message": "It is not the same that for different directory.",
+      "parentUuid": "baed73b0_f6f49091",
+      "revId": "61376ecc7bd6573577432bedc68c515ebd2cc0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
