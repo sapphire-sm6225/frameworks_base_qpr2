@@ -16,6 +16,24 @@
       "message": "As this code is not actively developed and should ideally be removed where it makes sense, we should keep folks still working on Android in the list.\n\nAlso given this contains iorap, please include keunyoung.",
       "revId": "b275831e10aa83fe01897d1dc3186c96a15c313e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8634eec1_6926c43f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2021-10-13T20:55:53Z",
+      "side": 1,
+      "message": "Could you just do `include platform/art:/OWNERS` and also add keunyoung? That seems like the ideal version of this file.",
+      "parentUuid": "588c8613_a9ee7f7c",
+      "revId": "b275831e10aa83fe01897d1dc3186c96a15c313e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
