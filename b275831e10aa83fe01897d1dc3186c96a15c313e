@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "588c8613_a9ee7f7c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2021-10-13T07:26:52Z",
+      "side": 1,
+      "message": "As this code is not actively developed and should ideally be removed where it makes sense, we should keep folks still working on Android in the list.\n\nAlso given this contains iorap, please include keunyoung.",
+      "revId": "b275831e10aa83fe01897d1dc3186c96a15c313e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
