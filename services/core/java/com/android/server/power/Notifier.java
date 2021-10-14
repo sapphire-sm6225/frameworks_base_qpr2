@@ -165,6 +165,8 @@ public class Notifier {
     // True if a user activity message should be sent.
     private boolean mUserActivityPending;
 
+    private boolean mInitChargingSound = false;
+
     public Notifier(Looper looper, Context context, IBatteryStats batteryStats,
             SuspendBlocker suspendBlocker, WindowManagerPolicy policy,
             FaceDownDetector faceDownDetector) {
@@ -782,10 +784,23 @@ public class Notifier {
             mVibrator.vibrate(CHARGING_VIBRATION_EFFECT, VIBRATION_ATTRIBUTES);
         }
 
+        // compatible for Q fota R projects
+        if (!mInitChargingSound && !wireless && Settings.Global.getString(mContext.getContentResolver(),
+                Settings.Global.CHARGING_STARTED_SOUND) == null) {
+            String chargingSoundPath = Settings.Global.getString(mContext.getContentResolver(),
+                    Settings.Global.WIRELESS_CHARGING_STARTED_SOUND);
+            if (chargingSoundPath != null) {
+                Settings.Global.putString(mContext.getContentResolver(),
+                        Settings.Global.CHARGING_STARTED_SOUND, chargingSoundPath);
+                mInitChargingSound = true;
+            }
+        }
+
         // play sound
         final String soundPath = Settings.Global.getString(mContext.getContentResolver(),
                 wireless ? Settings.Global.WIRELESS_CHARGING_STARTED_SOUND
                         : Settings.Global.CHARGING_STARTED_SOUND);
+        if (soundPath == null) return;
         final Uri soundUri = Uri.parse("file://" + soundPath);
         if (soundUri != null) {
             final Ringtone sfx = RingtoneManager.getRingtone(mContext, soundUri);
