@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55c18e67_9c46cd75",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2021-10-14T21:34:48Z",
+      "side": 1,
+      "message": "Overall looks good, lets just update the comments.",
+      "revId": "b7cbdc8bc77ae7cc6cd15b49ff03ae704d371529",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff7fbd6f_9bcd4a8d",
+        "filename": "core/java/android/provider/ContactsContract.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5198,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2021-10-14T21:34:48Z",
+      "side": 1,
+      "message": "Let\u0027s change it to: \"Query raw contacts entity by a contact ID, which can potentially be a corp profile contact ID\"",
+      "revId": "b7cbdc8bc77ae7cc6cd15b49ff03ae704d371529",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "100eed8d_676313fd",
+        "filename": "core/java/android/provider/ContactsContract.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5201,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2021-10-14T21:34:48Z",
+      "side": 1,
+      "message": "\"Contact ID, which can potentialy be a corp profile contact ID.\"",
+      "revId": "b7cbdc8bc77ae7cc6cd15b49ff03ae704d371529",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b9f2480_45978dd1",
+        "filename": "core/java/android/provider/ContactsContract.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5203,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2021-10-14T21:34:48Z",
+      "side": 1,
+      "message": "\"Could A map from a mimetype to a List of the entity content values.\"",
+      "revId": "b7cbdc8bc77ae7cc6cd15b49ff03ae704d371529",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "55b32b87_cc6ad537",
+        "filename": "core/java/android/provider/ContactsContract.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5206,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2021-10-14T21:34:48Z",
+      "side": 1,
+      "message": "Looks like RawContactsEntity.CORP_CONTENT_URI is protected with INTERACT_ACROSS_USERS. Could you add @RequiresPermission(INTERACT_ACROSS_USERS)?",
+      "revId": "b7cbdc8bc77ae7cc6cd15b49ff03ae704d371529",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
