@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39dd1d84_cd88a0e8",
+        "filename": "core/java/android/hardware/hdmi/HdmiClient.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2021-10-14T13:58:08Z",
+      "side": 1,
+      "message": "typo",
+      "range": {
+        "startLine": 114,
+        "startChar": 36,
+        "endLine": 114,
+        "endChar": 40
+      },
+      "revId": "83e7ae9558a77e0966b7f9e0c261ccc0ed488ad1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "594bbe21_18aac697",
+        "filename": "core/java/android/hardware/hdmi/HdmiClient.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2021-10-14T13:58:08Z",
+      "side": 1,
+      "message": "... and all {@code \u003cVendor Command\u003e} messages.",
+      "range": {
+        "startLine": 115,
+        "startChar": 29,
+        "endLine": 116,
+        "endChar": 34
+      },
+      "revId": "83e7ae9558a77e0966b7f9e0c261ccc0ed488ad1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
