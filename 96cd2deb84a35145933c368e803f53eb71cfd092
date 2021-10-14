@@ -16,6 +16,24 @@
       "message": "As I never committed code to this project, never reviewed commits for it, and am now on a different team I will be removing my name from the owners file.  Calin is no longer in the Android organization so I will remove him as well if he wants.  Yan has indicated that he has transferred ownership to Keun-young, so I will replace Yan\u0027s email with Keun-young\u0027s.\n\nI have now included the ART OWNERS file into this one.  Please let me know if there are any additional user names you\u0027d like added.",
       "revId": "96cd2deb84a35145933c368e803f53eb71cfd092",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69b08d68_9888a105",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2021-10-14T08:47:38Z",
+      "side": 1,
+      "message": "Sorry, I didn\u0027t realize startop was essentially iorap+view_compiler.\n\nAck for the changes then. We\u0027ll work on removing non-iorap things from that directory.\n\nYan or Chris do you know if any of the non-iorap code from this directory is used?",
+      "parentUuid": "0bf0c09e_0ec0889c",
+      "revId": "96cd2deb84a35145933c368e803f53eb71cfd092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
