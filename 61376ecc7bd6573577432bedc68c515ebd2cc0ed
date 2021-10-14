@@ -34,6 +34,24 @@
       "parentUuid": "baed73b0_f6f49091",
       "revId": "61376ecc7bd6573577432bedc68c515ebd2cc0ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ac317ea_f104f37e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003768
+      },
+      "writtenOn": "2021-10-14T02:34:00Z",
+      "side": 1,
+      "message": "@Zaijian Lin,\nGot your point! Thanks for the feedback, so, are you going to rebase this patch based on that, and submit it for review again?",
+      "parentUuid": "614a6432_5f1b96fa",
+      "revId": "61376ecc7bd6573577432bedc68c515ebd2cc0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
