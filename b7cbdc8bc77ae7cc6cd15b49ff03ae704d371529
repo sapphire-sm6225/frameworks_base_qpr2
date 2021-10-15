@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6858a1b1_5a7e556b",
+        "filename": "core/java/android/provider/ContactsContract.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5198,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-10-15T11:35:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ff7fbd6f_9bcd4a8d",
+      "revId": "b7cbdc8bc77ae7cc6cd15b49ff03ae704d371529",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "100eed8d_676313fd",
@@ -48,6 +66,24 @@
       "writtenOn": "2021-10-14T21:34:48Z",
       "side": 1,
       "message": "\"Contact ID, which can potentialy be a corp profile contact ID.\"",
+      "revId": "b7cbdc8bc77ae7cc6cd15b49ff03ae704d371529",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b847b3e_3e668a23",
+        "filename": "core/java/android/provider/ContactsContract.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5201,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-10-15T11:35:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "100eed8d_676313fd",
       "revId": "b7cbdc8bc77ae7cc6cd15b49ff03ae704d371529",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -69,6 +105,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "59721131_ddb5793b",
+        "filename": "core/java/android/provider/ContactsContract.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5203,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-10-15T11:35:06Z",
+      "side": 1,
+      "message": "Done\nI removed the \"Could\"\nNot sure about my english but it sounded for me like a typo",
+      "parentUuid": "1b9f2480_45978dd1",
+      "revId": "b7cbdc8bc77ae7cc6cd15b49ff03ae704d371529",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "55b32b87_cc6ad537",
@@ -82,6 +136,24 @@
       "writtenOn": "2021-10-14T21:34:48Z",
       "side": 1,
       "message": "Looks like RawContactsEntity.CORP_CONTENT_URI is protected with INTERACT_ACROSS_USERS. Could you add @RequiresPermission(INTERACT_ACROSS_USERS)?",
+      "revId": "b7cbdc8bc77ae7cc6cd15b49ff03ae704d371529",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac9dfceb_704dab91",
+        "filename": "core/java/android/provider/ContactsContract.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 5206,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2021-10-15T11:35:06Z",
+      "side": 1,
+      "message": "I added it but I don\u0027t see this permission on RawContactsEntity.CORP_CONTENT_URI \nhttps://cs.android.com/android/platform/superproject/+/master:frameworks/base/core/java/android/provider/ContactsContract.java;l\u003d5155?q\u003dcontactscontract%20RawContactsEntity.CORP_CONTENT_URI%20\n\nWhat am I missing ?",
+      "parentUuid": "55b32b87_cc6ad537",
       "revId": "b7cbdc8bc77ae7cc6cd15b49ff03ae704d371529",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
