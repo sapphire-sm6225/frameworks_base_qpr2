@@ -130,6 +130,18 @@ class ZygoteConnection {
                     return null;
                 }
 
+                if (parsedArgs.mEphemeralExit) {
+                    Zygote.nativeEphemeralExit();
+
+                    // We gained a child between telling our parent and being told to die.
+                    try {
+                        mSocketOutStream.writeInt(0);
+                    } catch (IOException ioe) {
+                        throw new IllegalStateException("Error writing to command socket", ioe);
+                    }
+                    return null;
+                }
+
                 int pid;
                 FileDescriptor childPipeFd = null;
                 FileDescriptor serverPipeFd = null;

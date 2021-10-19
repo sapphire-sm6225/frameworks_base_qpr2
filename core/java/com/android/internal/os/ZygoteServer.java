@@ -422,7 +422,7 @@ class ZygoteServer {
      * worth at a time.
      * @param abiList list of ABIs supported by this zygote.
      */
-    Runnable runSelectLoop(String abiList) {
+    Runnable runSelectLoop(String abiList, boolean ephemeral) {
         ArrayList<FileDescriptor> socketFDs = new ArrayList<>();
         ArrayList<ZygoteConnection> peers = new ArrayList<>();
 
@@ -570,7 +570,11 @@ class ZygoteServer {
                                 // not until we attempt to read from it from processCommand. This
                                 // shows up as a regular POLLIN event in our regular processing
                                 // loop.
-                                if (connection.isClosedByPeer()) {
+                                //
+                                // Additionally, when ephemeral, we close the socket after handling
+                                // each request, so that our parent can distinguish between request
+                                // boundaries without needing to know how responses are formatted.
+                                if (connection.isClosedByPeer() || ephemeral) {
                                     connection.closeSocket();
                                     peers.remove(pollIndex);
                                     socketFDs.remove(pollIndex);

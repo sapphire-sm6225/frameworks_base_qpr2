@@ -1168,4 +1168,9 @@ public final class Zygote {
      * we failed to determine the level.
      */
     public static native int nativeCurrentTaggingLevel();
+
+    /**
+     * Exit the zygote if it has no children.
+     */
+    public static native void nativeEphemeralExit();
 }

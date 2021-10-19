@@ -167,6 +167,16 @@ static int gUsapPoolEventFD = -1;
  */
 static int gSystemServerSocketFd = -1;
 
+/**
+ * Event file descriptor user to tell stub_zygote that we're ready to exit.
+ */
+static int gEphemeralExitReadyFD = -1;
+
+/**
+ * The number of children that we have active.
+ */
+static std::atomic_uint32_t gChildCount = 0;
+
 static constexpr int DEFAULT_DATA_DIR_PERMISSION = 0751;
 
 static constexpr const uint64_t UPPER_HALF_WORD_MASK = 0xFFFF'FFFF'0000'0000;
@@ -421,6 +431,13 @@ static void SigChldHandler(int /*signal_number*/, siginfo_t* info, void* /*ucont
     int saved_errno = errno;
 
     while ((pid = waitpid(-1, &status, WNOHANG)) > 0) {
+        if (--gChildCount == 0 && gEphemeralExitReadyFD != -1) {
+            uint64_t x = 1;
+            async_safe_format_log(ANDROID_LOG_INFO, LOG_TAG,
+                                  "Ephemeral zygote has no children, requesting exit");
+            TEMP_FAILURE_RETRY(write(gEphemeralExitReadyFD, &x, sizeof(x)));
+        }
+
         // Notify system_server that we received a SIGCHLD
         sendSigChildStatus(pid, info->si_uid, status);
         // Log process-death status that we care about.
@@ -2082,8 +2099,11 @@ pid_t zygote::ForkCommon(JNIEnv* env, bool is_system_server,
 
     // Reset the fd to the unsolicited zygote socket
     gSystemServerSocketFd = -1;
+  } else if (pid != -1) {
+      ALOGD("Forked child process %d", pid);
+      ++gChildCount;
   } else {
-    ALOGD("Forked child process %d", pid);
+      ALOGE("Fork failed: %s", strerror(errno));
   }
 
   // We blocked SIGCHLD prior to a fork, we unblock it here.
@@ -2133,6 +2153,11 @@ static jint com_android_internal_os_Zygote_nativeForkAndSpecialize(
         fds_to_ignore.push_back(gSystemServerSocketFd);
     }
 
+    if (gEphemeralExitReadyFD != -1) {
+        fds_to_close.push_back(gEphemeralExitReadyFD);
+        fds_to_ignore.push_back(gEphemeralExitReadyFD);
+    }
+
     if (gPreloadFds && gPreloadFdsExtracted) {
         fds_to_ignore.insert(fds_to_ignore.end(), gPreloadFds->begin(), gPreloadFds->end());
     }
@@ -2168,6 +2193,8 @@ static jint com_android_internal_os_Zygote_nativeForkSystemServer(
       fds_to_close.push_back(gSystemServerSocketFd);
       fds_to_ignore.push_back(gSystemServerSocketFd);
   }
+
+  CHECK_EQ(-1, gEphemeralExitReadyFD) << "Attempted to fork system server from stub_zygote";
 
   pid_t pid = zygote::ForkCommon(env, true,
                                  fds_to_close,
@@ -2368,6 +2395,12 @@ static void com_android_internal_os_Zygote_nativeInitNativeState(JNIEnv* env, jc
     ALOGV("Zygote:usapPoolSocketFD = %d", gUsapPoolSocketFD);
   } else {
     ALOGE("Unable to fetch USAP pool socket file descriptor");
+  }
+
+  const char* env_var_val = getenv("ANDROID_ZYGOTE_EPHEMERAL_EXIT_FD");
+  if (env_var_val != nullptr) {
+      gEphemeralExitReadyFD = atoi(env_var_val);
+      ALOGV("Zygote:ephemeralExitReadyFD = %d", gEphemeralExitReadyFD);
   }
 
   initUnsolSocketToSystemServer();
@@ -2612,6 +2645,15 @@ static void com_android_internal_os_Zygote_nativeAllowFilesOpenedByPreload(JNIEn
     gPreloadFdsExtracted = true;
 }
 
+/**
+ * Exit, if we have no living children.
+ */
+static void com_android_internal_os_Zygote_nativeEphemeralExit(JNIEnv*, jclass) {
+    if (gChildCount == 0) {
+        _Exit(0);
+    }
+}
+
 static const JNINativeMethod gMethods[] = {
         {"nativeForkAndSpecialize",
          "(II[II[[IILjava/lang/String;Ljava/lang/String;[I[IZLjava/lang/String;Ljava/lang/"
@@ -2664,6 +2706,7 @@ static const JNINativeMethod gMethods[] = {
          (void*)com_android_internal_os_Zygote_nativeMarkOpenedFilesBeforePreload},
         {"nativeAllowFilesOpenedByPreload", "()V",
          (void*)com_android_internal_os_Zygote_nativeAllowFilesOpenedByPreload},
+        {"nativeEphemeralExit", "()V", (void*)com_android_internal_os_Zygote_nativeEphemeralExit},
 };
 
 int register_com_android_internal_os_Zygote(JNIEnv* env) {

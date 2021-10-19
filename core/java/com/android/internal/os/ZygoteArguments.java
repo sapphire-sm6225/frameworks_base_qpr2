@@ -243,6 +243,13 @@ class ZygoteArguments {
     boolean mBindMountAppDataDirs;
 
     /**
+     * Immediately exit, if the zygote has no children.
+     *
+     * This is used to terminate an --ephemeral zygote after it has asked to exit.
+     */
+    boolean mEphemeralExit;
+
+    /**
      * Constructs instance and parses args
      *
      * @param args zygote command-line args as ZygoteCommandBuffer, positioned after argument count.
@@ -481,6 +488,9 @@ class ZygoteArguments {
                 mBindMountAppStorageDirs = true;
             } else if (arg.equals(Zygote.BIND_MOUNT_APP_DATA_DIRS)) {
                 mBindMountAppDataDirs = true;
+            } else if (arg.equals("--ephemeral-exit")) {
+                mEphemeralExit = true;
+                expectRuntimeArgs = false;
             } else {
                 unprocessedArg = arg;
                 break;
