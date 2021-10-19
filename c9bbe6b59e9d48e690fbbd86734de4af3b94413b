@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a876d2d3_2b4f2646",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2021-10-19T17:27:56Z",
+      "side": 1,
+      "message": "Cherry-pick to AOSP",
+      "revId": "c9bbe6b59e9d48e690fbbd86734de4af3b94413b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
