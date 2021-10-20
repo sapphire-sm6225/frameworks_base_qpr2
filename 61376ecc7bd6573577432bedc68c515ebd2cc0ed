@@ -52,6 +52,24 @@
       "parentUuid": "614a6432_5f1b96fa",
       "revId": "61376ecc7bd6573577432bedc68c515ebd2cc0ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7aefa48_d933d7e6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1142029
+      },
+      "writtenOn": "2021-10-20T03:18:52Z",
+      "side": 1,
+      "message": "@Li Xiong\nThe change is updated, please review again.\n\nThanks.",
+      "parentUuid": "4ac317ea_f104f37e",
+      "revId": "61376ecc7bd6573577432bedc68c515ebd2cc0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
