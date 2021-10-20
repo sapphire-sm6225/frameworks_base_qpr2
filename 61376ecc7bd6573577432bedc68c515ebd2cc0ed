@@ -70,6 +70,24 @@
       "parentUuid": "4ac317ea_f104f37e",
       "revId": "61376ecc7bd6573577432bedc68c515ebd2cc0ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3c8fa52_094a366f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003768
+      },
+      "writtenOn": "2021-10-20T03:51:13Z",
+      "side": 1,
+      "message": "It\u0027s okay for me now, thanks!",
+      "parentUuid": "a7aefa48_d933d7e6",
+      "revId": "61376ecc7bd6573577432bedc68c515ebd2cc0ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
