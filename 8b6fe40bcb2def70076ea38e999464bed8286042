@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "796088d0_c4aa01ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1041495
+      },
+      "writtenOn": "2021-10-22T10:19:21Z",
+      "side": 1,
+      "message": "Builds for aosp_sargo-userdebug in AOSP.\n\nConfirmed to fix the mentioned CTS failure on our internal devices.",
+      "revId": "8b6fe40bcb2def70076ea38e999464bed8286042",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
