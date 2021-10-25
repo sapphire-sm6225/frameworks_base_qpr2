@@ -33,6 +33,23 @@
       "message": "Michael, please review since Santos is OOO.",
       "revId": "a5f3ca1a06773d5b5c2ce707c32fd23ddaeceadb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "409fa14d_071e141b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2021-10-25T15:13:43Z",
+      "side": 1,
+      "message": "Thanks!",
+      "revId": "a5f3ca1a06773d5b5c2ce707c32fd23ddaeceadb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
