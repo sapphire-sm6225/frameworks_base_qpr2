@@ -16,6 +16,23 @@
       "message": "Solves the problem for my device, and builds successfully on top of AOSP master.",
       "revId": "a5f3ca1a06773d5b5c2ce707c32fd23ddaeceadb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "76cd7568_1388e141",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1542716
+      },
+      "writtenOn": "2021-10-25T15:00:53Z",
+      "side": 1,
+      "message": "Michael, please review since Santos is OOO.",
+      "revId": "a5f3ca1a06773d5b5c2ce707c32fd23ddaeceadb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
