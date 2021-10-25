@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "495835a7_4bd1b502",
+        "filename": "core/java/android/bluetooth/BluetoothStatusCodes.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-10-25T10:26:24Z",
+      "side": 0,
+      "message": "Should probably go into separate patch, with the change above",
+      "range": {
+        "startLine": 53,
+        "startChar": 81,
+        "endLine": 53,
+        "endChar": 96
+      },
+      "revId": "f637a0d63d29a458258a57afcd5251c001f0c854",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
