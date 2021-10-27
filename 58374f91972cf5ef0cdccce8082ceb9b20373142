@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4c470c0_9729aa92",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1901488
+      },
+      "writtenOn": "2021-10-27T09:25:19Z",
+      "side": 1,
+      "message": "Hey Chris Li,\nI just updated the bug id in the commit message, and remove other reviewers since there are too many reviewers I added earlier, please help to reiew this change again, thanks!",
+      "revId": "58374f91972cf5ef0cdccce8082ceb9b20373142",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
