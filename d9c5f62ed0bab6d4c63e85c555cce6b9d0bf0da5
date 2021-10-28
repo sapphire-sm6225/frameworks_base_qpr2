@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "761226c8_51745b90",
+        "filename": "core/java/android/bluetooth/BluetoothGattDescriptor.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 266,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-10-28T13:58:35Z",
+      "side": 1,
+      "message": "Nice catch, I forgot about this one!",
+      "range": {
+        "startLine": 266,
+        "startChar": 4,
+        "endLine": 266,
+        "endChar": 15
+      },
+      "revId": "d9c5f62ed0bab6d4c63e85c555cce6b9d0bf0da5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -97,6 +97,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a97cf220_8eee51ae",
+        "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-10-28T13:58:35Z",
+      "side": 1,
+      "message": "1. This is not associating callback with request. What if someone writes same thing twice, or multiple times ? How do you tell which write finished ? You would need either some sort of request id, or have callback as argument to \"writeCharacteristic\". Both those solutions are heavy and in my opinion not too useful. \n\n2. On radio level, sending \"prepare write request\" would result in same piece being returned in response from remote device. This is used by low level stack to verify data send over air back and forth is exactly the same value. This is however not the case for write command.  In my opinion passing the written value back for both \"request\" and \"command\" would be confusing. And since low level stack already verified data passed over air when it could, sending it to upper layers doesn\u0027t bring any value.",
+      "parentUuid": "a8c46334_aa592d97",
+      "range": {
+        "startLine": 156,
+        "startChar": 56,
+        "endLine": 156,
+        "endChar": 86
+      },
+      "revId": "a6c80f0a211e359e6b8d3d3e065c6c522326cc28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "203514e7_f9f6c6ad",
         "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
         "patchSetId": 4
@@ -255,6 +279,24 @@
       "side": 1,
       "message": "Deprecated this. Honestly, I don\u0027t think these helpers do anything particularly groundbreaking. I wouldn\u0027t see it as being too difficult for developers to create logic to perform the type conversions if they need and I don\u0027t think it would be good to bloat the API surface with generic type conversion options for a byte array.",
       "parentUuid": "3114e1b3_a3f6758e",
+      "revId": "a6c80f0a211e359e6b8d3d3e065c6c522326cc28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3858f9e1_84f2d459",
+        "filename": "core/java/android/bluetooth/BluetoothGattCharacteristic.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 520,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-10-28T13:58:35Z",
+      "side": 1,
+      "message": "I agree this is simple code, but having it implemented once for everyone would be nice. Otherwise everyone have to re-implement.",
+      "parentUuid": "43329406_290b8ae8",
       "revId": "a6c80f0a211e359e6b8d3d3e065c6c522326cc28",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
