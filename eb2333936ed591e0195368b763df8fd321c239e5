@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cef81416_d07dde93",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1707895
+      },
+      "writtenOn": "2021-10-28T19:34:59Z",
+      "side": 0,
+      "message": "Had to change this and below because presubmit was failing due to \"Parameter type is concrete collection (`java.util.ArrayList`); must be higher-level interface\"",
+      "range": {
+        "startLine": 293,
+        "startChar": 52,
+        "endLine": 293,
+        "endChar": 61
+      },
+      "revId": "eb2333936ed591e0195368b763df8fd321c239e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
