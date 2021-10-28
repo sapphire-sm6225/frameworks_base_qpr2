@@ -16,6 +16,24 @@
       "message": "i do not see any api change. Did this compile? you most like need to generate the api changes brompted by build failure",
       "revId": "bffc007b52e622a2fd67d8f8c65a8ecf4dd15d2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20d480ab_7b5dc95d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-10-28T01:53:48Z",
+      "side": 1,
+      "message": "Yes, build was successful. I searched for existing opportunistic config items and saw only key definition and put function call to set default value.",
+      "parentUuid": "1db6e901_a876c130",
+      "revId": "bffc007b52e622a2fd67d8f8c65a8ecf4dd15d2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
