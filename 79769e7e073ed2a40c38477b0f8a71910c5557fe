@@ -167,6 +167,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "db76fc4f_6bb5d2e7",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3668,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-10-29T04:29:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6586ac8e_02b6f315",
+      "range": {
+        "startLine": 3668,
+        "startChar": 71,
+        "endLine": 3668,
+        "endChar": 81
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2c62b01d_f14ec237",
@@ -347,6 +371,30 @@
       "side": 1,
       "message": "Yes, we should not have anything less than BACKOFF_TIMER_VALUE",
       "parentUuid": "a0e92843_40d716ed",
+      "range": {
+        "startLine": 3675,
+        "startChar": 16,
+        "endLine": 3675,
+        "endChar": 66
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "99f7352d_508b4cf0",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3675,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-10-29T04:29:22Z",
+      "side": 1,
+      "message": "Updated design document accordingly.",
+      "parentUuid": "d6d1f189_ca9323d7",
       "range": {
         "startLine": 3675,
         "startChar": 16,
