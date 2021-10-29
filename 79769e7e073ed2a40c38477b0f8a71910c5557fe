@@ -73,6 +73,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d9652fe5_5ae1fabd",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3668,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-10-29T03:54:18Z",
+      "side": 1,
+      "message": "why not always follow BACKOFF_TIMER_VALUE",
+      "parentUuid": "fd2440f3_6c4a4ddd",
+      "range": {
+        "startLine": 3668,
+        "startChar": 71,
+        "endLine": 3668,
+        "endChar": 81
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2c62b01d_f14ec237",
         "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
         "patchSetId": 7
@@ -155,6 +179,30 @@
       "side": 1,
       "message": "This Exponential Backoff algorithm makes sure that all the devices won\u0027t send requests to SMDP server at the same time in the even of service outage and avoids flooding server with download requests in a short duration.",
       "parentUuid": "d09a4baf_802f421d",
+      "range": {
+        "startLine": 3675,
+        "startChar": 16,
+        "endLine": 3675,
+        "endChar": 66
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29630113_4a51207a",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3675,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-10-29T03:54:18Z",
+      "side": 1,
+      "message": "I am fine the random part. But the floor should not be 0. It should be atleast BACKOFF_TIMER_VALUE and upto 2^k",
+      "parentUuid": "26f6908e_1b9e82b0",
       "range": {
         "startLine": 3675,
         "startChar": 16,
