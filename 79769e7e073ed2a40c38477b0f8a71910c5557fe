@@ -97,6 +97,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "54bdc573_f68dcf36",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3668,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-10-29T04:07:14Z",
+      "side": 1,
+      "message": "Exponential backoff retry is a standard mechanism follow widely. I am just using proven algorithm. I can change to always retry with BACKOFF_TIMER_VALUE time gap between retries. Please let me know.",
+      "parentUuid": "d9652fe5_5ae1fabd",
+      "range": {
+        "startLine": 3668,
+        "startChar": 71,
+        "endLine": 3668,
+        "endChar": 81
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2c62b01d_f14ec237",
         "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
         "patchSetId": 7
@@ -203,6 +227,30 @@
       "side": 1,
       "message": "I am fine the random part. But the floor should not be 0. It should be atleast BACKOFF_TIMER_VALUE and upto 2^k",
       "parentUuid": "26f6908e_1b9e82b0",
+      "range": {
+        "startLine": 3675,
+        "startChar": 16,
+        "endLine": 3675,
+        "endChar": 66
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0e92843_40d716ed",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3675,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-10-29T04:07:14Z",
+      "side": 1,
+      "message": "Using 0 as floor is as per standard algorithm but we can set to BACKOFF_TIMER_VALUE, no issues. Please let me know.",
+      "parentUuid": "29630113_4a51207a",
       "range": {
         "startLine": 3675,
         "startChar": 16,
