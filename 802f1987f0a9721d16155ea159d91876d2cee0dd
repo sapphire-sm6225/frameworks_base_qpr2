@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "25ca96fa_44af1313",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3656,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-10-29T02:22:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2701a448_79cfe548",
+      "range": {
+        "startLine": 3656,
+        "startChar": 31,
+        "endLine": 3656,
+        "endChar": 75
+      },
+      "revId": "802f1987f0a9721d16155ea159d91876d2cee0dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e891986d_263476f2",
@@ -84,6 +108,30 @@
       "writtenOn": "2021-10-28T15:27:05Z",
       "side": 1,
       "message": "explain exactly how this will be used in algorithm,",
+      "range": {
+        "startLine": 3667,
+        "startChar": 23,
+        "endLine": 3667,
+        "endChar": 25
+      },
+      "revId": "802f1987f0a9721d16155ea159d91876d2cee0dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ff1202d6_b85d7f2b",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3667,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-10-29T02:22:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f1ee6f0_c018bbca",
       "range": {
         "startLine": 3667,
         "startChar": 23,
