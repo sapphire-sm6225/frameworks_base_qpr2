@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27b9b767_97e33771",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3652,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-10-29T02:44:55Z",
+      "side": 1,
+      "message": "this also needs corresponding update. This sounds like this is a opportunistic data enable flag, but it is not",
+      "range": {
+        "startLine": 3652,
+        "startChar": 42,
+        "endLine": 3652,
+        "endChar": 77
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9377a775_237a970d",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3668,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-10-29T02:44:55Z",
+      "side": 1,
+      "message": "why 0?",
+      "range": {
+        "startLine": 3668,
+        "startChar": 71,
+        "endLine": 3668,
+        "endChar": 81
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c62b01d_f14ec237",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3669,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-10-29T02:44:55Z",
+      "side": 1,
+      "message": "random?",
+      "range": {
+        "startLine": 3669,
+        "startChar": 38,
+        "endLine": 3669,
+        "endChar": 53
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d09a4baf_802f421d",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3675,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-10-29T02:44:55Z",
+      "side": 1,
+      "message": "no need of random? can we make it 1, 2, 4, 8 like that",
+      "range": {
+        "startLine": 3675,
+        "startChar": 16,
+        "endLine": 3675,
+        "endChar": 66
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22cd9861_81bb12ec",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3683,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-10-29T02:44:55Z",
+      "side": 1,
+      "message": "this explanation is not clear. Can be improved",
+      "range": {
+        "startLine": 3681,
+        "startChar": 7,
+        "endLine": 3683,
+        "endChar": 51
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
