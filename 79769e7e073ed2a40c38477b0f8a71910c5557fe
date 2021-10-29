@@ -49,6 +49,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "fd2440f3_6c4a4ddd",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3668,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-10-29T03:34:54Z",
+      "side": 1,
+      "message": "0 is Immediate retry. This Exponential Backoff algorithm makes sure that all the devices won\u0027t send requests to SMDP server at the same time in the even of service outage and avoids flooding server with download requests in a short duration.",
+      "parentUuid": "9377a775_237a970d",
+      "range": {
+        "startLine": 3668,
+        "startChar": 71,
+        "endLine": 3668,
+        "endChar": 81
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2c62b01d_f14ec237",
         "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
         "patchSetId": 7
@@ -60,6 +84,30 @@
       "writtenOn": "2021-10-29T02:44:55Z",
       "side": 1,
       "message": "random?",
+      "range": {
+        "startLine": 3669,
+        "startChar": 38,
+        "endLine": 3669,
+        "endChar": 53
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7331044c_45ff6a1c",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3669,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-10-29T03:34:54Z",
+      "side": 1,
+      "message": "Random between 0 and 2^c -1. Where C increases with number of retry failures. Time difference between retry attempts increases with increase in failure count.",
+      "parentUuid": "2c62b01d_f14ec237",
       "range": {
         "startLine": 3669,
         "startChar": 38,
@@ -95,6 +143,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "26f6908e_1b9e82b0",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3675,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-10-29T03:34:54Z",
+      "side": 1,
+      "message": "This Exponential Backoff algorithm makes sure that all the devices won\u0027t send requests to SMDP server at the same time in the even of service outage and avoids flooding server with download requests in a short duration.",
+      "parentUuid": "d09a4baf_802f421d",
+      "range": {
+        "startLine": 3675,
+        "startChar": 16,
+        "endLine": 3675,
+        "endChar": 66
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "22cd9861_81bb12ec",
         "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
         "patchSetId": 7
@@ -106,6 +178,30 @@
       "writtenOn": "2021-10-29T02:44:55Z",
       "side": 1,
       "message": "this explanation is not clear. Can be improved",
+      "range": {
+        "startLine": 3681,
+        "startChar": 7,
+        "endLine": 3683,
+        "endChar": 51
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "77371d60_5e66dd15",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3683,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-10-29T03:34:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "22cd9861_81bb12ec",
       "range": {
         "startLine": 3681,
         "startChar": 7,
