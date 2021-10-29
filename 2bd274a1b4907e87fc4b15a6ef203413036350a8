@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76baca0f_f2568885",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 5708,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-10-29T05:57:30Z",
+      "side": 1,
+      "message": "1 second as default is too aggressive. let us change it to 60 seconds",
+      "range": {
+        "startLine": 5708,
+        "startChar": 73,
+        "endLine": 5708,
+        "endChar": 75
+      },
+      "revId": "2bd274a1b4907e87fc4b15a6ef203413036350a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
