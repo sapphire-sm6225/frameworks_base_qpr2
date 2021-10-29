@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "01dce684_ebd90f7f",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3652,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-10-29T04:10:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "27b9b767_97e33771",
+      "range": {
+        "startLine": 3652,
+        "startChar": 42,
+        "endLine": 3652,
+        "endChar": 77
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9377a775_237a970d",
@@ -156,6 +180,30 @@
       "side": 1,
       "message": "Random between 0 and 2^c -1. Where C increases with number of retry failures. Time difference between retry attempts increases with increase in failure count.",
       "parentUuid": "2c62b01d_f14ec237",
+      "range": {
+        "startLine": 3669,
+        "startChar": 38,
+        "endLine": 3669,
+        "endChar": 53
+      },
+      "revId": "79769e7e073ed2a40c38477b0f8a71910c5557fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "097427be_26fffb7e",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3669,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-10-29T04:10:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7331044c_45ff6a1c",
       "range": {
         "startLine": 3669,
         "startChar": 38,
