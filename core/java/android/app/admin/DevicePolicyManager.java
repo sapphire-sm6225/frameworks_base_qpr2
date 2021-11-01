@@ -1558,6 +1558,16 @@ public class DevicePolicyManager {
     public static final String EXTRA_RESTRICTION = "android.app.extra.RESTRICTION";
 
     /**
+     * An extra describing one or more disabled keyguard features.
+     *
+     * @see #ACTION_ADMIN_SUPPORT_KEYGUARD_DISABLED_FEATURES
+     * @see #createAdminSupportKeyguardDisabledFeaturesIntent(int)
+     */
+    @KeyguardDisableFeatures
+    public static final String EXTRA_KEYGUARD_DISABLED_FEATURES
+            = "android.app.extra.KEYGUARD_DISABLED_FEATURES";
+
+    /**
      * Activity action: have the user enter a new password.
      *
      * <p>For admin apps, this activity should be launched after using {@link
@@ -2786,6 +2796,33 @@ public class DevicePolicyManager {
      */
     public static final String ACTION_ADMIN_POLICY_COMPLIANCE =
             "android.app.action.ADMIN_POLICY_COMPLIANCE";
+
+    /**
+     * Activity action: Starts the administrator to show support information
+     * when a feature was disabled by an admin.
+     * <p>
+     * Contains {@link #EXTRA_RESTRICTION} to indicate which restricted feature
+     * that support is being requested for.
+     *
+     * @see #createAdminSupportIntent(String)
+     * @hide
+     */
+    public static final String ACTION_ADMIN_SUPPORT =
+            "android.app.action.ADMIN_SUPPORT";
+
+    /**
+     * Activity action: Starts the administrator to show more details about why
+     * one or more keyguard features has been disabled by an admin using
+     * {@link #setKeyguardDisabledFeatures(ComponentName, int)}.
+     * <p>
+     * Contains {@link #EXTRA_KEYGUARD_DISABLED_FEATURES} to indicate which
+     * restricted feature that support is being requested for.
+     *
+     * @see #EXTRA_KEYGUARD_DISABLED_FEATURES
+     * @see #createAdminSupportKeyguardDisabledFeaturesIntent(int)
+     */
+    public static final String ACTION_ADMIN_SUPPORT_KEYGUARD_DISABLED_FEATURES =
+            "android.app.action.ADMIN_SUPPORT_KEYGUARD_DISABLED_FEATURES";
 
     /**
      * Maximum supported password length. Kind-of arbitrary.
@@ -5648,6 +5685,23 @@ public class DevicePolicyManager {
     public static final String ACTION_SHOW_NEW_USER_DISCLAIMER =
             "android.app.action.ACTION_SHOW_NEW_USER_DISCLAIMER";
 
+    /** {@hide} */
+    @IntDef(prefix = { "KEYGUARD_DISABLE_" }, value = {
+            KEYGUARD_DISABLE_FEATURES_NONE,
+            KEYGUARD_DISABLE_WIDGETS_ALL,
+            KEYGUARD_DISABLE_SECURE_CAMERA,
+            KEYGUARD_DISABLE_SECURE_NOTIFICATIONS,
+            KEYGUARD_DISABLE_UNREDACTED_NOTIFICATIONS,
+            KEYGUARD_DISABLE_TRUST_AGENTS,
+            KEYGUARD_DISABLE_FINGERPRINT,
+            KEYGUARD_DISABLE_REMOTE_INPUT,
+            KEYGUARD_DISABLE_FACE,
+            KEYGUARD_DISABLE_IRIS,
+            KEYGUARD_DISABLE_BIOMETRICS,
+    })
+    @Retention(RetentionPolicy.SOURCE)
+    public @interface KeyguardDisableFeatures {}
+
     /**
      * Widgets are enabled in keyguard
      */
@@ -7513,8 +7567,10 @@ public class DevicePolicyManager {
      *            {@link #KEYGUARD_DISABLE_IRIS}.
      * @throws SecurityException if {@code admin} is not an active administrator or does not user
      *             {@link DeviceAdminInfo#USES_POLICY_DISABLE_KEYGUARD_FEATURES}
+     * @see #createAdminSupportKeyguardDisabledFeaturesIntent(int)
      */
-    public void setKeyguardDisabledFeatures(@NonNull ComponentName admin, int which) {
+    public void setKeyguardDisabledFeatures(@NonNull ComponentName admin,
+            @KeyguardDisableFeatures int which) {
         if (mService != null) {
             try {
                 mService.setKeyguardDisabledFeatures(admin, which, mParentInstance);
@@ -9731,6 +9787,27 @@ public class DevicePolicyManager {
             }
         }
         return null;
+    }
+
+    /**
+     * Build an {@link Intent} to display a support dialog with more details
+     * about why one or more keyguard features has been disabled by an admin
+     * using {@link #setKeyguardDisabledFeatures(ComponentName, int)}.
+     *
+     * @param restriction Indicates for which restriction the dialog should be
+     *            displayed.
+     * @return an intent that can be used with
+     *         {@link Context#startActivity(Intent)} to display the dialog.
+     * @hide
+     */
+    public Intent createAdminSupportKeyguardDisabledFeaturesIntent(
+            @KeyguardDisableFeatures int which) {
+        throwIfParentInstance("createAdminSupportIntent");
+        final Intent intent = new Intent(ACTION_ADMIN_SUPPORT_KEYGUARD_DISABLED_FEATURES);
+        intent.putExtra(EXTRA_KEYGUARD_DISABLED_FEATURES, which);
+        final ComponentName profileOwner = getProfileOwner();
+        intent.setPackage(profileOwner.getPackageName());
+        return intent;
     }
 
     /**
