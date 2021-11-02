@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d5cc237_40111498",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 3660,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T16:52:27Z",
+      "side": 1,
+      "message": "Is this formatted as a URI?  Or is it a host name?  Would be good to have an example value for ground the formatting.",
+      "range": {
+        "startLine": 3660,
+        "startChar": 8,
+        "endLine": 3660,
+        "endChar": 71
+      },
+      "revId": "839a478dcf8be8dc422afc9ce7ef7653e02acfee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c00b963c_a239351f",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 3666,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T16:52:27Z",
+      "side": 1,
+      "message": "Should mention eSIM download upfront here.\nIe\nThis timer value is used in the eSIM Exponential Backoff....",
+      "range": {
+        "startLine": 3666,
+        "startChar": 8,
+        "endLine": 3666,
+        "endChar": 84
+      },
+      "revId": "839a478dcf8be8dc422afc9ce7ef7653e02acfee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df0d98ee_42a60a51",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 3671,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T16:52:27Z",
+      "side": 1,
+      "message": "General note; this is not going to render as HTML properly.\n\nNeed to use HTML ordered list formatting:\n\u003cOL\u003e\n  \u003cLI\u003eWhen the first... \u003c/LI\u003e\n  \u003cLI\u003eIf download fails...\u003c/LI\u003e\n  ...\n\u003c/OL\u003e\n\nYou can run make docs to verify the generated SDK docs and load the built API docs into a local browser for viewing.",
+      "range": {
+        "startLine": 3668,
+        "startChar": 7,
+        "endLine": 3671,
+        "endChar": 11
+      },
+      "revId": "839a478dcf8be8dc422afc9ce7ef7653e02acfee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc145b16_cb8e313f",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 3673,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T16:52:27Z",
+      "side": 1,
+      "message": "{@link #KEY_ESIM_MAX_DOWNLOAD_RETRY_ATTEMPTS_INT} ?",
+      "range": {
+        "startLine": 3673,
+        "startChar": 31,
+        "endLine": 3673,
+        "endChar": 34
+      },
+      "revId": "839a478dcf8be8dc422afc9ce7ef7653e02acfee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9aeaf47d_24726384",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 3676,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T16:52:27Z",
+      "side": 1,
+      "message": "KEY_ESIM_DOWNLOAD_RETY_BACKOFF_TIMER_SEC_INT",
+      "range": {
+        "startLine": 3676,
+        "startChar": 31,
+        "endLine": 3676,
+        "endChar": 78
+      },
+      "revId": "839a478dcf8be8dc422afc9ce7ef7653e02acfee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
