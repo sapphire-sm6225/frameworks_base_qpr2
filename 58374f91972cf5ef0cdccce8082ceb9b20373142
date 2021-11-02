@@ -16,6 +16,24 @@
       "message": "Hey Chris Li,\nI just updated the bug id in the commit message, and remove other reviewers since there are too many reviewers I added earlier, please help to reiew this change again, thanks!",
       "revId": "58374f91972cf5ef0cdccce8082ceb9b20373142",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9fd73b8_c3de6882",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2021-11-02T06:44:06Z",
+      "side": 1,
+      "message": "1. Is this a regression in S?\n2. Do you know where it set alpha to 0 when it was hidden?",
+      "parentUuid": "c4c470c0_9729aa92",
+      "revId": "58374f91972cf5ef0cdccce8082ceb9b20373142",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
