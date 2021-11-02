@@ -119,6 +119,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5bde4f5c_9bbe1836",
+        "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-11-02T22:12:22Z",
+      "side": 1,
+      "message": "Fair points! I have removed it.",
+      "parentUuid": "a97cf220_8eee51ae",
+      "range": {
+        "startLine": 156,
+        "startChar": 56,
+        "endLine": 156,
+        "endChar": 86
+      },
+      "revId": "a6c80f0a211e359e6b8d3d3e065c6c522326cc28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "203514e7_f9f6c6ad",
@@ -203,6 +227,30 @@
       "side": 1,
       "message": "Same as above, can be useful for testing purposes, so I thought it wouldn\u0027t hurt to include it in the callback.",
       "parentUuid": "574b85b9_dfad0df4",
+      "range": {
+        "startLine": 246,
+        "startChar": 23,
+        "endLine": 246,
+        "endChar": 45
+      },
+      "revId": "a6c80f0a211e359e6b8d3d3e065c6c522326cc28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41a8f28a_4bc34606",
+        "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-11-02T22:12:22Z",
+      "side": 1,
+      "message": "Removed as per above comment",
+      "parentUuid": "6b3c5a62_3c764a99",
       "range": {
         "startLine": 246,
         "startChar": 23,
