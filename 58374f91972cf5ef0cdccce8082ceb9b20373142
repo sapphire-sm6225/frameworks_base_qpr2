@@ -34,6 +34,24 @@
       "parentUuid": "c4c470c0_9729aa92",
       "revId": "58374f91972cf5ef0cdccce8082ceb9b20373142",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "331491f3_8f160961",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1901488
+      },
+      "writtenOn": "2021-11-02T11:43:38Z",
+      "side": 1,
+      "message": "1. Currently we only found this issue in S.\n2. Its alpha is set to 0 in createAnimationLeash method of SurfaceAnimator and is never changed. There should be an animation here. The alpha is set to 1 at the end of the animation, but there is no animation when the problem occurs. This is an occasional issue with reproduce rate 1/10. When this issue occurs, the callstack:\n        at android.view.SurfaceControl$Transaction.show(SurfaceControl.java:2787)\n        at android.view.InsetsSourceConsumer.applyHiddenToControl(InsetsSourceConsumer.java:399)\n        at android.view.InsetsSourceConsumer.setControl(InsetsSourceConsumer.java:185)\n        at android.view.InsetsController.onControlsChanged(InsetsController.java:815)\n        at android.view.ViewRootImpl.relayoutWindow(ViewRootImpl.java:8087)\n        at android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:2944)\n        at android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2235)\n        at android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:8914)\n        at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1136)\n        at android.view.Choreographer.doCallbacks(Choreographer.java:940)\n        at android.view.Choreographer.doFrame(Choreographer.java:869)\n        at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1121)\n        at android.os.Handler.handleCallback(Handler.java:938)\n        at android.os.Handler.dispatchMessage(Handler.java:99)\n        at android.os.Looper.loopOnce(Looper.java:210)\n        at android.os.Looper.loop(Looper.java:299)\n        at android.app.ActivityThread.main(ActivityThread.java:7939)\n        at java.lang.reflect.Method.invoke(Native Method)\n        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)\n        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1045)",
+      "parentUuid": "a9fd73b8_c3de6882",
+      "revId": "58374f91972cf5ef0cdccce8082ceb9b20373142",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
