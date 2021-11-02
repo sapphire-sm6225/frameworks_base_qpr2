@@ -1,0 +1,212 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1f7cc83b_f27d8c93",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T20:26:39Z",
+      "side": 1,
+      "message": "This seems like an incomplete sentence. \n\nI\u0027m also not clear what this means \"When no specific access network type is specified, {@link RadioAccessSpecifier}s with....\"..\nDoes this mean that this method will return RadioAccessSpecifiers as indicated below?  If so, then it probably isn\u0027t important to include that detail in the API docs.  If those RadioAccessSpecifiers aren\u0027t returned, then I guess the question is, why aren\u0027t they?",
+      "range": {
+        "startLine": 152,
+        "startChar": 7,
+        "endLine": 152,
+        "endChar": 85
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c2f22b1_636d8077",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T20:26:39Z",
+      "side": 1,
+      "message": "\u003e Please remove the trailing whitespace.\n\nPlease fix.",
+      "parentUuid": "bede4aa3_3daf4418",
+      "range": {
+        "startLine": 153,
+        "startChar": 84,
+        "endLine": 153,
+        "endChar": 85
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5772207b_69ca8b11",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T20:26:39Z",
+      "side": 1,
+      "message": "I would imagine the builder is the preferred means of creating these; this should remain hidden.",
+      "range": {
+        "startLine": 194,
+        "startChar": 4,
+        "endLine": 196,
+        "endChar": 36
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f71748d_57f4a82e",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T20:26:39Z",
+      "side": 1,
+      "message": "Are any of the parameters required?  If so, they should be parameters of the Builder constructor.",
+      "range": {
+        "startLine": 268,
+        "startChar": 3,
+        "endLine": 268,
+        "endChar": 39
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3885b4ed_28f1f532",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T20:26:39Z",
+      "side": 1,
+      "message": "Missing API docs",
+      "range": {
+        "startLine": 275,
+        "startChar": 51,
+        "endLine": 276,
+        "endChar": 27
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "14438093_07f7ea89",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T20:26:39Z",
+      "side": 1,
+      "message": "Add @IntDef for the allowed values.\n\nMissing API docs",
+      "range": {
+        "startLine": 280,
+        "startChar": 44,
+        "endLine": 280,
+        "endChar": 56
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7ddabf3_b3410c34",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T20:26:39Z",
+      "side": 1,
+      "message": "I would imagine you\u0027d want to replace all the current mccMncs known and not just add to them?  Otherwise this should be \"addMccMncs\".  Realistically I think the setter is the right semantic though.  It should just replace the contents of the list.",
+      "range": {
+        "startLine": 293,
+        "startChar": 21,
+        "endLine": 293,
+        "endChar": 27
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3264b2d_e0298123",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T20:26:39Z",
+      "side": 1,
+      "message": "Same here with replace not add-all.",
+      "range": {
+        "startLine": 303,
+        "startChar": 13,
+        "endLine": 303,
+        "endChar": 41
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "86a14c55_7267b31c",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-02T20:26:39Z",
+      "side": 1,
+      "message": "It looks like the sub ID is required; just accept that as a parameter in the builder constructor.",
+      "range": {
+        "startLine": 308,
+        "startChar": 12,
+        "endLine": 310,
+        "endChar": 13
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
