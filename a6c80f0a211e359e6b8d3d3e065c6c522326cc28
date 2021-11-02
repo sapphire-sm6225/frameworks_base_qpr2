@@ -351,6 +351,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "815913b7_49d66096",
+        "filename": "core/java/android/bluetooth/BluetoothGattCharacteristic.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 520,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-11-02T23:10:29Z",
+      "side": 1,
+      "message": "The placement of these utility methods would be awkward considering we are pushing developers to call readCharacteristic \u0026 readDescriptor in the BluetoothGatt class over getting the value from these classes. Beyond that, I am fine with developers having to reimplement them as needed. I don\u0027t think the expectation should be on the Bluetooth APIs to provide type conversions from a byte array. It would bloat the API surface and seems misplaced.",
+      "parentUuid": "3858f9e1_84f2d459",
+      "revId": "a6c80f0a211e359e6b8d3d3e065c6c522326cc28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a44c5c7b_734543ec",
         "filename": "core/java/android/bluetooth/BluetoothGattCharacteristic.java",
         "patchSetId": 4
