@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fe7750fc_e58c7124",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1707895
+      },
+      "writtenOn": "2021-11-03T00:53:03Z",
+      "side": 1,
+      "message": "Removing the second paragraph entirely since it is already explained above in mRadioAccessSpecifiers",
+      "parentUuid": "1f7cc83b_f27d8c93",
+      "range": {
+        "startLine": 152,
+        "startChar": 7,
+        "endLine": 152,
+        "endChar": 85
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8c2f22b1_636d8077",
@@ -38,6 +62,30 @@
       "side": 1,
       "message": "\u003e Please remove the trailing whitespace.\n\nPlease fix.",
       "parentUuid": "bede4aa3_3daf4418",
+      "range": {
+        "startLine": 153,
+        "startChar": 84,
+        "endLine": 153,
+        "endChar": 85
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "06115a24_5b97aeb6",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1707895
+      },
+      "writtenOn": "2021-11-03T00:53:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8c2f22b1_636d8077",
       "range": {
         "startLine": 153,
         "startChar": 84,
@@ -71,6 +119,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b4c455c_fd3185c4",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1707895
+      },
+      "writtenOn": "2021-11-03T00:53:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5772207b_69ca8b11",
+      "range": {
+        "startLine": 194,
+        "startChar": 4,
+        "endLine": 196,
+        "endChar": 36
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3f71748d_57f4a82e",
@@ -84,6 +156,30 @@
       "writtenOn": "2021-11-02T20:26:39Z",
       "side": 1,
       "message": "Are any of the parameters required?  If so, they should be parameters of the Builder constructor.",
+      "range": {
+        "startLine": 268,
+        "startChar": 3,
+        "endLine": 268,
+        "endChar": 39
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9559168_a84b9059",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1707895
+      },
+      "writtenOn": "2021-11-03T00:53:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3f71748d_57f4a82e",
       "range": {
         "startLine": 268,
         "startChar": 3,
@@ -117,6 +213,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "db93c584_f30e1dfe",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1707895
+      },
+      "writtenOn": "2021-11-03T00:53:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3885b4ed_28f1f532",
+      "range": {
+        "startLine": 275,
+        "startChar": 51,
+        "endLine": 276,
+        "endChar": 27
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "14438093_07f7ea89",
@@ -130,6 +250,30 @@
       "writtenOn": "2021-11-02T20:26:39Z",
       "side": 1,
       "message": "Add @IntDef for the allowed values.\n\nMissing API docs",
+      "range": {
+        "startLine": 280,
+        "startChar": 44,
+        "endLine": 280,
+        "endChar": 56
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c94969d4_a05a5271",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1707895
+      },
+      "writtenOn": "2021-11-03T00:53:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "14438093_07f7ea89",
       "range": {
         "startLine": 280,
         "startChar": 44,
@@ -163,6 +307,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "007e12e7_eff4d8ab",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1707895
+      },
+      "writtenOn": "2021-11-03T00:53:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b7ddabf3_b3410c34",
+      "range": {
+        "startLine": 293,
+        "startChar": 21,
+        "endLine": 293,
+        "endChar": 27
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a3264b2d_e0298123",
@@ -186,6 +354,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4036f63_afee3c1d",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1707895
+      },
+      "writtenOn": "2021-11-03T00:53:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3264b2d_e0298123",
+      "range": {
+        "startLine": 303,
+        "startChar": 13,
+        "endLine": 303,
+        "endChar": 41
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "86a14c55_7267b31c",
@@ -199,6 +391,30 @@
       "writtenOn": "2021-11-02T20:26:39Z",
       "side": 1,
       "message": "It looks like the sub ID is required; just accept that as a parameter in the builder constructor.",
+      "range": {
+        "startLine": 308,
+        "startChar": 12,
+        "endLine": 310,
+        "endChar": 13
+      },
+      "revId": "52945283ab3e04dfbdeea673fcb027e6b5289262",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ae003be_95116fd7",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1707895
+      },
+      "writtenOn": "2021-11-03T00:53:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86a14c55_7267b31c",
       "range": {
         "startLine": 308,
         "startChar": 12,
