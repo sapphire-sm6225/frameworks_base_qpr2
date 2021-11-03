@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b530541_62a07b34",
+        "filename": "core/java/android/bluetooth/BluetoothGatt.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-11-03T22:05:35Z",
+      "side": 1,
+      "message": "Yeah I don\u0027t believe there is a way for us to tell which callbacks are implemented by the developer. Therefore, developers who use the new callback will need to add logic to ignore the old callback when the device is running T or higher.",
+      "parentUuid": "cd41d505_1882b551",
+      "range": {
+        "startLine": 415,
+        "startChar": 0,
+        "endLine": 419,
+        "endChar": 48
+      },
+      "revId": "bc8337382bab0c5147d23c4d81aca6bc0a74a3d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a07dbd26_11a7d18d",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5d13d797_1c83c913",
+        "filename": "core/java/android/bluetooth/BluetoothGatt.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 457,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-11-03T22:05:35Z",
+      "side": 1,
+      "message": "GATT_WRITE_REQUEST_FAIL is replaced by more descriptive status codes. Therefore, this just ties to our removing GATT_WRITE_REQUEST_FAIL and making the unknown error the default. I want to make sure this default value is consistent with the possible return values for writeCharacteristic.",
+      "parentUuid": "a07dbd26_11a7d18d",
+      "range": {
+        "startLine": 457,
+        "startChar": 48,
+        "endLine": 457,
+        "endChar": 83
+      },
+      "revId": "bc8337382bab0c5147d23c4d81aca6bc0a74a3d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3aada6d2_78a10cc3",
@@ -60,6 +108,30 @@
       "writtenOn": "2021-11-03T12:14:53Z",
       "side": 1,
       "message": "Moving the error codes should go into separate small patch, that would get quick +2",
+      "range": {
+        "startLine": 98,
+        "startChar": 3,
+        "endLine": 106,
+        "endChar": 64
+      },
+      "revId": "bc8337382bab0c5147d23c4d81aca6bc0a74a3d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3dbb023b_4111bffc",
+        "filename": "core/java/android/bluetooth/BluetoothStatusCodes.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2021-11-03T22:05:35Z",
+      "side": 1,
+      "message": "I agree with the notion, but I think it\u0027s cleaner to do in a single patch. This CL will be API-reviewed because we are introducing new writeCharacteristic and writeDescriptor APIs and deprecating the old ones. I want to make sure they can see all the possible return values for these functions in the patch the API is introduced. If I kept the old ones in place, I would need to keep those as @hide and I\u0027m almost certain I would get feedback asking why a public API has a @hide constant as a possible return value.",
+      "parentUuid": "3aada6d2_78a10cc3",
       "range": {
         "startLine": 98,
         "startChar": 3,
