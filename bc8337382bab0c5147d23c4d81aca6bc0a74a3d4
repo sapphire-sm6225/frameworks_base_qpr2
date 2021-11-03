@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd41d505_1882b551",
+        "filename": "core/java/android/bluetooth/BluetoothGatt.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-11-03T12:14:53Z",
+      "side": 1,
+      "message": "I am wondering how developers would handle this in code.\n\nYou will have old callback implemented for maintaining backward compatibility.\n\nThen you will add new callback, and have to add version check in legacy callback, to execute it just on older versions.\n\n\nI think there is no way to check if new callback is present, and call just new one?",
+      "range": {
+        "startLine": 415,
+        "startChar": 0,
+        "endLine": 419,
+        "endChar": 48
+      },
+      "revId": "bc8337382bab0c5147d23c4d81aca6bc0a74a3d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a07dbd26_11a7d18d",
+        "filename": "core/java/android/bluetooth/BluetoothGatt.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 457,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-11-03T12:14:53Z",
+      "side": 1,
+      "message": "This is unrelated, should go to separate patch.",
+      "range": {
+        "startLine": 457,
+        "startChar": 48,
+        "endLine": 457,
+        "endChar": 83
+      },
+      "revId": "bc8337382bab0c5147d23c4d81aca6bc0a74a3d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3aada6d2_78a10cc3",
+        "filename": "core/java/android/bluetooth/BluetoothStatusCodes.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-11-03T12:14:53Z",
+      "side": 1,
+      "message": "Moving the error codes should go into separate small patch, that would get quick +2",
+      "range": {
+        "startLine": 98,
+        "startChar": 3,
+        "endLine": 106,
+        "endChar": 64
+      },
+      "revId": "bc8337382bab0c5147d23c4d81aca6bc0a74a3d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

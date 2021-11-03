@@ -367,6 +367,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0520ad2_2963d7cd",
+        "filename": "core/java/android/bluetooth/BluetoothGattCharacteristic.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 520,
+      "author": {
+        "id": 1087037
+      },
+      "writtenOn": "2021-11-03T12:14:53Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "815913b7_49d66096",
+      "revId": "a6c80f0a211e359e6b8d3d3e065c6c522326cc28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a44c5c7b_734543ec",
