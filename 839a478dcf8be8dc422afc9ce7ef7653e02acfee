@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4498032b_a3d266d2",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 3660,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-11-03T10:58:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d5cc237_40111498",
+      "range": {
+        "startLine": 3660,
+        "startChar": 8,
+        "endLine": 3660,
+        "endChar": 71
+      },
+      "revId": "839a478dcf8be8dc422afc9ce7ef7653e02acfee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c00b963c_a239351f",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-11-02T16:52:27Z",
       "side": 1,
       "message": "Should mention eSIM download upfront here.\nIe\nThis timer value is used in the eSIM Exponential Backoff....",
+      "range": {
+        "startLine": 3666,
+        "startChar": 8,
+        "endLine": 3666,
+        "endChar": 84
+      },
+      "revId": "839a478dcf8be8dc422afc9ce7ef7653e02acfee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e8f153a_f83974f7",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 3666,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-11-03T10:58:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c00b963c_a239351f",
       "range": {
         "startLine": 3666,
         "startChar": 8,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c0df13c_8406016c",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 3671,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-11-03T10:58:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "df0d98ee_42a60a51",
+      "range": {
+        "startLine": 3668,
+        "startChar": 7,
+        "endLine": 3671,
+        "endChar": 11
+      },
+      "revId": "839a478dcf8be8dc422afc9ce7ef7653e02acfee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fc145b16_cb8e313f",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "74a21829_4696f580",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 3673,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-11-03T10:58:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc145b16_cb8e313f",
+      "range": {
+        "startLine": 3673,
+        "startChar": 31,
+        "endLine": 3673,
+        "endChar": 34
+      },
+      "revId": "839a478dcf8be8dc422afc9ce7ef7653e02acfee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9aeaf47d_24726384",
@@ -106,6 +202,30 @@
       "writtenOn": "2021-11-02T16:52:27Z",
       "side": 1,
       "message": "KEY_ESIM_DOWNLOAD_RETY_BACKOFF_TIMER_SEC_INT",
+      "range": {
+        "startLine": 3676,
+        "startChar": 31,
+        "endLine": 3676,
+        "endChar": 78
+      },
+      "revId": "839a478dcf8be8dc422afc9ce7ef7653e02acfee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc0cdb6c_df6fa75b",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 3676,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2021-11-03T10:58:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9aeaf47d_24726384",
       "range": {
         "startLine": 3676,
         "startChar": 31,
