@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000016917277",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1875778?revision\u003d5",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1ae7153a_0493e100",
+        "filename": "core/java/android/net/NetworkIdentity.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-11-04T18:05:16Z",
+      "side": 1,
+      "message": "Prefer to use context.getSystemService(TelephonyManager.class) instead to avoid the cast.",
+      "range": {
+        "startLine": 229,
+        "startChar": 16,
+        "endLine": 229,
+        "endChar": 60
+      },
+      "revId": "5d59c5474ed4f4977c66bc79b8681d2fde01e0ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
