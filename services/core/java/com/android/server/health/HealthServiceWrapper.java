@@ -75,6 +75,11 @@ public interface HealthServiceWrapper {
      */
     static HealthServiceWrapper create(@Nullable HealthInfoCallback healthInfoCallback)
             throws RemoteException, NoSuchElementException {
+        try {
+            return new HealthServiceWrapperAidl(healthInfoCallback);
+        } catch (NoSuchElementException e) {
+            // Ignore, try HIDL
+        }
         return new HealthServiceWrapperHidl(healthInfoCallback);
     }
 }
