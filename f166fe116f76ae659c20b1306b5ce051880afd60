@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b3f2626_f46dc8c4",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1707895
+      },
+      "writtenOn": "2021-11-09T16:12:40Z",
+      "side": 1,
+      "message": "update this",
+      "range": {
+        "startLine": 268,
+        "startChar": 38,
+        "endLine": 269,
+        "endChar": 23
+      },
+      "revId": "f166fe116f76ae659c20b1306b5ce051880afd60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1eb3644b_c31e246c",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1707895
+      },
+      "writtenOn": "2021-11-09T16:12:40Z",
+      "side": 1,
+      "message": "Sooraj, should I remove bands since they will no longer be used if we are using RAS? if not, I should add a setter in the Builder",
+      "range": {
+        "startLine": 278,
+        "startChar": 8,
+        "endLine": 278,
+        "endChar": 62
+      },
+      "revId": "f166fe116f76ae659c20b1306b5ce051880afd60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
