@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "73d66425_c440f583",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2021-11-09T21:15:39Z",
+      "side": 1,
+      "message": "It was added in http://ag/2740603, looks like an input to generate-preloaded-classes.sh in this directory. However I can\u0027t find any references to that script either, neither here nor in google3. Remove it as well?",
+      "revId": "7fa08ba4800c6cee4edf0af4376cf10fde36399c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
