@@ -45,6 +45,30 @@
       },
       "revId": "f166fe116f76ae659c20b1306b5ce051880afd60",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6554aab_dfb82f57",
+        "filename": "telephony/java/android/telephony/AvailableNetworkInfo.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2021-11-09T18:51:15Z",
+      "side": 1,
+      "message": "yes, please remove",
+      "parentUuid": "1eb3644b_c31e246c",
+      "range": {
+        "startLine": 278,
+        "startChar": 8,
+        "endLine": 278,
+        "endChar": 62
+      },
+      "revId": "f166fe116f76ae659c20b1306b5ce051880afd60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
