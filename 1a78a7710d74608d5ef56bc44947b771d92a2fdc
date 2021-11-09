@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d961a0f_e03057f9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2021-11-09T16:38:55Z",
+      "side": 1,
+      "message": "Hi Michael, this CL requires an API review. Could you please have a look?\n\nThe change added an API which is similar to an existing API, just with an additional argument.",
+      "revId": "1a78a7710d74608d5ef56bc44947b771d92a2fdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
