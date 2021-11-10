@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0b285a2_85a57491",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 3679,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2021-11-10T16:46:23Z",
+      "side": 1,
+      "message": "Nit pick: Space missing between period and B.",
+      "range": {
+        "startLine": 3679,
+        "startChar": 24,
+        "endLine": 3679,
+        "endChar": 26
+      },
+      "revId": "b5316bb61a2ada4a1edddc00249dc5f6bed628ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
