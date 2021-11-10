@@ -16,6 +16,23 @@
       "message": "Do we need to apply this CL to android12 GSI too?",
       "revId": "3ddc164cb6f9e0ffd7ab4a2f95f331ac16993d37",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4d374f8_d8ba7697",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1140781
+      },
+      "writtenOn": "2021-11-10T00:44:29Z",
+      "side": 1,
+      "message": "We met some CTS fail with this patch on NXP i.mx platform. Fail reason is \"greatest pixel difference is 96 at (134, 139) which is over the allowed difference 90\". What is the reason of the fail on MeditaTek platform without this patch? could you provide more detail about the background about the patch?\n\nandroid.media.cts.DecodeAccuracyTest#testSurfaceViewLargerWidthDecodeAccuracy[1]\tfail\tjunit.framework.AssertionFailedError: With the best matched border crop (0.9375, 1.25), greatest pixel difference is 96 at (134, 139) which is over the allowed difference 90 at junit.framework.Assert.fail(Assert.java:50) at junit.framework.Assert.assertTrue(Assert.java:20) at android.media.cts.DecodeAccuracyTest.validateResult(DecodeAccuracyTest.java:256) at android.media.cts.DecodeAccuracyTest.runTest(DecodeAccuracyTest.java:239) at android.media.cts.DecodeAccuracyTest.testSurfaceViewLargerWidthDecodeAccuracy(DecodeAccuracyTest.java:206) at java.lang.reflect.Method.invoke(Native Method) at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:50) at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12) at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:52) at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17) at org.junit.internal.runners.statements.FailOnTimeout$CallableStatement.call(FailOnTimeout.java:148) at org.junit.internal.runners.statements.FailOnTimeout$CallableStatement.call(FailOnTimeout.java:142) at java.util.concurrent.FutureTask.run(FutureTask.java:266) at java.lang.Thread.run(Thread.java:923) ",
+      "revId": "3ddc164cb6f9e0ffd7ab4a2f95f331ac16993d37",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
