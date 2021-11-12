@@ -45,6 +45,52 @@
       },
       "revId": "e95eaafb6ad6f6230e4d63eb84d89a2465f63da1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ca31128_e74578b4",
+        "filename": "services/core/java/com/android/server/ConsumerIrService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-11-12T19:40:06Z",
+      "side": 1,
+      "message": "should this return nullptr (like halGetCarrierFrequencies does on error)?",
+      "range": {
+        "startLine": 148,
+        "startChar": 27,
+        "endLine": 148,
+        "endChar": 37
+      },
+      "revId": "e95eaafb6ad6f6230e4d63eb84d89a2465f63da1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "afb88bcc_fa1deb00",
+        "filename": "services/core/java/com/android/server/ConsumerIrService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2021-11-12T19:40:06Z",
+      "side": 1,
+      "message": "should this return nullptr (like halGetCarrierFrequencies does on error)?",
+      "range": {
+        "startLine": 148,
+        "startChar": 27,
+        "endLine": 148,
+        "endChar": 37
+      },
+      "revId": "e95eaafb6ad6f6230e4d63eb84d89a2465f63da1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
