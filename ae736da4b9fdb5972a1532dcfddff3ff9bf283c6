@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "430f41a5_fc394a7a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 30
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1146169
+      },
+      "writtenOn": "2021-11-12T23:17:34Z",
+      "side": 1,
+      "message": "Rebased this and reworked the CL the use the CarrierConfigTracker class, which handles notifying subscribers about carrier config changes. Tests still need to be updated but this should work",
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
