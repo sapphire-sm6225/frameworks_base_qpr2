@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c732cb9_ac91518d",
+        "filename": "services/core/java/com/android/server/ConsumerIrService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-11-12T00:33:50Z",
+      "side": 1,
+      "message": "nit: halOpen and openHal are pretty bad names",
+      "range": {
+        "startLine": 67,
+        "startChar": 20,
+        "endLine": 67,
+        "endChar": 27
+      },
+      "revId": "e95eaafb6ad6f6230e4d63eb84d89a2465f63da1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd057da8_89876e7d",
+        "filename": "services/core/java/com/android/server/ConsumerIrService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-11-12T00:33:50Z",
+      "side": 1,
+      "message": "nit: I suggest to get AIDL first then fallback to HIDL, since AIDL is the new thing",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 71,
+        "endChar": 9
+      },
+      "revId": "e95eaafb6ad6f6230e4d63eb84d89a2465f63da1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
