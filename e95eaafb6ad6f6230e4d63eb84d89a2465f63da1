@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d2f42d2_91114d05",
+        "filename": "services/core/java/com/android/server/ConsumerIrService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2021-11-13T00:18:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7c732cb9_ac91518d",
+      "range": {
+        "startLine": 67,
+        "startChar": 20,
+        "endLine": 67,
+        "endChar": 27
+      },
+      "revId": "e95eaafb6ad6f6230e4d63eb84d89a2465f63da1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fd057da8_89876e7d",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-11-12T00:33:50Z",
       "side": 1,
       "message": "nit: I suggest to get AIDL first then fallback to HIDL, since AIDL is the new thing",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 71,
+        "endChar": 9
+      },
+      "revId": "e95eaafb6ad6f6230e4d63eb84d89a2465f63da1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5345b7c1_98b9c9f0",
+        "filename": "services/core/java/com/android/server/ConsumerIrService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2021-11-13T00:18:37Z",
+      "side": 1,
+      "message": "Good point. Done.",
+      "parentUuid": "fd057da8_89876e7d",
       "range": {
         "startLine": 68,
         "startChar": 0,
@@ -83,6 +131,54 @@
       "writtenOn": "2021-11-12T19:40:06Z",
       "side": 1,
       "message": "should this return nullptr (like halGetCarrierFrequencies does on error)?",
+      "range": {
+        "startLine": 148,
+        "startChar": 27,
+        "endLine": 148,
+        "endChar": 37
+      },
+      "revId": "e95eaafb6ad6f6230e4d63eb84d89a2465f63da1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "555995d6_5428b2a2",
+        "filename": "services/core/java/com/android/server/ConsumerIrService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2021-11-13T00:18:37Z",
+      "side": 1,
+      "message": "If returning null here is the same behavior as returning NULL through jni, then yes!\nThe users don\u0027t check for null, so they expect an exception when they deference in this case?",
+      "parentUuid": "8ca31128_e74578b4",
+      "range": {
+        "startLine": 148,
+        "startChar": 27,
+        "endLine": 148,
+        "endChar": 37
+      },
+      "revId": "e95eaafb6ad6f6230e4d63eb84d89a2465f63da1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e208deab_8d2f9dd3",
+        "filename": "services/core/java/com/android/server/ConsumerIrService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2021-11-13T00:18:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "afb88bcc_fa1deb00",
       "range": {
         "startLine": 148,
         "startChar": 27,
