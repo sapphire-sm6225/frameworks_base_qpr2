@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c2d2196c_4c08da61",
+        "filename": "telephony/java/com/android/internal/telephony/IccOpenLogicalChannelRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-11-15T23:39:26Z",
+      "side": 1,
+      "message": "this is a lot of boilerplate. Do you have a link to the alternative? I\u0027m still struggling to see how this is the preferred option.",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "b39ea85ce6453fab279e03b9f755e6a55700817c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c8cf1e55_a905bdd9",
         "filename": "telephony/java/com/android/internal/telephony/IccOpenLogicalChannelRequest.java",
         "patchSetId": 2
