@@ -33,6 +33,23 @@
       "message": "Ping for review. Adding more reviewers.",
       "revId": "2ecfd59503dff9513cdaf43597950a799dc81da2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ea41a072_0124754f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1414465
+      },
+      "writtenOn": "2021-11-15T17:07:05Z",
+      "side": 1,
+      "message": "You likely will not get Svet\u0027s vote on this, since he\u0027s out for a while. You will need override or root project approver.\n\nHe probably should not be the only owner of this file, although I don\u0027t know who actually owns it.\n\nI also don\u0027t have enough context to +2 this, since I only worked with the manifest parsing portion. How the libraries actually behave is unknown to me.",
+      "revId": "2ecfd59503dff9513cdaf43597950a799dc81da2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
