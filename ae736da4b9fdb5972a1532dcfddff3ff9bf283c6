@@ -16,6 +16,109 @@
       "message": "Rebased this and reworked the CL the use the CarrierConfigTracker class, which handles notifying subscribers about carrier config changes. Tests still need to be updated but this should work",
       "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a1298b0e_76548f47",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 30
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-15T12:03:08Z",
+      "side": 1,
+      "message": "thanks Evan, looks like a good start, beside some small comments I think we lost listening on TelephonyIntents.ACTION_DEFAULT_DATA_SUBSCRIPTION_CHANGED right?\n",
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72b65c3d_2a4ec210",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/OperatorNameView.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-15T12:03:08Z",
+      "side": 1,
+      "message": "the subscription should perhaps be moved into the CarrierConfigTracker?",
+      "range": {
+        "startLine": 149,
+        "startChar": 59,
+        "endLine": 149,
+        "endChar": 87
+      },
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53dcd19c_cfdb36c9",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CollapsedStatusBarFragment.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-15T12:03:08Z",
+      "side": 1,
+      "message": "I guess you can move the data sim knowledge into the CarrierConfigTracker and just call getShowOperatorNameInStatusBarConfig() without input param?",
+      "range": {
+        "startLine": 502,
+        "startChar": 71,
+        "endLine": 502,
+        "endChar": 76
+      },
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "41bf06dc_84e58950",
+        "filename": "packages/SystemUI/src/com/android/systemui/util/CarrierConfigTracker.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-15T12:03:08Z",
+      "side": 1,
+      "message": "Suggest to set it for default data and then skip the input param?",
+      "range": {
+        "startLine": 149,
+        "startChar": 0,
+        "endLine": 155,
+        "endChar": 5
+      },
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad4f2326_4acafa01",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 1893,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-15T12:03:08Z",
+      "side": 1,
+      "message": "a space here would be nice :)",
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
