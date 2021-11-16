@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "669f797c_03c56e4b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1237773
+      },
+      "writtenOn": "2021-11-16T19:31:43Z",
+      "side": 1,
+      "message": "Hi Alan, could you review the changes to privapp-permissions-platform.xml?",
+      "revId": "917b094b15a11da2023ade6c36fe7558c524f071",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
