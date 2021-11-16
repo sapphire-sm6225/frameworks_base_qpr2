@@ -33,6 +33,24 @@
       "message": "Yan, friendly ping?",
       "revId": "417a3ac5895e3eef5cf877ad9283dcf5b16ab2e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f726ec6_c269be73",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1168158
+      },
+      "writtenOn": "2021-11-16T16:58:44Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "af0257b1_8834d12b",
+      "revId": "417a3ac5895e3eef5cf877ad9283dcf5b16ab2e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
