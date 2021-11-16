@@ -35,6 +35,41 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f6fc68d_71abf6e5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 30
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1146169
+      },
+      "writtenOn": "2021-11-16T21:03:01Z",
+      "side": 1,
+      "message": "I think we should keep CarrierConfigTracker as-is, but there is potential to compose it into another controller which combines the data subscription change along with the carrier configuration.\n\nI do have a question though: is \"operator\" in this case equivalent to \"default data subscription provider\" ? Since the config is named \"show operator name in status bar\" I want to make sure we are using the correct carrier config",
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ff6fc1e0_8492616e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 30
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1146169
+      },
+      "writtenOn": "2021-11-16T21:03:01Z",
+      "side": 1,
+      "message": "Ah yeah, I originally thought that ACTION_DEFAULT_DATA_SUBSCRIPTION_CHANGED would also trigger a CarrierConfiguration update, but it seems like those are separate.\n\nI\u0027m not thrilled with adding broadcast receivers anywhere that we decided to listen to updates, but the only other listener that could track this change is the KeyguardUpdateMonitor, and it would trigger a callback more often than just on that broadcast.\n\nI\u0027ll update the CL to reintroduce the data subscription changed broadcast receiver. But by using the BroadcastDispatcher we at least don\u0027t have to pay the cost of registering another receiver with the context.",
+      "parentUuid": "a1298b0e_76548f47",
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "72b65c3d_2a4ec210",
@@ -48,6 +83,30 @@
       "writtenOn": "2021-11-15T12:03:08Z",
       "side": 1,
       "message": "the subscription should perhaps be moved into the CarrierConfigTracker?",
+      "range": {
+        "startLine": 149,
+        "startChar": 59,
+        "endLine": 149,
+        "endChar": 87
+      },
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cdbe252d_1fc62814",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/OperatorNameView.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1146169
+      },
+      "writtenOn": "2021-11-16T21:03:01Z",
+      "side": 1,
+      "message": "I disagree that the default data subscription should go into the CarrierConfigTracker, since that class exists solely to track and notify for updates to carrier configurations. And passing in the subId as a parameter matches the api for that class.\n\nIf we wanted to abstract all of the pieces away from needing the subId, we could make a defaultDataSubscriptionConfigTracker or something, which could simply listen for changes to the default data subscription and notify that a new config now applies. That feels like it may be too heavy handed for this one use case",
+      "parentUuid": "72b65c3d_2a4ec210",
       "range": {
         "startLine": 149,
         "startChar": 59,
