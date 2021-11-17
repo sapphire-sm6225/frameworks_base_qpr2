@@ -238,6 +238,24 @@
       "message": "a space here would be nice :)",
       "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55576357_a6f1ea7f",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 1893,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-17T19:36:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad4f2326_4acafa01",
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

@@ -1,6 +1,46 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1558ebe_d2b5005d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 31
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-17T19:36:35Z",
+      "side": 1,
+      "message": "since there are quite substanstal changes to my previous uploads I think you should at least set yourself as co-author of this ;)",
+      "revId": "e7e2533fd250d96f376ccd7020cd5ecd275cddab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "de594fe7_731bd117",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CollapsedStatusBarFragment.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-17T19:36:35Z",
+      "side": 1,
+      "message": "does this need to call remove somewhere?",
+      "range": {
+        "startLine": 181,
+        "startChar": 30,
+        "endLine": 181,
+        "endChar": 41
+      },
+      "revId": "e7e2533fd250d96f376ccd7020cd5ecd275cddab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f3e35118_88ea795c",
@@ -19,6 +59,99 @@
         "startChar": 30,
         "endLine": 188,
         "endChar": 71
+      },
+      "revId": "e7e2533fd250d96f376ccd7020cd5ecd275cddab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "327aad77_3eaec9a0",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CollapsedStatusBarFragment.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-17T19:36:35Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "f3e35118_88ea795c",
+      "range": {
+        "startLine": 188,
+        "startChar": 30,
+        "endLine": 188,
+        "endChar": 71
+      },
+      "revId": "e7e2533fd250d96f376ccd7020cd5ecd275cddab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c3c33a9_db2c6a9d",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CollapsedStatusBarFragment.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-17T19:36:35Z",
+      "side": 1,
+      "message": "same as above, remove?",
+      "range": {
+        "startLine": 188,
+        "startChar": 30,
+        "endLine": 188,
+        "endChar": 71
+      },
+      "revId": "e7e2533fd250d96f376ccd7020cd5ecd275cddab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "188b9c4d_461356b9",
+        "filename": "packages/SystemUI/src/com/android/systemui/util/CarrierConfigTracker.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-17T19:36:35Z",
+      "side": 1,
+      "message": "since getAction() can return null perhaps it would be better to turn this around:\nCarrierConfigManager.ACTION_CARRIER_CONFIG_CHANGED.equals(intent.getAction())\n\nHowever I am unsure how the framework could send the Intent here in that case..",
+      "range": {
+        "startLine": 79,
+        "startChar": 12,
+        "endLine": 79,
+        "endChar": 89
+      },
+      "revId": "e7e2533fd250d96f376ccd7020cd5ecd275cddab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d5f140fd_7c86e433",
+        "filename": "packages/SystemUI/src/com/android/systemui/util/CarrierConfigTracker.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-17T19:36:35Z",
+      "side": 1,
+      "message": "same as above, perhaps we should turn it around\nTelephonyIntents.ACTION_DEFAULT_DATA_SUBSCRIPTION_CHANGED.equals(intent.getAction())",
+      "range": {
+        "startLine": 100,
+        "startChar": 19,
+        "endLine": 101,
+        "endChar": 81
       },
       "revId": "e7e2533fd250d96f376ccd7020cd5ecd275cddab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
