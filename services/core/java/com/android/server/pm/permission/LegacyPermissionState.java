@@ -76,6 +76,16 @@ public final class LegacyPermissionState {
         mMissing.clear();
     }
 
+    /**
+     * Remove the permission state for userId.
+     *
+     * @hide
+     */
+    public void remove(int userId) {
+        mUserStates.remove(userId);
+        mMissing.delete(userId);
+    }
+
     @Override
     public boolean equals(@Nullable Object object) {
         if (this == object) {
