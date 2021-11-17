@@ -70,6 +70,42 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecfc972c_fcbea902",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 30
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-17T15:13:31Z",
+      "side": 1,
+      "message": "thanks",
+      "parentUuid": "ff6fc1e0_8492616e",
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b8161045_5da7923b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 30
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-17T15:13:31Z",
+      "side": 1,
+      "message": "The UX for a dual sim device would be messy if we show carrier/operator names for both sim cards. There are no operator requirements to show the name for both sim cards so we suggest to only show it for the primary sim card.\n\nThe primary sim card would be the default data sim. To my knowledge this is the same for Play Auto Install, Google Carrier Settings ATL (Above The Line) configurations and most SUW use cases.",
+      "parentUuid": "8f6fc68d_71abf6e5",
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "72b65c3d_2a4ec210",
@@ -107,6 +143,30 @@
       "side": 1,
       "message": "I disagree that the default data subscription should go into the CarrierConfigTracker, since that class exists solely to track and notify for updates to carrier configurations. And passing in the subId as a parameter matches the api for that class.\n\nIf we wanted to abstract all of the pieces away from needing the subId, we could make a defaultDataSubscriptionConfigTracker or something, which could simply listen for changes to the default data subscription and notify that a new config now applies. That feels like it may be too heavy handed for this one use case",
       "parentUuid": "72b65c3d_2a4ec210",
+      "range": {
+        "startLine": 149,
+        "startChar": 59,
+        "endLine": 149,
+        "endChar": 87
+      },
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c171d779_57969115",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/OperatorNameView.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-17T15:13:31Z",
+      "side": 1,
+      "message": "ok, let\u0027s leave it like this. I have no strong objections here.",
+      "parentUuid": "cdbe252d_1fc62814",
       "range": {
         "startLine": 149,
         "startChar": 59,
