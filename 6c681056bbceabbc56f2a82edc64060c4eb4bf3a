@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "77a3a85f_df5be78b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2021-11-17T15:25:27Z",
+      "side": 1,
+      "message": "Anton, I think you might be the best person to understand this change.",
+      "revId": "6c681056bbceabbc56f2a82edc64060c4eb4bf3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
