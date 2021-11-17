@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fcb4e071_fef69fcd",
+        "filename": "telephony/java/com/android/internal/telephony/IccOpenLogicalChannelRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-11-17T18:28:34Z",
+      "side": 1,
+      "message": "Abandon the manual constructed parcelable and switch to parcelable in AIDL to remove the boilerplate.\n\nNow patch: https://android-review.googlesource.com/q/topic:sim_itelephony_pass_mutable",
+      "parentUuid": "c2d2196c_4c08da61",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "b39ea85ce6453fab279e03b9f755e6a55700817c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c8cf1e55_a905bdd9",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-11-15T22:13:54Z",
       "side": 1,
       "message": "Should we start defining these objects in AIDL files rather than Java + Parcelable + AIDL stub? This class should be simple enough that it\u0027s trivial to do. You might be able to claim you\u0027re the first to use this modern practice in the telephony code :)\n\nhttps://groups.google.com/a/google.com/g/android-idl-discuss/c/eK6p0Y1hcl8",
+      "range": {
+        "startLine": 32,
+        "startChar": 19,
+        "endLine": 32,
+        "endChar": 47
+      },
+      "revId": "b39ea85ce6453fab279e03b9f755e6a55700817c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b09cb18_7ab65d9c",
+        "filename": "telephony/java/com/android/internal/telephony/IccOpenLogicalChannelRequest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-11-17T18:28:34Z",
+      "side": 1,
+      "message": "Thanks, the Pacelable in AIDL make live easier.",
+      "parentUuid": "c8cf1e55_a905bdd9",
       "range": {
         "startLine": 32,
         "startChar": 19,
