@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3e35118_88ea795c",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CollapsedStatusBarFragment.java",
+        "patchSetId": 31
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1146169
+      },
+      "writtenOn": "2021-11-17T17:33:03Z",
+      "side": 1,
+      "message": "Well, I thought about it and ended up adding a tracker for the default data subscription in the CarrierConfigTracker. I think this is approximately cleaner than hooking the fragment up to the keyguard update monitor, and it should be equivalent to the broadcast listening without having to add all of that logic here",
+      "range": {
+        "startLine": 188,
+        "startChar": 30,
+        "endLine": 188,
+        "endChar": 71
+      },
+      "revId": "e7e2533fd250d96f376ccd7020cd5ecd275cddab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
