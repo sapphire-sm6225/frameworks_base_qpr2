@@ -16,6 +16,24 @@
       "message": "As for the co-author. I\u0027m fine with however you\u0027d like to proceed. I think there is some pseudo-standard that is supported by github for a \"Co-author\" tag in the commit message which I can add. \n\nGerrit will have my name as the uploader, and keeps track of my revisions. Alternatively if you would prefer we could swap out the author field for my name ",
       "revId": "a7cbec9f713a20f4a52363a3884f206d91f9d4aa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b520fa7_822ed064",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 32
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-18T17:17:19Z",
+      "side": 1,
+      "message": "the original commit has changed over the years since Niklas first created the base, if you are fine with this let\u0027s keep it. The important part is that it goes into AOSP :)",
+      "parentUuid": "913679cb_4f937741",
+      "revId": "a7cbec9f713a20f4a52363a3884f206d91f9d4aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
