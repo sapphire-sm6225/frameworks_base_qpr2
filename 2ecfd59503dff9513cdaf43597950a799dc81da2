@@ -132,6 +132,30 @@
       },
       "revId": "2ecfd59503dff9513cdaf43597950a799dc81da2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "572fbe49_1ccd8a99",
+        "filename": "core/java/com/android/internal/os/ClassLoaderFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2021-11-18T13:38:18Z",
+      "side": 1,
+      "message": "We really need to rename this method or do something a little bit more explicit to make sure this doesn\u0027t cause confusion.\n\nJiyong, for now please could you add a comment here to indicate that this method is only used for loading framework classes ? LG otherwise.",
+      "parentUuid": "3dcf5eda_ae664e7e",
+      "range": {
+        "startLine": 110,
+        "startChar": 11,
+        "endLine": 110,
+        "endChar": 94
+      },
+      "revId": "2ecfd59503dff9513cdaf43597950a799dc81da2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
