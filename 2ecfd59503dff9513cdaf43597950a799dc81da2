@@ -85,6 +85,29 @@
       "message": "Narayan, I think you are busy, but could you take a brief look?",
       "revId": "2ecfd59503dff9513cdaf43597950a799dc81da2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ebfac45_d9af2757",
+        "filename": "core/java/com/android/internal/os/ClassLoaderFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2021-11-18T08:12:21Z",
+      "side": 1,
+      "message": "Is this method only used to create a class loader for framework classes ? Where is that guaranteed ? My worry is that we\u0027d start accidentally using this for other (non framework) dex files and give them access to a wider set of libraries than intended.",
+      "range": {
+        "startLine": 110,
+        "startChar": 11,
+        "endLine": 110,
+        "endChar": 94
+      },
+      "revId": "2ecfd59503dff9513cdaf43597950a799dc81da2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
