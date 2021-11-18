@@ -108,6 +108,30 @@
       },
       "revId": "2ecfd59503dff9513cdaf43597950a799dc81da2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3dcf5eda_ae664e7e",
+        "filename": "core/java/com/android/internal/os/ClassLoaderFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2021-11-18T08:40:34Z",
+      "side": 1,
+      "message": "Yes. This is used only from [1] and [2] which are for framework.jar and services.jar, respectively. If this is accidentally used for app classloader [3] (which seems to be your main concern), then it will break our cts test [4].\n\n[1] https://cs.android.com/android/platform/superproject/+/master:frameworks/base/core/java/com/android/internal/os/ZygoteInit.java;l\u003d650\n\n[2] https://cs.android.com/android/platform/superproject/+/master:frameworks/base/services/core/java/com/android/server/SystemServiceManager.java;l\u003d126\n\n[3] https://cs.android.com/android/platform/superproject/+/master:frameworks/base/core/java/android/app/ApplicationLoaders.java;l\u003d126\n\n[4] https://cs.android.com/android/platform/superproject/+/master:cts/hostsidetests/library/src/android/appmanifest/cts/UsesNativeLibraryTestCase.java",
+      "parentUuid": "5ebfac45_d9af2757",
+      "range": {
+        "startLine": 110,
+        "startChar": 11,
+        "endLine": 110,
+        "endChar": 94
+      },
+      "revId": "2ecfd59503dff9513cdaf43597950a799dc81da2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
