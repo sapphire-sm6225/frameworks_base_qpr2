@@ -34,6 +34,23 @@
       "parentUuid": "2d961a0f_e03057f9",
       "revId": "1a78a7710d74608d5ef56bc44947b771d92a2fdc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "219997b9_15f185a0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2021-11-23T14:21:17Z",
+      "side": 1,
+      "message": "Is there a corresponding CTS test? All APIs require CTS coverage.",
+      "revId": "1a78a7710d74608d5ef56bc44947b771d92a2fdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
