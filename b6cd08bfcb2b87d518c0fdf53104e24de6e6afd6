@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "01e9afb6_e0b254e1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2021-11-24T10:59:30Z",
+      "side": 1,
+      "message": "Can you also deprecate the old one in this CL?",
+      "revId": "b6cd08bfcb2b87d518c0fdf53104e24de6e6afd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33c48c4f_68ef4a1e",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3682,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2021-11-24T10:59:30Z",
+      "side": 1,
+      "message": "Can you extract a private method between this and the old deprecated method and call it on both like we did with other APIs?",
+      "range": {
+        "startLine": 3682,
+        "startChar": 23,
+        "endLine": 3682,
+        "endChar": 41
+      },
+      "revId": "b6cd08bfcb2b87d518c0fdf53104e24de6e6afd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
