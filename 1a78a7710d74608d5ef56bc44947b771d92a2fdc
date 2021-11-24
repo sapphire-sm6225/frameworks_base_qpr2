@@ -51,6 +51,41 @@
       "message": "Is there a corresponding CTS test? All APIs require CTS coverage.",
       "revId": "1a78a7710d74608d5ef56bc44947b771d92a2fdc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f8dc3f5_a647b562",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2021-11-24T10:52:14Z",
+      "side": 1,
+      "message": "It\u0027s not obvious to test the listener in CTS, as we\u0027ll on the one hand need a way to register a listener, and on the other hand a set-up with a CEC adapter connected to verify the messages. Usually we test our APIs by creating adb commands for them, but this doesn\u0027t make sense for a listener: we could register the listener via adb, but then there would be no way to validate that the listeners actually get informed. We could try to use the CEC helper app in our hostsidetests for registering and validating the listener. If this doesn\u0027t work, I just see the option of adding an instrumentation test that verifies the basic validity of the API, but not the actual functionality (as there\u0027s no way to send CEC messages to the DUT or validate outgoing CEC messages).",
+      "revId": "1a78a7710d74608d5ef56bc44947b771d92a2fdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "532b6c45_7375a95a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1725686
+      },
+      "writtenOn": "2021-11-24T10:52:14Z",
+      "side": 1,
+      "message": "You\u0027re right, we missed that. Venkat, could you please add a CTS?",
+      "parentUuid": "219997b9_15f185a0",
+      "revId": "1a78a7710d74608d5ef56bc44947b771d92a2fdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
