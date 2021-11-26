@@ -200,6 +200,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ddd3a186_d3c7977b",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CollapsedStatusBarFragment.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-26T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "53dcd19c_cfdb36c9",
+      "range": {
+        "startLine": 502,
+        "startChar": 71,
+        "endLine": 502,
+        "endChar": 76
+      },
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "41bf06dc_84e58950",
@@ -213,6 +237,30 @@
       "writtenOn": "2021-11-15T12:03:08Z",
       "side": 1,
       "message": "Suggest to set it for default data and then skip the input param?",
+      "range": {
+        "startLine": 149,
+        "startChar": 0,
+        "endLine": 155,
+        "endChar": 5
+      },
+      "revId": "ae736da4b9fdb5972a1532dcfddff3ff9bf283c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0d7affa_30a86353",
+        "filename": "packages/SystemUI/src/com/android/systemui/util/CarrierConfigTracker.java",
+        "patchSetId": 30
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-26T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "41bf06dc_84e58950",
       "range": {
         "startLine": 149,
         "startChar": 0,

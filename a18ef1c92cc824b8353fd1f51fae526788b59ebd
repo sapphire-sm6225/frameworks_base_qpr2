@@ -1,6 +1,7 @@
 {
   "comments": [
     {
+      "unresolved": true,
       "key": {
         "uuid": "278966ad_6d3a8762",
         "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CollapsedStatusBarFragment.java",
@@ -14,10 +15,10 @@
       "side": 1,
       "message": "Isn\u0027t this handled by disable() and adjustDisableFlags() already?",
       "revId": "a18ef1c92cc824b8353fd1f51fae526788b59ebd",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "0c0874b3_db111ba9",
         "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CollapsedStatusBarFragment.java",
@@ -32,8 +33,25 @@
       "message": "The reason for not presenting the operaror name in this case, is that Carrier config is not aligned to timing of onCreateView in CollapsedStatusBarFragment. The value in Carrier config is updated as the SIM is loaded, which might lead to another view, in which these flags are then bysided, as screenlock also present the operator name. To avoid duplication this addition is needed.",
       "parentUuid": "278966ad_6d3a8762",
       "revId": "a18ef1c92cc824b8353fd1f51fae526788b59ebd",
-      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
-      "unresolved": true
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "17ecbbe8_3b7c53f4",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CollapsedStatusBarFragment.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2021-11-26T16:50:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0c0874b3_db111ba9",
+      "revId": "a18ef1c92cc824b8353fd1f51fae526788b59ebd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
