@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "25b831fb_b8be0b43",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1871820
+      },
+      "writtenOn": "2021-11-26T22:39:37Z",
+      "side": 1,
+      "message": "I would do it in a different CL :)",
+      "parentUuid": "01e9afb6_e0b254e1",
+      "revId": "b6cd08bfcb2b87d518c0fdf53104e24de6e6afd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "33c48c4f_68ef4a1e",
@@ -31,6 +49,30 @@
       "writtenOn": "2021-11-24T10:59:30Z",
       "side": 1,
       "message": "Can you extract a private method between this and the old deprecated method and call it on both like we did with other APIs?",
+      "range": {
+        "startLine": 3682,
+        "startChar": 23,
+        "endLine": 3682,
+        "endChar": 41
+      },
+      "revId": "b6cd08bfcb2b87d518c0fdf53104e24de6e6afd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9b2ecc1_a79de16a",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3682,
+      "author": {
+        "id": 1871820
+      },
+      "writtenOn": "2021-11-26T22:39:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "33c48c4f_68ef4a1e",
       "range": {
         "startLine": 3682,
         "startChar": 23,
