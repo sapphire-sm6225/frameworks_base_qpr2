@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c538b4b_09963d59",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3677,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2021-11-29T10:58:28Z",
+      "side": 1,
+      "message": "@Nullable",
+      "range": {
+        "startLine": 3677,
+        "startChar": 38,
+        "endLine": 3677,
+        "endChar": 46
+      },
+      "revId": "8fc246dfb758c44a6dc9fe407fc9616e0f4f14e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
