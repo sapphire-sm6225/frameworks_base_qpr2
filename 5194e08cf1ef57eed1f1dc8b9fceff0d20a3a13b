@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70772a47_15f87220",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2021-11-29T16:52:07Z",
+      "side": 1,
+      "message": "A proposed fix for your reported bug b/201233890, can you please verify?  Thanks!",
+      "revId": "5194e08cf1ef57eed1f1dc8b9fceff0d20a3a13b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
