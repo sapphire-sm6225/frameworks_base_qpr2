@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3eb1db7f_2d00320d",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-11-29T11:28:17Z",
+      "side": 1,
+      "message": "Nit: add TODO to remove when moved to updatable-sources",
+      "range": {
+        "startLine": 296,
+        "startChar": 8,
+        "endLine": 296,
+        "endChar": 46
+      },
+      "revId": "26ce2a981f0d217d8640518ee5ce432885fe9022",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a20b431_261a7e91",
+        "filename": "packages/Nsd/framework/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-11-29T11:28:17Z",
+      "side": 1,
+      "message": "To prepare for other APIs, framework-connectivity-tiramisu ?",
+      "range": {
+        "startLine": 57,
+        "startChar": 34,
+        "endLine": 57,
+        "endChar": 37
+      },
+      "revId": "26ce2a981f0d217d8640518ee5ce432885fe9022",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
