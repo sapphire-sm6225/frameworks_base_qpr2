@@ -22,6 +22,30 @@
       },
       "revId": "c78e369c4c27004e0a438f10d15e3709ec629619",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "63e6163c_d805cfe3",
+        "filename": "keystore/java/android/security/keystore2/KeyStoreCryptoOperationUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2021-12-01T23:35:07Z",
+      "side": 1,
+      "message": "hah, that also bugged me 😊\n\nI\u0027ll fix it up over in aosp in a later change.",
+      "parentUuid": "44cb135a_692c0c1a",
+      "range": {
+        "startLine": 100,
+        "startChar": 8,
+        "endLine": 106,
+        "endChar": 21
+      },
+      "revId": "c78e369c4c27004e0a438f10d15e3709ec629619",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
