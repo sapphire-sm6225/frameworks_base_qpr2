@@ -67,6 +67,23 @@
       "message": "Hello，\n\nplease help me review this change.\n\nMany thanks.",
       "revId": "73129655ccd9d4b9dd253da5f659ae044bfbb367",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f6aaa92_7b4e0cff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1746367
+      },
+      "writtenOn": "2021-12-10T13:44:48Z",
+      "side": 1,
+      "message": "Hello,\nAny update?",
+      "revId": "73129655ccd9d4b9dd253da5f659ae044bfbb367",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
