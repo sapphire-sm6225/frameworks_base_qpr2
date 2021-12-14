@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9c23ebb_86d9c8c0",
+        "filename": "Android.bp",
+        "patchSetId": 12
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2021-12-14T16:40:41Z",
+      "side": 1,
+      "message": "I am not sure that using the full dessert name here is a good idea. When we had to do something similar with framework-permission the module was named framework-permission-s. So, maybe this should be called framework-connectivity-t?",
+      "range": {
+        "startLine": 149,
+        "startChar": 32,
+        "endLine": 149,
+        "endChar": 40
+      },
+      "revId": "290794fa8091e23c7ae7d923e29d3c4d0ce7d1ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
