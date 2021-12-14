@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbcede6f_c5ad2545",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-12-14T04:32:38Z",
+      "side": 1,
+      "message": "LGTM But this needs a rebase",
+      "revId": "84b29e33396f995dd4d1d4e23cdc14db6434c1c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c8f5246_f8306a14",
+        "filename": "packages/ConnectivityT/framework-t/Android.bp",
+        "patchSetId": 9
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-12-14T04:32:38Z",
+      "side": 1,
+      "message": "similar to change in the other branch: can his be \"current\" ?",
+      "range": {
+        "startLine": 140,
+        "startChar": 22,
+        "endLine": 140,
+        "endChar": 24
+      },
+      "revId": "84b29e33396f995dd4d1d4e23cdc14db6434c1c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
