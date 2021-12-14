@@ -22,6 +22,30 @@
       },
       "revId": "290794fa8091e23c7ae7d923e29d3c4d0ce7d1ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96420798_fd063b71",
+        "filename": "Android.bp",
+        "patchSetId": 12
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2021-12-14T17:00:11Z",
+      "side": 1,
+      "message": "Note that Tiramisu is a full codename now, not T. Since Sv2 we are back to multi-character codenames (last was KitKat)? See cs/android/frameworks/base/core/java/android/os/Build.java?l\u003d1144 for example.",
+      "parentUuid": "d9c23ebb_86d9c8c0",
+      "range": {
+        "startLine": 149,
+        "startChar": 32,
+        "endLine": 149,
+        "endChar": 40
+      },
+      "revId": "290794fa8091e23c7ae7d923e29d3c4d0ce7d1ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
