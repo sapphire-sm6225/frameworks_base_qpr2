@@ -1,0 +1,56 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018555501",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1864574?revision\u003d4",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "41dc0703_3977eb3f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-20T09:48:34Z",
+      "side": 1,
+      "message": "Change must include a \"Tag:\" stanza. Valid tags are #compatibility #stability #security #feature #floss #gd-refactor #refactor. See: go/managing-bluetooth-cl-risk",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 0
+      },
+      "revId": "8dab1b22895b0be22ab59101282fa2c92e170cca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000018555501",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1864574?revision\u003d4",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f025ac48_74cfee1f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-12-20T09:48:34Z",
+      "side": 1,
+      "message": "\"BluetoothCodecConfigTest\" is not on the list of allowed atest tests. Expected one of: bluetooth_test_gd OR BluetoothInstrumentationTests OR CtsBluetoothTestCases",
+      "range": {
+        "startLine": 10,
+        "startChar": 5,
+        "endLine": 10,
+        "endChar": 36
+      },
+      "revId": "8dab1b22895b0be22ab59101282fa2c92e170cca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
