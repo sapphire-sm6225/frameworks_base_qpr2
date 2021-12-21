@@ -72,6 +72,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8173f568_eb501451",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-21T12:12:32Z",
+      "side": 1,
+      "message": "Not sure if this is safe.\nIt\u0027s one month old and the dogfooder\u0027s cloud backup might already contains this field.\nIf so, that means if the dogfooder install the uncompatible version.\nWhenever the dogfooder restore device from cloud backup,\nthe behavior might be undefined and that cannot be recovered since we cannot change the content of cloud backup.\n\nNot sure if this is a real concern. +sedris@ to input.",
+      "parentUuid": "365f4a36_084564b5",
+      "range": {
+        "startLine": 347,
+        "startChar": 12,
+        "endLine": 347,
+        "endChar": 20
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6690e84f_a6a5ed45",
         "filename": "core/java/android/net/NetworkPolicy.java",
         "patchSetId": 2
@@ -95,6 +119,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c3acac4b_0edde3f9",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-21T12:12:32Z",
+      "side": 1,
+      "message": "It is possible to have Wifi template with ssid and null subscriberId to match non-carrier wifi (See buildTemplateWifi(networkId,subscriberId)).\nBut in our code NPMS doesn\u0027t persist such template.\n\nHowever, do we need to consider OEM modified NPMS? \nE.g. OEM might modify NPMS to make wifi template persistable, in order to implement a wifi data warning/limit feature.",
+      "parentUuid": "6690e84f_a6a5ed45",
+      "range": {
+        "startLine": 382,
+        "startChar": 24,
+        "endLine": 382,
+        "endChar": 36
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d9692ec7_0ba03672",
         "filename": "core/java/android/net/NetworkPolicy.java",
         "patchSetId": 2
@@ -106,6 +154,30 @@
       "writtenOn": "2021-12-21T11:01:44Z",
       "side": 1,
       "message": "Can you say Set.of(subscriberId) ?",
+      "range": {
+        "startLine": 383,
+        "startChar": 41,
+        "endLine": 383,
+        "endChar": 44
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ab1e0d2b_16bfe9b2",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-21T12:12:32Z",
+      "side": 1,
+      "message": "If we need to handle the case described above, then we cannot say Set.of since it doesn\u0027t allow null values.",
+      "parentUuid": "d9692ec7_0ba03672",
       "range": {
         "startLine": 383,
         "startChar": 41,
