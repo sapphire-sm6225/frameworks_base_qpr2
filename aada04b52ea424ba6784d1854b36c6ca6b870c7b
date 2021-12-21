@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "de694aa7_e623011d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-21T11:01:44Z",
+      "side": 1,
+      "message": "argument\n\n(strictly speaking parameter is the placeholder at the definition and the argument is the actual value\n\n  void foo(parameter)\n\n  argument \u003d 1\n  foo(argument)\n)",
+      "range": {
+        "startLine": 12,
+        "startChar": 32,
+        "endLine": 12,
+        "endChar": 40
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "365f4a36_084564b5",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-21T11:01:44Z",
+      "side": 1,
+      "message": "But wait did you add this code recently ? If we just added it... can\u0027t we just walk it back ?",
+      "range": {
+        "startLine": 347,
+        "startChar": 12,
+        "endLine": 347,
+        "endChar": 20
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "da6aa830_26c079b8",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-21T11:01:44Z",
+      "side": 1,
+      "message": "The logic is fine because it\u0027s backward compatible but it looks pretty strange. I think you should add a small comment on history, e.g.\n\n  Earlier versions of NetworkTemplate exposed separate subscriber match rules\n  which were persisted in backups. This was confusing and was removed in favor\n  of using the list of subscriber IDs, but to keep backward compatibility with\n  earlier backups, the code still stores/reads the backups in the old format.",
+      "range": {
+        "startLine": 347,
+        "startChar": 21,
+        "endLine": 347,
+        "endChar": 42
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6690e84f_a6a5ed45",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-21T11:01:44Z",
+      "side": 1,
+      "message": "If this code is backward compatible, then it means RULE_ALL used to ignore the subscriber ID. Is this correct ?\n\nFurther, is it possible that the subscriber ID is non-null (or non-empty) with EXACT ? If we know that\nRULE_ALL ⇒ empty or null\nRULE_EXACT ⇒ non-empty\n...then I think it\u0027s better to use the emptiness of the subscriber ID to make the decision.",
+      "range": {
+        "startLine": 382,
+        "startChar": 24,
+        "endLine": 382,
+        "endChar": 36
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9692ec7_0ba03672",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-21T11:01:44Z",
+      "side": 1,
+      "message": "Can you say Set.of(subscriberId) ?",
+      "range": {
+        "startLine": 383,
+        "startChar": 41,
+        "endLine": 383,
+        "endChar": 44
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f819f679_8c794915",
+        "filename": "services/core/java/com/android/server/connectivity/MultipathPolicyTracker.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-21T11:01:44Z",
+      "side": 1,
+      "message": "Likewise, if you can say Set.of(subscriberId), then prefer that. If for some reason that doesn\u0027t work, keep what you have",
+      "range": {
+        "startLine": 230,
+        "startChar": 32,
+        "endLine": 230,
+        "endChar": 44
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
