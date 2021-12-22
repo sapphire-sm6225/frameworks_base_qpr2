@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f400cf6c_9c3388fd",
+        "filename": "core/jni/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2021-12-22T19:51:02Z",
+      "side": 0,
+      "message": "This file doesn\u0027t exists and repo upload cannot be completed unless removing this line.",
+      "range": {
+        "startLine": 58,
+        "startChar": 51,
+        "endLine": 58,
+        "endChar": 57
+      },
+      "revId": "e997efb8e8a6ac0eccc07feeca59884403c383f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
