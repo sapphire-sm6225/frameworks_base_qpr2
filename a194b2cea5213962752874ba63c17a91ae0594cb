@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4173d699_df2276db",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-22T09:56:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5bd9e24c_63c1410e",
+      "range": {
+        "startLine": 352,
+        "startChar": 7,
+        "endLine": 352,
+        "endChar": 44
+      },
+      "revId": "a194b2cea5213962752874ba63c17a91ae0594cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f0b811f5_8fb220f1",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "049f381d_bdb521fb",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-22T09:56:56Z",
+      "side": 1,
+      "message": "Yes but that will make TEMPLATE_BACKUP_VERSION_3_REMOVE_SUBSCRIBER_ID_MATCH_RULE weird.\nChange that accordingly.\nSee if it works for you.",
+      "parentUuid": "f0b811f5_8fb220f1",
+      "range": {
+        "startLine": 363,
+        "startChar": 0,
+        "endLine": 365,
+        "endChar": 95
+      },
+      "revId": "a194b2cea5213962752874ba63c17a91ae0594cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "95c7efa3_40543721",
@@ -60,6 +108,30 @@
       "writtenOn": "2021-12-22T09:19:22Z",
       "side": 1,
       "message": "Have you tested this ?\n\nBecause requireNonNull is (T, message). I think this returns the message.",
+      "range": {
+        "startLine": 227,
+        "startChar": 35,
+        "endLine": 227,
+        "endChar": 49
+      },
+      "revId": "a194b2cea5213962752874ba63c17a91ae0594cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f130660_ad2570a0",
+        "filename": "services/core/java/com/android/server/connectivity/MultipathPolicyTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-22T09:56:56Z",
+      "side": 1,
+      "message": "Ooops.\nSorry for cutting corners on last patch.\nTest updated and passed.\nPlease revisit MS15.3",
+      "parentUuid": "95c7efa3_40543721",
       "range": {
         "startLine": 227,
         "startChar": 35,
