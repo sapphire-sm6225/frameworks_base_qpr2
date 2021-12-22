@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5bd9e24c_63c1410e",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-22T09:19:22Z",
+      "side": 1,
+      "message": "I think you need to remove this line ?",
+      "range": {
+        "startLine": 352,
+        "startChar": 7,
+        "endLine": 352,
+        "endChar": 44
+      },
+      "revId": "a194b2cea5213962752874ba63c17a91ae0594cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f0b811f5_8fb220f1",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-22T09:19:22Z",
+      "side": 1,
+      "message": "Let\u0027s keep only what future implementors need to know :\n\n  Version 2 was never released and barely dogfooded, and is not supported.\n\nIf you rename the constant to TEMPLATE_BACKUP_VERSION_2_UNSUPPORTED maybe you can even remove the comment.",
+      "range": {
+        "startLine": 363,
+        "startChar": 0,
+        "endLine": 365,
+        "endChar": 95
+      },
+      "revId": "a194b2cea5213962752874ba63c17a91ae0594cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95c7efa3_40543721",
+        "filename": "services/core/java/com/android/server/connectivity/MultipathPolicyTracker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-22T09:19:22Z",
+      "side": 1,
+      "message": "Have you tested this ?\n\nBecause requireNonNull is (T, message). I think this returns the message.",
+      "range": {
+        "startLine": 227,
+        "startChar": 35,
+        "endLine": 227,
+        "endChar": 49
+      },
+      "revId": "a194b2cea5213962752874ba63c17a91ae0594cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
