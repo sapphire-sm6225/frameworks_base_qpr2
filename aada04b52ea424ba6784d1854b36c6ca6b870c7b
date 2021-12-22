@@ -94,6 +94,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9109aa63_a65a8d5f",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-22T09:11:47Z",
+      "side": 1,
+      "message": "Deleted.",
+      "parentUuid": "da6aa830_26c079b8",
+      "range": {
+        "startLine": 347,
+        "startChar": 21,
+        "endLine": 347,
+        "endChar": 42
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6acbd312_7655497f",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-22T09:11:47Z",
+      "side": 1,
+      "message": "Per offline meeting:\n  Advance version by 1.\n  And discard version 2 which was could only impact recent dogfooders.",
+      "parentUuid": "8173f568_eb501451",
+      "range": {
+        "startLine": 347,
+        "startChar": 12,
+        "endLine": 347,
+        "endChar": 20
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6690e84f_a6a5ed45",
@@ -131,6 +179,30 @@
       "side": 1,
       "message": "It is possible to have Wifi template with ssid and null subscriberId to match non-carrier wifi (See buildTemplateWifi(networkId,subscriberId)).\nBut in our code NPMS doesn\u0027t persist such template.\n\nHowever, do we need to consider OEM modified NPMS? \nE.g. OEM might modify NPMS to make wifi template persistable, in order to implement a wifi data warning/limit feature.",
       "parentUuid": "6690e84f_a6a5ed45",
+      "range": {
+        "startLine": 382,
+        "startChar": 24,
+        "endLine": 382,
+        "endChar": 36
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d9eb6da_afe891fa",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-22T09:11:47Z",
+      "side": 1,
+      "message": "Per sync, let\u0027s discard any unsupported things for aosp.\nSince OEM could modify this code to fulfill their need.\nThis should not be a big problem.\nAlso if it\u0027s restroing from other phones to pixel device.\nthe template should not be persistable and will be discarded at next boot.\nHence it doesn\u0027t make sense if we keep such compatibilty here.",
+      "parentUuid": "c3acac4b_0edde3f9",
       "range": {
         "startLine": 382,
         "startChar": 24,
@@ -188,6 +260,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6ae2bf8_8f47a6b9",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-22T09:11:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ab1e0d2b_16bfe9b2",
+      "range": {
+        "startLine": 383,
+        "startChar": 41,
+        "endLine": 383,
+        "endChar": 44
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f819f679_8c794915",
@@ -201,6 +297,30 @@
       "writtenOn": "2021-12-21T11:01:44Z",
       "side": 1,
       "message": "Likewise, if you can say Set.of(subscriberId), then prefer that. If for some reason that doesn\u0027t work, keep what you have",
+      "range": {
+        "startLine": 230,
+        "startChar": 32,
+        "endLine": 230,
+        "endChar": 44
+      },
+      "revId": "aada04b52ea424ba6784d1854b36c6ca6b870c7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0a3cfdee_e152b67f",
+        "filename": "services/core/java/com/android/server/connectivity/MultipathPolicyTracker.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-22T09:11:47Z",
+      "side": 1,
+      "message": "This is directly from telephonyManager.\nIn normal cases this should not be null.\nHowever it is not availabe when SIM locked (network will also be torndown).\nI cannot say it is 100% safe for Set.of().\n\nBut I think we can merge it and see if there is any significant side effect.\n\nDone.",
+      "parentUuid": "f819f679_8c794915",
       "range": {
         "startLine": 230,
         "startChar": 32,
