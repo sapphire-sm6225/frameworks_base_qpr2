@@ -95,6 +95,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "89ce30a8_75516e97",
+        "filename": "core/java/android/net/NetworkPolicy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2021-12-22T10:01:39Z",
+      "side": 1,
+      "message": "I like your new version",
+      "parentUuid": "049f381d_bdb521fb",
+      "range": {
+        "startLine": 363,
+        "startChar": 0,
+        "endLine": 365,
+        "endChar": 95
+      },
+      "revId": "a194b2cea5213962752874ba63c17a91ae0594cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "95c7efa3_40543721",
