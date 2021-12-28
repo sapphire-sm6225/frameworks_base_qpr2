@@ -333,7 +333,7 @@ public class FingerprintService extends SystemService {
                     && sensorProps != null && sensorProps.isAnyUdfpsType()) {
                 identity = Binder.clearCallingIdentity();
                 try {
-                    return authenticateWithPrompt(operationId, sensorProps, userId, receiver);
+                    return authenticateWithPrompt(token, operationId, sensorProps, userId, receiver);
                 } finally {
                     Binder.restoreCallingIdentity(identity);
                 }
@@ -343,7 +343,7 @@ public class FingerprintService extends SystemService {
                     restricted, statsClient, isKeyguard);
         }
 
-        private long authenticateWithPrompt(
+        private long authenticateWithPrompt(final IBinder token,
                 final long operationId,
                 @NonNull final FingerprintSensorPropertiesInternal props,
                 final int userId,
@@ -420,6 +420,7 @@ public class FingerprintService extends SystemService {
                         }
                     };
 
+            biometricPrompt.setClientToken(token);
             return biometricPrompt.authenticateUserForOperation(
                     new CancellationSignal(), executor, promptCallback, userId, operationId);
         }

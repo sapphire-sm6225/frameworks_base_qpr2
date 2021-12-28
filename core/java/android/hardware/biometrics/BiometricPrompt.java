@@ -460,6 +460,7 @@ public class BiometricPrompt implements BiometricAuthenticator, BiometricConstan
     private CryptoObject mCryptoObject;
     private Executor mExecutor;
     private AuthenticationCallback mAuthenticationCallback;
+    private IBinder mClientToken = null;
 
     private final IBiometricServiceReceiver mBiometricServiceReceiver =
             new IBiometricServiceReceiver.Stub() {
@@ -1015,7 +1016,8 @@ public class BiometricPrompt implements BiometricAuthenticator, BiometricConstan
     private void cancelAuthentication(long requestId) {
         if (mService != null) {
             try {
-                mService.cancelAuthentication(mToken, mContext.getOpPackageName(), requestId);
+                IBinder token = mClientToken == null ? mToken : mClientToken;
+                mService.cancelAuthentication(token, mContext.getOpPackageName(), requestId);
             } catch (RemoteException e) {
                 Log.e(TAG, "Unable to cancel authentication", e);
             }
@@ -1073,8 +1075,9 @@ public class BiometricPrompt implements BiometricAuthenticator, BiometricConstan
                 promptInfo = mPromptInfo;
             }
 
-            final long authId = mService.authenticate(mToken, operationId, userId,
-                    mBiometricServiceReceiver, mContext.getOpPackageName(), promptInfo);
+            IBinder token = mClientToken == null ? mToken : mClientToken;
+            final long authId = mService.authenticate(token, operationId, userId, mBiometricServiceReceiver,
+                    mContext.getOpPackageName(), promptInfo);
             cancel.setOnCancelListener(new OnAuthenticationCancelListener(authId));
             return authId;
         } catch (RemoteException e) {
@@ -1084,6 +1087,13 @@ public class BiometricPrompt implements BiometricAuthenticator, BiometricConstan
                     mContext.getString(R.string.biometric_error_hw_unavailable)));
             return -1;
         }
+    }
+
+    /**
+     * @hide
+     */
+    public void setClientToken(@Nullable IBinder clientToken) {
+        mClientToken = clientToken;
     }
 
     private static boolean isCredentialAllowed(@Authenticators.Types int allowedAuthenticators) {
