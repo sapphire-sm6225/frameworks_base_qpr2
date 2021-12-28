@@ -16,6 +16,23 @@
       "message": "I would like invite you to review this change, thank you.",
       "revId": "cd2d59b1c76727429df031ba27ee5339133899cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ded5d277_8eda9c56",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1319697
+      },
+      "writtenOn": "2021-12-28T02:11:51Z",
+      "side": 1,
+      "message": "Hi Hongwei,\nThanks to point out the problem in OneHandedBackgroundPanelOrganizer.\nActually, Jason is working on phase out OneHandedBackgroundPanelOrganizer on master branch ag/16175109, and we are going to use WindowleassWindow approach ag/16439730 for the background. These CLs are almost ready to merge, due to holiday season that may delay to beginning of Jan. 😊",
+      "revId": "cd2d59b1c76727429df031ba27ee5339133899cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
