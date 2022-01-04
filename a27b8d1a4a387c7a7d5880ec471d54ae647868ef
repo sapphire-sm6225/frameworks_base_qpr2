@@ -22,6 +22,30 @@
       },
       "revId": "a27b8d1a4a387c7a7d5880ec471d54ae647868ef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6eeea4b_e375eb60",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 3688,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2022-01-04T16:53:18Z",
+      "side": 1,
+      "message": "Hi Michele,\nThank you for the review. May I know how it effects so that I can make a fix CL with similar issues.",
+      "parentUuid": "8c604fa5_97e396cb",
+      "range": {
+        "startLine": 3688,
+        "startChar": 75,
+        "endLine": 3688,
+        "endChar": 79
+      },
+      "revId": "a27b8d1a4a387c7a7d5880ec471d54ae647868ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
