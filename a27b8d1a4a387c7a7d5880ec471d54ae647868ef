@@ -46,6 +46,30 @@
       },
       "revId": "a27b8d1a4a387c7a7d5880ec471d54ae647868ef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b57af3a_1d4f60eb",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 3688,
+      "author": {
+        "id": 1407086
+      },
+      "writtenOn": "2022-01-04T20:04:12Z",
+      "side": 1,
+      "message": "Sorry, I\u0027m not sure about your question. The \"[15]\" is a reference and seems to be a copy/paste from somewhere. But it should not be in this java file, as there are no references to link to.",
+      "parentUuid": "f6eeea4b_e375eb60",
+      "range": {
+        "startLine": 3688,
+        "startChar": 75,
+        "endLine": 3688,
+        "endChar": 79
+      },
+      "revId": "a27b8d1a4a387c7a7d5880ec471d54ae647868ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
