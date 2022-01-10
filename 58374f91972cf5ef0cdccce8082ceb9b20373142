@@ -69,6 +69,24 @@
       "message": "Thank you for the CL. I think this is fixed in our internal branch with similar solution. You can feel free to abandon this CL.",
       "revId": "58374f91972cf5ef0cdccce8082ceb9b20373142",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6ba0ff9_258db0b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1901488
+      },
+      "writtenOn": "2022-01-10T06:33:27Z",
+      "side": 1,
+      "message": "Thanks for your review!",
+      "parentUuid": "d0d92821_c4afca81",
+      "revId": "58374f91972cf5ef0cdccce8082ceb9b20373142",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
