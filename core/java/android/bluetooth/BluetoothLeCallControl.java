@@ -17,6 +17,8 @@
 
 package android.bluetooth;
 
+import static android.bluetooth.BluetoothUtils.getSyncTimeout;
+
 import android.Manifest;
 import android.annotation.IntDef;
 import android.annotation.NonNull;
@@ -24,6 +26,7 @@ import android.annotation.Nullable;
 import android.annotation.RequiresPermission;
 import android.bluetooth.annotations.RequiresBluetoothConnectPermission;
 import android.content.ComponentName;
+import android.content.AttributionSource;
 import android.content.Context;
 import android.os.Binder;
 import android.os.Handler;
@@ -35,6 +38,8 @@ import android.os.RemoteException;
 import android.util.Log;
 import android.annotation.SuppressLint;
 
+import com.android.modules.utils.SynchronousResultReceiver;
+
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.util.ArrayList;
@@ -45,7 +50,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.Executor;
-
+import java.util.concurrent.TimeoutException;
 /**
  * This class provides the APIs to control the Call Control profile.
  *
@@ -390,6 +395,7 @@ public final class BluetoothLeCallControl implements BluetoothProfile {
     private ServiceListener mServiceListener;
     private volatile IBluetoothLeCallControl mService;
     private BluetoothAdapter mAdapter;
+    private final AttributionSource mAttributionSource;
     private int mCcid = 0;
     private String mToken;
     private Callback mCallback = null;
@@ -414,6 +420,7 @@ public final class BluetoothLeCallControl implements BluetoothProfile {
     /* package */ BluetoothLeCallControl(Context context, ServiceListener listener) {
         mContext = context;
         mAdapter = BluetoothAdapter.getDefaultAdapter();
+        mAttributionSource = mAdapter.getAttributionSource();
         mServiceListener = listener;
 
         IBluetoothManager mgr = mAdapter.getBluetoothManager();
@@ -568,36 +575,35 @@ public final class BluetoothLeCallControl implements BluetoothProfile {
         mToken = uci;
 
         final IBluetoothLeCallControl service = getService();
-        if (service != null) {
-            if (mCallback != null) {
-                Log.e(TAG, "Bearer can be opened only once");
-                return false;
-            }
-
-            mCallback = callback;
-            try {
-                CallbackWrapper callbackWrapper = new CallbackWrapper(executor, callback);
-                service.registerBearer(mToken, callbackWrapper, uci, uriSchemes, capabilities,
-                                        provider, technology);
-            } catch (RemoteException e) {
-                Log.e(TAG, "", e);
-                mCallback = null;
-                return false;
-            }
-
-            if (mCcid == 0) {
-                mCallback = null;
-                return false;
-            }
-
-            return true;
-        }
-
         if (service == null) {
             Log.w(TAG, "Proxy not attached to service");
+            return false;
         }
 
-        return false;
+        if (mCallback != null) {
+            Log.e(TAG, "Bearer can be opened only once");
+            return false;
+        }
+
+        mCallback = callback;
+        try {
+            final SynchronousResultReceiver recv = new SynchronousResultReceiver();
+            CallbackWrapper callbackWrapper = new CallbackWrapper(executor, callback);
+            service.registerBearer(mToken, callbackWrapper, uci, uriSchemes, capabilities,
+                                    provider, technology, mAttributionSource, recv);
+            recv.awaitResultNoInterrupt(getSyncTimeout()).getValue(null);
+        } catch (RemoteException | TimeoutException e) {
+            Log.e(TAG, e.toString() + "\n" + Log.getStackTraceString(new Throwable()));
+            mCallback = null;
+            return false;
+        }
+
+        if (mCcid == 0) {
+            mCallback = null;
+            return false;
+        }
+
+        return true;
     }
 
     /**
@@ -614,20 +620,22 @@ public final class BluetoothLeCallControl implements BluetoothProfile {
             return;
         }
 
+        final IBluetoothLeCallControl service = getService();
+        if (service == null) {
+            Log.w(TAG, "Proxy not attached to service");
+            return;
+        }
+
         int ccid = mCcid;
         mCcid = 0;
         mCallback = null;
 
-        final IBluetoothLeCallControl service = getService();
-        if (service != null) {
-            try {
-                service.unregisterBearer(mToken);
-            } catch (RemoteException e) {
-                Log.e(TAG, "", e);
-            }
-        }
-        if (service == null) {
-            Log.w(TAG, "Proxy not attached to service");
+        try {
+            final SynchronousResultReceiver recv = new SynchronousResultReceiver();
+            service.unregisterBearer(mToken, mAttributionSource, recv);
+            recv.awaitResultNoInterrupt(getSyncTimeout()).getValue(null);
+        } catch (RemoteException | TimeoutException e) {
+            Log.e(TAG, e.toString() + "\n" + Log.getStackTraceString(new Throwable()));
         }
     }
 
@@ -664,15 +672,17 @@ public final class BluetoothLeCallControl implements BluetoothProfile {
         }
 
         final IBluetoothLeCallControl service = getService();
-        if (service != null) {
-            try {
-                service.callAdded(mCcid, call);
-            } catch (RemoteException e) {
-                Log.e(TAG, "", e);
-            }
-        }
         if (service == null) {
             Log.w(TAG, "Proxy not attached to service");
+            return;
+        }
+
+        try {
+            final SynchronousResultReceiver recv = new SynchronousResultReceiver();
+            service.callAdded(mCcid, call, mAttributionSource, recv);
+            recv.awaitResultNoInterrupt(getSyncTimeout()).getValue(null);
+        } catch (RemoteException | TimeoutException e) {
+            Log.e(TAG, e.toString() + "\n" + Log.getStackTraceString(new Throwable()));
         }
     }
 
@@ -699,16 +709,18 @@ public final class BluetoothLeCallControl implements BluetoothProfile {
         }
 
         final IBluetoothLeCallControl service = getService();
-        if (service != null) {
-            try {
-                service.callRemoved(mCcid, new ParcelUuid(callId), reason);
-            } catch (RemoteException e) {
-                Log.e(TAG, "", e);
-            }
-        }
         if (service == null) {
             Log.w(TAG, "Proxy not attached to service");
+            return;
         }
+        try {
+            final SynchronousResultReceiver recv = new SynchronousResultReceiver();
+            service.callRemoved(mCcid, new ParcelUuid(callId), reason, mAttributionSource, recv);
+            recv.awaitResultNoInterrupt(getSyncTimeout()).getValue(null);
+        } catch (RemoteException | TimeoutException e) {
+            Log.e(TAG, e.toString() + "\n" + Log.getStackTraceString(new Throwable()));
+        }
+
     }
 
     /**
@@ -735,15 +747,18 @@ public final class BluetoothLeCallControl implements BluetoothProfile {
         }
 
         final IBluetoothLeCallControl service = getService();
-        if (service != null) {
-            try {
-                service.callStateChanged(mCcid, new ParcelUuid(callId), state);
-            } catch (RemoteException e) {
-                Log.e(TAG, "", e);
-            }
-        }
         if (service == null) {
             Log.w(TAG, "Proxy not attached to service");
+            return;
+        }
+
+        try {
+            final SynchronousResultReceiver recv = new SynchronousResultReceiver();
+            service.callStateChanged(mCcid, new ParcelUuid(callId), state,
+                mAttributionSource, recv);
+            recv.awaitResultNoInterrupt(getSyncTimeout()).getValue(null);
+        } catch (RemoteException | TimeoutException e) {
+            Log.e(TAG, e.toString() + "\n" + Log.getStackTraceString(new Throwable()));
         }
     }
 
@@ -760,13 +775,19 @@ public final class BluetoothLeCallControl implements BluetoothProfile {
     @RequiresPermission(android.Manifest.permission.BLUETOOTH_PRIVILEGED)
      public void currentCallsList(@NonNull List<BluetoothLeCall> calls) {
         final IBluetoothLeCallControl service = getService();
-        if (service != null) {
-            try {
-                service.currentCallsList(mCcid, calls);
-            } catch (RemoteException e) {
-                Log.e(TAG, "", e);
-            }
+        if (service == null) {
+            Log.w(TAG, "Proxy not attached to service");
+            return;
         }
+
+        try {
+            final SynchronousResultReceiver recv = new SynchronousResultReceiver();
+            service.currentCallsList(mCcid, calls, mAttributionSource, recv);
+            recv.awaitResultNoInterrupt(getSyncTimeout()).getValue(null);
+        } catch (RemoteException | TimeoutException e) {
+            Log.e(TAG, e.toString() + "\n" + Log.getStackTraceString(new Throwable()));
+        }
+
     }
 
     /**
@@ -796,15 +817,17 @@ public final class BluetoothLeCallControl implements BluetoothProfile {
         }
 
         final IBluetoothLeCallControl service = getService();
-        if (service != null) {
-            try {
-                service.networkStateChanged(mCcid, provider, technology);
-            } catch (RemoteException e) {
-                Log.e(TAG, "", e);
-            }
-        }
         if (service == null) {
             Log.w(TAG, "Proxy not attached to service");
+            return;
+        }
+
+        try {
+            final SynchronousResultReceiver recv = new SynchronousResultReceiver();
+            service.networkStateChanged(mCcid, provider, technology, mAttributionSource, recv);
+            recv.awaitResultNoInterrupt(getSyncTimeout()).getValue(null);
+        } catch (RemoteException | TimeoutException e) {
+            Log.e(TAG, e.toString() + "\n" + Log.getStackTraceString(new Throwable()));
         }
     }
 
@@ -837,12 +860,17 @@ public final class BluetoothLeCallControl implements BluetoothProfile {
         }
 
         final IBluetoothLeCallControl service = getService();
-        if (service != null) {
-            try {
-                service.requestResult(mCcid, requestId, result);
-            } catch (RemoteException e) {
-                Log.e(TAG, "", e);
-            }
+        if (service == null) {
+            Log.w(TAG, "Proxy not attached to service");
+            return;
+        }
+
+        try {
+            final SynchronousResultReceiver recv = new SynchronousResultReceiver();
+            service.requestResult(mCcid, requestId, result, mAttributionSource, recv);
+            recv.awaitResultNoInterrupt(getSyncTimeout()).getValue(null);
+        } catch (RemoteException | TimeoutException e) {
+            Log.e(TAG, e.toString() + "\n" + Log.getStackTraceString(new Throwable()));
         }
     }
 
@@ -862,7 +890,7 @@ public final class BluetoothLeCallControl implements BluetoothProfile {
             if (DBG) {
                 Log.d(TAG, "Proxy object connected");
             }
-            mService = IBluetoothLeCallControl.Stub.asInterface(Binder.allowBlocking(service));
+            mService = IBluetoothLeCallControl.Stub.asInterface(service);
             mHandler.sendMessage(mHandler.obtainMessage(MESSAGE_TBS_SERVICE_CONNECTED));
         }
 
