@@ -71,6 +71,13 @@ package android.content {
     field public static final String TEST_NETWORK_SERVICE = "test_network";
   }
 
+  public class Intent implements java.lang.Cloneable android.os.Parcelable {
+    field public static final String ACTION_SETTING_RESTORED = "android.os.action.SETTING_RESTORED";
+    field public static final String EXTRA_SETTING_NAME = "android.intent.extra.SETTING_NAME";
+    field public static final String EXTRA_SETTING_NEW_VALUE = "android.intent.extra.SETTING_NEW_VALUE";
+    field public static final String EXTRA_SETTING_PREVIOUS_VALUE = "android.intent.extra.SETTING_PREVIOUS_VALUE";
+  }
+
 }
 
 package android.content.pm {

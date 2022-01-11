@@ -4216,14 +4216,21 @@ public class Intent implements Parcelable, Cloneable {
      * @see #EXTRA_SETTING_RESTORED_FROM_SDK_INT
      * {@hide}
      */
+    @SystemApi(client = SystemApi.Client.MODULE_LIBRARIES)
+    @SuppressLint("ActionValue")
     public static final String ACTION_SETTING_RESTORED = "android.os.action.SETTING_RESTORED";
 
     /** {@hide} */
-    public static final String EXTRA_SETTING_NAME = "setting_name";
+    @SystemApi(client = SystemApi.Client.MODULE_LIBRARIES)
+    public static final String EXTRA_SETTING_NAME = "android.intent.extra.SETTING_NAME";
     /** {@hide} */
-    public static final String EXTRA_SETTING_PREVIOUS_VALUE = "previous_value";
+    @SystemApi(client = SystemApi.Client.MODULE_LIBRARIES)
+    public static final String EXTRA_SETTING_PREVIOUS_VALUE =
+            "android.intent.extra.SETTING_PREVIOUS_VALUE";
     /** {@hide} */
-    public static final String EXTRA_SETTING_NEW_VALUE = "new_value";
+    @SystemApi(client = SystemApi.Client.MODULE_LIBRARIES)
+    public static final String EXTRA_SETTING_NEW_VALUE =
+            "android.intent.extra.SETTING_NEW_VALUE";
     /** {@hide} */
     public static final String EXTRA_SETTING_RESTORED_FROM_SDK_INT = "restored_from_sdk_int";
 
