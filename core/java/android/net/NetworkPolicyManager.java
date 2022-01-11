@@ -55,6 +55,7 @@ import java.time.ZonedDateTime;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.Map;
+import java.util.Objects;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.Executor;
 
@@ -542,8 +543,9 @@ public class NetworkPolicyManager {
      */
     @NonNull
     @RequiresPermission(NetworkStack.PERMISSION_MAINLINE_NETWORK_STACK)
-    // @SystemApi(client = SystemApi.Client.MODULE_LIBRARIES)
+    @SystemApi(client = SystemApi.Client.MODULE_LIBRARIES)
     public SubscriptionPlan getSubscriptionPlan(@NonNull NetworkTemplate template) {
+        Objects.requireNonNull(template);
         try {
             return mService.getSubscriptionPlan(template);
         } catch (RemoteException e) {
@@ -561,7 +563,7 @@ public class NetworkPolicyManager {
      */
     @RequiresPermission(allOf = { android.Manifest.permission.NETWORK_STATS_PROVIDER,
             NetworkStack.PERMISSION_MAINLINE_NETWORK_STACK })
-    // @SystemApi(client = SystemApi.Client.MODULE_LIBRARIES)
+    @SystemApi(client = SystemApi.Client.MODULE_LIBRARIES)
     public void onStatsProviderWarningOrLimitReached(@NonNull String tag) {
         try {
             mService.onStatsProviderWarningOrLimitReached(tag);
