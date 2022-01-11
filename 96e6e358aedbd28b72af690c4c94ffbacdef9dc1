@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9648b8cd_5d2a4bd6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1501806
+      },
+      "writtenOn": "2022-01-11T01:14:55Z",
+      "side": 1,
+      "message": "Dear Marcus Hagerott,\nMay I ask you when this patch is merged?",
+      "revId": "96e6e358aedbd28b72af690c4c94ffbacdef9dc1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
