@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6b99d5f_f305bc30",
+        "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1112679
+      },
+      "writtenOn": "2022-01-13T07:56:10Z",
+      "side": 1,
+      "message": "Currently this method and above method are both called.\n\nHow about calling this new method only, and make its default implementation call the deprecated method?",
+      "range": {
+        "startLine": 106,
+        "startChar": 4,
+        "endLine": 108,
+        "endChar": 5
+      },
+      "revId": "8e78d9fbf3ad5c72d956250c85e78d8956217ce0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
