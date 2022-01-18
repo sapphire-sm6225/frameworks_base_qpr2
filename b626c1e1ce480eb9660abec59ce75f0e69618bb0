@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07d32117_f022bf2b",
+        "filename": "packages/ConnectivityT/framework-t/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-18T12:58:42Z",
+      "side": 1,
+      "message": "Question: are we planning to expose any of these?\nIf yes then maybe we\u0027ll need to rename them.",
+      "range": {
+        "startLine": 132,
+        "startChar": 8,
+        "endLine": 136,
+        "endChar": 65
+      },
+      "revId": "b626c1e1ce480eb9660abec59ce75f0e69618bb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e99e883_54f6e35f",
+        "filename": "packages/ConnectivityT/framework-t/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-18T12:58:42Z",
+      "side": 1,
+      "message": "IIUC this is not necessary since framework-connectivity-ethernet-sources will be includeded in updatable-sources?",
+      "range": {
+        "startLine": 141,
+        "startChar": 8,
+        "endLine": 141,
+        "endChar": 51
+      },
+      "revId": "b626c1e1ce480eb9660abec59ce75f0e69618bb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a5d9fe92_bf9faed5",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/DelayedDiskWrite.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-18T12:58:42Z",
+      "side": 1,
+      "message": "It looks like the function does not take null?",
+      "range": {
+        "startLine": 58,
+        "startChar": 77,
+        "endLine": 58,
+        "endChar": 84
+      },
+      "revId": "b626c1e1ce480eb9660abec59ce75f0e69618bb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
