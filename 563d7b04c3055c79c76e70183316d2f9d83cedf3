@@ -22,6 +22,30 @@
       },
       "revId": "563d7b04c3055c79c76e70183316d2f9d83cedf3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3191dd7_8a389ebf",
+        "filename": "services/core/java/com/android/server/wm/SurfaceAnimator.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1894608
+      },
+      "writtenOn": "2022-01-18T06:26:21Z",
+      "side": 1,
+      "message": "Two possibilities：\n1.the resetAndInvokeFinish is deferred when the issue happens\n2.multi threading problem\n\nIf from.mLeash have been set to null in here this issue maybe fixed.",
+      "parentUuid": "6d545c9a_0571a0fb",
+      "range": {
+        "startLine": 135,
+        "startChar": 16,
+        "endLine": 138,
+        "endChar": 17
+      },
+      "revId": "563d7b04c3055c79c76e70183316d2f9d83cedf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
