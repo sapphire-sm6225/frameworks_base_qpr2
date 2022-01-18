@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "afb81404_d2f2306e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1397891
+      },
+      "writtenOn": "2022-01-18T09:46:41Z",
+      "side": 1,
+      "message": "The description was not very clear to me. How about something like this?\n\nBlock animation transfer after the animation finishes.\n\nWhen animation transfer is requested just after the animation finishes, it\u0027s possible that we have already updated WindowManagerService#mAnimationTransferMap but finish callbacks are not yet triggered.\n\nIn this case, we shouldn\u0027t transfer the animation, since ....\n",
+      "revId": "563d7b04c3055c79c76e70183316d2f9d83cedf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6d545c9a_0571a0fb",
@@ -38,6 +55,30 @@
       "side": 1,
       "message": "Two possibilities：\n1.the resetAndInvokeFinish is deferred when the issue happens\n2.multi threading problem\n\nIf from.mLeash have been set to null in here this issue maybe fixed.",
       "parentUuid": "6d545c9a_0571a0fb",
+      "range": {
+        "startLine": 135,
+        "startChar": 16,
+        "endLine": 138,
+        "endChar": 17
+      },
+      "revId": "563d7b04c3055c79c76e70183316d2f9d83cedf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d56a80ec_abf466cb",
+        "filename": "services/core/java/com/android/server/wm/SurfaceAnimator.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1397891
+      },
+      "writtenOn": "2022-01-18T09:46:41Z",
+      "side": 1,
+      "message": "Intention of the original code is,\n1. Call resetAndInvokeFinish.run() to reset mLeash here in case both Animatable and AnimationAdapter are happy with it.\n2. Otherwise, we\u0027ll pass resetAndInvokeFinish to either Animatable or AnimationAdapter, which will call resetAndInvokeFinish.run() later.\n\n@Kaipeng Fu\nCould you elaborate about the \"multi threading problem\"?\n\nIIUC, the following two operations must be happened atomically.\n- removing Animatable from mService.mAnimationTransferMap \n- Run resetAndInvokeFinish\nIf only the first part happens, then the system goes into problem.\n\nCase a) Both mAnimatable and AnimationAdapter are happy to finish animation immediately\nWe\u0027ll run resetAndInvokeFinish immediately, so mLesah is set to null here. No problem.\n\nCase b) Either mAnimatable or AnimationAdapter requests to deferral.\nSurfaceAnimator passes resetAndInvokeFinish to either of them, which will run the resetAndInvokeFinish later.\n\nDo you mean that mAnimatable and AnimationAdapter cannot run resetAndInvokeFinish if the animation is transferred?",
+      "parentUuid": "c3191dd7_8a389ebf",
       "range": {
         "startLine": 135,
         "startChar": 16,
