@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d696c392_eb58e708",
+        "filename": "telecomm/java/android/telecom/PhoneAccount.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2022-01-19T15:54:07Z",
+      "side": 1,
+      "message": "voice",
+      "range": {
+        "startLine": 394,
+        "startChar": 16,
+        "endLine": 394,
+        "endChar": 21
+      },
+      "revId": "b2ef7a1719f03b4dd4b40d0a7cc89215a0034929",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
