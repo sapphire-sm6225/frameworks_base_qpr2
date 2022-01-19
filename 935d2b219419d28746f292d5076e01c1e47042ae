@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65ecc5f0_0b06d9a7",
+        "filename": "core/java/android/net/InternalNetworkManagementException.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-01-19T03:08:46Z",
+      "side": 1,
+      "message": "This will crash with NPE because nobody ever set the cause for this exception.\n\nPlease write a unit test that checks parceling. You can use ParcelUtils.assertParcelingIsLossless to do this, we have plenty of examples in our tests using this method.",
+      "range": {
+        "startLine": 38,
+        "startChar": 25,
+        "endLine": 38,
+        "endChar": 36
+      },
+      "revId": "935d2b219419d28746f292d5076e01c1e47042ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
