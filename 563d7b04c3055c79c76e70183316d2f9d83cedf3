@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "067b9773_0bc1a193",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1894608
+      },
+      "writtenOn": "2022-01-19T12:26:45Z",
+      "side": 1,
+      "message": "You\u0027re right, that\u0027s it",
+      "parentUuid": "afb81404_d2f2306e",
+      "revId": "563d7b04c3055c79c76e70183316d2f9d83cedf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6d545c9a_0571a0fb",
@@ -79,6 +97,30 @@
       "side": 1,
       "message": "Intention of the original code is,\n1. Call resetAndInvokeFinish.run() to reset mLeash here in case both Animatable and AnimationAdapter are happy with it.\n2. Otherwise, we\u0027ll pass resetAndInvokeFinish to either Animatable or AnimationAdapter, which will call resetAndInvokeFinish.run() later.\n\n@Kaipeng Fu\nCould you elaborate about the \"multi threading problem\"?\n\nIIUC, the following two operations must be happened atomically.\n- removing Animatable from mService.mAnimationTransferMap \n- Run resetAndInvokeFinish\nIf only the first part happens, then the system goes into problem.\n\nCase a) Both mAnimatable and AnimationAdapter are happy to finish animation immediately\nWe\u0027ll run resetAndInvokeFinish immediately, so mLesah is set to null here. No problem.\n\nCase b) Either mAnimatable or AnimationAdapter requests to deferral.\nSurfaceAnimator passes resetAndInvokeFinish to either of them, which will run the resetAndInvokeFinish later.\n\nDo you mean that mAnimatable and AnimationAdapter cannot run resetAndInvokeFinish if the animation is transferred?",
       "parentUuid": "c3191dd7_8a389ebf",
+      "range": {
+        "startLine": 135,
+        "startChar": 16,
+        "endLine": 138,
+        "endChar": 17
+      },
+      "revId": "563d7b04c3055c79c76e70183316d2f9d83cedf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ac3acb6_c1d24ff8",
+        "filename": "services/core/java/com/android/server/wm/SurfaceAnimator.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1894608
+      },
+      "writtenOn": "2022-01-19T12:26:45Z",
+      "side": 1,
+      "message": "when this problem occurs, ActivityRecord A will transfer app transition animation-leash to ActivityRecord B,\nAt this point, the ActivityRecord A animation has just finished, first execute mService.mAnimationTransferMap.remove(anim) to take out the target as empty,\nIt will not execute the finish of target.mInnerAnimationFinishedCallback,\nAt this time, A\u0027s animation lease is not NULL, so A\u0027s animation lease is transferred to B, and B\u0027s SurfaceAnimator is put into mAnimationTransferMap,\nSince the A animation has finished, mService.mAnimationTransferMap.remove(anim) will not be executed again.\n\n\nThe main issue is timing, whether to execute animation finish (mService.mAnimationTransferMap.remove) or transfer animation (mService.mAnimationTransferMap.put) first\n\n\nThe probability of recurrence of this problem is very low, once or twice in a few months, and its occasional recurrence\nSo the multi-threading problem is just a guess, there is a possibility",
+      "parentUuid": "d56a80ec_abf466cb",
       "range": {
         "startLine": 135,
         "startChar": 16,
