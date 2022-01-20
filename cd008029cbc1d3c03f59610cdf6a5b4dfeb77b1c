@@ -20,6 +20,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c68134e8_e5154b5d",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 611,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-01-20T09:00:40Z",
+      "side": 1,
+      "message": "Might want to post this to the handler thread instead. Technically speaking it looks like BpfInterfaceMapUpdater is actually truly thread-safe, because all its members are final and the only immutable member (the map) is thread-safe. But that probably won\u0027t be obvious to folks reading the code. So future changes might cause it to lose its thread safety.\n\nFWIW, I don\u0027t think you have to wait until systemReady to post this to the handler thread, I think you can just do it in the constructor.",
+      "range": {
+        "startLine": 611,
+        "startChar": 29,
+        "endLine": 611,
+        "endChar": 34
+      },
+      "revId": "cd008029cbc1d3c03f59610cdf6a5b4dfeb77b1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "769b4012_0c4c3e39",
         "filename": "services/core/Android.bp",
         "patchSetId": 1
