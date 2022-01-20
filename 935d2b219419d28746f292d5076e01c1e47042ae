@@ -22,6 +22,30 @@
       },
       "revId": "935d2b219419d28746f292d5076e01c1e47042ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "821bba88_eb42c739",
+        "filename": "core/java/android/net/InternalNetworkManagementException.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-01-20T05:14:57Z",
+      "side": 1,
+      "message": "Done.\n\nTests added in https://r.android.com/1955337.",
+      "parentUuid": "65ecc5f0_0b06d9a7",
+      "range": {
+        "startLine": 38,
+        "startChar": 25,
+        "endLine": 38,
+        "endChar": 36
+      },
+      "revId": "935d2b219419d28746f292d5076e01c1e47042ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
