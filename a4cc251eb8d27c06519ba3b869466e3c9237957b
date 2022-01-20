@@ -16,6 +16,24 @@
       "message": "Did I get the OWNERS include right?",
       "revId": "a4cc251eb8d27c06519ba3b869466e3c9237957b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fe1930d5_551e97cb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2022-01-20T23:46:41Z",
+      "side": 1,
+      "message": "Looks right to me.",
+      "parentUuid": "2048aae3_aca116f5",
+      "revId": "a4cc251eb8d27c06519ba3b869466e3c9237957b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
