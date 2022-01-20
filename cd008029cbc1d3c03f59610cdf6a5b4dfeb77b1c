@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c0cb14d_2f28dd4e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-01-20T08:33:00Z",
+      "side": 1,
+      "message": "LGTM assuming tests are written. You don\u0027t need to use a real map for the tests, a mock BpfMap object is fine. Once you\u0027ve tested that your code calls update() on the mock map, with the right values, that is sufficient.\n\nYou can also use a mock netd and use an argmentcaptor for the callback. Then you can call the callback\u0027s onInterfaceAdded method. Remember to call waitForIdle in the test, or to use a testlooper or something.",
+      "revId": "cd008029cbc1d3c03f59610cdf6a5b4dfeb77b1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "769b4012_0c4c3e39",
+        "filename": "services/core/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-01-20T08:33:00Z",
+      "side": 1,
+      "message": "// TODO: remove after NetworkStatsService is moved to the mainline module.",
+      "range": {
+        "startLine": 168,
+        "startChar": 8,
+        "endLine": 168,
+        "endChar": 67
+      },
+      "revId": "cd008029cbc1d3c03f59610cdf6a5b4dfeb77b1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
