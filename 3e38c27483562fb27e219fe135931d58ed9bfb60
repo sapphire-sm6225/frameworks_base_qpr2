@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b48ae54b_f9986392",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2845,
+      "author": {
+        "id": 1165283
+      },
+      "writtenOn": "2022-01-21T01:48:16Z",
+      "side": 1,
+      "message": "Is there the option of listening to the ACTION_USER_RESTRICTIONS_CHANGED broadcast instead? That\u0027s already a SystemApi.",
+      "range": {
+        "startLine": 2845,
+        "startChar": 5,
+        "endLine": 2845,
+        "endChar": 14
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "be14af3f_e0aaf627",
         "filename": "core/java/android/os/UserManager.java",
         "patchSetId": 1
@@ -18,6 +41,29 @@
         "startLine": 2850,
         "startChar": 16,
         "endLine": 2850,
+        "endChar": 48
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4374baa6_5188edcf",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2853,
+      "author": {
+        "id": 1165283
+      },
+      "writtenOn": "2022-01-21T01:48:16Z",
+      "side": 1,
+      "message": "This UMS method needs updating too, right? E.g. it has a comment saying that this is only called by \"settings provider\", which would no longer be true.",
+      "range": {
+        "startLine": 2853,
+        "startChar": 21,
+        "endLine": 2853,
         "endChar": 48
       },
       "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
