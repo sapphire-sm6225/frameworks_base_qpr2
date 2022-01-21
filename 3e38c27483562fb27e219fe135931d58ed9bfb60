@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f36a5409_47b1fda4",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2845,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-01-21T13:34:53Z",
+      "side": 1,
+      "message": "I tried that, but the callback is currently returning a userId different from all the one I can get inside the BluetoothManagerService with a receiver.\nMaybe we can add it as extra to the intent ? Let me know what you think of that.\n\nAlso if we add extra, having the prev and new restriction is really much easier than storing them for each userId. (I am not sure we need to store them but)\n\nMaybe there is something I don\u0027t understand here and I don\u0027t need the userId. I am investigating this atm.\n\n\nFYI I tried\n```\ncontext.getContentResolver().getUserId();\nUserHandle.getUserHandleForUid(Binder.getCallingUid()).getIdentifier();\nUserHandle.myUserId()\n```\nBut everything is always returning the system user id not the one provided in the callback and on which the restriction apply",
+      "parentUuid": "b48ae54b_f9986392",
+      "range": {
+        "startLine": 2845,
+        "startChar": 5,
+        "endLine": 2845,
+        "endChar": 14
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "be14af3f_e0aaf627",
         "filename": "core/java/android/os/UserManager.java",
         "patchSetId": 1
@@ -37,6 +61,30 @@
       "writtenOn": "2022-01-21T01:40:29Z",
       "side": 1,
       "message": "This can only be called by the SYSTEM_UID (which I guess your caller is somehow part of via mainline magic).\n\n```\nif (Binder.getCallingUid() !\u003d Process.SYSTEM_UID) {\n            throw new SecurityException(\"Non-system caller\");\n        }\n```\n\nIs it weird having a SystemApi that has no explicit permissions, but instead the maximal constraint that only the SYSTEM_UID can call it? Or is that a normal mainline procedure?",
+      "range": {
+        "startLine": 2850,
+        "startChar": 16,
+        "endLine": 2850,
+        "endChar": 48
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "efcd493d_a1b81b78",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2850,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-01-21T13:34:53Z",
+      "side": 1,
+      "message": "It seems the BluetoothManagerService is running with system_uid. As I understood once we will be in a module, we will also have the initializer running with system uid.\n\nI don\u0027t think there is a mainline procedure for such things.\n\nIf really we want add a permission I guess we can add MANAGE_USERS or INTERACT_ACROSS_USERS ? But the check on SYSTEM_UID will overstep these.",
+      "parentUuid": "be14af3f_e0aaf627",
       "range": {
         "startLine": 2850,
         "startChar": 16,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fd05c30_d2bb20dd",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2853,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-01-21T13:34:53Z",
+      "side": 1,
+      "message": "I updated the comment to reflect that",
+      "parentUuid": "4374baa6_5188edcf",
+      "range": {
+        "startLine": 2853,
+        "startChar": 21,
+        "endLine": 2853,
+        "endChar": 48
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c8bddb42_26ef6b02",
@@ -83,6 +155,30 @@
       "writtenOn": "2022-01-21T01:40:29Z",
       "side": 1,
       "message": "nit: 2022",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf124ad3_ee74b0d3",
+        "filename": "core/java/android/os/UserRestrictionsCallback.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-01-21T13:34:53Z",
+      "side": 1,
+      "message": "Done\nAlready 2022 (╯°□°）╯︵ ┻━┻",
+      "parentUuid": "c8bddb42_26ef6b02",
       "range": {
         "startLine": 2,
         "startChar": 17,
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0b027f29_584c90bf",
+        "filename": "core/java/android/os/UserRestrictionsCallback.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-01-21T13:34:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1f58cd17_1a70d9a6",
+      "range": {
+        "startLine": 23,
+        "startChar": 1,
+        "endLine": 23,
+        "endChar": 2
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ccd640c8_d5e7ce7e",
@@ -139,6 +259,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "403203ad_2775b747",
+        "filename": "core/java/android/os/UserRestrictionsCallback.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-01-21T13:34:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ccd640c8_d5e7ce7e",
+      "range": {
+        "startLine": 28,
+        "startChar": 4,
+        "endLine": 28,
+        "endChar": 9
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "29dbc869_051de581",
@@ -152,6 +296,30 @@
       "writtenOn": "2022-01-21T01:40:29Z",
       "side": 1,
       "message": "nit: @UserIdInt?",
+      "range": {
+        "startLine": 44,
+        "startChar": 51,
+        "endLine": 44,
+        "endChar": 54
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c9d0952_44ac79c8",
+        "filename": "core/java/android/os/UserRestrictionsCallback.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-01-21T13:34:53Z",
+      "side": 1,
+      "message": "Done\n\nI hesitated to replace the userId by a userHandle. As I noticed it seems to be the preferred way of giving information about it.",
+      "parentUuid": "29dbc869_051de581",
       "range": {
         "startLine": 44,
         "startChar": 51,
