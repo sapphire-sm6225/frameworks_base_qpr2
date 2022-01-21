@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbab9952_73c327b9",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/BpfInterfaceMapUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2022-01-21T15:35:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e8332842_6d56929f",
+      "range": {
+        "startLine": 71,
+        "startChar": 8,
+        "endLine": 71,
+        "endChar": 9
+      },
+      "revId": "199fd303cf4c0174609e2f47a198dbd76face0d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f2d2f01b_ec63b6bb",
@@ -54,6 +78,30 @@
       "writtenOn": "2022-01-21T07:58:20Z",
       "side": 1,
       "message": "wtf? This should never happen, right?",
+      "range": {
+        "startLine": 86,
+        "startChar": 20,
+        "endLine": 86,
+        "endChar": 21
+      },
+      "revId": "199fd303cf4c0174609e2f47a198dbd76face0d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a65b667_1f7b1fb2",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/BpfInterfaceMapUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2022-01-21T15:35:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f2d2f01b_ec63b6bb",
       "range": {
         "startLine": 86,
         "startChar": 20,
@@ -87,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7e9d8087_c91a1240",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/BpfInterfaceMapUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2022-01-21T15:35:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b5344ae_03fe282c",
+      "range": {
+        "startLine": 94,
+        "startChar": 20,
+        "endLine": 94,
+        "endChar": 21
+      },
+      "revId": "199fd303cf4c0174609e2f47a198dbd76face0d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0d598b55_85cdca76",
@@ -110,6 +182,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c17c92b_ec00275e",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/BpfInterfaceMapUpdater.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2022-01-21T15:35:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0d598b55_85cdca76",
+      "range": {
+        "startLine": 102,
+        "startChar": 20,
+        "endLine": 102,
+        "endChar": 21
+      },
+      "revId": "199fd303cf4c0174609e2f47a198dbd76face0d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6ab931b2_852de3a3",
@@ -123,6 +219,30 @@
       "writtenOn": "2022-01-21T07:58:20Z",
       "side": 1,
       "message": "// TODO: delete when...",
+      "range": {
+        "startLine": 169,
+        "startChar": 8,
+        "endLine": 169,
+        "endChar": 67
+      },
+      "revId": "199fd303cf4c0174609e2f47a198dbd76face0d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a238ec4_85d9de4a",
+        "filename": "services/core/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2022-01-21T15:35:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ab931b2_852de3a3",
       "range": {
         "startLine": 169,
         "startChar": 8,
