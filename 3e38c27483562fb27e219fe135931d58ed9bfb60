@@ -146,6 +146,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bc20a83e_e58d79fb",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2845,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-01-21T22:49:26Z",
+      "side": 1,
+      "message": "Makoto solution seems to be working as of aosp/1957002 (if you can have a look there)\n\nI just need to confirm with Bluetooth team there is no issue with the way the CL change the activation/deactivation of bluetoothSharing\n\nThe prior version was comparing prevRestriction vs newRestriction but now I only have access to the current restriction. And if I store it (like I did in the CL) I am potentially comparing restriction from 2 different user. \nNot sure about the consequence yet.",
+      "parentUuid": "2ea7b86d_3430c5f9",
+      "range": {
+        "startLine": 2845,
+        "startChar": 5,
+        "endLine": 2845,
+        "endChar": 14
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "be14af3f_e0aaf627",
         "filename": "core/java/android/os/UserManager.java",
         "patchSetId": 1
