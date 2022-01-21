@@ -122,6 +122,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2ea7b86d_3430c5f9",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2845,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-01-21T18:44:28Z",
+      "side": 1,
+      "message": "Yes Adam you are correct.\n\n---\n\nThe receiver is BluetoothManagerService running with System uid.\n\nI am trying to do what makoto is suggesting right now with the ForAllUsers and getSendingUser. Will post an update as soon as I have tested it.",
+      "parentUuid": "3ef59197_d052a078",
+      "range": {
+        "startLine": 2845,
+        "startChar": 5,
+        "endLine": 2845,
+        "endChar": 14
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "be14af3f_e0aaf627",
         "filename": "core/java/android/os/UserManager.java",
         "patchSetId": 1
@@ -181,6 +205,30 @@
       "side": 1,
       "message": "I think it\u0027s ok to have a system API protected in this way, as per go/android-api-types#systemapi",
       "parentUuid": "efcd493d_a1b81b78",
+      "range": {
+        "startLine": 2850,
+        "startChar": 16,
+        "endLine": 2850,
+        "endChar": 48
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "286b10bd_c071080d",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2850,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-01-21T18:44:28Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1332dd1d_3500db60",
       "range": {
         "startLine": 2850,
         "startChar": 16,
@@ -440,6 +488,30 @@
       "side": 1,
       "message": "Oh, yes, good point A SystemApi should be using a UserHandle, not a userId.",
       "parentUuid": "6c9d0952_44ac79c8",
+      "range": {
+        "startLine": 44,
+        "startChar": 51,
+        "endLine": 44,
+        "endChar": 54
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "53d4c6be_06bdd261",
+        "filename": "core/java/android/os/UserRestrictionsCallback.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-01-21T18:44:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b9af0cf8_78e2f5b1",
       "range": {
         "startLine": 44,
         "startChar": 51,
