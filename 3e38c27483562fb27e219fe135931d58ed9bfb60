@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4ac8dae9_46691177",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2845,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-01-21T15:44:59Z",
+      "side": 1,
+      "message": "I uploaded a alternative CL (aosp/1957002) to use the intent. But I am not sure I am compliant with everything we intend to do.\nWithout the user, I suppose every restriction are for user system, so I don\u0027t see the point of such feature...\n\nI obviously missing a huge step here...",
+      "parentUuid": "f36a5409_47b1fda4",
+      "range": {
+        "startLine": 2845,
+        "startChar": 5,
+        "endLine": 2845,
+        "endChar": 14
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "be14af3f_e0aaf627",
         "filename": "core/java/android/os/UserManager.java",
         "patchSetId": 1
