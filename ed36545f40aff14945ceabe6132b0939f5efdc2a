@@ -68,6 +68,24 @@
       "parentUuid": "5b7bdabb_ae5784d7",
       "revId": "ed36545f40aff14945ceabe6132b0939f5efdc2a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7eaebf0_ec73868e",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1003768
+      },
+      "writtenOn": "2022-01-21T01:34:33Z",
+      "side": 1,
+      "message": "@Chris, do you prefer to create one new header file like this \"com_android_internal_os_Zygote.h\", and then add the definition into it?",
+      "parentUuid": "6807fba3_07b17b6b",
+      "revId": "ed36545f40aff14945ceabe6132b0939f5efdc2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
