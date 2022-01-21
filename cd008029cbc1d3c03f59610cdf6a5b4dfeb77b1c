@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "326a8a33_e7c62022",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/BpfInterfaceMapUpdater.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2022-01-21T06:55:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8e7b97d0_5fdc129b",
+      "range": {
+        "startLine": 74,
+        "startChar": 18,
+        "endLine": 74,
+        "endChar": 50
+      },
+      "revId": "cd008029cbc1d3c03f59610cdf6a5b4dfeb77b1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d6f503ca_e494893b",
@@ -54,6 +78,30 @@
       "writtenOn": "2022-01-20T09:03:11Z",
       "side": 1,
       "message": "TODO: use a netlink dump to get the current interface list.",
+      "range": {
+        "startLine": 82,
+        "startChar": 27,
+        "endLine": 82,
+        "endChar": 43
+      },
+      "revId": "cd008029cbc1d3c03f59610cdf6a5b4dfeb77b1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc76bd39_cf6048d6",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/BpfInterfaceMapUpdater.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2022-01-21T06:55:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6f503ca_e494893b",
       "range": {
         "startLine": 82,
         "startChar": 27,
@@ -87,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7bf721dc_6a305487",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/NetworkStatsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 611,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2022-01-21T06:55:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c68134e8_e5154b5d",
+      "range": {
+        "startLine": 611,
+        "startChar": 29,
+        "endLine": 611,
+        "endChar": 34
+      },
+      "revId": "cd008029cbc1d3c03f59610cdf6a5b4dfeb77b1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "769b4012_0c4c3e39",
@@ -100,6 +172,30 @@
       "writtenOn": "2022-01-20T08:33:00Z",
       "side": 1,
       "message": "// TODO: remove after NetworkStatsService is moved to the mainline module.",
+      "range": {
+        "startLine": 168,
+        "startChar": 8,
+        "endLine": 168,
+        "endChar": 67
+      },
+      "revId": "cd008029cbc1d3c03f59610cdf6a5b4dfeb77b1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9ed238d_7b561e08",
+        "filename": "services/core/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2022-01-21T06:55:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "769b4012_0c4c3e39",
       "range": {
         "startLine": 168,
         "startChar": 8,
