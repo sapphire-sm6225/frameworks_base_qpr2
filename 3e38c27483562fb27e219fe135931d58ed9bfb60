@@ -376,6 +376,30 @@
       },
       "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9af0cf8_78e2f5b1",
+        "filename": "core/java/android/os/UserRestrictionsCallback.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1165283
+      },
+      "writtenOn": "2022-01-21T18:12:59Z",
+      "side": 1,
+      "message": "Oh, yes, good point A SystemApi should be using a UserHandle, not a userId.",
+      "parentUuid": "6c9d0952_44ac79c8",
+      "range": {
+        "startLine": 44,
+        "startChar": 51,
+        "endLine": 44,
+        "endChar": 54
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
