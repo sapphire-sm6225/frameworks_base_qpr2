@@ -121,6 +121,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1332dd1d_3500db60",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2850,
+      "author": {
+        "id": 1060347
+      },
+      "writtenOn": "2022-01-21T18:07:20Z",
+      "side": 1,
+      "message": "I think it\u0027s ok to have a system API protected in this way, as per go/android-api-types#systemapi",
+      "parentUuid": "efcd493d_a1b81b78",
+      "range": {
+        "startLine": 2850,
+        "startChar": 16,
+        "endLine": 2850,
+        "endChar": 48
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4374baa6_5188edcf",
         "filename": "core/java/android/os/UserManager.java",
         "patchSetId": 1
