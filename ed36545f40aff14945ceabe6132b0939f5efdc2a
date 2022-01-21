@@ -86,6 +86,24 @@
       "parentUuid": "6807fba3_07b17b6b",
       "revId": "ed36545f40aff14945ceabe6132b0939f5efdc2a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71fdec61_d6226ad1",
+        "filename": "core/jni/com_android_internal_os_Zygote.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2022-01-21T18:41:03Z",
+      "side": 1,
+      "message": "Sorry, I didn\u0027t see the function definition in the CL and forgot that it was defined in the file.  Given that the function is static we shouldn\u0027t/couldn\u0027t put the definition in the com_android_internal_Zygote.h file.\n\nSince we don\u0027t have any other forward declarations at the moment I think I\u0027d prefer just moving the WaitUntilDirReady function up in the file.",
+      "parentUuid": "c7eaebf0_ec73868e",
+      "revId": "ed36545f40aff14945ceabe6132b0939f5efdc2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
