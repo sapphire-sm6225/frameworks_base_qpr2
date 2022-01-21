@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d447213f_2788cb5b",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkIdentity.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-21T16:37:04Z",
+      "side": 1,
+      "message": "aosp/1956046",
+      "parentUuid": "db792e01_63611bea",
+      "range": {
+        "startLine": 377,
+        "startChar": 0,
+        "endLine": 377,
+        "endChar": 39
+      },
+      "revId": "0157866be7ef36c316ce96763164f1c25c2c47b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "79dab4d2_4a071282",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-01-21T04:24:07Z",
       "side": 1,
       "message": "Want to validate the argument ? Maybe in another patch.",
+      "range": {
+        "startLine": 393,
+        "startChar": 41,
+        "endLine": 393,
+        "endChar": 42
+      },
+      "revId": "0157866be7ef36c316ce96763164f1c25c2c47b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb82aa66_d046a217",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkIdentity.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 393,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-21T16:37:04Z",
+      "side": 1,
+      "message": "aosp/1956046",
+      "parentUuid": "79dab4d2_4a071282",
       "range": {
         "startLine": 393,
         "startChar": 41,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f61e1fc_81657df9",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkIdentity.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-21T16:37:04Z",
+      "side": 1,
+      "message": "aosp/1956046",
+      "parentUuid": "abda57b5_df301aff",
+      "range": {
+        "startLine": 474,
+        "startChar": 11,
+        "endLine": 474,
+        "endChar": 42
+      },
+      "revId": "0157866be7ef36c316ce96763164f1c25c2c47b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2782d853_b3415358",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4aa3a77_7de51825",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkIdentity.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-21T16:37:04Z",
+      "side": 1,
+      "message": "aosp/1956046",
+      "parentUuid": "2782d853_b3415358",
+      "range": {
+        "startLine": 494,
+        "startChar": 36,
+        "endLine": 494,
+        "endChar": 37
+      },
+      "revId": "0157866be7ef36c316ce96763164f1c25c2c47b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8c848da9_00b4ae4c",
@@ -106,6 +202,30 @@
       "writtenOn": "2022-01-21T04:24:07Z",
       "side": 1,
       "message": "validate",
+      "range": {
+        "startLine": 504,
+        "startChar": 39,
+        "endLine": 504,
+        "endChar": 40
+      },
+      "revId": "0157866be7ef36c316ce96763164f1c25c2c47b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9eca5bf6_aff0b7d0",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/NetworkIdentity.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 504,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-21T16:37:04Z",
+      "side": 1,
+      "message": "aosp/1956046",
+      "parentUuid": "8c848da9_00b4ae4c",
       "range": {
         "startLine": 504,
         "startChar": 39,
