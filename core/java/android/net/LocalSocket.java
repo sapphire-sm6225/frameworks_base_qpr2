@@ -16,6 +16,9 @@
 
 package android.net;
 
+import android.annotation.NonNull;
+import android.annotation.SuppressLint;
+import android.annotation.SystemApi;
 import android.compat.annotation.UnsupportedAppUsage;
 
 import java.io.Closeable;
@@ -81,7 +84,10 @@ public class LocalSocket implements Closeable {
      *
      * @hide - used by BluetoothSocket.
      */
-    public static LocalSocket createConnectedLocalSocket(FileDescriptor fd) {
+    @SystemApi(client = SystemApi.Client.MODULE_LIBRARIES)
+    @NonNull
+    public static LocalSocket createConnectedLocalSocket(
+            @NonNull @SuppressLint("UseParcelFileDescriptor") FileDescriptor fd) {
         return createConnectedLocalSocket(new LocalSocketImpl(fd), SOCKET_UNKNOWN);
     }
 
