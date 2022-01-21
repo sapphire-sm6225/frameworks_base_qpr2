@@ -98,6 +98,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3ef59197_d052a078",
+        "filename": "core/java/android/os/UserManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2845,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2022-01-21T18:28:26Z",
+      "side": 1,
+      "message": "Who\u0027d be the receiver? There\u0027s Context.registerReceiverForAllUsers() (which was added for mainline modules), and there\u0027s BroadcastReceiver.getSendingUser() that returns to which user this broadcast was sent to.\n\nCurrently this seems to require ACROSS_USER_FULL, but we may be able to change it non-FULL. Need to check with amith though.",
+      "parentUuid": "b7f9f35f_38a22a75",
+      "range": {
+        "startLine": 2845,
+        "startChar": 5,
+        "endLine": 2845,
+        "endChar": 14
+      },
+      "revId": "3e38c27483562fb27e219fe135931d58ed9bfb60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "be14af3f_e0aaf627",
         "filename": "core/java/android/os/UserManager.java",
         "patchSetId": 1
