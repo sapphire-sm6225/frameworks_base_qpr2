@@ -1,0 +1,175 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "11635051_720d3d06",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2090,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2022-01-24T03:28:04Z",
+      "side": 1,
+      "message": "these don\u0027t represent dimensions, but length of each dimension",
+      "range": {
+        "startLine": 2090,
+        "startChar": 58,
+        "endLine": 2090,
+        "endChar": 68
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc3c97f9_07a7688d",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2105,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2022-01-24T03:28:04Z",
+      "side": 1,
+      "message": "Calling these fixed (or fixed-size) array looks odd because arrays are fixed by definition.",
+      "range": {
+        "startLine": 2105,
+        "startChar": 25,
+        "endLine": 2105,
+        "endChar": 30
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28ece6d6_0ae11c3d",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2114,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2022-01-24T03:28:04Z",
+      "side": 1,
+      "message": "currentDimensionIndex (or simply idx) to distinguish index and dimension length",
+      "range": {
+        "startLine": 2114,
+        "startChar": 77,
+        "endLine": 2114,
+        "endChar": 93
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36c33049_3548cab5",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3881,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2022-01-24T03:28:04Z",
+      "side": 1,
+      "message": "missing @param",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "93680785_84c56b87",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3928,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2022-01-24T03:28:04Z",
+      "side": 1,
+      "message": "missing @param",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4df627d_c14494f8",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3950,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2022-01-24T03:28:04Z",
+      "side": 1,
+      "message": "missing @param",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6ae00e3_28de9d81",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3991,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2022-01-24T03:28:04Z",
+      "side": 1,
+      "message": "missing @param and @return",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3180534b_f539372f",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4066,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2022-01-24T03:28:04Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "524fa44e_d7abf5cc",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4117,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2022-01-24T03:28:04Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
