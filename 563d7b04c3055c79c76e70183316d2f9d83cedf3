@@ -36,6 +36,41 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3463eddc_829839e6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1397891
+      },
+      "writtenOn": "2022-01-24T17:46:21Z",
+      "side": 1,
+      "message": "Could you update the description something like this?\n\n--- from here ---\nBlock animation transfer after surface animation finishes.\n\nWhen a surface animation finishes, SurfaceAnimator must reset its internal state and triggers callbacks. A part of this post-animation process is executed immediately after animation finishes, but the others might be deferred. When SurfaceAnimator is in this tentative state, we cannot transfer SurfaceAnimation anymore.\n\nFor example, we add AnimationAdapter to WindowManagerService#mAnimationTransferMap during the transfer process, but the AnimationAdapter will never be removed from the map, since the removal logic is triggered from an animation finish callback but the animation has already finished.",
+      "parentUuid": "067b9773_0bc1a193",
+      "revId": "563d7b04c3055c79c76e70183316d2f9d83cedf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "09b054e5_46bb1bb6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1397891
+      },
+      "writtenOn": "2022-01-24T17:46:21Z",
+      "side": 1,
+      "message": "The logic looks good. Thanks for finding a subtle race condition bug!\n\nLet me just ask to revise the commit message (see message attached to the other comment).",
+      "revId": "563d7b04c3055c79c76e70183316d2f9d83cedf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6d545c9a_0571a0fb",
@@ -121,6 +156,30 @@
       "side": 1,
       "message": "when this problem occurs, ActivityRecord A will transfer app transition animation-leash to ActivityRecord B,\nAt this point, the ActivityRecord A animation has just finished, first execute mService.mAnimationTransferMap.remove(anim) to take out the target as empty,\nIt will not execute the finish of target.mInnerAnimationFinishedCallback,\nAt this time, A\u0027s animation lease is not NULL, so A\u0027s animation lease is transferred to B, and B\u0027s SurfaceAnimator is put into mAnimationTransferMap,\nSince the A animation has finished, mService.mAnimationTransferMap.remove(anim) will not be executed again.\n\n\nThe main issue is timing, whether to execute animation finish (mService.mAnimationTransferMap.remove) or transfer animation (mService.mAnimationTransferMap.put) first\n\n\nThe probability of recurrence of this problem is very low, once or twice in a few months, and its occasional recurrence\nSo the multi-threading problem is just a guess, there is a possibility",
       "parentUuid": "d56a80ec_abf466cb",
+      "range": {
+        "startLine": 135,
+        "startChar": 16,
+        "endLine": 138,
+        "endChar": 17
+      },
+      "revId": "563d7b04c3055c79c76e70183316d2f9d83cedf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d2242f6_43beba20",
+        "filename": "services/core/java/com/android/server/wm/SurfaceAnimator.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1397891
+      },
+      "writtenOn": "2022-01-24T17:46:21Z",
+      "side": 1,
+      "message": "Thanks for the clarification.",
+      "parentUuid": "4ac3acb6_c1d24ff8",
       "range": {
         "startLine": 135,
         "startChar": 16,
