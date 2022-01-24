@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5993d4c7_d68e4945",
+        "filename": "packages/ConnectivityT/framework-t/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2022-01-24T09:09:46Z",
+      "side": 1,
+      "message": "So far looks like just Ethernet code is using these classes, not sure if we are going to expose to other callers. Maybe we can keep it as-is right now, and expose them later if there is requirement.",
+      "parentUuid": "07d32117_f022bf2b",
+      "range": {
+        "startLine": 132,
+        "startChar": 8,
+        "endLine": 136,
+        "endChar": 65
+      },
+      "revId": "b626c1e1ce480eb9660abec59ce75f0e69618bb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3e99e883_54f6e35f",
         "filename": "packages/ConnectivityT/framework-t/Android.bp",
         "patchSetId": 2
@@ -37,6 +61,30 @@
       "writtenOn": "2022-01-18T12:58:42Z",
       "side": 1,
       "message": "IIUC this is not necessary since framework-connectivity-ethernet-sources will be includeded in updatable-sources?",
+      "range": {
+        "startLine": 141,
+        "startChar": 8,
+        "endLine": 141,
+        "endChar": 51
+      },
+      "revId": "b626c1e1ce480eb9660abec59ce75f0e69618bb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b76755b_8269daaf",
+        "filename": "packages/ConnectivityT/framework-t/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2022-01-24T09:09:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3e99e883_54f6e35f",
       "range": {
         "startLine": 141,
         "startChar": 8,
@@ -60,6 +108,30 @@
       "writtenOn": "2022-01-18T12:58:42Z",
       "side": 1,
       "message": "It looks like the function does not take null?",
+      "range": {
+        "startLine": 58,
+        "startChar": 77,
+        "endLine": 58,
+        "endChar": 84
+      },
+      "revId": "b626c1e1ce480eb9660abec59ce75f0e69618bb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b14a37fa_1154c224",
+        "filename": "packages/ConnectivityT/service/src/com/android/server/net/DelayedDiskWrite.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1406251
+      },
+      "writtenOn": "2022-01-24T09:09:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a5d9fe92_bf9faed5",
       "range": {
         "startLine": 58,
         "startChar": 77,
