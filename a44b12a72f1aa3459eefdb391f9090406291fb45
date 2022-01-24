@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "32ec36f0_170bd6f6",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2090,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-24T04:13:45Z",
+      "side": 1,
+      "message": "I followed the description of Java\u0027s Array.newInstance(cls, dimensions), but I\u0027ll rephrase it per your suggestion.",
+      "parentUuid": "11635051_720d3d06",
+      "range": {
+        "startLine": 2090,
+        "startChar": 58,
+        "endLine": 2090,
+        "endChar": 68
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bc3c97f9_07a7688d",
         "filename": "core/java/android/os/Parcel.java",
         "patchSetId": 1
@@ -37,6 +61,30 @@
       "writtenOn": "2022-01-24T03:28:04Z",
       "side": 1,
       "message": "Calling these fixed (or fixed-size) array looks odd because arrays are fixed by definition.",
+      "range": {
+        "startLine": 2105,
+        "startChar": 25,
+        "endLine": 2105,
+        "endChar": 30
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b6a385f_37fb5424",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2105,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-24T04:13:45Z",
+      "side": 1,
+      "message": "Agreed. In Java, arrays are fixed sized. Let me think over it for better name.",
+      "parentUuid": "bc3c97f9_07a7688d",
       "range": {
         "startLine": 2105,
         "startChar": 25,
