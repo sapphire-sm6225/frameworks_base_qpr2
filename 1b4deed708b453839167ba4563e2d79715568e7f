@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "92f5cd3f_d92cf602",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 556,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-01-24T15:01:34Z",
+      "side": 1,
+      "message": "oh the suspense... :-)",
+      "range": {
+        "startLine": 556,
+        "startChar": 47,
+        "endLine": 556,
+        "endChar": 59
+      },
+      "revId": "1b4deed708b453839167ba4563e2d79715568e7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
