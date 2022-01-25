@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "959479c8_3867f014",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6670,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-25T07:58:28Z",
+      "side": 1,
+      "message": "Per discussion with maco@, this is not working yet since it relies on app to be in certain uid range, which is not true for now.\nBut will be shortly in this week.\nSince there is no one using this range, I think it should be fine if we put it here and wait for the functionality. \nAny idea?",
+      "range": {
+        "startLine": 6670,
+        "startChar": 37,
+        "endLine": 6670,
+        "endChar": 62
+      },
+      "revId": "f2156099b615675e9da7c7242aac00b2f7674590",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
