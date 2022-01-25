@@ -22,6 +22,29 @@
       },
       "revId": "fc0db3cb30e9e001c6cd3f935e7acac286287730",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9eac9c4f_f2cafa9e",
+        "filename": "core/api/current.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 9837,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2022-01-25T19:30:21Z",
+      "side": 1,
+      "message": "Should this just return the Map?\n\nMap\u003cInteger, byte[]\u003e\n\nSo that caller can navigate the AD types and data themselveS?",
+      "range": {
+        "startLine": 9837,
+        "startChar": 35,
+        "endLine": 9837,
+        "endChar": 44
+      },
+      "revId": "fc0db3cb30e9e001c6cd3f935e7acac286287730",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
