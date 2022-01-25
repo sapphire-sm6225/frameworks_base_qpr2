@@ -70,6 +70,30 @@
       },
       "revId": "f2156099b615675e9da7c7242aac00b2f7674590",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "76289ed3_2fa5bb67",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6670,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2022-01-25T10:04:19Z",
+      "side": 1,
+      "message": "isSupplemental is not ready on aosp.\nSplit this into two CLs.\n@maco, do you know when this would be available in aosp?",
+      "parentUuid": "bc4c923f_c8c8d854",
+      "range": {
+        "startLine": 6670,
+        "startChar": 37,
+        "endLine": 6670,
+        "endChar": 62
+      },
+      "revId": "f2156099b615675e9da7c7242aac00b2f7674590",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
