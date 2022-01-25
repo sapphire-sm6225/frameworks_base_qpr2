@@ -22,6 +22,30 @@
       },
       "revId": "f2156099b615675e9da7c7242aac00b2f7674590",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b4e370e5_5bed9b1d",
+        "filename": "core/java/android/app/ActivityThread.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6670,
+      "author": {
+        "id": 1013030
+      },
+      "writtenOn": "2022-01-25T08:22:39Z",
+      "side": 1,
+      "message": "Yeah using that API here already is fine with me.",
+      "parentUuid": "959479c8_3867f014",
+      "range": {
+        "startLine": 6670,
+        "startChar": 37,
+        "endLine": 6670,
+        "endChar": 62
+      },
+      "revId": "f2156099b615675e9da7c7242aac00b2f7674590",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
