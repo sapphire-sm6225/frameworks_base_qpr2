@@ -97,6 +97,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "28b82d1e_95188b79",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2106,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-01-25T14:27:35Z",
+      "side": 1,
+      "message": "Can\u0027t you infer the dimensions from the actual object and potentially throw in case they are not consistent inside the array?",
+      "range": {
+        "startLine": 2106,
+        "startChar": 12,
+        "endLine": 2106,
+        "endChar": 38
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "28ece6d6_0ae11c3d",
         "filename": "core/java/android/os/Parcel.java",
         "patchSetId": 1
@@ -120,6 +143,52 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0dd54abb_85e90a9d",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2129,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-01-25T14:27:35Z",
+      "side": 1,
+      "message": "You\u0027ve already checked this on L2116-2118",
+      "range": {
+        "startLine": 2127,
+        "startChar": 8,
+        "endLine": 2129,
+        "endChar": 9
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c374ec7c_9371d8ac",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2167,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-01-25T14:27:35Z",
+      "side": 1,
+      "message": "Since you\u0027re writing the length on the wire, why require it to be fixed size?",
+      "range": {
+        "startLine": 2167,
+        "startChar": 12,
+        "endLine": 2167,
+        "endChar": 29
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "36c33049_3548cab5",
         "filename": "core/java/android/os/Parcel.java",
         "patchSetId": 1
@@ -131,6 +200,29 @@
       "writtenOn": "2022-01-24T03:28:04Z",
       "side": 1,
       "message": "missing @param",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "874088bd_a75a0aa3",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3894,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-01-25T14:27:35Z",
+      "side": 1,
+      "message": "You probably want to comment that this doesn\u0027t work for IInterface and Parcelable and point to the ones that work",
+      "range": {
+        "startLine": 3894,
+        "startChar": 20,
+        "endLine": 3894,
+        "endChar": 34
+      },
       "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -182,6 +274,29 @@
       "writtenOn": "2022-01-24T03:28:04Z",
       "side": 1,
       "message": "missing @param and @return",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8407560_29c56bbc",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4005,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-01-25T14:27:35Z",
+      "side": 1,
+      "message": "Do you need this given you know how many dimensions it has via cls parameter and you know each of their length since it\u0027s written on the wire?",
+      "range": {
+        "startLine": 4005,
+        "startChar": 57,
+        "endLine": 4005,
+        "endChar": 83
+      },
       "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
