@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23425e67_2656d62c",
+        "filename": "core/api/current.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 9836,
+      "author": {
+        "id": 1121403
+      },
+      "writtenOn": "2022-01-25T19:27:30Z",
+      "side": 1,
+      "message": "Is this API needed? \n\nif getAdData(type) returns null, it means getAdData(type) is False\n\nHaving the containsAdType(int) is not consistent with existing API norm in this class",
+      "range": {
+        "startLine": 9836,
+        "startChar": 0,
+        "endLine": 9836,
+        "endChar": 46
+      },
+      "revId": "fc0db3cb30e9e001c6cd3f935e7acac286287730",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
