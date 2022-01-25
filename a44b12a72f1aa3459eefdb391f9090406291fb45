@@ -144,6 +144,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8607a7e3_da1896cb",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2106,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-25T15:38:43Z",
+      "side": 1,
+      "message": "These APIs are to read/write an object of AIDL type(T[N], T[M][N], etc). For example, AIDL int[3][2] is mapped to Java int[][] and values of this type are (de)serialized with these APIs like:\n\n  int[][] ints \u003d ...;\n  parcel.writeFixedArray(ints, flags, 3, 2);\n  \n  // the other side.\n  int[][] ints \u003d parcel.createFixedArray(int[][].class, 3, 2);\n\nFor writeFixedSize(), as you pointed out, we can send data without dimensions because we can infer the actual dimensions. But my intention is to make it fail instead of failing from the remote side.",
+      "parentUuid": "d66e96a8_ab58c6f6",
+      "range": {
+        "startLine": 2106,
+        "startChar": 12,
+        "endLine": 2106,
+        "endChar": 38
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "28ece6d6_0ae11c3d",
         "filename": "core/java/android/os/Parcel.java",
         "patchSetId": 1
@@ -155,6 +179,30 @@
       "writtenOn": "2022-01-24T03:28:04Z",
       "side": 1,
       "message": "currentDimensionIndex (or simply idx) to distinguish index and dimension length",
+      "range": {
+        "startLine": 2114,
+        "startChar": 77,
+        "endLine": 2114,
+        "endChar": 93
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4afb3fa_eb9de2ae",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2114,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-25T15:38:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "28ece6d6_0ae11c3d",
       "range": {
         "startLine": 2114,
         "startChar": 77,
@@ -178,6 +226,30 @@
       "writtenOn": "2022-01-25T14:27:35Z",
       "side": 1,
       "message": "You\u0027ve already checked this on L2116-2118",
+      "range": {
+        "startLine": 2127,
+        "startChar": 8,
+        "endLine": 2129,
+        "endChar": 9
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b41d755_639b266b",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2129,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-25T15:38:43Z",
+      "side": 1,
+      "message": "Thanks!",
+      "parentUuid": "0dd54abb_85e90a9d",
       "range": {
         "startLine": 2127,
         "startChar": 8,
@@ -213,6 +285,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "16203433_96d839d7",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2167,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-25T15:38:43Z",
+      "side": 1,
+      "message": "You\u0027re right. Since we know the expected dimensions when writing/reading, the length doesn\u0027t need to be written on the wire.\n\nBut to support (AIDL) @nullable T[N][M], we might need to send a null/non-null marker anyway (e.g. 0/1). My first attempt was: (for non-null case)\n- writeInt(1) // nonnull\n- writeTypedObject(T) // N * M times\n\nBut, instead, I changed it to be consistent with normal \"array/list\" of values for the wire format: length-prefixed N elements. In this way, I could benefit from reusing the other read/write functions for the last dimension. (This was one of our goals when designing the wire format for fixed-size arrays so that byte[N] can be packed)\n\nNow, (AIDL) T[N][M] is written as follows:\n- writeInt(N)\n- writeTypedArray(T[])  // N times",
+      "parentUuid": "c374ec7c_9371d8ac",
+      "range": {
+        "startLine": 2167,
+        "startChar": 12,
+        "endLine": 2167,
+        "endChar": 29
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "36c33049_3548cab5",
         "filename": "core/java/android/os/Parcel.java",
         "patchSetId": 1
@@ -224,6 +320,24 @@
       "writtenOn": "2022-01-24T03:28:04Z",
       "side": 1,
       "message": "missing @param",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f613c34_8169d944",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3881,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-25T15:38:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36c33049_3548cab5",
       "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -251,6 +365,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ff01543_616ada0f",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3894,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-25T15:38:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "874088bd_a75a0aa3",
+      "range": {
+        "startLine": 3894,
+        "startChar": 20,
+        "endLine": 3894,
+        "endChar": 34
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "93680785_84c56b87",
@@ -264,6 +402,24 @@
       "writtenOn": "2022-01-24T03:28:04Z",
       "side": 1,
       "message": "missing @param",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2cb9be80_a3fc0322",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3928,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-25T15:38:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "93680785_84c56b87",
       "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -285,6 +441,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2efda6c_9b8b0082",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3950,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-25T15:38:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a4df627d_c14494f8",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e6ae00e3_28de9d81",
@@ -298,6 +472,24 @@
       "writtenOn": "2022-01-24T03:28:04Z",
       "side": 1,
       "message": "missing @param and @return",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86951287_629660eb",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3991,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-25T15:38:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e6ae00e3_28de9d81",
       "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -327,6 +519,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9d911065_f418fc57",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4005,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-25T15:38:43Z",
+      "side": 1,
+      "message": "Class/dimensions together make a type info for (AIDL) T[M][N]. So I think that passing these is equivalent to pass Creator\u003cT\u003e for parcelable type. ;-)\n\nPractically, this helped to create an (multi-dim) array instance before reading all values.",
+      "parentUuid": "b8407560_29c56bbc",
+      "range": {
+        "startLine": 4005,
+        "startChar": 57,
+        "endLine": 4005,
+        "endChar": 83
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3180534b_f539372f",
         "filename": "core/java/android/os/Parcel.java",
         "patchSetId": 1
@@ -338,6 +554,24 @@
       "writtenOn": "2022-01-24T03:28:04Z",
       "side": 1,
       "message": "ditto",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bec927b8_c47a5ca1",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4066,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-25T15:38:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3180534b_f539372f",
       "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -355,6 +589,24 @@
       "writtenOn": "2022-01-24T03:28:04Z",
       "side": 1,
       "message": "ditto",
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3452130b_5fca2b16",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4117,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-25T15:38:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "524fa44e_d7abf5cc",
       "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
