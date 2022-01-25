@@ -120,6 +120,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d66e96a8_ab58c6f6",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2106,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-01-25T14:34:56Z",
+      "side": 1,
+      "message": "(FWIW, seems like writeArray() can write some of these arrays)",
+      "parentUuid": "28b82d1e_95188b79",
+      "range": {
+        "startLine": 2106,
+        "startChar": 12,
+        "endLine": 2106,
+        "endChar": 38
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "28ece6d6_0ae11c3d",
         "filename": "core/java/android/os/Parcel.java",
         "patchSetId": 1
