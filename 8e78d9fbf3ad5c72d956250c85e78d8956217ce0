@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b832148e_584dc535",
+        "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2022-01-26T01:24:59Z",
+      "side": 1,
+      "message": "I have no objections to this!",
+      "parentUuid": "c6b99d5f_f305bc30",
+      "range": {
+        "startLine": 106,
+        "startChar": 4,
+        "endLine": 108,
+        "endChar": 5
+      },
+      "revId": "8e78d9fbf3ad5c72d956250c85e78d8956217ce0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "711f53f1_1358e6f5",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-01-13T07:58:27Z",
       "side": 1,
       "message": "Q) May I ask why this does not have the new version (argument with byte[])?",
+      "range": {
+        "startLine": 127,
+        "startChar": 4,
+        "endLine": 129,
+        "endChar": 5
+      },
+      "revId": "8e78d9fbf3ad5c72d956250c85e78d8956217ce0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "801b221b_769f6a14",
+        "filename": "core/java/android/bluetooth/BluetoothGattCallback.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1546552
+      },
+      "writtenOn": "2022-01-26T01:24:59Z",
+      "side": 1,
+      "message": "We discussed this and determined it has no functional use. If the developer is interested in writing to the characteristic, they just care whether the operation succeeded. If they want to know what the characteristic value is, then they can make a call to readCharacteristic.",
+      "parentUuid": "711f53f1_1358e6f5",
       "range": {
         "startLine": 127,
         "startChar": 4,
