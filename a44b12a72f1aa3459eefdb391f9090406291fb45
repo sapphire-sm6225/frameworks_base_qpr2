@@ -121,6 +121,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bedb563f_8439eb7f",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2105,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-01-26T18:44:33Z",
+      "side": 1,
+      "message": "I\u0027m not sure I understood what fixed means here, but in Java you can do this, afaik:\n```\nint[][] array \u003d {\n    {1, 2},\n    {1, 2, 3}\n};\narray \u003d new int[][] {\n    {1, 2, 3, 4},\n    {1, 2}\n};\n```",
+      "parentUuid": "0b6a385f_37fb5424",
+      "range": {
+        "startLine": 2105,
+        "startChar": 25,
+        "endLine": 2105,
+        "endChar": 30
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "28b82d1e_95188b79",
         "filename": "core/java/android/os/Parcel.java",
         "patchSetId": 1
@@ -204,6 +228,30 @@
       "side": 1,
       "message": "(for internal reference, please see https://docs.google.com/document/d/13pByYhPfVmP6tXLdoCuibC_3lEBDLKDTM_Rq-GqWJC0/edit#heading\u003dh.nkf74jft10pr)",
       "parentUuid": "8607a7e3_da1896cb",
+      "range": {
+        "startLine": 2106,
+        "startChar": 12,
+        "endLine": 2106,
+        "endChar": 38
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "80c962b2_7e9e53fd",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2106,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-01-26T18:44:33Z",
+      "side": 1,
+      "message": "Gotcha",
+      "parentUuid": "c41d2d7f_ade0431d",
       "range": {
         "startLine": 2106,
         "startChar": 12,
@@ -345,6 +393,30 @@
       "side": 1,
       "message": "You\u0027re right. Since we know the expected dimensions when writing/reading, the length doesn\u0027t need to be written on the wire.\n\nBut to support (AIDL) @nullable T[N][M], we might need to send a null/non-null marker anyway (e.g. 0/1). My first attempt was: (for non-null case)\n- writeInt(1) // nonnull\n- writeTypedObject(T) // N * M times\n\nBut, instead, I changed it to be consistent with normal \"array/list\" of values for the wire format: length-prefixed N elements. In this way, I could benefit from reusing the other read/write functions for the last dimension. (This was one of our goals when designing the wire format for fixed-size arrays so that byte[N] can be packed)\n\nNow, (AIDL) T[N][M] is written as follows:\n- writeInt(N)\n- writeTypedArray(T[])  // N times",
       "parentUuid": "c374ec7c_9371d8ac",
+      "range": {
+        "startLine": 2167,
+        "startChar": 12,
+        "endLine": 2167,
+        "endChar": 29
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7da22b98_038d20c3",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2167,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-01-26T18:44:33Z",
+      "side": 1,
+      "message": "From the docs I understood you wanted to mark each (innermost) object as nullable and the whole structure (outermost) as nullable, each of those don\u0027t need the intermediary dimensions to be length-prefixed, as you\u0027re doing here? Could you just ditch this writeLength() and still reuse the methods above?\n\n(I\u0027m going to mark as resolved to unblock you since I\u0027m mostly curious and not the owner of Parcel, but I\u0027d appreciate some clarification :D)",
+      "parentUuid": "16203433_96d839d7",
       "range": {
         "startLine": 2167,
         "startChar": 12,
@@ -579,6 +651,30 @@
       "side": 1,
       "message": "Class/dimensions together make a type info for (AIDL) T[M][N]. So I think that passing these is equivalent to pass Creator\u003cT\u003e for parcelable type. ;-)\n\nPractically, this helped to create an (multi-dim) array instance before reading all values.",
       "parentUuid": "b8407560_29c56bbc",
+      "range": {
+        "startLine": 4005,
+        "startChar": 57,
+        "endLine": 4005,
+        "endChar": 83
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "95ea8554_d32aeff2",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4005,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-01-26T18:44:33Z",
+      "side": 1,
+      "message": "I think it\u0027s not equivalent because the Creator\u003cT\u003e represents only the innermost type, Class\u003cT\u003e represents the entire array, so by looping until you find a non-array type gives you the number of dimentions, that together with the length on the wire gives you the (int... dimentions) parameter.\n\nHowever, from the doc you linked, I think it makes sense to check that whatever was written on the wire conforms to the AIDL specification :).",
+      "parentUuid": "9d911065_f418fc57",
       "range": {
         "startLine": 4005,
         "startChar": 57,
