@@ -193,6 +193,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9db3acdb_842ef94c",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2105,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-01-27T09:19:55Z",
+      "side": 1,
+      "message": "FWIW, I like \"fixed\" here. Alternatively you could just have writeArray() and readArray() and differentiate by the args (if varargs don\u0027t give you the signature difference you want, you could extract the first dimension as a separate parameter since you throw anyway in case dimemsions.length \u003d 0)",
+      "parentUuid": "3ff5d37e_cf52c2eb",
+      "range": {
+        "startLine": 2105,
+        "startChar": 25,
+        "endLine": 2105,
+        "endChar": 30
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "28b82d1e_95188b79",
         "filename": "core/java/android/os/Parcel.java",
         "patchSetId": 1
@@ -489,6 +513,30 @@
       "side": 1,
       "message": "yeah, you understood correctly. It helped me understand and implement this better in a recursive structure. For example,\n- write(T[a][b][c]) -\u003e writeInt(a) followed by a times of write(T[b][c]) \n- write(T[b][c]) -\u003e writeInt(b) followed by b times of write(T[c])\n- ec\n\nYou\u0027re right about that we can omit `writeInt(b)` here, but I just wanted to be consistent.",
       "parentUuid": "7da22b98_038d20c3",
+      "range": {
+        "startLine": 2167,
+        "startChar": 12,
+        "endLine": 2167,
+        "endChar": 29
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ee470d5_e0cdad84",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2167,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-01-27T09:19:55Z",
+      "side": 1,
+      "message": "Thanks for confirming",
+      "parentUuid": "d8578b68_7c779e78",
       "range": {
         "startLine": 2167,
         "startChar": 12,
