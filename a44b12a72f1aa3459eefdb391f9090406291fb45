@@ -169,6 +169,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3ff5d37e_cf52c2eb",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2105,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2022-01-27T06:04:16Z",
+      "side": 1,
+      "message": "C++ Parcel class and NDK Parcel utility use \"FixedArray\" for the same AIDL type. https://cs.android.com/search?q\u003dcase:y%20writeFixedArray\u0026sq\u003d\n\nCan we stick to the same jargon?",
+      "parentUuid": "b51e006b_5584459f",
+      "range": {
+        "startLine": 2105,
+        "startChar": 25,
+        "endLine": 2105,
+        "endChar": 30
+      },
+      "revId": "a44b12a72f1aa3459eefdb391f9090406291fb45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "28b82d1e_95188b79",
         "filename": "core/java/android/os/Parcel.java",
         "patchSetId": 1
