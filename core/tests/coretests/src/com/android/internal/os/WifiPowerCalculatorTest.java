@@ -16,7 +16,6 @@
 
 package com.android.internal.os;
 
-
 import static android.os.BatteryStats.POWER_DATA_UNAVAILABLE;
 
 import static com.google.common.truth.Truth.assertThat;
