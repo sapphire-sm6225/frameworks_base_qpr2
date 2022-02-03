@@ -1,0 +1,234 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e26a8175_0dd480ed",
+        "filename": "core/api/system-current.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 7029,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T07:06:29Z",
+      "side": 1,
+      "message": "We should either not expose these constants in this patch or expose the listener and the registration together",
+      "range": {
+        "startLine": 7024,
+        "startChar": 1,
+        "endLine": 7029,
+        "endChar": 57
+      },
+      "revId": "fde9d9a13ef57a723459cf1dd5cef8b511ea932a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82f235e0_2a78d71b",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T07:06:29Z",
+      "side": 1,
+      "message": "* Ethernet interface is absent.\n * @hide\n */\n @SystemApi(client \u003d MODULE_LIBRARIES)\n public...",
+      "range": {
+        "startLine": 84,
+        "startChar": 5,
+        "endLine": 84,
+        "endChar": 7
+      },
+      "revId": "fde9d9a13ef57a723459cf1dd5cef8b511ea932a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b335fd66_493f3d1d",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T07:06:29Z",
+      "side": 1,
+      "message": "INTERFACE_ABSENT",
+      "range": {
+        "startLine": 85,
+        "startChar": 28,
+        "endLine": 85,
+        "endChar": 32
+      },
+      "revId": "fde9d9a13ef57a723459cf1dd5cef8b511ea932a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd7a0b80_aa1924c3",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T07:06:29Z",
+      "side": 1,
+      "message": "of the",
+      "range": {
+        "startLine": 126,
+        "startChar": 92,
+        "endLine": 126,
+        "endChar": 94
+      },
+      "revId": "fde9d9a13ef57a723459cf1dd5cef8b511ea932a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76020106_e5138810",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T07:06:29Z",
+      "side": 1,
+      "message": "@InterfaceState int state",
+      "range": {
+        "startLine": 133,
+        "startChar": 60,
+        "endLine": 133,
+        "endChar": 86
+      },
+      "revId": "fde9d9a13ef57a723459cf1dd5cef8b511ea932a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43a6124e_deee0478",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T07:06:29Z",
+      "side": 1,
+      "message": "You can\u0027t just change this because it\u0027s @UnsupportedAppUsage – there exist apps that use this through reflection and you should not break them. You need to keep the old method as it is, and create a new one that\u0027s system API.",
+      "range": {
+        "startLine": 133,
+        "startChar": 13,
+        "endLine": 133,
+        "endChar": 36
+      },
+      "revId": "fde9d9a13ef57a723459cf1dd5cef8b511ea932a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc408776_68007672",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T07:06:29Z",
+      "side": 1,
+      "message": "Javadoc should have a first one-line summary (which must fit on one line) then a blank line and then the detailed description. Suggested wording :\n\n * Listen to changes in the state of Ethernet interfaces.\n *\n * Adds a listener to receive notification for any state change of all existing Ethernet\n * interfaces.\n * \u003cp\u003e{@link Listener#onInterfaceStateChanged} will be triggered immediately for all\n * existing interfaces upon adding a listener. The same method will be called on the\n * listener every time any of the interface changes state. In particular, if an\n * interface is removed, it will be called with INTERFACE_ABSENT state.\n * \u003cp\u003eUse removeListener with the same object to stop listening.\n *\n * @param executor Executor to run callbacks on.\n * @param listener A {@link Listener} to add.\n */",
+      "range": {
+        "startLine": 238,
+        "startChar": 5,
+        "endLine": 238,
+        "endChar": 6
+      },
+      "revId": "fde9d9a13ef57a723459cf1dd5cef8b511ea932a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "589d6c7a_4eb1a7a6",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T07:06:29Z",
+      "side": 1,
+      "message": "Also expose removeListener",
+      "range": {
+        "startLine": 249,
+        "startChar": 16,
+        "endLine": 249,
+        "endChar": 19
+      },
+      "revId": "fde9d9a13ef57a723459cf1dd5cef8b511ea932a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1175ee32_3d4a52d0",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T07:06:29Z",
+      "side": 1,
+      "message": "@RequiresPermission(ACCESS_NETWORK_STATE)",
+      "range": {
+        "startLine": 249,
+        "startChar": 16,
+        "endLine": 249,
+        "endChar": 27
+      },
+      "revId": "fde9d9a13ef57a723459cf1dd5cef8b511ea932a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9dff2111_98a4e337",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/IEthernetServiceListener.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-02-03T07:06:29Z",
+      "side": 1,
+      "message": "rename appropriately",
+      "range": {
+        "startLine": 24,
+        "startChar": 51,
+        "endLine": 24,
+        "endChar": 61
+      },
+      "revId": "fde9d9a13ef57a723459cf1dd5cef8b511ea932a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
