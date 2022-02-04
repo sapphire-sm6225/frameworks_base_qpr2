@@ -64,6 +64,31 @@ java_library {
     ],
 }
 
+java_library {
+    name: "services.net-module-bluetooth",
+    srcs: [
+        ":net-utils-services-common-srcs",
+    ],
+    sdk_version: "module_current",
+    min_sdk_version: "30",
+    libs: [
+        "framework-annotations-lib",
+        "unsupportedappusage",
+        "framework-connectivity",
+        "modules-utils-build_system",
+    ],
+    static_libs: [
+        "netd_aidl_interface-V3-java",
+        "networkstack-client",
+    ],
+    apex_available: [
+        "com.android.bluetooth",
+    ],
+    visibility: [
+        "//packages/modules/Bluetooth/android/app",
+    ],
+}
+
 filegroup {
     name: "services-tethering-shared-srcs",
     srcs: [
