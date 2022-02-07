@@ -35,6 +35,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "36656d13_7844ee94",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003768
+      },
+      "writtenOn": "2022-02-07T09:10:06Z",
+      "side": 1,
+      "message": "@rickywai, \nThanks to help submit this, and if necessary, we can continue to improve it a little bit as discussed within another CL: https://android-review.googlesource.com/c/platform/frameworks/base/+/1964911.",
+      "revId": "ed36545f40aff14945ceabe6132b0939f5efdc2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5b7bdabb_ae5784d7",
