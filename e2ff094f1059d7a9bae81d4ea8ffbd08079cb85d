@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "511a6193_032d8b57",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-02-09T15:51:26Z",
+      "side": 1,
+      "message": "I\u0027m not sure \"Untyped\" is the best description now that we made them typed? I\u0027m not sure what was the original intention but \"Homogeneous\" comes to mind. \n\nSteven, any suggestions?",
+      "range": {
+        "startLine": 201,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 14
+      },
+      "revId": "e2ff094f1059d7a9bae81d4ea8ffbd08079cb85d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
