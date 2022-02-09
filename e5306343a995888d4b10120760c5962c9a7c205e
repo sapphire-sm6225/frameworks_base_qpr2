@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "6239c73d_7c594de0",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-02-09T15:10:55Z",
+      "side": 1,
+      "message": "Yes, it\u0027s necessary. This method needs to be in the API surface. If there was no @SystemApi here, then this method would be the same as onAvailabilityChanged, and as we can see in that CL, that doesn\u0027t appear in module-lib-current.txt.",
+      "parentUuid": "97e78620_2ca22f9e",
+      "range": {
+        "startLine": 157,
+        "startChar": 8,
+        "endLine": 157,
+        "endChar": 45
+      },
+      "revId": "e5306343a995888d4b10120760c5962c9a7c205e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "1fa991d4_5bbdac00",
         "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
         "patchSetId": 3
@@ -37,6 +61,30 @@
       "writtenOn": "2022-02-09T13:06:09Z",
       "side": 1,
       "message": "So I guess we\u0027re dropping the SAM conversion... I guess it can\u0027t be helped, unless we decide to call both methods in all call sites.\n\nOr, maybe the following trick might work :\n\n  @SystemApi(client \u003d MODULE_LIBRARIES)\n  public interface EthernetStateListener {\n    void onInterfaceStateChanged(...);\n  }\n\n  @hide\n  @UnsupportedAppUsage(...)\n  public interface Listener extends EthernetStateListener {\n    default void onAvailabilityChanged\n    default void onInterfaceStateChanged(...) { onAvailabilityChanged(); }\n  }\n\nThat would mean we can\u0027t use EthernetManager.Listener as a name, but maybe that\u0027s fine.",
+      "range": {
+        "startLine": 158,
+        "startChar": 8,
+        "endLine": 158,
+        "endChar": 15
+      },
+      "revId": "e5306343a995888d4b10120760c5962c9a7c205e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ffbf3962_2a5ca574",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-02-09T15:10:55Z",
+      "side": 1,
+      "message": "Done, I think.",
+      "parentUuid": "1fa991d4_5bbdac00",
       "range": {
         "startLine": 158,
         "startChar": 8,
