@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "de2ec014_d469d7fd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1407086
+      },
+      "writtenOn": "2022-02-09T19:12:46Z",
+      "side": 1,
+      "message": "First line of the CL description should be short. More details can be added in the body of the CL description.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 237
+      },
+      "revId": "fe67e510939961e3744a212e05144c4407928497",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c517f564_32e2f327",
         "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
         "patchSetId": 1
