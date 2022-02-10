@@ -16,6 +16,23 @@
       "message": "LGTM, identical to internal.",
       "revId": "571e216af524b7dcdda0aa1962d9f646e4775a06",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "632ac495_6f0a6cdb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-02-10T00:29:34Z",
+      "side": 1,
+      "message": "Identical to ag/16713581 merged internally.",
+      "revId": "571e216af524b7dcdda0aa1962d9f646e4775a06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
