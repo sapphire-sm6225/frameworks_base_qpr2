@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6fb5e61a_5242a871",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2022-02-10T09:23:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "de2ec014_d469d7fd",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 237
+      },
+      "revId": "fe67e510939961e3744a212e05144c4407928497",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c517f564_32e2f327",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-02-09T19:11:51Z",
       "side": 1,
       "message": "If this is a boolean, can you end the name with \"_bool\"?",
+      "range": {
+        "startLine": 3757,
+        "startChar": 13,
+        "endLine": 3757,
+        "endChar": 54
+      },
+      "revId": "fe67e510939961e3744a212e05144c4407928497",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "441f54f4_4b0e1d9e",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3757,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2022-02-10T09:23:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c517f564_32e2f327",
       "range": {
         "startLine": 3757,
         "startChar": 13,
