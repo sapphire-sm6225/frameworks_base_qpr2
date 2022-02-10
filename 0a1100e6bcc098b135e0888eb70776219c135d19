@@ -51,6 +51,24 @@
       "message": "https://source.android.com/devices/architecture/sysprops-apis",
       "revId": "0a1100e6bcc098b135e0888eb70776219c135d19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7384914d_334ddf2c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-02-10T17:22:18Z",
+      "side": 1,
+      "message": "Is it worth diverging here from how other build properties are setup? I feel like consistency for all ro.build.version is more important.\n\nEspecially since they are configured in make, and not sysprop_library",
+      "parentUuid": "c8a43848_e2b9e592",
+      "revId": "0a1100e6bcc098b135e0888eb70776219c135d19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
