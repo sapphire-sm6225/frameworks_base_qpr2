@@ -22,6 +22,30 @@
       },
       "revId": "e2ff094f1059d7a9bae81d4ea8ffbd08079cb85d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "304bd3be_dae05fb0",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-02-10T01:37:10Z",
+      "side": 1,
+      "message": "I think we should mention both variants and why the new variants exist, if possible.\n\nreadArray/etc... are \"untyped\", in that you could read an array of Parcelable (untyped wrt subclasses of Parcelable), right? I think that was the intention, but maybe \"Parcelable Containers\"\n\nPerhaps a structure like:\n\n    # Parcelable containers\n    existing docs\n    # Restricted/specific/subclass parcelable containers\n    talk about Class variants",
+      "parentUuid": "511a6193_032d8b57",
+      "range": {
+        "startLine": 201,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 14
+      },
+      "revId": "e2ff094f1059d7a9bae81d4ea8ffbd08079cb85d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
