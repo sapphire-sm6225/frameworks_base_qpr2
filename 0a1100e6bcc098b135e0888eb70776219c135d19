@@ -16,6 +16,24 @@
       "message": "Can you define a sysprop file for this?",
       "revId": "0a1100e6bcc098b135e0888eb70776219c135d19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e813f1f_6f592d04",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-02-10T17:17:11Z",
+      "side": 1,
+      "message": "Any pointers? I know almost nothing about sysprops and was just following ro.build.version.all_codenames setup for the most part.",
+      "parentUuid": "3518848e_138a125d",
+      "revId": "0a1100e6bcc098b135e0888eb70776219c135d19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
