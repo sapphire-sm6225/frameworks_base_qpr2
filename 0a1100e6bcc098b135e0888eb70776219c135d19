@@ -87,6 +87,24 @@
       "parentUuid": "7384914d_334ddf2c",
       "revId": "0a1100e6bcc098b135e0888eb70776219c135d19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa771c25_9947f1a0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2022-02-11T13:35:07Z",
+      "side": 1,
+      "message": "I have slight objections as I don\u0027t _really_ see the benefit of consistency here. We should ideally move all existing sysprops over to this but just nobody has time to do it at the moment. In general, blocking minor improvements on major overhauls just makes it significantly harder to make progress since we keep adding more work for ourselves down the road.\n\nThat being said, I don\u0027t have strong objections, so if you still feel strongly, feel free to submit :)",
+      "parentUuid": "1e125b43_04f12cb2",
+      "revId": "0a1100e6bcc098b135e0888eb70776219c135d19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
