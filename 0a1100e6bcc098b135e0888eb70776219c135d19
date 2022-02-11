@@ -69,6 +69,24 @@
       "parentUuid": "c8a43848_e2b9e592",
       "revId": "0a1100e6bcc098b135e0888eb70776219c135d19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e125b43_04f12cb2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-02-11T13:28:40Z",
+      "side": 1,
+      "message": "I think at this point I have a strong preference to keep it consistent with other ro.build.version properties. Unless you have strong objections? :-)",
+      "parentUuid": "7384914d_334ddf2c",
+      "revId": "0a1100e6bcc098b135e0888eb70776219c135d19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
