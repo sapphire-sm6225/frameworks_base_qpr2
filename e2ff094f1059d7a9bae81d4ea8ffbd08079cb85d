@@ -46,6 +46,30 @@
       },
       "revId": "e2ff094f1059d7a9bae81d4ea8ffbd08079cb85d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54c36282_eed5bd70",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1871820
+      },
+      "writtenOn": "2022-02-11T15:59:57Z",
+      "side": 1,
+      "message": "I think we have deprecated all untyped read APIs (exclude readArray(@Nullable ClassLoader loader))\n\nThen we did not do anything with untyped write APIs. If we are leaving the old documents, would it be okay that it includes deprecated ones?",
+      "parentUuid": "304bd3be_dae05fb0",
+      "range": {
+        "startLine": 201,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 14
+      },
+      "revId": "e2ff094f1059d7a9bae81d4ea8ffbd08079cb85d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
