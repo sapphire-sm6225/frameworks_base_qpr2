@@ -94,6 +94,30 @@
       },
       "revId": "e2ff094f1059d7a9bae81d4ea8ffbd08079cb85d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39e9b03d_e1f7f4d5",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-02-11T16:27:36Z",
+      "side": 1,
+      "message": "Yeah, good point. We should still mention the old ones, if only because the new ones aren\u0027t present in old versions (and devs always look up the latest docs).\n\nSo, I think s/Untyped/Parcelable/ makes sense.\n\nI think instead of a new subsection though, we could just put another paragraph below mentioning the new ones and the reason for them (since after renaming to parcelable containers they fit there too).",
+      "parentUuid": "e30990cf_fe762671",
+      "range": {
+        "startLine": 201,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 14
+      },
+      "revId": "e2ff094f1059d7a9bae81d4ea8ffbd08079cb85d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
