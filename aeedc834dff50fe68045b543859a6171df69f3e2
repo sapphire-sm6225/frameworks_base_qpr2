@@ -39,6 +39,30 @@
       },
       "revId": "aeedc834dff50fe68045b543859a6171df69f3e2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ace71da9_d8c0dec6",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-02-11T03:18:14Z",
+      "side": 1,
+      "message": "Ack. Can\u0027t fix in this CL though because it\u0027s already merged internally. Will follow up.",
+      "parentUuid": "52f48539_2f9da7ac",
+      "range": {
+        "startLine": 149,
+        "startChar": 51,
+        "endLine": 149,
+        "endChar": 54
+      },
+      "revId": "aeedc834dff50fe68045b543859a6171df69f3e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
