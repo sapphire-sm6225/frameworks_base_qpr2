@@ -105,6 +105,24 @@
       "parentUuid": "1e125b43_04f12cb2",
       "revId": "0a1100e6bcc098b135e0888eb70776219c135d19",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1632bdf_89fdfda8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-02-11T13:40:53Z",
+      "side": 1,
+      "message": "Agreed on that in general, but.. \"I just want to add a small new sysprop\".. :D Especially given the time constraints :-(\n\nBut on a bit more serious note, there is a lot of utility and version defining code in build/make/. Changing that to work with new and shiny should be a thought-through process - and not jsut random android dev (me) doing something in that space.\n\nI do need CR+2 though..",
+      "parentUuid": "fa771c25_9947f1a0",
+      "revId": "0a1100e6bcc098b135e0888eb70776219c135d19",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
