@@ -70,6 +70,30 @@
       },
       "revId": "44904aa7fc2692d3432ef260f565bc412797894f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8065a6f1_3982b784",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3752,
+      "author": {
+        "id": 1887455
+      },
+      "writtenOn": "2022-02-11T16:50:29Z",
+      "side": 1,
+      "message": "I did make changes but there is an issue in gerrit edit and publish. Publish is failing. Sorry for not verifying. I will push changes from my workspace.",
+      "parentUuid": "0000d85d_582fd7f3",
+      "range": {
+        "startLine": 3752,
+        "startChar": 43,
+        "endLine": 3752,
+        "endChar": 69
+      },
+      "revId": "44904aa7fc2692d3432ef260f565bc412797894f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
