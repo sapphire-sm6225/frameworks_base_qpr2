@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f0bcec6e_2df7871a",
+        "filename": "core/java/android/service/autofill/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1381976
+      },
+      "writtenOn": "2022-02-14T03:58:51Z",
+      "side": 1,
+      "message": "Do we need change \"services/autofill/OWNERS\" to include the same (/core/java/android/view/autofill/OWNERS)? (like what you do in \"core/java/android/view/inputmethod/OWNERS\")",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 47
+      },
+      "revId": "53ad693079ac98399452587e3202c653a6df64db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
