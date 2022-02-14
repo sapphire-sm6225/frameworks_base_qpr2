@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aade78bb_55608c90",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1632811
+      },
+      "writtenOn": "2022-02-14T06:11:05Z",
+      "side": 1,
+      "message": "Thank you!",
+      "revId": "8eb7d4c099e1c692253df6b6d2fd2d985cbc5b82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3239b158_c46f83dc",
+        "filename": "core/java/android/service/voice/OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1632811
+      },
+      "writtenOn": "2022-02-14T06:11:05Z",
+      "side": 1,
+      "message": "this can point to the assist file",
+      "revId": "8eb7d4c099e1c692253df6b6d2fd2d985cbc5b82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84d783f4_a39712ed",
+        "filename": "core/java/android/view/textclassifier/logging/OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1632811
+      },
+      "writtenOn": "2022-02-14T06:11:05Z",
+      "side": 1,
+      "message": "not sure this file is needed. Isn\u0027t the parent dir enough?",
+      "revId": "8eb7d4c099e1c692253df6b6d2fd2d985cbc5b82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
