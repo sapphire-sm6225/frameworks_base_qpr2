@@ -16,6 +16,23 @@
       "message": "I would like invite you to review this change, thank you!\n",
       "revId": "165c2b0a6a116496fb5cac14a3581298cbe5a350",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65a5bd7c_465d1a69",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1932615
+      },
+      "writtenOn": "2022-02-15T02:33:53Z",
+      "side": 1,
+      "message": "I would like invite you to review this change, thank you!",
+      "revId": "165c2b0a6a116496fb5cac14a3581298cbe5a350",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
