@@ -431,6 +431,16 @@ public class AudioSystem
                 return "AUDIO_FORMAT_APTX_TWSP";
             case /* AUDIO_FORMAT_LC3             */ 0x2B000000:
                 return "AUDIO_FORMAT_LC3";
+<<<<<<< PATCH SET (f4e0d3 Audio: Add ENCODING_DTS_HD_MA, ENCODING_DTS_UHD_P2)
+            case /* AUDIO_FORMAT_DTS_UHD         */ 0x2E000000:
+                return "AUDIO_FORMAT_DTS_UHD";
+            case /* AUDIO_FORMAT_DRA             */ 0x2F000000:
+                return "AUDIO_FORMAT_DRA";
+            case /* AUDIO_FORMAT_DTS_HD_MA       */ 0x30000000:
+                return "AUDIO_FORMAT_DTS_HD_MA";
+            case /* AUDIO_FORMAT_DTS_UHD_P2      */ 0x31000000:
+                return "AUDIO_FORMAT_DTS_UHD_P2";
+=======
             case /* AUDIO_FORMAT_MPEGH           */ 0x2C000000:
                 return "AUDIO_FORMAT_MPEGH";
             case /* AUDIO_FORMAT_IEC60958        */ 0x2D000000:
@@ -443,6 +453,7 @@ public class AudioSystem
                 return "AUDIO_FORMAT_APTX_ADAPTIVE_QLEA";
             case /* AUDIO_FORMAT_APTX_ADAPTIVE_R4   */ 0x31000000:
                 return "AUDIO_FORMAT_APTX_ADAPTIVE_R4";
+>>>>>>> BASE      (487218 Merge changes from topic "fix-b-255477173-aptx-formats")
 
             /* Aliases */
             case /* AUDIO_FORMAT_PCM_16_BIT        */ 0x1:
@@ -515,6 +526,8 @@ public class AudioSystem
                 return "AUDIO_FORMAT_MAT_2_0"; // (MAT | MAT_SUB_2_0)
             case /* AUDIO_FORMAT_MAT_2_1           */ 0x24000003:
                 return "AUDIO_FORMAT_MAT_2_1"; // (MAT | MAT_SUB_2_1)
+<<<<<<< PATCH SET (f4e0d3 Audio: Add ENCODING_DTS_HD_MA, ENCODING_DTS_UHD_P2)
+=======
             case /* AUDIO_FORMAT_MPEGH_SUB_BL_L3   */ 0x2C000013:
                 return "AUDIO_FORMAT_MPEGH_SUB_BL_L3";
             case /* AUDIO_FORMAT_MPEGH_SUB_BL_L4   */ 0x2C000014:
@@ -523,6 +536,7 @@ public class AudioSystem
                 return "AUDIO_FORMAT_MPEGH_SUB_LC_L3";
             case /* AUDIO_FORMAT_MPEGH_SUB_LC_L4   */ 0x2C000024:
                 return "AUDIO_FORMAT_MPEGH_SUB_LC_L4";
+>>>>>>> BASE      (487218 Merge changes from topic "fix-b-255477173-aptx-formats")
             default:
                 return "AUDIO_FORMAT_(" + audioFormat + ")";
         }
