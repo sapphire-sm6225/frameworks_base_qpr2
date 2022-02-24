@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "180ee3cb_e2568f90",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 1133744
+      },
+      "writtenOn": "2022-02-24T11:05:05Z",
+      "side": 1,
+      "message": "```\nThese methods replace methods for reading containers of arbitrary types from previous section starting from Android {@link Build.VERSION_CODES#TIRAMISU} (the pairing writing methods are still the same from previous section).\n```\n\nOr something like that.",
+      "range": {
+        "startLine": 217,
+        "startChar": 79,
+        "endLine": 217,
+        "endChar": 80
+      },
+      "revId": "d69ed2c5f4353bef327c55d7911313fed9b82da4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
