@@ -4640,7 +4640,7 @@ final class ActivityRecord extends WindowToken implements WindowManagerService.A
             if (visible) {
                 displayContent.mOpeningApps.add(this);
                 mEnteringAnimation = true;
-            } else if (mVisible) {
+            } else {
                 displayContent.mClosingApps.add(this);
                 mEnteringAnimation = false;
             }
