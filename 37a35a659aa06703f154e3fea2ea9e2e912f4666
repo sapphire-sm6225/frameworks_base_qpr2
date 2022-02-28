@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f55bc9b8_a1145ee4",
+        "filename": "libs/hwui/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1396566
+      },
+      "writtenOn": "2022-02-28T21:18:39Z",
+      "side": 1,
+      "message": "nit: use spaces instead of tab",
+      "revId": "37a35a659aa06703f154e3fea2ea9e2e912f4666",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
