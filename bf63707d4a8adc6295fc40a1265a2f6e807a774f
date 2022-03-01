@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7fb19d5_070278a3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1746367
+      },
+      "writtenOn": "2022-03-01T03:46:52Z",
+      "side": 1,
+      "message": "Dear Santos,\n\nplease review this change, thanks!",
+      "revId": "bf63707d4a8adc6295fc40a1265a2f6e807a774f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
