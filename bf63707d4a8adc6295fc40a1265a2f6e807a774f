@@ -16,6 +16,23 @@
       "message": "Dear Santos,\n\nplease review this change, thanks!",
       "revId": "bf63707d4a8adc6295fc40a1265a2f6e807a774f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6dfdbaf_b8b1b1b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1746367
+      },
+      "writtenOn": "2022-03-02T03:11:19Z",
+      "side": 1,
+      "message": "Hello everyone,\n\nCould you help me review this change? Many thanks.",
+      "revId": "bf63707d4a8adc6295fc40a1265a2f6e807a774f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
