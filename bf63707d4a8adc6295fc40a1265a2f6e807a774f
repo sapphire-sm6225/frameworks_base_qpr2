@@ -33,6 +33,23 @@
       "message": "Hello everyone,\n\nCould you help me review this change? Many thanks.",
       "revId": "bf63707d4a8adc6295fc40a1265a2f6e807a774f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0a22bb9f_26a20176",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1746367
+      },
+      "writtenOn": "2022-03-04T02:34:25Z",
+      "side": 1,
+      "message": "My dear fellows, any update?",
+      "revId": "bf63707d4a8adc6295fc40a1265a2f6e807a774f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
