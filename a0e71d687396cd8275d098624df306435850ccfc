@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3df8b9d_642ca7ae",
+        "filename": "services/core/java/com/android/server/pm/PackageInstallerSession.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3465,
+      "author": {
+        "id": 1566802
+      },
+      "writtenOn": "2022-03-10T02:23:54Z",
+      "side": 0,
+      "message": "Wrong indentation.",
+      "range": {
+        "startLine": 3465,
+        "startChar": 12,
+        "endLine": 3465,
+        "endChar": 33
+      },
+      "revId": "a0e71d687396cd8275d098624df306435850ccfc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
