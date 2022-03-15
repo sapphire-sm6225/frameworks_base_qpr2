@@ -145,12 +145,18 @@ public:
         char canonicalPath[PATH_MAX];
         if (realpath(rawPath, canonicalPath) == NULL) {
             ALOGE("mountObb failed to resolve path %s: %s", rawPath, strerror(errno));
+            if (func) {
+                func(rawPath, AOBB_STATE_ERROR_COULD_NOT_MOUNT, data);
+            }
             return;
         }
 
         sp<ObbInfo> obbInfo = getObbInfo(canonicalPath);
         if (obbInfo == nullptr) {
             ALOGE("Couldn't get obb info for %s: %s", canonicalPath, strerror(errno));
+            if (func) {
+                func(canonicalPath, AOBB_STATE_ERROR_COULD_NOT_MOUNT, data);
+            }
             return;
         }
 
@@ -206,6 +212,9 @@ void AStorageManager_mountObb(AStorageManager* mgr, const char* filename, const 
         AStorageManager_obbCallbackFunc cb, void* data) {
     if (key != nullptr && key[0] != '\0') {
         ALOGE("mounting encrypted OBBs is no longer supported");
+        if (cb) {
+            cb(filename, AOBB_STATE_ERROR_COULD_NOT_MOUNT, data);
+        }
         return;
     }
     mgr->mountObb(filename, cb, data);
