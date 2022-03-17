@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "50351c68_a83b3df5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 35
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1146169
+      },
+      "writtenOn": "2022-03-17T19:55:03Z",
+      "side": 1,
+      "message": "Okay this is a more significant rework. Now that AOSP has been updated with a lot of refactorings, this CL is just going to look very different in principle. First off, we have the OperatorNameViewController, which removes the Dependency.get() call, and also allows us to remove a bunch of business logic that sits in OperatorNameView.\n\nThis will _still_ fail presubmit until I can get something merged internally that handles the merge conflicts with internal branches. But I would be extremely grateful if you could look at this patch and verify that it still does what you want it to do",
+      "revId": "9ba063963b393019459ea879e54a75bd2f669812",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
