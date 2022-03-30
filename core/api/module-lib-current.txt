@@ -347,12 +347,15 @@ package android.os {
     field public static final int VPN_UID = 1016; // 0x3f8
   }
 
+<<<<<<< PATCH SET (1b4192 Allow priv apps to use VINTF services.)
+=======
   public final class ServiceManager {
     method @NonNull public static String[] getDeclaredInstances(@NonNull String);
     method public static boolean isDeclared(@NonNull String);
     method @Nullable public static android.os.IBinder waitForDeclaredService(@NonNull String);
   }
 
+>>>>>>> BASE      (94f5f4 Merge "Call PermissionEnforcer helper methods")
   public class StatsServiceManager {
     method @NonNull public android.os.StatsServiceManager.ServiceRegisterer getStatsCompanionServiceRegisterer();
     method @NonNull public android.os.StatsServiceManager.ServiceRegisterer getStatsManagerServiceRegisterer();
