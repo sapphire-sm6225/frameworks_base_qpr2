@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "14086c2e_2212535f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-03-30T21:26:10Z",
+      "side": 1,
+      "message": "done, thanks!",
+      "parentUuid": "76f3aed8_e1a426f5",
+      "range": {
+        "startLine": 14,
+        "startChar": 171,
+        "endLine": 15,
+        "endChar": 54
+      },
+      "revId": "b8e6ed28453d390ea5589bf2f0cf0d321e2f70f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "99098c3b_591f2b93",
@@ -61,6 +85,30 @@
       "writtenOn": "2022-03-30T03:59:12Z",
       "side": 1,
       "message": "typo",
+      "range": {
+        "startLine": 40,
+        "startChar": 37,
+        "endLine": 40,
+        "endChar": 52
+      },
+      "revId": "b8e6ed28453d390ea5589bf2f0cf0d321e2f70f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72f9407d_22bcc399",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-03-30T21:26:10Z",
+      "side": 1,
+      "message": "thanks :)",
+      "parentUuid": "99098c3b_591f2b93",
       "range": {
         "startLine": 40,
         "startChar": 37,
