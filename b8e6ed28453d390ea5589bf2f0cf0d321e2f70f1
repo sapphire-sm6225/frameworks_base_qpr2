@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "483c20a9_61759998",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-03-30T02:43:05Z",
+      "side": 1,
+      "message": "Makoto/Jiyong - I think this error is wrong. Any idea?",
+      "range": {
+        "startLine": 14,
+        "startChar": 171,
+        "endLine": 15,
+        "endChar": 54
+      },
+      "revId": "b8e6ed28453d390ea5589bf2f0cf0d321e2f70f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
