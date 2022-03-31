@@ -22,6 +22,30 @@
       },
       "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2bb13cd0_13ea9b55",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2022-03-31T00:49:06Z",
+      "side": 1,
+      "message": "Yes, that something seems to be GtsGmsCoreUpdateEngineTestApp, though there could be more.\n\nThat module has `LOCAL_JAVA_LIBRARIES :\u003d framework` and `LOCAL_SDK_VERSION :\u003d system_current`. I guess it had access to getService via `framework` where all symbols are in. That\u0027s more or less expected (though not desirable) because framework.jar would have been before the stub library in the classpath. I wonder how this change make that to stop working.",
+      "parentUuid": "1c1ea9b9_1d78ba1e",
+      "range": {
+        "startLine": 141,
+        "startChar": 26,
+        "endLine": 141,
+        "endChar": 36
+      },
+      "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
