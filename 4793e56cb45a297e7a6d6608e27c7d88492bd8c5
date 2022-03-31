@@ -46,6 +46,30 @@
       },
       "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ca3bd6d2_30f3ea28",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-03-31T00:53:56Z",
+      "side": 1,
+      "message": "Right - there is definitely another bug here. If it\u0027s not a KI, not sure I can get this change in T (late late), but I will file for this bad interaction.",
+      "parentUuid": "2bb13cd0_13ea9b55",
+      "range": {
+        "startLine": 141,
+        "startChar": 26,
+        "endLine": 141,
+        "endChar": 36
+      },
+      "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
