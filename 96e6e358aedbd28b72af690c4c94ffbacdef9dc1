@@ -86,6 +86,24 @@
       "parentUuid": "1354731c_1bd4064d",
       "revId": "96e6e358aedbd28b72af690c4c94ffbacdef9dc1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a54f4015_c0587b97",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1141163
+      },
+      "writtenOn": "2022-04-01T06:41:20Z",
+      "side": 1,
+      "message": "Yes, a buganizer with the following details would be helpful\n\n1) What is the issue ?\n2) How to reproduce ?\n3) What is the user impact ?\n4) What is the solution and how it addresses the issue\n5) Tests performed on the device",
+      "parentUuid": "1d79ad5c_c495c087",
+      "revId": "96e6e358aedbd28b72af690c4c94ffbacdef9dc1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
