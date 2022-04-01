@@ -68,6 +68,24 @@
       "message": "Is there a bug for this ?",
       "revId": "96e6e358aedbd28b72af690c4c94ffbacdef9dc1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d79ad5c_c495c087",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1501806
+      },
+      "writtenOn": "2022-04-01T01:37:58Z",
+      "side": 1,
+      "message": "No, there isn\u0027t it. But it\u0027s for the other tags - 0x81, 0x82 of UCS2 format.\nWe have used this solution, I pushed this patch for contributioning to AOSP code.\n\nDo you mean issue tracker bug should be needed for this patch?",
+      "parentUuid": "1354731c_1bd4064d",
+      "revId": "96e6e358aedbd28b72af690c4c94ffbacdef9dc1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
