@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "aed7bdcc_02e7658f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2022-04-06T18:38:48Z",
+      "side": 1,
+      "message": "Oh wait, just realized you\u0027re adding APIs.\n\nDoesn\u0027t aosp/master still automerge to goog/tm*? If so, the API is frozen there, so you can\u0027t change APIs here. ",
+      "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1c1ea9b9_1d78ba1e",
