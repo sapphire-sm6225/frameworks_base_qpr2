@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b1fa7d9_bb378b8e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1289143
+      },
+      "writtenOn": "2022-04-07T16:12:17Z",
+      "side": 1,
+      "message": "Thanks for the feedback Lorenzo. I will do the suggested modifications and address the comments once the new patchset is uploaded",
+      "parentUuid": "ab2fd707_03e78aa5",
+      "revId": "5a6fc1c2aa33611d7752f63286b643cf6aa67d1c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "39d810d8_9f4c7e7d",
