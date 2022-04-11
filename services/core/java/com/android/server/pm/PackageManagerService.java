@@ -13211,7 +13211,7 @@ public class PackageManagerService extends IPackageManager.Stub
     }
 
     @Override
-    public void dumpProfiles(String packageName) {
+    public void dumpProfiles(String packageName, boolean dumpClassesAndMethods) {
         /* Only the shell, root, or the app user should be able to dump profiles. */
         final int callingUid = Binder.getCallingUid();
         final String[] callerPackageNames = getPackagesForUid(callingUid);
@@ -13231,7 +13231,7 @@ public class PackageManagerService extends IPackageManager.Stub
 
         synchronized (mInstallLock) {
             Trace.traceBegin(TRACE_TAG_PACKAGE_MANAGER, "dump profiles");
-            mArtManagerService.dumpProfiles(pkg);
+            mArtManagerService.dumpProfiles(pkg, dumpClassesAndMethods);
             Trace.traceEnd(TRACE_TAG_PACKAGE_MANAGER);
         }
     }
