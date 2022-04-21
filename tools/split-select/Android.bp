@@ -91,7 +91,7 @@ cc_library_host_static {
 cc_test_host {
     name: "libsplit-select_tests",
     defaults: ["split-select_defaults"],
-
+    isolated: false,
     srcs: [
         "Grouper_test.cpp",
         "Rule_test.cpp",

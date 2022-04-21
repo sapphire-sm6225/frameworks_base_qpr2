@@ -124,6 +124,7 @@ cc_binary_host {
 cc_test_host {
     name: "libaapt_tests",
     defaults: ["aapt_defaults"],
+    isolated: false,
     srcs: [
         "tests/AaptConfig_test.cpp",
         "tests/AaptGroupEntry_test.cpp",
