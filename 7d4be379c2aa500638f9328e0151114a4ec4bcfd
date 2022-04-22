@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed8af20e_f0fcb640",
+        "filename": "core/java/android/net/VpnProfileState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-04-22T12:38:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5f75e885_df83fc0e",
+      "range": {
+        "startLine": 186,
+        "startChar": 8,
+        "endLine": 190,
+        "endChar": 20
+      },
+      "revId": "7d4be379c2aa500638f9328e0151114a4ec4bcfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d0d2f092_f048b5d1",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-04-22T05:39:34Z",
       "side": 1,
       "message": "Best practice is to use Objects.hash; we should never have to generate prime numbers by ourselves anymore :) \n\nObjects.hash(getState(), getSessionId(), isAlwaysOn(), isLockdownEnabled());\n\nThis is both easier to read, maintain and it has the nice property of calling hashcode on other objects, or building a hashcode for each primitive, including booleans for you.",
+      "range": {
+        "startLine": 195,
+        "startChar": 15,
+        "endLine": 198,
+        "endChar": 49
+      },
+      "revId": "7d4be379c2aa500638f9328e0151114a4ec4bcfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "610734bc_a4f080ba",
+        "filename": "core/java/android/net/VpnProfileState.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-04-22T12:38:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0d2f092_f048b5d1",
       "range": {
         "startLine": 195,
         "startChar": 15,
