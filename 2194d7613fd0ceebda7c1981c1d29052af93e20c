@@ -16,6 +16,29 @@
       "message": "much nicer :) thanks!",
       "revId": "2194d7613fd0ceebda7c1981c1d29052af93e20c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4fd28a9_cc918e27",
+        "filename": "core/java/android/net/VpnProfileState.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-04-23T02:44:47Z",
+      "side": 1,
+      "message": "Optional: Objects.equals is probably more idomatic Java here, and it works just as well. This TextUtils method is primarily for CharSequence(s), and is Android specific\n\nOptional, if you\u0027re rev\u0027ing other things, feel free to do this as well, but no requirement to do so.",
+      "range": {
+        "startLine": 187,
+        "startChar": 19,
+        "endLine": 187,
+        "endChar": 28
+      },
+      "revId": "2194d7613fd0ceebda7c1981c1d29052af93e20c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
