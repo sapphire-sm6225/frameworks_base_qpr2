@@ -35,6 +35,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b34373d8_69501698",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-04-23T01:47:22Z",
+      "side": 1,
+      "message": "For Android U (?)",
+      "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1c1ea9b9_1d78ba1e",
@@ -120,6 +137,30 @@
       "side": 1,
       "message": "-\u003e b/227528906",
       "parentUuid": "ca3bd6d2_30f3ea28",
+      "range": {
+        "startLine": 141,
+        "startChar": 26,
+        "endLine": 141,
+        "endChar": 36
+      },
+      "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e685945_51e56236",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-04-23T01:47:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d074a298_eec6e3a9",
       "range": {
         "startLine": 141,
         "startChar": 26,
