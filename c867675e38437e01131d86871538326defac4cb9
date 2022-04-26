@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5db3bf8e_176e06a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-04-26T02:19:19Z",
+      "side": 1,
+      "message": "Code LGTM, but it would be nice to have CTS tests for this. I suppose equals() will be drive-by tested by the VpnManager events tests but it would be good to have a more specific test to ensure that equals() covers all the members. Also, those tests will use shims.\n\nMaybe we can put CTS tests for this class in cts/tests/net?",
+      "revId": "c867675e38437e01131d86871538326defac4cb9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
