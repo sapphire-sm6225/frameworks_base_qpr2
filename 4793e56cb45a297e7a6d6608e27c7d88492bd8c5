@@ -224,6 +224,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "97b26df2_9091e205",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-04-27T00:18:58Z",
+      "side": 1,
+      "message": "There is an SELinux check, though if there wasn\u0027t, the existence of the API wouldn\u0027t change anything, right? it would have already been an issue?",
+      "parentUuid": "acc7f46e_67df50db",
+      "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fe04f86c_3ec37c1e",
         "filename": "core/java/android/os/ServiceManager.java",
         "patchSetId": 3
@@ -235,6 +253,24 @@
       "writtenOn": "2022-04-26T23:30:31Z",
       "side": 1,
       "message": "You shouldn\u0027t need this line; just remove @hide and this line.",
+      "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "31ec92a0_db2c7bf2",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-04-27T00:18:58Z",
+      "side": 1,
+      "message": "That is good to know, but this is also more explicit. Do you have a strong preference?",
+      "parentUuid": "fe04f86c_3ec37c1e",
       "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
