@@ -242,6 +242,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8e5f0641_1fd32bdc",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2022-04-27T15:38:14Z",
+      "side": 1,
+      "message": "Yes, if you already have a check you don\u0027t need anything further, but please just comment it.",
+      "parentUuid": "97b26df2_9091e205",
+      "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fe04f86c_3ec37c1e",
         "filename": "core/java/android/os/ServiceManager.java",
         "patchSetId": 3
@@ -271,6 +289,24 @@
       "side": 1,
       "message": "That is good to know, but this is also more explicit. Do you have a strong preference?",
       "parentUuid": "fe04f86c_3ec37c1e",
+      "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "115be784_18329fc3",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2022-04-27T15:38:14Z",
+      "side": 1,
+      "message": "Yes, we only specify it when the default behavior doesn\u0027t work. Or just by accident.\n\nIf you have a reason to make it explicit -- e.g. \"this should ever be @SystemApi(PRIV_APPS) even if the class becomes public\" -- then I\u0027d be okay with that, but please comment so.",
+      "parentUuid": "31ec92a0_db2c7bf2",
       "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
