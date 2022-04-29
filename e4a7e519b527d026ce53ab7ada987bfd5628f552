@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c266d763_be0fd91f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060907
+      },
+      "writtenOn": "2022-04-29T23:37:42Z",
+      "side": 1,
+      "message": "Can we deprecate the no-arguments version of getDataSystemDeDirectory altogether? I guess protecting it with SELinux will do a more thorough job.",
+      "revId": "e4a7e519b527d026ce53ab7ada987bfd5628f552",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
