@@ -1112,6 +1112,11 @@ public class ContentProviderHelper {
 
     @GuardedBy("mService")
     void processContentProviderPublishTimedOutLocked(ProcessRecord app) {
+        Slog.w(TAG, "processContentProviderPublishTimedOutLocked app: " + app);
+        ArrayList<Integer> pids = new ArrayList<>();
+        pids.add(app.mPid);
+        pids.add(ActivityManagerService.MY_PID);
+        ActivityManagerService.dumpStackTrace(pids, null, null, null, null);
         cleanupAppInLaunchingProvidersLocked(app, true);
         mService.mProcessList.removeProcessLocked(app, false, true,
                 ApplicationExitInfo.REASON_INITIALIZATION_FAILURE,
