@@ -51,6 +51,24 @@
       "message": "BrightnessTracker file should be per-user as the auto-brightness profiles for each user can differ.  This description seems to assume we have one tracker file for all users.",
       "revId": "e4a7e519b527d026ce53ab7ada987bfd5628f552",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ef04ff7_7e27d860",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060907
+      },
+      "writtenOn": "2022-05-04T14:54:16Z",
+      "side": 1,
+      "message": "That may have been the intent of the writer, but it is not what this code does. Events are stored in `/data/system_de/brightness_events.xml` no matter the user ID of the user. From what you say it sounds like this is a bug; perhaps `/data/system_de/\u003cuser-id\u003e/brightness_events.xml` was intended, which would separate each user?\n\nThe trouble is that I think putting together a CL which fixes that could be a little complicated; it\u0027s a more substantive change to behavior than this CL, and it\u0027s not clear what to do about migration. I don\u0027t want work on that to block work on Eric\u0027s change, which among other things would prevent bugs like this in future code.",
+      "parentUuid": "952c2e0c_e4122316",
+      "revId": "e4a7e519b527d026ce53ab7ada987bfd5628f552",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
