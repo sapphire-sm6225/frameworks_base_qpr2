@@ -87,6 +87,24 @@
       "parentUuid": "0ef04ff7_7e27d860",
       "revId": "e4a7e519b527d026ce53ab7ada987bfd5628f552",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ef3955f_669b5642",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2022-05-04T18:39:11Z",
+      "side": 1,
+      "message": "Yes, the `brightness_events.xml` and `ambient_brightness_stats.xml` files are global, and always have been since they were added in Android P.  This is baked pretty heavily into the existing code; the events have a user ID field to identify the user they came from.  This is definitely an anti-pattern, and I strongly recommend refactoring this service to store the events in per-user storage.  I\u0027d prefer not to wait for this, however, as that would be a significant redesign, and some greatly-needed SELinux policy changes are blocked on moving these files out of `/data/system_de` directly.  The only other service that was storing files directly in `/data/system_de` has now been fixed, so `BrightnessTracker` is now the last holdout.",
+      "parentUuid": "24d11eed_b3227ff3",
+      "revId": "e4a7e519b527d026ce53ab7ada987bfd5628f552",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
