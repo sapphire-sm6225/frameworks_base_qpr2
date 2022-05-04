@@ -34,6 +34,23 @@
       "parentUuid": "c266d763_be0fd91f",
       "revId": "e4a7e519b527d026ce53ab7ada987bfd5628f552",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "952c2e0c_e4122316",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1015328
+      },
+      "writtenOn": "2022-05-04T10:40:06Z",
+      "side": 1,
+      "message": "BrightnessTracker file should be per-user as the auto-brightness profiles for each user can differ.  This description seems to assume we have one tracker file for all users.",
+      "revId": "e4a7e519b527d026ce53ab7ada987bfd5628f552",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
