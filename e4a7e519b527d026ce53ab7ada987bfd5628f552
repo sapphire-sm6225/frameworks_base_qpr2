@@ -69,6 +69,24 @@
       "parentUuid": "952c2e0c_e4122316",
       "revId": "e4a7e519b527d026ce53ab7ada987bfd5628f552",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24d11eed_b3227ff3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060907
+      },
+      "writtenOn": "2022-05-04T15:02:27Z",
+      "side": 1,
+      "message": "Looks like this has been the behavior since the class was introduced in ag/3123579",
+      "parentUuid": "0ef04ff7_7e27d860",
+      "revId": "e4a7e519b527d026ce53ab7ada987bfd5628f552",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
