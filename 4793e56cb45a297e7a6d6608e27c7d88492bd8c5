@@ -258,6 +258,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0bbde8d6_b0fb7343",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-05-13T20:46:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8e5f0641_1fd32bdc",
+      "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fe04f86c_3ec37c1e",
@@ -307,6 +325,24 @@
       "side": 1,
       "message": "Yes, we only specify it when the default behavior doesn\u0027t work. Or just by accident.\n\nIf you have a reason to make it explicit -- e.g. \"this should ever be @SystemApi(PRIV_APPS) even if the class becomes public\" -- then I\u0027d be okay with that, but please comment so.",
       "parentUuid": "31ec92a0_db2c7bf2",
+      "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "adfb7350_3bf73a38",
+        "filename": "core/java/android/os/ServiceManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-05-13T20:46:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "115be784_18329fc3",
       "revId": "4793e56cb45a297e7a6d6608e27c7d88492bd8c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
