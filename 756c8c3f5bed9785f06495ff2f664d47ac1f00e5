@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5fb8d2f4_5976f58e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2022-05-17T16:17:42Z",
+      "side": 1,
+      "message": "Artur, do you know if a string can be removed from the hiddenapi-max-target-q in Android U?\nI am not sure who is working on the Android compat team...",
+      "revId": "756c8c3f5bed9785f06495ff2f664d47ac1f00e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
