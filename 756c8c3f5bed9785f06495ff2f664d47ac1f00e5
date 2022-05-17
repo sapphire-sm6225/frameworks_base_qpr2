@@ -16,6 +16,24 @@
       "message": "Artur, do you know if a string can be removed from the hiddenapi-max-target-q in Android U?\nI am not sure who is working on the Android compat team...",
       "revId": "756c8c3f5bed9785f06495ff2f664d47ac1f00e5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a961310_1968ba6d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-05-17T16:25:38Z",
+      "side": 1,
+      "message": "I\u0027d ping compat-team@, they have active partner eng folks working who could help you I am sure.\n\nIt would all boil down to whether anyone is actively using these hidden apis. The answer is likely no -- given that it\u0027s a string resource id.",
+      "parentUuid": "5fb8d2f4_5976f58e",
+      "revId": "756c8c3f5bed9785f06495ff2f664d47ac1f00e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
