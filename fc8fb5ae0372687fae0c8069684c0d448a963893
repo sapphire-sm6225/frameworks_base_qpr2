@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba7ef32b_14411eef",
+        "filename": "libs/hwui/jni/Paint.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1396566
+      },
+      "writtenOn": "2022-05-18T19:26:37Z",
+      "side": 1,
+      "message": "nit: can you add a quick code comment to each of these these methods saying something like:\n\n  // Required for Android O (26) - Android O_MR1 (27).",
+      "revId": "fc8fb5ae0372687fae0c8069684c0d448a963893",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
