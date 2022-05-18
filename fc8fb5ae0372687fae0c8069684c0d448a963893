@@ -16,6 +16,24 @@
       "message": "nit: can you add a quick code comment to each of these these methods saying something like:\n\n  // Required for Android O (26) - Android O_MR1 (27).",
       "revId": "fc8fb5ae0372687fae0c8069684c0d448a963893",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87db56e8_97304990",
+        "filename": "libs/hwui/jni/Paint.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1938931
+      },
+      "writtenOn": "2022-05-18T19:37:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ba7ef32b_14411eef",
+      "revId": "fc8fb5ae0372687fae0c8069684c0d448a963893",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
