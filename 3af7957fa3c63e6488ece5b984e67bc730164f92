@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e1c5510_67b90843",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-05-18T00:13:52Z",
+      "side": 1,
+      "message": "\u003e prebuilts/sdk/android.api.module-lib.latest/gen/android.api.module-lib.latest:953: error: Removed class android.os.ServiceManager [RemovedClass]\n\nHmmm, seems there\u0027s another build system bug.",
+      "revId": "3af7957fa3c63e6488ece5b984e67bc730164f92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
