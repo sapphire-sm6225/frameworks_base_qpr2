@@ -22,6 +22,30 @@
       },
       "revId": "5226b1f41610fff0fef27e7a0ed4b41e697f3b47",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4be8775c_eaa0d614",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 781,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-05-25T01:31:37Z",
+      "side": 1,
+      "message": "On second thoughts, maybe this is fine. Either way.",
+      "parentUuid": "8216beec_dc0f17b0",
+      "range": {
+        "startLine": 781,
+        "startChar": 54,
+        "endLine": 781,
+        "endChar": 60
+      },
+      "revId": "5226b1f41610fff0fef27e7a0ed4b41e697f3b47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
