@@ -46,6 +46,30 @@
       },
       "revId": "f99fb3fa33197e8ed450c407b5cb076fa9f966bf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a030b77b_846e1e13",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/LocalBluetoothLeBroadcast.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1351023
+      },
+      "writtenOn": "2022-05-27T08:56:54Z",
+      "side": 1,
+      "message": "ok.\nIt is better to set a CL chain or topic(merge together) to prevent syncing an unstable code base.",
+      "parentUuid": "4706794b_235ca29d",
+      "range": {
+        "startLine": 84,
+        "startChar": 16,
+        "endLine": 84,
+        "endChar": 23
+      },
+      "revId": "f99fb3fa33197e8ed450c407b5cb076fa9f966bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
