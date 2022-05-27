@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6524f0c_f1c92dd9",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/LocalBluetoothLeBroadcast.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1351023
+      },
+      "writtenOn": "2022-05-27T06:15:05Z",
+      "side": 1,
+      "message": "Why is the \"return\" in the debug case?\nif it makes sense, should we handle it in the non-debug case?",
+      "range": {
+        "startLine": 84,
+        "startChar": 16,
+        "endLine": 84,
+        "endChar": 23
+      },
+      "revId": "f99fb3fa33197e8ed450c407b5cb076fa9f966bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
