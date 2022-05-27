@@ -22,6 +22,30 @@
       },
       "revId": "f99fb3fa33197e8ed450c407b5cb076fa9f966bf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4706794b_235ca29d",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/LocalBluetoothLeBroadcast.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1468646
+      },
+      "writtenOn": "2022-05-27T08:51:24Z",
+      "side": 1,
+      "message": "songferngwang@ had fixed it already in his CL after mine on tm-dev(ag/17504688) and he will cherry pick his CL as wll.\nhttps://source.corp.google.com/android/frameworks/base/packages/SettingsLib/src/com/android/settingslib/bluetooth/LocalBluetoothLeBroadcast.java;l\u003d213?q\u003d%22he%20BluetoothLeBroadcast%20is%20null%20when%20s%22",
+      "parentUuid": "d6524f0c_f1c92dd9",
+      "range": {
+        "startLine": 84,
+        "startChar": 16,
+        "endLine": 84,
+        "endChar": 23
+      },
+      "revId": "f99fb3fa33197e8ed450c407b5cb076fa9f966bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
