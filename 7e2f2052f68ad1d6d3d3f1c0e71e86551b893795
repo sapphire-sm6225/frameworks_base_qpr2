@@ -16,6 +16,23 @@
       "message": "help review",
       "revId": "7e2f2052f68ad1d6d3d3f1c0e71e86551b893795",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1941c56a_b7914154",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1373389
+      },
+      "writtenOn": "2022-06-02T10:31:27Z",
+      "side": 1,
+      "message": "STREAM_ASSISTANT works the same as STREAM_MUSIC, so It looks fine.",
+      "revId": "7e2f2052f68ad1d6d3d3f1c0e71e86551b893795",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
