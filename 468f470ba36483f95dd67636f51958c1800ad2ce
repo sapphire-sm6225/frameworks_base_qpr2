@@ -16,6 +16,23 @@
       "message": "Happy St Pat\u0027s!  Could we make this change please?",
       "revId": "468f470ba36483f95dd67636f51958c1800ad2ce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47cf74cb_2aa7af55",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1347463
+      },
+      "writtenOn": "2022-06-03T19:17:00Z",
+      "side": 1,
+      "message": "Because the default transform matrix is only intended to be used within the current max/min range, we should keep the current defaults in AOSP upstream. You are welcome to add a custom min/max configuration for downstream ROM variants.",
+      "revId": "468f470ba36483f95dd67636f51958c1800ad2ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
