@@ -3138,12 +3138,18 @@ final public class MediaCodec {
          */
         public static @Nullable LinearBlock obtain(
                 int capacity, @NonNull String[] codecNames) {
+            LinearBlock buffer = create();
+            synchronized (buffer.mLock) {
+                buffer.native_obtain(capacity, codecNames);
+            }
+            return buffer;
+        }
+
+        // Called from native
+        public static @Nullable LinearBlock create() {
             LinearBlock buffer = sPool.poll();
             if (buffer == null) {
                 buffer = new LinearBlock();
-            }
-            synchronized (buffer.mLock) {
-                buffer.native_obtain(capacity, codecNames);
             }
             return buffer;
         }
