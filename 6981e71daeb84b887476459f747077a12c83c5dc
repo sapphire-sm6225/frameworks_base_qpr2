@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9df0e7cf_5ef001ee",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-07T19:16:15Z",
+      "side": 1,
+      "message": "Nit suggest putting this at the bottom of the file, with any other \"test-only\" classes that we add",
+      "range": {
+        "startLine": 313,
+        "startChar": 24,
+        "endLine": 313,
+        "endChar": 46
+      },
+      "revId": "6981e71daeb84b887476459f747077a12c83c5dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3a4ca083_e7db8279",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2845,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-06-07T19:16:15Z",
+      "side": 1,
+      "message": "I think this should be in the 2860 else statement; in the case that we\u0027re just starting up for the first time, this is handled by agentConnect(), consistent with the rest of the mConfig attributes.",
+      "range": {
+        "startLine": 2842,
+        "startChar": 0,
+        "endLine": 2845,
+        "endChar": 45
+      },
+      "revId": "a1dbeaa6d2bf04ea5e043b6df3a082c1a0ea60ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
