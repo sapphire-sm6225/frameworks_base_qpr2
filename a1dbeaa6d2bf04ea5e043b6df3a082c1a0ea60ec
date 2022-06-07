@@ -22,6 +22,30 @@
       },
       "revId": "a1dbeaa6d2bf04ea5e043b6df3a082c1a0ea60ec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9195fd00_4b0d8084",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2845,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-06-07T21:10:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3a4ca083_e7db8279",
+      "range": {
+        "startLine": 2842,
+        "startChar": 0,
+        "endLine": 2845,
+        "endChar": 45
+      },
+      "revId": "a1dbeaa6d2bf04ea5e043b6df3a082c1a0ea60ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
