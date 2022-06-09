@@ -2950,6 +2950,8 @@ public class Vpn {
             }
 
             try {
+                mTunnelIface.setUnderlyingNetwork(mIkeConnectionInfo.getNetwork());
+
                 // Transforms do not need to be persisted; the IkeSession will keep
                 // them alive for us
                 mIpSecManager.applyTunnelModeTransform(mTunnelIface, direction, transform);
@@ -3180,9 +3182,7 @@ public class Vpn {
                 mActiveNetwork = null;
             }
 
-            if (mScheduledHandleNetworkLostTimeout != null
-                    && !mScheduledHandleNetworkLostTimeout.isCancelled()
-                    && !mScheduledHandleNetworkLostTimeout.isDone()) {
+            if (mScheduledHandleNetworkLostTimeout != null) {
                 final IllegalStateException exception =
                         new IllegalStateException(
                                 "Found a pending mScheduledHandleNetworkLostTimeout");
@@ -3202,13 +3202,26 @@ public class Vpn {
                                 + " on session with token "
                                 + mCurrentToken);
 
+                final int token = mCurrentToken;
                 // Delay the teardown in case a new network will be available soon. For example,
                 // during handover between two WiFi networks, Android will disconnect from the
                 // first WiFi and then connects to the second WiFi.
                 mScheduledHandleNetworkLostTimeout =
                         mExecutor.schedule(
                                 () -> {
-                                    handleSessionLost(null, network);
+                                    if (isActiveToken(token)) {
+                                        handleSessionLost(null, network);
+                                    } else {
+                                        Log.d(
+                                                TAG,
+                                                "Scheduled handleSessionLost fired for "
+                                                        + "obsolete token "
+                                                        + token);
+                                    }
+
+                                    // Reset mScheduledHandleNetworkLostTimeout since it's
+                                    // already run on executor thread.
+                                    mScheduledHandleNetworkLostTimeout = null;
                                 },
                                 NETWORK_LOST_TIMEOUT_MS,
                                 TimeUnit.MILLISECONDS);
@@ -3219,8 +3232,7 @@ public class Vpn {
         }
 
         private void cancelHandleNetworkLostTimeout() {
-            if (mScheduledHandleNetworkLostTimeout != null
-                    && !mScheduledHandleNetworkLostTimeout.isDone()) {
+            if (mScheduledHandleNetworkLostTimeout != null) {
                 // It does not matter what to put in #cancel(boolean), because it is impossible
                 // that the task tracked by mScheduledHandleNetworkLostTimeout is
                 // in-progress since both that task and onDefaultNetworkChanged are submitted to
@@ -3232,8 +3244,7 @@ public class Vpn {
         }
 
         private void cancelRetryNewIkeSessionFuture() {
-            if (mScheduledHandleRetryIkeSessionTimeout != null
-                    && !mScheduledHandleRetryIkeSessionTimeout.isDone()) {
+            if (mScheduledHandleRetryIkeSessionTimeout != null) {
                 // It does not matter what to put in #cancel(boolean), because it is impossible
                 // that the task tracked by mScheduledHandleRetryIkeSessionTimeout is
                 // in-progress since both that task and onDefaultNetworkChanged are submitted to
