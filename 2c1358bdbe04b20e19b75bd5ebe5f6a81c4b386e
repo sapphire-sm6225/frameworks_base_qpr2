@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "38996d62_e1b3c2b8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2022-06-09T11:55:05Z",
+      "side": 1,
+      "message": "Can you also update the similar files in the art/boot directory?",
+      "revId": "2c1358bdbe04b20e19b75bd5ebe5f6a81c4b386e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
