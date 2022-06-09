@@ -69,6 +69,24 @@
       "parentUuid": "38996d62_e1b3c2b8",
       "revId": "2c1358bdbe04b20e19b75bd5ebe5f6a81c4b386e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6d914ed_ee0fbe71",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2022-06-09T13:53:42Z",
+      "side": 1,
+      "message": "Ah yes, art/build/boot.\n\nNo need to update frameworks/base/boot, as this class is a openjdk class, not a framework class.",
+      "parentUuid": "d0fa0709_92324486",
+      "revId": "2c1358bdbe04b20e19b75bd5ebe5f6a81c4b386e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
