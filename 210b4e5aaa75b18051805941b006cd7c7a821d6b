@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "56c4a8a9_1a5fe593",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308560
+      },
+      "writtenOn": "2022-06-13T08:19:44Z",
+      "side": 1,
+      "message": "Hi Beth,\nThe BT framework co-work with the OEM, and the OEM needs the LE audio broadcast UI part for testing.\nI cherry pick this part cls from the tm-dev to AOSP. Could you help to code review? Thanks",
+      "revId": "210b4e5aaa75b18051805941b006cd7c7a821d6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
