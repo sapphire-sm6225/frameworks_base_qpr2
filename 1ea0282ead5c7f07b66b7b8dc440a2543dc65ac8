@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4e17a27_63bbcbd1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2022-06-15T20:56:29Z",
+      "side": 1,
+      "message": "Note that I may need to rebase this after aosp/2128414 lands.",
+      "revId": "1ea0282ead5c7f07b66b7b8dc440a2543dc65ac8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
