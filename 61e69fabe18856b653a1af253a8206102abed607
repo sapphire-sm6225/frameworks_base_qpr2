@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef521dea_f56035a4",
+        "filename": "ProtoLibraries.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1938760
+      },
+      "writtenOn": "2022-06-15T15:39:11Z",
+      "side": 1,
+      "message": "Without this, the module is still built. The caveat is that it won\u0027t get rebuilt if the files in `libprotobuf-internal-protos` module (or `external/protobuf/src` folder) is modified.\n\n`depfile` had been used to keep track of implicit deps and/or trigger a rebuild when the implicit dep (`libprotrobuf-internal-protos` is this case) is modified.\n\nMore context: https://ninja-build.org/manual.html#ref_dependencies",
+      "revId": "61e69fabe18856b653a1af253a8206102abed607",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
