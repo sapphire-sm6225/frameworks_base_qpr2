@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a84d5d39_f08ef862",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1071150
+      },
+      "writtenOn": "2022-06-16T13:56:26Z",
+      "side": 1,
+      "message": "The limit is in Android\u0027s Trace class: http://cs/android/frameworks/base/core/java/android/os/Trace.java?rcl\u003d8013a9d9eae05b8ec65e7d207ebe736e595f9a20\u0026l\u003d395",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 31
+      },
+      "revId": "906e5a70ab682e4a1ad51400553e61431bbc18dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
