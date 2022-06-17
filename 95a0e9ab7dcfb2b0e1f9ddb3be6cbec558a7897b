@@ -16,6 +16,24 @@
       "message": "Should this CL be moved to the internal branches instead? Or it won\u0027t be avaliable on T.",
       "revId": "95a0e9ab7dcfb2b0e1f9ddb3be6cbec558a7897b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0f6c59b_9bc773e5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2022-06-17T18:34:32Z",
+      "side": 1,
+      "message": "Yeah, I wanted to land on master and get at least a day of crystalball soak time before cherry-picking, and landing on aosp first makes that a little less awkward given the companion art/ change. I had been hoping to land earlier so we could have a CP ready today, but it may not happen.",
+      "parentUuid": "8164fc67_415fb6a0",
+      "revId": "95a0e9ab7dcfb2b0e1f9ddb3be6cbec558a7897b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
