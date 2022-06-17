@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8164fc67_415fb6a0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2022-06-17T05:46:40Z",
+      "side": 1,
+      "message": "Should this CL be moved to the internal branches instead? Or it won\u0027t be avaliable on T.",
+      "revId": "95a0e9ab7dcfb2b0e1f9ddb3be6cbec558a7897b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
