@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "757f23e7_b822fc66",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1414465
+      },
+      "writtenOn": "2022-06-21T17:56:11Z",
+      "side": 1,
+      "message": "Maybe Yurii knows more, but there\u0027s definitely some policies around how we\u0027re allowed to check build types and what can be gated on it. This seems fine to me though.",
+      "revId": "c3cd14017de25e95d85b31294390a03afc254179",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2a0aa87_b995aa12",
+        "filename": "services/core/java/com/android/server/om/OverlayManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1414465
+      },
+      "writtenOn": "2022-06-21T17:56:11Z",
+      "side": 1,
+      "message": "Just wrap the entire block from line 289 down in an if and skip if IS_USER, so that we don\u0027t have to go into the settings class at all.",
+      "revId": "c3cd14017de25e95d85b31294390a03afc254179",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
