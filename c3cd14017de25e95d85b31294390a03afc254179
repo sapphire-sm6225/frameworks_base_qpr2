@@ -33,6 +33,24 @@
       "message": "Just wrap the entire block from line 289 down in an if and skip if IS_USER, so that we don\u0027t have to go into the settings class at all.",
       "revId": "c3cd14017de25e95d85b31294390a03afc254179",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "836897fc_c44fa415",
+        "filename": "services/core/java/com/android/server/om/OverlayManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 1004882
+      },
+      "writtenOn": "2022-06-22T16:40:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c2a0aa87_b995aa12",
+      "revId": "c3cd14017de25e95d85b31294390a03afc254179",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
