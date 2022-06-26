@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "32044837_b3fab671",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1815899
+      },
+      "writtenOn": "2022-06-26T18:27:59Z",
+      "side": 1,
+      "message": "Hi,\n\nplease see the issue + fix result for this CL here: https://imgur.com/a/EvKkbaf.",
+      "revId": "a87017cb313bcd61c76128678772396879aeb976",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
