@@ -16,6 +16,23 @@
       "message": "Hi,\n\nplease see the issue + fix result for this CL here: https://imgur.com/a/EvKkbaf.",
       "revId": "a87017cb313bcd61c76128678772396879aeb976",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f95907f_0b384069",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1577157
+      },
+      "writtenOn": "2022-06-27T08:23:58Z",
+      "side": 1,
+      "message": "I can\u0027t reproduce the black icon you showed in the screenshot. \nCan you explain in what case your volume control looks like that?\nDo you have a special launcher/theme set up? Are you playing any audio? If yes, what kind?",
+      "revId": "a87017cb313bcd61c76128678772396879aeb976",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
