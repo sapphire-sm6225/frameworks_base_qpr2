@@ -33,6 +33,24 @@
       "message": "I can\u0027t reproduce the black icon you showed in the screenshot. \nCan you explain in what case your volume control looks like that?\nDo you have a special launcher/theme set up? Are you playing any audio? If yes, what kind?",
       "revId": "a87017cb313bcd61c76128678772396879aeb976",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f77e15fc_b4bdc894",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1815899
+      },
+      "writtenOn": "2022-06-27T17:00:58Z",
+      "side": 1,
+      "message": "Hey,\n\nI just built AOSP master and booted in emulator and it has the issue.\nNo special launcher nor theming. Issue is reproduced with just volume buttons, no need to play audio.",
+      "parentUuid": "6f95907f_0b384069",
+      "revId": "a87017cb313bcd61c76128678772396879aeb976",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
