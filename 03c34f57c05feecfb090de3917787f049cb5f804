@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b55fd3c2_f19d93f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1946972
+      },
+      "writtenOn": "2022-06-30T13:13:12Z",
+      "side": 1,
+      "message": "Moved from goog/master - ag/18773752",
+      "revId": "03c34f57c05feecfb090de3917787f049cb5f804",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
