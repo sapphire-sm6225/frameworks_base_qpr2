@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf4ca89c_4b7cdcfe",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-07-01T02:55:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3c0ca721_9f54c2ef",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 10
+      },
+      "revId": "fefb460754b0755095b4e85a387d2044da7cf9d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cc64d8ad_aecbf863",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0845f2ab_0741a957",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1098,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-07-01T02:55:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cc64d8ad_aecbf863",
+      "range": {
+        "startLine": 1098,
+        "startChar": 0,
+        "endLine": 1098,
+        "endChar": 87
+      },
+      "revId": "fefb460754b0755095b4e85a387d2044da7cf9d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3181e054_68d5b4c8",
@@ -60,6 +108,30 @@
       "writtenOn": "2022-07-01T02:05:18Z",
       "side": 1,
       "message": "should this just be checkCallingOrSelfPermission?",
+      "range": {
+        "startLine": 3827,
+        "startChar": 24,
+        "endLine": 3827,
+        "endChar": 39
+      },
+      "revId": "fefb460754b0755095b4e85a387d2044da7cf9d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecb23093_36f9023f",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3827,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-07-01T02:55:39Z",
+      "side": 1,
+      "message": "Yes, it could be.\nI used checkPermission is because I\u0027m not sure if it\u0027s guaranteed that the given package is the same as the caller.\nAnd now I saw we will call verifyCallingUidAndPackage(packageName) at l.3842, so I think we can use checkCallingOrSelfPermission instead.\n\nUpdated.",
+      "parentUuid": "3181e054_68d5b4c8",
       "range": {
         "startLine": 3827,
         "startChar": 24,
