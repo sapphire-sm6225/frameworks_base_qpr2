@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e16e21d0_81f63431",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-07-01T02:59:40Z",
+      "side": 1,
+      "message": "Adding Lorenzo for review/comment; this is correct, but it\u0027ll be more a matter of policy.",
+      "revId": "c057b65316dad7529c8373bc36294bd6159d9db3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20c100b4_e542402b",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 3828,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-07-01T02:59:40Z",
+      "side": 1,
+      "message": "Nit: Try to put this all in one central place. l. 2044 has a bunch of things to check permissions, this might go well there.",
+      "range": {
+        "startLine": 3826,
+        "startChar": 0,
+        "endLine": 3828,
+        "endChar": 5
+      },
+      "revId": "c057b65316dad7529c8373bc36294bd6159d9db3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
