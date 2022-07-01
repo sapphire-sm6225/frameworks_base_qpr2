@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c0ca721_9f54c2ef",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-07-01T02:05:18Z",
+      "side": 1,
+      "message": "Can we add a bit of an explanation?\n\nSomething along the lines of consistency with VpnService based VPNs?",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 10
+      },
+      "revId": "fefb460754b0755095b4e85a387d2044da7cf9d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc64d8ad_aecbf863",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1098,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-07-01T02:05:18Z",
+      "side": 1,
+      "message": "Should this be reused? helper method?",
+      "range": {
+        "startLine": 1098,
+        "startChar": 0,
+        "endLine": 1098,
+        "endChar": 87
+      },
+      "revId": "fefb460754b0755095b4e85a387d2044da7cf9d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3181e054_68d5b4c8",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3827,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-07-01T02:05:18Z",
+      "side": 1,
+      "message": "should this just be checkCallingOrSelfPermission?",
+      "range": {
+        "startLine": 3827,
+        "startChar": 24,
+        "endLine": 3827,
+        "endChar": 39
+      },
+      "revId": "fefb460754b0755095b4e85a387d2044da7cf9d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
