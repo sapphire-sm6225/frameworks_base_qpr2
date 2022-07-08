@@ -33,6 +33,23 @@
       "message": "hey i wanna meet u soon\n",
       "revId": "6761f44933ad306edd504462854c041d54594deb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74f89dd2_5ec73f50",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1958364
+      },
+      "writtenOn": "2022-07-08T20:57:16Z",
+      "side": 1,
+      "message": "repo download -b change-1754662 platform/frameworks/base 1754662",
+      "revId": "6761f44933ad306edd504462854c041d54594deb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
