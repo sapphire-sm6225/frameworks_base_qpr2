@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ffc9b2d_d88b8c0b",
+        "filename": "core/java/android/nfc/tech/NfcA.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2022-07-12T07:58:23Z",
+      "side": 1,
+      "message": "Hi Anil,\nI\u0027m trying to validate the change, but it looks like SAK value is already merged in this part.\nNot necessary to combine the value here.\nhttps://cs.android.com/android/platform/superproject/+/master:packages/apps/Nfc/nci/jni/NfcTag.cpp;l\u003d811;drc\u003d8a1d737baa585d958dda589a31d4a119603c8571",
+      "range": {
+        "startLine": 70,
+        "startChar": 8,
+        "endLine": 76,
+        "endChar": 43
+      },
+      "revId": "9ffa7f2f997733a3db3ccdb8de8661dd881d34cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
