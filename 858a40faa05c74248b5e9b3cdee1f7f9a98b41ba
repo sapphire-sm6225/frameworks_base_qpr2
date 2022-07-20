@@ -22,6 +22,30 @@
       },
       "revId": "858a40faa05c74248b5e9b3cdee1f7f9a98b41ba",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b76cd27_540c6bcf",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-07-20T07:58:25Z",
+      "side": 1,
+      "message": "Suggest something along the following lines:\n\n```\nThis makes the VpnManager APIs consistent with VpnService, ensuring that apps relying on CONTROL_VPN and a separate consent dialog (per CDD) can work properly using the VpnManager. Without this patch, there is an inverted incentive to use the VpnService.\n\nAs a workaround, apps using this with CONTROL_VPN already can/do work around this by calling VpnService.prepareAndAuthorize()\n```",
+      "parentUuid": "5d0641fd_02472536",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 54
+      },
+      "revId": "858a40faa05c74248b5e9b3cdee1f7f9a98b41ba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
