@@ -16,6 +16,24 @@
       "message": "Q) Why not handle it here?",
       "revId": "5d118420f3058159b517926e84ae4421ad746397",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34d10d33_06ae6fda",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3584,
+      "author": {
+        "id": 1112679
+      },
+      "writtenOn": "2022-07-21T06:11:01Z",
+      "side": 1,
+      "message": "The original approach (and also the right way to handle this problem) is making the BLE as \u0027absolute multi mode device\u0027 and handling volume change here. \n\nHowever, the L3569\u0027s `deviceTypes` does not return BLE device when entering call mode, this method returns at L3574. Thus the workaround is written separately.",
+      "parentUuid": "432f55b6_3f6df0e2",
+      "revId": "5d118420f3058159b517926e84ae4421ad746397",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
