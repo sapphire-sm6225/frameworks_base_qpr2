@@ -34,6 +34,24 @@
       "parentUuid": "432f55b6_3f6df0e2",
       "revId": "5d118420f3058159b517926e84ae4421ad746397",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ad62d5b_cff9d859",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3584,
+      "author": {
+        "id": 1018371
+      },
+      "writtenOn": "2022-07-22T05:38:04Z",
+      "side": 1,
+      "message": "As we talked offline,\nplease check whether BLE device is connected or not here based on the Broadcast Intent from Bluetooth and call postSetLeAudioVolumeIndex here.",
+      "parentUuid": "34d10d33_06ae6fda",
+      "revId": "5d118420f3058159b517926e84ae4421ad746397",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
