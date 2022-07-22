@@ -52,6 +52,24 @@
       "parentUuid": "34d10d33_06ae6fda",
       "revId": "5d118420f3058159b517926e84ae4421ad746397",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f9e8387_678d66ac",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3584,
+      "author": {
+        "id": 1112679
+      },
+      "writtenOn": "2022-07-22T08:11:55Z",
+      "side": 1,
+      "message": "After some investigating, it is okay not to check the connect LE since the `LeAudioService.setVolume()` already checks it.\n\nhttps://source.corp.google.com/android/packages/modules/Bluetooth/android/app/src/com/android/bluetooth/le_audio/LeAudioService.java;rcl\u003d1f375e65abfc32fea785903edc48fd4fcc24aa6b;l\u003d1793",
+      "parentUuid": "1ad62d5b_cff9d859",
+      "revId": "5d118420f3058159b517926e84ae4421ad746397",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
