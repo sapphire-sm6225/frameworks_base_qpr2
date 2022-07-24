@@ -70,6 +70,24 @@
       "parentUuid": "1ad62d5b_cff9d859",
       "revId": "5d118420f3058159b517926e84ae4421ad746397",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ccb8509_0d8ad3c6",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3584,
+      "author": {
+        "id": 1018371
+      },
+      "writtenOn": "2022-07-24T00:53:09Z",
+      "side": 1,
+      "message": "Ack. Though I prefer to having the logic here for better readability.",
+      "parentUuid": "6f9e8387_678d66ac",
+      "revId": "5d118420f3058159b517926e84ae4421ad746397",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
