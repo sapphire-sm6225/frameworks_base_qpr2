@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "11da1d8c_2818ff72",
+        "filename": "services/core/java/com/android/server/wm/DisplayArea.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2022-08-04T09:46:36Z",
+      "side": 1,
+      "message": "Instead of passing in this class variable, can we use `getIgnoreOrientationRequest()` instead?\n\nThis is because we have other override in T.\n\n+Mariia",
+      "range": {
+        "startLine": 283,
+        "startChar": 53,
+        "endLine": 283,
+        "endChar": 78
+      },
+      "revId": "e6a78e42aed57ceba7078f52fdc192c5812ba700",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
