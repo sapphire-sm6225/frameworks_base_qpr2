@@ -22,6 +22,30 @@
       },
       "revId": "e6a78e42aed57ceba7078f52fdc192c5812ba700",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "04792c24_177bcb0b",
+        "filename": "services/core/java/com/android/server/wm/DisplayArea.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1950708
+      },
+      "writtenOn": "2022-08-04T10:11:11Z",
+      "side": 1,
+      "message": "It makes sense. I\u0027ve revised this part in patch set 2. Thanks.",
+      "parentUuid": "11da1d8c_2818ff72",
+      "range": {
+        "startLine": 283,
+        "startChar": 53,
+        "endLine": 283,
+        "endChar": 78
+      },
+      "revId": "e6a78e42aed57ceba7078f52fdc192c5812ba700",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
