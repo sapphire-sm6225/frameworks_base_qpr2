@@ -35,7 +35,8 @@ java_sdk_library {
         // source code form to have access to the @hide comment which disappears
         // when the classes are compiled into a Jar library.
         ":framework-core-sources-for-test-mock",
-        ":framework_native_aidl",
+        ":framework_native_aidl_binder",
+        ":framework_native_aidl_gui",
     ],
     libs: [
         "framework",
