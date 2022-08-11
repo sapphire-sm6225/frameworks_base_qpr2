@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eaa9fccc_3ef6b997",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4045,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-08-11T04:13:09Z",
+      "side": 1,
+      "message": "Nit/FYI: \"it\" is ambiguous in this sentence. Suggest saying \"ownerUid\".",
+      "range": {
+        "startLine": 4045,
+        "startChar": 21,
+        "endLine": 4045,
+        "endChar": 23
+      },
+      "revId": "07e0dfcfe548998f14b6cb7b394e3ec4f26ddf7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ebf97a6f_5b6065be",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 4047,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-08-11T04:13:09Z",
+      "side": 1,
+      "message": "Nit, it\u0027d be nice to have a extra line-break before this line, so we separate the caching, and the operative exit \u0026 notify",
+      "range": {
+        "startLine": 4047,
+        "startChar": 12,
+        "endLine": 4047,
+        "endChar": 22
+      },
+      "revId": "07e0dfcfe548998f14b6cb7b394e3ec4f26ddf7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
