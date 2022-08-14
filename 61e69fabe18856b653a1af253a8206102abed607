@@ -3,6 +3,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "9dd60353_02d25b49",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1963010
+      },
+      "writtenOn": "2022-08-14T09:06:09Z",
+      "side": 1,
+      "message": "gensrcs { name: \"framework-cppstream-protos\", tools: [ \"aprotoc\", \"protoc-gen-cppstream\", ], cmd: \"mkdir -p $(genDir)/$(in) \" + \"\u0026\u0026 $(location aprotoc) \" + \" --plugin\u003d$(location protoc-gen-cppstream) \" + \" -I . \" + \" $(in) \", srcs: [ \"bar.proto\", ], output_extension: \"srcjar\", } \n\nwhere bar.proto imports external.proto would become\n\ngensrcs { name: \"framework-cppstream-protos\", tools: [ \"aprotoc\", \"protoc-gen-cpptream\", ], tool_files: [ \"external.proto\", ], cmd: \"mkdir -p $(genDir)/$(in) \" + \"\u0026\u0026 $(location aprotoc) \" + \" --plugin\u003d$(location protoc-gen-cppstream) \" + \" $(in) \", srcs: [ \"bar.proto\", ], output_extension: \"srcjar\",",
+      "revId": "61e69fabe18856b653a1af253a8206102abed607",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "ef521dea_f56035a4",
         "filename": "ProtoLibraries.bp",
         "patchSetId": 6
