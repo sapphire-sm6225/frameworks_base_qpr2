@@ -20,6 +20,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "218b72fd_175ec4bb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1963010
+      },
+      "writtenOn": "2022-08-14T09:07:09Z",
+      "side": 1,
+      "message": "\u003e Patch Set 6: Code-Review+2\n\u003e \n\u003e By voting Code-Review+2 the following files are now code-owner approved by \u003cGERRIT_ACCOUNT_1932329\u003e:\n\u003e * ProtoLibraries.bp\n\u003e \n\n",
+      "revId": "61e69fabe18856b653a1af253a8206102abed607",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "ef521dea_f56035a4",
         "filename": "ProtoLibraries.bp",
         "patchSetId": 6
