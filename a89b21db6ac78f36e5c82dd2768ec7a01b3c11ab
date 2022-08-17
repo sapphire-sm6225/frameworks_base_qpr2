@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d37da739_3622ae87",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-08-17T05:55:52Z",
+      "side": 1,
+      "message": "Start with what changed please :) \n\n```\nThis commit does x.\n\nBackground context why this change is necessary.\n```",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 37
+      },
+      "revId": "a89b21db6ac78f36e5c82dd2768ec7a01b3c11ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb961b80_01a935b7",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2811,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-08-17T05:55:52Z",
+      "side": 1,
+      "message": "Not actually necessary here, right? We aren\u0027t relying on the handler to serialize? We proxy to the executor anyways?",
+      "range": {
+        "startLine": 2811,
+        "startChar": 24,
+        "endLine": 2811,
+        "endChar": 44
+      },
+      "revId": "a89b21db6ac78f36e5c82dd2768ec7a01b3c11ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
