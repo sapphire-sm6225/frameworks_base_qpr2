@@ -45,6 +45,30 @@
       },
       "revId": "a89b21db6ac78f36e5c82dd2768ec7a01b3c11ab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "97adf442_dffdef80",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2811,
+      "author": {
+        "id": 1308163
+      },
+      "writtenOn": "2022-08-17T15:29:28Z",
+      "side": 1,
+      "message": "Yes, onDefaultNetworkChanged(), onDefaultNetworkCapabilitiesChanged(), onDefaultNetworkLinkPropertiesChanged() and onDefaultNetworkLost() will be run on the executor thread.\nBut this API requires a handler, so I need to add one for it.",
+      "parentUuid": "eb961b80_01a935b7",
+      "range": {
+        "startLine": 2811,
+        "startChar": 24,
+        "endLine": 2811,
+        "endChar": 44
+      },
+      "revId": "a89b21db6ac78f36e5c82dd2768ec7a01b3c11ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
