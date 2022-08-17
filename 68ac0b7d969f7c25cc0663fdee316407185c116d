@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48e22a52_e84d7841",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3406,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-08-17T05:53:08Z",
+      "side": 1,
+      "message": "Check here too?",
+      "revId": "68ac0b7d969f7c25cc0663fdee316407185c116d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
