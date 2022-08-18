@@ -16,6 +16,24 @@
       "message": "Could you verify that there are no other fields of the outer Vpn.java class that we are using implicitly, and not in synchronized blocks?",
       "revId": "6dd7fd62a51feca16f5ce93588923849a58f1e14",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e114bb8a_688c431d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2022-08-18T01:53:24Z",
+      "side": 1,
+      "message": "updated",
+      "parentUuid": "87b51329_b36404a5",
+      "revId": "6dd7fd62a51feca16f5ce93588923849a58f1e14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
