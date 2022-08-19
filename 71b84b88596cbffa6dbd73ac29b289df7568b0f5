@@ -16,6 +16,24 @@
       "message": "This is a somewhat dangerous change and not usually a good pattern IMO. Anything that defines their own `ATRACE_TAG` then includes this header will have it silently overridden to be RRO. If this is _only_ used for things where it should be RRO anyways, then it\u0027s probably fine, but it\u0027s hard to know if it ever goes wrong.\n\nMy general recommendation would be to remove the `#define` within this header, then find the places that _don\u0027t_ define the trace tag and include this header and make them `#define` `ATRACE_TAG` themselves. That way you don\u0027t ever silently override the tag unexpectedly. Alternatively, you could only define if it\u0027s not already defined.",
       "revId": "71b84b88596cbffa6dbd73ac29b289df7568b0f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "45a4afd7_6d36a579",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1346941
+      },
+      "writtenOn": "2022-08-19T16:08:10Z",
+      "side": 1,
+      "message": "Got it. Is this your first suggestion? (I still have to undef but it\u0027s in the cpp files themselves)",
+      "parentUuid": "66d6eafc_d30b16aa",
+      "revId": "71b84b88596cbffa6dbd73ac29b289df7568b0f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
