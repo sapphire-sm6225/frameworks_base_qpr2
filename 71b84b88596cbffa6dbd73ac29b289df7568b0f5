@@ -34,6 +34,24 @@
       "parentUuid": "66d6eafc_d30b16aa",
       "revId": "71b84b88596cbffa6dbd73ac29b289df7568b0f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e927138a_e123470c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2022-08-19T16:41:56Z",
+      "side": 1,
+      "message": "No, you should basically never have to `#undef`. I\u0027d propose one of three options:\n\n1) Remove `#define ATRACE_TAG` from `SysTrace.h`. This forces clients to set their own tag but means you can use the `ScopedTrace*` utilities with any tag.\n\n2) A slight variation on 1: Only set the tag if nothing has defined it. This provides a default tag but lets clients override (and avoids warnings about redefining):\n\n```\n#ifndef ATRACE_TAG\n#def ATRACE_TAG ATRACE_TAG_RRO\n#endif\n```\n\n3) Split `SysTrace.h` into `SysTrace.cpp` and only `#define ATRACE_TAG` in the latter. This avoids polluting clients of the header and is what basically every other systrace user does, but does force everyone using the header to use the RRO tag.",
+      "parentUuid": "45a4afd7_6d36a579",
+      "revId": "71b84b88596cbffa6dbd73ac29b289df7568b0f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
