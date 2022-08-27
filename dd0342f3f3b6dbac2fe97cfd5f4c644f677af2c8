@@ -16,6 +16,23 @@
       "message": "Hi @Govinda, I rebased it to latest master, could you help to review it again? Thanks.",
       "revId": "dd0342f3f3b6dbac2fe97cfd5f4c644f677af2c8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69ec86e9_9309bfa7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1670415
+      },
+      "writtenOn": "2022-08-27T10:56:56Z",
+      "side": 1,
+      "message": "Looks like this change has been made by other commit. I will abandon it.",
+      "revId": "dd0342f3f3b6dbac2fe97cfd5f4c644f677af2c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
