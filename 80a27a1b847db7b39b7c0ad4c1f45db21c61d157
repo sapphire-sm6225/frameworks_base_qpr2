@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5abd9546_805e86b8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1964830
+      },
+      "writtenOn": "2022-08-29T12:37:21Z",
+      "side": 1,
+      "message": "This is my first time to submit code. Please tell me if there is anything wrong",
+      "revId": "80a27a1b847db7b39b7c0ad4c1f45db21c61d157",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
