@@ -22,6 +22,30 @@
       },
       "revId": "e6b088eafe79bec2d4eb41378d7fcde692fd62d9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "297a44a5_40aa278e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1950708
+      },
+      "writtenOn": "2022-09-01T10:23:41Z",
+      "side": 1,
+      "message": "Bug Id is attached, and it should be linked to following ticket:\n\nhttps://partnerissuetracker.corp.google.com/issues/234669107\n\nThanks.",
+      "parentUuid": "c1a19a7e_2dcac0bf",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 4
+      },
+      "revId": "e6b088eafe79bec2d4eb41378d7fcde692fd62d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
