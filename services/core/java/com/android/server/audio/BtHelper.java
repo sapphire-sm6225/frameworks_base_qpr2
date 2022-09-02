@@ -403,7 +403,8 @@ public class BtHelper {
         return requestScoState(BluetoothHeadset.STATE_AUDIO_DISCONNECTED, SCO_MODE_VIRTUAL_CALL);
     }
 
-    /*package*/ synchronized void setLeAudioVolume(int index, int maxIndex, int streamType) {
+    /*package*/ synchronized void setLeAudioVolume(int index, int minIndex, int maxIndex,
+            int streamType) {
         if (mLeAudio == null) {
             if (AudioService.DEBUG_VOL) {
                 Log.i(TAG, "setLeAudioVolume: null mLeAudio");
@@ -412,7 +413,10 @@ public class BtHelper {
         }
         /* leaudio expect volume value in range 0 to 255
          */
-        int volume = (index * (BT_LE_AUDIO_MAX_VOL - BT_LE_AUDIO_MIN_VOL)) / maxIndex ;
+        int volume = BT_LE_AUDIO_MIN_VOL
+                + (int) Math.floor((double) ((index - minIndex)
+                        * (BT_LE_AUDIO_MAX_VOL - BT_LE_AUDIO_MIN_VOL))
+                                / (maxIndex - minIndex));
 
         if (AudioService.DEBUG_VOL) {
             Log.i(TAG, "setLeAudioVolume: calling mLeAudio.setVolume idx="

@@ -538,11 +538,13 @@ import java.util.concurrent.atomic.AtomicBoolean;
 
     /*package*/ static final class BleVolumeInfo {
         final int mIndex;
+        final int mMinIndex;
         final int mMaxIndex;
         final int mStreamType;
 
-        BleVolumeInfo(int index, int maxIndex, int streamType) {
+        BleVolumeInfo(int index, int minIndex, int maxIndex, int streamType) {
             mIndex = index;
+            mMinIndex = minIndex;
             mMaxIndex = maxIndex;
             mStreamType = streamType;
         }
@@ -769,8 +771,9 @@ import java.util.concurrent.atomic.AtomicBoolean;
         sendIIMsgNoDelay(MSG_II_SET_HEARING_AID_VOLUME, SENDMSG_REPLACE, index, streamType);
     }
 
-     /*package*/ void postSetLeAudioVolumeIndex(int index, int maxIndex, int streamType) {
-        BleVolumeInfo info = new BleVolumeInfo(index, maxIndex, streamType);
+    /*package*/ void postSetLeAudioVolumeIndex(int index, int minIndex, int maxIndex,
+            int streamType) {
+        BleVolumeInfo info = new BleVolumeInfo(index, minIndex, maxIndex, streamType);
         sendLMsgNoDelay(MSG_II_SET_LE_AUDIO_OUT_VOLUME, SENDMSG_REPLACE, info);
     }
 
@@ -905,6 +908,10 @@ import java.util.concurrent.atomic.AtomicBoolean;
 
     /*package*/ int getVssVolumeForDevice(int streamType, int device) {
         return mAudioService.getVssVolumeForDevice(streamType, device);
+    }
+
+    /*package*/ int getMinVssVolumeForStream(int streamType) {
+        return mAudioService.getMinVssVolumeForStream(streamType);
     }
 
     /*package*/ int getMaxVssVolumeForStream(int streamType) {
@@ -1329,7 +1336,8 @@ import java.util.concurrent.atomic.AtomicBoolean;
                 case MSG_II_SET_LE_AUDIO_OUT_VOLUME: {
                     final BleVolumeInfo info = (BleVolumeInfo) msg.obj;
                     synchronized (mDeviceStateLock) {
-                        mBtHelper.setLeAudioVolume(info.mIndex, info.mMaxIndex, info.mStreamType);
+                        mBtHelper.setLeAudioVolume(info.mIndex, info.mMinIndex, info.mMaxIndex,
+                                info.mStreamType);
                     }
                 } break;
                 case MSG_I_SET_AVRCP_ABSOLUTE_VOLUME:
