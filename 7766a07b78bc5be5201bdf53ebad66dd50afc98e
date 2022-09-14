@@ -16,6 +16,24 @@
       "message": "Please explain here why this is in `packages/`",
       "revId": "7766a07b78bc5be5201bdf53ebad66dd50afc98e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1682ab8_4cdf255a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1814094
+      },
+      "writtenOn": "2022-09-14T23:41:19Z",
+      "side": 1,
+      "message": "Good reminder. We decided to put the UIs in packages/ as opposed to directly in the service:\n- The UX needs access to our credentialmanager jetpack apis to know the full list of credential types and customize rendering accordingly. Here we can use our jetpack dependencies. We want to the UX with jetpack compose to make good use of material3 which is another jetpack dependency. \n- There are good similar examples in this directories, such as VpnDialogs, CompanionDeviceManager etc, where a bunch of dialog / activities are built for completing a service request. \n- Initially we also considered [android/packages](https://source.corp.google.com/android/packages/) so that we can also provide a google specific implementation that gets updated more frequently. However, we settle with this location, expecting that relying on QPR updates should be enough.",
+      "parentUuid": "09d47f76_f59cd990",
+      "revId": "7766a07b78bc5be5201bdf53ebad66dd50afc98e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
