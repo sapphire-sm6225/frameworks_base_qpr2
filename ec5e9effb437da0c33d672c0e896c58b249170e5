@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ae84973_2d8a6fcb",
+        "filename": "tests/TouchLatency/OWNERS",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1388190
+      },
+      "writtenOn": "2022-09-14T01:46:20Z",
+      "side": 1,
+      "message": "looking at https://source.corp.google.com/android/cts/tests/tests/hardware/OWNERS;l\u003d6? \nthis should look like:\n```\ninclude platform/frameworks/base:/graphics/java/android/graphics/OWNERS\n```",
+      "revId": "ec5e9effb437da0c33d672c0e896c58b249170e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
