@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09d47f76_f59cd990",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1632811
+      },
+      "writtenOn": "2022-09-14T22:19:57Z",
+      "side": 1,
+      "message": "Please explain here why this is in `packages/`",
+      "revId": "7766a07b78bc5be5201bdf53ebad66dd50afc98e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
