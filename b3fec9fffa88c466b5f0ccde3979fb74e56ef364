@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef71d75d_1899cca9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1812805
+      },
+      "writtenOn": "2022-09-14T02:00:13Z",
+      "side": 1,
+      "message": "Hi Jorim,\nCan you please review this OWNERS file for TouchLatency app? Thanks",
+      "revId": "b3fec9fffa88c466b5f0ccde3979fb74e56ef364",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
