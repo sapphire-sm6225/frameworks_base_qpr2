@@ -52,6 +52,24 @@
       "parentUuid": "d1682ab8_4cdf255a",
       "revId": "7766a07b78bc5be5201bdf53ebad66dd50afc98e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd2b1c0c_b468cc07",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1814094
+      },
+      "writtenOn": "2022-09-16T22:26:50Z",
+      "side": 1,
+      "message": "Thanks very much for the reminder and pointers! Will definitely follow up to determine whether we can have (1) kotlin code or (2) kotlin jetpack library dependency.\n\nMeanwhile, will go ahead to check in the setup since the UX code will live here anyway to unblock the initial UX development (we can do java materials before confirming whether kotlin is viable).\n\nThanks again!",
+      "parentUuid": "7d53ab49_b3ef8ffb",
+      "revId": "7766a07b78bc5be5201bdf53ebad66dd50afc98e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
