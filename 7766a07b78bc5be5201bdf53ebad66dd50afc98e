@@ -34,6 +34,24 @@
       "parentUuid": "09d47f76_f59cd990",
       "revId": "7766a07b78bc5be5201bdf53ebad66dd50afc98e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7d53ab49_b3ef8ffb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1632811
+      },
+      "writtenOn": "2022-09-16T22:13:55Z",
+      "side": 1,
+      "message": "SGTM, please mention the reason we discussed in person in the commit message for posterity.\n\nYou _could_ implement this without actually pulling in the jetpack library, since that will pull in kotlin, but that will be cumbersome and I\u0027m not sure it\u0027s worth it. Might want to run it by the syshealth team / someone who knows better about using kotlin/jetpack in the platform.",
+      "parentUuid": "d1682ab8_4cdf255a",
+      "revId": "7766a07b78bc5be5201bdf53ebad66dd50afc98e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
