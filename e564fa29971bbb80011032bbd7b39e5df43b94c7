@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9c0494e_702597ed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2022-09-28T11:21:18Z",
+      "side": 1,
+      "message": "Checked the getUser() is a SystemAPI\n```\n@SystemApi(client \u003d SystemApi.Client.MODULE_LIBRARIES)\n@TestApi\npublic UserHandle getUser() {\n    return android.os.Process.myUserHandle();\n}\n```",
+      "revId": "e564fa29971bbb80011032bbd7b39e5df43b94c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
