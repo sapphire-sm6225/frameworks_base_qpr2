@@ -94,6 +94,7 @@ combined_apis {
         "conscrypt.module.public.api",
         "framework-adservices",
         "framework-appsearch",
+        "framework-art",
         "framework-bluetooth",
         "framework-connectivity",
         "framework-connectivity-t",

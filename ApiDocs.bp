@@ -81,6 +81,7 @@ stubs_defaults {
 
         ":framework-adservices-sources",
         ":framework-appsearch-sources",
+        ":framework-art-sources",
         ":framework-connectivity-sources",
         ":framework-bluetooth-sources",
         ":framework-connectivity-tiramisu-updatable-sources",
