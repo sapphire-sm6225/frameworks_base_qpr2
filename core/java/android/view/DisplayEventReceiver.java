@@ -235,6 +235,7 @@ public abstract class DisplayEventReceiver {
      * Represents a mapping between a UID and an override frame rate
      */
     public static class FrameRateOverride {
+        
         // The application uid
         public final int uid;
 
