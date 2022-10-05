@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "36d9d361_cb943045",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1414465
+      },
+      "writtenOn": "2022-10-05T22:08:08Z",
+      "side": 1,
+      "message": "I\u0027m inclined to allow this through if you still need it, so :shrug:",
+      "revId": "e9840e3aa4753770874c04ac5d5c6ad649e8fbfd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
