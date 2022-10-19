@@ -22523,7 +22523,7 @@ public class PackageManagerService extends IPackageManager.Stub
                 }
             } catch (IllegalStateException e) {
                 // Device was probably ejected, and we'll process that event momentarily
-                Slog.w(TAG, "Failed to prepare storage: " + e);
+                //Slog.w(TAG, "Failed to prepare storage: " + e);
             }
         }
 
