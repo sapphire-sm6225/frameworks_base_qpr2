@@ -33,6 +33,24 @@
       "message": "There is a renewed ask for this from QCOM.",
       "revId": "3af7957fa3c63e6488ece5b984e67bc730164f92",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a27a7654_2d0f0e66",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-10-24T23:29:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3e1c5510_67b90843",
+      "revId": "3af7957fa3c63e6488ece5b984e67bc730164f92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
