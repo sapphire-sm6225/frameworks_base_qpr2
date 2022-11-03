@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "11d8262f_cb4d360d",
+        "filename": "services/core/java/com/android/server/StorageManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2819,
+      "author": {
+        "id": 1651802
+      },
+      "writtenOn": "2022-11-03T15:33:33Z",
+      "side": 1,
+      "message": "Slog.i(TAG,",
+      "range": {
+        "startLine": 2819,
+        "startChar": 20,
+        "endLine": 2819,
+        "endChar": 27
+      },
+      "revId": "ed620517b99ac2563076750121343d7b306b958f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89e4112b_7c778301",
+        "filename": "services/core/java/com/android/server/StorageManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2819,
+      "author": {
+        "id": 1651802
+      },
+      "writtenOn": "2022-11-03T15:33:33Z",
+      "side": 1,
+      "message": "How about this?\n\"turn off gc_urgent based on checking lifetime and charge status\"",
+      "range": {
+        "startLine": 2819,
+        "startChar": 28,
+        "endLine": 2819,
+        "endChar": 61
+      },
+      "revId": "ed620517b99ac2563076750121343d7b306b958f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
