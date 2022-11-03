@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2da3047b_ac044e0d",
+        "filename": "services/core/java/com/android/server/StorageManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2819,
+      "author": {
+        "id": 1651802
+      },
+      "writtenOn": "2022-11-03T14:55:40Z",
+      "side": 1,
+      "message": "You don\u0027t have to change this directly. This is a member variable.",
+      "range": {
+        "startLine": 2819,
+        "startChar": 20,
+        "endLine": 2819,
+        "endChar": 37
+      },
+      "revId": "c733ae29c49079f8f00325c1546434e8b812f0d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
