@@ -22,6 +22,30 @@
       },
       "revId": "e5d26ade0773d671bf758ab083bd2b55c12793af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac5924be_d58ffd54",
+        "filename": "services/core/java/com/android/server/StorageManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2818,
+      "author": {
+        "id": 1969160
+      },
+      "writtenOn": "2022-11-03T15:25:07Z",
+      "side": 1,
+      "message": "Hi Daeho,\nI took your suggestions.\nthanks~",
+      "parentUuid": "1959f5d2_5ec76a16",
+      "range": {
+        "startLine": 2818,
+        "startChar": 20,
+        "endLine": 2818,
+        "endChar": 61
+      },
+      "revId": "e5d26ade0773d671bf758ab083bd2b55c12793af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
