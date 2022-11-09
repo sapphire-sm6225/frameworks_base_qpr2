@@ -22,6 +22,29 @@
       },
       "revId": "95d6932e7cdf2d3f41dd64b7a4726f40e374e0e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9bf328f6_c5b500ee",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2022-11-09T09:42:28Z",
+      "side": 1,
+      "message": "If the device don\u0027t support NFC, settings will still try to use NfcAdapter.getDefaultAdapter(context).\nIt makes the waitForService(\"nfc\") constantly trying to start nfc without return null.\nDon\u0027t call this getServiceInterface(), if pm.hasSystemFeature(PackageManager.FEATURE_NFC) is false.",
+      "range": {
+        "startLine": 651,
+        "startChar": 8,
+        "endLine": 651,
+        "endChar": 42
+      },
+      "revId": "95d6932e7cdf2d3f41dd64b7a4726f40e374e0e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
