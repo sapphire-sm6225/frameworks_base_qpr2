@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f12b5d7a_41bfa378",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 621,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2022-11-09T09:37:42Z",
+      "side": 1,
+      "message": "Don\u0027t wait for Service if pm.hasSystemFeature(PackageManager.FEATURE_NFC) is false",
+      "range": {
+        "startLine": 621,
+        "startChar": 0,
+        "endLine": 621,
+        "endChar": 57
+      },
+      "revId": "95d6932e7cdf2d3f41dd64b7a4726f40e374e0e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
