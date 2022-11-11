@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "141ca6ba_f1cd7527",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1306902
+      },
+      "writtenOn": "2022-11-11T02:58:55Z",
+      "side": 1,
+      "message": "Verified on with/without NFC devices.",
+      "revId": "a8c470fb712a05252755d5df0eb02370fc249148",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
