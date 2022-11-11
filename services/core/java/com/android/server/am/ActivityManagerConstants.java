@@ -246,7 +246,12 @@ final class ActivityManagerConstants extends ContentObserver {
     private static final String KEY_MAX_PHANTOM_PROCESSES = "max_phantom_processes";
 
     /**
-     * Low swap threshold(%) - Trim cached apps to maintian this minimum free swap
+     * Enables cached app trimming by low swap threshold
+     */
+    private static final String KEY_USE_LOW_SWAP_THRESHOLD = "use_low_swap_threshold";
+
+    /**
+     * Trim LRU cached app when swap falls below this minimum percentage.
      */
     private static final String KEY_LOW_SWAP_THRESHOLD_PERCENT = "low_swap_threshold_percent";
 
@@ -838,6 +843,8 @@ final class ActivityManagerConstants extends ContentObserver {
      */
     private static final long DEFAULT_MIN_ASSOC_LOG_DURATION = 5 * 60 * 1000; // 5 mins
 
+    private static final boolean DEFAULT_USE_LOW_SWAP_THRESHOLD = false;
+
     private static final float DEFAULT_LOW_SWAP_THRESHOLD_PERCENT = 0.10f;
 
     private static final String KEY_MIN_ASSOC_LOG_DURATION = "min_assoc_log_duration";
@@ -871,6 +878,7 @@ final class ActivityManagerConstants extends ContentObserver {
     public static int BINDER_HEAVY_HITTER_AUTO_SAMPLER_BATCHSIZE;
     public static float BINDER_HEAVY_HITTER_AUTO_SAMPLER_THRESHOLD;
     public static float CUR_LOW_SWAP_THRESHOLD_PERCENT;
+    public static boolean USE_LOW_SWAP_THRESHOLD;
 
     private final OnPropertiesChangedListener mOnDeviceConfigChangedListener =
             new OnPropertiesChangedListener() {
@@ -998,8 +1006,11 @@ final class ActivityManagerConstants extends ContentObserver {
                             case KEY_NETWORK_ACCESS_TIMEOUT_MS:
                                 updateNetworkAccessTimeoutMs();
                                 break;
+                            case KEY_USE_LOW_SWAP_THRESHOLD:
+                                updateUseLowSwapThreshold();
+                                break;
                             case KEY_LOW_SWAP_THRESHOLD_PERCENT:
-                                updateLowSwapThreshold();
+                                updateLowSwapThresholdPercent();
                                 break;
                             default:
                                 break;
@@ -1603,7 +1614,14 @@ final class ActivityManagerConstants extends ContentObserver {
         CUR_TRIM_CACHED_PROCESSES = (MAX_CACHED_PROCESSES-rawMaxEmptyProcesses)/3;
     }
 
-    private void updateLowSwapThreshold() {
+    private void updateUseLowSwapThreshold() {
+        USE_LOW_SWAP_THRESHOLD = DeviceConfig.getBoolean(
+                DeviceConfig.NAMESPACE_ACTIVITY_MANAGER,
+                KEY_USE_LOW_SWAP_THRESHOLD,
+                DEFAULT_USE_LOW_SWAP_THRESHOLD);
+    }
+
+    private void updateLowSwapThresholdPercent() {
         CUR_LOW_SWAP_THRESHOLD_PERCENT = DeviceConfig.getFloat(
                 DeviceConfig.NAMESPACE_ACTIVITY_MANAGER,
                 KEY_LOW_SWAP_THRESHOLD_PERCENT,

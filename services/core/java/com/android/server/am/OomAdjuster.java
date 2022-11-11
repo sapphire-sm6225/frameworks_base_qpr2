@@ -1063,7 +1063,6 @@ public class OomAdjuster {
         int numEmpty = 0;
         int numTrimming = 0;
 
-        boolean enabledLowSwapThreshold = true;             // TODO: Configure from phenotype
         double freeSwapPercentage = getFreeSwapPercent();
         ProcessRecord lruCachedApp = null;
 
@@ -1158,8 +1157,7 @@ public class OomAdjuster {
             }
         }
 
-        if (enabledLowSwapThreshold
-                && lruCachedApp != null
+        if (mConstants.USE_LOW_SWAP_THRESHOLD && lruCachedApp != null
                 && freeSwapPercentage < mConstants.CUR_LOW_SWAP_THRESHOLD_PERCENT
                 && freeSwapPercentage < mLastFreeSwapPercentage)
         {
