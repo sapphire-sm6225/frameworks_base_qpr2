@@ -1033,6 +1033,12 @@ public class OomAdjuster {
 
     private long mNextNoKillDebugMessageTime;
 
+    static double mLastFreeSwapPercentage = 1.00;
+
+    static private double getFreeSwapPercent() {
+        return CachedAppOptimizer.getFreeSwapPercent();
+    }
+
     @GuardedBy({"mService", "mProcLock"})
     private boolean updateAndTrimProcessLSP(final long now, final long nowElapsed,
             final long oldTime, final ActiveUids activeUids) {
@@ -1056,6 +1062,11 @@ public class OomAdjuster {
         int numCachedExtraGroup = 0;
         int numEmpty = 0;
         int numTrimming = 0;
+
+        boolean enabledLowSwapThreshold = true;             // TODO: Configure from phenotype
+        double lowSwapThresholdPercentage = 0.01;           // TODO: Configure from phenotype
+        double freeSwapPercentage = getFreeSwapPercent();
+        ProcessRecord lruCachedApp = null;
 
         for (int i = numLru - 1; i >= 0; i--) {
             ProcessRecord app = lruList.get(i);
@@ -1094,6 +1105,8 @@ public class OomAdjuster {
                                     ApplicationExitInfo.REASON_OTHER,
                                     ApplicationExitInfo.SUBREASON_TOO_MANY_CACHED,
                                     true);
+                        } else {
+                            lruCachedApp = app;
                         }
                         break;
                     case PROCESS_STATE_CACHED_EMPTY:
@@ -1113,6 +1126,8 @@ public class OomAdjuster {
                                         ApplicationExitInfo.REASON_OTHER,
                                         ApplicationExitInfo.SUBREASON_TOO_MANY_EMPTY,
                                         true);
+                            } else {
+                                lruCachedApp = app;
                             }
                         }
                         break;
@@ -1143,6 +1158,19 @@ public class OomAdjuster {
                 }
             }
         }
+
+        if (enabledLowSwapThreshold
+                && lruCachedApp != null
+                && freeSwapPercentage < lowSwapThresholdPercentage
+                && freeSwapPercentage < mLastFreeSwapPercentage)
+        {
+                lruCachedApp.killLocked("cached and swap low",
+                        ApplicationExitInfo.REASON_OTHER,
+                        ApplicationExitInfo.SUBREASON_TOO_MANY_CACHED,
+                        true);
+        }
+
+        mLastFreeSwapPercentage = freeSwapPercentage;
 
         return mService.mAppProfiler.updateLowMemStateLSP(numCached, numEmpty, numTrimming);
     }
