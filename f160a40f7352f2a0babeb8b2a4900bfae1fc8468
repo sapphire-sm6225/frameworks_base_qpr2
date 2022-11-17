@@ -16,6 +16,24 @@
       "message": "I\u0027m not the expert of this part.\n\nFrom code review\u0027s perspective, moving mContext.get() out of method looks good to me.\nHowever, catch RuntimeException might be a bit too aggressive.\n\nI\u0027m not sure if failure callback need to be invoked at all kinds of failure cases or not, simply leaving this comments for others to review.",
       "revId": "f160a40f7352f2a0babeb8b2a4900bfae1fc8468",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3ae8f05_6e67f0fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1275415
+      },
+      "writtenOn": "2022-11-17T06:28:23Z",
+      "side": 1,
+      "message": "Hi Bonian,\n\n`catch RuntimeException` is for the reason that most [Camera\u0027s API](https://cs.android.com/android/platform/superproject/+/master:frameworks/base/core/java/android/hardware/Camera.java;l\u003d158?q\u003dandroid.hardware.Camera\u0026sq\u003d) throws it, so we have to do like this to make a safe call.\n\nI tried to fix this issue under the principle of \"minimal modification\", in another words I didn\u0027t intend to change much of google\u0027s code design.\n\nFrom what I can see, most code under this package are migrated from Settings Project, I guess the reason people are not actively reviewing the code is because the responsibilities are not yet clear? Also it is suggested that most of these code should migrate to Camera2 API or so.\n\nFor all the things above, Thanks for your follow-up!",
+      "parentUuid": "6ea69bc7_990ff14d",
+      "revId": "f160a40f7352f2a0babeb8b2a4900bfae1fc8468",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
