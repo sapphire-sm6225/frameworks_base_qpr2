@@ -8315,6 +8315,34 @@ public class TelephonyManager {
         }
     }
 
+    //public void setUserControlledPlmns(@NonNull List<String> fplmns) {
+    //}
+
+   
+    public String[] getUserControlledPlmns() {
+        return getForbiddenPlmns(getSubId(), APPTYPE_USIM);
+    }
+    
+    @hide
+    @SystemApi
+    public @NotNull String[] getUserControlledPlmns(int subId, int appType) {
+        try {
+            ITelephony telephony = getITelephony();
+            if (telephony == null)
+                return null;
+            //return telephony.getUserControlledPlmns(subId, appType, mContext.getOpPackageName(),
+              //      getAttributionTag());
+        } catch (RemoteException ex) {
+            throw ex.rethrowFromSystemServer();
+            return null;
+        } catch (NullPointerException ex) {
+            // This could happen before phone starts
+            return null;
+        }
+    }
+
+    
+
     /**
      * Returns an array of Forbidden PLMNs from the USIM App
      * Returns null if the query fails.
@@ -8340,7 +8368,6 @@ public class TelephonyManager {
      * @return fplmns an array of forbidden PLMNs
      * @hide
      */
-    @RequiresPermission(android.Manifest.permission.READ_PHONE_STATE)
     public String[] getForbiddenPlmns(int subId, int appType) {
         try {
             ITelephony telephony = getITelephony();
