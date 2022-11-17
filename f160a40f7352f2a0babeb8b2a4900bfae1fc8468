@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ea69bc7_990ff14d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1387063
+      },
+      "writtenOn": "2022-11-17T06:09:59Z",
+      "side": 1,
+      "message": "I\u0027m not the expert of this part.\n\nFrom code review\u0027s perspective, moving mContext.get() out of method looks good to me.\nHowever, catch RuntimeException might be a bit too aggressive.\n\nI\u0027m not sure if failure callback need to be invoked at all kinds of failure cases or not, simply leaving this comments for others to review.",
+      "revId": "f160a40f7352f2a0babeb8b2a4900bfae1fc8468",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
