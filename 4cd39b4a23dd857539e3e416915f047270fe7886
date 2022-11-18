@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "380e21c5_d34d5289",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-11-18T23:20:18Z",
+      "side": 1,
+      "message": "This seems fine as is.\n\nI think if we migrate over to putting the actual key there, then yes. But until then, let\u0027s just keep these consistent within this file.",
+      "parentUuid": "ce3c8a36_706f8839",
+      "range": {
+        "startLine": 111,
+        "startChar": 0,
+        "endLine": 111,
+        "endChar": 6
+      },
+      "revId": "4cd39b4a23dd857539e3e416915f047270fe7886",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "24cb8a6c_c563fac8",
