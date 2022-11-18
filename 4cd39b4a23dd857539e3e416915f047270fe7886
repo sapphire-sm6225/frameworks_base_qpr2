@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6efcd710_7ae65e9e",
+        "filename": "core/java/android/net/vcn/VcnManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-11-18T01:51:16Z",
+      "side": 1,
+      "message": "Hmm, now that this isn\u0027t just a boolean, let\u0027s annotate what the expected type is.",
+      "range": {
+        "startLine": 111,
+        "startChar": 0,
+        "endLine": 111,
+        "endChar": 6
+      },
+      "revId": "4cd39b4a23dd857539e3e416915f047270fe7886",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24cb8a6c_c563fac8",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-11-18T01:51:16Z",
+      "side": 1,
+      "message": "Let\u0027s make this a global static constant?",
+      "range": {
+        "startLine": 374,
+        "startChar": 0,
+        "endLine": 374,
+        "endChar": 89
+      },
+      "revId": "4cd39b4a23dd857539e3e416915f047270fe7886",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "188bdcc6_4a61935d",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-11-18T01:51:16Z",
+      "side": 1,
+      "message": "Nit, suggest using a default value here, so we know it\u0027s non-null.",
+      "range": {
+        "startLine": 387,
+        "startChar": 46,
+        "endLine": 387,
+        "endChar": 75
+      },
+      "revId": "4cd39b4a23dd857539e3e416915f047270fe7886",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2fbd914_9261ed03",
+        "filename": "services/core/java/com/android/server/VcnManagementService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 392,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-11-18T01:51:16Z",
+      "side": 1,
+      "message": "Can we annotate that this is because we need to box the ints?\n\nMaybe `// Convert to boxed set`",
+      "range": {
+        "startLine": 392,
+        "startChar": 12,
+        "endLine": 392,
+        "endChar": 17
+      },
+      "revId": "4cd39b4a23dd857539e3e416915f047270fe7886",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b98c321a_187d6600",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 393,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-11-18T01:51:16Z",
+      "side": 1,
+      "message": "If we just did new `Collections.unmodifiableMap(ArrayMap(subIdToInfoMap));`, is that enough?\n\nThen we don\u0027t have to manually copy each entry over.",
+      "range": {
+        "startLine": 393,
+        "startChar": 34,
+        "endLine": 393,
+        "endChar": 42
+      },
+      "revId": "4cd39b4a23dd857539e3e416915f047270fe7886",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb997c55_821307ca",
+        "filename": "services/core/java/com/android/server/vcn/util/PersistableBundleUtils.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 555,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-11-18T01:51:16Z",
+      "side": 1,
+      "message": "Nit suggest adding a \"defaultValue\" as the getInt() method has",
+      "range": {
+        "startLine": 555,
+        "startChar": 50,
+        "endLine": 555,
+        "endChar": 53
+      },
+      "revId": "4cd39b4a23dd857539e3e416915f047270fe7886",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
