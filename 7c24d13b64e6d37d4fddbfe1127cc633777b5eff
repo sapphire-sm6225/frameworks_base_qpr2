@@ -16,6 +16,23 @@
       "message": "note - this IS in #llndk/#systemapi, but also - b/233915142 - less careful APIs have already been admitted",
       "revId": "7c24d13b64e6d37d4fddbfe1127cc633777b5eff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72f05184_50884a50",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-11-18T19:17:44Z",
+      "side": 1,
+      "message": "Internal changes reverted",
+      "revId": "7c24d13b64e6d37d4fddbfe1127cc633777b5eff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
