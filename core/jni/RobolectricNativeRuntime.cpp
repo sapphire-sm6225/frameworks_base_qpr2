@@ -51,7 +51,7 @@ int AndroidRuntime::registerNativeMethods(JNIEnv* env, const char* className,
     std::string classNameString = fullClassName.substr(fullClassName.find_last_of("/"));
     std::string roboNativeBindingClass =
             "org/robolectric/nativeruntime" + classNameString + "Natives";
-    jclass clazz = env->FindClass(roboNativeBindingClass.c_str());
+    jclass clazz = FindClassOrDie(env, roboNativeBindingClass.c_str());
     return env->RegisterNatives(clazz, gMethods, numMethods);
 }
 
