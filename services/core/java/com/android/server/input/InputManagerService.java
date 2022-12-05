@@ -741,6 +741,18 @@ public class InputManagerService extends IInputManager.Stub
         monitor.remove();
     }
 
+    private void setSpyWindowGestureMonitorDoNotPilfer(IBinder inputChannelToken,
+                                                       boolean notPilfer) {
+        final GestureMonitorSpyWindow monitor;
+        synchronized (mInputMonitors) {
+            monitor = mInputMonitors.get(inputChannelToken);
+        }
+        if (monitor == null) {
+            return;
+        }
+        monitor.setDoNotPilfer(notPilfer);
+    }
+
     /**
      * Creates an input monitor that will receive pointer events for the purposes of system-wide
      * gesture interpretation.
@@ -3515,6 +3527,11 @@ public class InputManagerService extends IInputManager.Stub
         @Override
         public void pilferPointers() {
             mNative.pilferPointers(mInputChannelToken);
+        }
+
+        @Override
+        public void setDoNotPilfer(boolean notPilfer) {
+            setSpyWindowGestureMonitorDoNotPilfer(mInputChannelToken, notPilfer);
         }
 
         @Override

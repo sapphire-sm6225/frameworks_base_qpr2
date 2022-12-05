@@ -88,6 +88,23 @@ class GestureMonitorSpyWindow {
         mClientChannel.dispose();
     }
 
+    void setDoNotPilfer(boolean notPilfer) {
+        final boolean currentDoNotPilfer =
+                (mWindowHandle.inputConfig & InputConfig.DO_NOT_PILFER) != 0;
+        if (currentDoNotPilfer == notPilfer) {
+            // Not changed.
+            return;
+        }
+        if (notPilfer) {
+            mWindowHandle.inputConfig |= InputConfig.DO_NOT_PILFER;
+        } else {
+            mWindowHandle.inputConfig ^= InputConfig.DO_NOT_PILFER;
+        }
+        final SurfaceControl.Transaction t = new SurfaceControl.Transaction();
+        t.setInputWindowInfo(mInputSurface, mWindowHandle);
+        t.apply();
+    }
+
     String dump() {
         return "name='" + mWindowHandle.name + "', inputChannelToken="
                 + mClientChannel.getToken() + " displayId=" + mWindowHandle.displayId;

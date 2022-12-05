@@ -62,6 +62,18 @@ public final class InputMonitor implements Parcelable {
     }
 
     /**
+     * If set do not pilfer, other gesture monitor can't pilfer its pointer stream, otherwise can
+     * pilfer.
+     */
+    public void setDoNotPilfer(boolean notPilfer) {
+        try {
+            mHost.setDoNotPilfer(notPilfer);
+        } catch (RemoteException e) {
+            e.rethrowFromSystemServer();
+        }
+    }
+
+    /**
      * Disposes the input monitor.
      *
      * Explicitly release all of the resources this monitor is holding on to (e.g. the
@@ -177,10 +189,10 @@ public final class InputMonitor implements Parcelable {
     };
 
     @DataClass.Generated(
-            time = 1637697281750L,
+            time = 1670240802971L,
             codegenVersion = "1.0.23",
             sourceFile = "frameworks/base/core/java/android/view/InputMonitor.java",
-            inputSignatures = "private static final  java.lang.String TAG\nprivate static final  boolean DEBUG\nprivate final @android.annotation.NonNull android.view.InputChannel mInputChannel\nprivate final @android.annotation.NonNull android.view.IInputMonitorHost mHost\npublic  void pilferPointers()\npublic  void dispose()\nclass InputMonitor extends java.lang.Object implements [android.os.Parcelable]\n@com.android.internal.util.DataClass(genToString=true)")
+            inputSignatures = "private static final  java.lang.String TAG\nprivate static final  boolean DEBUG\nprivate final @android.annotation.NonNull android.view.InputChannel mInputChannel\nprivate final @android.annotation.NonNull android.view.IInputMonitorHost mHost\npublic  void pilferPointers()\npublic  void setDoNotPilfer(boolean)\npublic  void dispose()\nclass InputMonitor extends java.lang.Object implements [android.os.Parcelable]\n@com.android.internal.util.DataClass(genToString=true)")
     @Deprecated
     private void __metadata() {}
 

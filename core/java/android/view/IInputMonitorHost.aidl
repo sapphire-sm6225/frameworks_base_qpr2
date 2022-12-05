@@ -21,5 +21,7 @@ package android.view;
  */
 oneway interface IInputMonitorHost {
     void pilferPointers();
+    // If true, other gesture monitors can't pilfer pointer stream.
+    void setDoNotPilfer(in boolean notPilfer);
     void dispose();
 }
