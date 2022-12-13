@@ -429,6 +429,11 @@ public class VolumeDialogControllerImpl implements VolumeDialogController, Dumpa
                             AudioManager.DEVICE_OUT_BLUETOOTH_A2DP_SPEAKER |
                             AudioManager.DEVICE_OUT_BLE_HEADSET)) != 0;
             changed |= updateStreamRoutedToBluetoothW(stream, routedToBluetooth);
+        } else if (stream == AudioManager.STREAM_VOICE_CALL) {
+            final boolean routedToBluetooth =
+                    (mAudio.getDevicesForStream(AudioManager.STREAM_VOICE_CALL) &
+                            (AudioManager.DEVICE_OUT_BLE_HEADSET)) != 0;
+            changed |= updateStreamRoutedToBluetoothW(stream, routedToBluetooth);
         }
         return changed;
     }
@@ -452,7 +457,7 @@ public class VolumeDialogControllerImpl implements VolumeDialogController, Dumpa
         }
         int lastAudibleStreamVolume = getAudioManagerStreamVolume(stream);
         changed |= updateStreamLevelW(stream, lastAudibleStreamVolume);
-        changed |= checkRoutedToBluetoothW(showUI ? AudioManager.STREAM_MUSIC : stream);
+        changed |= checkRoutedToBluetoothW(stream);
         if (changed) {
             mCallbacks.onStateChanged(mState);
         }
@@ -1171,7 +1176,7 @@ public class VolumeDialogControllerImpl implements VolumeDialogController, Dumpa
                 Slog.d(TAG, "onRemoteVolumeChanged: stream: " + stream + " showui? " + showUI);
                 boolean changed = updateActiveStreamW(stream);
                 if (showUI) {
-                    changed |= checkRoutedToBluetoothW(AudioManager.STREAM_MUSIC);
+                    changed |= checkRoutedToBluetoothW(stream);
                 }
                 if (changed) {
                     Slog.d(TAG, "onRemoteChanged: updatingState");
