@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "23f6dc97_40613a46",
+        "filename": "core/java/android/security/net/config/SystemCertificateSource.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1334152
+      },
+      "writtenOn": "2022-12-13T16:02:22Z",
+      "side": 1,
+      "message": "I think we need to prepend _something_ here for host builds, but it won\u0027t be `$ANDROID_ROOT`.  We can figure it out in a later CL but maybe add a TODO here to track it`?",
+      "range": {
+        "startLine": 42,
+        "startChar": 33,
+        "endLine": 42,
+        "endChar": 37
+      },
+      "revId": "1ae558942cce0693f0c62fa23e0355e41277ba77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
