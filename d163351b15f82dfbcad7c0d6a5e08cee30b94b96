@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9eb88264_180834dd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2022-12-13T23:46:27Z",
+      "side": 1,
+      "message": "I wish I have split this internal change into two.  Since it\u0027s not, here\u0027s the partial cherry-pick... Please let me know if you see any problem.",
+      "range": {
+        "startLine": 24,
+        "startChar": 11,
+        "endLine": 24,
+        "endChar": 52
+      },
+      "revId": "d163351b15f82dfbcad7c0d6a5e08cee30b94b96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
