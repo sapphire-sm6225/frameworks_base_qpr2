@@ -16,6 +16,23 @@
       "message": "Verified on with/without NFC devices.",
       "revId": "a8c470fb712a05252755d5df0eb02370fc249148",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb57f936_f4845348",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1004333
+      },
+      "writtenOn": "2022-12-13T18:10:56Z",
+      "side": 1,
+      "message": "This CL has been found through bisection to be the root cause of the Droidfood blocking bug: 262191143 A revert will be made.",
+      "revId": "a8c470fb712a05252755d5df0eb02370fc249148",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
