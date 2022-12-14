@@ -16,6 +16,24 @@
       "message": "Can we add a test for the change as well?\n\n+dipankarb@ for review",
       "revId": "a1a266da426e1460b4c0ed0c9c03a8811b536c07",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82c6d867_0016f1ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1969160
+      },
+      "writtenOn": "2022-12-14T13:09:37Z",
+      "side": 1,
+      "message": "We can unplug the charging cable when GC enable and check if next period GC is disabled.\nHi Daeho, @daehojeong@google.com\nDo you have any advice?",
+      "parentUuid": "ce791915_67748f39",
+      "revId": "a1a266da426e1460b4c0ed0c9c03a8811b536c07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
