@@ -70,6 +70,24 @@
       "parentUuid": "8acfc7d6_77430b7a",
       "revId": "a1a266da426e1460b4c0ed0c9c03a8811b536c07",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "705b6df0_1282957e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1651802
+      },
+      "writtenOn": "2022-12-14T18:20:58Z",
+      "side": 1,
+      "message": "Hmm, I have no idea on whether we can make those tests when we need to unplug a physical charging cable. Do you have any suggestion?",
+      "parentUuid": "fc314268_661618ce",
+      "revId": "a1a266da426e1460b4c0ed0c9c03a8811b536c07",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
