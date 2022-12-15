@@ -16,6 +16,23 @@
       "message": "See aosp/2359449 for the first tests that we\u0027ll be landing.",
       "revId": "76252ee7de3cb8ff342cfd6c5bfcfc4d6ec6d14e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "17bd8ce2_8d080d46",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2022-12-15T22:48:26Z",
+      "side": 1,
+      "message": "These test modules (servicestests, etc etc) are getting super messy and not well maintained.\n\nCould you instead create a new module just for your test?",
+      "revId": "76252ee7de3cb8ff342cfd6c5bfcfc4d6ec6d14e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
