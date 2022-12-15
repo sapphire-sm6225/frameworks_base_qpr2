@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87de3a66_b7cb3fa9",
+        "filename": "core/java/android/security/rkp/IRemoteProvisioning.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2022-12-15T19:59:11Z",
+      "side": 0,
+      "message": "I don\u0027t think it makes sense to implement cancel on this. There\u0027s no blocking I/O or anything involved.",
+      "range": {
+        "startLine": 67,
+        "startChar": 9,
+        "endLine": 67,
+        "endChar": 30
+      },
+      "revId": "ddfaa610f516d5f5112fa0c89131267b006389d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

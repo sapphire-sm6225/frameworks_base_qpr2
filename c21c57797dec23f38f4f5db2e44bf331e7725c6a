@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "055ca27a_b810dca0",
+        "filename": "services/core/java/com/android/server/security/rkp/RemoteProvisioningRegistration.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2022-12-15T19:59:11Z",
+      "side": 1,
+      "message": "See aosp/2359449 for tests.\n\nSplit the change to avoid waiting on OWNERS for the tests.",
+      "range": {
+        "startLine": 37,
+        "startChar": 12,
+        "endLine": 37,
+        "endChar": 42
+      },
+      "revId": "c21c57797dec23f38f4f5db2e44bf331e7725c6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
