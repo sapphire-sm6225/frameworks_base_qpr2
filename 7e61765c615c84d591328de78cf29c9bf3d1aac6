@@ -16,6 +16,24 @@
       "message": "missing copyright",
       "revId": "7e61765c615c84d591328de78cf29c9bf3d1aac6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "370185a4_6295ac37",
+        "filename": "services/core/java/com/android/server/security/rkp/TEST_MAPPING",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1833664
+      },
+      "writtenOn": "2022-12-20T18:32:14Z",
+      "side": 1,
+      "message": "I\u0027ve never seen copyright in a TEST_MAPPING: https://cs.android.com/search?q\u003df:TEST_MAPPING%5Cb%20copyright\n\nLeaving it out. The xml, bp, and java files all have copyright headers.",
+      "parentUuid": "0459eaf2_73bcbd24",
+      "revId": "7e61765c615c84d591328de78cf29c9bf3d1aac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
