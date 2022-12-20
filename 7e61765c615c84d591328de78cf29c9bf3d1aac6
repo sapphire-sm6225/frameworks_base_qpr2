@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0459eaf2_73bcbd24",
+        "filename": "services/core/java/com/android/server/security/rkp/TEST_MAPPING",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2022-12-20T18:22:59Z",
+      "side": 1,
+      "message": "missing copyright",
+      "revId": "7e61765c615c84d591328de78cf29c9bf3d1aac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
