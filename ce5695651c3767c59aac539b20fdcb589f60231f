@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e71ab1d_5ca3c14a",
+        "filename": "core/java/android/security/net/config/SystemCertificateSource.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2022-12-21T03:10:42Z",
+      "side": 1,
+      "message": "Should it be /apex/com.android.conscrypt/etc/cacerts instead of /data/apex/com.android.conscrypt/etc/cacerts ?",
+      "revId": "ce5695651c3767c59aac539b20fdcb589f60231f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
