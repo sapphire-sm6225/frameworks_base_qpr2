@@ -145,7 +145,7 @@ public class ArtManagerService extends android.content.pm.dex.IArtManager.Stub {
      *   - on debuggable builds the shell user can take profile snapshots of any app.
      *   - on non-debuggable builds the shell user can only take snapshots of debuggable apps.
      *
-     * Returns true iff the callingUid is the shell uid and the shell is allowed snapshot profiles.
+     * Returns true if the callingUid is the shell uid and the shell is allowed snapshot profiles.
      *
      * Note that the root users will go through the regular {@link #checkAndroidPermissions) checks.
      */
