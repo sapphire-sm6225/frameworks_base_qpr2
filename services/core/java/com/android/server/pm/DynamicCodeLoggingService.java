@@ -32,8 +32,7 @@ import com.android.server.pm.dex.DynamicCodeLogger;
 
 import libcore.util.HexEncoding;
 
-import java.util.ArrayList;
-import java.util.List;
+import java.util.AbstractList;
 import java.util.concurrent.TimeUnit;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
@@ -232,48 +231,68 @@ public class DynamicCodeLoggingService extends JobService {
 
                 DynamicCodeLogger dynamicCodeLogger = getDynamicCodeLogger();
 
-                List<EventLog.Event> events = new ArrayList<>();
-                EventLog.readEvents(tags, events);
                 Matcher matcher = EXECUTE_NATIVE_AUDIT_PATTERN.matcher("");
-                for (int i = 0; i < events.size(); ++i) {
-                    if (mAuditWatchingStopRequested) {
-                        Log.w(TAG, "Stopping AuditWatchingJob run at scheduler request");
-                        return false;
+                // The JNI code will create an EventLog.Event instance each time it read an event
+                // log from logd, and invoke ArrayList#add() to add the instance into our events
+                // list
+                // If there were too many audit logs in logd's buffer (because OEM and the end user
+                // could increase the event log buffer), store all of the logs could lead us to OOM
+                AbstractList<EventLog.Event> events = new AbstractList<EventLog.Event>() {
+                    @Override
+                    public int size() {
+                        return 0;
                     }
 
-                    EventLog.Event event = events.get(i);
-
-                    // Discard clearly unrelated messages as quickly as we can.
-                    int uid = event.getUid();
-                    if (!Process.isApplicationUid(uid)) {
-                        continue;
-                    }
-                    Object data = event.getData();
-                    if (!(data instanceof String)) {
-                        continue;
-                    }
-                    String message = (String) data;
-                    if (!message.startsWith(AVC_PREFIX)) {
-                        continue;
+                    @Override
+                    public EventLog.Event get(int index) {
+                        return null;
                     }
 
-                    // And then use a regular expression to verify it's one of the messages we're
-                    // interested in and to extract the path of the file being loaded.
-                    // Reuse the Matcher to avoid unnecessary string garbage caused by libcore's
-                    // regex matching.
-                    matcher.reset(message);
-                    if (!matcher.matches()) {
-                        continue;
-                    }
-                    String path = matcher.group(1);
-                    if (path == null) {
-                        // If the path contains spaces or various weird characters the kernel
-                        // hex-encodes the bytes; we need to undo that.
-                        path = unhex(matcher.group(2));
-                    }
-                    dynamicCodeLogger.recordNative(uid, path);
-                }
+                    @Override
+                    public void add(int index, EventLog.Event event) {
+                        if (mAuditWatchingStopRequested) {
+                            throw new RuntimeException("Stopping AuditWatchingJob run at scheduler request");
+                        }
 
+                        // Discard clearly unrelated messages as quickly as we can.
+                        int uid = event.getUid();
+                        if (!Process.isApplicationUid(uid)) {
+                            return;
+                        }
+                        Object data = event.getData();
+                        if (!(data instanceof String)) {
+                            return;
+                        }
+                        String message = (String) data;
+                        if (!message.startsWith(AVC_PREFIX)) {
+                            return;
+                        }
+
+                        // And then use a regular expression to verify it's one of the messages we're
+                        // interested in and to extract the path of the file being loaded.
+                        // Reuse the Matcher to avoid unnecessary string garbage caused by libcore's
+                        // regex matching.
+                        matcher.reset(message);
+                        if (!matcher.matches()) {
+                            return;
+                        }
+                        String path = matcher.group(1);
+                        if (path == null) {
+                            // If the path contains spaces or various weird characters the kernel
+                            // hex-encodes the bytes; we need to undo that.
+                            path = unhex(matcher.group(2));
+                        }
+                        dynamicCodeLogger.recordNative(uid, path);
+                        return;
+                    }
+
+                    @Override
+                    public boolean add(EventLog.Event event) {
+                        add(0, event);
+                        return true;
+                    }
+                };
+                EventLog.readEvents(tags, events);
                 return true;
             } catch (Exception e) {
                 Log.e(TAG, "AuditWatchingJob failed", e);
