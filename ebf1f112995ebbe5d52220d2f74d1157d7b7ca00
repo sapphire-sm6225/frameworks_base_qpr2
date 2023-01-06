@@ -16,6 +16,52 @@
       "message": "+1 for OWNERS approval of the OWNERS file.",
       "revId": "ebf1f112995ebbe5d52220d2f74d1157d7b7ca00",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ae3e88e_9fa8186c",
+        "filename": "services/tests/RemoteProvisioningServiceTests/src/com/android/server/security/rkp/RemoteProvisioningRegistrationTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1139038
+      },
+      "writtenOn": "2023-01-06T16:30:40Z",
+      "side": 1,
+      "message": "nit: it looks like the same callback is used successfully in the other tests?\n\nedit: oh, the callback isn\u0027t associated with a `getKey()` call in this one.",
+      "range": {
+        "startLine": 128,
+        "startChar": 32,
+        "endLine": 128,
+        "endChar": 47
+      },
+      "revId": "ebf1f112995ebbe5d52220d2f74d1157d7b7ca00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb96bb27_a7ab7c9c",
+        "filename": "services/tests/RemoteProvisioningServiceTests/src/com/android/server/security/rkp/RemoteProvisioningRegistrationTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1139038
+      },
+      "writtenOn": "2023-01-06T16:30:40Z",
+      "side": 1,
+      "message": "nit: would `notNull()` be helpful here, or just verbose?",
+      "range": {
+        "startLine": 157,
+        "startChar": 77,
+        "endLine": 157,
+        "endChar": 82
+      },
+      "revId": "ebf1f112995ebbe5d52220d2f74d1157d7b7ca00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
