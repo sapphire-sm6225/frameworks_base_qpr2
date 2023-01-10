@@ -103,6 +103,18 @@ public class WakeupMessage implements AlarmManager.OnAlarmListener {
     }
 
     /**
+     * Schedule the message to be delivered within a given window of time in milliseconds of the
+     * {@link android.os.SystemClock#elapsedRealtime SystemClock.elapsedRealtime()} clock and wakeup
+     * the device when it goes off. If schedule is called multiple times without the message being
+     * dispatched then the alarm is rescheduled to the new time.
+     */
+    public synchronized void scheduleWindow(long when, long length) {
+        mAlarmManager.setWindow(
+                AlarmManager.ELAPSED_REALTIME_WAKEUP, when, length, mCmdName, this, mHandler);
+        mScheduled = true;
+    }
+
+    /**
      * Cancel all pending messages. This includes alarms that may have been fired, but have not been
      * run on the handler yet.
      */
