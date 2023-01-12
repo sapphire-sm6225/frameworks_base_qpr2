@@ -22,6 +22,30 @@
       },
       "revId": "70dbade05c56a3433d6fc7acfe3bdc0b78c1c1b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ff63f0bc_89a07c38",
+        "filename": "core/java/android/app/admin/Provisioning_OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1963826
+      },
+      "writtenOn": "2023-01-12T11:28:47Z",
+      "side": 1,
+      "message": "Yeah, I\u0027ve discovered that when you create an mdb group `mdb/my-mdb-group` it automatically creates a matching `g/mdb.my-mdb-group` and syncs all the users to it (even if you modify mdb userlist later). One less place to manage that way.",
+      "parentUuid": "06d81e27_c72b23f5",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 3
+      },
+      "revId": "70dbade05c56a3433d6fc7acfe3bdc0b78c1c1b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
