@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "06d81e27_c72b23f5",
+        "filename": "core/java/android/app/admin/Provisioning_OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1895485
+      },
+      "writtenOn": "2023-01-12T11:19:47Z",
+      "side": 1,
+      "message": "The WorkDeviceExperience_OWNERS doesn\u0027t have the \"mdb.\" part for the group alias - but if this works anyway then you can ignore this comment.",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 3
+      },
+      "revId": "70dbade05c56a3433d6fc7acfe3bdc0b78c1c1b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
