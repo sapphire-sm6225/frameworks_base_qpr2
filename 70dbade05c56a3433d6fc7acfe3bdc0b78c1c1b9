@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a152b527_725953ef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1411450
+      },
+      "writtenOn": "2023-01-12T11:50:13Z",
+      "side": 1,
+      "message": "I\u0027d recommend leaving Alex as LAST_RESORT as a fallback if we need to force changes and your team are unavailable",
+      "revId": "70dbade05c56a3433d6fc7acfe3bdc0b78c1c1b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "06d81e27_c72b23f5",
