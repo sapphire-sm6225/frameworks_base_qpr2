@@ -22,6 +22,30 @@
       },
       "revId": "33b5ee9a5349def52166c8a32be8b645766e34f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "90a0b331_9bb6d161",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/LocalBluetoothLeBroadcastMetadata.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1595229
+      },
+      "writtenOn": "2023-01-13T07:31:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e8eec3c5_2e5fa804",
+      "range": {
+        "startLine": 420,
+        "startChar": 0,
+        "endLine": 420,
+        "endChar": 59
+      },
+      "revId": "33b5ee9a5349def52166c8a32be8b645766e34f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
