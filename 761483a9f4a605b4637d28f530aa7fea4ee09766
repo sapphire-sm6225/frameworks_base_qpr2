@@ -16,6 +16,23 @@
       "message": "Hello,\nRecently, it seems that wechat(China 1st chat app)looked used file provider.\nAccordingly, the notification sound seems to use the file provider as below.\nmSound\u003dcontent://com.tencent.mm.external.fileprovider/root_path/data/user/0/com.tencent.mm/app_ringtone/phonering.mp3\n\nIn this case, SecurityException occurs during the restoration process.\n12-15 16:20:17.402 10039  3079 30509 W System.err: java.lang.SecurityException: Permission Denial: reading android.support.v4.content.FileProvider uri content://com.tencent.mm.external.fileprovider/root_path/data/data/com.tencent.mm/app_ringtone/phonering.mp3 from pid\u003d0, uid\u003d1000 requires the provider be exported, or grantUriPermission()\n...\n12-15 16:20:17.402 10039  3079 30509 W System.err:  at android.app.INotificationManager$Stub$Proxy.getBackupPayload(INotificationManager.java:6271)\n\nPlease review.\nThank you in advance.",
       "revId": "761483a9f4a605b4637d28f530aa7fea4ee09766",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3267bdf2_123dd149",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060562
+      },
+      "writtenOn": "2023-01-17T14:16:32Z",
+      "side": 1,
+      "message": "Do you mind creating a bug, and adding a test?",
+      "revId": "761483a9f4a605b4637d28f530aa7fea4ee09766",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
