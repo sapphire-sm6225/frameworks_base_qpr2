@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d94d7579_c6ca3104",
+        "filename": "media/java/android/media/MediaFormat.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1633017
+      },
+      "writtenOn": "2023-01-23T03:48:35Z",
+      "side": 1,
+      "message": "Does this mean the below style of mimetype isn\u0027t valid anymore in API \u003e 34?",
+      "range": {
+        "startLine": 174,
+        "startChar": 7,
+        "endLine": 174,
+        "endChar": 33
+      },
+      "revId": "0c49e6f554268708aeb0683318943475163d6a13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
