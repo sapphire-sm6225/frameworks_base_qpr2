@@ -22,6 +22,30 @@
       },
       "revId": "0c49e6f554268708aeb0683318943475163d6a13",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9dcbc0cb_ae3c44f1",
+        "filename": "media/java/android/media/MediaFormat.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1281351
+      },
+      "writtenOn": "2023-01-23T03:51:09Z",
+      "side": 1,
+      "message": "It means that the KEY_CODECS_STRING string format described below will be valid from API \u003e\u003d 34.",
+      "parentUuid": "d94d7579_c6ca3104",
+      "range": {
+        "startLine": 174,
+        "startChar": 7,
+        "endLine": 174,
+        "endChar": 33
+      },
+      "revId": "0c49e6f554268708aeb0683318943475163d6a13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
