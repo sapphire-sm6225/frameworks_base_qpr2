@@ -153,6 +153,12 @@ public final class ImsReasonInfo implements Parcelable {
      * @hide
      */
     public static final int CODE_LOCAL_IMS_NOT_SUPPORTED_ON_DEVICE = 150;
+    /**
+     * Call was disconnected because IWLAN to LTE handover failed on the modem, and modem requested
+     * setting up a new PDN on cellular.
+     * @hide
+     */
+    public static final int CODE_LOCAL_IWLAN_TO_CELLULAR_HANDOVER_FAILED = 151;
 
     /*
      * TIMEOUT (IMS -> Telephony)
@@ -950,6 +956,7 @@ public final class ImsReasonInfo implements Parcelable {
             CODE_LOCAL_CALL_VOLTE_RETRY_REQUIRED,
             CODE_LOCAL_CALL_TERMINATED,
             CODE_LOCAL_HO_NOT_FEASIBLE,
+            CODE_LOCAL_IWLAN_TO_CELLULAR_HANDOVER_FAILED,
             CODE_TIMEOUT_1XX_WAITING,
             CODE_TIMEOUT_NO_ANSWER,
             CODE_TIMEOUT_NO_ANSWER_CALL_UPDATE,
@@ -1134,6 +1141,8 @@ public final class ImsReasonInfo implements Parcelable {
                 "CODE_LOCAL_CALL_VOLTE_RETRY_REQUIRED");
         sImsCodeMap.put(CODE_LOCAL_CALL_TERMINATED, "CODE_LOCAL_CALL_TERMINATED");
         sImsCodeMap.put(CODE_LOCAL_HO_NOT_FEASIBLE, "CODE_LOCAL_HO_NOT_FEASIBLE");
+        sImsCodeMap.put(CODE_LOCAL_IWLAN_TO_CELLULAR_HANDOVER_FAILED,
+                "CODE_LOCAL_IWLAN_TO_CELLULAR_HANDOVER_FAILED");
         sImsCodeMap.put(CODE_TIMEOUT_1XX_WAITING, "CODE_TIMEOUT_1XX_WAITING");
         sImsCodeMap.put(CODE_TIMEOUT_NO_ANSWER, "CODE_TIMEOUT_NO_ANSWER");
         sImsCodeMap.put(CODE_TIMEOUT_NO_ANSWER_CALL_UPDATE, "CODE_TIMEOUT_NO_ANSWER_CALL_UPDATE");

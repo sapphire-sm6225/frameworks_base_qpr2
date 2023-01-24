@@ -1103,6 +1103,13 @@ public final class DataFailCause {
      */
     public static final int NO_RETRY_FAILURE = 0x1000B;
 
+    /**
+     * As part of IWLAN to cellular handover, PDN setup failed on modem.
+     *
+     * @hide
+     */
+    public static final int IWLAN_TO_CELLULAR_HANDOVER_FAILED = 0x1000C;
+
     private static final Map<Integer, String> sFailCauseMap;
     static {
         sFailCauseMap = new HashMap<>();
@@ -1538,6 +1545,7 @@ public final class DataFailCause {
         sFailCauseMap.put(SERVICE_TEMPORARILY_UNAVAILABLE, "SERVICE_TEMPORARILY_UNAVAILABLE");
         sFailCauseMap.put(REQUEST_NOT_SUPPORTED, "REQUEST_NOT_SUPPORTED");
         sFailCauseMap.put(NO_RETRY_FAILURE, "NO_RETRY_FAILURE");
+        sFailCauseMap.put(IWLAN_TO_CELLULAR_HANDOVER_FAILED, "IWLAN_TO_CELLULAR_HANDOVER_FAILED");
     }
 
     private DataFailCause() {
