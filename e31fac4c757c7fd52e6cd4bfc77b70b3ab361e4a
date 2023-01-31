@@ -46,6 +46,30 @@
       },
       "revId": "e31fac4c757c7fd52e6cd4bfc77b70b3ab361e4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "340b9066_c044b4d4",
+        "filename": "media/jni/android_media_tv_Tuner.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 1443524
+      },
+      "writtenOn": "2023-01-31T20:13:56Z",
+      "side": 1,
+      "message": "not. we are moving the topic to internal to solve merge conflict issue.",
+      "parentUuid": "4c700bb2_825da8f9",
+      "range": {
+        "startLine": 651,
+        "startChar": 20,
+        "endLine": 651,
+        "endChar": 112
+      },
+      "revId": "e31fac4c757c7fd52e6cd4bfc77b70b3ab361e4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
