@@ -171,7 +171,7 @@ public class VcnManagementService extends IVcnManagementService.Stub {
     // Public for use in all other VCN classes
     @NonNull public static final LocalLog LOCAL_LOG = new LocalLog(LOCAL_LOG_LINE_COUNT);
 
-    public static final boolean VDBG = false; // STOPSHIP: if true
+    public static final boolean VDBG = true; // STOPSHIP: if true
 
     @VisibleForTesting(visibility = Visibility.PRIVATE)
     static final String VCN_CONFIG_FILE =
@@ -1055,62 +1055,76 @@ public class VcnManagementService extends IVcnManagementService.Stub {
                             + " MANAGE_TEST_NETWORKS");
         }
 
-        return Binder.withCleanCallingIdentity(() -> {
-            // Defensive copy in case this call is in-process and the given NetworkCapabilities
-            // mutates
-            final NetworkCapabilities ncCopy = new NetworkCapabilities(networkCapabilities);
+        return Binder.withCleanCallingIdentity(
+                () -> {
+                    // Defensive copy in case this call is in-process and the given
+                    // NetworkCapabilities
+                    // mutates
+                    final NetworkCapabilities ncCopy = new NetworkCapabilities(networkCapabilities);
 
-            final ParcelUuid subGrp = getSubGroupForNetworkCapabilities(ncCopy);
-            boolean isVcnManagedNetwork = false;
-            boolean isRestricted = false;
-            synchronized (mLock) {
-                final Vcn vcn = mVcns.get(subGrp);
-                if (vcn != null) {
-                    if (vcn.getStatus() == VCN_STATUS_CODE_ACTIVE) {
-                        isVcnManagedNetwork = true;
-                    }
+                    final ParcelUuid subGrp = getSubGroupForNetworkCapabilities(ncCopy);
+                    boolean isVcnManagedNetwork = false;
+                    boolean isRestricted = false;
+                    boolean isTestMode = false;
+                    synchronized (mLock) {
+                        final Vcn vcn = mVcns.get(subGrp);
+                        if (vcn != null) {
+                            if (vcn.getStatus() == VCN_STATUS_CODE_ACTIVE) {
+                                isVcnManagedNetwork = true;
+                            }
 
-                    final Set<Integer> restrictedTransports = mDeps.getRestrictedTransports(
-                            subGrp, mLastSnapshot, mConfigs.get(subGrp));
-                    for (int restrictedTransport : restrictedTransports) {
-                        if (ncCopy.hasTransport(restrictedTransport)) {
-                            if (restrictedTransport == TRANSPORT_CELLULAR) {
-                                // Only make a cell network as restricted when the VCN is in
-                                // active mode.
-                                isRestricted |= (vcn.getStatus() == VCN_STATUS_CODE_ACTIVE);
-                            } else {
-                                isRestricted = true;
-                                break;
+                            final VcnConfig vcnConfig = mConfigs.get(subGrp);
+                            isTestMode = vcnConfig.isTestModeProfile();
+
+                            final Set<Integer> restrictedTransports =
+                                    mDeps.getRestrictedTransports(subGrp, mLastSnapshot, vcnConfig);
+                            for (int restrictedTransport : restrictedTransports) {
+                                if (ncCopy.hasTransport(restrictedTransport)) {
+                                    if (restrictedTransport == TRANSPORT_CELLULAR) {
+                                        // Only make a cell network as restricted when the VCN is in
+                                        // active mode.
+                                        isRestricted |= (vcn.getStatus() == VCN_STATUS_CODE_ACTIVE);
+                                    } else {
+                                        isRestricted = true;
+                                        break;
+                                    }
+                                }
                             }
                         }
                     }
-                }
-            }
 
-            final NetworkCapabilities.Builder ncBuilder = new NetworkCapabilities.Builder(ncCopy);
+                    final NetworkCapabilities.Builder ncBuilder =
+                            new NetworkCapabilities.Builder(ncCopy);
 
-            if (isVcnManagedNetwork) {
-                ncBuilder.removeCapability(
-                        NetworkCapabilities.NET_CAPABILITY_NOT_VCN_MANAGED);
-            } else {
-                ncBuilder.addCapability(NetworkCapabilities.NET_CAPABILITY_NOT_VCN_MANAGED);
-            }
+                    if (isVcnManagedNetwork) {
+                        ncBuilder.removeCapability(
+                                NetworkCapabilities.NET_CAPABILITY_NOT_VCN_MANAGED);
+                    } else {
+                        ncBuilder.addCapability(NetworkCapabilities.NET_CAPABILITY_NOT_VCN_MANAGED);
+                    }
 
-            if (isRestricted) {
-                ncBuilder.removeCapability(
-                        NetworkCapabilities.NET_CAPABILITY_NOT_RESTRICTED);
-            }
+                    if (isRestricted) {
+                        ncBuilder.removeCapability(
+                                NetworkCapabilities.NET_CAPABILITY_NOT_RESTRICTED);
+                    }
 
-            final NetworkCapabilities result = ncBuilder.build();
-            final VcnUnderlyingNetworkPolicy policy = new VcnUnderlyingNetworkPolicy(
-                    mTrackingNetworkCallback
-                            .requiresRestartForImmutableCapabilityChanges(result),
-                    result);
+                    final NetworkCapabilities result = ncBuilder.build();
+                    final VcnUnderlyingNetworkPolicy policy =
+                            new VcnUnderlyingNetworkPolicy(
+                                    mTrackingNetworkCallback
+                                            .requiresRestartForImmutableCapabilityChanges(
+                                                    result, isTestMode),
+                                    result);
 
-            logVdbg("getUnderlyingNetworkPolicy() called for caps: " + networkCapabilities
-                        + "; and lp: " + linkProperties + "; result = " + policy);
-            return policy;
-        });
+                    logVdbg(
+                            "getUnderlyingNetworkPolicy() called for caps: "
+                                    + networkCapabilities
+                                    + "; and lp: "
+                                    + linkProperties
+                                    + "; result = "
+                                    + policy);
+                    return policy;
+                });
     }
 
     /** Binder death recipient used to remove registered VcnStatusCallbacks. */
@@ -1379,10 +1393,18 @@ public class VcnManagementService extends IVcnManagementService.Stub {
         }
 
         private boolean hasSameTransportsAndCapabilities(
-                NetworkCapabilities caps, NetworkCapabilities capsOther) {
+                NetworkCapabilities caps, NetworkCapabilities capsOther, boolean isTestMode) {
             if (!Objects.equals(
                     getNonTestTransportTypes(caps), getNonTestTransportTypes(capsOther))) {
                 return false;
+            }
+
+            // Test networks are not allowed to have any of the ALLOWED_CAPABILITIES. Thus skip the
+            // capability check
+            if (isTestMode
+                    && caps.hasTransport(TRANSPORT_TEST)
+                    && capsOther.hasTransport(TRANSPORT_TEST)) {
+                return true;
             }
 
             for (int capability : ALLOWED_CAPABILITIES) {
@@ -1393,15 +1415,35 @@ public class VcnManagementService extends IVcnManagementService.Stub {
             return true;
         }
 
-        private boolean requiresRestartForImmutableCapabilityChanges(NetworkCapabilities caps) {
+        private boolean hasSameSubscriptionIds(
+                NetworkCapabilities caps, NetworkCapabilities capsOther, boolean isTestMode) {
+            if (isTestMode
+                    && caps.hasTransport(TRANSPORT_TEST)
+                    && capsOther.hasTransport(TRANSPORT_TEST)) {
+                return true;
+            }
+            return caps.getSubscriptionIds().equals(capsOther.getSubscriptionIds());
+        }
+
+        private boolean requiresRestartForImmutableCapabilityChanges(
+                NetworkCapabilities caps, boolean isTestMode) {
+            android.util.Log.i("TEST", "requiresRestartForImmutableCapabilityChanges");
+            android.util.Log.i("TEST", "caps" + caps);
+            android.util.Log.i("TEST", "caps.getSubscriptionIds() " + caps.getSubscriptionIds());
             if (caps.getSubscriptionIds() == null) {
                 return false;
             }
 
             synchronized (mCaps) {
                 for (NetworkCapabilities existing : mCaps.values()) {
-                    if (caps.getSubscriptionIds().equals(existing.getSubscriptionIds())
-                            && hasSameTransportsAndCapabilities(caps, existing)) {
+                    android.util.Log.i("TEST", "existing " + existing);
+                    android.util.Log.i(
+                            "TEST",
+                            "existing.getSubscriptionIds() " + existing.getSubscriptionIds());
+                    android.util.Log.i(
+                            "TEST", "hasSame " + hasSameTransportsAndCapabilities(caps, existing));
+                    if (hasSameSubscriptionIds(caps, existing, isTestMode)
+                            && hasSameTransportsAndCapabilities(caps, existing, isTestMode)) {
                         // Restart if any immutable capabilities have changed
                         return existing.hasCapability(NET_CAPABILITY_NOT_RESTRICTED)
                                 != caps.hasCapability(NET_CAPABILITY_NOT_RESTRICTED);
