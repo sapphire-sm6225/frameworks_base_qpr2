@@ -290,6 +290,12 @@ class RecentsAnimation implements RecentsAnimationCallbacks, OnRootTaskOrderChan
                     mWindowManager.getRecentsAnimationController();
             if (controller == null) return;
 
+            if (controller.isActivityStarting()) {
+                //Fix screenshot sharing failure after the recent task is opened.
+                Slog.i(TAG, "Change reorderMode because a activity is starting");
+                reorderMode = REORDER_MOVE_TO_ORIGINAL_POSITION;
+            }
+
             // Just to be sure end the launch hint in case the target activity was never launched.
             // However, if we're keeping the activity and making it visible, we can leave it on.
             if (reorderMode != REORDER_KEEP_IN_PLACE) {
