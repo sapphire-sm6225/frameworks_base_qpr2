@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5743063f_a48ec9a0",
+        "filename": "core/java/android/nfc/NfcAdapter.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2513,
+      "author": {
+        "id": 1576846
+      },
+      "writtenOn": "2023-02-02T02:33:51Z",
+      "side": 1,
+      "message": "\"by default\" ?",
+      "revId": "3fb3a3bdbdf309018cdf13fa8ac4d24ca2aca977",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
