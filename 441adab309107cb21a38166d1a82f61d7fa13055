@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "abe79021_fb366693",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1979415
+      },
+      "writtenOn": "2023-02-06T10:15:41Z",
+      "side": 1,
+      "message": "Please help review this patch, thanks",
+      "revId": "441adab309107cb21a38166d1a82f61d7fa13055",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
