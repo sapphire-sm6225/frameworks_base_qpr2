@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41a1c191_a45bf909",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-02-09T21:15:04Z",
+      "side": 1,
+      "message": "miaowang: need you for OWNERS. (the lack of any mention of deprecation here caused confusion with people we\u0027ve been talking to as we\u0027ve started working on actually removing renderscript for a future release...)",
+      "revId": "6585d08076efbba14323eec6ca7367ad3fb30cae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
