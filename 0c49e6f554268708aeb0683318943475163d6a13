@@ -46,6 +46,30 @@
       },
       "revId": "0c49e6f554268708aeb0683318943475163d6a13",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8398139_f73ed7fc",
+        "filename": "media/java/android/media/MediaFormat.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1108919
+      },
+      "writtenOn": "2023-02-14T15:04:06Z",
+      "side": 1,
+      "message": "the constant MIMETYPE_AUDIO_AC4 appears to have been defined \nback with api\u003d\u003d29.\nit may not have had much meaning until api\u003d34, but the constant has been around.\n\n\ni find the wording of the comment.... difficult to parse. Perhaps more like:\n\n/*\n Dolby AC-4\n profile and level details are conveyed in the MediaFormat associated with \n any track of this type. They are encoded as a string value retrieved with the \n key KEY_CODECS_STRING.\n*/\n\ni\u0027m not sure that this is the place to expand on the format of that string.\nI think it might be more appropriately\nin frameworks/base/media/java/android/media/MediaCodecInfo.java",
+      "parentUuid": "9dcbc0cb_ae3c44f1",
+      "range": {
+        "startLine": 174,
+        "startChar": 7,
+        "endLine": 174,
+        "endChar": 33
+      },
+      "revId": "0c49e6f554268708aeb0683318943475163d6a13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
