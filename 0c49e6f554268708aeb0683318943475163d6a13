@@ -70,6 +70,30 @@
       },
       "revId": "0c49e6f554268708aeb0683318943475163d6a13",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65f56bc7_749247c2",
+        "filename": "media/java/android/media/MediaFormat.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2023-02-14T18:56:00Z",
+      "side": 1,
+      "message": "The comment reads fine for me, but then again, I am used to these long sentences ;-). \n\nAs KEY_CODECS_STRING is defined in this file, maybe we can amplify the description below.\n\nhttps://developer.android.com/reference/android/media/MediaFormat#KEY_CODECS_STRING",
+      "parentUuid": "f8398139_f73ed7fc",
+      "range": {
+        "startLine": 174,
+        "startChar": 7,
+        "endLine": 174,
+        "endChar": 33
+      },
+      "revId": "0c49e6f554268708aeb0683318943475163d6a13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
