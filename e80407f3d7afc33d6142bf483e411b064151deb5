@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7340187_8bd7491b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2023-02-15T19:19:26Z",
+      "side": 1,
+      "message": "nits",
+      "revId": "e80407f3d7afc33d6142bf483e411b064151deb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a987bb65_0f60e010",
+        "filename": "core/java/android/net/Ikev2VpnProfile.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1109,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2023-02-15T19:19:26Z",
+      "side": 1,
+      "message": "nit \u0027.\u0027\n\nPlease check the others for punctuation.",
+      "range": {
+        "startLine": 1109,
+        "startChar": 67,
+        "endLine": 1109,
+        "endChar": 73
+      },
+      "revId": "e80407f3d7afc33d6142bf483e411b064151deb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc8b5836_a8d0bb00",
+        "filename": "core/java/android/net/Ikev2VpnProfile.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 1112,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2023-02-15T19:19:26Z",
+      "side": 1,
+      "message": "There must be standard language for this, like \"OS-level\" signals or something. Maybe J or L knows the magic words?",
+      "range": {
+        "startLine": 1111,
+        "startChar": 87,
+        "endLine": 1112,
+        "endChar": 23
+      },
+      "revId": "e80407f3d7afc33d6142bf483e411b064151deb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
