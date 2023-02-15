@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc82bb8d_5d0c5ccb",
+        "filename": "core/java/android/net/Ikev2VpnProfile.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2023-02-15T09:06:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bbb468b9_5f72fadd",
+      "range": {
+        "startLine": 430,
+        "startChar": 47,
+        "endLine": 430,
+        "endChar": 77
+      },
+      "revId": "38c5a25c4976f99c0bb21daa7a168ba73e763439",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "576df9b0_02d4e518",
@@ -54,6 +78,30 @@
       "writtenOn": "2023-02-15T08:58:34Z",
       "side": 1,
       "message": "Per discussion, should be \"as public as\" the corresponding builder set method.",
+      "range": {
+        "startLine": 432,
+        "startChar": 7,
+        "endLine": 432,
+        "endChar": 12
+      },
+      "revId": "38c5a25c4976f99c0bb21daa7a168ba73e763439",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8929cde_d2406fc4",
+        "filename": "core/java/android/net/Ikev2VpnProfile.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2023-02-15T09:06:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "576df9b0_02d4e518",
       "range": {
         "startLine": 432,
         "startChar": 7,
@@ -87,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "18e6a6d2_ea338d33",
+        "filename": "core/java/android/net/Ikev2VpnProfile.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2023-02-15T09:06:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1f0378aa_7c22d334",
+      "range": {
+        "startLine": 439,
+        "startChar": 47,
+        "endLine": 439,
+        "endChar": 77
+      },
+      "revId": "38c5a25c4976f99c0bb21daa7a168ba73e763439",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1bab6759_b800d5ac",
@@ -100,6 +172,30 @@
       "writtenOn": "2023-02-15T08:58:34Z",
       "side": 1,
       "message": "Nit: NAT-T",
+      "range": {
+        "startLine": 1117,
+        "startChar": 51,
+        "endLine": 1117,
+        "endChar": 55
+      },
+      "revId": "38c5a25c4976f99c0bb21daa7a168ba73e763439",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bcd740e8_58c5a817",
+        "filename": "core/java/android/net/Ikev2VpnProfile.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1117,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2023-02-15T09:06:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1bab6759_b800d5ac",
       "range": {
         "startLine": 1117,
         "startChar": 51,
@@ -133,6 +229,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2f6fc9f_80c8c015",
+        "filename": "core/java/android/net/Ikev2VpnProfile.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1125,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2023-02-15T09:06:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "322d4b0d_18731f42",
+      "range": {
+        "startLine": 1125,
+        "startChar": 23,
+        "endLine": 1125,
+        "endChar": 53
+      },
+      "revId": "38c5a25c4976f99c0bb21daa7a168ba73e763439",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b5b4746d_cc2b70cb",
@@ -146,6 +266,30 @@
       "writtenOn": "2023-02-15T08:58:34Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 1139,
+        "startChar": 23,
+        "endLine": 1139,
+        "endChar": 53
+      },
+      "revId": "38c5a25c4976f99c0bb21daa7a168ba73e763439",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22adeccf_f0e87e30",
+        "filename": "core/java/android/net/Ikev2VpnProfile.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1139,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2023-02-15T09:06:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b5b4746d_cc2b70cb",
       "range": {
         "startLine": 1139,
         "startChar": 23,
