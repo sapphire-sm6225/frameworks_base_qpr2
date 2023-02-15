@@ -94,6 +94,30 @@
       },
       "revId": "0c49e6f554268708aeb0683318943475163d6a13",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b774079c_26a03a31",
+        "filename": "media/java/android/media/MediaFormat.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1281351
+      },
+      "writtenOn": "2023-02-15T00:12:34Z",
+      "side": 1,
+      "message": "Hi Ray and Andy,\n\nI will remove the reference to API level 34 in the description. I am also happy to move this information by expanding the description for KEY_CODECS_STRING rather than have it under here but this location is more specific to the AC-4 MIME type so the context doesn\u0027t need to be reiterated.\n\nIf we kept this information here and incorporating your suggestion, how about:\n\n/*\nMIME type for Dolby AC-4\n\nProfile and level details are conveyed in the MediaFormat associated with\nany track of this type. They are encoded as a string value retrieved with the\nkey KEY_CODECS_STRING, encoded in the format {@code \"ac-4.xx.yy.zz\" }, where\n{@code xx} refers to {@code bitstream_version}, {@code yy} refers to {@code\npresentation_version} and {@code zz} refers to {@code mdcompat}, as described in\nETSI TS 103 190-2 v1.2.1.\n*/",
+      "parentUuid": "65f56bc7_749247c2",
+      "range": {
+        "startLine": 174,
+        "startChar": 7,
+        "endLine": 174,
+        "endChar": 33
+      },
+      "revId": "0c49e6f554268708aeb0683318943475163d6a13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
