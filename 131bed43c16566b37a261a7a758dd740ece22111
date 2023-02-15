@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6abdaeb_859e6b8a",
+        "filename": "core/java/android/net/Ikev2VpnProfile.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2023-02-15T09:31:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bc641325_3b1be01f",
+      "range": {
+        "startLine": 627,
+        "startChar": 16,
+        "endLine": 627,
+        "endChar": 46
+      },
+      "revId": "131bed43c16566b37a261a7a758dd740ece22111",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "74ddf521_787fc248",
@@ -64,6 +88,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "93013bb2_3041287e",
+        "filename": "core/java/android/net/Ikev2VpnProfile.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2023-02-15T09:31:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "74ddf521_787fc248",
+      "range": {
+        "startLine": 628,
+        "startChar": 16,
+        "endLine": 628,
+        "endChar": 46
+      },
+      "revId": "131bed43c16566b37a261a7a758dd740ece22111",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a59bcb27_8f54e199",
@@ -77,6 +125,30 @@
       "writtenOn": "2023-02-15T09:21:17Z",
       "side": 1,
       "message": "Shouldn\u0027t this be 30?",
+      "range": {
+        "startLine": 344,
+        "startChar": 33,
+        "endLine": 344,
+        "endChar": 35
+      },
+      "revId": "131bed43c16566b37a261a7a758dd740ece22111",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "836edf65_c4933f93",
+        "filename": "core/java/com/android/internal/net/VpnProfile.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2023-02-15T09:31:39Z",
+      "side": 1,
+      "message": "Heh, i had this same question myself. It\u0027s 29, because it\u0027s 0-indexed, but there are 30 values (as seen in l.301). But notice the fields are annotated as 28 and 29 in l.155 and l.156",
+      "parentUuid": "a59bcb27_8f54e199",
       "range": {
         "startLine": 344,
         "startChar": 33,
