@@ -16,6 +16,24 @@
       "message": "change on the existing behavior.",
       "revId": "edfcaad2e075565121bc1778cf2a66cdd5eba292",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "592b4b6f_af2862b5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1991280
+      },
+      "writtenOn": "2023-02-17T19:33:18Z",
+      "side": 1,
+      "message": "Yes, the current behavior causes problems. This change eliminates the case that causes most of them.",
+      "parentUuid": "3e9645a6_97ab1076",
+      "revId": "edfcaad2e075565121bc1778cf2a66cdd5eba292",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
