@@ -122,6 +122,54 @@ combined_apis {
 }
 
 genrule {
+    name: "frameworks-base-api-current.txt",
+    srcs: [
+        ":non-updatable-current.txt",
+        ":all-modules-current.txt",
+    ],
+    cmd: metalava_cmd + " $(in) --api $(out)",
+    out: ["current.txt"],
+    tools: ["metalava"],
+    dists: [
+        {
+            targets: ["droidcore"],
+            dir: "api",
+            dest: "current.txt",
+        },
+        {
+            targets: ["api_txt", "sdk"],
+            dir: "apistubs/android/public/api",
+            dest: "android.txt",
+        },
+    ],
+    visibility: ["//visibility:public"],
+}
+
+genrule {
+    name: "frameworks-base-api-removed.txt",
+    srcs: [
+        ":non-updatable-removed.txt",
+        ":all-modules-removed.txt",
+    ],
+    cmd: metalava_cmd + " $(in) --api $(out)",
+    out: ["removed.txt"],
+    tools: ["metalava"],
+    dists: [
+        {
+            targets: ["droidcore"],
+            dir: "api",
+            dest: "removed.txt",
+        },
+        {
+            targets: ["api_txt", "sdk"],
+            dir: "apistubs/android/public/api",
+            dest: "android-removed.txt",
+        },
+    ],
+    visibility: ["//visibility:public"],
+}
+
+genrule {
     name: "frameworks-base-api-current-compat",
     srcs: [
         ":android.api.public.latest",
