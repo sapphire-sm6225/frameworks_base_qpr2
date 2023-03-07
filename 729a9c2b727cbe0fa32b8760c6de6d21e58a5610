@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b0799ec7_b98e364d",
+        "filename": "core/java/android/widget/ProgressBar.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2311,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2023-03-07T08:15:23Z",
+      "side": 0,
+      "message": "this field is never null. \n\nhttps://android-review.git.corp.google.com/c/platform/frameworks/base/+/2473945/1/core/java/android/widget/ProgressBar.java#248\n\neven though the change is correct, it doesnt seem to be required.",
+      "range": {
+        "startLine": 2311,
+        "startChar": 12,
+        "endLine": 2311,
+        "endChar": 24
+      },
+      "revId": "729a9c2b727cbe0fa32b8760c6de6d21e58a5610",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
