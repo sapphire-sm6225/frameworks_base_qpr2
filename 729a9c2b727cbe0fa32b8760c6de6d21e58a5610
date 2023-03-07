@@ -22,6 +22,30 @@
       },
       "revId": "729a9c2b727cbe0fa32b8760c6de6d21e58a5610",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6139642_d2271ffb",
+        "filename": "core/java/android/widget/ProgressBar.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2311,
+      "author": {
+        "id": 1972300
+      },
+      "writtenOn": "2023-03-07T08:27:50Z",
+      "side": 0,
+      "message": "I understood the Refresh Data check as useless code. thank you for the reply.",
+      "parentUuid": "b0799ec7_b98e364d",
+      "range": {
+        "startLine": 2311,
+        "startChar": 12,
+        "endLine": 2311,
+        "endChar": 24
+      },
+      "revId": "729a9c2b727cbe0fa32b8760c6de6d21e58a5610",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

@@ -16,6 +16,23 @@
       "message": "Almost of Refresh Data is locked with ShellProgressBar.this. \n\nPlease review my little change.\nIf the previous code is the intended behavior, I\u0027d like to get some information about it.",
       "revId": "a082b696fb5a553a71ff30aa978b3a42678f8fe9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f07be157_f817ba87",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1972300
+      },
+      "writtenOn": "2023-03-07T08:27:50Z",
+      "side": 1,
+      "message": "I have no access to https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2473945/1/core/java/android/widget/ProgressBar.java#248.\nHow can i access to see above link?\n\nAnyway, it doesn\u0027t seem necessary, so please close as abandon.",
+      "revId": "a082b696fb5a553a71ff30aa978b3a42678f8fe9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
