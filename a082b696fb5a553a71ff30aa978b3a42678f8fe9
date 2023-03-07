@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6d482f9_97c9a5d8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1972300
+      },
+      "writtenOn": "2023-03-07T07:58:03Z",
+      "side": 1,
+      "message": "Almost of Refresh Data is locked with ShellProgressBar.this. \n\nPlease review my little change.\nIf the previous code is the intended behavior, I\u0027d like to get some information about it.",
+      "revId": "a082b696fb5a553a71ff30aa978b3a42678f8fe9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
