@@ -16,8 +16,6 @@
 
 syntax = "proto2";
 
-import "frameworks/base/core/proto/android/typedef.proto";
-
 package com.android.server.accessibility;
 
 option java_multiple_files = true;

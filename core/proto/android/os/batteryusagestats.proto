@@ -19,8 +19,6 @@ package android.os;
 
 option java_multiple_files = true;
 
-import "frameworks/proto_logging/stats/enums/os/enums.proto";
-
 // This message is used for statsd logging and should be kept in sync with
 // frameworks/proto_logging/stats/atoms.proto
 /**
