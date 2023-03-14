@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "731a76e5_3c6154e7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2023-03-14T15:31:52Z",
+      "side": 1,
+      "message": "Can you please file a bug OR include, in the CL description, more context from our OOB discussion?",
+      "range": {
+        "startLine": 12,
+        "startChar": 5,
+        "endLine": 12,
+        "endChar": 8
+      },
+      "revId": "8128e5b56dfb6241a5f71c9510aea208c82da86c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
