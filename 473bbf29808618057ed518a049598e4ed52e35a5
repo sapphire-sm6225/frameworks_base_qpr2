@@ -16,6 +16,24 @@
       "message": "Just to confirm, can it pass the corresponding version CTS without changing any test?",
       "revId": "473bbf29808618057ed518a049598e4ed52e35a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa9f4bcf_e7273ddf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1624675
+      },
+      "writtenOn": "2023-03-17T05:37:45Z",
+      "side": 1,
+      "message": "According to Honda, this CL fixes CTS failures they\u0027re facing. See more details in b/260053747",
+      "parentUuid": "d917f679_c1bfa05b",
+      "revId": "473bbf29808618057ed518a049598e4ed52e35a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
