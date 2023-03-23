@@ -73,6 +73,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 
     private static final long BROKER_WAKELOCK_TIMEOUT_MS = 5000; //5s
 
+
     /*package*/ static final  int BTA2DP_DOCK_TIMEOUT_MS = 8000;
     // Timeout for connection to bluetooth headset service
     /*package*/ static final int BT_HEADSET_CNCT_TIMEOUT_MS = 3000;
