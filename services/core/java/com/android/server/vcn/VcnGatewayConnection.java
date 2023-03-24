@@ -219,7 +219,8 @@ public class VcnGatewayConnection extends StateMachine {
     static final int TEARDOWN_TIMEOUT_SECONDS = 5;
 
     @VisibleForTesting(visibility = Visibility.PRIVATE)
-    static final int SAFEMODE_TIMEOUT_SECONDS = 30;
+    static final int SAFEMODE_TIMEOUT_SECONDS_DEFAULT = 30;
+
     private static final int SAFEMODE_TIMEOUT_SECONDS_TEST_MODE = 10;
 
     private interface EventInfo {}
@@ -1229,14 +1230,18 @@ public class VcnGatewayConnection extends StateMachine {
             return;
         }
 
+        final long safemodeTimeout =
+                TimeUnit.SECONDS.toMillis(
+                        mDeps.getSafemodeTimeoutSeconds(
+                                mLastSnapshot, mSubscriptionGroup, mVcnContext.isInTestMode()));
+        if (safemodeTimeout <= 0) {
+            logDbg("Safe mode timeout <= 0; skipping registration of safe mode alarm");
+            return;
+        }
+
         final Message delayedMessage = obtainMessage(EVENT_SAFE_MODE_TIMEOUT_EXCEEDED, TOKEN_ALL);
         mSafeModeTimeoutAlarm =
-                createScheduledAlarm(
-                        SAFEMODE_TIMEOUT_ALARM,
-                        delayedMessage,
-                        mVcnContext.isInTestMode()
-                                ? TimeUnit.SECONDS.toMillis(SAFEMODE_TIMEOUT_SECONDS_TEST_MODE)
-                                : TimeUnit.SECONDS.toMillis(SAFEMODE_TIMEOUT_SECONDS));
+                createScheduledAlarm(SAFEMODE_TIMEOUT_ALARM, delayedMessage, safemodeTimeout);
     }
 
     private void cancelSafeModeAlarm() {
@@ -2776,21 +2781,50 @@ public class VcnGatewayConnection extends StateMachine {
             }
         }
 
+        private int getCarrierConfigValue(
+                TelephonySubscriptionSnapshot snapshot,
+                ParcelUuid subGrp,
+                String key,
+                int defaultValue) {
+            PersistableBundleWrapper carrierConfig = snapshot.getCarrierConfigForSubGrp(subGrp);
+            int result = defaultValue;
+
+            if (carrierConfig != null) {
+                result = carrierConfig.getInt(key, defaultValue);
+            }
+
+            return result;
+        }
+
         /** Gets the max number of parallel tunnels allowed for tunnel aggregation. */
         public int getParallelTunnelCount(
                 TelephonySubscriptionSnapshot snapshot, ParcelUuid subGrp) {
-            PersistableBundleWrapper carrierConfig = snapshot.getCarrierConfigForSubGrp(subGrp);
-            int result = TUNNEL_AGGREGATION_SA_COUNT_MAX_DEFAULT;
-
-            if (carrierConfig != null) {
-                result =
-                        carrierConfig.getInt(
-                                VcnManager.VCN_TUNNEL_AGGREGATION_SA_COUNT_MAX_KEY,
-                                TUNNEL_AGGREGATION_SA_COUNT_MAX_DEFAULT);
-            }
-
             // Guard against tunnel count < 1
-            return Math.max(1, result);
+            return Math.max(
+                    1,
+                    getCarrierConfigValue(
+                            snapshot,
+                            subGrp,
+                            VcnManager.VCN_TUNNEL_AGGREGATION_SA_COUNT_MAX_KEY,
+                            TUNNEL_AGGREGATION_SA_COUNT_MAX_DEFAULT));
+        }
+
+        /** Gets the safemode timeout, factoring in carrier config overrides. */
+        public int getSafemodeTimeoutSeconds(
+                TelephonySubscriptionSnapshot snapshot, ParcelUuid subGrp, boolean isTestMode) {
+            int defaultValue =
+                    isTestMode
+                            ? SAFEMODE_TIMEOUT_SECONDS_TEST_MODE
+                            : SAFEMODE_TIMEOUT_SECONDS_DEFAULT;
+
+            // Guard against timeout < 0
+            return Math.max(
+                    0,
+                    getCarrierConfigValue(
+                            snapshot,
+                            subGrp,
+                            VcnManager.VCN_GATEWAY_CONNECTION_SAFEMODE_TIMEOUT_SECONDS_KEY,
+                            defaultValue));
         }
     }
 

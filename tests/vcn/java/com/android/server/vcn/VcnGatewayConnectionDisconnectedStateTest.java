@@ -26,6 +26,8 @@ import static org.junit.Assert.assertNull;
 import static org.junit.Assert.assertTrue;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Matchers.anyBoolean;
+import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
 
@@ -42,6 +44,8 @@ import org.junit.runner.RunWith;
 @RunWith(AndroidJUnit4.class)
 @SmallTest
 public class VcnGatewayConnectionDisconnectedStateTest extends VcnGatewayConnectionTestBase {
+    private static final int SAFEMODE_TIMER_OVERRIDE_SEC = 10;
+
     @Before
     public void setUp() throws Exception {
         super.setUp();
@@ -75,15 +79,31 @@ public class VcnGatewayConnectionDisconnectedStateTest extends VcnGatewayConnect
         assertNull(vgc.getCurrentState());
     }
 
-    @Test
-    public void testNetworkChangesTriggerStateTransitions() throws Exception {
+    private void verifyNetworkChangesTriggerStateTransitions(int safemodeTimeoutSec)
+            throws Exception {
         mGatewayConnection
                 .getUnderlyingNetworkControllerCallback()
                 .onSelectedUnderlyingNetworkChanged(TEST_UNDERLYING_NETWORK_RECORD_1);
         mTestLooper.dispatchAll();
 
         assertEquals(mGatewayConnection.mConnectingState, mGatewayConnection.getCurrentState());
-        verifySafeModeTimeoutAlarmAndGetCallback(false /* expectCanceled */);
+        verifySafeModeTimeoutAlarmAndGetCallback(false /* expectCanceled */, safemodeTimeoutSec);
+    }
+
+    @Test
+    public void testNetworkChangesTriggerStateTransitions() throws Exception {
+        verifyNetworkChangesTriggerStateTransitions(
+                VcnGatewayConnection.SAFEMODE_TIMEOUT_SECONDS_DEFAULT);
+    }
+
+    @Test
+    public void testNetworkChangesTriggerStateTransitions_overriddenSafemodeTimer()
+            throws Exception {
+        doReturn(SAFEMODE_TIMER_OVERRIDE_SEC)
+                .when(mDeps)
+                .getSafemodeTimeoutSeconds(
+                        eq(TEST_SUBSCRIPTION_SNAPSHOT), eq(TEST_SUB_GRP), anyBoolean());
+        verifyNetworkChangesTriggerStateTransitions(SAFEMODE_TIMER_OVERRIDE_SEC);
     }
 
     @Test
@@ -97,8 +117,12 @@ public class VcnGatewayConnectionDisconnectedStateTest extends VcnGatewayConnect
         verifyDisconnectRequestAlarmAndGetCallback(false /* expectCanceled */);
     }
 
-    @Test
-    public void testTeardown() throws Exception {
+    private void verifyTeardown(int safemodeTimeoutSec) throws Exception {
+        doReturn(safemodeTimeoutSec)
+                .when(mDeps)
+                .getSafemodeTimeoutSeconds(
+                        eq(TEST_SUBSCRIPTION_SNAPSHOT), eq(TEST_SUB_GRP), anyBoolean());
+
         mGatewayConnection.teardownAsynchronously();
         mTestLooper.dispatchAll();
 
@@ -108,9 +132,19 @@ public class VcnGatewayConnectionDisconnectedStateTest extends VcnGatewayConnect
 
         assertNull(mGatewayConnection.getCurrentState());
         verify(mIpSecSvc).deleteTunnelInterface(eq(TEST_IPSEC_TUNNEL_RESOURCE_ID), any());
-        verifySafeModeTimeoutAlarmAndGetCallback(true /* expectCanceled */);
+        verifySafeModeTimeoutAlarmAndGetCallback(true /* expectCanceled */, safemodeTimeoutSec);
         assertTrue(mGatewayConnection.isQuitting());
         verify(mGatewayStatusCallback).onQuit();
+    }
+
+    @Test
+    public void testTeardown() throws Exception {
+        verifyTeardown(VcnGatewayConnection.SAFEMODE_TIMEOUT_SECONDS_DEFAULT);
+    }
+
+    @Test
+    public void testTeardown_overriddenSafemodeTimer() throws Exception {
+        verifyTeardown(SAFEMODE_TIMER_OVERRIDE_SEC);
     }
 
     @Test

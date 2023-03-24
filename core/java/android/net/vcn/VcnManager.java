@@ -128,6 +128,20 @@ public class VcnManager {
     public static final String VCN_TUNNEL_AGGREGATION_SA_COUNT_MAX_KEY =
             "vcn_tunnel_aggregation_sa_count_max";
 
+    /**
+     * Key for experimental safe mode timeout (in seconds)
+     *
+     * <p>If set to a value > 0, the VCN will go into safe mode after the specified number of
+     * seconds. If set to 0, safe mode will be disabled entirely.
+     *
+     * <p>Defaults to 30, unless overridden by carrier config
+     *
+     * @hide
+     */
+    @NonNull
+    public static final String VCN_GATEWAY_CONNECTION_SAFEMODE_TIMEOUT_SECONDS_KEY =
+            "vcn_gateway_connection_safemode_timeout_seconds_key";
+
     /** List of Carrier Config options to extract from Carrier Config bundles. @hide */
     @NonNull
     public static final String[] VCN_RELATED_CARRIER_CONFIG_KEYS =
@@ -136,6 +150,7 @@ public class VcnManager {
                 VCN_NETWORK_SELECTION_WIFI_EXIT_RSSI_THRESHOLD_KEY,
                 VCN_RESTRICTED_TRANSPORTS_INT_ARRAY_KEY,
                 VCN_TUNNEL_AGGREGATION_SA_COUNT_MAX_KEY,
+                VCN_GATEWAY_CONNECTION_SAFEMODE_TIMEOUT_SECONDS_KEY,
             };
 
     private static final Map<

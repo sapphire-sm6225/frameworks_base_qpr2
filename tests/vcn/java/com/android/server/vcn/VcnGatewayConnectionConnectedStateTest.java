@@ -38,9 +38,11 @@ import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 import static org.mockito.Matchers.any;
+import static org.mockito.Matchers.anyBoolean;
 import static org.mockito.Matchers.anyInt;
 import static org.mockito.Matchers.argThat;
 import static org.mockito.Matchers.eq;
+import static org.mockito.Mockito.atLeastOnce;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
@@ -88,12 +90,14 @@ import java.net.UnknownHostException;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
+import java.util.concurrent.TimeUnit;
 import java.util.function.Consumer;
 
 /** Tests for VcnGatewayConnection.ConnectedState */
 @RunWith(AndroidJUnit4.class)
 @SmallTest
 public class VcnGatewayConnectionConnectedStateTest extends VcnGatewayConnectionTestBase {
+    private static final int SAFEMODE_TIMER_OVERRIDE_SEC = 10;
     private static final int PARALLEL_SA_COUNT = 4;
 
     private VcnIkeSession mIkeSession;
@@ -595,8 +599,8 @@ public class VcnGatewayConnectionConnectedStateTest extends VcnGatewayConnection
         assertFalse(mGatewayConnection.isInSafeMode());
     }
 
-    @Test
-    public void testSubsequentFailedValidationTriggersSafeMode() throws Exception {
+    private void verifySubsequentFailedValidationTriggersSafeMode(int safemodeTimeoutSec)
+            throws Exception {
         triggerChildOpened();
         mTestLooper.dispatchAll();
 
@@ -610,6 +614,30 @@ public class VcnGatewayConnectionConnectedStateTest extends VcnGatewayConnection
         verify(mConnMgr)
                 .reportNetworkConnectivity(eq(TEST_UNDERLYING_NETWORK_RECORD_1.network), eq(false));
 
+        Runnable callback = verifySafeModeTimerRescheduled(safemodeTimeoutSec);
+        callback.run();
+        mTestLooper.dispatchAll();
+
+        verifySafeModeStateAndCallbackFired(2 /* invocationCount */, true /* isInSafeMode */);
+    }
+
+    @Test
+    public void testSubsequentFailedValidationTriggersSafeMode() throws Exception {
+        verifySubsequentFailedValidationTriggersSafeMode(
+                VcnGatewayConnection.SAFEMODE_TIMEOUT_SECONDS_DEFAULT);
+    }
+
+    @Test
+    public void testSubsequentFailedValidationTriggersSafeMode_overriddenSafemodeTimer()
+            throws Exception {
+        doReturn(SAFEMODE_TIMER_OVERRIDE_SEC)
+                .when(mDeps)
+                .getSafemodeTimeoutSeconds(
+                        eq(TEST_SUBSCRIPTION_SNAPSHOT), eq(TEST_SUB_GRP), anyBoolean());
+        verifySubsequentFailedValidationTriggersSafeMode(SAFEMODE_TIMER_OVERRIDE_SEC);
+    }
+
+    private Runnable verifySafeModeTimerRescheduled(int safemodeTimeoutSec) throws Exception {
         final ArgumentCaptor<Runnable> runnableCaptor = ArgumentCaptor.forClass(Runnable.class);
         verify(mDeps, times(2))
                 .newWakeupMessage(
@@ -617,10 +645,42 @@ public class VcnGatewayConnectionConnectedStateTest extends VcnGatewayConnection
                         any(),
                         eq(VcnGatewayConnection.SAFEMODE_TIMEOUT_ALARM),
                         runnableCaptor.capture());
-        runnableCaptor.getValue().run();
+        verify(mSafeModeTimeoutAlarm, atLeastOnce())
+                .schedule(eq(ELAPSED_REAL_TIME + TimeUnit.SECONDS.toMillis(safemodeTimeoutSec)));
+
+        return runnableCaptor.getValue();
+    }
+
+    private void verifyFailureAfterSuccessfulSetupTriggersSafeModeTimer(int safemodeTimeoutSec)
+            throws Exception {
+        triggerChildOpened();
         mTestLooper.dispatchAll();
 
-        verifySafeModeStateAndCallbackFired(2 /* invocationCount */, true /* isInSafeMode */);
+        triggerValidation(NetworkAgent.VALIDATION_STATUS_VALID);
+        verifySafeModeStateAndCallbackFired(1 /* invocationCount */, false /* isInSafeMode */);
+
+        // Trigger a fatal error requiring exiting the CONNECTED state
+        getIkeSessionCallback().onClosed();
+        mTestLooper.dispatchAll();
+
+        verifySafeModeTimerRescheduled(safemodeTimeoutSec);
+        assertEquals(mGatewayConnection.mRetryTimeoutState, mGatewayConnection.getCurrentState());
+    }
+
+    @Test
+    public void testFailureAfterSuccessfulSetupTriggersSafeModeTimer() throws Exception {
+        verifyFailureAfterSuccessfulSetupTriggersSafeModeTimer(
+                VcnGatewayConnection.SAFEMODE_TIMEOUT_SECONDS_DEFAULT);
+    }
+
+    @Test
+    public void testFailureAfterSuccessfulSetupTriggersSafeModeTimer_overriddenSafemodeTimer()
+            throws Exception {
+        doReturn(SAFEMODE_TIMER_OVERRIDE_SEC)
+                .when(mDeps)
+                .getSafemodeTimeoutSeconds(
+                        eq(TEST_SUBSCRIPTION_SNAPSHOT), eq(TEST_SUB_GRP), anyBoolean());
+        verifyFailureAfterSuccessfulSetupTriggersSafeModeTimer(SAFEMODE_TIMER_OVERRIDE_SEC);
     }
 
     private Consumer<VcnNetworkAgent> setupNetworkAndGetUnwantedCallback() {

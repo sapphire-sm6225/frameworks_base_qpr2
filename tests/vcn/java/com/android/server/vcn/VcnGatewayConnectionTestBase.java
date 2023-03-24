@@ -25,6 +25,7 @@ import static com.android.server.vcn.VcnTestUtils.setupIpSecManager;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNull;
 import static org.mockito.Matchers.any;
+import static org.mockito.Matchers.anyBoolean;
 import static org.mockito.Matchers.eq;
 import static org.mockito.Mockito.CALLS_REAL_METHODS;
 import static org.mockito.Mockito.atLeastOnce;
@@ -232,6 +233,10 @@ public class VcnGatewayConnectionTestBase {
         doReturn(1)
                 .when(mDeps)
                 .getParallelTunnelCount(eq(TEST_SUBSCRIPTION_SNAPSHOT), eq(TEST_SUB_GRP));
+        doReturn(VcnGatewayConnection.SAFEMODE_TIMEOUT_SECONDS_DEFAULT)
+                .when(mDeps)
+                .getSafemodeTimeoutSeconds(
+                        eq(TEST_SUBSCRIPTION_SNAPSHOT), eq(TEST_SUB_GRP), anyBoolean());
 
         setUpWakeupMessage(mTeardownTimeoutAlarm, VcnGatewayConnection.TEARDOWN_TIMEOUT_ALARM);
         setUpWakeupMessage(mDisconnectRequestAlarm, VcnGatewayConnection.DISCONNECT_REQUEST_ALARM);
@@ -343,10 +348,16 @@ public class VcnGatewayConnectionTestBase {
     }
 
     protected Runnable verifySafeModeTimeoutAlarmAndGetCallback(boolean expectCanceled) {
+        return verifySafeModeTimeoutAlarmAndGetCallback(
+                expectCanceled, VcnGatewayConnection.SAFEMODE_TIMEOUT_SECONDS_DEFAULT);
+    }
+
+    protected Runnable verifySafeModeTimeoutAlarmAndGetCallback(
+            boolean expectCanceled, int safemodeTimerSec) {
         return verifyWakeupMessageSetUpAndGetCallback(
                 VcnGatewayConnection.SAFEMODE_TIMEOUT_ALARM,
                 mSafeModeTimeoutAlarm,
-                TimeUnit.SECONDS.toMillis(VcnGatewayConnection.SAFEMODE_TIMEOUT_SECONDS),
+                TimeUnit.SECONDS.toMillis(safemodeTimerSec),
                 expectCanceled);
     }
 
