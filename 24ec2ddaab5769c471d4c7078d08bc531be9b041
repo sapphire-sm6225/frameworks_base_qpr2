@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "111b0d8d_ee4412d3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1840920
+      },
+      "writtenOn": "2023-03-24T02:16:55Z",
+      "side": 1,
+      "message": "We don\u0027t need to check whether r is null here when an App Native Crash occurs. Because the related process record has been checked not null, when constructing NativeCrashReporter in function consumeNativeCrashData of class NativeCrashListener.\n\nCould you help check why TreeHugger failed? Thanks!",
+      "revId": "24ec2ddaab5769c471d4c7078d08bc531be9b041",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
