@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7cb60fa3_9fb365bf",
+        "filename": "keystore/aaid/aidl/android/security/keystore/KeyAttestationPackageInfo.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2023-03-30T15:46:14Z",
+      "side": 1,
+      "message": "Spaces instead of tabs.",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 1
+      },
+      "revId": "65462c6be951866478db57799026e0d4068e6b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77bfd838_0968ade1",
+        "filename": "keystore/aaid/aidl/android/security/keystore/Signature.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2023-03-30T15:46:14Z",
+      "side": 1,
+      "message": "Same",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 1
+      },
+      "revId": "65462c6be951866478db57799026e0d4068e6b7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
