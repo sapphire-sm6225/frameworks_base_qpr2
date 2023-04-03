@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "145bdf74_af20aef0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1146013
+      },
+      "writtenOn": "2023-04-03T16:16:42Z",
+      "side": 1,
+      "message": "There is already a broadcast when location is enabled - https://developer.android.com/reference/android/location/LocationManager#MODE_CHANGED_ACTION",
+      "revId": "a2158db711e1ab72f84ba217415799d4c2286714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
