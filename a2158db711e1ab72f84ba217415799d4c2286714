@@ -52,6 +52,24 @@
       "parentUuid": "3e754658_c2b68781",
       "revId": "a2158db711e1ab72f84ba217415799d4c2286714",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "300013e6_0e710bba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1956704
+      },
+      "writtenOn": "2023-04-04T16:49:24Z",
+      "side": 1,
+      "message": "This is a carrier requirement, not just a Sony feature. Upstreaming this means that the implementation is standard for all OEMs rather than each OEM implementing their own solution.  Adding a test case will hopefully avoid this being removed in the future",
+      "parentUuid": "604a15ed_e1037daa",
+      "revId": "a2158db711e1ab72f84ba217415799d4c2286714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
