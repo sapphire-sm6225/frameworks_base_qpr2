@@ -34,6 +34,24 @@
       "parentUuid": "145bdf74_af20aef0",
       "revId": "a2158db711e1ab72f84ba217415799d4c2286714",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "604a15ed_e1037daa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1146013
+      },
+      "writtenOn": "2023-04-04T16:02:26Z",
+      "side": 1,
+      "message": "Those seem like solvable problems (ignore MODE_CHANGED_ACTION while displaying the dialog or something along those lines?). From reviewing the bug, this sounds like a Sony request - why can\u0027t Sony make these modifications in their own code rather than in AOSP where this code will simply be dead as soon as it\u0027s checked in?\n\nPutting this in Sony\u0027s codebase also avoids the problem they\u0027re having right now where dead code nobody knew they were relying upon was removed?",
+      "parentUuid": "3e754658_c2b68781",
+      "revId": "a2158db711e1ab72f84ba217415799d4c2286714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
