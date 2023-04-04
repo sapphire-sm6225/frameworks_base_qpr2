@@ -16,6 +16,24 @@
       "message": "Zhou, is there a bug explaining the problem that can be associated with this change?",
       "revId": "b4b324580f6ea7e80309e2971034f373a916bfea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac7a9196_10c84381",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1733827
+      },
+      "writtenOn": "2023-04-04T08:35:48Z",
+      "side": 1,
+      "message": "Sure, I will create the bug id in Issue Tracker",
+      "parentUuid": "966086d5_0079bab7",
+      "revId": "b4b324580f6ea7e80309e2971034f373a916bfea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
