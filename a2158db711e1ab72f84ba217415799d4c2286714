@@ -70,6 +70,24 @@
       "parentUuid": "604a15ed_e1037daa",
       "revId": "a2158db711e1ab72f84ba217415799d4c2286714",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0de90467_77472878",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1146013
+      },
+      "writtenOn": "2023-04-04T20:39:06Z",
+      "side": 1,
+      "message": "From my brief glance through the bugs, the carrier requirement seems to be for there to be some dialog or consent shown when location is enabled - not for this specific broadcast to exist. Sony seems to be the only entity that wants to fulfill those requirements through this broadcast? If that\u0027s correct, and given that there are ways to satisfy this requirement that do not require this broadcast, then it really seems like this should exist in the Sony codebase.\n\nYou may not add a CTS test case for this unless this is made an API (either public or SystemApi), which at least this current iteration of the CL is not doing.",
+      "parentUuid": "300013e6_0e710bba",
+      "revId": "a2158db711e1ab72f84ba217415799d4c2286714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
