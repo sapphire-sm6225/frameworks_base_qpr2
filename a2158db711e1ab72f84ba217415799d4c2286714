@@ -16,6 +16,24 @@
       "message": "There is already a broadcast when location is enabled - https://developer.android.com/reference/android/location/LocationManager#MODE_CHANGED_ACTION",
       "revId": "a2158db711e1ab72f84ba217415799d4c2286714",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e754658_c2b68781",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1956704
+      },
+      "writtenOn": "2023-04-04T11:46:10Z",
+      "side": 1,
+      "message": "The problem with using MODE_CHANGED_ACTION is that we would be detecting and changing the same setting.\n\nIn order to display a user consent dialog when location is enabled we must (1) disable location while displaying the dialog and await user input. If the user accepts, we (2) re-enable location, otherwise do nothing.\nHowever (1) and (2) will generate 2 more MODE_CHANGED_ACTION broadcasts, and (2) will result in the dialog being displayed again (and again).",
+      "parentUuid": "145bdf74_af20aef0",
+      "revId": "a2158db711e1ab72f84ba217415799d4c2286714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
