@@ -88,6 +88,23 @@
       "parentUuid": "300013e6_0e710bba",
       "revId": "a2158db711e1ab72f84ba217415799d4c2286714",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c178dc50_1d0b5cc0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1429802
+      },
+      "writtenOn": "2023-04-06T03:07:09Z",
+      "side": 1,
+      "message": "you can contact this group android-settings-core-eng for your cl review.",
+      "revId": "a2158db711e1ab72f84ba217415799d4c2286714",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
