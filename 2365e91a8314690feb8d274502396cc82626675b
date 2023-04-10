@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b820a887_08ebac85",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2023-04-10T02:39:35Z",
+      "side": 1,
+      "message": "Nit: IKE_DELAY_ON_NC_LP_CHANGE_MS",
+      "range": {
+        "startLine": 260,
+        "startChar": 30,
+        "endLine": 260,
+        "endChar": 55
+      },
+      "revId": "2365e91a8314690feb8d274502396cc82626675b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0f70306_7daf9088",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3752,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2023-04-10T02:39:35Z",
+      "side": 1,
+      "message": "Question: why do we not to change this to getNextRetryDelayMs(also change IKEV2_VPN_RETRY_DELAYS_SEC to IKEV2_VPN_RETRY_DELAYS_MS) instead of calculating here?",
+      "range": {
+        "startLine": 3752,
+        "startChar": 28,
+        "endLine": 3752,
+        "endChar": 52
+      },
+      "revId": "2365e91a8314690feb8d274502396cc82626675b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d0cf245_10740a6b",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3785,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2023-04-10T02:39:35Z",
+      "side": 1,
+      "message": "This is different from the description(IP family change) of the linked bug which covers broader cases, e.g. switch from IPv4 address A to IPv4 address B. If the implementation itself are intended, do we want to correct the description of the bug? Otherwise, when we look the code and the bug one year later, I am not sure if we could still clearly remember why we say we want to have Vpn.java listen to IP family change but we update it more frequently than this.\n\nor alternative question: why do we not only update it when IP family change?\n\nAnother thought from this is(probably covered in b/277299517?): It looks like a bug in IKE. IkeSession.setNetwork(underlyingNetwork, ipVersion, encapType, keepaliveDelaySeconds) does not take any LP information. It can not guarantee caller(e.g. IWAN?) will update it when LP changes. IKE should listen to the changes. Is this more than a race issue in IKE?",
+      "range": {
+        "startLine": 3785,
+        "startChar": 34,
+        "endLine": 3785,
+        "endChar": 81
+      },
+      "revId": "2365e91a8314690feb8d274502396cc82626675b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "56381916_4768c07d",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3786,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2023-04-10T02:39:35Z",
+      "side": 1,
+      "message": "From current code in Vpn.java, the LP does not seem to be used in the migration. Can we add some descriptions here to mention where requires this migration(or start a new session)?\n\nThis is not as clear as NC change because maybeMigrateIkeSession() does refer to NC to set different preference of IP family and encap type.",
+      "range": {
+        "startLine": 3786,
+        "startChar": 16,
+        "endLine": 3786,
+        "endChar": 39
+      },
+      "revId": "2365e91a8314690feb8d274502396cc82626675b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
