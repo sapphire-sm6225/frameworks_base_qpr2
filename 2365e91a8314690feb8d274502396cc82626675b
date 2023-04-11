@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b9967a6_2234a2a3",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-04-11T08:13:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b820a887_08ebac85",
+      "range": {
+        "startLine": 260,
+        "startChar": 30,
+        "endLine": 260,
+        "endChar": 55
+      },
+      "revId": "2365e91a8314690feb8d274502396cc82626675b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d0f70306_7daf9088",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-04-10T02:39:35Z",
       "side": 1,
       "message": "Question: why do we not to change this to getNextRetryDelayMs(also change IKEV2_VPN_RETRY_DELAYS_SEC to IKEV2_VPN_RETRY_DELAYS_MS) instead of calculating here?",
+      "range": {
+        "startLine": 3752,
+        "startChar": 28,
+        "endLine": 3752,
+        "endChar": 52
+      },
+      "revId": "2365e91a8314690feb8d274502396cc82626675b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d8569c3e_3945ffaf",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3752,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-04-11T08:13:05Z",
+      "side": 1,
+      "message": "I think this is a good idea but it will change a lot of places in the code and will make this change a lot bigger, so it should be done in a followup.",
+      "parentUuid": "d0f70306_7daf9088",
       "range": {
         "startLine": 3752,
         "startChar": 28,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac804872_3d445bd2",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3785,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-04-11T08:13:05Z",
+      "side": 1,
+      "message": "I think any IP change may actually require migration, not just family changes. Family changes are easy to think about because it\u0027s obvious they need re-evaluation, but if the network loses an address that was in use without losing that family (e.g. there were 2 v6 IPs and the one that was in use goes away) I think we need to try and migrate.\n\nUpdated the description to clarify, and updated the bug.\n\n`IkeSession#setNetwork` does take LP information, though it\u0027s deep in the stack trace.\n\n    IkeSession#setNetwork\n     → IkeSessionStateMachine#setNetwork\n       → sendMessage(CMD_SET_NETWORK)\n         → IkeConnectionController#onNetworkSetByUser\n           → lp \u003d CM#getLinkProperties\n           → IkeConnectionController#handleUnderlyingNetworkUpdated(lp)\n             → IkeConnectionController#selectAndSetRemoteAddress(lp)\n\n`IkeConnectionController#selectAndSetRemoteAddress` reads from the LP to figure out which IP families are available.",
+      "parentUuid": "4d0cf245_10740a6b",
+      "range": {
+        "startLine": 3785,
+        "startChar": 34,
+        "endLine": 3785,
+        "endChar": 81
+      },
+      "revId": "2365e91a8314690feb8d274502396cc82626675b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "56381916_4768c07d",
@@ -83,6 +155,30 @@
       "writtenOn": "2023-04-10T02:39:35Z",
       "side": 1,
       "message": "From current code in Vpn.java, the LP does not seem to be used in the migration. Can we add some descriptions here to mention where requires this migration(or start a new session)?\n\nThis is not as clear as NC change because maybeMigrateIkeSession() does refer to NC to set different preference of IP family and encap type.",
+      "range": {
+        "startLine": 3786,
+        "startChar": 16,
+        "endLine": 3786,
+        "endChar": 39
+      },
+      "revId": "2365e91a8314690feb8d274502396cc82626675b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4bc093e_2ddce2dd",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3786,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-04-11T08:13:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "56381916_4768c07d",
       "range": {
         "startLine": 3786,
         "startChar": 16,
