@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5aee607_06ba67cf",
+        "filename": "services/core/java/com/android/server/connectivity/Vpn.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 4566,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-04-13T05:48:59Z",
+      "side": 1,
+      "message": "IIUC if there is a VpnManager app set as always on, and it calls deleteVpnProfile, this will crash as it calls `enforceControlPermissionOrInternalCaller`.\n\nIn principle you could say that it shouldn\u0027t be possible for a VPN app to delete the existing profile if it\u0027s \"always on\", but there might already be apps doing this and I don\u0027t think we can change that now.",
+      "range": {
+        "startLine": 4566,
+        "startChar": 16,
+        "endLine": 4566,
+        "endChar": 34
+      },
+      "revId": "8c708838f7e38b67f0f13770d6471078b8308878",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
