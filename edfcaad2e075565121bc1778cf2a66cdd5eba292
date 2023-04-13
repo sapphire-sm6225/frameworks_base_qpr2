@@ -51,6 +51,24 @@
       "message": "Nona and Grant as fyi. Can you please check the current behavior for lock when available?",
       "revId": "edfcaad2e075565121bc1778cf2a66cdd5eba292",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5856cb46_90bf0a13",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1112368
+      },
+      "writtenOn": "2023-04-13T22:54:17Z",
+      "side": 1,
+      "message": "any updates on this?",
+      "parentUuid": "ef245374_88ffabee",
+      "revId": "edfcaad2e075565121bc1778cf2a66cdd5eba292",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
