@@ -22,6 +22,30 @@
       },
       "revId": "f25dc2de190969d5fd1f59bafa400d5475d25935",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "caa1decc_5472dbc6",
+        "filename": "core/java/android/hardware/camera2/impl/CameraExtensionJpegProcessor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1141048
+      },
+      "writtenOn": "2023-04-17T20:07:53Z",
+      "side": 1,
+      "message": "Of course, I added a separate constant for it.",
+      "parentUuid": "6ae98da6_6fb80f34",
+      "range": {
+        "startLine": 230,
+        "startChar": 85,
+        "endLine": 230,
+        "endChar": 92
+      },
+      "revId": "f25dc2de190969d5fd1f59bafa400d5475d25935",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
