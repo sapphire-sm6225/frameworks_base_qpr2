@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ae98da6_6fb80f34",
+        "filename": "core/java/android/hardware/camera2/impl/CameraExtensionJpegProcessor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1010050
+      },
+      "writtenOn": "2023-04-17T20:01:53Z",
+      "side": 1,
+      "message": "can we make this a proper constant, though I know you do document where it comes from?",
+      "range": {
+        "startLine": 230,
+        "startChar": 85,
+        "endLine": 230,
+        "endChar": 92
+      },
+      "revId": "f25dc2de190969d5fd1f59bafa400d5475d25935",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
