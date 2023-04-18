@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "073d663b_d6f5316c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1112039
+      },
+      "writtenOn": "2023-04-18T19:31:43Z",
+      "side": 1,
+      "message": "maybe clarify that this is for nsi being null which means that the scan was stopped",
+      "range": {
+        "startLine": 7,
+        "startChar": 43,
+        "endLine": 7,
+        "endChar": 66
+      },
+      "revId": "d5d8bda9831208811280885e01be4690d603bb95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
