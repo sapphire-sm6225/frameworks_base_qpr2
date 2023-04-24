@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d13ade0f_21d903d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1963740
+      },
+      "writtenOn": "2023-04-24T13:45:00Z",
+      "side": 1,
+      "message": "LGTM, it\u0027s indeed cleaner with a try-with-resource. Thanks for this small improvement!",
+      "revId": "75eb42b914ed228c20f3b8af97ee452e1dcc9e2e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
