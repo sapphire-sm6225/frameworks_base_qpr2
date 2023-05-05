@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae283a28_6f2c4373",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2023-05-05T14:32:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "114462f1_a47036fa",
+      "range": {
+        "startLine": 7,
+        "startChar": 13,
+        "endLine": 7,
+        "endChar": 14
+      },
+      "revId": "b187fbba5df048f72ec191031c8f2b75ab9bd9b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6e8a552f_445f6790",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-05-05T14:30:34Z",
       "side": 1,
       "message": "Unintended formatting?",
+      "range": {
+        "startLine": 866,
+        "startChar": 0,
+        "endLine": 867,
+        "endChar": 49
+      },
+      "revId": "b187fbba5df048f72ec191031c8f2b75ab9bd9b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c738df4b_fb5c3f55",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 867,
+      "author": {
+        "id": 1038443
+      },
+      "writtenOn": "2023-05-05T14:32:58Z",
+      "side": 1,
+      "message": "No that was clang-format during upload.",
+      "parentUuid": "6e8a552f_445f6790",
       "range": {
         "startLine": 866,
         "startChar": 0,
