@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e8a552f_445f6790",
+        "filename": "core/jni/AndroidRuntime.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 867,
+      "author": {
+        "id": 1889741
+      },
+      "writtenOn": "2023-05-05T14:30:34Z",
+      "side": 1,
+      "message": "Unintended formatting?",
+      "range": {
+        "startLine": 866,
+        "startChar": 0,
+        "endLine": 867,
+        "endChar": 49
+      },
+      "revId": "b187fbba5df048f72ec191031c8f2b75ab9bd9b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
