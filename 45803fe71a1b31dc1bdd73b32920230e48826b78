@@ -34,6 +34,24 @@
       "parentUuid": "99088c30_5a3cacd5",
       "revId": "45803fe71a1b31dc1bdd73b32920230e48826b78",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "622bae38_79c49e0a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2023-05-11T13:37:33Z",
+      "side": 1,
+      "message": "I\u0027d rather avoid internal only changes at the moment as they are more likely to result in conflicts for changes like this and I suspect that there will be more changes like this to come.",
+      "parentUuid": "87f2a0d3_011913bd",
+      "revId": "45803fe71a1b31dc1bdd73b32920230e48826b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
