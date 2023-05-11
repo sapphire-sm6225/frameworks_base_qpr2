@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99088c30_5a3cacd5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2023-05-11T13:32:08Z",
+      "side": 1,
+      "message": "I think this baseline could actually be trimmed down to ~nothing now (at least internally). It\u0027s meant to capture the incompatibilities since last finalization, but it never gets cleaned up. Want to have a look at that? I can take a look if not",
+      "revId": "45803fe71a1b31dc1bdd73b32920230e48826b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
