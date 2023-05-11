@@ -778,6 +778,13 @@ public final class DeviceConfig {
      */
     public static final String NAMESPACE_VENDOR_SYSTEM_NATIVE_BOOT = "vendor_system_native_boot";
 
+    /**
+     * Namespace for tethering module native code related features.
+     *
+     * @hide
+     */
+    public static final String NAMESPACE_TETHERING_U_PLUS_NATIVE = "tethering_u_plus_native";
+
     private static final Object sLock = new Object();
     @GuardedBy("sLock")
     private static ArrayMap<OnPropertiesChangedListener, Pair<String, Executor>> sListeners =
