@@ -70,6 +70,24 @@
       "parentUuid": "622bae38_79c49e0a",
       "revId": "45803fe71a1b31dc1bdd73b32920230e48826b78",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4409aa87_1fce7465",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2023-05-11T14:08:32Z",
+      "side": 1,
+      "message": "Just to follow up on this. I think they were cleaned up a year ago here: ag/17880616 -- there\u0027s some bug in metalava that doesn\u0027t allow certain errors (those listed there) to be cleaned up properly, so the files are effectively minimal currently.\n\nIn the best case, that would be fixed such that metalava ignores all already-finalized APIs properly, and then the baselines updated to be empty (and remain as empty as possible forever)",
+      "parentUuid": "d5183b4f_ccc986e7",
+      "revId": "45803fe71a1b31dc1bdd73b32920230e48826b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
