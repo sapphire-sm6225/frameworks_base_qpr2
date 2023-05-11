@@ -88,6 +88,24 @@
       "parentUuid": "d5183b4f_ccc986e7",
       "revId": "45803fe71a1b31dc1bdd73b32920230e48826b78",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "594d8d54_6cda9f8e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2023-05-11T15:28:10Z",
+      "side": 1,
+      "message": "Would you be able to raise a bug to cover that?",
+      "parentUuid": "4409aa87_1fce7465",
+      "revId": "45803fe71a1b31dc1bdd73b32920230e48826b78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
