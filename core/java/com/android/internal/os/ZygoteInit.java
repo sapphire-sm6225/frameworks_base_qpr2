@@ -28,6 +28,7 @@ import android.content.pm.SharedLibraryInfo;
 import android.content.res.Resources;
 import android.content.res.TypedArray;
 import android.os.Build;
+import android.os.Debug;
 import android.os.Environment;
 import android.os.IInstalld;
 import android.os.Process;
@@ -318,7 +319,19 @@ public class ZygoteInit {
                     // (to derive the caller's class-loader). Use true to force initialization, and
                     // null for the boot classpath class-loader (could as well cache the
                     // class-loader of this class in a variable).
+                    boolean traceEnabled = false;
+                    if ("android.icu.text.AnyTransliterator".equals(line)) {
+                        String p = "/data/local/tmp/AnyTransliterator" + System.getProperty("os.arch") + ".trace";
+                        Debug.startMethodTracing(p, 512 * 1024 * 1024);
+                        traceEnabled = true;
+                    }
+                    long ms = traceEnabled ? System.currentTimeMillis() : 0;
                     Class.forName(line, true, null);
+                    if (traceEnabled) {
+                        ms = System.currentTimeMillis() - ms;
+                        Debug.stopMethodTracing();
+                        Log.d("AnyTransliterator", "time ms:" + ms + " ms");
+                    }
                     count++;
                 } catch (ClassNotFoundException e) {
                     if (line.contains("$$Lambda$")) {
