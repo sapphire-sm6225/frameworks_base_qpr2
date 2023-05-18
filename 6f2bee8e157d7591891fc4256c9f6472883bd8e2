@@ -33,6 +33,24 @@
       "message": "Brilliant, Santiago! \nFor science - is it even better if we moved the instantiation out of the switch? Like have the case just emit the Class to be instantiated. Is there syntax here that would lead to a more efficient implementation that is still readable?",
       "revId": "6f2bee8e157d7591891fc4256c9f6472883bd8e2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c42add8_f89ec32e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1889741
+      },
+      "writtenOn": "2023-05-18T17:08:03Z",
+      "side": 1,
+      "message": "Not sure what you mean by this. Do you mean e.g. the `AlignmentSpan.Standard` instantiation? I think that could be possible with reflection but I am not sure it will improve things.",
+      "parentUuid": "c95a4b4a_a1323bdb",
+      "revId": "6f2bee8e157d7591891fc4256c9f6472883bd8e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
