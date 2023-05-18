@@ -22,6 +22,30 @@
       },
       "revId": "cb54df1351dcd9cde4ee4ca0c91ce2bfadcf7a9b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "caf797fb_5ff4466e",
+        "filename": "core/java/android/text/TextUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 874,
+      "author": {
+        "id": 1889741
+      },
+      "writtenOn": "2023-05-18T14:03:26Z",
+      "side": 1,
+      "message": "Sounds good, done",
+      "parentUuid": "064bacf2_c3514680",
+      "range": {
+        "startLine": 874,
+        "startChar": 23,
+        "endLine": 874,
+        "endChar": 24
+      },
+      "revId": "cb54df1351dcd9cde4ee4ca0c91ce2bfadcf7a9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
