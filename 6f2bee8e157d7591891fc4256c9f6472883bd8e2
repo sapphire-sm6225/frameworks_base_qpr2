@@ -51,6 +51,24 @@
       "parentUuid": "c95a4b4a_a1323bdb",
       "revId": "6f2bee8e157d7591891fc4256c9f6472883bd8e2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "407f1807_55431f14",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2023-05-18T17:21:17Z",
+      "side": 1,
+      "message": "That\u0027s what I meant. And yes you\u0027re right, the only way to instantiate from a Class and pass a constructor argument is with reflection which will be worse. Ok, I\u0027m set!\nI\u0027ll take new measurements with this change patched in.\nThank you!",
+      "parentUuid": "4c42add8_f89ec32e",
+      "revId": "6f2bee8e157d7591891fc4256c9f6472883bd8e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
