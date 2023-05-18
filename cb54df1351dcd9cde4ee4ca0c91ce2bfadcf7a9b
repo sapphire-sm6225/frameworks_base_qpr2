@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "064bacf2_c3514680",
+        "filename": "core/java/android/text/TextUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 874,
+      "author": {
+        "id": 1018108
+      },
+      "writtenOn": "2023-05-18T14:01:35Z",
+      "side": 1,
+      "message": "I would call this `span`. And it should be marked as `final`.",
+      "range": {
+        "startLine": 874,
+        "startChar": 23,
+        "endLine": 874,
+        "endChar": 24
+      },
+      "revId": "cb54df1351dcd9cde4ee4ca0c91ce2bfadcf7a9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
