@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6bce5ec4_3b3e300b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2023-05-22T10:52:07Z",
+      "side": 1,
+      "message": "This CL isn\u0027t necessary. Old cleanspecs should not be removed, and there\u0027s no harm leaving it in. CleanSpecs are mostly obsolete also FYI",
+      "revId": "2a483f6dbaf8e22758ba949fa020b47459dd57bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
