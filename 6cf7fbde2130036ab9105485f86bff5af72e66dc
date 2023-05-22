@@ -16,6 +16,24 @@
       "message": "Nice!",
       "revId": "6cf7fbde2130036ab9105485f86bff5af72e66dc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1152fb5f_71cb007e",
+        "filename": "services/proguard.flags",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2023-05-22T15:34:35Z",
+      "side": 0,
+      "message": "Thanks for review!",
+      "parentUuid": "475673dd_164056d7",
+      "revId": "6cf7fbde2130036ab9105485f86bff5af72e66dc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
