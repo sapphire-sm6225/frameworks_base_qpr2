@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ccd64d74_d4c2d62d",
+        "filename": "services/autofill/OWNERS",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1381976
+      },
+      "writtenOn": "2023-05-26T10:20:54Z",
+      "side": 1,
+      "message": "nit: file:/core/java/android/widget/inline/OWNERS",
+      "range": {
+        "startLine": 17,
+        "startChar": 20,
+        "endLine": 17,
+        "endChar": 37
+      },
+      "revId": "ad773310c3bc17540135f677e3dbb0875c89924a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
