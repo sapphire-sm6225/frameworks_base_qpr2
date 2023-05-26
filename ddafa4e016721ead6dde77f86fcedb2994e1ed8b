@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c8f25e92_621fe4b9",
+        "filename": "core/java/android/inputmethodservice/OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1381966
+      },
+      "writtenOn": "2023-05-26T10:13:01Z",
+      "side": 1,
+      "message": "Lgtm!",
+      "parentUuid": "86a65624_4899ca38",
+      "range": {
+        "startLine": 7,
+        "startChar": 30,
+        "endLine": 7,
+        "endChar": 47
+      },
+      "revId": "ddafa4e016721ead6dde77f86fcedb2994e1ed8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "da1e9b39_190e3510",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-05-26T09:27:40Z",
       "side": 1,
       "message": "frameworks/base/core/java/android/service/autofill/augmented/OWNERS\nset augmented owner here and set this from the file?",
+      "range": {
+        "startLine": 14,
+        "startChar": 23,
+        "endLine": 14,
+        "endChar": 40
+      },
+      "revId": "ddafa4e016721ead6dde77f86fcedb2994e1ed8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7441c3b4_a3550c6e",
+        "filename": "services/autofill/OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1381966
+      },
+      "writtenOn": "2023-05-26T10:13:01Z",
+      "side": 1,
+      "message": "Lgtm!",
+      "parentUuid": "da1e9b39_190e3510",
       "range": {
         "startLine": 14,
         "startChar": 23,
