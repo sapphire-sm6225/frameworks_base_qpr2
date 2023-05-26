@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "86a65624_4899ca38",
+        "filename": "core/java/android/inputmethodservice/OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1381976
+      },
+      "writtenOn": "2023-05-26T09:23:55Z",
+      "side": 1,
+      "message": "nit: file:/core/java/android/widget/inline/OWNERS",
+      "range": {
+        "startLine": 7,
+        "startChar": 30,
+        "endLine": 7,
+        "endChar": 47
+      },
+      "revId": "ddafa4e016721ead6dde77f86fcedb2994e1ed8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
