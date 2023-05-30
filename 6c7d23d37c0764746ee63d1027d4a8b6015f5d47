@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca5d09bd_085df319",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1977516
+      },
+      "writtenOn": "2023-05-30T07:20:38Z",
+      "side": 1,
+      "message": "Looks fine to me \nChecked and verified in all oppo devices.\nCTS pass and also internal tests in oppo also pass\n\nIssue is also reproducible in pixel",
+      "revId": "6c7d23d37c0764746ee63d1027d4a8b6015f5d47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
