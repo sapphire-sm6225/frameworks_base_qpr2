@@ -22,6 +22,30 @@
       },
       "revId": "681bef2151c4610e3bc4e4a0671b3f92046d6290",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "252c943e_9028672b",
+        "filename": "services/core/java/com/android/server/wm/WindowState.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1544,
+      "author": {
+        "id": 2010582
+      },
+      "writtenOn": "2023-05-30T08:28:43Z",
+      "side": 1,
+      "message": "No, during the resize when app becomes big to small or vice versa, getOrientationChanging() will be true. If \"dragResizingChanged\" is removed we have to go with mIsRedrawRequestedToResizing \u003d getOrientationChanging() \u0026\u0026 !mWmService.mDisplayFrozen condition.",
+      "parentUuid": "4dd0823d_8f4549aa",
+      "range": {
+        "startLine": 1544,
+        "startChar": 44,
+        "endLine": 1544,
+        "endChar": 63
+      },
+      "revId": "681bef2151c4610e3bc4e4a0671b3f92046d6290",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
