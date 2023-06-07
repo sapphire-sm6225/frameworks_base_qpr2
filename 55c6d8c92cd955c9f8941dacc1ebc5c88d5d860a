@@ -16,6 +16,29 @@
       "message": "I think it\u0027s fine, but I\u0027d like to hear opinion from Adrian just in case.",
       "revId": "55c6d8c92cd955c9f8941dacc1ebc5c88d5d860a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18165c80_80ddce72",
+        "filename": "core/java/android/view/textclassifier/OWNERS",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1632811
+      },
+      "writtenOn": "2023-06-07T17:47:02Z",
+      "side": 1,
+      "message": "Remove?",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 16
+      },
+      "revId": "55c6d8c92cd955c9f8941dacc1ebc5c88d5d860a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
