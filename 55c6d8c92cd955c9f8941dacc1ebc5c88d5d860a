@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce82987c_60f56d9b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2023-06-07T14:42:59Z",
+      "side": 1,
+      "message": "I think it\u0027s fine, but I\u0027d like to hear opinion from Adrian just in case.",
+      "revId": "55c6d8c92cd955c9f8941dacc1ebc5c88d5d860a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
