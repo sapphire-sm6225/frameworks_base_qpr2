@@ -46,6 +46,30 @@
       },
       "revId": "a39d869949eccf16ad3ff9bfeecbe3ab8720d919",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "482390b6_90285821",
+        "filename": "core/java/android/os/UserHandle.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1889741
+      },
+      "writtenOn": "2023-06-09T16:57:17Z",
+      "side": 1,
+      "message": "I\u0027d be in favour of 2 since this might impact performance and the new syntax is syntactic sugar (as far as I am aware)",
+      "parentUuid": "329f8cf1_89e46d18",
+      "range": {
+        "startLine": 600,
+        "startChar": 0,
+        "endLine": 603,
+        "endChar": 9
+      },
+      "revId": "a39d869949eccf16ad3ff9bfeecbe3ab8720d919",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
