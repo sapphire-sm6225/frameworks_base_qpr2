@@ -1,5 +1,24 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4eab8f33_13be5b3b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2023-06-09T18:03:57Z",
+      "side": 1,
+      "message": "You can always do `repo upload --no-verify` to skip the lint check; then we get the nice syntax and can fix lint in parallel.\n\nI\u0027m happy with the original change as well though. Just thought I\u0027d mention the option since most people are still not aware of its. I preemptively resolved the comment when adding it to not block submission 🙂",
+      "tag": "mailMessageId\u003d\u003cCALDEARgqFwGKVEczjWPhnTc8-MKkMj0GOPoR9qEkOR3qTcyMLg@mail.gmail.com\u003e",
+      "revId": "5a5038ddb87b9c4ac576935b77cab4688169ee48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
