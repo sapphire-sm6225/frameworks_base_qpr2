@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b0bb0b5_f0840a81",
+        "filename": "core/java/android/os/UserHandle.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2023-06-09T16:24:37Z",
+      "side": 1,
+      "message": "Drive by suggestion: you could probably simplify further using the pattern matching instanceof; Java 17 should be enabled in AOSP:\n\n```\n        if (obj instanceof UserHandle other) {\n            return mHandle \u003d\u003d other.mHandle;\n        }\n```",
+      "range": {
+        "startLine": 600,
+        "startChar": 0,
+        "endLine": 603,
+        "endChar": 9
+      },
+      "revId": "a39d869949eccf16ad3ff9bfeecbe3ab8720d919",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
