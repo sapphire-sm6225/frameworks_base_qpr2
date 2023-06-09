@@ -22,6 +22,30 @@
       },
       "revId": "a39d869949eccf16ad3ff9bfeecbe3ab8720d919",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "329f8cf1_89e46d18",
+        "filename": "core/java/android/os/UserHandle.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1576211
+      },
+      "writtenOn": "2023-06-09T16:33:06Z",
+      "side": 1,
+      "message": "Should have put this preemptively:\nFirst created a fix in ag/23618376 (uses the nice new syntax). Rightfully so, I got a comment saying \"this should go in AOSP\". Last time I did this, the change compiled correctly but broke makepush, so we decided to use the legacy syntax. And I didn\u0027t want to rely on presubmit while breaking makepush so I actually tested the change on a local aosp copy. `m` worked correctly. `mp droid --no-push` worked correctly. `repo upload` however got this nice error:\n\n```\n[FAILED] checkstyle_hook\n    /tmp/tmph97tvqh8/core/java/android/os/UserHandle.java:600:42: expecting SEMI, found \u0027other\u0027\n    com.puppycrawl.tools.checkstyle.api.CheckstyleException: Exception was thrown while processing /tmp/tmph97tvqh8/core/java/android/os/UserHandle.java\n    \tat com.puppycrawl.tools.checkstyle.Checker.processFiles(Checker.java:295)\n    \tat com.puppycrawl.tools.checkstyle.Checker.process(Checker.java:213)\n    \tat com.puppycrawl.tools.checkstyle.Main.runCheckstyle(Main.java:508)\n    \tat com.puppycrawl.tools.checkstyle.Main.runCli(Main.java:431)\n    \tat com.puppycrawl.tools.checkstyle.Main.main(Main.java:209)\n    Caused by: com.puppycrawl.tools.checkstyle.api.CheckstyleException: MismatchedTokenException occurred during the analysis of file /tmp/tmph97tvqh8/core/java/android/os/UserHandle.java.\n    \tat com.puppycrawl.tools.checkstyle.TreeWalker.processFiltered(TreeWalker.java:226)\n    \tat com.puppycrawl.tools.checkstyle.api.AbstractFileSetCheck.process(AbstractFileSetCheck.java:79)\n    \tat com.puppycrawl.tools.checkstyle.Checker.processFile(Checker.java:316)\n    \tat com.puppycrawl.tools.checkstyle.Checker.processFiles(Checker.java:286)\n    \t... 4 more\n    Caused by: /tmp/tmph97tvqh8/core/java/android/os/UserHandle.java:601:5: expecting EOF, found \u0027}\u0027\n    \tat antlr.Parser.match(Parser.java:211)\n    \tat com.puppycrawl.tools.checkstyle.grammars.GeneratedJavaRecognizer.compilationUnit(GeneratedJavaRecognizer.java:211)\n    \tat com.puppycrawl.tools.checkstyle.TreeWalker.parse(TreeWalker.java:497)\n    \tat com.puppycrawl.tools.checkstyle.TreeWalker.processFiltered(TreeWalker.java:202)\n    \t... 7 more\n    Running Checkstyle on ff017587aace96ef1ddf07839dbd550c48ae3747 commit\n    Traceback (most recent call last):\n      File \"/usr/local/google/home/aquilescanta/Android/aosp-master-with-phones/prebuilts/checkstyle/checkstyle.py\", line 370, in \u003cmodule\u003e\n        main()\n      File \"/usr/local/google/home/aquilescanta/Android/aosp-master-with-phones/prebuilts/checkstyle/checkstyle.py\", line 359, in main\n        (errors, warnings) \u003d RunCheckstyleOnACommit(args.sha, classpath, config_xml,\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n      File \"/usr/local/google/home/aquilescanta/Android/aosp-master-with-phones/prebuilts/checkstyle/checkstyle.py\", line 136, in RunCheckstyleOnACommit\n        (errors, warnings) \u003d _ParseAndFilterOutput(stdout,\n\n... and  many more lines\n```\n\nwhich means the new syntax makes the lintercheck crash.\n\nWe can either \n1. defer this change (using the new, nice syntax) until the lintchecker is fixed.\n2. merge with the old syntax and file the lintchecker bug to be addressed in parallel.\n\nPersonally I thought this be a drive-by 5 minute improvement CL, so went for the 2. option but we can also go for option 1.",
+      "parentUuid": "5b0bb0b5_f0840a81",
+      "range": {
+        "startLine": 600,
+        "startChar": 0,
+        "endLine": 603,
+        "endChar": 9
+      },
+      "revId": "a39d869949eccf16ad3ff9bfeecbe3ab8720d919",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
