@@ -16,6 +16,23 @@
       "message": "Hello Andrian\n\nCould you help the owner review for this change? Thanks!",
       "revId": "37511da55e361e968ba31a28c854c3a4146d0c94",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57070ea7_f69025b9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1381966
+      },
+      "writtenOn": "2023-06-14T01:00:38Z",
+      "side": 1,
+      "message": "Hello Adrian\n\nFriendly ping, thanks.",
+      "revId": "37511da55e361e968ba31a28c854c3a4146d0c94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
