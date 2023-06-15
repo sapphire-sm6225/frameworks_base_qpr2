@@ -58,6 +58,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae70eebf_92d386a2",
+        "filename": "core/java/android/inputmethodservice/OWNERS",
+        "patchSetId": 6
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1381966
+      },
+      "writtenOn": "2023-06-15T01:07:30Z",
+      "side": 1,
+      "message": "Done, thanks for catching this!",
+      "parentUuid": "0da81c18_753b1463",
+      "range": {
+        "startLine": 6,
+        "startChar": 0,
+        "endLine": 6,
+        "endChar": 24
+      },
+      "revId": "37511da55e361e968ba31a28c854c3a4146d0c94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2d864b60_f52c43f6",
@@ -81,6 +105,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2c960f8_78656d85",
+        "filename": "core/java/android/view/autofill/OWNERS",
+        "patchSetId": 6
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1381966
+      },
+      "writtenOn": "2023-06-15T01:07:30Z",
+      "side": 1,
+      "message": "Done, thanks for catching this!",
+      "parentUuid": "2d864b60_f52c43f6",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 0
+      },
+      "revId": "37511da55e361e968ba31a28c854c3a4146d0c94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fbee9c40_221341cd",
@@ -94,6 +142,30 @@
       "writtenOn": "2023-06-14T13:05:50Z",
       "side": 1,
       "message": "This doesn\u0027t work, please use the syntax documented at go/xts-owners-policy#buganizer-information",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 23
+      },
+      "revId": "37511da55e361e968ba31a28c854c3a4146d0c94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a039c73_51a8a255",
+        "filename": "services/autofill/OWNERS",
+        "patchSetId": 6
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1381966
+      },
+      "writtenOn": "2023-06-15T01:07:30Z",
+      "side": 1,
+      "message": "Done, thanks for catching this!",
+      "parentUuid": "fbee9c40_221341cd",
       "range": {
         "startLine": 15,
         "startChar": 0,
