@@ -52,6 +52,24 @@
       "parentUuid": "68207136_5c10f8ae",
       "revId": "5ce3014bbfce1afc1af046e58e87b3e4d63728e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c385f2d9_dbeef729",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1837411
+      },
+      "writtenOn": "2023-06-26T09:05:43Z",
+      "side": 1,
+      "message": "I\u0027m not the expert for this part of code. The root cause is not clear. What I can see is that there is only this CL between bad build and good build. Here are parts of the build error message.\n\n```\nDIST_DIR\u003d/buildbot/dist_dirs/git_stage-aosp-master-linux-build_test/10377635 build/soong/build_test.bash --dist\nWARNING: Using Bazel in standalone mode. This mode is not integrated with Soong and Make, and is not supported\nfor Android Platform builds. Use this mode at your own risk.\n\nExtracting Bazel installation...\nWARNING: ignoring LD_PRELOAD in environment.\npanic: write to panicWriter\n\ngoroutine 242 [running]:\nandroid/soong/ui/logger.panicWriter.Write({}, {0x0, 0x0, 0x36300000})\nbuild/soong/ui/logger/logger.go:192 +0x36\nlog.(*Logger).Output(0xc0000bc410, 0xc00037e408?, {0xc00037e408, 0x15})\n/buildbot/src/googleplex-android/stage-aosp-master/prebuilts/go/linux-x86/src/log/log.go:194 +0x34a\nandroid/soong/ui/logger.(*stdLogger).output(0xc0000c7980, 0x2, {0xc00037e408, 0x15}, 0x3)\nbuild/soong/ui/logger/logger.go:249 +0x105\nandroid/soong/ui/logger.(*stdLogger).Panicln(0xc0000c7980, {0xc00037c3b0, 0x1, 0x1})\nbuild/soong/ui/logger/logger.go:341 +0x65\nandroid/soong/ui/signal.handleSignals.func1.1()\nbuild/soong/ui/signal/signal.go:70 +0x11a\ncreated by android/soong/ui/signal.handleSignals.func1\nbuild/soong/ui/signal/signal.go:67 +0x249\n\ngoroutine 1 [semacquire, 353 minutes]:\nsync.runtime_Semacquire(0xc00034c1e0?)\n/buildbot/src/googleplex-android/stage-aosp-master/prebuilts/go/linux-x86/src/runtime/sema.go:62 +0x27\nsync.(*WaitGroup).Wait(0x37e11d600?)\n/buildbot/src/googleplex-android/stage-aosp-master/prebuilts/go/linux-x86/src/sync/waitgroup.go:116 +0x4b\nmain.main()\nbuild/soong/cmd/multiproduct_kati/main.go:418 +0x1d45\n```",
+      "parentUuid": "6a9049ab_64e34d30",
+      "revId": "5ce3014bbfce1afc1af046e58e87b3e4d63728e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
