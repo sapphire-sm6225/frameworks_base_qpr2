@@ -16,6 +16,24 @@
       "message": "Hi @zhanglongxia@google.com,\n\nI have no permission to visit the Bug id on the commit message, so could you tell me more details about why you reverted the original CL?",
       "revId": "5ce3014bbfce1afc1af046e58e87b3e4d63728e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68207136_5c10f8ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1837411
+      },
+      "writtenOn": "2023-06-26T08:27:13Z",
+      "side": 1,
+      "message": "The original CL caused the build failure on the branch \"git_stage-aosp-master\" for the target \"build_test\". We verified that after your CL is reverted, the build failure is gone.",
+      "parentUuid": "0b8a968d_dfb2fd2c",
+      "revId": "5ce3014bbfce1afc1af046e58e87b3e4d63728e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
