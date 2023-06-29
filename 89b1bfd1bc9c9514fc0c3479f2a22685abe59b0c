@@ -1,0 +1,101 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3af48d1_7a6337e8",
+        "filename": "keystore/aaid/aidl/android/security/keystore/IKeyAttestationApplicationIdProvider.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2023-06-29T19:44:11Z",
+      "side": 1,
+      "message": "nit: do you need this import?",
+      "revId": "89b1bfd1bc9c9514fc0c3479f2a22685abe59b0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b97c52c8_c67333ad",
+        "filename": "keystore/aaid/aidl/android/security/keystore/IKeyAttestationApplicationIdProvider.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2023-06-29T19:44:11Z",
+      "side": 1,
+      "message": "nit: typo, maybe remove?",
+      "range": {
+        "startLine": 25,
+        "startChar": 7,
+        "endLine": 25,
+        "endChar": 10
+      },
+      "revId": "89b1bfd1bc9c9514fc0c3479f2a22685abe59b0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0e77bdb1_5b5db309",
+        "filename": "keystore/aaid/aidl/android/security/keystore/KeyAttestationPackageInfo.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2023-06-29T19:44:11Z",
+      "side": 1,
+      "message": "When can this be nullable? Could you leave a comment?",
+      "range": {
+        "startLine": 28,
+        "startChar": 5,
+        "endLine": 28,
+        "endChar": 13
+      },
+      "revId": "89b1bfd1bc9c9514fc0c3479f2a22685abe59b0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "217fd7eb_32d8e35a",
+        "filename": "keystore/aaid/aidl/android/security/keystore/Signature.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2023-06-29T19:44:11Z",
+      "side": 1,
+      "message": "Should we @hide this too?",
+      "revId": "89b1bfd1bc9c9514fc0c3479f2a22685abe59b0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "244374cf_cd3f8644",
+        "filename": "services/core/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2023-06-29T19:44:11Z",
+      "side": 1,
+      "message": "nit: no need to change this line",
+      "revId": "89b1bfd1bc9c9514fc0c3479f2a22685abe59b0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
