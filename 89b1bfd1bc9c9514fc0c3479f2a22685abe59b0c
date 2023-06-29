@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "81aa8b83_2c8b4763",
+        "filename": "keystore/aaid/aidl/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1124693
+      },
+      "writtenOn": "2023-06-29T19:53:31Z",
+      "side": 1,
+      "message": "I think it\u0027s worth mentioning that we\u0027ll use the rust backend for keystore2 and cpp one for credstore.",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 10
+      },
+      "revId": "89b1bfd1bc9c9514fc0c3479f2a22685abe59b0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d3af48d1_7a6337e8",
         "filename": "keystore/aaid/aidl/android/security/keystore/IKeyAttestationApplicationIdProvider.aidl",
         "patchSetId": 3
