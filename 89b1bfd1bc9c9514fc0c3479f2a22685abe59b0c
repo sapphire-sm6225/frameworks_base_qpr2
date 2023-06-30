@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "21457990_c57b5c05",
+        "filename": "keystore/aaid/aidl/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2023-06-30T21:35:37Z",
+      "side": 1,
+      "message": "Added description.",
+      "parentUuid": "81aa8b83_2c8b4763",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 10
+      },
+      "revId": "89b1bfd1bc9c9514fc0c3479f2a22685abe59b0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d3af48d1_7a6337e8",
@@ -41,6 +65,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0adff44f_caa0db64",
+        "filename": "keystore/aaid/aidl/android/security/keystore/IKeyAttestationApplicationIdProvider.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2023-06-30T21:35:37Z",
+      "side": 1,
+      "message": "not required, removed it.",
+      "parentUuid": "d3af48d1_7a6337e8",
+      "revId": "89b1bfd1bc9c9514fc0c3479f2a22685abe59b0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b97c52c8_c67333ad",
@@ -54,6 +96,30 @@
       "writtenOn": "2023-06-29T19:44:11Z",
       "side": 1,
       "message": "nit: typo, maybe remove?",
+      "range": {
+        "startLine": 25,
+        "startChar": 7,
+        "endLine": 25,
+        "endChar": 10
+      },
+      "revId": "89b1bfd1bc9c9514fc0c3479f2a22685abe59b0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8bb45402_28094def",
+        "filename": "keystore/aaid/aidl/android/security/keystore/IKeyAttestationApplicationIdProvider.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2023-06-30T21:35:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b97c52c8_c67333ad",
       "range": {
         "startLine": 25,
         "startChar": 7,
@@ -87,6 +153,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f303777_f4876248",
+        "filename": "keystore/aaid/aidl/android/security/keystore/KeyAttestationPackageInfo.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2023-06-30T21:35:37Z",
+      "side": 1,
+      "message": "Initially I thought to retain the original definition in - https://cs.android.com/android/platform/superproject/+/refs/heads/master:system/security/keystore/include/keystore/KeyAttestationPackageInfo.h;drc\u003d1eec75aaa75a97eed6d3d74d484336ad325711d2;l\u003d54 \nbut I didn\u0027t see any special treatment with package name as null in`KeyAttestationApplicationIdProviderService` and `libkeystore-attestation-application-id` also assigns `UnknownPackage` for the callers who don\u0027t have package name. Since, in all the cases it holds a value in package-name field, removing the `nullable`.",
+      "parentUuid": "0e77bdb1_5b5db309",
+      "range": {
+        "startLine": 28,
+        "startChar": 5,
+        "endLine": 28,
+        "endChar": 13
+      },
+      "revId": "89b1bfd1bc9c9514fc0c3479f2a22685abe59b0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "217fd7eb_32d8e35a",
@@ -104,6 +194,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "179054cd_51e32d9d",
+        "filename": "keystore/aaid/aidl/android/security/keystore/Signature.aidl",
+        "patchSetId": 3
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2023-06-30T21:35:37Z",
+      "side": 1,
+      "message": "added.",
+      "parentUuid": "217fd7eb_32d8e35a",
+      "revId": "89b1bfd1bc9c9514fc0c3479f2a22685abe59b0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "244374cf_cd3f8644",
@@ -117,6 +225,24 @@
       "writtenOn": "2023-06-29T19:44:11Z",
       "side": 1,
       "message": "nit: no need to change this line",
+      "revId": "89b1bfd1bc9c9514fc0c3479f2a22685abe59b0c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce402352_77198d53",
+        "filename": "services/core/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2023-06-30T21:35:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "244374cf_cd3f8644",
       "revId": "89b1bfd1bc9c9514fc0c3479f2a22685abe59b0c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
