@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3a65810d_7b29293f",
+        "filename": "packages/SystemUI/tests/src/com/android/systemui/accessibility/WindowMagnificationAnimationControllerTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1033561
+      },
+      "writtenOn": "2023-07-06T17:32:11Z",
+      "side": 1,
+      "message": "nit - \"can\u0027t be\" would read better than \"couldn\u0027t\" here.",
+      "range": {
+        "startLine": 73,
+        "startChar": 31,
+        "endLine": 73,
+        "endChar": 39
+      },
+      "revId": "6e3b5e5ed20ae8eac034696d46d036e37a1bc17b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
