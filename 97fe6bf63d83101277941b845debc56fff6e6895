@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a452e431_ead61252",
+        "filename": "services/core/java/com/android/server/audio/AudioDeviceBroker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2023-07-06T08:12:50Z",
+      "side": 1,
+      "message": "mSetModeLock is also used by AudioService and it is mandatory to lock mSetModeLock before mDeviceStateLock to avoid cross deadlock.\nPlease explain the problem you are trying to solve precisely and why this change is solving it.",
+      "range": {
+        "startLine": 126,
+        "startChar": 0,
+        "endLine": 126,
+        "endChar": 50
+      },
+      "revId": "97fe6bf63d83101277941b845debc56fff6e6895",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
