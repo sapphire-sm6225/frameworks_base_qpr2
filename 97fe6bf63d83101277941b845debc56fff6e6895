@@ -22,6 +22,30 @@
       },
       "revId": "97fe6bf63d83101277941b845debc56fff6e6895",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8b966ac_8336a247",
+        "filename": "services/core/java/com/android/server/audio/AudioDeviceBroker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1593367
+      },
+      "writtenOn": "2023-07-06T08:18:52Z",
+      "side": 1,
+      "message": "mSetModeLock is all used at the beginning of AudioService\u0027s getmode, etc. It is used more frequently for apps, and most of mSetModeDeathHandlers are list processing and the relationship between Device and there is no direct relationship.\nFor example, in the scene mentioned in the issue list, WeChat and the game are concurrent, which will cause the game to freeze when waiting. After modifying the patch, the problem can be fixed.",
+      "parentUuid": "a452e431_ead61252",
+      "range": {
+        "startLine": 126,
+        "startChar": 0,
+        "endLine": 126,
+        "endChar": 50
+      },
+      "revId": "97fe6bf63d83101277941b845debc56fff6e6895",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
