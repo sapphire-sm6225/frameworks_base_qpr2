@@ -1383,7 +1383,8 @@ public class LockSettingsService extends ILockSettings.Stub {
 
     private void unlockKeystore(byte[] password, int userHandle) {
         if (DEBUG) Slog.v(TAG, "Unlock keystore for user: " + userHandle);
-        Authorization.onLockScreenEvent(false, userHandle, password, null);
+        boolean hasWeakBiometric = mStrongAuthTracker.isNonStrongBiometricAllowedAfterIdleTimeout(userHandle);
+        Authorization.onLockScreenEvent(false, userHandle, password, null, hasWeakBiometric);
     }
 
     @VisibleForTesting /** Note: this method is overridden in unit tests */

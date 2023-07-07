@@ -25,6 +25,7 @@ import android.app.AlarmManager.OnAlarmListener;
 import android.app.admin.DevicePolicyManager;
 import android.app.trust.IStrongAuthTracker;
 import android.content.Context;
+import android.security.Authorization;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.Message;
@@ -374,6 +375,8 @@ public class LockSettingsStrongAuth {
                         + " oldValue=" + oldValue + ", allowed=" + allowed);
             }
             mIsNonStrongBiometricAllowedForUser.put(userId, allowed);
+            if (!allowed)
+                Authorization.onWeakBiometricsTimeout(userId);
             notifyStrongAuthTrackersForIsNonStrongBiometricAllowed(allowed, userId);
         }
     }

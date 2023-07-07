@@ -68,6 +68,18 @@ public class Authorization {
         return addAuthToken(AuthTokenUtils.toHardwareAuthToken(authToken));
     }
 
+    public static int onWeakBiometricsTimeout(@NonNull int userId) {
+        try {
+            getService().onWeakBiometricsTimeout(userId);
+            return 0;
+        } catch (RemoteException | NullPointerException e) {
+            Log.w(TAG, "Can not connect to keystore", e);
+            return SYSTEM_ERROR;
+        } catch (ServiceSpecificException e) {
+            return e.errorCode;
+        }
+    }
+
     /**
      * Informs keystore2 about lock screen event.
      *
@@ -80,13 +92,14 @@ public class Authorization {
      * @return 0 if successful or a {@code ResponseCode}.
      */
     public static int onLockScreenEvent(@NonNull boolean locked, @NonNull int userId,
-            @Nullable byte[] syntheticPassword, @Nullable long[] unlockingSids) {
+            @Nullable byte[] syntheticPassword, @Nullable long[] unlockingSids,
+            @NonNull boolean has_weak_biometric) {
         try {
             if (locked) {
-                getService().onLockScreenEvent(LockScreenEvent.LOCK, userId, null, unlockingSids);
+                getService().onLockScreenEvent(LockScreenEvent.LOCK, userId, null, unlockingSids, has_weak_biometric);
             } else {
                 getService().onLockScreenEvent(
-                        LockScreenEvent.UNLOCK, userId, syntheticPassword, unlockingSids);
+                        LockScreenEvent.UNLOCK, userId, syntheticPassword, unlockingSids, has_weak_biometric);
             }
             return 0;
         } catch (RemoteException | NullPointerException e) {

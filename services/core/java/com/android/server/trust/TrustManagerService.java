@@ -948,14 +948,15 @@ public class TrustManagerService extends SystemService {
         }
         if (changed) {
             dispatchDeviceLocked(userId, locked);
+            boolean hasWeakBiometric = mStrongAuthTracker.isNonStrongBiometricAllowedAfterIdleTimeout(userId);
             Authorization.onLockScreenEvent(locked, userId, null,
-                    getBiometricSids(userId));
+                    getBiometricSids(userId), hasWeakBiometric);
             // Also update the user's profiles who have unified challenge, since they
             // share the same unlocked state (see {@link #isDeviceLocked(int)})
             for (int profileHandle : mUserManager.getEnabledProfileIds(userId)) {
                 if (mLockPatternUtils.isManagedProfileWithUnifiedChallenge(profileHandle)) {
                     Authorization.onLockScreenEvent(locked, profileHandle, null,
-                            getBiometricSids(profileHandle));
+                            getBiometricSids(profileHandle), hasWeakBiometric);
                 }
             }
         }
@@ -1736,8 +1737,9 @@ public class TrustManagerService extends SystemService {
                         mDeviceLockedForUser.put(userId, locked);
                     }
 
+                    boolean hasWeakBiometric = mStrongAuthTracker.isNonStrongBiometricAllowedAfterIdleTimeout(userId);
                     Authorization.onLockScreenEvent(locked, userId, null,
-                            getBiometricSids(userId));
+                            getBiometricSids(userId), hasWeakBiometric);
 
                     if (locked) {
                         try {
