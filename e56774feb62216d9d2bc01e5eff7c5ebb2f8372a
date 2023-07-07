@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eada54b4_45d6b4eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2019317
+      },
+      "writtenOn": "2023-07-07T07:28:18Z",
+      "side": 1,
+      "message": "Please kindly review the changes. Corresponding Chromium patches are on the way.",
+      "revId": "e56774feb62216d9d2bc01e5eff7c5ebb2f8372a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
