@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98d97292_449baa94",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1611900
+      },
+      "writtenOn": "2023-07-07T00:18:32Z",
+      "side": 1,
+      "message": "Resolved auto merge-conflict by reordering the dependent libs.",
+      "revId": "7b926c779444c8b7a14184e857330d27917fded1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
