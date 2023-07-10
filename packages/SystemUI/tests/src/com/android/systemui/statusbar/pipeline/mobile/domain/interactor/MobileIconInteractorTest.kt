@@ -67,6 +67,7 @@ class MobileIconInteractorTest : SysuiTestCase() {
                 mobileIconsInteractor.isDefaultConnectionFailed,
                 mobileIconsInteractor.isForceHidden,
                 connectionRepository,
+                mobileIconsInteractor.showVolteIcon,
             )
     }
 

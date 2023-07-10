@@ -116,6 +116,10 @@ interface MobileIconInteractor {
 
     /** See [MobileIconsInteractor.isForceHidden]. */
     val isForceHidden: Flow<Boolean>
+
+    val imsInfo: StateFlow<MobileConnectivityModel>
+
+    val showVolteIcon: StateFlow<Boolean>
 }
 
 /** Interactor for a single mobile connection. This connection _should_ have one subscription ID */
@@ -133,6 +137,7 @@ class MobileIconInteractorImpl(
     override val isDefaultConnectionFailed: StateFlow<Boolean>,
     override val isForceHidden: Flow<Boolean>,
     connectionRepository: MobileConnectionRepository,
+    override val showVolteIcon: StateFlow<Boolean>,
 ) : MobileIconInteractor {
     override val tableLogBuffer: TableLogBuffer = connectionRepository.tableLogBuffer
 
@@ -217,6 +222,25 @@ class MobileIconInteractorImpl(
                 }
             }
             .stateIn(scope, SharingStarted.WhileSubscribed(), false)
+
+    override val imsInfo: StateFlow<MobileConnectivityModel> =
+        combine(
+            connectionRepository.voiceNetworkType,
+            connectionRepository.originNetworkType,
+            connectionRepository.voiceCapable,
+            connectionRepository.videoCapable,
+            connectionRepository.imsRegistered,
+        ) { voiceNetworkType, originNetworkType, voiceCapable, videoCapable, imsRegistered->
+
+            MobileConnectivityModel(
+                voiceNetworkType = voiceNetworkType,
+                originNetworkType = originNetworkType,
+                voiceCapable = voiceCapable,
+                videoCapable = videoCapable,
+                imsRegistered = imsRegistered,
+            )
+        }
+        .stateIn(scope, SharingStarted.WhileSubscribed(), MobileConnectivityModel())
 
     override val level: StateFlow<Int> =
         combine(

@@ -17,6 +17,8 @@
 package com.android.systemui.statusbar.pipeline.mobile.data.model
 
 import android.net.NetworkCapabilities
+import android.telephony.TelephonyManager
+
 import com.android.systemui.log.table.Diffable
 import com.android.systemui.log.table.TableRowLogger
 
@@ -26,6 +28,11 @@ data class MobileConnectivityModel(
     val isConnected: Boolean = false,
     /** Whether the mobile transport is validated [NetworkCapabilities.NET_CAPABILITY_VALIDATED] */
     val isValidated: Boolean = false,
+    val voiceNetworkType: Int = TelephonyManager.NETWORK_TYPE_UNKNOWN,
+    val originNetworkType: Int = TelephonyManager.NETWORK_TYPE_UNKNOWN,
+    val voiceCapable: Boolean = false,
+    val videoCapable: Boolean = false,
+    val imsRegistered: Boolean = false,
 ) : Diffable<MobileConnectivityModel> {
     // TODO(b/267767715): Can we implement [logDiffs] and [logFull] generically for data classes?
     override fun logDiffs(prevVal: MobileConnectivityModel, row: TableRowLogger) {
