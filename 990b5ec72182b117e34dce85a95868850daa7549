@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d7b2257_2d77a858",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1894735
+      },
+      "writtenOn": "2023-07-10T09:09:22Z",
+      "side": 1,
+      "message": "Thanks! I am sorry I didn\u0027t realise that my CL broke ptrace.",
+      "revId": "990b5ec72182b117e34dce85a95868850daa7549",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
