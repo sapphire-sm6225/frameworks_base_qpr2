@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7002e37_fff963d0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2019317
+      },
+      "writtenOn": "2023-07-14T08:11:46Z",
+      "side": 1,
+      "message": "Thanks Richard for the detailed review, we are preparing the corresponding Chromium changes for upstreaming and review.",
+      "parentUuid": "3e06e722_b74ea254",
+      "revId": "e56774feb62216d9d2bc01e5eff7c5ebb2f8372a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "27740602_3fa75f0d",
@@ -48,6 +66,24 @@
       "writtenOn": "2023-07-10T19:54:53Z",
       "side": 1,
       "message": "We\u0027re reluctant to add new permissions to this API at present because there is a significant mismatch between the design of the onPermissionRequest API on the Java side and how the underlying Chromium permissions work (see https://bugs.chromium.org/p/chromium/issues/detail?id\u003d489454 for some more discussion of this longstanding problem).\n\nThe Web Permissions API is not supported in WebView as a result. It\u0027s not entirely clear to me from reading the window management spec whether it requires use of the web permissions API or not - is there a way to request the permission without the Permissions API? Will the implementation in Chromium work without support for GetPermissionStatus?",
+      "revId": "e56774feb62216d9d2bc01e5eff7c5ebb2f8372a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2590e88c_267c6bbe",
+        "filename": "core/java/android/webkit/PermissionRequest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 2019317
+      },
+      "writtenOn": "2023-07-14T08:11:46Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "27740602_3fa75f0d",
       "revId": "e56774feb62216d9d2bc01e5eff7c5ebb2f8372a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -69,6 +105,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fdb22255_35e18d14",
+        "filename": "core/java/android/webkit/WebChromeClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 2019317
+      },
+      "writtenOn": "2023-07-14T08:11:46Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "322d9924_a86db8d3",
+      "revId": "e56774feb62216d9d2bc01e5eff7c5ebb2f8372a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0fe601db_457c6441",
@@ -86,6 +140,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc82f619_a15b5c46",
+        "filename": "core/java/android/webkit/WebChromeClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 2019317
+      },
+      "writtenOn": "2023-07-14T08:11:46Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "0fe601db_457c6441",
+      "revId": "e56774feb62216d9d2bc01e5eff7c5ebb2f8372a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "88f2045c_8dad1b2e",
@@ -99,6 +171,24 @@
       "writtenOn": "2023-07-10T19:54:53Z",
       "side": 1,
       "message": "as above, this needs to be backward compatible.",
+      "revId": "e56774feb62216d9d2bc01e5eff7c5ebb2f8372a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a68caf46_3c604fe1",
+        "filename": "core/java/android/webkit/WebChromeClient.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 2019317
+      },
+      "writtenOn": "2023-07-14T08:11:46Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "88f2045c_8dad1b2e",
       "revId": "e56774feb62216d9d2bc01e5eff7c5ebb2f8372a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
