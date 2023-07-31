@@ -39,6 +39,30 @@
       },
       "revId": "bebbc40578c211ef20e9bbec0419b525b0b61c4c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8a6141c9_5961fedd",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2023-07-31T19:59:37Z",
+      "side": 1,
+      "message": "Right. Thanks for pointing it out.\n\nSince this is CP only, I will keep it as is (consistent with internal) for now and refactor it later.",
+      "parentUuid": "db4f10d1_16a79e4d",
+      "range": {
+        "startLine": 110,
+        "startChar": 13,
+        "endLine": 110,
+        "endChar": 16
+      },
+      "revId": "bebbc40578c211ef20e9bbec0419b525b0b61c4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
