@@ -16,6 +16,29 @@
       "message": "Ben, pls help to approve this cherry-pick (from internal to aosp). thanks",
       "revId": "bebbc40578c211ef20e9bbec0419b525b0b61c4c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db4f10d1_16a79e4d",
+        "filename": "services/core/java/com/android/server/vcn/TelephonySubscriptionTracker.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2023-07-31T19:56:53Z",
+      "side": 1,
+      "message": "Nit: IIRC these can be inferred; no need for the \"int\" declaration in a lambda",
+      "range": {
+        "startLine": 110,
+        "startChar": 13,
+        "endLine": 110,
+        "endChar": 16
+      },
+      "revId": "bebbc40578c211ef20e9bbec0419b525b0b61c4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
