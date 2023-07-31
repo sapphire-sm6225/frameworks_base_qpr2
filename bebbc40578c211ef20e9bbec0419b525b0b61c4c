@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d05254e2_cf389e1a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2023-07-31T03:21:07Z",
+      "side": 1,
+      "message": "Ben, pls help to approve this cherry-pick (from internal to aosp). thanks",
+      "revId": "bebbc40578c211ef20e9bbec0419b525b0b61c4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
