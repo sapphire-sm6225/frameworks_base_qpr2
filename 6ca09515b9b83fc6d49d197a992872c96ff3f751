@@ -16,6 +16,29 @@
       "message": "Please help to review the code, thank you！",
       "revId": "6ca09515b9b83fc6d49d197a992872c96ff3f751",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7d64926_ccb028a2",
+        "filename": "packages/SettingsProvider/src/com/android/providers/settings/SettingsState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1089,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2023-08-02T16:52:21Z",
+      "side": 1,
+      "message": "Do you have a stack trace to show where this is thrown? I think a proper fix would be to catch such error and re-throw it in XmlPullParser as an `XmlPullParserException`. Could you please file a bug and upload the stack trace there?",
+      "range": {
+        "startLine": 1089,
+        "startChar": 42,
+        "endLine": 1089,
+        "endChar": 72
+      },
+      "revId": "6ca09515b9b83fc6d49d197a992872c96ff3f751",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
