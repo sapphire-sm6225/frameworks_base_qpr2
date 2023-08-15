@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b739d8b2_b407e247",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 4848,
+      "author": {
+        "id": 1949600
+      },
+      "writtenOn": "2023-08-15T18:17:04Z",
+      "side": 1,
+      "message": "Note that `\"module\"` permission protection level flag isn\u0027t implemented yet.",
+      "revId": "33d1ffa44f1bdc1d750f667e77ad00aa857f4275",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
