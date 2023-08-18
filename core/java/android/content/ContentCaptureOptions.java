@@ -97,7 +97,7 @@ public final class ContentCaptureOptions implements Parcelable {
         this(/* lite= */ true, loggingLevel, /* maxBufferSize= */ 0,
                 /* idleFlushingFrequencyMs= */ 0, /* textChangeFlushingFrequencyMs= */ 0,
                 /* logHistorySize= */ 0, /* disableFlushForViewTreeAppearing= */ false,
-                /* whitelistedComponents= */ null);
+                /* allowlistedComponents= */ null);
     }
 
     /**
