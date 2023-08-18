@@ -65,12 +65,13 @@ public class MffContext {
         public boolean requireOpenGL = true;
 
         /**
-         * On older Android versions the Camera may need a SurfaceView to render into in order to
-         * function. You may specify a dummy SurfaceView here if you do not want the context to
-         * create its own view. Note, that your view may or may not be used. You cannot rely on
-         * your dummy view to be used by the Camera. If you pass null, no dummy view will be used.
-         * In this case your application may not run correctly on older devices if you use the
-         * camera. This flag has no effect if you do not require the camera.
+         * On older Android versions the Camera may need a SurfaceView to render into in order
+         * to function. You may specify a placeholder SurfaceView here if you do not want the
+         * context to create its own view. Note, that your view may or may not be used. You
+         * cannot rely on your placeholder view to be used by the Camera. If you pass null, no
+         * placeholder view will be used. In this case your application may not run correctly
+         * on older devices if you use the camera. This flag has no effect if you do not
+         * require the camera.
          */
         public SurfaceView dummySurface = null;
 
@@ -104,7 +105,7 @@ public class MffContext {
     /** The current context state. */
     private State mState = new State();
 
-    /** A dummy SurfaceView that is required for Camera operation on older devices. */
+    /** A placeholder SurfaceView that is required for Camera operation on older devices. */
     private SurfaceView mDummySurfaceView = null;
 
     /** Handler to execute code in the context's thread, such as issuing callbacks. */
@@ -126,7 +127,7 @@ public class MffContext {
      * multiple MffContexts, however data between them cannot be shared. The context must be
      * created in a thread with a Looper (such as the main/UI thread).
      *
-     * On older versions of Android, the MffContext may create a visible dummy view for the
+     * On older versions of Android, the MffContext may create a visible placeholder view for the
      * camera to render into. This is a 1x1 SurfaceView that is placed into the top-left corner.
      *
      * @param context The application context to attach the MffContext to.
@@ -142,7 +143,7 @@ public class MffContext {
      * multiple MffContexts, however data between them cannot be shared. The context must be
      * created in a thread with a Looper (such as the main/UI thread).
      *
-     * On older versions of Android, the MffContext may create a visible dummy view for the
+     * On older versions of Android, the MffContext may create a visible placeholder view for the
      * camera to render into. This is a 1x1 SurfaceView that is placed into the top-left corner.
      * You may alternatively specify your own SurfaceView in the configuration.
      *
