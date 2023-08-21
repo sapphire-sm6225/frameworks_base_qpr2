@@ -197,6 +197,7 @@ static const JNINativeMethod gMethods[] = {
         {"nSetStartDelay", "(JJ)V", (void*)setStartDelay},
         {"nSetInterpolator", "(JJ)V", (void*)setInterpolator},
         {"nSetAllowRunningAsync", "(JZ)V", (void*)setAllowRunningAsync},
+        { "nSetListener", "(JLandroid/graphics/animation/RenderNodeAnimator;)V",
         {"nSetListener", "(JLjava/lang/Object;)V", (void*)setListener},
         {"nStart", "(J)V", (void*)start},
         {"nEnd", "(J)V", (void*)end},
