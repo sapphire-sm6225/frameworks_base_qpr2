@@ -33,6 +33,24 @@
       "message": "MC",
       "revId": "54e542f03d264a5de5705cea3d083c89f2128c1a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a378ed88_677584d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1933945
+      },
+      "writtenOn": "2023-08-21T17:34:32Z",
+      "side": 1,
+      "message": "Hi, do you mean merge conflict or else? And are you from Google or external ?",
+      "parentUuid": "ac70e06c_16747d18",
+      "revId": "54e542f03d264a5de5705cea3d083c89f2128c1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
