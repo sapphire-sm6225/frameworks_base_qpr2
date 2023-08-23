@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6253e44_a368f060",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1858130
+      },
+      "writtenOn": "2023-08-23T14:47:15Z",
+      "side": 1,
+      "message": "APIs are already reviewed in internal. Implementation exists in internal \u0026 will not be merged until VIC is merged.",
+      "revId": "dcf7cfe862c26515e1810bb507d579d6bfc32075",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
