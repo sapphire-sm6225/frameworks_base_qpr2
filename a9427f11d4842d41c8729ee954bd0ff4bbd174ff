@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "23aa3b88_7b88b384",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1993835
+      },
+      "writtenOn": "2023-08-23T17:17:18Z",
+      "side": 1,
+      "message": "Should we add lusilva as well?",
+      "revId": "a9427f11d4842d41c8729ee954bd0ff4bbd174ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
