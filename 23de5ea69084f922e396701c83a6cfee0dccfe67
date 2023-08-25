@@ -62,6 +62,30 @@
       },
       "revId": "23de5ea69084f922e396701c83a6cfee0dccfe67",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65fd4f00_91b35c62",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 8
+      },
+      "lineNbr": 2200,
+      "author": {
+        "id": 1693933
+      },
+      "writtenOn": "2023-08-25T11:22:29Z",
+      "side": 1,
+      "message": "I am newbee to Android permissions so maybe I am totally wrong. But let me try to elaborate a bit on this.\n\n\"\nIt seems to me that this permission on its own is completely useless ; apps that access the credentials will always do that because they want to change the state (and therefore hold CHANGE_STATE)\n\"\n\nThis is not always true.\nTake Wi-Fi as an example, GMS Core can access the Wi-Fi password and share it to Google Home App (with user consent) for commissioning accessories, but neither GMS Core nor Google Home App will change system Wi-Fi configuration directly.\n\nThread currently doesn\u0027t have a UX plan of allowing users to configure/change the Thread network in settings (except for the enable/disable switch) for our current Border Router use case. But we way need a Thread configuration UX in settings (similar to Wi-Fi) for the future client mode / mobile use case.\n\n\"\nLooking through the design doc there isn\u0027t a method that requires just this permission : it\u0027s always either CHANGE_STATE|ACCESS_CREDENTIALS, or ACCESS_STATE|ACCESS_CREDENTIALS.\n\"\n\nThe attachOrForm(), ScheduleMigration() methods require only CHANGE_STATE. They requires the credentials (aka ActiveDataset) as a parameter, but it should be provided by the caller app. So no ACCESS_CREDENTIALS permission is required.",
+      "parentUuid": "82b6f650_7f941861",
+      "range": {
+        "startLine": 2200,
+        "startChar": 49,
+        "endLine": 2200,
+        "endChar": 82
+      },
+      "revId": "23de5ea69084f922e396701c83a6cfee0dccfe67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
