@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "78cc70d9_2986ba22",
+        "filename": "core/res/AndroidManifest.xml",
+        "patchSetId": 8
+      },
+      "lineNbr": 2185,
+      "author": {
+        "id": 1693933
+      },
+      "writtenOn": "2023-08-30T10:17:39Z",
+      "side": 1,
+      "message": "The style is originally copied from UWB permission I think...\nUpdated it to be consistent with the permissions around it.",
+      "parentUuid": "c080a2d0_11214ef0",
+      "range": {
+        "startLine": 2185,
+        "startChar": 10,
+        "endLine": 2185,
+        "endChar": 19
+      },
+      "revId": "23de5ea69084f922e396701c83a6cfee0dccfe67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "82b6f650_7f941861",
