@@ -87,6 +87,30 @@
       },
       "revId": "6ca09515b9b83fc6d49d197a992872c96ff3f751",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2198b149_7aeefd9a",
+        "filename": "packages/SettingsProvider/src/com/android/providers/settings/SettingsState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1089,
+      "author": {
+        "id": 2025859
+      },
+      "writtenOn": "2023-08-30T11:33:38Z",
+      "side": 1,
+      "message": "I have provided the steps to reproduce, please visit https://issuetracker.google.com/issues/296914119 to view, If you have any questions, please leave a message, thank you！",
+      "parentUuid": "e64076b5_a93f0cb4",
+      "range": {
+        "startLine": 1089,
+        "startChar": 42,
+        "endLine": 1089,
+        "endChar": 72
+      },
+      "revId": "6ca09515b9b83fc6d49d197a992872c96ff3f751",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
