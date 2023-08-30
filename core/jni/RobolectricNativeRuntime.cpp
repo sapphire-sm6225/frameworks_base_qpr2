@@ -10,6 +10,7 @@
 static JavaVM* javaVM;
 
 extern int register_libcore_util_NativeAllocationRegistry(JNIEnv* env);
+extern int register_android_media_ImageReader(JNIEnv* env);
 
 namespace android {
 
@@ -32,6 +33,7 @@ static const RegJNIRec sqliteJNI[] = {
 
 static const RegJNIRec graphicsJNI[] = {
         REG_JNI(register_android_animation_PropertyValuesHolder),
+        REG_JNI(register_android_media_ImageReader),
         REG_JNI(register_android_view_Surface),
         REG_JNI(register_com_android_internal_util_VirtualRefBasePtr),
         REG_JNI(register_libcore_util_NativeAllocationRegistry),
@@ -89,6 +91,7 @@ JNIEXPORT jint JNI_OnLoad(JavaVM* vm, void*) {
     jint apiLevel = (jint)env->CallStaticIntMethod(runtimeEnvironment, getApiLevelMethod);
 
     // Native graphics currently supports SDK 26 and above
+    printf("@@ RM DEBUG Register JNI Graphis for API %d \n", apiLevel);  // DO NOT SUBMIT
     if (apiLevel >= 26) {
         init_android_graphics();
         if (register_android_graphics_classes(env) < 0) {
