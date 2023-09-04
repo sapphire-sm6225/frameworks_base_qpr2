@@ -69,6 +69,23 @@
       "parentUuid": "ef245374_88ffabee",
       "revId": "edfcaad2e075565121bc1778cf2a66cdd5eba292",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aea7e6bb_2c6ae13c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2023-09-04T13:45:21Z",
+      "side": 1,
+      "message": "This changes a UX which exists more than 10 years, so we cannot decide only on the code review.\nSo, can you file a bug ticket? However, please also understand that we are focusing on Jetpack Compose, so we may not have enough resource for fixing EditText issues.\n\nThank you for your understanding.",
+      "revId": "edfcaad2e075565121bc1778cf2a66cdd5eba292",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
