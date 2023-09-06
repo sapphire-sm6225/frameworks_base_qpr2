@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7872034a_02e56904",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1088076
+      },
+      "writtenOn": "2023-09-06T21:44:06Z",
+      "side": 1,
+      "message": "Can we merge this revert soon? It\u0027s causing over 10% device flake for auto targets.",
+      "revId": "50c590e82c167a07f7fae84d81293fa52aad93af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
