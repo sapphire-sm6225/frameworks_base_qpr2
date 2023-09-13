@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c908ec0_2564c346",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1045544
+      },
+      "writtenOn": "2023-09-13T16:35:32Z",
+      "side": 1,
+      "message": "Adding a second namespace under the same package - curious if this will work or we need to go back and unify them again.",
+      "revId": "732bba0d7114d660fdc176a6dab7cba4790bdf6d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
