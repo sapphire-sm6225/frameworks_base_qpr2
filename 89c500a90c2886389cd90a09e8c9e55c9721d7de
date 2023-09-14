@@ -24,6 +24,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c77e4ea_800c3653",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2023-09-14T01:05:31Z",
+      "side": 1,
+      "message": "FYI, I think it is good to add the initial one in AOSP main to avoid file conflict, but you can also add new flag in internal main in the future.",
+      "revId": "89c500a90c2886389cd90a09e8c9e55c9721d7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f2dcab74_a1c5aca5",
