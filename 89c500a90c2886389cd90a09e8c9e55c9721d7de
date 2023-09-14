@@ -75,6 +75,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "74fcb5a5_1b8bfe06",
+        "filename": "core/java/android/window/flags/windowing_frontend.aconfig",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2023-09-14T06:21:09Z",
+      "side": 1,
+      "message": "I am not seeing other team or the example add copyright, so I guess it is not needed?",
+      "parentUuid": "2437817c_a81243bf",
+      "revId": "89c500a90c2886389cd90a09e8c9e55c9721d7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f2dcab74_a1c5aca5",
@@ -112,6 +130,30 @@
       "side": 1,
       "message": "This is a open source project. I am wondering if the link would confuse the contributors or the code readers outside of google since they don\u0027t have access.",
       "parentUuid": "f2dcab74_a1c5aca5",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 0
+      },
+      "revId": "89c500a90c2886389cd90a09e8c9e55c9721d7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cdef8dfe_2690c256",
+        "filename": "core/java/android/window/flags/windowing_frontend.aconfig",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2023-09-14T06:21:09Z",
+      "side": 1,
+      "message": "True, but I feel the whole trunk stable flags is confusing for contributors outside of google anyway... since there is no way for them to ramp up the flag population.\n\nUp to you for the link.",
+      "parentUuid": "6bbcfe7d_4cea8203",
       "range": {
         "startLine": 2,
         "startChar": 0,
