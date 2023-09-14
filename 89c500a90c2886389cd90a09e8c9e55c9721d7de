@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87772f2b_65809602",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2023-09-14T01:04:03Z",
+      "side": 1,
+      "message": "Also add `Bug: 232195501`?",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 14
+      },
+      "revId": "89c500a90c2886389cd90a09e8c9e55c9721d7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2dcab74_a1c5aca5",
+        "filename": "core/java/android/window/flags/windowing_frontend.aconfig",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2023-09-14T01:04:03Z",
+      "side": 1,
+      "message": "nit: you can add the project link here for easy reference.\n\n```\n# Project link: https://gantry.corp.google.com/projects/android_platform_windowing_frontend/changes\n```",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 0
+      },
+      "revId": "89c500a90c2886389cd90a09e8c9e55c9721d7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
