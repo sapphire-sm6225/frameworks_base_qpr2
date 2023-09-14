@@ -41,6 +41,40 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9fd3d4fb_e0175bfe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1348425
+      },
+      "writtenOn": "2023-09-14T06:12:15Z",
+      "side": 1,
+      "message": "Just curious that if the flag system would leak our feature to the public since anyone can access the AOSP Gerrit.",
+      "revId": "89c500a90c2886389cd90a09e8c9e55c9721d7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2437817c_a81243bf",
+        "filename": "core/java/android/window/flags/windowing_frontend.aconfig",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1348425
+      },
+      "writtenOn": "2023-09-14T06:12:15Z",
+      "side": 1,
+      "message": "Just curious that if we need to declare the copyright here. Please feel free to ignore this comment if we don\u0027t need to do that.",
+      "revId": "89c500a90c2886389cd90a09e8c9e55c9721d7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f2dcab74_a1c5aca5",
@@ -54,6 +88,30 @@
       "writtenOn": "2023-09-14T01:04:03Z",
       "side": 1,
       "message": "nit: you can add the project link here for easy reference.\n\n```\n# Project link: https://gantry.corp.google.com/projects/android_platform_windowing_frontend/changes\n```",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 0
+      },
+      "revId": "89c500a90c2886389cd90a09e8c9e55c9721d7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6bbcfe7d_4cea8203",
+        "filename": "core/java/android/window/flags/windowing_frontend.aconfig",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1348425
+      },
+      "writtenOn": "2023-09-14T06:12:15Z",
+      "side": 1,
+      "message": "This is a open source project. I am wondering if the link would confuse the contributors or the code readers outside of google since they don\u0027t have access.",
+      "parentUuid": "f2dcab74_a1c5aca5",
       "range": {
         "startLine": 2,
         "startChar": 0,
