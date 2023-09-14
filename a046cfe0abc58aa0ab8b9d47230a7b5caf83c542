@@ -16,6 +16,24 @@
       "message": "What is the tracking bug for this?\n\nIn what cases does this exception happen?\n\nPlease also add a test.",
       "revId": "a046cfe0abc58aa0ab8b9d47230a7b5caf83c542",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fddc51bd_ad1bdf95",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2046434
+      },
+      "writtenOn": "2023-09-14T03:07:54Z",
+      "side": 1,
+      "message": "tracking bug: app crash\ncase：example, In the calculator app, click the equal sign, and problems occasionally occur.\ntest: The stack information in the message has shown",
+      "parentUuid": "ffe40ee6_81df7ac4",
+      "revId": "a046cfe0abc58aa0ab8b9d47230a7b5caf83c542",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
