@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "975c4c0e_f9796013",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2023-09-15T23:37:04Z",
+      "side": 1,
+      "message": "Throwing this out there. Haven\u0027t checked to see how this would impact Wear once we turn on SYSTEM_OPTIMIZE_JAVA there, but glancing through the diff, the changes look fine and it boots OK and passes presubmit.",
+      "revId": "b3c83d3c875596aa78608314860dabca27fe1615",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
