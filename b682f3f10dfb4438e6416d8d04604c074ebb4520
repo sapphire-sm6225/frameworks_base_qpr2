@@ -22,6 +22,30 @@
       },
       "revId": "b682f3f10dfb4438e6416d8d04604c074ebb4520",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "66b65c12_570e9984",
+        "filename": "services/core/java/com/android/server/os/NativeTombstoneManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1586686
+      },
+      "writtenOn": "2023-09-21T13:54:07Z",
+      "side": 1,
+      "message": "Thank you for your quick review.\nI have updated it.",
+      "parentUuid": "fb6f944f_8437aefc",
+      "range": {
+        "startLine": 563,
+        "startChar": 30,
+        "endLine": 563,
+        "endChar": 36
+      },
+      "revId": "b682f3f10dfb4438e6416d8d04604c074ebb4520",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
