@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb6f944f_8437aefc",
+        "filename": "services/core/java/com/android/server/os/NativeTombstoneManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1337780
+      },
+      "writtenOn": "2023-09-21T13:45:18Z",
+      "side": 1,
+      "message": "Thanks for the change.\n\nShould we log a message to logcat before returning?",
+      "range": {
+        "startLine": 563,
+        "startChar": 30,
+        "endLine": 563,
+        "endChar": 36
+      },
+      "revId": "b682f3f10dfb4438e6416d8d04604c074ebb4520",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
