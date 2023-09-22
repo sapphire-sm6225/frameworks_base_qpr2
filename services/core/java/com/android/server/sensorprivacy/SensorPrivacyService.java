@@ -1269,7 +1269,7 @@ public final class SensorPrivacyService extends SystemService {
         private final RemoteCallbackList<ISensorPrivacyListener>
                 mToggleSensorListeners = new RemoteCallbackList<>();
         @GuardedBy("mListenerLock")
-        private final ArrayMap<ISensorPrivacyListener, Pair<DeathRecipient, Integer>>
+        private final ArrayMap<IBinder, Pair<DeathRecipient, Integer>>
                 mDeathRecipients;
         private final Context mContext;
 
@@ -1363,30 +1363,32 @@ public final class SensorPrivacyService extends SystemService {
         }
 
         private void addDeathRecipient(ISensorPrivacyListener listener) {
-            Pair<DeathRecipient, Integer> deathRecipient = mDeathRecipients.get(listener);
+            IBinder binder = listener.asBinder();
+            Pair<DeathRecipient, Integer> deathRecipient = mDeathRecipients.get(binder);
             if (deathRecipient == null) {
                 deathRecipient = new Pair<>(new DeathRecipient(listener), 1);
             } else {
                 int newRefCount = deathRecipient.second + 1;
                 deathRecipient = new Pair<>(deathRecipient.first, newRefCount);
             }
-            mDeathRecipients.put(listener, deathRecipient);
+            mDeathRecipients.put(binder, deathRecipient);
         }
 
         private void removeDeathRecipient(ISensorPrivacyListener listener) {
-            Pair<DeathRecipient, Integer> deathRecipient = mDeathRecipients.get(listener);
+            IBinder binder = listener.asBinder();
+            Pair<DeathRecipient, Integer> deathRecipient = mDeathRecipients.get(binder);
             if (deathRecipient == null) {
                 return;
             } else {
                 int newRefCount = deathRecipient.second - 1;
                 if (newRefCount == 0) {
-                    mDeathRecipients.remove(listener);
+                    mDeathRecipients.remove(binder);
                     deathRecipient.first.destroy();
                     return;
                 }
                 deathRecipient = new Pair<>(deathRecipient.first, newRefCount);
             }
-            mDeathRecipients.put(listener, deathRecipient);
+            mDeathRecipients.put(binder, deathRecipient);
         }
     }
 
