@@ -22,6 +22,30 @@
       },
       "revId": "1c6182f7eb76aadcb963f8da64a7e78b291104f1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04008209_fda3e9c8",
+        "filename": "services/foldables/devicestateprovider/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1877210
+      },
+      "writtenOn": "2023-09-25T10:47:36Z",
+      "side": 1,
+      "message": "sorry, will land this first just to make sure that Andrii\u0027s vote don\u0027t get reset as he is OOO",
+      "parentUuid": "21ec18db_b7fa3cd1",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 16
+      },
+      "revId": "1c6182f7eb76aadcb963f8da64a7e78b291104f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
