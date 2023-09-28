@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f0aff07_5f2ddba5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 10
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1553715
+      },
+      "writtenOn": "2023-09-28T13:03:23Z",
+      "side": 1,
+      "message": "Can we add unit tests for this as well? Having unit tests is critical to ensuring this functionality works both now and in the future.\n\nI\u0027m also a bit worried about how this could potentially affect our screenshot tests, but let\u0027s cross that bridge if/when we come to it.",
+      "range": {
+        "startLine": 12,
+        "startChar": 6,
+        "endLine": 12,
+        "endChar": 12
+      },
+      "revId": "834d49ee8a6a060ac6c9a622a11a62b57b795a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a25b1f29_2f581619",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1553715
+      },
+      "writtenOn": "2023-09-28T13:03:23Z",
+      "side": 1,
+      "message": "Apologies for the delay, wanted to get the opinion of other people on the team as well. I left some comments here and will also leave some comments in the bug. Thanks!",
+      "revId": "834d49ee8a6a060ac6c9a622a11a62b57b795a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75180045_dc52ee2d",
+        "filename": "packages/SystemUI/src/com/android/systemui/navigationbar/NavigationBarView.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1241,
+      "author": {
+        "id": 1553715
+      },
+      "writtenOn": "2023-09-28T13:03:23Z",
+      "side": 1,
+      "message": "What do you think about using `(Math.random() - 0.5f) * mNavigationBarPaddingX` instead? Then we don\u0027t need the if/else block below that changes the sign between negative and positive.",
+      "range": {
+        "startLine": 1241,
+        "startChar": 0,
+        "endLine": 1241,
+        "endChar": 83
+      },
+      "revId": "834d49ee8a6a060ac6c9a622a11a62b57b795a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c517bb46_e6404511",
+        "filename": "packages/SystemUI/src/com/android/systemui/navigationbar/NavigationBarView.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1248,
+      "author": {
+        "id": 1553715
+      },
+      "writtenOn": "2023-09-28T13:03:23Z",
+      "side": 1,
+      "message": "Could we remove this block and instead use the same dimen for both X and Y shifts?",
+      "range": {
+        "startLine": 1244,
+        "startChar": 0,
+        "endLine": 1248,
+        "endChar": 9
+      },
+      "revId": "834d49ee8a6a060ac6c9a622a11a62b57b795a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e840b79e_6d7dd853",
+        "filename": "packages/SystemUI/src/com/android/systemui/navigationbar/NavigationBarView.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1252,
+      "author": {
+        "id": 1553715
+      },
+      "writtenOn": "2023-09-28T13:03:23Z",
+      "side": 1,
+      "message": "I\u0027m wondering: Could we do this with translation instead of padding? Translation feels less likely to affect icon layouts, since there\u0027s a lot of custom status bar logic around padding.",
+      "range": {
+        "startLine": 1252,
+        "startChar": 25,
+        "endLine": 1252,
+        "endChar": 43
+      },
+      "revId": "834d49ee8a6a060ac6c9a622a11a62b57b795a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28bdb7c7_ec7be60c",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/CentralSurfacesImpl.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1553715
+      },
+      "writtenOn": "2023-09-28T13:03:23Z",
+      "side": 1,
+      "message": "We\u0027re actually trying to completely delete this `CentralSurfacesImpl` class because it\u0027s so bloated and has too much responsibility. So, we\u0027d like to not add a lot (if any) code to it in the meantime. Let\u0027s talk in the bug about possible alternatives.",
+      "range": {
+        "startLine": 297,
+        "startChar": 0,
+        "endLine": 297,
+        "endChar": 71
+      },
+      "revId": "834d49ee8a6a060ac6c9a622a11a62b57b795a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24774132_0a1ebcc4",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarView.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1553715
+      },
+      "writtenOn": "2023-09-28T13:03:23Z",
+      "side": 1,
+      "message": "Similar comment to previous about using `(Math.random() - 0.5)`.",
+      "range": {
+        "startLine": 299,
+        "startChar": 0,
+        "endLine": 299,
+        "endChar": 51
+      },
+      "revId": "834d49ee8a6a060ac6c9a622a11a62b57b795a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
