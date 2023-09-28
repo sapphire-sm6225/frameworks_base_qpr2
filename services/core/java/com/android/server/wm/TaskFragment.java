@@ -50,9 +50,12 @@ import static android.view.WindowManager.TRANSIT_NONE;
 import static android.view.WindowManager.TRANSIT_OPEN;
 
 import static com.android.internal.protolog.WmProtoLogGroups.WM_DEBUG_STATES;
+import static com.android.server.wm.ActivityRecord.State.INITIALIZING;
 import static com.android.server.wm.ActivityRecord.State.PAUSED;
 import static com.android.server.wm.ActivityRecord.State.PAUSING;
+import static com.android.server.wm.ActivityRecord.State.RESTARTING_PROCESS;
 import static com.android.server.wm.ActivityRecord.State.RESUMED;
+import static com.android.server.wm.ActivityRecord.State.STARTED;
 import static com.android.server.wm.ActivityRecord.State.STOPPING;
 import static com.android.server.wm.ActivityTaskManagerDebugConfig.DEBUG_RESULTS;
 import static com.android.server.wm.ActivityTaskManagerDebugConfig.DEBUG_SWITCH;
@@ -1441,7 +1444,14 @@ class TaskFragment extends WindowContainer<WindowContainer> {
                                 : HostingRecord.HOSTING_TYPE_NEXT_ACTIVITY);
             }
             if (lastResumed != null) {
-                lastResumed.setWillCloseOrEnterPip(true);
+                // Several freeform activities can be resumed at the same time, so the last resumed
+                // one may not be pausing here. Marking it anyway leaves mWillCloseOrEnterPip set
+                // for good, because completePause() never runs for it.
+                final boolean mayStayResumed = lastResumed.inFreeformWindowingMode()
+                        && lastResumed.isState(INITIALIZING, STARTED, RESUMED, RESTARTING_PROCESS);
+                if (!mayStayResumed) {
+                    lastResumed.setWillCloseOrEnterPip(true);
+                }
             }
             return true;
         } else if (mResumedActivity == next && next.isState(RESUMED)
