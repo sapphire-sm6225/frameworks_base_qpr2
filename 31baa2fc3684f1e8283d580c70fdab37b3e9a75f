@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac4d4253_e9e496fd",
+        "filename": "services/tests/servicestests/src/com/android/server/net/LockdownVpnTrackerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2023-09-28T09:26:32Z",
+      "side": 1,
+      "message": "Put this inside the FrameworksServicesTests will require us to run a lot of more irrelevant tests. So I am not sure if it\u0027s good place to put this test.\n\nWe have some other VPN related tests in module code. We could move them back to platform where the source code is located. If we could move all VPN related test into platform, it may be good to have a vpn folder `frameworks/base/tests` like vcn. Then we can control what should(and only) be run when we touch the VPN code.  Even we do not move the existing tests from module folder, we could still create a vpn specific(or a general networking one?) test so that we can control our own test scope.\n\nJean/Hansen, WDYT?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 1
+      },
+      "revId": "31baa2fc3684f1e8283d580c70fdab37b3e9a75f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
