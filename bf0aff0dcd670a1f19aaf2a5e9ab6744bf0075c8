@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b24d5b2a_7ec49b83",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2023-09-29T11:25:37Z",
+      "side": 1,
+      "message": "seem auto-submit was not set or something, can we get help to submit this @gaillard@google.com or @siims@google.com?",
+      "revId": "bf0aff0dcd670a1f19aaf2a5e9ab6744bf0075c8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
