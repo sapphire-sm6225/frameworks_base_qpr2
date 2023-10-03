@@ -22,6 +22,168 @@
       },
       "revId": "31baa2fc3684f1e8283d580c70fdab37b3e9a75f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9207ed7_dda56f80",
+        "filename": "services/tests/servicestests/src/com/android/server/net/LockdownVpnTrackerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-10-03T09:28:42Z",
+      "side": 1,
+      "message": "I don\u0027t understand the concern well ; in particular I don\u0027t get what you mean by \"a lot more irrelevant tests\". When do you mean we\u0027d run these tests, what are they and why are they irrelevant ?\n\nI think it would be really confusing to have a build rule in frameworks/base that goes and builds tests in our module. I also don\u0027t see the advantage considering we also own code in frameworks/base.\n\nWe should have our directory where we put the tests for frameworks/base. This is true of PacProxyService, IpConnectivityMetrics, Vpn and the like. I don\u0027t think we should move all in one big patch, but moving this to the module has caused problems and we can only solve the problems cleanly by moving them back to frameworks/base. See the bug linked in the cover comment for details.",
+      "parentUuid": "ac4d4253_e9e496fd",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 1
+      },
+      "revId": "31baa2fc3684f1e8283d580c70fdab37b3e9a75f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3fb4a09_1a36d38f",
+        "filename": "services/tests/servicestests/src/com/android/server/net/LockdownVpnTrackerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-10-03T09:28:42Z",
+      "side": 1,
+      "message": "final\n\nPlease make everything you can final. In particular the constructor here doesn\u0027t even run on the same thread as the tests so your tests may crash with NPE if you don\u0027t make it final.",
+      "range": {
+        "startLine": 61,
+        "startChar": 4,
+        "endLine": 61,
+        "endChar": 11
+      },
+      "revId": "31baa2fc3684f1e8283d580c70fdab37b3e9a75f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10797701_c273e622",
+        "filename": "services/tests/servicestests/src/com/android/server/net/LockdownVpnTrackerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-10-03T09:28:42Z",
+      "side": 1,
+      "message": "This type is deprecated ; can we use one that isn\u0027t ? It shouldn\u0027t change anything to your test.",
+      "range": {
+        "startLine": 87,
+        "startChar": 34,
+        "endLine": 87,
+        "endChar": 54
+      },
+      "revId": "31baa2fc3684f1e8283d580c70fdab37b3e9a75f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a279f9e3_3c288a65",
+        "filename": "services/tests/servicestests/src/com/android/server/net/LockdownVpnTrackerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-10-03T09:28:42Z",
+      "side": 1,
+      "message": "Strictly speaking there is also onBlockedStatusChanged",
+      "range": {
+        "startLine": 146,
+        "startChar": 53,
+        "endLine": 146,
+        "endChar": 54
+      },
+      "revId": "31baa2fc3684f1e8283d580c70fdab37b3e9a75f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85edf1d4_07ae9dbf",
+        "filename": "services/tests/servicestests/src/com/android/server/net/LockdownVpnTrackerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-10-03T09:28:42Z",
+      "side": 1,
+      "message": "Do you want to add some standard capabilities, like NET_CAPABILITY_NOT_VPN at least, and also probably NOT_SUSPENDED, NOT_VCN_MANAGED, NOT_RESTRICTED, TRUSTED ?",
+      "range": {
+        "startLine": 151,
+        "startChar": 54,
+        "endLine": 151,
+        "endChar": 59
+      },
+      "revId": "31baa2fc3684f1e8283d580c70fdab37b3e9a75f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88f21c0f_47fd0a4f",
+        "filename": "services/tests/servicestests/src/com/android/server/net/LockdownVpnTrackerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-10-03T09:28:42Z",
+      "side": 1,
+      "message": "`callCallbacksForNetworkConnect(defaultCallback, mNetwork)` ?",
+      "range": {
+        "startLine": 181,
+        "startChar": 0,
+        "endLine": 187,
+        "endChar": 74
+      },
+      "revId": "31baa2fc3684f1e8283d580c70fdab37b3e9a75f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46ec53d3_e9962677",
+        "filename": "services/tests/servicestests/src/com/android/server/net/LockdownVpnTrackerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-10-03T09:28:42Z",
+      "side": 1,
+      "message": "This is not very useful. Can you say argThat() and check that the correct notification is shown ?",
+      "range": {
+        "startLine": 191,
+        "startChar": 86,
+        "endLine": 191,
+        "endChar": 89
+      },
+      "revId": "31baa2fc3684f1e8283d580c70fdab37b3e9a75f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
