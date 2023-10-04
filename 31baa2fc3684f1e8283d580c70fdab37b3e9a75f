@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b14c8dcd_5a1e5488",
+        "filename": "services/tests/servicestests/src/com/android/server/net/LockdownVpnTrackerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2023-10-04T03:18:01Z",
+      "side": 1,
+      "message": "I am not sure if we have misunderstanding here.\nThis patch put the test in `frameworks/base/services/tests/servicestests/`, so it will run as a part of `FrameworksServicesTests`, not `FrameworksNetTests`. All other tests in FrameworksServicesTests will be run when we try to run this test. Most of the tests in FrameworksServicesTests are not specific to VPN code or even not relate to connectivity. That\u0027s why I said those tests are irrelevant tests.\n\nIt seems that you also agree to put the tests in our own directory for frameworks/base. Is your comment here based on the assumption that this patch is placed in the module?",
+      "parentUuid": "e9207ed7_dda56f80",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 1
+      },
+      "revId": "31baa2fc3684f1e8283d580c70fdab37b3e9a75f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c3fb4a09_1a36d38f",
         "filename": "services/tests/servicestests/src/com/android/server/net/LockdownVpnTrackerTest.java",
         "patchSetId": 4
