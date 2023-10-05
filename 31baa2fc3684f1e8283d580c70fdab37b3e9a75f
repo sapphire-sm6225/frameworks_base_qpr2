@@ -74,6 +74,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "911b4c7e_887f028a",
+        "filename": "services/tests/servicestests/src/com/android/server/net/LockdownVpnTrackerTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2023-10-05T07:10:28Z",
+      "side": 1,
+      "message": "I still don\u0027t understand how these tests would be run. I mean, sure, if you say `atest FrameworkServicesTest` when it will run everything in there but that\u0027s what you asked for and it\u0027s fine. If you want to run only this you\u0027ll `atest LockdownVpnTrackerTest` and it will not run anything irrelevant ?\n\nI also don\u0027t understand what you mean by\n\u003e this patch is placed in the module\n...because a patch is not placed anywhere. It\u0027s files that are.\n\nI think this test file, because it tests a class in frameworks/base, should not be in the module. This is what Hansen is doing.",
+      "parentUuid": "b14c8dcd_5a1e5488",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 1
+      },
+      "revId": "31baa2fc3684f1e8283d580c70fdab37b3e9a75f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c3fb4a09_1a36d38f",
         "filename": "services/tests/servicestests/src/com/android/server/net/LockdownVpnTrackerTest.java",
         "patchSetId": 4
