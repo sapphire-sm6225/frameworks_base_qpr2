@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c555d3c_6d2e55e2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2023-10-06T19:11:14Z",
+      "side": 1,
+      "message": "http://ag/24971610 is a prerequisite of this CL; I\u0027ll submit that first.",
+      "revId": "dc151e2b57317a3a1a20a78d3a34141ad5deb2a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
