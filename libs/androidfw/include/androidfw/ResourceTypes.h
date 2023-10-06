@@ -32,8 +32,7 @@
 #include <utils/String16.h>
 #include <utils/Vector.h>
 #include <utils/KeyedVector.h>
-
-#include <utils/threads.h>
+#include <utils/Mutex.h>
 
 #include <stdint.h>
 #include <sys/types.h>
