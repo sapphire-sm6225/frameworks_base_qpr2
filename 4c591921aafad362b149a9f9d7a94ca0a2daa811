@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "96cc760f_1b5b95d9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2023-10-06T17:08:08Z",
+      "side": 1,
+      "message": "Moved this CL out of the \"locksettings-aosp\" topic to temporarily avoid pulling in additional prerequisites and Code-Owners.  Will still submit this CL, but as part of a later batch",
+      "revId": "4c591921aafad362b149a9f9d7a94ca0a2daa811",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
