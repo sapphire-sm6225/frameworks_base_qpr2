@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "51da00a5_a38dc5f3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1902359
+      },
+      "writtenOn": "2023-10-07T09:41:55Z",
+      "side": 1,
+      "message": "hello, this CL is cherry-pick from https://partner-android-review.googlesource.com/c/platform/frameworks/base/+/2557638, please help me review, thanks",
+      "revId": "96ed22dfdbe5a5dc8f93a8a8989810c68a1f5297",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
