@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "46446d16_31b35cc5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1902359
+      },
+      "writtenOn": "2023-10-10T11:47:00Z",
+      "side": 1,
+      "message": "@schfan@google.com hello, could you help me check why the presubmit-verified is failed, I have no permission. thanks.",
+      "revId": "843f386c68b66baa660cd7b28887cacadef74c43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
