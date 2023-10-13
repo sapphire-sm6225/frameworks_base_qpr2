@@ -69,6 +69,24 @@
       "message": "@gaillard@google.com\nExcuse me, but could you retrigger Treehugger Robot?",
       "revId": "a8a3f5658302531c714b0b695ccb6b15f1671a3b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9993b1f1_b634e67f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1845626
+      },
+      "writtenOn": "2023-10-13T10:49:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a5a4e141_2303556f",
+      "revId": "a8a3f5658302531c714b0b695ccb6b15f1671a3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
