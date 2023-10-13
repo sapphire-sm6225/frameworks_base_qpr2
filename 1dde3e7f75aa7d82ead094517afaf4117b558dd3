@@ -16,6 +16,24 @@
       "message": "Hi Anton, LaMont, I need an approval on the `AconfigFlags.bp` change for this cherry-pick CL. The original CL is ag/25008028.",
       "revId": "1dde3e7f75aa7d82ead094517afaf4117b558dd3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ba256ce_20bd832b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1884045
+      },
+      "writtenOn": "2023-10-13T15:44:02Z",
+      "side": 1,
+      "message": "Thanks!",
+      "parentUuid": "a01ef179_e1fc76ec",
+      "revId": "1dde3e7f75aa7d82ead094517afaf4117b558dd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
