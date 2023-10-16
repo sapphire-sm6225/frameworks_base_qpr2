@@ -51,6 +51,24 @@
       "parentUuid": "f6999def_20b64763",
       "revId": "261505bcf4ef3f0e1155e7ca24768ce8a601b6b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "56e32c3f_6fa3d98d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1659539
+      },
+      "writtenOn": "2023-10-16T13:24:52Z",
+      "side": 1,
+      "message": "The breakage doesn\u0027t seem related to your change and seems to be fixed now: b/305309892. Maybe rebase this and try again?",
+      "parentUuid": "6cdd3a1a_a6060d50",
+      "revId": "261505bcf4ef3f0e1155e7ca24768ce8a601b6b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
