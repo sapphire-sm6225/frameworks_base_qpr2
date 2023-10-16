@@ -33,6 +33,24 @@
       "message": "Thanks!",
       "revId": "261505bcf4ef3f0e1155e7ca24768ce8a601b6b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6cdd3a1a_a6060d50",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1673919
+      },
+      "writtenOn": "2023-10-16T08:28:10Z",
+      "side": 1,
+      "message": "@lsandrade@google.com Hi Lais, could you please help to see what causes the \"Presubmit-Verified -1\", thank you!",
+      "parentUuid": "f6999def_20b64763",
+      "revId": "261505bcf4ef3f0e1155e7ca24768ce8a601b6b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
