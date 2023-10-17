@@ -69,6 +69,24 @@
       "parentUuid": "6cdd3a1a_a6060d50",
       "revId": "261505bcf4ef3f0e1155e7ca24768ce8a601b6b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7412df13_f0a0d8a0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1673919
+      },
+      "writtenOn": "2023-10-17T13:14:24Z",
+      "side": 1,
+      "message": "Hi Lais, we do not have permission to access the issuetracker link, could you please provide the gerrit link, thank you!  The ArrayIndexOutOfBoundsException throwed from the array behind the SparseArray likely to be caused by concurrent access, because the \"srcPos\" and \"dstPos\" should not be a negative integer normally, and the mProcStatesCache should supposed to be synchronized in these methods maybe called on concurrent binder threads.",
+      "parentUuid": "56e32c3f_6fa3d98d",
+      "revId": "261505bcf4ef3f0e1155e7ca24768ce8a601b6b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
