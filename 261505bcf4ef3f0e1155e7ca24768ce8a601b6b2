@@ -87,6 +87,24 @@
       "parentUuid": "56e32c3f_6fa3d98d",
       "revId": "261505bcf4ef3f0e1155e7ca24768ce8a601b6b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "91c54104_d9103884",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1659539
+      },
+      "writtenOn": "2023-10-17T13:27:52Z",
+      "side": 1,
+      "message": "It seems like the error was fixed by:\n\nhttps://android-review.git.corp.google.com/q/topic:%22revert-2786927-fmayle-zerocopy-update-HFPUMISJGB%22\n\nMaybe you can try rebasing this change and running presubmit again?",
+      "parentUuid": "7412df13_f0a0d8a0",
+      "revId": "261505bcf4ef3f0e1155e7ca24768ce8a601b6b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
