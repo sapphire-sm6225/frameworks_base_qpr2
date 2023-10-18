@@ -16,6 +16,24 @@
       "message": "It looks like this change didn\u0027t make it to\naosp-main-future\nmirror-aosp-main\nudc-dev-plus-aosp\nudc-qpr-dev-plus-aosp\n\nbecause of Merged-In: I7e29732e1e77e37cfb491521d14d2f3eb07deb36. This Change-Id corresponds to https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2776855 which didn\u0027t modify this file.\n\ndoes this need to be cherry-picked to mirror-aosp-main or another appropriate branch without Merged-In: I7e29732e1e77e37cfb491521d14d2f3eb07deb36?",
       "revId": "70b59724f323fb17c363a55e9253562cb81ecd6a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc2722df_d0b65421",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1546599
+      },
+      "writtenOn": "2023-10-18T18:40:40Z",
+      "side": 1,
+      "message": "Keeping this open",
+      "parentUuid": "f84931d5_488e9082",
+      "revId": "70b59724f323fb17c363a55e9253562cb81ecd6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
