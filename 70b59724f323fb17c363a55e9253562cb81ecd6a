@@ -52,6 +52,24 @@
       "parentUuid": "dc2722df_d0b65421",
       "revId": "70b59724f323fb17c363a55e9253562cb81ecd6a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84b495cf_af15bfd0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2023-10-19T08:51:33Z",
+      "side": 1,
+      "message": "These changes are part of a large-scale change:\nhttps://groups.google.com/a/google.com/g/android-lsc-discuss/c/RUCYAkfRMkY/m/Cg2HsUbUAQAJ\n\nAs long as none of the branches contain references to \"truth-prebuilt\" or \"truth-host-prebuilt\", the changes are correct. I had to modify this file separately because it was modified as I was making the LSC.",
+      "parentUuid": "878f7810_10828633",
+      "revId": "70b59724f323fb17c363a55e9253562cb81ecd6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
