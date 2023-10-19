@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c77884ef_f906a7af",
+        "filename": "core/java/android/view/inputmethod/InputMethodManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1183,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2023-10-19T11:58:35Z",
+      "side": 1,
+      "message": "nit: this variable cannot be `null` (unless we have a data race somewhere, but I didn\u0027t see any evidence in the associated bug)",
+      "range": {
+        "startLine": 1183,
+        "startChar": 36,
+        "endLine": 1183,
+        "endChar": 63
+      },
+      "revId": "7d23054435dc360ce244afd57d53638fa137299a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b39a0fcd_54dcb7df",
+        "filename": "core/java/android/view/inputmethod/InputMethodManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1190,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2023-10-19T11:58:35Z",
+      "side": 1,
+      "message": "```suggestion\n                            final ViewRootImpl currentViewRootImpl \u003d mCurRootView;\n                            rootView.post(() -\u003e {\n                                synchronized (mH) {\n                                    if (mCurRootView !\u003d currentViewRootImpl) {\n                                        return;\n                                    }\n                                }\n                                if (currentViewRootImpl.getView() \u003d\u003d null) {\n                                    return;\n                                }\n                                final View focusedView \u003d currentViewRootImpl.getView().findFocus();\n                                onViewFocusChangedInternal(focusedView, focusedView !\u003d null);\n                            });\n                        } else {\n```",
+      "range": {
+        "startLine": 1181,
+        "startChar": 0,
+        "endLine": 1190,
+        "endChar": 0
+      },
+      "revId": "7d23054435dc360ce244afd57d53638fa137299a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

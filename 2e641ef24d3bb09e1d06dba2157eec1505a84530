@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9770bcf3_2ace4806",
+        "filename": "core/java/android/view/inputmethod/InputMethodManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1188,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2023-10-19T11:58:35Z",
+      "side": 0,
+      "message": "this check is still needed, please leave it.",
+      "range": {
+        "startLine": 1183,
+        "startChar": 0,
+        "endLine": 1188,
+        "endChar": 0
+      },
+      "revId": "2e641ef24d3bb09e1d06dba2157eec1505a84530",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
