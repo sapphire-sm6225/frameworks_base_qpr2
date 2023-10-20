@@ -46,6 +46,30 @@
       },
       "revId": "b9870d1ef1b2fea20bfc3fa9903edbc06f607f25",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "81373df6_4bea3bfb",
+        "filename": "AconfigFlags.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2023-10-20T17:37:25Z",
+      "side": 1,
+      "message": "Yeah, sorry, I accidentally uploaded an older version of this.  Fixed now.  (I assume we do indeed want the \"android_\" prefix, otherwise the crate name would have to be just \"security_flags\".)",
+      "parentUuid": "30528dc3_c5d4c5f7",
+      "range": {
+        "startLine": 151,
+        "startChar": 11,
+        "endLine": 151,
+        "endChar": 33
+      },
+      "revId": "b9870d1ef1b2fea20bfc3fa9903edbc06f607f25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
