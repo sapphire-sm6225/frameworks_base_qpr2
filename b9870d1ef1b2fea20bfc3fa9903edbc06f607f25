@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9462985_9426a3f8",
+        "filename": "AconfigFlags.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2023-10-20T17:31:03Z",
+      "side": 1,
+      "message": "libandroid_security_flags, to fix the build error",
+      "range": {
+        "startLine": 151,
+        "startChar": 11,
+        "endLine": 151,
+        "endChar": 33
+      },
+      "revId": "b9870d1ef1b2fea20bfc3fa9903edbc06f607f25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
