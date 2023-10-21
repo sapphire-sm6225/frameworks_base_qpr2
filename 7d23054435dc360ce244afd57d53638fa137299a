@@ -93,6 +93,30 @@
       },
       "revId": "7d23054435dc360ce244afd57d53638fa137299a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa7b7ca6_8d358dbd",
+        "filename": "core/java/android/view/inputmethod/InputMethodManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1190,
+      "author": {
+        "id": 2032917
+      },
+      "writtenOn": "2023-10-21T13:56:30Z",
+      "side": 1,
+      "message": "Hi,I have revised it according to the suggestion, please help to review it, thank you",
+      "parentUuid": "96b1764c_0693367c",
+      "range": {
+        "startLine": 1181,
+        "startChar": 0,
+        "endLine": 1190,
+        "endChar": 0
+      },
+      "revId": "7d23054435dc360ce244afd57d53638fa137299a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
