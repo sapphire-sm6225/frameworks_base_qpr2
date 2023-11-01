@@ -236,6 +236,9 @@ public class BrightnessSynchronizer {
                         Slog.i(TAG, "Completed Update: " + mCurrentUpdate);
                     }
                     mCurrentUpdate = null;
+                    if (mHandler.hasMessages(MSG_RUN_UPDATE)) {
+                        mHandler.removeMessages(MSG_RUN_UPDATE);
+                    }
                 }
             }
             // No current update any more, lets start the next update if there is one.
