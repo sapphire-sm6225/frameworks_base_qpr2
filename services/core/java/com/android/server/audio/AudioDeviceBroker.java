@@ -998,9 +998,14 @@ public class AudioDeviceBroker {
         if (AudioService.DEBUG_COMM_RTE) {
             Log.v(TAG, "setBluetoothScoOn: " + on + " " + eventSource);
         }
+        boolean btSCoOn = mBtHelper.isBluetoothScoOn();
         synchronized (mBluetoothAudioStateLock) {
             mBluetoothScoOn = on;
-            updateAudioHalBluetoothState();
+            if (mBluetoothScoOn && !btSCoOn) {
+                Log.v(TAG, "skip updateAudioHalBluetoothState if bt sco is not on");
+            } else {
+                updateAudioHalBluetoothState();
+            }
             postUpdateCommunicationRouteClient(eventSource);
         }
     }
