@@ -70,6 +70,24 @@
       "parentUuid": "878f7810_10828633",
       "revId": "70b59724f323fb17c363a55e9253562cb81ecd6a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa11a88e_5cc2385b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1643005
+      },
+      "writtenOn": "2023-11-01T15:41:47Z",
+      "side": 1,
+      "message": "The change was already present on `mirror-aosp-main` when I looked into this.\n\nIt was missing from:\n* `aosp-main-future`\n* `udc-dev-plus-aosp`\n* `udc-qpr-dev-plus-aosp`\n\nI submitted ag/25235175 to make the change on `udc-dev-plus-aosp` which I think will automerge into `udc-qpr-dev-plus-aosp`. I\u0027ve cherrypicked that change to `aosp-main-future` as ag/25247638 (also now submitted).",
+      "parentUuid": "84b495cf_af15bfd0",
+      "revId": "70b59724f323fb17c363a55e9253562cb81ecd6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
