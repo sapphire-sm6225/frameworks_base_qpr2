@@ -16,6 +16,23 @@
       "message": "Throwing this out there. Haven\u0027t checked to see how this would impact Wear once we turn on SYSTEM_OPTIMIZE_JAVA there, but glancing through the diff, the changes look fine and it boots OK and passes presubmit.",
       "revId": "b3c83d3c875596aa78608314860dabca27fe1615",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8ed603a_b1c47b28",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010247
+      },
+      "writtenOn": "2023-11-03T03:51:45Z",
+      "side": 1,
+      "message": "booting tested",
+      "revId": "b3c83d3c875596aa78608314860dabca27fe1615",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
