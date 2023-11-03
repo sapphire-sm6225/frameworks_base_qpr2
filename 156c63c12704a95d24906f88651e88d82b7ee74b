@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ceac48a1_5d8ee82a",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 8850,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2023-11-03T18:19:52Z",
+      "side": 1,
+      "message": "These new APIs need to be flagged - see go/trunk-stable for more information.\n\nSame with below",
+      "range": {
+        "startLine": 8850,
+        "startChar": 7,
+        "endLine": 8850,
+        "endChar": 37
+      },
+      "revId": "156c63c12704a95d24906f88651e88d82b7ee74b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d7f9ccf_69cbeeef",
+        "filename": "telephony/java/android/telephony/CarrierConfigManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 8852,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2023-11-03T18:19:52Z",
+      "side": 1,
+      "message": "These keys need defaults in the `getDefaults` section - same with below",
+      "range": {
+        "startLine": 8852,
+        "startChar": 30,
+        "endLine": 8852,
+        "endChar": 70
+      },
+      "revId": "156c63c12704a95d24906f88651e88d82b7ee74b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
