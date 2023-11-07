@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e2132c3_ca83061b",
+        "filename": "tools/aapt2/cmd/Util.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1574225
+      },
+      "writtenOn": "2023-11-07T22:24:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "03659e5b_da837a98",
+      "range": {
+        "startLine": 155,
+        "startChar": 8,
+        "endLine": 155,
+        "endChar": 17
+      },
+      "revId": "c89ea0f3e99712549f8d536cfec119d3f4aa334b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "879fb997_17581ac3",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e70852b8_0936a0ad",
+        "filename": "tools/aapt2/cmd/Util.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1574225
+      },
+      "writtenOn": "2023-11-07T22:24:26Z",
+      "side": 1,
+      "message": "Done, created `FeatureFlagValues` alias. Also changed to `std::map` as per comment in other CL.",
+      "parentUuid": "879fb997_17581ac3",
+      "range": {
+        "startLine": 59,
+        "startChar": 3,
+        "endLine": 59,
+        "endChar": 56
+      },
+      "revId": "c89ea0f3e99712549f8d536cfec119d3f4aa334b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "de358142_990634bf",
@@ -60,6 +108,30 @@
       "writtenOn": "2023-11-07T00:17:02Z",
       "side": 1,
       "message": "can use TemporaryFile class to create a test validating parsing a file",
+      "range": {
+        "startLine": 391,
+        "startChar": 0,
+        "endLine": 402,
+        "endChar": 0
+      },
+      "revId": "c89ea0f3e99712549f8d536cfec119d3f4aa334b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a1684b5e_979c3744",
+        "filename": "tools/aapt2/cmd/Util_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1574225
+      },
+      "writtenOn": "2023-11-07T22:24:26Z",
+      "side": 1,
+      "message": "Thanks, I\u0027ll add such a test in the last part (connecting FeatureFlagsFilter to Link command). This util function only parses a single string.",
+      "parentUuid": "de358142_990634bf",
       "range": {
         "startLine": 391,
         "startChar": 0,
