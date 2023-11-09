@@ -69,6 +69,30 @@
       },
       "revId": "2d152421895aab3b5a084bd9bb26c9da00c2592b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "91382570_0f10f4f7",
+        "filename": "tools/aapt2/cmd/Util.h",
+        "patchSetId": 5
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1574225
+      },
+      "writtenOn": "2023-11-09T19:31:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "63a5ee41_8b74de19",
+      "range": {
+        "startLine": 37,
+        "startChar": 67,
+        "endLine": 37,
+        "endChar": 68
+      },
+      "revId": "2d152421895aab3b5a084bd9bb26c9da00c2592b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
