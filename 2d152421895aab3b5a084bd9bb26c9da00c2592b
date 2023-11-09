@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63a5ee41_8b74de19",
+        "filename": "tools/aapt2/cmd/Util.h",
+        "patchSetId": 5
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1080076
+      },
+      "writtenOn": "2023-11-09T18:40:28Z",
+      "side": 1,
+      "message": "you need to explicitly add a third parameter here, `std::less\u003c\u003e`\nonly this way it enables heterogeneous lookup, when it is able to compare compatible keys instead of force-converting them",
+      "range": {
+        "startLine": 37,
+        "startChar": 67,
+        "endLine": 37,
+        "endChar": 68
+      },
+      "revId": "2d152421895aab3b5a084bd9bb26c9da00c2592b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
