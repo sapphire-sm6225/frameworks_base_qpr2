@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "08625791_0f1f0b23",
+        "filename": "tools/aapt2/cmd/Link.h",
+        "patchSetId": 5
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1574225
+      },
+      "writtenOn": "2023-11-09T19:02:12Z",
+      "side": 1,
+      "message": "These are used in this header file so it should be explicitly included, according to Google C++ style guide: https://google.github.io/styleguide/cppguide.html#Include_What_You_Use\n\nI don\u0027t need to add it for this CL but there is no harm so it should be ok to leave this in.",
+      "parentUuid": "7119e2d6_dd6ffd73",
+      "range": {
+        "startLine": 22,
+        "startChar": 10,
+        "endLine": 22,
+        "endChar": 23
+      },
+      "revId": "2d152421895aab3b5a084bd9bb26c9da00c2592b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "63a5ee41_8b74de19",
