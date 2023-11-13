@@ -622,3 +622,82 @@ build = [
     "ProtoLibraries.bp",
     "TestProtoLibraries.bp",
 ]
+
+test_spec {
+    name: "frameworks-base-test-spec-6402468225089536",
+    teamId: 6402468225089536,
+    tests: [
+        "AccessibilityMenuServiceTests",
+        "SystemUIComposeFeaturesTests",
+        "SystemUILintCheckerTest",
+        "SystemUITests",
+        "SystemUiRoboTests"
+    ],
+}
+
+test_spec {
+    name: "frameworks-base-test-spec-6394201770459136",
+    teamId: 6394201770459136,
+    tests: [
+        "FrameworksImeTests",
+        "FrameworksInputMethodSystemServerTests",
+        "ImePerfTests",
+        "InputMethodStressTest",
+        "HandwritingIme"
+    ],
+}
+
+test_spec {
+    name: "frameworks-base-test-spec-5651962854178816",
+    teamId: 5651962854178816,
+    tests: [
+        "EnforcePermissionTests"
+    ],
+}
+
+test_spec {
+    name: "frameworks-base-test-spec-5630061306576896",
+    teamId: 5630061306576896,
+    tests: [
+        "FrameworksInProcessTests",
+        "log_rescueparty_reset_event_reported",
+        "FrameworksServicesRoboTests"
+    ],
+}
+
+test_spec {
+    name: "frameworks-base-test-spec-5474751170019328",
+    teamId: 5474751170019328,
+    tests: [
+        "CorePerfTests"
+    ],
+}
+
+test_spec {
+    name: "frameworks-base-test-spec-5962312512864256",
+    teamId: 5962312512864256,
+    tests: [
+        "NfcExtrasTests"
+    ],
+}
+
+test_spec {
+    name: "frameworks-base-test-spec-4999436357238784",
+    teamId: 4999436357238784,
+    tests: [
+        "InputTests"
+    ],
+}
+
+test_spec {
+    name: "frameworks-base-test-spec-5989762407104512",
+    teamId: 5989762407104512,
+    tests: [
+        "AppEnumerationInternalTests",
+        "PackageManagerComponentOverrideTests",
+        "PackageManagerServiceServerTests",
+        "PackageManagerServiceUnitTests",
+        "PackageManagerServiceHostTests",
+        "StagedInstallInternalTest"
+    ],
+}
