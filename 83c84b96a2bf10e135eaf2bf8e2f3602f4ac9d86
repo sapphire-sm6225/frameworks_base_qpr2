@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4475eb15_2fb35e6b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2023-11-13T17:40:16Z",
+      "side": 1,
+      "message": "Adding Nandana for owners approval",
+      "revId": "83c84b96a2bf10e135eaf2bf8e2f3602f4ac9d86",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
