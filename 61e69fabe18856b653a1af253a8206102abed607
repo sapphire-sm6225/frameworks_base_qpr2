@@ -160,6 +160,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "d4b87c83_7edbbbef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2058576
+      },
+      "writtenOn": "2023-11-28T23:21:24Z",
+      "side": 1,
+      "message": "استعادة جميع البرامج الأساسية الافتراضية مجاني مدى الحياة على جهاز Android webview",
+      "revId": "61e69fabe18856b653a1af253a8206102abed607",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "ef521dea_f56035a4",
         "filename": "ProtoLibraries.bp",
         "patchSetId": 6
