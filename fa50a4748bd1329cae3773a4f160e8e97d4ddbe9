@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "633825e0_9d4a040b",
+        "filename": "keystore/java/android/security/keystore2/AndroidKeyStoreKeyPairGeneratorSpi.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 863,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2023-11-29T17:30:33Z",
+      "side": 1,
+      "message": "nit: prefer `Flags.mgf1DigestSetter()` for readability",
+      "range": {
+        "startLine": 863,
+        "startChar": 21,
+        "endLine": 863,
+        "endChar": 37
+      },
+      "revId": "fa50a4748bd1329cae3773a4f160e8e97d4ddbe9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53964b5f_51d524a0",
+        "filename": "keystore/java/android/security/keystore2/AndroidKeyStoreSpi.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2023-11-29T17:30:33Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 551,
+        "startChar": 29,
+        "endLine": 551,
+        "endChar": 45
+      },
+      "revId": "fa50a4748bd1329cae3773a4f160e8e97d4ddbe9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
