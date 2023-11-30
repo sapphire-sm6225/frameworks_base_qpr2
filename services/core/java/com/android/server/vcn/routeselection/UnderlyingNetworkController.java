@@ -13,9 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-
 package com.android.server.vcn.routeselection;
-
 import static android.net.vcn.VcnUnderlyingNetworkTemplate.MATCH_ANY;
 import static android.net.vcn.VcnUnderlyingNetworkTemplate.MATCH_FORBIDDEN;
 import static android.net.vcn.VcnUnderlyingNetworkTemplate.MATCH_REQUIRED;
@@ -30,6 +28,7 @@ import android.annotation.NonNull;
 import android.annotation.Nullable;
 import android.net.ConnectivityManager;
 import android.net.ConnectivityManager.NetworkCallback;
+import android.net.IpSecTransform;
 import android.net.LinkProperties;
 import android.net.Network;
 import android.net.NetworkCapabilities;
@@ -51,6 +50,7 @@ import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.util.IndentingPrintWriter;
 import com.android.server.vcn.TelephonySubscriptionTracker.TelephonySubscriptionSnapshot;
 import com.android.server.vcn.VcnContext;
+import com.android.server.vcn.routeselection.UnderlyingNetworkEvaluator.NetworkEvaluatorCallback;
 import com.android.server.vcn.util.LogUtils;
 
 import java.util.ArrayList;
@@ -72,7 +72,6 @@ import java.util.TreeSet;
  */
 public class UnderlyingNetworkController {
     @NonNull private static final String TAG = UnderlyingNetworkController.class.getSimpleName();
-
     @NonNull private final VcnContext mVcnContext;
     @NonNull private final VcnGatewayConnectionConfig mConnectionConfig;
     @NonNull private final ParcelUuid mSubscriptionGroup;
@@ -82,20 +81,16 @@ public class UnderlyingNetworkController {
     @NonNull private final ConnectivityManager mConnectivityManager;
     @NonNull private final TelephonyCallback mActiveDataSubIdListener =
             new VcnActiveDataSubscriptionIdListener();
-
     @NonNull private final List<NetworkCallback> mCellBringupCallbacks = new ArrayList<>();
     @Nullable private NetworkCallback mWifiBringupCallback;
     @Nullable private NetworkCallback mWifiEntryRssiThresholdCallback;
     @Nullable private NetworkCallback mWifiExitRssiThresholdCallback;
     @Nullable private UnderlyingNetworkListener mRouteSelectionCallback;
-
     @NonNull private TelephonySubscriptionSnapshot mLastSnapshot;
     @Nullable private PersistableBundleWrapper mCarrierConfig;
     private boolean mIsQuitting = false;
-
     @Nullable private UnderlyingNetworkRecord mCurrentRecord;
     @Nullable private UnderlyingNetworkRecord.Builder mRecordInProgress;
-
     public UnderlyingNetworkController(
             @NonNull VcnContext vcnContext,
             @NonNull VcnGatewayConnectionConfig connectionConfig,
@@ -104,7 +99,6 @@ public class UnderlyingNetworkController {
             @NonNull UnderlyingNetworkControllerCallback cb) {
         this(vcnContext, connectionConfig, subscriptionGroup, snapshot, cb, new Dependencies());
     }
-
     private UnderlyingNetworkController(
             @NonNull VcnContext vcnContext,
             @NonNull VcnGatewayConnectionConfig connectionConfig,
@@ -118,77 +112,61 @@ public class UnderlyingNetworkController {
         mLastSnapshot = Objects.requireNonNull(snapshot, "Missing snapshot");
         mCb = Objects.requireNonNull(cb, "Missing cb");
         mDeps = Objects.requireNonNull(deps, "Missing deps");
-
         mHandler = new Handler(mVcnContext.getLooper());
-
         mConnectivityManager = mVcnContext.getContext().getSystemService(ConnectivityManager.class);
         mVcnContext
                 .getContext()
                 .getSystemService(TelephonyManager.class)
                 .registerTelephonyCallback(new HandlerExecutor(mHandler), mActiveDataSubIdListener);
-
         mCarrierConfig = mLastSnapshot.getCarrierConfigForSubGrp(mSubscriptionGroup);
-
         registerOrUpdateNetworkRequests();
     }
-
     private static class CapabilityMatchCriteria {
         public final int capability;
         public final int matchCriteria;
-
         CapabilityMatchCriteria(int capability, int matchCriteria) {
             this.capability = capability;
             this.matchCriteria = matchCriteria;
         }
-
         @Override
         public int hashCode() {
             return Objects.hash(capability, matchCriteria);
         }
-
         @Override
         public boolean equals(@Nullable Object other) {
             if (!(other instanceof CapabilityMatchCriteria)) {
                 return false;
             }
-
             final CapabilityMatchCriteria rhs = (CapabilityMatchCriteria) other;
             return capability == rhs.capability && matchCriteria == rhs.matchCriteria;
         }
     }
-
     private static Set<Set<CapabilityMatchCriteria>> dedupAndGetCapRequirementsForCell(
             VcnGatewayConnectionConfig connectionConfig) {
         final Set<Set<CapabilityMatchCriteria>> dedupedCapsMatchSets = new ArraySet<>();
-
         for (VcnUnderlyingNetworkTemplate template :
                 connectionConfig.getVcnUnderlyingNetworkPriorities()) {
             if (template instanceof VcnCellUnderlyingNetworkTemplate) {
                 final Set<CapabilityMatchCriteria> capsMatchSet = new ArraySet<>();
-
                 for (Map.Entry<Integer, Integer> entry :
                         ((VcnCellUnderlyingNetworkTemplate) template)
                                 .getCapabilitiesMatchCriteria()
                                 .entrySet()) {
-
                     final int capability = entry.getKey();
                     final int matchCriteria = entry.getValue();
                     if (matchCriteria != MATCH_ANY) {
                         capsMatchSet.add(new CapabilityMatchCriteria(capability, matchCriteria));
                     }
                 }
-
                 dedupedCapsMatchSets.add(capsMatchSet);
             }
         }
-
         dedupedCapsMatchSets.add(
                 Collections.singleton(
                         new CapabilityMatchCriteria(
                                 NetworkCapabilities.NET_CAPABILITY_INTERNET, MATCH_REQUIRED)));
         return dedupedCapsMatchSets;
     }
-
     private void registerOrUpdateNetworkRequests() {
         NetworkCallback oldRouteSelectionCallback = mRouteSelectionCallback;
         NetworkCallback oldWifiCallback = mWifiBringupCallback;
@@ -196,36 +174,30 @@ public class UnderlyingNetworkController {
         NetworkCallback oldWifiExitRssiThresholdCallback = mWifiExitRssiThresholdCallback;
         List<NetworkCallback> oldCellCallbacks = new ArrayList<>(mCellBringupCallbacks);
         mCellBringupCallbacks.clear();
-
         // Register new callbacks. Make-before-break; always register new callbacks before removal
         // of old callbacks
         if (!mIsQuitting) {
             mRouteSelectionCallback = new UnderlyingNetworkListener();
             mConnectivityManager.registerNetworkCallback(
                     getRouteSelectionRequest(), mRouteSelectionCallback, mHandler);
-
             mWifiEntryRssiThresholdCallback = new NetworkBringupCallback();
             mConnectivityManager.registerNetworkCallback(
                     getWifiEntryRssiThresholdNetworkRequest(),
                     mWifiEntryRssiThresholdCallback,
                     mHandler);
-
             mWifiExitRssiThresholdCallback = new NetworkBringupCallback();
             mConnectivityManager.registerNetworkCallback(
                     getWifiExitRssiThresholdNetworkRequest(),
                     mWifiExitRssiThresholdCallback,
                     mHandler);
-
             mWifiBringupCallback = new NetworkBringupCallback();
             mConnectivityManager.requestBackgroundNetwork(
                     getWifiNetworkRequest(), mWifiBringupCallback, mHandler);
-
             for (final int subId : mLastSnapshot.getAllSubIdsInGroup(mSubscriptionGroup)) {
                 for (Set<CapabilityMatchCriteria> capsMatchCriteria :
                         dedupAndGetCapRequirementsForCell(mConnectionConfig)) {
                     final NetworkBringupCallback cb = new NetworkBringupCallback();
                     mCellBringupCallbacks.add(cb);
-
                     mConnectivityManager.requestBackgroundNetwork(
                             getCellNetworkRequestForSubId(subId, capsMatchCriteria), cb, mHandler);
                 }
@@ -237,7 +209,6 @@ public class UnderlyingNetworkController {
             mWifiExitRssiThresholdCallback = null;
             // mCellBringupCallbacks already cleared above.
         }
-
         // Unregister old callbacks (as necessary)
         if (oldRouteSelectionCallback != null) {
             mConnectivityManager.unregisterNetworkCallback(oldRouteSelectionCallback);
@@ -255,7 +226,6 @@ public class UnderlyingNetworkController {
             mConnectivityManager.unregisterNetworkCallback(cellBringupCallback);
         }
     }
-
     /**
      * Builds the Route selection request
      *
@@ -272,21 +242,18 @@ public class UnderlyingNetworkController {
         if (mVcnContext.isInTestMode()) {
             return getTestNetworkRequest(mLastSnapshot.getAllSubIdsInGroup(mSubscriptionGroup));
         }
-
         return getBaseNetworkRequestBuilder()
                 .addCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED)
                 .addCapability(NetworkCapabilities.NET_CAPABILITY_NOT_SUSPENDED)
                 .setSubscriptionIds(mLastSnapshot.getAllSubIdsInGroup(mSubscriptionGroup))
                 .build();
     }
-
     private NetworkRequest.Builder getBaseWifiNetworkRequestBuilder() {
         return getBaseNetworkRequestBuilder()
                 .addTransportType(NetworkCapabilities.TRANSPORT_WIFI)
                 .addCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
                 .setSubscriptionIds(mLastSnapshot.getAllSubIdsInGroup(mSubscriptionGroup));
     }
-
     /**
      * Builds the WiFi bringup request
      *
@@ -299,7 +266,6 @@ public class UnderlyingNetworkController {
     private NetworkRequest getWifiNetworkRequest() {
         return getBaseWifiNetworkRequestBuilder().build();
     }
-
     /**
      * Builds the WiFi entry threshold signal strength request
      *
@@ -313,7 +279,6 @@ public class UnderlyingNetworkController {
                 .setSignalStrength(getWifiEntryRssiThreshold(mCarrierConfig))
                 .build();
     }
-
     /**
      * Builds the WiFi exit threshold signal strength request
      *
@@ -327,7 +292,6 @@ public class UnderlyingNetworkController {
                 .setSignalStrength(getWifiExitRssiThreshold(mCarrierConfig))
                 .build();
     }
-
     /**
      * Builds a Cellular bringup request for a given subId
      *
@@ -345,21 +309,17 @@ public class UnderlyingNetworkController {
                 getBaseNetworkRequestBuilder()
                         .addTransportType(NetworkCapabilities.TRANSPORT_CELLULAR)
                         .setNetworkSpecifier(new TelephonyNetworkSpecifier(subId));
-
         for (CapabilityMatchCriteria capMatchCriteria : capsMatchCriteria) {
             final int cap = capMatchCriteria.capability;
             final int matchCriteria = capMatchCriteria.matchCriteria;
-
             if (matchCriteria == MATCH_REQUIRED) {
                 nrBuilder.addCapability(cap);
             } else if (matchCriteria == MATCH_FORBIDDEN) {
                 nrBuilder.addForbiddenCapability(cap);
             }
         }
-
         return nrBuilder.build();
     }
-
     /**
      * Builds and returns a NetworkRequest builder common to all Underlying Network requests
      */
@@ -369,7 +329,6 @@ public class UnderlyingNetworkController {
                 .removeCapability(NetworkCapabilities.NET_CAPABILITY_NOT_RESTRICTED)
                 .removeCapability(NetworkCapabilities.NET_CAPABILITY_NOT_VCN_MANAGED);
     }
-
     /** Builds and returns a NetworkRequest for the given subIds to match Test Networks. */
     private NetworkRequest getTestNetworkRequest(@NonNull Set<Integer> subIds) {
         return new NetworkRequest.Builder()
@@ -378,7 +337,6 @@ public class UnderlyingNetworkController {
                 .setSubscriptionIds(subIds)
                 .build();
     }
-
     /**
      * Update this UnderlyingNetworkController's TelephonySubscriptionSnapshot.
      *
@@ -388,13 +346,13 @@ public class UnderlyingNetworkController {
      */
     public void updateSubscriptionSnapshot(@NonNull TelephonySubscriptionSnapshot newSnapshot) {
         Objects.requireNonNull(newSnapshot, "Missing newSnapshot");
-
         final TelephonySubscriptionSnapshot oldSnapshot = mLastSnapshot;
         mLastSnapshot = newSnapshot;
-
         // Update carrier config
         mCarrierConfig = mLastSnapshot.getCarrierConfigForSubGrp(mSubscriptionGroup);
-
+        if (mRouteSelectionCallback != null) {
+            mRouteSelectionCallback.setLastSnapshotAndCarrierConfig(mLastSnapshot, mCarrierConfig);
+        }
         // Only trigger re-registration if subIds in this group have changed
         if (oldSnapshot
                 .getAllSubIdsInGroup(mSubscriptionGroup)
@@ -404,38 +362,53 @@ public class UnderlyingNetworkController {
         registerOrUpdateNetworkRequests();
     }
 
+    /**
+     * Pass the IpSecTransform of the VCN to UnderlyingNetworkController for monitoring
+     *
+     * <p>Caller MUST call it when IpSecTransforms have been created for VCN creation or migration
+     */
+    public void updateIpSecTransform(
+            @NonNull UnderlyingNetworkRecord currentNetwork, @NonNull IpSecTransform inTransform) {
+        Objects.requireNonNull(currentNetwork, "currentNetworkis null");
+        Objects.requireNonNull(inTransform, "inTransform is null");
+        if (mCurrentRecord == null
+                || mRouteSelectionCallback == null
+                || !Objects.equals(currentNetwork, mCurrentRecord.network)) {
+            throw new IllegalStateException(
+                    "Programming error: UnderlyingNetworkController is in an invalid state");
+        }
+        mRouteSelectionCallback.setIpSecTransform(inTransform);
+    }
+
     /** Tears down this Tracker, and releases all underlying network requests. */
     public void teardown() {
         mVcnContext.ensureRunningOnLooperThread();
         mIsQuitting = true;
-
         // Will unregister all existing callbacks, but not register new ones due to quitting flag.
         registerOrUpdateNetworkRequests();
-
         mVcnContext
                 .getContext()
                 .getSystemService(TelephonyManager.class)
                 .unregisterTelephonyCallback(mActiveDataSubIdListener);
     }
-
     private void reevaluateNetworks() {
         if (mIsQuitting || mRouteSelectionCallback == null) {
             return; // UnderlyingNetworkController has quit.
         }
-
-        TreeSet<UnderlyingNetworkRecord> sorted =
+        TreeSet<UnderlyingNetworkEvaluator> sorted =
                 mRouteSelectionCallback.getSortedUnderlyingNetworks();
-        UnderlyingNetworkRecord candidate = sorted.isEmpty() ? null : sorted.first();
+        UnderlyingNetworkRecord candidate =
+                sorted.isEmpty() ? null : sorted.first().getNetworkRecord();
         if (Objects.equals(mCurrentRecord, candidate)) {
             return;
         }
-
         String allNetworkPriorities = "";
-        for (UnderlyingNetworkRecord record : sorted) {
+        for (UnderlyingNetworkEvaluator recordEvaluator : sorted) {
             if (!allNetworkPriorities.isEmpty()) {
                 allNetworkPriorities += ", ";
             }
-            allNetworkPriorities += record.network + ": " + record.priorityClass;
+            allNetworkPriorities +=
+                    recordEvaluator.getNetwork() + ": " + recordEvaluator.getPriorityClass();
         }
         logInfo(
                 "Selected network changed to "
@@ -444,8 +417,8 @@ public class UnderlyingNetworkController {
                         + allNetworkPriorities);
         mCurrentRecord = candidate;
         mCb.onSelectedUnderlyingNetworkChanged(mCurrentRecord);
+        mRouteSelectionCallback.setSelectedNetwork(mCurrentRecord);
     }
-
     /**
      * NetworkBringupCallback is used to keep background, VCN-managed Networks from being reaped.
      *
@@ -462,95 +435,114 @@ public class UnderlyingNetworkController {
      * truth.
      */
     @VisibleForTesting
-    class UnderlyingNetworkListener extends NetworkCallback {
-        private final Map<Network, UnderlyingNetworkRecord.Builder>
-                mUnderlyingNetworkRecordBuilders = new ArrayMap<>();
+    class UnderlyingNetworkListener extends NetworkCallback implements NetworkEvaluatorCallback {
+        private final Map<Network, UnderlyingNetworkEvaluator> mUnderlyingNetworkRecords =
+                new ArrayMap<>();
 
         UnderlyingNetworkListener() {
             super(NetworkCallback.FLAG_INCLUDE_LOCATION_INFO);
         }
 
-        private TreeSet<UnderlyingNetworkRecord> getSortedUnderlyingNetworks() {
-            TreeSet<UnderlyingNetworkRecord> sorted =
-                    new TreeSet<>(UnderlyingNetworkRecord.getComparator());
-
-            for (UnderlyingNetworkRecord.Builder builder :
-                    mUnderlyingNetworkRecordBuilders.values()) {
-                if (builder.isValid()) {
-                    final UnderlyingNetworkRecord record =
-                            builder.build(
-                                    mVcnContext,
-                                    mConnectionConfig.getVcnUnderlyingNetworkPriorities(),
-                                    mSubscriptionGroup,
-                                    mLastSnapshot,
-                                    mCurrentRecord,
-                                    mCarrierConfig);
-                    if (record.priorityClass != NetworkPriorityClassifier.PRIORITY_INVALID) {
-                        sorted.add(record);
-                    }
+        private TreeSet<UnderlyingNetworkEvaluator> getSortedUnderlyingNetworks() {
+            TreeSet<UnderlyingNetworkEvaluator> sorted =
+                    new TreeSet<>(UnderlyingNetworkEvaluator.getComparator());
+            for (UnderlyingNetworkEvaluator evaluator : mUnderlyingNetworkRecords.values()) {
+                if (evaluator.getPriorityClass() != NetworkPriorityClassifier.PRIORITY_INVALID) {
+                    sorted.add(evaluator);
                 }
             }
-
             return sorted;
         }
 
         @Override
-        public void onAvailable(@NonNull Network network) {
-            mUnderlyingNetworkRecordBuilders.put(
-                    network, new UnderlyingNetworkRecord.Builder(network));
-        }
-
-        @Override
-        public void onLost(@NonNull Network network) {
-            mUnderlyingNetworkRecordBuilders.remove(network);
-
+        public void onEvaluationResultChanged() {
             reevaluateNetworks();
         }
 
         @Override
+        public void onAvailable(@NonNull Network network) {
+            mUnderlyingNetworkRecords.put(
+                    network,
+                    new UnderlyingNetworkEvaluator(
+                            mVcnContext,
+                            network,
+                            mConnectionConfig.getVcnUnderlyingNetworkPriorities(),
+                            mSubscriptionGroup,
+                            mLastSnapshot,
+                            mCarrierConfig,
+                            this));
+        }
+
+        @Override
+        public void onLost(@NonNull Network network) {
+            mUnderlyingNetworkRecords.remove(network);
+            reevaluateNetworks();
+        }
+        @Override
         public void onCapabilitiesChanged(
                 @NonNull Network network, @NonNull NetworkCapabilities networkCapabilities) {
-            final UnderlyingNetworkRecord.Builder builder =
-                    mUnderlyingNetworkRecordBuilders.get(network);
-            if (builder == null) {
+            final UnderlyingNetworkEvaluator evaluator = mUnderlyingNetworkRecords.get(network);
+            if (evaluator == null) {
                 logWtf("Got capabilities change for unknown key: " + network);
                 return;
             }
-
-            builder.setNetworkCapabilities(networkCapabilities);
-            if (builder.isValid()) {
+            evaluator.setNetworkCapabilities(networkCapabilities);
+            if (evaluator.isValid()) {
                 reevaluateNetworks();
             }
         }
-
         @Override
         public void onLinkPropertiesChanged(
                 @NonNull Network network, @NonNull LinkProperties linkProperties) {
-            final UnderlyingNetworkRecord.Builder builder =
-                    mUnderlyingNetworkRecordBuilders.get(network);
-            if (builder == null) {
+            final UnderlyingNetworkEvaluator evaluator = mUnderlyingNetworkRecords.get(network);
+            if (evaluator == null) {
                 logWtf("Got link properties change for unknown key: " + network);
                 return;
             }
-
-            builder.setLinkProperties(linkProperties);
-            if (builder.isValid()) {
+            evaluator.setLinkProperties(linkProperties);
+            if (evaluator.isValid()) {
+                reevaluateNetworks();
+            }
+        }
+        @Override
+        public void onBlockedStatusChanged(@NonNull Network network, boolean isBlocked) {
+            final UnderlyingNetworkEvaluator evaluator = mUnderlyingNetworkRecords.get(network);
+            if (evaluator == null) {
+                logWtf("Got blocked status change for unknown key: " + network);
+                return;
+            }
+            evaluator.setIsBlocked(isBlocked);
+            if (evaluator.isValid()) {
                 reevaluateNetworks();
             }
         }
 
-        @Override
-        public void onBlockedStatusChanged(@NonNull Network network, boolean isBlocked) {
-            final UnderlyingNetworkRecord.Builder builder =
-                    mUnderlyingNetworkRecordBuilders.get(network);
-            if (builder == null) {
-                logWtf("Got blocked status change for unknown key: " + network);
-                return;
+        public void setLastSnapshotAndCarrierConfig(
+                @NonNull TelephonySubscriptionSnapshot snapshot,
+                @NonNull PersistableBundleWrapper carrierConfig) {
+            for (UnderlyingNetworkEvaluator evaluator : mUnderlyingNetworkRecords.values()) {
+                evaluator.setLastSnapshotAndCarrierConfig(snapshot, carrierConfig);
             }
+            // TODO: reevaluate with flag gated
+        }
 
-            builder.setIsBlocked(isBlocked);
-            if (builder.isValid()) {
-                reevaluateNetworks();
+        /**
+         * Called when the underlying network or IpSecTransform is updated
+         *
+         * <p>This method is expected to be called in following cases:
+         *
+         * @param currentlySelected
+         * @param inTransform
+         */
+        public void setSelectedNetwork(@Nullable UnderlyingNetworkRecord currentlySelected) {
+            for (UnderlyingNetworkEvaluator evaluator : mUnderlyingNetworkRecords.values()) {
+                evaluator.setSelectedNetwork(currentlySelected);
+            }
+        }
+
+        public void setIpSecTransform(@NonNull IpSecTransform inTransform) {
+            for (UnderlyingNetworkEvaluator evaluator : mUnderlyingNetworkRecords.values()) {
+                evaluator.setIpSecTransform(inTransform);
             }
         }
     }
@@ -564,41 +556,33 @@ public class UnderlyingNetworkController {
                 + System.identityHashCode(this)
                 + ") ";
     }
-
     private String getTagLogPrefix() {
         return "[ " + TAG + " " + getLogPrefix() + "]";
     }
-
     private void logInfo(String msg) {
         Slog.i(TAG, getLogPrefix() + msg);
         LOCAL_LOG.log("[INFO] " + getTagLogPrefix() + msg);
     }
-
     private void logInfo(String msg, Throwable tr) {
         Slog.i(TAG, getLogPrefix() + msg, tr);
         LOCAL_LOG.log("[INFO] " + getTagLogPrefix() + msg + tr);
     }
-
     private void logWtf(String msg) {
         Slog.wtf(TAG, msg);
         LOCAL_LOG.log(TAG + "[WTF ] " + getTagLogPrefix() + msg);
     }
-
     private void logWtf(String msg, Throwable tr) {
         Slog.wtf(TAG, msg, tr);
         LOCAL_LOG.log(TAG + "[WTF ] " + getTagLogPrefix() + msg + tr);
     }
-
     /** Dumps the state of this record for logging and debugging purposes. */
     public void dump(IndentingPrintWriter pw) {
         pw.println("UnderlyingNetworkController:");
         pw.increaseIndent();
-
         pw.println("Carrier WiFi Entry Threshold: " + getWifiEntryRssiThreshold(mCarrierConfig));
         pw.println("Carrier WiFi Exit Threshold: " + getWifiExitRssiThreshold(mCarrierConfig));
         pw.println(
                 "Currently selected: " + (mCurrentRecord == null ? null : mCurrentRecord.network));
-
         pw.println("VcnUnderlyingNetworkTemplate list:");
         pw.increaseIndent();
         int index = 0;
@@ -610,28 +594,18 @@ public class UnderlyingNetworkController {
         }
         pw.decreaseIndent();
         pw.println();
-
         pw.println("Underlying networks:");
         pw.increaseIndent();
         if (mRouteSelectionCallback != null) {
-            for (UnderlyingNetworkRecord record :
+            for (UnderlyingNetworkEvaluator recordEvaluator :
                     mRouteSelectionCallback.getSortedUnderlyingNetworks()) {
-                record.dump(
-                        mVcnContext,
-                        pw,
-                        mConnectionConfig.getVcnUnderlyingNetworkPriorities(),
-                        mSubscriptionGroup,
-                        mLastSnapshot,
-                        mCurrentRecord,
-                        mCarrierConfig);
+                recordEvaluator.dump(pw);
             }
         }
         pw.decreaseIndent();
         pw.println();
-
         pw.decreaseIndent();
     }
-
     private class VcnActiveDataSubscriptionIdListener extends TelephonyCallback
             implements ActiveDataSubscriptionIdListener {
         @Override
@@ -639,7 +613,6 @@ public class UnderlyingNetworkController {
             reevaluateNetworks();
         }
     }
-
     /** Callbacks for being notified of the changes in, or to the selected underlying network. */
     public interface UnderlyingNetworkControllerCallback {
         /**
@@ -652,6 +625,5 @@ public class UnderlyingNetworkController {
         void onSelectedUnderlyingNetworkChanged(
                 @Nullable UnderlyingNetworkRecord underlyingNetworkRecord);
     }
-
     private static class Dependencies {}
 }
