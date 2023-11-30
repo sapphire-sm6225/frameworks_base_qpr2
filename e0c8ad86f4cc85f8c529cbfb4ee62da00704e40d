@@ -22,6 +22,30 @@
       },
       "revId": "e0c8ad86f4cc85f8c529cbfb4ee62da00704e40d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "08757872_3a1dd70f",
+        "filename": "keystore/java/android/security/keystore2/AndroidKeyStoreKeyPairGeneratorSpi.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 863,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2023-11-30T20:32:21Z",
+      "side": 1,
+      "message": "I added the new behaviour just before flags were required; the flag was added at the last moment by someone else and TBH I was not aware of the implications of adding the flag (and that the new API would be a no-op). \n\nThat\u0027s why the  old behaviour is added in this CL.\n\nI plan to ramp up the flag as quickly as possible and then  delete the old behaviour, it should not stick around for too long.",
+      "parentUuid": "cf0172a0_eb347e39",
+      "range": {
+        "startLine": 863,
+        "startChar": 20,
+        "endLine": 863,
+        "endChar": 45
+      },
+      "revId": "e0c8ad86f4cc85f8c529cbfb4ee62da00704e40d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
