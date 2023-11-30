@@ -1,5 +1,29 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf0172a0_eb347e39",
+        "filename": "keystore/java/android/security/keystore2/AndroidKeyStoreKeyPairGeneratorSpi.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 863,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2023-11-30T19:39:42Z",
+      "side": 1,
+      "message": "Sorry I didn\u0027t get this earlier (I\u0027m checking again after seeing the revert attempt).\n\nNormally, this logic should be the opposite: flag is default to false and we ramp up gradually.  But from the CL description it seems the new code is actually old behavior.  This is right?  What\u0027s the plan to ramp up the flag?",
+      "range": {
+        "startLine": 863,
+        "startChar": 20,
+        "endLine": 863,
+        "endChar": 45
+      },
+      "revId": "e0c8ad86f4cc85f8c529cbfb4ee62da00704e40d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
