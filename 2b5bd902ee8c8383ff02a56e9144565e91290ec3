@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "92f3c41f_3eca5cff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1241761
+      },
+      "writtenOn": "2023-12-04T12:22:16Z",
+      "side": 1,
+      "message": "The relevant content of the output rules after this change is:\n```\n# The proguard configuration file for the following section is ./out/soong/.intermediates/frameworks/base/packages/LocalTransport/LocalTransport/android_common/javac/LocalTransport.jar:com/android/localtransport/LocalTransport.class\n# context: Lcom/android/localtransport/LocalTransport;name()Ljava/lang/String;\n-if class com.android.localtransport.LocalTransport { java.lang.String name(); } -keep class * extends com.android.localtransport.LocalTransport { void finalize(); }\n# context: Lcom/android/localtransport/LocalTransport;name()Ljava/lang/String;\n-if class com.android.localtransport.LocalTransport { java.lang.String name(); } -keep class com.android.localtransport.LocalTransport { void finalize(); }\n\n# End of content from ./out/soong/.intermediates/frameworks/base/packages/LocalTransport/LocalTransport/android_common/javac/LocalTransport.jar:com/android/localtransport/LocalTransport.class\n```",
+      "revId": "2b5bd902ee8c8383ff02a56e9144565e91290ec3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
