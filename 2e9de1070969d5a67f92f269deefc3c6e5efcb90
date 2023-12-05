@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b0dff305_258caf3a",
+        "filename": "services/core/java/com/android/server/trust/TrustManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1433,
+      "author": {
+        "id": 1060907
+      },
+      "writtenOn": "2023-12-05T17:17:31Z",
+      "side": 0,
+      "message": "Man, who was so foolish as to use null here (as a result of aosp/1671106 ). Thanks for fixing it!",
+      "revId": "2e9de1070969d5a67f92f269deefc3c6e5efcb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
