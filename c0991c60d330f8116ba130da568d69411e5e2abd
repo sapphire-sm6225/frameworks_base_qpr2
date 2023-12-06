@@ -16,6 +16,24 @@
       "message": "This should be merged to internal git_main as this where we actively develop",
       "revId": "c0991c60d330f8116ba130da568d69411e5e2abd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bde4c036_0993ecc4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1812805
+      },
+      "writtenOn": "2023-12-06T20:46:38Z",
+      "side": 1,
+      "message": "I put the comment on the git_main cl that it can go in the aosp, my reason being if it\u0027s a problem on the GSI/AOSP build then the change should be in the AOSP first, and then it merges to git_main through auto-merger.",
+      "parentUuid": "f1d16a0e_522c6679",
+      "revId": "c0991c60d330f8116ba130da568d69411e5e2abd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
