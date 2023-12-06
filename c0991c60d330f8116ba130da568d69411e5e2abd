@@ -34,6 +34,24 @@
       "parentUuid": "f1d16a0e_522c6679",
       "revId": "c0991c60d330f8116ba130da568d69411e5e2abd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6af26d39_38edf2bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1388190
+      },
+      "writtenOn": "2023-12-06T20:58:31Z",
+      "side": 1,
+      "message": "This is indeed is an AOSP issue, but we don\u0027t develop directly on AOSP.",
+      "parentUuid": "bde4c036_0993ecc4",
+      "revId": "c0991c60d330f8116ba130da568d69411e5e2abd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
