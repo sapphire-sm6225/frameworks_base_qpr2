@@ -81,6 +81,24 @@
       "parentUuid": "0f106273_f555a8b9",
       "revId": "5e77c8445bd8c7ae0bdc41958e8441874644e4cb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "94582a68_e8bbc192",
+        "filename": "services/core/java/com/android/server/trust/TrustManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 899,
+      "author": {
+        "id": 1858130
+      },
+      "writtenOn": "2023-12-06T17:48:58Z",
+      "side": 1,
+      "message": "Great, thanks.",
+      "parentUuid": "c00995c2_5d5f05ed",
+      "revId": "5e77c8445bd8c7ae0bdc41958e8441874644e4cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
