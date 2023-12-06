@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1d16a0e_522c6679",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1388190
+      },
+      "writtenOn": "2023-12-06T20:11:49Z",
+      "side": 1,
+      "message": "This should be merged to internal git_main as this where we actively develop",
+      "revId": "c0991c60d330f8116ba130da568d69411e5e2abd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
