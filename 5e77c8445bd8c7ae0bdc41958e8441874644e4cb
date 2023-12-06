@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9b96e19_59b3b975",
+        "filename": "services/core/java/com/android/server/trust/TrustManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 895,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2023-12-06T03:01:51Z",
+      "side": 1,
+      "message": "Renamed to `notifyTrustAgentsOfDeviceLockState()` and `notifyKeystoreOfDeviceLockState()`",
+      "parentUuid": "fc4bb901_96179620",
+      "range": {
+        "startLine": 895,
+        "startChar": 17,
+        "endLine": 895,
+        "endChar": 47
+      },
+      "revId": "5e77c8445bd8c7ae0bdc41958e8441874644e4cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0f106273_f555a8b9",
@@ -37,6 +61,24 @@
       "writtenOn": "2023-12-06T00:36:22Z",
       "side": 1,
       "message": "iiuc this is a no-op and can be skipped? Keeping it makes it look like it does something.",
+      "revId": "5e77c8445bd8c7ae0bdc41958e8441874644e4cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c00995c2_5d5f05ed",
+        "filename": "services/core/java/com/android/server/trust/TrustManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 899,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2023-12-06T03:01:51Z",
+      "side": 1,
+      "message": "It does do something.  Added a comment that explains why this is needed.",
+      "parentUuid": "0f106273_f555a8b9",
       "revId": "5e77c8445bd8c7ae0bdc41958e8441874644e4cb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
