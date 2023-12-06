@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc4bb901_96179620",
+        "filename": "services/core/java/com/android/server/trust/TrustManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 895,
+      "author": {
+        "id": 1858130
+      },
+      "writtenOn": "2023-12-06T00:36:22Z",
+      "side": 1,
+      "message": "maybe rename these private methods to indicate it is dispatching the new lock state since if you only look at the method name it looks like it\u0027s only for the unlocked-\u003elocked case.",
+      "range": {
+        "startLine": 895,
+        "startChar": 17,
+        "endLine": 895,
+        "endChar": 47
+      },
+      "revId": "5e77c8445bd8c7ae0bdc41958e8441874644e4cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0f106273_f555a8b9",
+        "filename": "services/core/java/com/android/server/trust/TrustManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 899,
+      "author": {
+        "id": 1858130
+      },
+      "writtenOn": "2023-12-06T00:36:22Z",
+      "side": 1,
+      "message": "iiuc this is a no-op and can be skipped? Keeping it makes it look like it does something.",
+      "revId": "5e77c8445bd8c7ae0bdc41958e8441874644e4cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
