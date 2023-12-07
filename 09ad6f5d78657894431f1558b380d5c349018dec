@@ -16,6 +16,24 @@
       "message": "Don\u0027t we need to update the member variables in 7128 to 7140?",
       "revId": "09ad6f5d78657894431f1558b380d5c349018dec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "283803de_e7fba1c7",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 7111,
+      "author": {
+        "id": 2065856
+      },
+      "writtenOn": "2023-12-07T23:11:55Z",
+      "side": 1,
+      "message": "@svet@meta.com - just to make sure I understand, are you suggesting that I make changes to 7128-7140 instead? My understanding is that we would make to directly modify the processrecord to debugging (i.e.`p.setDebugging(true)`) and this isn\u0027t part of the logic in 7128-7140.\n\nPlease let me know if my thoughts are different otherwise.",
+      "parentUuid": "93234dec_bef3caf8",
+      "revId": "09ad6f5d78657894431f1558b380d5c349018dec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
