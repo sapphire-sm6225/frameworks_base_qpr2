@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14c3dca3_572c9e1e",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-08T02:39:36Z",
+      "side": 1,
+      "message": "Moved from UnderlyingNetworkRecord",
+      "range": {
+        "startLine": 97,
+        "startChar": 0,
+        "endLine": 116,
+        "endChar": 5
+      },
+      "revId": "e09a4b2c19f83c7d3e426b8c21056c888adeef40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f46ef53_9c062663",
+        "filename": "tests/vcn/java/com/android/server/vcn/routeselection/NetworkPriorityClassifierTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 537,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-08T02:39:36Z",
+      "side": 1,
+      "message": "Moved from #getTestNetworkRecord",
+      "range": {
+        "startLine": 530,
+        "startChar": 0,
+        "endLine": 537,
+        "endChar": 50
+      },
+      "revId": "e09a4b2c19f83c7d3e426b8c21056c888adeef40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

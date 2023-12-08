@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "73b325f5_bf78a17a",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkRecord.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2023-12-08T02:39:36Z",
+      "side": 0,
+      "message": "Was only used in test. Not useful anymore with this CL",
+      "range": {
+        "startLine": 117,
+        "startChar": 26,
+        "endLine": 117,
+        "endChar": 52
+      },
+      "revId": "82eae7148477a47db1316e6cc3a4717cd2b73773",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
