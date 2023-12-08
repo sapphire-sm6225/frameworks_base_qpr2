@@ -74,6 +74,30 @@
       },
       "revId": "090155e821aa6c0cbed99c96c265f4ee55c73a7a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e0dc8c6_97439654",
+        "filename": "api/coverage/tools/extract_flagged_apis.proto",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1937565
+      },
+      "writtenOn": "2023-12-08T08:55:36Z",
+      "side": 1,
+      "message": "Yes.",
+      "parentUuid": "88302995_14994c03",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 38
+      },
+      "revId": "090155e821aa6c0cbed99c96c265f4ee55c73a7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
