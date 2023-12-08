@@ -3,6 +3,40 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "5782ff73_fcc095d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1408266
+      },
+      "writtenOn": "2023-12-08T08:52:57Z",
+      "side": 1,
+      "message": "Is it ok to make some of my teammates",
+      "revId": "090155e821aa6c0cbed99c96c265f4ee55c73a7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c4798fd_f498835c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1408266
+      },
+      "writtenOn": "2023-12-08T08:52:57Z",
+      "side": 1,
+      "message": "Input:\n\n// Signature format: 2.0\n\npackage android.package1 {\n\n  @FlaggedApi(\"flag1\") public final class Class1 {\n    ctor @FlaggedApi(\"flag1\") public Class1(@NonNull java.util.List\u003cjava.lang.String\u003e, @Nullable String);\n    method @FlaggedApi(\"flag1\") public int flaggedApi1();\n    method @FlaggedApi(\"flag1\") public int flaggedApi2();\n    method public void nonFlaggedApi(@NonNull android.os.Parcel, int);\n  }\n}\n\npackage android.package2 {\n  @FlaggedApi(\"flag2\") public final class Class2 {\n    method @FlaggedApi(\"flag2\") public static int sendto(@NonNull java.io.FileDescriptor, @NonNull byte[], int, int, int, @Nullable java.net.SocketAddress) throws android.system.ErrnoException, java.net.SocketException;\n    method @FlaggedApi(\"flag2\") public void newAPI(@NonNull android.os.Parcel, int);\n  }\n}\n\nOutput:\n\nflag_to_api {\n  key: \"flag1\"\n  value {\n    java_methods {\n      package_name: \"android.package1\"\n      class_name: \"Class1\"\n      method_name: \"flaggedApi1\"\n    }\n    java_methods {\n      package_name: \"android.package1\"\n      class_name: \"Class1\"\n      method_name: \"flaggedApi2\"\n    }\n  }\n}\nflag_to_api {\n  key: \"flag2\"\n  value {\n    java_methods {\n      package_name: \"android.package2\"\n      class_name: \"Class2\"\n      method_name: \"sendto\"\n      parameter_types: \"java.io.FileDescriptor\"\n      parameter_types: \"byte[]\"\n      parameter_types: \"int\"\n      parameter_types: \"int\"\n      parameter_types: \"int\"\n      parameter_types: \"java.net.SocketAddress\"\n    }\n    java_methods {\n      package_name: \"android.package2\"\n      class_name: \"Class2\"\n      method_name: \"newAPI\"\n      parameter_types: \"android.os.Parcel\"\n      parameter_types: \"int\"\n    }\n  }\n}",
+      "revId": "090155e821aa6c0cbed99c96c265f4ee55c73a7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "88302995_14994c03",
         "filename": "api/coverage/tools/extract_flagged_apis.proto",
         "patchSetId": 1
