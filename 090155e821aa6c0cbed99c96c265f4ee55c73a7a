@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "88302995_14994c03",
+        "filename": "api/coverage/tools/extract_flagged_apis.proto",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1408266
+      },
+      "writtenOn": "2023-12-08T08:47:26Z",
+      "side": 1,
+      "message": "These protos are not yet being used in prod. So renaming message and field should be ok?",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 38
+      },
+      "revId": "090155e821aa6c0cbed99c96c265f4ee55c73a7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
