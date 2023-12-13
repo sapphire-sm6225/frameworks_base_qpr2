@@ -274,6 +274,30 @@
       },
       "revId": "834d49ee8a6a060ac6c9a622a11a62b57b795a8b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c07dbf66_044b80bc",
+        "filename": "packages/SystemUI/src/com/android/systemui/statusbar/phone/PhoneStatusBarView.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2023-12-13T16:26:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "24774132_0a1ebcc4",
+      "range": {
+        "startLine": 299,
+        "startChar": 0,
+        "endLine": 299,
+        "endChar": 51
+      },
+      "revId": "834d49ee8a6a060ac6c9a622a11a62b57b795a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
