@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "09696522_454ddf17",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1787451
+      },
+      "writtenOn": "2023-12-13T23:53:46Z",
+      "side": 1,
+      "message": "Hz unit is not necessary, khz unit is enough.\nDemodulator has  the \"sweep\" mechanism, to detect the frequency range(from center frequency - offset to center frequency + offset).\nThe range of sweep is generally plus/minus hundreds khz order, e.g. 147khz.\nSo, we don\u0027t have to care the float value in khz, such 101.3khz.",
+      "revId": "df766d7b40578f0d53ecbae7dfe102c2a182ec55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7340186f_a13bd2d4",
