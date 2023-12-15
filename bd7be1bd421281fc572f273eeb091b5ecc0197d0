@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70dab220_e972520d",
+        "filename": "media/java/android/media/MediaRecorder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1298,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2023-12-15T03:18:59Z",
+      "side": 1,
+      "message": "Not sure whether conditional should be true here.  We don\u0027t specify it for AudioRecord()\n\nhttps://cs.android.com/android/platform/superproject/+/master:frameworks/base/media/java/android/media/AudioRecord.java;drc\u003ded242da52f975a1dd18671afb346b18853d729f2;l\u003d315",
+      "range": {
+        "startLine": 1298,
+        "startChar": 72,
+        "endLine": 1298,
+        "endChar": 92
+      },
+      "revId": "bd7be1bd421281fc572f273eeb091b5ecc0197d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
