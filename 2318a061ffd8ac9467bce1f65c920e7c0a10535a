@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b28e91f_104d3df6",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2023-12-15T22:03:53Z",
+      "side": 1,
+      "message": "Do we need one here, and one in each network evaluator? I\u0027m not sure i\u0027m clear as to why we need one in each underlying network evaluator (as opposed to maybe a \"isSelected\" boolean at most)\n\nOr since we already have the sorted list, why not just store the top UnderlyingNetworkEvaluator?",
+      "range": {
+        "startLine": 449,
+        "startChar": 0,
+        "endLine": 449,
+        "endChar": 35
+      },
+      "revId": "2318a061ffd8ac9467bce1f65c920e7c0a10535a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "15799f7a_f45e583e",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2023-12-15T22:03:53Z",
+      "side": 1,
+      "message": "Nit",
+      "range": {
+        "startLine": 79,
+        "startChar": 0,
+        "endLine": 79,
+        "endChar": 31
+      },
+      "revId": "2318a061ffd8ac9467bce1f65c920e7c0a10535a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
