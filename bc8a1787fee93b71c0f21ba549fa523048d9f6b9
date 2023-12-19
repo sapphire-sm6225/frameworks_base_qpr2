@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b964aee_cc601b25",
+        "filename": "services/core/java/com/android/server/trust/TrustManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 876,
+      "author": {
+        "id": 1884540
+      },
+      "writtenOn": "2023-12-19T16:32:23Z",
+      "side": 1,
+      "message": "Can we also ensure this check is generalised to all profiles with a unified challenge and consistent with that on line 1598?",
+      "range": {
+        "startLine": 876,
+        "startChar": 38,
+        "endLine": 876,
+        "endChar": 74
+      },
+      "revId": "bc8a1787fee93b71c0f21ba549fa523048d9f6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
