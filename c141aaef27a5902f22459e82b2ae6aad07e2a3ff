@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "27d6a431_40fe1431",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2023-12-21T22:14:23Z",
+      "side": 1,
+      "message": "Good question! Certainly worth testing: https://android-build.corp.google.com/builds/abtd/run/L49100030000957315",
+      "parentUuid": "f5023b4b_4e2d283f",
+      "range": {
+        "startLine": 207,
+        "startChar": 0,
+        "endLine": 207,
+        "endChar": 41
+      },
+      "revId": "c141aaef27a5902f22459e82b2ae6aad07e2a3ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "af0f79d5_a717fecf",
         "filename": "core/java/android/os/HwNoService.java",
         "patchSetId": 1
@@ -37,6 +61,30 @@
       "writtenOn": "2023-12-21T22:08:33Z",
       "side": 1,
       "message": "very nice - this is a pro Java programmer\u0027s move 😊",
+      "range": {
+        "startLine": 32,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 5
+      },
+      "revId": "c141aaef27a5902f22459e82b2ae6aad07e2a3ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ccb6cd49_45fbde37",
+        "filename": "core/java/android/os/HwNoService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2023-12-21T22:14:23Z",
+      "side": 1,
+      "message": "Yeah I\u0027m really good with Java. (honestly, we override it in the generated Java... I didn\u0027t know until just now that all java objects have `toString()`)",
+      "parentUuid": "af0f79d5_a717fecf",
       "range": {
         "startLine": 32,
         "startChar": 0,
@@ -60,6 +108,30 @@
       "writtenOn": "2023-12-21T22:08:33Z",
       "side": 1,
       "message": "are these calls all being shown for you?",
+      "range": {
+        "startLine": 60,
+        "startChar": 0,
+        "endLine": 60,
+        "endChar": 52
+      },
+      "revId": "c141aaef27a5902f22459e82b2ae6aad07e2a3ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e79e9c9_7706f630",
+        "filename": "core/java/android/os/HwNoService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2023-12-21T22:14:23Z",
+      "side": 1,
+      "message": "I\u0027ve only seen the getTransport logs, but I do see those logs, so the transactions are working.",
+      "parentUuid": "74ce8dff_6c029943",
       "range": {
         "startLine": 60,
         "startChar": 0,
