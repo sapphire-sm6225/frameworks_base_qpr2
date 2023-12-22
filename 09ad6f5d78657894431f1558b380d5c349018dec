@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "501fd000_f0e43570",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2065856
+      },
+      "writtenOn": "2023-12-22T19:23:00Z",
+      "side": 1,
+      "message": "abandoning this diff for now.",
+      "revId": "09ad6f5d78657894431f1558b380d5c349018dec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "93234dec_bef3caf8",
