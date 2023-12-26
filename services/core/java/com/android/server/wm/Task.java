@@ -4703,6 +4703,30 @@ class Task extends TaskFragment {
                 // PiP, we set final windowing mode on the ActivityRecord first and then on its
                 // Task when the exit PiP transition finishes. Meanwhile, the exit transition is
                 // always performed on its original task, reparent immediately in ActivityRecord
+<<<<<<< PATCH SET (819493 Fix the activity windowingmode error of exiting pip)
+                // breaks it.
+                if (topActivity.getLastParentBeforePip() != null) {
+                    // Do not reparent if the pinned task is in removal, indicated by the
+                    // force hidden flag.
+                    if (!isForceHidden()) {
+                        final Task lastParentBeforePip = topActivity.getLastParentBeforePip();
+                        if (lastParentBeforePip.isAttached()) {
+                            // Reset the activity windowing mode to match the parent.
+                            topActivity.getRequestedOverrideConfiguration()
+                                    .windowConfiguration.setWindowingMode(WINDOWING_MODE_UNDEFINED);
+                            topActivity.reparent(lastParentBeforePip,
+                                    lastParentBeforePip.getChildCount() /* top */,
+                                    "movePinnedActivityToOriginalTask");
+                            final DisplayContent dc = topActivity.getDisplayContent();
+                            if (dc != null && dc.isFixedRotationLaunchingApp(topActivity)) {
+                                // Expanding pip into new rotation, so create a rotation leash
+                                // until the display is rotated.
+                                topActivity.getOrCreateFixedRotationLeash(
+                                        topActivity.getPendingTransaction());
+                            }
+                            lastParentBeforePip.moveToFront("movePinnedActivityToOriginalTask");
+                        }
+=======
                 // breaks it. Do not reparent if the pinned task is in removal, indicated by the
                 // force hidden flag.
                 if (topActivity.getLastParentBeforePip() != null && !isForceHidden()
@@ -4721,6 +4745,7 @@ class Task extends TaskFragment {
                         // until the display is rotated.
                         topActivity.getOrCreateFixedRotationLeash(
                                 topActivity.getSyncTransaction());
+>>>>>>> BASE      (88913c Merge "Add owners to bugreport tests" into main)
                     }
                     lastParentBeforePip.moveToFront("movePinnedActivityToOriginalTask");
                 }
