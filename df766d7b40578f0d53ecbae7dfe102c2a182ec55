@@ -56,6 +56,30 @@
       },
       "revId": "df766d7b40578f0d53ecbae7dfe102c2a182ec55",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8751411e_e9ee0299",
+        "filename": "media/java/android/media/tv/TvContract.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2543,
+      "author": {
+        "id": 1101748
+      },
+      "writtenOn": "2023-12-28T01:23:21Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "7340186f_a13bd2d4",
+      "range": {
+        "startLine": 2541,
+        "startChar": 32,
+        "endLine": 2543,
+        "endChar": 27
+      },
+      "revId": "df766d7b40578f0d53ecbae7dfe102c2a182ec55",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
