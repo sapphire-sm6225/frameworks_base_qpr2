@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ddffe244_c323212c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1858130
+      },
+      "writtenOn": "2023-12-28T19:52:36Z",
+      "side": 1,
+      "message": "In general I\u0027m wary of creating an over-reliance on mocks (see https://testing.googleblog.com/2013/05/testing-on-toilet-dont-overuse-mocks.html). Are there any modifications you\u0027d make with that consideration?",
+      "revId": "10531da3d5634372e2ece5ce77348955472006c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
