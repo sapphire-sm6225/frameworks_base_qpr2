@@ -16,6 +16,29 @@
       "message": "Thanks for this! It looks good, but please add a test as well.",
       "revId": "16ecddd16ff2d7c0e82a9e7000dae507b59796b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8dbc1d93_03404751",
+        "filename": "core/java/android/text/SpannableStringBuilder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 508,
+      "author": {
+        "id": 1362035
+      },
+      "writtenOn": "2024-01-02T20:54:33Z",
+      "side": 1,
+      "message": "Is there more background of why we need to tolerate it when `tb \u003d\u003d null`? \n\nFrom the bug description it seems an input method is trying to call `InputConnedtion#commitText(null, newCursorPosition)`, which is a likely a mistake on the input method side. I think it\u0027s better fixing this issue from the input method versus changing this method.",
+      "range": {
+        "startLine": 508,
+        "startChar": 8,
+        "endLine": 508,
+        "endChar": 36
+      },
+      "revId": "16ecddd16ff2d7c0e82a9e7000dae507b59796b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
