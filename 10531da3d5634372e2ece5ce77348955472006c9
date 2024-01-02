@@ -16,6 +16,47 @@
       "message": "In general I\u0027m wary of creating an over-reliance on mocks (see https://testing.googleblog.com/2013/05/testing-on-toilet-dont-overuse-mocks.html). Are there any modifications you\u0027d make with that consideration?",
       "revId": "10531da3d5634372e2ece5ce77348955472006c9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc028457_b98dfb77",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1897666
+      },
+      "writtenOn": "2024-01-02T15:04:04Z",
+      "side": 1,
+      "message": "I think I\u0027m ok with the mocking given the file path is \"mockingservicestests\" although generally I tend to agree with you",
+      "parentUuid": "ddffe244_c323212c",
+      "revId": "10531da3d5634372e2ece5ce77348955472006c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f363804b_c0105019",
+        "filename": "services/tests/mockingservicestests/src/com/android/server/trust/TrustManagerServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1897666
+      },
+      "writtenOn": "2024-01-02T15:04:04Z",
+      "side": 1,
+      "message": "Can we split this test up into arrange act assert please?",
+      "range": {
+        "startLine": 316,
+        "startChar": 16,
+        "endLine": 316,
+        "endChar": 62
+      },
+      "revId": "10531da3d5634372e2ece5ce77348955472006c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
