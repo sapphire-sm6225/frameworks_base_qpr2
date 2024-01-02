@@ -63,6 +63,30 @@
       },
       "revId": "16ecddd16ff2d7c0e82a9e7000dae507b59796b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "514544ea_ebe9ee69",
+        "filename": "core/java/android/text/SpannableStringBuilder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 508,
+      "author": {
+        "id": 1362035
+      },
+      "writtenOn": "2024-01-02T22:36:18Z",
+      "side": 1,
+      "message": "Thanks for the heads up! I\u0027m not against allowing `null`. But I lean to handle it like `replace(start, end, \"\")` instead of simply ignoring the call. `InputConnection#commitText` states that it\u0027ll remove the composing text.\n```\nThis method removes the contents of the currently composing\ntext and replaces it with the passed CharSequence, and then\nmoves the cursor according to {@code newCursorPosition}.\n```\nbut this current implementation is not aligned with the stated behavior.\n\nOther than that, it\u0027s still super suspicious that the input method will call `InputConnection#commitText` with `null`. A clarification of the context and use cases will be helpful.",
+      "parentUuid": "371aaae2_efb19b40",
+      "range": {
+        "startLine": 508,
+        "startChar": 8,
+        "endLine": 508,
+        "endChar": 36
+      },
+      "revId": "16ecddd16ff2d7c0e82a9e7000dae507b59796b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
