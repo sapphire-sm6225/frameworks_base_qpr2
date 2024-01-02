@@ -39,6 +39,30 @@
       },
       "revId": "16ecddd16ff2d7c0e82a9e7000dae507b59796b7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "371aaae2_efb19b40",
+        "filename": "core/java/android/text/SpannableStringBuilder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 508,
+      "author": {
+        "id": 1894606
+      },
+      "writtenOn": "2024-01-02T21:10:21Z",
+      "side": 1,
+      "message": "Not taking a side on this, but just FYI the `Appendable` interface explicitly allows null `CharSequence` inputs: https://docs.oracle.com/javase/8/docs/api/java/lang/Appendable.html#append-java.lang.CharSequence-",
+      "parentUuid": "8dbc1d93_03404751",
+      "range": {
+        "startLine": 508,
+        "startChar": 8,
+        "endLine": 508,
+        "endChar": 36
+      },
+      "revId": "16ecddd16ff2d7c0e82a9e7000dae507b59796b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
