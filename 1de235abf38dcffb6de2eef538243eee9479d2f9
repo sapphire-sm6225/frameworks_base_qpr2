@@ -22,6 +22,30 @@
       },
       "revId": "1de235abf38dcffb6de2eef538243eee9479d2f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46cfb4be_e8d6fdd1",
+        "filename": "packages/overlays/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1307893
+      },
+      "writtenOn": "2024-01-03T03:45:54Z",
+      "side": 1,
+      "message": "According to the doc (go/bp-it)\n\n--------------\nPer this thread, retain or add a copyright header. Do not update the year if it already exists. Use the current year when adding a new copyright header, in case no copyright header is found in the Android.mk file.",
+      "parentUuid": "72ce9e2a_2d6405f1",
+      "range": {
+        "startLine": 1,
+        "startChar": 17,
+        "endLine": 1,
+        "endChar": 21
+      },
+      "revId": "1de235abf38dcffb6de2eef538243eee9479d2f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
