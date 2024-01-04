@@ -22,6 +22,30 @@
       },
       "revId": "bc8a1787fee93b71c0f21ba549fa523048d9f6b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "96f8a38f_c409cc38",
+        "filename": "services/core/java/com/android/server/trust/TrustManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 876,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-01-04T18:44:09Z",
+      "side": 1,
+      "message": "I agree that that needs to be fixed, but it\u0027s not related to this CL.  I\u0027ll work on a separate CL that fixes that.",
+      "parentUuid": "1b964aee_cc601b25",
+      "range": {
+        "startLine": 876,
+        "startChar": 38,
+        "endLine": 876,
+        "endChar": 74
+      },
+      "revId": "bc8a1787fee93b71c0f21ba549fa523048d9f6b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
