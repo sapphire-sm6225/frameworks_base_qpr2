@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "39751d15_61357d30",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-01-04T22:36:26Z",
+      "side": 1,
+      "message": "I don\u0027t have any good ideas for how to rely on mocks less for this test, sorry!  We could theoretically mock out underlying services like LockSettingsService instead of helper classes like LockPatternUtils, but that doesn\u0027t seem to work very well here.  And using the device\u0027s real services is wrong, since this test is testing a mock service.",
+      "parentUuid": "cc028457_b98dfb77",
+      "revId": "10531da3d5634372e2ece5ce77348955472006c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f363804b_c0105019",
@@ -49,6 +67,30 @@
       "writtenOn": "2024-01-02T15:04:04Z",
       "side": 1,
       "message": "Can we split this test up into arrange act assert please?",
+      "range": {
+        "startLine": 316,
+        "startChar": 16,
+        "endLine": 316,
+        "endChar": 62
+      },
+      "revId": "10531da3d5634372e2ece5ce77348955472006c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "812873cb_309a06eb",
+        "filename": "services/tests/mockingservicestests/src/com/android/server/trust/TrustManagerServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-01-04T22:36:26Z",
+      "side": 1,
+      "message": "Isn\u0027t that what it does already?  The test registers a trust listener, tells TrustManagerService that the enabled trust agents have changed, and then asserts that the trust listener was told that the enabled trust agents have changed.",
+      "parentUuid": "f363804b_c0105019",
       "range": {
         "startLine": 316,
         "startChar": 16,
