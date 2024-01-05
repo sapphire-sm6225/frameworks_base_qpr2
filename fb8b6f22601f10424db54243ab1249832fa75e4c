@@ -16,6 +16,29 @@
       "message": "hi.In view of this problem, we have revised it again, please help to check and give suggestions, thank you",
       "revId": "fb8b6f22601f10424db54243ab1249832fa75e4c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16f03ddb_e058abac",
+        "filename": "core/java/android/inputmethodservice/RemoteInputConnection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2024-01-05T16:15:39Z",
+      "side": 1,
+      "message": "Move this check to `frameworks/base/core/java/com/android/internal/inputmethod/RemoteInputConnectionImpl.java` as we did in https://android.googlesource.com/platform/frameworks/base/+/8821afef81ad0e09d77805dadea5b03725785bca%5E%21/#F2.",
+      "range": {
+        "startLine": 286,
+        "startChar": 0,
+        "endLine": 288,
+        "endChar": 9
+      },
+      "revId": "fb8b6f22601f10424db54243ab1249832fa75e4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
