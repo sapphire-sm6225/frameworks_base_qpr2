@@ -99,6 +99,30 @@
       },
       "revId": "10531da3d5634372e2ece5ce77348955472006c9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3567a3b6_9f902eea",
+        "filename": "services/tests/mockingservicestests/src/com/android/server/trust/TrustManagerServiceTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-01-05T19:11:46Z",
+      "side": 1,
+      "message": "Marking this as resolved.  If you can clarify your suggestion later, I can address it in a follow-up CL.  But the test seems good as-is to me.",
+      "parentUuid": "812873cb_309a06eb",
+      "range": {
+        "startLine": 316,
+        "startChar": 16,
+        "endLine": 316,
+        "endChar": 62
+      },
+      "revId": "10531da3d5634372e2ece5ce77348955472006c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
