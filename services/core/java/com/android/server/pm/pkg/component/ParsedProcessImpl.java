@@ -53,6 +53,8 @@ public class ParsedProcessImpl implements ParsedProcess, Parcelable {
     private int gwpAsanMode = ApplicationInfo.GWP_ASAN_DEFAULT;
     @ApplicationInfo.MemtagMode
     private int memtagMode = ApplicationInfo.MEMTAG_DEFAULT;
+    @ApplicationInfo.MemtagStack
+    private int memtagStack = ApplicationInfo.MEMTAGSTACK_DEFAULT;
     @ApplicationInfo.NativeHeapZeroInitialized
     private int nativeHeapZeroInitialized = ApplicationInfo.ZEROINIT_DEFAULT;
 
@@ -66,6 +68,7 @@ public class ParsedProcessImpl implements ParsedProcess, Parcelable {
         deniedPermissions = new ArraySet<>(other.getDeniedPermissions());
         gwpAsanMode = other.getGwpAsanMode();
         memtagMode = other.getMemtagMode();
+        memtagStack = other.getMemtagStack();
         nativeHeapZeroInitialized = other.getNativeHeapZeroInitialized();
     }
 
@@ -73,6 +76,7 @@ public class ParsedProcessImpl implements ParsedProcess, Parcelable {
         deniedPermissions = CollectionUtils.addAll(deniedPermissions, other.getDeniedPermissions());
         gwpAsanMode = other.getGwpAsanMode();
         memtagMode = other.getMemtagMode();
+        memtagStack = other.getMemtagStack();
         nativeHeapZeroInitialized = other.getNativeHeapZeroInitialized();
 
         final ArrayMap<String, String> oacn = other.getAppClassNamesByPackage();
@@ -99,7 +103,7 @@ public class ParsedProcessImpl implements ParsedProcess, Parcelable {
     // CHECKSTYLE:OFF Generated code
     //
     // To regenerate run:
-    // $ codegen $ANDROID_BUILD_TOP/frameworks/base/core/java/android/content/pm/parsing/component/ParsedProcessImpl.java
+    // $ codegen $ANDROID_BUILD_TOP/frameworks/base/services/core/java/com/android/server/pm/pkg/component/ParsedProcessImpl.java
     //
     // To exclude the generated code from IntelliJ auto-formatting enable (one-time):
     //   Settings > Editor > Code Style > Formatter Control
@@ -117,6 +121,7 @@ public class ParsedProcessImpl implements ParsedProcess, Parcelable {
             @NonNull Set<String> deniedPermissions,
             @ApplicationInfo.GwpAsanMode int gwpAsanMode,
             @ApplicationInfo.MemtagMode int memtagMode,
+            @ApplicationInfo.MemtagStack int memtagStack,
             @ApplicationInfo.NativeHeapZeroInitialized int nativeHeapZeroInitialized) {
         this.name = name;
         com.android.internal.util.AnnotationValidations.validate(
@@ -133,6 +138,9 @@ public class ParsedProcessImpl implements ParsedProcess, Parcelable {
         this.memtagMode = memtagMode;
         com.android.internal.util.AnnotationValidations.validate(
                 ApplicationInfo.MemtagMode.class, null, memtagMode);
+        this.memtagStack = memtagStack;
+        com.android.internal.util.AnnotationValidations.validate(
+                ApplicationInfo.MemtagStack.class, null, memtagStack);
         this.nativeHeapZeroInitialized = nativeHeapZeroInitialized;
         com.android.internal.util.AnnotationValidations.validate(
                 ApplicationInfo.NativeHeapZeroInitialized.class, null, nativeHeapZeroInitialized);
@@ -166,6 +174,11 @@ public class ParsedProcessImpl implements ParsedProcess, Parcelable {
     @DataClass.Generated.Member
     public @ApplicationInfo.MemtagMode int getMemtagMode() {
         return memtagMode;
+    }
+
+    @DataClass.Generated.Member
+    public @ApplicationInfo.MemtagStack int getMemtagStack() {
+        return memtagStack;
     }
 
     @DataClass.Generated.Member
@@ -217,6 +230,14 @@ public class ParsedProcessImpl implements ParsedProcess, Parcelable {
     }
 
     @DataClass.Generated.Member
+    public @NonNull ParsedProcessImpl setMemtagStack(@ApplicationInfo.MemtagStack int value) {
+        memtagStack = value;
+        com.android.internal.util.AnnotationValidations.validate(
+                ApplicationInfo.MemtagStack.class, null, memtagStack);
+        return this;
+    }
+
+    @DataClass.Generated.Member
     public @NonNull ParsedProcessImpl setNativeHeapZeroInitialized(@ApplicationInfo.NativeHeapZeroInitialized int value) {
         nativeHeapZeroInitialized = value;
         com.android.internal.util.AnnotationValidations.validate(
@@ -246,6 +267,7 @@ public class ParsedProcessImpl implements ParsedProcess, Parcelable {
         sParcellingForDeniedPermissions.parcel(deniedPermissions, dest, flags);
         dest.writeInt(gwpAsanMode);
         dest.writeInt(memtagMode);
+        dest.writeInt(memtagStack);
         dest.writeInt(nativeHeapZeroInitialized);
     }
 
@@ -266,6 +288,7 @@ public class ParsedProcessImpl implements ParsedProcess, Parcelable {
         Set<String> _deniedPermissions = sParcellingForDeniedPermissions.unparcel(in);
         int _gwpAsanMode = in.readInt();
         int _memtagMode = in.readInt();
+        int _memtagStack = in.readInt();
         int _nativeHeapZeroInitialized = in.readInt();
 
         this.name = _name;
@@ -283,6 +306,9 @@ public class ParsedProcessImpl implements ParsedProcess, Parcelable {
         this.memtagMode = _memtagMode;
         com.android.internal.util.AnnotationValidations.validate(
                 ApplicationInfo.MemtagMode.class, null, memtagMode);
+        this.memtagStack = _memtagStack;
+        com.android.internal.util.AnnotationValidations.validate(
+                ApplicationInfo.MemtagStack.class, null, memtagStack);
         this.nativeHeapZeroInitialized = _nativeHeapZeroInitialized;
         com.android.internal.util.AnnotationValidations.validate(
                 ApplicationInfo.NativeHeapZeroInitialized.class, null, nativeHeapZeroInitialized);
@@ -305,10 +331,10 @@ public class ParsedProcessImpl implements ParsedProcess, Parcelable {
     };
 
     @DataClass.Generated(
-            time = 1641431953775L,
+            time = 1704494824016L,
             codegenVersion = "1.0.23",
-            sourceFile = "frameworks/base/core/java/android/content/pm/parsing/component/ParsedProcessImpl.java",
-            inputSignatures = "private @android.annotation.NonNull java.lang.String name\nprivate @android.annotation.NonNull android.util.ArrayMap<java.lang.String,java.lang.String> appClassNamesByPackage\nprivate @android.annotation.NonNull @com.android.internal.util.DataClass.ParcelWith(com.android.internal.util.Parcelling.BuiltIn.ForInternedStringSet.class) java.util.Set<java.lang.String> deniedPermissions\nprivate @android.content.pm.ApplicationInfo.GwpAsanMode int gwpAsanMode\nprivate @android.content.pm.ApplicationInfo.MemtagMode int memtagMode\nprivate @android.content.pm.ApplicationInfo.NativeHeapZeroInitialized int nativeHeapZeroInitialized\npublic  void addStateFrom(android.content.pm.parsing.component.ParsedProcess)\npublic  void putAppClassNameForPackage(java.lang.String,java.lang.String)\nclass ParsedProcessImpl extends java.lang.Object implements [android.content.pm.parsing.component.ParsedProcess, android.os.Parcelable]\n@com.android.internal.util.DataClass(genGetters=true, genSetters=true, genParcelable=true, genAidl=false, genBuilder=false)")
+            sourceFile = "frameworks/base/services/core/java/com/android/server/pm/pkg/component/ParsedProcessImpl.java",
+            inputSignatures = "private @android.annotation.NonNull java.lang.String name\nprivate @android.annotation.NonNull android.util.ArrayMap<java.lang.String,java.lang.String> appClassNamesByPackage\nprivate @android.annotation.NonNull @com.android.internal.util.DataClass.ParcelWith(com.android.internal.util.Parcelling.BuiltIn.ForInternedStringSet.class) java.util.Set<java.lang.String> deniedPermissions\nprivate @android.content.pm.ApplicationInfo.GwpAsanMode int gwpAsanMode\nprivate @android.content.pm.ApplicationInfo.MemtagMode int memtagMode\nprivate @android.content.pm.ApplicationInfo.MemtagStack int memtagStack\nprivate @android.content.pm.ApplicationInfo.NativeHeapZeroInitialized int nativeHeapZeroInitialized\npublic  void addStateFrom(com.android.server.pm.pkg.component.ParsedProcess)\npublic  void putAppClassNameForPackage(java.lang.String,java.lang.String)\nclass ParsedProcessImpl extends java.lang.Object implements [com.android.server.pm.pkg.component.ParsedProcess, android.os.Parcelable]\n@com.android.internal.util.DataClass(genGetters=true, genSetters=true, genParcelable=true, genAidl=false, genBuilder=false)")
     @Deprecated
     private void __metadata() {}
 

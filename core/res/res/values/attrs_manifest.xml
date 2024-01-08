@@ -1793,6 +1793,9 @@
        <enum name="sync" value="2" />
     </attr>
 
+    <!-- Map thread stacks for use with MTE. -->
+    <attr name="memtagStack" format="boolean"/>
+
     <!-- Attribution tag to be used for permission sub-attribution if a
       permission is checked in  {@link android.content.Context#sendBroadcast(Intent, String)}.
       Multiple tags can be specified separated by '|'.
@@ -2102,6 +2105,8 @@
         <attr name="gwpAsanMode" />
 
         <attr name="memtagMode" />
+
+        <attr name="memtagStack" />
 
         <!-- If {@code true} enables automatic zero initialization of all native heap
              allocations. -->
@@ -2764,6 +2769,7 @@
         <attr name="name" />
         <attr name="gwpAsanMode" />
         <attr name="memtagMode" />
+        <attr name="memtagStack" />
         <attr name="nativeHeapZeroInitialized" />
     </declare-styleable>
 

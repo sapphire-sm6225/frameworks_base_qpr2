@@ -19,6 +19,7 @@ package android.content.pm;
 import static android.os.Build.VERSION_CODES.DONUT;
 
 import android.Manifest;
+import android.annotation.FlaggedApi;
 import android.annotation.IntDef;
 import android.annotation.NonNull;
 import android.annotation.Nullable;
@@ -27,6 +28,7 @@ import android.annotation.SystemApi;
 import android.annotation.TestApi;
 import android.compat.annotation.UnsupportedAppUsage;
 import android.content.Context;
+import android.content.pm.Flags;
 import android.content.pm.PackageManager.NameNotFoundException;
 import android.content.res.Resources;
 import android.graphics.drawable.Drawable;
@@ -1496,6 +1498,41 @@ public class ApplicationInfo extends PackageItemInfo implements Parcelable {
     private @MemtagMode int memtagMode = MEMTAG_DEFAULT;
 
     /**
+     * Default (unspecified) setting of memtagStack.
+     */
+    @FlaggedApi(Flags.FLAG_MEMTAG_STACK_MANIFEST_FLAG)
+    public static final int MEMTAGSTACK_DEFAULT = -1;
+
+    /**
+     * Signal that stack tagging is not used.
+     */
+    @FlaggedApi(Flags.FLAG_MEMTAG_STACK_MANIFEST_FLAG)
+    public static final int MEMTAGSTACK_DISABLED = 0;
+
+    /**
+     * Signal that stack tagging is used.
+     */
+    @FlaggedApi(Flags.FLAG_MEMTAG_STACK_MANIFEST_FLAG)
+    public static final int MEMTAGSTACK_ENABLED = 1;
+
+    /**
+     * @hide
+     */
+    @IntDef(prefix = {"MEMTAGSTACK_"}, value = {
+            MEMTAGSTACK_DEFAULT,
+            MEMTAGSTACK_DISABLED,
+            MEMTAGSTACK_ENABLED,
+    })
+    @Retention(RetentionPolicy.SOURCE)
+    @FlaggedApi(Flags.FLAG_MEMTAG_STACK_MANIFEST_FLAG)
+    public @interface MemtagStack {}
+
+    /**
+     * Enable automatic zero-initialization of native heap memory allocations.
+     */
+    private @MemtagStack int memtagStack = MEMTAGSTACK_DEFAULT;
+
+    /**
      * Default (unspecified) setting of nativeHeapZeroInitialized.
      */
     public static final int ZEROINIT_DEFAULT = -1;
@@ -1716,6 +1753,9 @@ public class ApplicationInfo extends PackageItemInfo implements Parcelable {
             }
             if (memtagMode != MEMTAG_DEFAULT) {
                 pw.println(prefix + "memtagMode=" + memtagMode);
+            }
+            if (memtagStack != MEMTAGSTACK_DEFAULT) {
+                pw.println(prefix + "memtagStack=" + memtagStack);
             }
             if (nativeHeapZeroInitialized != ZEROINIT_DEFAULT) {
                 pw.println(prefix + "nativeHeapZeroInitialized=" + nativeHeapZeroInitialized);
@@ -1967,6 +2007,7 @@ public class ApplicationInfo extends PackageItemInfo implements Parcelable {
         zygotePreloadName = orig.zygotePreloadName;
         gwpAsanMode = orig.gwpAsanMode;
         memtagMode = orig.memtagMode;
+        memtagStack = orig.memtagStack;
         nativeHeapZeroInitialized = orig.nativeHeapZeroInitialized;
         requestRawExternalStorageAccess = orig.requestRawExternalStorageAccess;
         localeConfigRes = orig.localeConfigRes;
@@ -2059,6 +2100,7 @@ public class ApplicationInfo extends PackageItemInfo implements Parcelable {
         dest.writeString8(zygotePreloadName);
         dest.writeInt(gwpAsanMode);
         dest.writeInt(memtagMode);
+        dest.writeInt(memtagStack);
         dest.writeInt(nativeHeapZeroInitialized);
         sForBoolean.parcel(requestRawExternalStorageAccess, dest, parcelableFlags);
         dest.writeLong(createTimestamp);
@@ -2159,6 +2201,7 @@ public class ApplicationInfo extends PackageItemInfo implements Parcelable {
         zygotePreloadName = source.readString8();
         gwpAsanMode = source.readInt();
         memtagMode = source.readInt();
+        memtagStack = source.readInt();
         nativeHeapZeroInitialized = source.readInt();
         requestRawExternalStorageAccess = sForBoolean.unparcel(source);
         createTimestamp = source.readLong();
@@ -2668,6 +2711,7 @@ public class ApplicationInfo extends PackageItemInfo implements Parcelable {
     /** {@hide} */ public void setSplitResourcePaths(String[] splitResourcePaths) { splitPublicSourceDirs = splitResourcePaths; }
     /** {@hide} */ public void setGwpAsanMode(@GwpAsanMode int value) { gwpAsanMode = value; }
     /** {@hide} */ public void setMemtagMode(@MemtagMode int value) { memtagMode = value; }
+    /** {@hide} */ public void setMemtagStack(@MemtagStack int value) { memtagStack = value; }
     /** {@hide} */ public void setNativeHeapZeroInitialized(@NativeHeapZeroInitialized int value) {
         nativeHeapZeroInitialized = value;
     }
@@ -2709,6 +2753,12 @@ public class ApplicationInfo extends PackageItemInfo implements Parcelable {
     @MemtagMode
     public int getMemtagMode() {
         return memtagMode;
+    }
+
+    @MemtagStack
+    @FlaggedApi(Flags.FLAG_MEMTAG_STACK_MANIFEST_FLAG)
+    public int getMemtagStack() {
+      return memtagStack;
     }
 
     /**

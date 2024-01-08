@@ -384,6 +384,8 @@ public class PackageImpl implements ParsedPackage, AndroidPackageInternal,
     private int gwpAsanMode;
     @ApplicationInfo.MemtagMode
     private int memtagMode;
+    @ApplicationInfo.MemtagStack
+    private int memtagStack = ApplicationInfo.MEMTAGSTACK_DEFAULT;
     @ApplicationInfo.NativeHeapZeroInitialized
     private int nativeHeapZeroInitialized;
     @Nullable
@@ -1040,6 +1042,12 @@ public class PackageImpl implements ParsedPackage, AndroidPackageInternal,
     @Override
     public int getMemtagMode() {
         return memtagMode;
+    }
+
+    @ApplicationInfo.MemtagStack
+    @Override
+    public int getMemtagStack() {
+        return memtagStack;
     }
 
     @Nullable
@@ -2113,6 +2121,12 @@ public class PackageImpl implements ParsedPackage, AndroidPackageInternal,
     }
 
     @Override
+    public PackageImpl setMemtagStack(@ApplicationInfo.MemtagStack int value) {
+        memtagStack = value;
+        return this;
+    }
+
+    @Override
     public PackageImpl setMetaData(@Nullable Bundle value) {
         metaData = value;
         return this;
@@ -2604,6 +2618,7 @@ public class PackageImpl implements ParsedPackage, AndroidPackageInternal,
         appInfo.zygotePreloadName = zygotePreloadName;
         appInfo.setGwpAsanMode(gwpAsanMode);
         appInfo.setMemtagMode(memtagMode);
+        appInfo.setMemtagStack(memtagStack);
         appInfo.setNativeHeapZeroInitialized(nativeHeapZeroInitialized);
         appInfo.setRequestRawExternalStorageAccess(requestRawExternalStorageAccess);
         appInfo.setBaseCodePath(mBaseApkPath);
@@ -3349,6 +3364,7 @@ public class PackageImpl implements ParsedPackage, AndroidPackageInternal,
         this.minExtensionVersions = in.readSparseIntArray();
         this.mProperties = in.readHashMap(boot);
         this.memtagMode = in.readInt();
+        this.memtagStack = in.readInt();
         this.nativeHeapZeroInitialized = in.readInt();
         this.requestRawExternalStorageAccess = sForBoolean.unparcel(in);
         this.mLocaleConfigRes = in.readInt();

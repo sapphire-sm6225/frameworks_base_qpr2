@@ -846,6 +846,15 @@ public interface AndroidPackage {
     int getMemtagMode();
 
     /**
+     * @see ApplicationInfo#getMemtagStack()
+     * @see R.styleable#AndroidManifestApplication_memtagStack
+     * @hide
+     */
+    @ApplicationInfo.MemtagStack
+    int getMemtagStack();
+
+
+    /**
      * TODO(b/135203078): Make all the Bundles immutable (and non-null by shared empty reference?)
      * @see R.styleable#AndroidManifestMetaData
      * @hide

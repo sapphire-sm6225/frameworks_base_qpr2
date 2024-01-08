@@ -476,6 +476,9 @@ class ProcessRecord implements WindowProcessListener {
             if (processInfo.memtagMode != ApplicationInfo.MEMTAG_DEFAULT) {
                 pw.print(prefix); pw.println("  memtagMode=" + processInfo.memtagMode);
             }
+            if (processInfo.memtagStack != ApplicationInfo.MEMTAGSTACK_DEFAULT) {
+                pw.print(prefix); pw.println("  memtagStack=" + processInfo.memtagStack);
+            }
         }
         pw.print(prefix); pw.print("mRequiredAbi="); pw.print(mRequiredAbi);
         pw.print(" instructionSet="); pw.println(mInstructionSet);

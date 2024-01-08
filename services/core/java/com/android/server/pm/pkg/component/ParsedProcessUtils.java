@@ -105,6 +105,12 @@ public class ParsedProcessUtils {
             proc.putAppClassNameForPackage(packageName, className);
             proc.setGwpAsanMode(sa.getInt(R.styleable.AndroidManifestProcess_gwpAsanMode, -1));
             proc.setMemtagMode(sa.getInt(R.styleable.AndroidManifestProcess_memtagMode, -1));
+            if (sa.hasValue(R.styleable.AndroidManifestProcess_memtagStack)) {
+                final boolean v = sa.getBoolean(
+                        R.styleable.AndroidManifestProcess_memtagStack, false);
+                proc.setMemtagStack(
+                        v ? ApplicationInfo.MEMTAGSTACK_ENABLED : ApplicationInfo.MEMTAGSTACK_DISABLED);
+            }
             if (sa.hasValue(R.styleable.AndroidManifestProcess_nativeHeapZeroInitialized)) {
                 final boolean v = sa.getBoolean(
                         R.styleable.AndroidManifestProcess_nativeHeapZeroInitialized, false);

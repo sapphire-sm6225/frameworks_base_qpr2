@@ -274,6 +274,8 @@ public interface ParsingPackage {
 
     ParsingPackage setMemtagMode(@ApplicationInfo.MemtagMode int memtagMode);
 
+    ParsingPackage setMemtagStack(@ApplicationInfo.MemtagStack int memtagStack);
+
     ParsingPackage setNativeHeapZeroInitialized(
             @ApplicationInfo.NativeHeapZeroInitialized int nativeHeapZeroInitialized);
 

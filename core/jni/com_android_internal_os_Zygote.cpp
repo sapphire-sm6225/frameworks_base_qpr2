@@ -96,6 +96,7 @@
 
 #if defined(__BIONIC__)
 extern "C" void android_reset_stack_guards();
+extern "C" void __pthread_internal_remap_stack_with_mte() __attribute__((weak));
 #endif
 
 namespace {
@@ -357,6 +358,7 @@ enum RuntimeFlags : uint32_t {
     NATIVE_HEAP_ZERO_INIT_ENABLED = 1 << 23,
     PROFILEABLE = 1 << 24,
     DEBUG_ENABLE_PTRACE = 1 << 25,
+    MEMTAGSTACK = 1 << 26,
 };
 
 enum UnsolicitedZygoteMessageTypes : uint32_t {
@@ -1913,6 +1915,16 @@ static void SpecializeCommon(JNIEnv* env, uid_t uid, gid_t gid, jintArray gids, 
     }
     mallopt(M_BIONIC_SET_HEAP_TAGGING_LEVEL, heap_tagging_level);
 
+    // Set process properties to enable debugging if required.
+    if ((runtime_flags & RuntimeFlags::MEMTAGSTACK) != 0) {
+        if (__pthread_internal_remap_stack_with_mte &&
+            (heap_tagging_level == M_HEAP_TAGGING_LEVEL_ASYNC ||
+             heap_tagging_level == M_HEAP_TAGGING_LEVEL_SYNC)) {
+          __pthread_internal_remap_stack_with_mte();
+        }
+        // Don't pass unknown flag to the ART runtime.
+        runtime_flags &= ~RuntimeFlags::MEMTAGSTACK;
+    }
     // Now that we've used the flag, clear it so that we don't pass unknown flags to the ART
     // runtime.
     runtime_flags &= ~RuntimeFlags::MEMORY_TAG_LEVEL_MASK;

@@ -17,6 +17,7 @@
 package com.android.internal.os;
 
 import static android.system.OsConstants.O_CLOEXEC;
+import static android.content.pm.Flags.memtagStackManifestFlag;
 
 import android.annotation.NonNull;
 import android.annotation.Nullable;
@@ -200,6 +201,9 @@ public final class Zygote {
      * the persist.debug.ptrace.enabled property is set.
      */
     public static final int DEBUG_ENABLE_PTRACE = 1 << 25;
+
+    /** Enable automatic zero-initialization of native heap memory allocations. */
+    public static final int MEMTAGSTACK_ENABLED = 1 << 26;
 
     /** No external storage should be mounted. */
     public static final int MOUNT_EXTERNAL_NONE = IVold.REMOUNT_MODE_NONE;
@@ -1265,6 +1269,10 @@ public final class Zygote {
     @ChangeId @Disabled
     private static final long NATIVE_HEAP_ZERO_INIT = 178038272; // This is a bug id.
 
+    /** Enable memtag stack. */
+    @ChangeId @Disabled
+    private static final long NATIVE_MEMTAGSTACK = 318749472; // This is a bug id.
+
     /**
      * Enable sampled memory bug detection in the app.
      *
@@ -1431,6 +1439,30 @@ public final class Zygote {
         return false;
     }
 
+    private static boolean enableMemtagStack(
+            @NonNull ApplicationInfo info,
+            @Nullable ProcessInfo processInfo,
+            @Nullable IPlatformCompat platformCompat) {
+        if (!memtagStackManifestFlag()) {
+          return false;
+        }
+        // Look at the process attribute first.
+        if (processInfo != null
+                && processInfo.memtagStack != ApplicationInfo.MEMTAGSTACK_DEFAULT) {
+            return processInfo.memtagStack == ApplicationInfo.MEMTAGSTACK_ENABLED;
+        }
+        // Then at the application attribute.
+        if (info.getMemtagStack() != ApplicationInfo.MEMTAGSTACK_DEFAULT) {
+            return info.getMemtagStack() == ApplicationInfo.MEMTAGSTACK_ENABLED;
+        }
+        // Compat feature last.
+        if (isCompatChangeEnabled(NATIVE_MEMTAGSTACK, info, platformCompat, 0)) {
+            return true;
+        }
+        return false;
+    }
+
+
     /**
      * Returns Zygote runtimeFlags for memory safety features (MTE, GWP-ASan, nativeHeadZeroInit)
      * for a given app.
@@ -1456,6 +1488,9 @@ public final class Zygote {
         }
         if (enableNativeHeapZeroInit(info, processInfo, platformCompat)) {
             runtimeFlags |= NATIVE_HEAP_ZERO_INIT_ENABLED;
+        }
+        if (enableMemtagStack(info, processInfo, platformCompat)) {
+            runtimeFlags |= MEMTAGSTACK_ENABLED;
         }
         return runtimeFlags;
     }

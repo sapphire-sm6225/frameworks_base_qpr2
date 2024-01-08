@@ -2039,6 +2039,12 @@ public class ParsingPackageUtils {
 
             pkg.setGwpAsanMode(sa.getInt(R.styleable.AndroidManifestApplication_gwpAsanMode, -1));
             pkg.setMemtagMode(sa.getInt(R.styleable.AndroidManifestApplication_memtagMode, -1));
+            if (sa.hasValue(R.styleable.AndroidManifestApplication_memtagStack)) {
+                final boolean v = sa.getBoolean(
+                        R.styleable.AndroidManifestApplication_memtagStack, false);
+                pkg.setMemtagStack(
+                        v ? ApplicationInfo.MEMTAGSTACK_ENABLED : ApplicationInfo.MEMTAGSTACK_DISABLED);
+            }
             if (sa.hasValue(R.styleable.AndroidManifestApplication_nativeHeapZeroInitialized)) {
                 final boolean v = sa.getBoolean(
                         R.styleable.AndroidManifestApplication_nativeHeapZeroInitialized, false);

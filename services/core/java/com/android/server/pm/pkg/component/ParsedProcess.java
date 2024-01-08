@@ -36,6 +36,9 @@ public interface ParsedProcess {
     @ApplicationInfo.MemtagMode
     int getMemtagMode();
 
+    @ApplicationInfo.MemtagStack
+    int getMemtagStack();
+
     @NonNull
     String getName();
 

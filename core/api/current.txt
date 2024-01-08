@@ -11775,6 +11775,7 @@ package android.content.pm {
     method public int getGwpAsanMode();
     method @NonNull public java.util.Set<java.lang.String> getKnownActivityEmbeddingCerts();
     method public int getMemtagMode();
+    method @FlaggedApi("android.content.pm.memtag_stack_manifest_flag") public int getMemtagStack();
     method public int getNativeHeapZeroInitialized();
     method public int getRequestRawExternalStorageAccess();
     method public boolean isProfileable();
@@ -11828,6 +11829,9 @@ package android.content.pm {
     field public static final int GWP_ASAN_ALWAYS = 1; // 0x1
     field public static final int GWP_ASAN_DEFAULT = -1; // 0xffffffff
     field public static final int GWP_ASAN_NEVER = 0; // 0x0
+    field @FlaggedApi("android.content.pm.memtag_stack_manifest_flag") public static final int MEMTAGSTACK_DEFAULT = -1; // 0xffffffff
+    field @FlaggedApi("android.content.pm.memtag_stack_manifest_flag") public static final int MEMTAGSTACK_DISABLED = 0; // 0x0
+    field @FlaggedApi("android.content.pm.memtag_stack_manifest_flag") public static final int MEMTAGSTACK_ENABLED = 1; // 0x1
     field public static final int MEMTAG_ASYNC = 1; // 0x1
     field public static final int MEMTAG_DEFAULT = -1; // 0xffffffff
     field public static final int MEMTAG_OFF = 0; // 0x0
