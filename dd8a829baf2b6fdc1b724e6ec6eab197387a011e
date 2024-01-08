@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "35bd6fde_d7462430",
+        "filename": "services/core/java/com/android/server/vcn/VcnGatewayConnection.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 918,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-01-08T21:18:32Z",
+      "side": 1,
+      "message": "The capabilities or the link properties might have changed and then we still want to update the the VcnNetworkAgent",
+      "parentUuid": "6be92681_4af11f6f",
+      "range": {
+        "startLine": 918,
+        "startChar": 0,
+        "endLine": 918,
+        "endChar": 54
+      },
+      "revId": "dd8a829baf2b6fdc1b724e6ec6eab197387a011e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fd3e3d86_4180f41e",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-01-03T23:35:27Z",
       "side": 1,
       "message": "If the evaluator is for a single network, why does it need to store the templates?",
+      "range": {
+        "startLine": 47,
+        "startChar": 0,
+        "endLine": 47,
+        "endChar": 89
+      },
+      "revId": "dd8a829baf2b6fdc1b724e6ec6eab197387a011e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "42b30ab7_077b24f5",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-01-08T21:18:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fd3e3d86_4180f41e",
       "range": {
         "startLine": 47,
         "startChar": 0,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "adede4f3_be2292fc",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-01-08T21:18:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f74697c_b95edd35",
+      "range": {
+        "startLine": 48,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 71
+      },
+      "revId": "dd8a829baf2b6fdc1b724e6ec6eab197387a011e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1bb9ea75_19d77934",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "eb5d3d41_71e8dc73",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-01-08T21:18:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1bb9ea75_19d77934",
+      "range": {
+        "startLine": 74,
+        "startChar": 17,
+        "endLine": 74,
+        "endChar": 36
+      },
+      "revId": "dd8a829baf2b6fdc1b724e6ec6eab197387a011e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6be7c1b8_c8b579f7",
@@ -106,6 +202,30 @@
       "writtenOn": "2024-01-03T23:35:27Z",
       "side": 1,
       "message": "Let\u0027s note that it\u0027s an incomplete record?",
+      "range": {
+        "startLine": 163,
+        "startChar": 0,
+        "endLine": 163,
+        "endChar": 59
+      },
+      "revId": "dd8a829baf2b6fdc1b724e6ec6eab197387a011e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc6c53bb_ba54bfa2",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 15
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-01-08T21:18:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6be7c1b8_c8b579f7",
       "range": {
         "startLine": 163,
         "startChar": 0,
