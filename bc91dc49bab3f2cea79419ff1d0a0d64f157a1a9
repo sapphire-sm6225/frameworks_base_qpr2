@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e98b604f_46e9d646",
+        "filename": "services/core/java/com/android/server/am/EventLogTags.logtags",
+        "patchSetId": 6
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1561214
+      },
+      "writtenOn": "2024-01-08T19:54:07Z",
+      "side": 1,
+      "message": "nit: i\u0027d like to append that at the end, in case any scripts are scanning this line of log today.",
+      "range": {
+        "startLine": 34,
+        "startChar": 35,
+        "endLine": 34,
+        "endChar": 44
+      },
+      "revId": "bc91dc49bab3f2cea79419ff1d0a0d64f157a1a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
