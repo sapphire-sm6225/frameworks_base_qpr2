@@ -22,6 +22,30 @@
       },
       "revId": "bc91dc49bab3f2cea79419ff1d0a0d64f157a1a9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0e79af4f_5270aa96",
+        "filename": "services/core/java/com/android/server/am/EventLogTags.logtags",
+        "patchSetId": 6
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1961582
+      },
+      "writtenOn": "2024-01-09T02:10:09Z",
+      "side": 1,
+      "message": "I want to make sure that your mean is change Rss to end of am_kill log?\njust like below\nam_kill (User|1|5),(PID|1|5),(Process Name|3),(OomAdj|1|5),(Reason|3),(Rss|2|2)",
+      "parentUuid": "e98b604f_46e9d646",
+      "range": {
+        "startLine": 34,
+        "startChar": 35,
+        "endLine": 34,
+        "endChar": 44
+      },
+      "revId": "bc91dc49bab3f2cea79419ff1d0a0d64f157a1a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
