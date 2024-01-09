@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "baf4606e_93be7a0c",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-01-09T19:29:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c29afa23_5078bbb4",
+      "range": {
+        "startLine": 405,
+        "startChar": 62,
+        "endLine": 406,
+        "endChar": 86
+      },
+      "revId": "8e942a500c53e9aa3f29505eb50c324df3f8cb00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "41ec7ea8_56446ff6",
         "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
         "patchSetId": 18
@@ -37,6 +61,30 @@
       "writtenOn": "2024-01-09T05:43:53Z",
       "side": 1,
       "message": "FYI: If you ever want to make this responsive to changing carrier configs, here\u0027s where to do it.",
+      "range": {
+        "startLine": 415,
+        "startChar": 0,
+        "endLine": 415,
+        "endChar": 76
+      },
+      "revId": "8e942a500c53e9aa3f29505eb50c324df3f8cb00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75f76c2d_39db8c6f",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkController.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-01-09T19:29:12Z",
+      "side": 1,
+      "message": "Yeah, I understand. We just need to do #reevaluateNetworks before this method return. I will keep the existing behaviors to avoid introducing behavior changes in this CL.",
+      "parentUuid": "41ec7ea8_56446ff6",
       "range": {
         "startLine": 415,
         "startChar": 0,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "73135669_486fd99a",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-01-09T19:29:12Z",
+      "side": 1,
+      "message": "I will consider doing it in a separate cleanup CL. Otherwise we will introduce many extra changes in this file. There are many places referencing those fields. Filed b/319279017",
+      "parentUuid": "a7b38a1c_b111aa5d",
+      "range": {
+        "startLine": 150,
+        "startChar": 0,
+        "endLine": 153,
+        "endChar": 60
+      },
+      "revId": "8e942a500c53e9aa3f29505eb50c324df3f8cb00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fea9f2ac_f7873c71",
@@ -83,6 +155,30 @@
       "writtenOn": "2024-01-09T05:43:53Z",
       "side": 1,
       "message": "This seems less like setXYZ() and more like reevaluate(X, Y, Z)?",
+      "range": {
+        "startLine": 163,
+        "startChar": 16,
+        "endLine": 163,
+        "endChar": 55
+      },
+      "revId": "8e942a500c53e9aa3f29505eb50c324df3f8cb00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "da0d731a_53b0d5df",
+        "filename": "services/core/java/com/android/server/vcn/routeselection/UnderlyingNetworkEvaluator.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-01-09T19:29:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fea9f2ac_f7873c71",
       "range": {
         "startLine": 163,
         "startChar": 16,
