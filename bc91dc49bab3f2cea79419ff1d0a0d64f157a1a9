@@ -46,6 +46,30 @@
       },
       "revId": "bc91dc49bab3f2cea79419ff1d0a0d64f157a1a9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "abc22933_d677c783",
+        "filename": "services/core/java/com/android/server/am/EventLogTags.logtags",
+        "patchSetId": 6
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1961582
+      },
+      "writtenOn": "2024-01-10T01:54:28Z",
+      "side": 1,
+      "message": "patch have updated, please help to review for it, Thanks",
+      "parentUuid": "0e79af4f_5270aa96",
+      "range": {
+        "startLine": 34,
+        "startChar": 35,
+        "endLine": 34,
+        "endChar": 44
+      },
+      "revId": "bc91dc49bab3f2cea79419ff1d0a0d64f157a1a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
