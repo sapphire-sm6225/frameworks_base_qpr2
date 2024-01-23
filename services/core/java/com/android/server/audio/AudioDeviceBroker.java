@@ -1024,11 +1024,9 @@ public class AudioDeviceBroker {
     private void initAudioHalBluetoothState() {
         synchronized (mBluetoothAudioStateLock) {
             mBluetoothScoOnApplied = false;
-            AudioSystem.setParameters("BT_SCO=off");
             mBluetoothA2dpSuspendedApplied = false;
-            AudioSystem.setParameters("A2dpSuspended=false");
             mBluetoothLeSuspendedApplied = false;
-            AudioSystem.setParameters("LeAudioSuspended=false");
+            reapplyAudioHalBluetoothState();
         }
     }
 
@@ -1088,6 +1086,31 @@ public class AudioDeviceBroker {
                     AudioSystem.setParameters("LeAudioSuspended=false");
                 }
             }
+        }
+    }
+
+    @GuardedBy("mBluetoothAudioStateLock")
+    private void reapplyAudioHalBluetoothState() {
+        if (AudioService.DEBUG_COMM_RTE) {
+            Log.v(TAG, "reapplyAudioHalBluetoothState() mBluetoothScoOnApplied: "
+                    + mBluetoothScoOnApplied + ", mBluetoothA2dpSuspendedApplied: "
+                    + mBluetoothA2dpSuspendedApplied + ", mBluetoothLeSuspendedApplied: "
+                    + mBluetoothLeSuspendedApplied);
+        }
+        if (mBluetoothScoOnApplied) {
+            AudioSystem.setParameters("BT_SCO=on");
+        } else {
+            AudioSystem.setParameters("BT_SCO=off");
+        }
+        if (mBluetoothA2dpSuspendedApplied) {
+            AudioSystem.setParameters("A2dpSuspended=true");
+        } else {
+            AudioSystem.setParameters("A2dpSuspended=false");
+        }
+        if (mBluetoothLeSuspendedApplied) {
+            AudioSystem.setParameters("LeAudioSuspended=true");
+        } else {
+            AudioSystem.setParameters("LeAudioSuspended=false");
         }
     }
 
@@ -1727,6 +1750,7 @@ public class AudioDeviceBroker {
                             initRoutingStrategyIds();
                             updateActiveCommunicationDevice();
                             mDeviceInventory.onRestoreDevices();
+                            reapplyAudioHalBluetoothState();
                             mBtHelper.onAudioServerDiedRestoreA2dp();
                             updateCommunicationRoute("MSG_RESTORE_DEVICES");
                         }
