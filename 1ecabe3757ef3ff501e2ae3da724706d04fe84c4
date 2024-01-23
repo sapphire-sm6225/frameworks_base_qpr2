@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7dc589fa_3db1360a",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3703,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-01-23T19:28:53Z",
+      "side": 1,
+      "message": "No need for a permission check, since this is the local interface, not the Binder interface.",
+      "revId": "1ecabe3757ef3ff501e2ae3da724706d04fe84c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
