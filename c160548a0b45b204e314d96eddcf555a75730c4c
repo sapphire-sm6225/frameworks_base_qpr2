@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "810a7375_4f69be2e",
+        "filename": "core/java/com/android/internal/widget/ILockSettings.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1533570
+      },
+      "writtenOn": "2024-01-23T03:40:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0379ad72_1962d7b7",
+      "range": {
+        "startLine": 113,
+        "startChar": 0,
+        "endLine": 114,
+        "endChar": 85
+      },
+      "revId": "c160548a0b45b204e314d96eddcf555a75730c4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "49c7687f_c6215804",
@@ -71,6 +95,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4aff2246_72c0bf53",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2389,
+      "author": {
+        "id": 1533570
+      },
+      "writtenOn": "2024-01-23T03:40:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "49c7687f_c6215804",
+      "range": {
+        "startLine": 2389,
+        "startChar": 16,
+        "endLine": 2389,
+        "endChar": 40
+      },
+      "revId": "c160548a0b45b204e314d96eddcf555a75730c4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4d9f0b0e_5100b1e3",
@@ -84,6 +132,30 @@
       "writtenOn": "2024-01-23T00:15:28Z",
       "side": 1,
       "message": "```\nfinal boolean success \u003d response.getResponseCode() \u003d\u003d VerifyCredentialResponse.RESPONSE_OK;\nnotifyLockSettingsStateListeners(success, userId);\n```",
+      "range": {
+        "startLine": 2390,
+        "startChar": 16,
+        "endLine": 2391,
+        "endChar": 81
+      },
+      "revId": "c160548a0b45b204e314d96eddcf555a75730c4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c2a8b2e_f64fac92",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2391,
+      "author": {
+        "id": 1533570
+      },
+      "writtenOn": "2024-01-23T03:40:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4d9f0b0e_5100b1e3",
       "range": {
         "startLine": 2390,
         "startChar": 16,
