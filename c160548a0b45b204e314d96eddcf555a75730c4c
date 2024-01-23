@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0379ad72_1962d7b7",
+        "filename": "core/java/com/android/internal/widget/ILockSettings.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1533570
+      },
+      "writtenOn": "2024-01-23T00:30:55Z",
+      "side": 1,
+      "message": "Correct, so far they\u0027re needed only within system_server and by other system services. Will look into adding them in LockSettingsInternal. Thanks!",
+      "parentUuid": "7c876540_84c45967",
+      "range": {
+        "startLine": 113,
+        "startChar": 0,
+        "endLine": 114,
+        "endChar": 85
+      },
+      "revId": "c160548a0b45b204e314d96eddcf555a75730c4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "49c7687f_c6215804",
         "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
         "patchSetId": 1
