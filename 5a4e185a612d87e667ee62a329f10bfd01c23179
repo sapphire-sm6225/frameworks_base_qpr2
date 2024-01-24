@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "26b2b6ef_e520f8f4",
+        "filename": "core/java/com/android/internal/widget/LockSettingsInternal.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1533570
+      },
+      "writtenOn": "2024-01-24T19:53:24Z",
+      "side": 1,
+      "message": "Will address in a follow-up CL",
+      "parentUuid": "e331a2ce_7b348e3b",
+      "range": {
+        "startLine": 174,
+        "startChar": 59,
+        "endLine": 174,
+        "endChar": 85
+      },
+      "revId": "5a4e185a612d87e667ee62a329f10bfd01c23179",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2753f4e1_759d2b22",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-01-24T15:14:33Z",
       "side": 1,
       "message": "Is onCredentialVerified() a better place for this? That also covers the cases where unlock is through password reset token and resume-on-reboot feature.",
+      "range": {
+        "startLine": 2351,
+        "startChar": 0,
+        "endLine": 2356,
+        "endChar": 0
+      },
+      "revId": "5a4e185a612d87e667ee62a329f10bfd01c23179",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "093cd5da_4242644f",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2356,
+      "author": {
+        "id": 1533570
+      },
+      "writtenOn": "2024-01-24T19:53:24Z",
+      "side": 1,
+      "message": "Will address in a follow-up CL based on offline discussions",
+      "parentUuid": "2753f4e1_759d2b22",
       "range": {
         "startLine": 2351,
         "startChar": 0,
