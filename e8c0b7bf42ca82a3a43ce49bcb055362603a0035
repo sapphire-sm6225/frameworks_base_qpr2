@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "66961a8f_ce4d4544",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1977615
+      },
+      "writtenOn": "2024-01-30T14:49:23Z",
+      "side": 1,
+      "message": "Maybe the comment should be greater than or equal to (and not just above) since the check is that way?",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10f92d1b_3e57b58c",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1977615
+      },
+      "writtenOn": "2024-01-30T14:49:23Z",
+      "side": 1,
+      "message": "user impact level 70 is to perform all mainline rollback. And that should be considered below major impact level. Since you have taken `currentObserverImpact \u003e\u003d getUserImpactLevelLimit()` as the condition for limit on impact level, maybe DEFAULT_MAJOR_USER_IMPACT_LEVEL_THRESHOLD should be USER_IMPACT_LEVEL_71?",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be9d96f5_6c6cef6a",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1917,
+      "author": {
+        "id": 1977615
+      },
+      "writtenOn": "2024-01-30T14:49:23Z",
+      "side": 1,
+      "message": "Why do you need to set the mitigation count here as well as on line 567? Why should the mitigation count be this value + 1?",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
