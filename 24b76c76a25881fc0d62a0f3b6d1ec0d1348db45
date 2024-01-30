@@ -34,6 +34,24 @@
       "parentUuid": "44866945_d2139423",
       "revId": "24b76c76a25881fc0d62a0f3b6d1ec0d1348db45",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2fd85fe3_ca966cfa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1815205
+      },
+      "writtenOn": "2024-01-30T06:27:31Z",
+      "side": 1,
+      "message": "Thanks for the update! I will abandon this.\n\nThanks again!",
+      "parentUuid": "b39dade8_1133df9c",
+      "revId": "24b76c76a25881fc0d62a0f3b6d1ec0d1348db45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
