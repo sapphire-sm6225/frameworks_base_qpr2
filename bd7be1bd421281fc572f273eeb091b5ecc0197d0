@@ -22,6 +22,30 @@
       },
       "revId": "bd7be1bd421281fc572f273eeb091b5ecc0197d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "319804c4_59af91d9",
+        "filename": "media/java/android/media/MediaRecorder.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1298,
+      "author": {
+        "id": 1237180
+      },
+      "writtenOn": "2024-01-31T06:51:16Z",
+      "side": 1,
+      "message": "Hi Andy,\nThis conditional is required because not all the audio sources require RECORD_AUDIO permission.",
+      "parentUuid": "70dab220_e972520d",
+      "range": {
+        "startLine": 1298,
+        "startChar": 72,
+        "endLine": 1298,
+        "endChar": 92
+      },
+      "revId": "bd7be1bd421281fc572f273eeb091b5ecc0197d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
