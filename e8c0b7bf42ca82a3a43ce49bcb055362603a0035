@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4265de7c_56dec56e",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-01-31T06:23:35Z",
+      "side": 1,
+      "message": "For now it\u0027s unknown. Once atoms change is approved we can add network related crash.",
+      "parentUuid": "742cae72_95290be8",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "66961a8f_ce4d4544",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-01-30T14:49:23Z",
       "side": 1,
       "message": "Maybe the comment should be greater than or equal to (and not just above) since the check is that way?",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69aa896c_e901390f",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-01-31T06:23:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "66961a8f_ce4d4544",
       "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -52,6 +88,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ac7cd64_58e0dbca",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-01-31T06:23:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "10f92d1b_3e57b58c",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "be9d96f5_6c6cef6a",
@@ -65,6 +119,24 @@
       "writtenOn": "2024-01-30T14:49:23Z",
       "side": 1,
       "message": "Why do you need to set the mitigation count here as well as on line 567? Why should the mitigation count be this value + 1?",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ade5012a_40e5a2ce",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1917,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-01-31T06:23:35Z",
+      "side": 1,
+      "message": "Good catch. Removed it from here as not necessary.",
+      "parentUuid": "be9d96f5_6c6cef6a",
       "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
