@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "51835642_edefac2b",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 566,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-02-01T12:23:56Z",
+      "side": 1,
+      "message": "(Triggering Mainline rollbacks is also considered low impact I guess -- currently this doesn\u0027t happen after bootlooping, but I believe we\u0027re going to change things so that does happen in future.)",
+      "parentUuid": "861dfb2f_4b4d6e89",
+      "revId": "62eadcaba3ef0730b9655615c77b2c68d748844b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6aeef1e7_b4e331ce",
         "filename": "tests/PackageWatchdog/src/com/android/server/PackageWatchdogTest.java",
         "patchSetId": 12
