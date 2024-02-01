@@ -38,6 +38,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c9a530b9_64ed1641",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-02-01T12:50:20Z",
+      "side": 1,
+      "message": "I don\u0027t think all the flags defined are going to change between the reboots, so they need not be \"persistent\"",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "66961a8f_ce4d4544",
         "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
         "patchSetId": 10
@@ -108,6 +125,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4f61d91f_0ce0dbd9",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1915,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-02-01T12:50:20Z",
+      "side": 1,
+      "message": "Should we just keep this part behind the flags instead of duplicating everything from `incrementAndTest` method?",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "be9d96f5_6c6cef6a",
         "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
         "patchSetId": 10
@@ -137,6 +171,40 @@
       "side": 1,
       "message": "Good catch. Removed it from here as not necessary.",
       "parentUuid": "be9d96f5_6c6cef6a",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c24a6804_17281f0b",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 561,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-02-01T12:50:20Z",
+      "side": 1,
+      "message": "nit: formatting issue",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59a35981_76701346",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 584,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-02-01T12:50:20Z",
+      "side": 1,
+      "message": "This part of the code could still be left outside `executeFactoryReset` method, as this part is actually \"preventing\" factory reset.",
       "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
