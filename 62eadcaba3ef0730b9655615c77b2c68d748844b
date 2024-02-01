@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "861dfb2f_4b4d6e89",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 566,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-02-01T12:21:13Z",
+      "side": 1,
+      "message": "BTW, I can imagine having the existing (5?) boot threshold for triggering the low impact Rescue Party stuff -- resetting device configuration I guess. I\u0027m not sure how important this is either way. It\u0027s the higher impact mitigations that I think we don\u0027t want to trigger until there have been quite a few reboots, since we don\u0027t want to trigger weird behavior on user devices just because they reboot their device a bunch of times.",
+      "parentUuid": "e069fd17_2de31ff0",
+      "revId": "62eadcaba3ef0730b9655615c77b2c68d748844b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6aeef1e7_b4e331ce",
         "filename": "tests/PackageWatchdog/src/com/android/server/PackageWatchdogTest.java",
         "patchSetId": 12
