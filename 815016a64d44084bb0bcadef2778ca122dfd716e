@@ -111,6 +111,30 @@
       },
       "revId": "815016a64d44084bb0bcadef2778ca122dfd716e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "043409f0_5d28b1dc",
+        "filename": "tools/codegen/src/com/android/codegen/FileInfo.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2024-02-05T16:06:31Z",
+      "side": 1,
+      "message": "I see. Yes, you\u0027re right `chunks.last()` would throw a `NoSuchElementException`.",
+      "parentUuid": "db0f5a71_0c0e6bd6",
+      "range": {
+        "startLine": 241,
+        "startChar": 24,
+        "endLine": 241,
+        "endChar": 48
+      },
+      "revId": "815016a64d44084bb0bcadef2778ca122dfd716e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
