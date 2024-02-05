@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8e53c3b9_f5507305",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 566,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-02-05T06:29:19Z",
+      "side": 1,
+      "message": "Done. Using DEFAULT_BOOT_LOOP_TRIGGER_COUNT (\u003d5) for low impact mitigations and DEFAULT_BOOT_LOOP_THRESHOLD (\u003d15) for high impact mitigations.",
+      "parentUuid": "51835642_edefac2b",
+      "revId": "62eadcaba3ef0730b9655615c77b2c68d748844b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6aeef1e7_b4e331ce",
@@ -67,6 +85,24 @@
       "writtenOn": "2024-02-01T11:04:40Z",
       "side": 1,
       "message": "What about DEFAULT_BOOT_LOOP_TRIGGER_COUNT - 1, or - 2, or whatever... can you verify that mitigatedBootLoop is false?",
+      "revId": "62eadcaba3ef0730b9655615c77b2c68d748844b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd4faad7_27ad845b",
+        "filename": "tests/PackageWatchdog/src/com/android/server/PackageWatchdogTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1206,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-02-05T06:29:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6aeef1e7_b4e331ce",
       "revId": "62eadcaba3ef0730b9655615c77b2c68d748844b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },

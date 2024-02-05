@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ccc6c1f_86f6afc6",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-02-05T06:29:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c9a530b9_64ed1641",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "66961a8f_ce4d4544",
@@ -140,6 +158,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3025743e_1ea67de7",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 1915,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-02-05T06:29:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f61d91f_0ce0dbd9",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "be9d96f5_6c6cef6a",
@@ -192,6 +228,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a16bac60_1f5c8b1b",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 561,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-02-05T06:29:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c24a6804_17281f0b",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "59a35981_76701346",
@@ -205,6 +259,24 @@
       "writtenOn": "2024-02-01T12:50:20Z",
       "side": 1,
       "message": "This part of the code could still be left outside `executeFactoryReset` method, as this part is actually \"preventing\" factory reset.",
+      "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "913865ef_55111c90",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 584,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-02-05T06:29:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59a35981_76701346",
       "revId": "e8c0b7bf42ca82a3a43ce49bcb055362603a0035",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
