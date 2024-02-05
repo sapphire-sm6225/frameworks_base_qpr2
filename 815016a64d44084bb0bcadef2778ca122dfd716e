@@ -16,6 +16,29 @@
       "message": "In the rework, the code review got reset. Could you PTAL? Thank you.",
       "revId": "815016a64d44084bb0bcadef2778ca122dfd716e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a629b39d_fe1c3de5",
+        "filename": "tools/codegen/src/com/android/codegen/FileInfo.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2024-02-05T15:35:42Z",
+      "side": 1,
+      "message": "Based on the extension function that you have deleted this is not exactly the same as the old code. This will likely fail if `chunks` is an empty list. However, it seems as though it is initialized at line 219 to always have at least one item in it so this should be good.",
+      "range": {
+        "startLine": 241,
+        "startChar": 24,
+        "endLine": 241,
+        "endChar": 48
+      },
+      "revId": "815016a64d44084bb0bcadef2778ca122dfd716e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
