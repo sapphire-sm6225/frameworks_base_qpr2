@@ -63,6 +63,30 @@
       },
       "revId": "815016a64d44084bb0bcadef2778ca122dfd716e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4a0e511c_7d3447a4",
+        "filename": "tools/codegen/src/com/android/codegen/FileInfo.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2024-02-05T15:55:06Z",
+      "side": 1,
+      "message": "The extension function handles an empty list by adding the item instead of putting it at the end of the list. So, if `chunks` was empty then `chunks.last \u003d \u003cX\u003e` would behave as `chunks.add(\u003cX\u003e)`.",
+      "parentUuid": "16aceab2_2d206e59",
+      "range": {
+        "startLine": 241,
+        "startChar": 24,
+        "endLine": 241,
+        "endChar": 48
+      },
+      "revId": "815016a64d44084bb0bcadef2778ca122dfd716e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
