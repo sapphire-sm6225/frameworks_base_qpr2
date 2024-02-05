@@ -39,6 +39,30 @@
       },
       "revId": "815016a64d44084bb0bcadef2778ca122dfd716e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16aceab2_2d206e59",
+        "filename": "tools/codegen/src/com/android/codegen/FileInfo.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2024-02-05T15:52:25Z",
+      "side": 1,
+      "message": "If the list were empty, wouldn\u0027t `chunks.last` fail on the right side in the old code anyway? That\u0027s why I thought it\u0027s safe to remove and replace with this.",
+      "parentUuid": "a629b39d_fe1c3de5",
+      "range": {
+        "startLine": 241,
+        "startChar": 24,
+        "endLine": 241,
+        "endChar": 48
+      },
+      "revId": "815016a64d44084bb0bcadef2778ca122dfd716e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
