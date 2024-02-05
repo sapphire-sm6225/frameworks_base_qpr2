@@ -87,6 +87,30 @@
       },
       "revId": "79ed7ad054f5f03ffde49aebb071235b44fbc376",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9e16eef_f6ee3747",
+        "filename": "tools/codegen/src/com/android/codegen/FileInfo.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2024-02-05T12:03:29Z",
+      "side": 1,
+      "message": "I just realized that Kotlin does some magic around collections. So, a new `List.getLast()` method was added to JDK 21 and Kotlin will treat `getFoo()` as a property `foo`. As there is no `setLast(...)` it will be a read only `val` so that is why it thinks the `chunks.last` is a `val`, because it is.\n\nWhat I still don\u0027t understand is why it ever worked in the first place.",
+      "parentUuid": "504524d2_ca4fc012",
+      "range": {
+        "startLine": 251,
+        "startChar": 24,
+        "endLine": 251,
+        "endChar": 67
+      },
+      "revId": "79ed7ad054f5f03ffde49aebb071235b44fbc376",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
