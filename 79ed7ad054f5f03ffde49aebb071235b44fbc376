@@ -111,6 +111,30 @@
       },
       "revId": "79ed7ad054f5f03ffde49aebb071235b44fbc376",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "514cdcfa_d5255b35",
+        "filename": "tools/codegen/src/com/android/codegen/FileInfo.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2024-02-05T12:04:23Z",
+      "side": 1,
+      "message": "I would just get rid of the `placeholderChunk` and write `chunks[chunks.lastIndex] \u003d (chunks.last as Code)`.",
+      "parentUuid": "a9e16eef_f6ee3747",
+      "range": {
+        "startLine": 251,
+        "startChar": 24,
+        "endLine": 251,
+        "endChar": 67
+      },
+      "revId": "79ed7ad054f5f03ffde49aebb071235b44fbc376",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
