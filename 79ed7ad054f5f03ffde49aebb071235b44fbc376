@@ -63,6 +63,30 @@
       },
       "revId": "79ed7ad054f5f03ffde49aebb071235b44fbc376",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "504524d2_ca4fc012",
+        "filename": "tools/codegen/src/com/android/codegen/FileInfo.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2024-02-05T12:01:07Z",
+      "side": 1,
+      "message": "I don\u0027t understand what `chunks.last` is trying to do. AFAIK `MutableList.last` is a function not a property. I don\u0027t know how `chunks.last \u003d ...` would ever compile.\n\nI must be missing something. I\u0027m also not sure why the JDK version has anything to do with it, that is the Kotlin list.",
+      "parentUuid": "1bbf5a50_bca54f13",
+      "range": {
+        "startLine": 251,
+        "startChar": 24,
+        "endLine": 251,
+        "endChar": 67
+      },
+      "revId": "79ed7ad054f5f03ffde49aebb071235b44fbc376",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
