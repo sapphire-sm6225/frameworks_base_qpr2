@@ -176,6 +176,30 @@
       },
       "revId": "79ed7ad054f5f03ffde49aebb071235b44fbc376",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "01fa4df5_e7b6c43b",
+        "filename": "tools/codegen/src/com/android/codegen/FileInfo.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2024-02-05T13:37:26Z",
+      "side": 1,
+      "message": "Thank you very much Paul and Pete. I\u0027ve removed the custom definition of last on MutableList (since it\u0027s only used in FileInfo) and corrected the code. Hopefully it will be more clear if anyone has to maintain it in the future.",
+      "parentUuid": "87bff7d2_f54c0110",
+      "range": {
+        "startLine": 251,
+        "startChar": 24,
+        "endLine": 251,
+        "endChar": 67
+      },
+      "revId": "79ed7ad054f5f03ffde49aebb071235b44fbc376",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
