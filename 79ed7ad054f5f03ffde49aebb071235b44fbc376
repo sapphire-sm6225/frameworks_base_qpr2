@@ -16,6 +16,29 @@
       "message": "Hi Amith, I need an owner review for this change. I\u0027m not sure who would be the best person to ask to review this. Please feel free to add someone else if needed.\n\nThe change is trying to fix an issue seen when building using the OpenJDK 21 toolchain.",
       "revId": "79ed7ad054f5f03ffde49aebb071235b44fbc376",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76070e1e_fb38690e",
+        "filename": "tools/codegen/src/com/android/codegen/FileInfo.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2024-02-05T11:43:36Z",
+      "side": 1,
+      "message": "Could you explain why you need to do this instead of `chunks.last \u003d placeHolder`. They seem very different.",
+      "range": {
+        "startLine": 251,
+        "startChar": 24,
+        "endLine": 251,
+        "endChar": 67
+      },
+      "revId": "79ed7ad054f5f03ffde49aebb071235b44fbc376",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
