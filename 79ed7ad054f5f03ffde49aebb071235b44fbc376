@@ -152,6 +152,30 @@
       },
       "revId": "79ed7ad054f5f03ffde49aebb071235b44fbc376",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87bff7d2_f54c0110",
+        "filename": "tools/codegen/src/com/android/codegen/FileInfo.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1334152
+      },
+      "writtenOn": "2024-02-05T13:10:58Z",
+      "side": 1,
+      "message": "\u003e What I still don\u0027t understand is why it ever worked in the first place.\n\nBecause the library itself defines a mutable property called `last`: https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/tools/codegen/src/com/android/codegen/Utils.kt;l\u003d140\n\nWhich presumably gets hidden by the property added by the compiler for JDK 21\u0027s `List.getLast()`.",
+      "parentUuid": "514cdcfa_d5255b35",
+      "range": {
+        "startLine": 251,
+        "startChar": 24,
+        "endLine": 251,
+        "endChar": 67
+      },
+      "revId": "79ed7ad054f5f03ffde49aebb071235b44fbc376",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
