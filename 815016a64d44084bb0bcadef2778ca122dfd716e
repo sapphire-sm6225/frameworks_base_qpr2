@@ -87,6 +87,30 @@
       },
       "revId": "815016a64d44084bb0bcadef2778ca122dfd716e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db0f5a71_0c0e6bd6",
+        "filename": "tools/codegen/src/com/android/codegen/FileInfo.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2024-02-05T15:57:40Z",
+      "side": 1,
+      "message": "I meant the `chucnks.last as Code` on the right side. Would that get evaluated after the `chunks.last \u003d \u003cX\u003e` gets \"expanded\", or the `\u003cX\u003e` part gets evaluated first?",
+      "parentUuid": "4a0e511c_7d3447a4",
+      "range": {
+        "startLine": 241,
+        "startChar": 24,
+        "endLine": 241,
+        "endChar": 48
+      },
+      "revId": "815016a64d44084bb0bcadef2778ca122dfd716e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
