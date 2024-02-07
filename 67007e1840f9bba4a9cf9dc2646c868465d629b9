@@ -69,6 +69,29 @@
       "parentUuid": "936fc770_fc568d72",
       "revId": "67007e1840f9bba4a9cf9dc2646c868465d629b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04dcacd9_673eb3ef",
+        "filename": "api/api.go",
+        "patchSetId": 3
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1937565
+      },
+      "writtenOn": "2024-02-07T20:43:00Z",
+      "side": 1,
+      "message": "Is it possible to keep the old behaviour for non-sdk builds, and add new, exported-only artifacts for the sdk build? I don\u0027t know if this CL in its current form would break anything, and I feel SDK builds are the ones where we focus on the exportable sets, and other builds not so much.",
+      "range": {
+        "startLine": 355,
+        "startChar": 0,
+        "endLine": 355,
+        "endChar": 50
+      },
+      "revId": "67007e1840f9bba4a9cf9dc2646c868465d629b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
