@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed28e7b0_08b5b3df",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1937565
+      },
+      "writtenOn": "2024-02-07T20:39:49Z",
+      "side": 1,
+      "message": "nit: typo",
+      "revId": "67007e1840f9bba4a9cf9dc2646c868465d629b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "936fc770_fc568d72",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1937565
+      },
+      "writtenOn": "2024-02-07T20:39:49Z",
+      "side": 1,
+      "message": "A very cautious +2 from my side -- I don\u0027t know if there are side effects of this CL -- but if threehugger is happy, so am I.",
+      "revId": "67007e1840f9bba4a9cf9dc2646c868465d629b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
