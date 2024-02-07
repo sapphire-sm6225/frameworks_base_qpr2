@@ -92,6 +92,30 @@
       },
       "revId": "67007e1840f9bba4a9cf9dc2646c868465d629b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f46569cc_4bd8faf8",
+        "filename": "api/api.go",
+        "patchSetId": 3
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1962375
+      },
+      "writtenOn": "2024-02-07T22:24:30Z",
+      "side": 1,
+      "message": "As you have mentioned, there are other dependency of these filegroup modules. To prevent the reverse dependencies from being affected with this change, I\u0027ve modified the change to add new filegroup modules that depend on the exportable txt files. These modules output file will be disted to the defined directories in droid and sdk build, and the pre-existing modules\u0027 output file will not be disted.",
+      "parentUuid": "04dcacd9_673eb3ef",
+      "range": {
+        "startLine": 355,
+        "startChar": 0,
+        "endLine": 355,
+        "endChar": 50
+      },
+      "revId": "67007e1840f9bba4a9cf9dc2646c868465d629b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
