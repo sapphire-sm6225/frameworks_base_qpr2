@@ -33,6 +33,24 @@
       "message": "Setting CR+1 until we\u0027ve decided if we want this CL or not. See my previous comment.",
       "revId": "31cf274769ade4f5d0e823f267c84df6c48e00df",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a39eeaf9_be0619af",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1962375
+      },
+      "writtenOn": "2024-02-08T07:50:49Z",
+      "side": 1,
+      "message": "Given that the merged txt files are dist\u0027ed in `sdk` builds, wouldn\u0027t it be ideal to expose the \"exportable\" merged txt files instead of the \"everything\" merged txt files? However, I agree that this change does not need to be cherry picked to the DP1 release branch given that b/324254328 is resolved.",
+      "parentUuid": "9c3463e5_2df99357",
+      "revId": "31cf274769ade4f5d0e823f267c84df6c48e00df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
