@@ -20,8 +20,10 @@ import static android.media.Utils.intersectSortedDistinctRanges;
 import static android.media.Utils.sortDistinctRanges;
 import static android.media.codec.Flags.FLAG_DYNAMIC_COLOR_ASPECTS;
 import static android.media.codec.Flags.FLAG_HLG_EDITING;
+import static android.media.codec.Flags.FLAG_IN_PROCESS_SW_AUDIO_CODEC;
 
 import android.annotation.FlaggedApi;
+import android.annotation.IntDef;
 import android.annotation.IntRange;
 import android.annotation.NonNull;
 import android.annotation.Nullable;
@@ -38,6 +40,8 @@ import android.util.Range;
 import android.util.Rational;
 import android.util.Size;
 
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
@@ -79,6 +83,7 @@ public final class MediaCodecInfo {
     private static final int FLAG_IS_VENDOR = (1 << 1);
     private static final int FLAG_IS_SOFTWARE_ONLY = (1 << 2);
     private static final int FLAG_IS_HARDWARE_ACCELERATED = (1 << 3);
+    private static final int FLAG_FOR_TRUSTED_CONTENT_ONLY = (1 << 4);
 
     private int mFlags;
     private String mName;
@@ -741,6 +746,14 @@ public final class MediaCodecInfo {
         public static final String FEATURE_DynamicColorAspects = "dynamic-color-aspects";
 
         /**
+         * If true, the codec runs out of the sandbox process to run
+         * in the same process as the app.
+         */
+        @SuppressLint("AllUpper")
+        @FlaggedApi(FLAG_IN_PROCESS_SW_AUDIO_CODEC)
+        public static final String FEATURE_OutOfSandbox = "out-of-sandbox";
+
+        /**
          * Query codec feature capabilities.
          * <p>
          * These features are supported to be used by the codec.  These
@@ -777,6 +790,9 @@ public final class MediaCodecInfo {
                 if (android.media.codec.Flags.dynamicColorAspects()) {
                     features.add(new Feature(FEATURE_DynamicColorAspects, (1 << 8), true));
                 }
+                if (android.media.codec.Flags.inProcessSwAudioCodec()) {
+                    features.add(new Feature(FEATURE_OutOfSandbox, (1 << 9), false));
+                }
 
                 // feature to exclude codec from REGULAR codec list
                 features.add(new Feature(FEATURE_SpecialCodec,     (1 << 30), false, true));
@@ -797,6 +813,9 @@ public final class MediaCodecInfo {
                 features.add(new Feature(FEATURE_HdrEditing, (1 << 5), false));
                 if (android.media.codec.Flags.hlgEditing()) {
                     features.add(new Feature(FEATURE_HlgEditing, (1 << 6), true));
+                }
+                if (android.media.codec.Flags.inProcessSwAudioCodec()) {
+                    features.add(new Feature(FEATURE_OutOfSandbox, (1 << 8), false));
                 }
 
                 // feature to exclude codec from REGULAR codec list
@@ -1750,6 +1769,61 @@ public final class MediaCodecInfo {
             // KEY_CHANNEL_MASK: codecs don't get this
             // KEY_IS_ADTS:      required feature for all AAC decoders
             return true;
+        }
+    }
+
+    /** @hide */
+    @IntDef(prefix = {"SECURITY_MODEL_"}, value = {
+        SECURITY_MODEL_SANDBOXED,
+        SECURITY_MODEL_MEMORY_SAFE,
+        SECURITY_MODEL_TRUSTED_CONTENT_ONLY,
+    })
+    @Retention(RetentionPolicy.SOURCE)
+    public @interface SecurityModel {}
+
+    /**
+     * In this model the codec is running in a sandboxed process. Even if a
+     * malicious content was fed to the codecs in this model, the impact will
+     * be contained in the sandboxed process.
+     */
+    @FlaggedApi(FLAG_IN_PROCESS_SW_AUDIO_CODEC)
+    public static final int SECURITY_MODEL_SANDBOXED = 0;
+    /**
+     * In this model the codec is not running in a sandboxed process, but
+     * written in a memory-safe way. It typically means that the software
+     * implementation of the codec is written in a memory-safe language such
+     * as Rust.
+     */
+    @FlaggedApi(FLAG_IN_PROCESS_SW_AUDIO_CODEC)
+    public static final int SECURITY_MODEL_MEMORY_SAFE = 1;
+    /**
+     * In this model the codec is suitable only for trusted content.
+     * The input can be verified to be well-formed and no malicious actor
+     * can alter it. For example, codecs in this model are not suitable
+     * for arbitrary media downloaded from the internet or present in a user
+     * directory. On the other hand, they could be suitable for media encoded
+     * in the backend that the app developer wholly controls.
+     * <p>
+     * Codecs with this security model is not included in
+     * {@link MediaCodecList#REGULAR_CODECS}, but included in
+     * {@link MediaCodecList#ALL_CODECS}.
+     */
+    @FlaggedApi(FLAG_IN_PROCESS_SW_AUDIO_CODEC)
+    public static final int SECURITY_MODEL_TRUSTED_CONTENT_ONLY = 2;
+
+    /**
+     * Query the security model of the codec.
+     */
+    @FlaggedApi(FLAG_IN_PROCESS_SW_AUDIO_CODEC)
+    @SecurityModel
+    public int getSecurityModel() {
+        if ((mFlags & FLAG_FOR_TRUSTED_CONTENT_ONLY) != 0) {
+            return SECURITY_MODEL_TRUSTED_CONTENT_ONLY;
+        } else if (mCaps.values().stream().anyMatch(
+                cap -> cap.isFeatureSupported(CodecCapabilities.FEATURE_OutOfSandbox))) {
+            return SECURITY_MODEL_MEMORY_SAFE;
+        } else {
+            return SECURITY_MODEL_SANDBOXED;
         }
     }
 
