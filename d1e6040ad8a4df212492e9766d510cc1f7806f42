@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2875cccb_fb7d6199",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 513,
+      "author": {
+        "id": 1977615
+      },
+      "writtenOn": "2024-02-12T21:25:11Z",
+      "side": 1,
+      "message": "One thing we would need to update here is the mitigation count. Previously, Rescue party would never be called from handleFailureImmediately. But since we add FAILURE_REASON_NETWORK_RELATED_CRASH in rescue party, we will need to store and update mitigation count here as well.\nOr we can remove FAILURE_REASON_NETWORK_RELATED_CRASH from requiresImmediateAction and let it be handled normally. 2 things to consider in this case:\n\n1) When requiresImmediateAction is not true, Rescue party level increments by 1 for every 5 crashes. Is that acceptable for network related crashes? \n\n2) FAILURE_REASON_NETWORK_RELATED_CRASH can have failing package null. To handle this, we either create a special monitored package to keep track or do not perform any RP mitigations when failing package in null. \n\n@harshitmahajan@google.com and @danrodney@google.com",
+      "revId": "d1e6040ad8a4df212492e9766d510cc1f7806f42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "899d77b5_56fa857e",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 807,
+      "author": {
+        "id": 1977615
+      },
+      "writtenOn": "2024-02-12T21:25:11Z",
+      "side": 1,
+      "message": "We will need to handle FAILURE_REASON_NETWORK_RELATED_CRASH as well here? Since we want higher order mitigations to be performed only for FAILURE_REASON_NETWORK_RELATED_CRASH.",
+      "revId": "d1e6040ad8a4df212492e9766d510cc1f7806f42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f75223d_76a6d34b",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 827,
+      "author": {
+        "id": 1977615
+      },
+      "writtenOn": "2024-02-12T21:25:11Z",
+      "side": 1,
+      "message": "see comment above. We will probably need to add FAILURE_REASON_NETWORK_RELATED_CRASH here as well.",
+      "revId": "d1e6040ad8a4df212492e9766d510cc1f7806f42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
