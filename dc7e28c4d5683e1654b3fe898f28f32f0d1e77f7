@@ -16,6 +16,24 @@
       "message": "`Merged-In`?",
       "revId": "dc7e28c4d5683e1654b3fe898f28f32f0d1e77f7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86d12e10_055b537a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1962375
+      },
+      "writtenOn": "2024-02-14T17:39:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4adf5367_547f927c",
+      "revId": "dc7e28c4d5683e1654b3fe898f28f32f0d1e77f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
