@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "83f47890_58aec213",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1977615
+      },
+      "writtenOn": "2024-02-22T23:24:35Z",
+      "side": 1,
+      "message": "maybe we want this and other properties to be in persist.device_config.configuration? So we can update this from a server in runtime.\n\n@danrodney@google.com",
+      "revId": "b3235a4850cdbb0c810b43300977fce6514aa610",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
