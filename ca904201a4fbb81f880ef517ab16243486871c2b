@@ -1,0 +1,205 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a97c8be1_38e1818c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-02-23T22:36:23Z",
+      "side": 1,
+      "message": "nit: Add*",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 5
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dfdf5aa4_5ba4bb38",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-02-23T22:36:23Z",
+      "side": 1,
+      "message": "Looks like you copied this from Skia, but here, it shouldn\u0027t have this name. I think it should be along the lines of `endianSwap32`.",
+      "range": {
+        "startLine": 64,
+        "startChar": 9,
+        "endLine": 64,
+        "endChar": 23
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30e045cc_cd5d7b18",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-02-23T22:36:23Z",
+      "side": 1,
+      "message": "This should be `static` or in an anonymous `namespace`.",
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00c67701_df9ad2c8",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-02-23T22:36:23Z",
+      "side": 1,
+      "message": "I\u0027m surprised by this - I thought we could already decode HEIF, since I added the `startThreadPool` code.",
+      "range": {
+        "startLine": 93,
+        "startChar": 0,
+        "endLine": 98,
+        "endChar": 50
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "113f269c_bab46a05",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-02-23T22:36:23Z",
+      "side": 1,
+      "message": "It seems like this bit is only needed when `FUZZ_HEIF_FORMAT` is defined?",
+      "range": {
+        "startLine": 104,
+        "startChar": 0,
+        "endLine": 105,
+        "endChar": 53
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "324dc37d_cbda23d7",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-02-23T22:36:23Z",
+      "side": 1,
+      "message": "This doesn\u0027t need a block comment. Also, this should be an imperative statement. e.g.\n\n```\n// Ignore HEIF data when fuzzing non-HEIF image decoders.\n```",
+      "range": {
+        "startLine": 108,
+        "startChar": 0,
+        "endLine": 110,
+        "endChar": 7
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50ffaa2f_3fe1f647",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-02-23T22:36:23Z",
+      "side": 1,
+      "message": "Hmm, this has a bigger effect than dealing with HEIF. Regardless of the content of these first 7 bytes, this means we\u0027ll skip files that are just 7 bytes.\n\nThat said, I\u0027d be kind of surprised if only 7 bytes would find any problems. For most formats, I don\u0027t think that\u0027d get us very far into decoding.",
+      "range": {
+        "startLine": 111,
+        "startChar": 0,
+        "endLine": 113,
+        "endChar": 5
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "173460ea_2b6ba7cc",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-02-23T22:36:23Z",
+      "side": 1,
+      "message": "This should be a C++ style cast. I think `static_cast` will work here?",
+      "range": {
+        "startLine": 114,
+        "startChar": 22,
+        "endLine": 114,
+        "endChar": 33
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4981ccac_e1aaca58",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-02-23T22:36:23Z",
+      "side": 1,
+      "message": "This could probably be pulled out into its own function that returns a `bool`. Then this can say\n\n```\nif (isFtyp(data, size)) {\n    return 0;\n}\n```\n\nI don\u0027t fully understand the details of \"ftyp\" that you\u0027re checking for (though I\u0027ve looked in `SkHeifCodec.cpp` and seen that it\u0027s at least the start of how we assume it\u0027s HEIF/AVIF), so maybe \"isFtyp\" isn\u0027t the right way to describe this. But it\u0027s at least more clear than referring to it as HEIF. As I understand it, other formats could be contained in a file that starts like this. If we ever added support for such a format, we might need to update this code. So let\u0027s be clear about what you\u0027re actually checking for.\n\nAnother advantage to pulling this out into its own method - it allows us to encapsulate some things that are only needed here:\n- `kHeifFourCCVal`\n- `kChunkTypeOffset`\n- `kHeaderSize`\n- `FOURCC`",
+      "range": {
+        "startLine": 108,
+        "startChar": 0,
+        "endLine": 117,
+        "endChar": 5
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
