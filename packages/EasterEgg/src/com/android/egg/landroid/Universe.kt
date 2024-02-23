@@ -414,10 +414,10 @@ class Track {
     private val angles = ArrayDeque<Float>(TRACK_LENGTH)
     fun add(x: Float, y: Float, a: Float) {
         if (positions.size >= (TRACK_LENGTH - 1)) {
-            positions.removeFirst()
-            angles.removeFirst()
-            positions.removeFirst()
-            angles.removeFirst()
+            positions.removeAt(0)
+            angles.removeAt(0)
+            positions.removeAt(0)
+            angles.removeAt(0)
         }
         positions.addLast(Vec2(x, y))
         angles.addLast(a)

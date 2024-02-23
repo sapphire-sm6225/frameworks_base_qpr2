@@ -78,7 +78,7 @@ class SpotFilter(internal var mBufSize: Int, posDecay: Float, pressureDecay: Flo
     protected fun addInternal(c: MotionEvent.PointerCoords, tool: Int) {
         val coord =
                 if (spots.size == mBufSize) {
-                    spots.removeLast()
+                    spots.removeAt(spots.lastIndex)
                 } else {
                     MotionEvent.PointerCoords()
                 }
@@ -109,7 +109,7 @@ class SpotFilter(internal var mBufSize: Int, posDecay: Float, pressureDecay: Flo
     fun finish() {
         while (spots.size > 0) {
             filterInto(tmpSpot, lastTool)
-            spots.removeLast()
+            spots.removeAt(spots.lastIndex)
             mPlotter.plot(tmpSpot)
         }
 
