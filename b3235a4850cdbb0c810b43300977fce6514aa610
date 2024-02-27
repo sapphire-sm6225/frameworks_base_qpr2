@@ -16,6 +16,24 @@
       "message": "maybe we want this and other properties to be in persist.device_config.configuration? So we can update this from a server in runtime.\n\n@danrodney@google.com",
       "revId": "b3235a4850cdbb0c810b43300977fce6514aa610",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e27a1c1_e7c3cac5",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-02-27T22:31:30Z",
+      "side": 1,
+      "message": "Yeah, doesn\u0027t seem to hurt to change it to that.",
+      "parentUuid": "83f47890_58aec213",
+      "revId": "b3235a4850cdbb0c810b43300977fce6514aa610",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
