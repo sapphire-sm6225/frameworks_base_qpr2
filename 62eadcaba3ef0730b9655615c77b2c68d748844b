@@ -122,6 +122,24 @@
       "message": "Is it possible to add a test that uses PackageWatchdog with RescueParty and RollbackPackageHealthObserver (with some things mocked out) and verify exactly which mitigations will be performed in which order for bootlooping scenarios?\n\nWhile this looks like good unit testing code, I\u0027m struggling to understand concretely how this works end-to-end right now.",
       "revId": "62eadcaba3ef0730b9655615c77b2c68d748844b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ed98dbb_2f44d3e6",
+        "filename": "tests/PackageWatchdog/src/com/android/server/PackageWatchdogTest.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 1330,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-02-27T18:37:44Z",
+      "side": 1,
+      "message": "Added CrashRecoveryTest",
+      "parentUuid": "ca11b02c_bb556ab3",
+      "revId": "62eadcaba3ef0730b9655615c77b2c68d748844b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

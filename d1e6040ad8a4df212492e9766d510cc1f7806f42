@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d9bd3107_27b48c03",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 513,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-02-27T18:37:44Z",
+      "side": 1,
+      "message": "Following discussion agreed to remove FAILURE_REASON_NETWORK_RELATED_CRASH.",
+      "parentUuid": "2875cccb_fb7d6199",
+      "revId": "d1e6040ad8a4df212492e9766d510cc1f7806f42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "899d77b5_56fa857e",
@@ -35,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6b95d8a_5b4214c5",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 807,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-02-27T18:37:44Z",
+      "side": 1,
+      "message": "Following discussion agreed to remove FAILURE_REASON_NETWORK_RELATED_CRASH.",
+      "parentUuid": "899d77b5_56fa857e",
+      "revId": "d1e6040ad8a4df212492e9766d510cc1f7806f42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7f75223d_76a6d34b",
@@ -48,6 +84,24 @@
       "writtenOn": "2024-02-12T21:25:11Z",
       "side": 1,
       "message": "see comment above. We will probably need to add FAILURE_REASON_NETWORK_RELATED_CRASH here as well.",
+      "revId": "d1e6040ad8a4df212492e9766d510cc1f7806f42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47bdcbd9_5d7c9244",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 827,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-02-27T18:37:44Z",
+      "side": 1,
+      "message": "Following discussion agreed to remove FAILURE_REASON_NETWORK_RELATED_CRASH.",
+      "parentUuid": "7f75223d_76a6d34b",
       "revId": "d1e6040ad8a4df212492e9766d510cc1f7806f42",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
