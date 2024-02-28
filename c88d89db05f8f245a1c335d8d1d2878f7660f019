@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5673853b_374e07e7",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-02-28T22:52:22Z",
+      "side": 1,
+      "message": "(BTW, I can see cases for / against this being 1 vs. 2. Ideally we would be able to exclude or discount manual reboots when detecting bootlooping so we wouldn\u0027t have to worry about this, but so far we haven\u0027t implemented anything like that.)",
+      "parentUuid": "28dc7520_77f184fb",
+      "range": {
+        "startLine": 145,
+        "startChar": 62,
+        "endLine": 145,
+        "endChar": 63
+      },
+      "revId": "c88d89db05f8f245a1c335d8d1d2878f7660f019",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c4332432_0b52ef4b",
