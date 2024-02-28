@@ -16,6 +16,24 @@
       "message": "Can you file a bug on the public issuetracker?",
       "revId": "7a72a46c78d945061d564a48539e054fda5c3595",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad76d60e_69647f37",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1958109
+      },
+      "writtenOn": "2024-02-28T20:23:15Z",
+      "side": 1,
+      "message": "We finally traced the problem down to our builds for certain devices not getting initial-package-stopped-states-aosp.xml (`initial-package-state` was new to me) due to not including the same makefiles. This change might still make sense, but creating an issue with the typically requested information would be very time-consuming, and this no longer looks like it\u0027s as necessary, so I\u0027m going to abandon it. Thanks anyway!",
+      "parentUuid": "7defeee0_587c9453",
+      "revId": "7a72a46c78d945061d564a48539e054fda5c3595",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
