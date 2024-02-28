@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59871ab8_6dd6e117",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1022625
+      },
+      "writtenOn": "2024-02-28T02:26:59Z",
+      "side": 1,
+      "message": "Why is this 2? The newly overloaded constructor defaults to 1?",
+      "range": {
+        "startLine": 145,
+        "startChar": 62,
+        "endLine": 145,
+        "endChar": 63
+      },
+      "revId": "c88d89db05f8f245a1c335d8d1d2878f7660f019",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4332432_0b52ef4b",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 1772,
+      "author": {
+        "id": 1022625
+      },
+      "writtenOn": "2024-02-28T02:26:59Z",
+      "side": 1,
+      "message": "Added overload values should go to the end of the parameters especially if the new parameter is castable to the other parameter types.\n\n```suggestion\n        BootThreshold(int bootTriggerCount, long triggerWindow, int bootMitigationIncrement) {\n```",
+      "range": {
+        "startLine": 1772,
+        "startChar": 44,
+        "endLine": 1772,
+        "endChar": 71
+      },
+      "revId": "c88d89db05f8f245a1c335d8d1d2878f7660f019",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5cc5cfc0_ff5494e3",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 1876,
+      "author": {
+        "id": 1022625
+      },
+      "writtenOn": "2024-02-28T02:26:59Z",
+      "side": 1,
+      "message": "I\u0027m not sure I understand why this parameter is called mBootMitigationIncrement.\n\nThis is rate limiting for after the initial threshold is hit?",
+      "range": {
+        "startLine": 1874,
+        "startChar": 20,
+        "endLine": 1876,
+        "endChar": 36
+      },
+      "revId": "c88d89db05f8f245a1c335d8d1d2878f7660f019",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5312dce6_eef8a597",
+        "filename": "services/tests/mockingservicestests/src/com/android/server/RescuePartyTest.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 433,
+      "author": {
+        "id": 1022625
+      },
+      "writtenOn": "2024-02-28T02:26:59Z",
+      "side": 1,
+      "message": "These are missing assertions based on the behavior stated in the method name. These could be performing settings reset and we wouldn\u0027t know.",
+      "range": {
+        "startLine": 431,
+        "startChar": 8,
+        "endLine": 433,
+        "endChar": 31
+      },
+      "revId": "c88d89db05f8f245a1c335d8d1d2878f7660f019",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e2c4029f_5efe9a88",
+        "filename": "services/tests/mockingservicestests/src/com/android/server/RescuePartyTest.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 741,
+      "author": {
+        "id": 1022625
+      },
+      "writtenOn": "2024-02-28T02:26:59Z",
+      "side": 1,
+      "message": "With all the previous tests you made a copy of the @Test to ensure the behavior with the flag is the same as the old... but here you now only test the flag on behavior? What is the reason behind only testing the flag on behavior here?",
+      "range": {
+        "startLine": 741,
+        "startChar": 8,
+        "endLine": 741,
+        "endChar": 71
+      },
+      "revId": "c88d89db05f8f245a1c335d8d1d2878f7660f019",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "964c184b_61daa6ce",
+        "filename": "tests/PackageWatchdog/src/com/android/server/CrashRecoveryTest.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1022625
+      },
+      "writtenOn": "2024-02-28T02:26:59Z",
+      "side": 1,
+      "message": "These are some massive test methods... can it be split up to better fit a Arrange/Act/Assert?",
+      "range": {
+        "startLine": 323,
+        "startChar": 16,
+        "endLine": 323,
+        "endChar": 75
+      },
+      "revId": "c88d89db05f8f245a1c335d8d1d2878f7660f019",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42fea3fc_da478cbf",
+        "filename": "tests/PackageWatchdog/src/com/android/server/PackageWatchdogTest.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 538,
+      "author": {
+        "id": 1022625
+      },
+      "writtenOn": "2024-02-28T02:26:59Z",
+      "side": 1,
+      "message": "Is the above watchdog.startObservingHealth() Arrays.asList sorted by Impact? Where is its impact determined such that APP_C is chosen?",
+      "range": {
+        "startLine": 538,
+        "startChar": 64,
+        "endLine": 538,
+        "endChar": 86
+      },
+      "revId": "c88d89db05f8f245a1c335d8d1d2878f7660f019",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
