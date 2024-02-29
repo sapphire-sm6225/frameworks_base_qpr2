@@ -26,6 +26,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "024b1927_92b7f1ae",
+        "filename": "native/graphics/jni/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1137703
+      },
+      "writtenOn": "2024-02-29T00:14:44Z",
+      "side": 1,
+      "message": "Please add a comment indicating what\u0027s preventing this from running on host.",
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "dfdf5aa4_5ba4bb38",
         "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
         "patchSetId": 2
