@@ -200,6 +200,23 @@
       },
       "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "094386a1_b14dc1ce",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1137703
+      },
+      "writtenOn": "2024-02-29T00:04:54Z",
+      "side": 1,
+      "message": "If we consume a buffer from the FDP before passing to init (as recommended in https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2974972), then since we\u0027re also checking the header for kHeifFourCCVal above, we\u0027d need to split off the buffer first, then use that buffer for both the header check and to pass to the decoder...",
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
