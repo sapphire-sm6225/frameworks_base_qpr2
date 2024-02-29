@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "141954a1_47404280",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 25
+      },
+      "lineNbr": 1862,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-02-29T14:46:33Z",
+      "side": 1,
+      "message": "Can we not have observer specific code here?\nInstead have something like boot mitigation count as an Observer property and reset for everyone here?\n\nThat we won\u0027t even require persistent system property as the observer state is anyways persisted across reboots.",
+      "revId": "daa6eba17cfc397d54c2a1e157c7eecad1d7f14f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
