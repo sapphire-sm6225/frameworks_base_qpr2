@@ -16,6 +16,23 @@
       "message": "This change only moves the tests. Update linter warning in aosp/2984754",
       "revId": "14ce2d71e866e6a9407ceeb7d81121d691ff7a02",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7cdf98e1_d42338e0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308473
+      },
+      "writtenOn": "2024-03-04T03:42:56Z",
+      "side": 1,
+      "message": "LGTM",
+      "revId": "14ce2d71e866e6a9407ceeb7d81121d691ff7a02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
