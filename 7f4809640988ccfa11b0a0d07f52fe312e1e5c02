@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "abac8032_10e1df04",
+        "filename": "core/java/android/security/responsible_apis_flags.aconfig",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2024-03-04T17:27:26Z",
+      "side": 1,
+      "message": "Maybe in the longer team, we could consider \"Require fs-verity for ELFs\" :P",
+      "range": {
+        "startLine": 48,
+        "startChar": 18,
+        "endLine": 48,
+        "endChar": 44
+      },
+      "revId": "7f4809640988ccfa11b0a0d07f52fe312e1e5c02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7fed9a29_7b042d68",
+        "filename": "core/java/android/security/responsible_apis_flags.aconfig",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2024-03-04T17:27:26Z",
+      "side": 1,
+      "message": "Why does this need to be true?",
+      "range": {
+        "startLine": 50,
+        "startChar": 4,
+        "endLine": 50,
+        "endChar": 28
+      },
+      "revId": "7f4809640988ccfa11b0a0d07f52fe312e1e5c02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
