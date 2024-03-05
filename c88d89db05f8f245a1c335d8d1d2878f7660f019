@@ -336,6 +336,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f2c5d80_3eef77db",
+        "filename": "tests/PackageWatchdog/src/com/android/server/CrashRecoveryTest.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-05T09:29:43Z",
+      "side": 1,
+      "message": "Moved Arrange part to setUpRollbackPackageHealthObserver and setUpRescuePartyObserver. Kept the sequence of the mitigation in one test. Feels like it\u0027s easier to follow logic this way.",
+      "parentUuid": "964c184b_61daa6ce",
+      "range": {
+        "startLine": 323,
+        "startChar": 16,
+        "endLine": 323,
+        "endChar": 75
+      },
+      "revId": "c88d89db05f8f245a1c335d8d1d2878f7660f019",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "42fea3fc_da478cbf",
