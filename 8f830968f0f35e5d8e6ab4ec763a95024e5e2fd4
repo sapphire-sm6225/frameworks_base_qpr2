@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7e87809c_47a5db71",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1304263
+      },
+      "writtenOn": "2024-03-05T09:30:22Z",
+      "side": 1,
+      "message": "Lint issue is addressed in a follow up commit.",
+      "revId": "8f830968f0f35e5d8e6ab4ec763a95024e5e2fd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
