@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "96737f61_74db92d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 27
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1977615
+      },
+      "writtenOn": "2024-03-06T16:08:33Z",
+      "side": 1,
+      "message": "Great work on a tricky problem!",
+      "revId": "9bbc58d9f6473e1aa95518459a9b0645ef816239",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea49adbb_1be23064",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 27
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1977615
+      },
+      "writtenOn": "2024-03-06T16:08:33Z",
+      "side": 1,
+      "message": "Will this not skip all rescue levels for failpackage \u003d null if we use mitigationCount \u003e 0? we only want to skip mitigationCount 1, dont we?",
+      "range": {
+        "startLine": 446,
+        "startChar": 37,
+        "endLine": 446,
+        "endChar": 56
+      },
+      "revId": "9bbc58d9f6473e1aa95518459a9b0645ef816239",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
