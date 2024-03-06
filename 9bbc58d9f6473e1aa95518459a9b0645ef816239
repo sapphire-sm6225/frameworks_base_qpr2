@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfedc846_0503c4c8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 27
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-06T19:22:33Z",
+      "side": 1,
+      "message": "Thank you, couldn\u0027t have done without your help!",
+      "parentUuid": "96737f61_74db92d6",
+      "revId": "9bbc58d9f6473e1aa95518459a9b0645ef816239",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ea49adbb_1be23064",
@@ -31,6 +49,30 @@
       "writtenOn": "2024-03-06T16:08:33Z",
       "side": 1,
       "message": "Will this not skip all rescue levels for failpackage \u003d null if we use mitigationCount \u003e 0? we only want to skip mitigationCount 1, dont we?",
+      "range": {
+        "startLine": 446,
+        "startChar": 37,
+        "endLine": 446,
+        "endChar": 56
+      },
+      "revId": "9bbc58d9f6473e1aa95518459a9b0645ef816239",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49c57a91_553f6a14",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 27
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-06T19:22:33Z",
+      "side": 1,
+      "message": "Yep, we need to move all levels by one when converting from mitigationCount to rescue level.",
+      "parentUuid": "ea49adbb_1be23064",
       "range": {
         "startLine": 446,
         "startChar": 37,
