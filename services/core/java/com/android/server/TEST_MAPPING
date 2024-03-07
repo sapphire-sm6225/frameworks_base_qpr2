@@ -84,6 +84,15 @@
         {
             "name": "CtsVcnTestCases",
             "file_patterns": ["VcnManagementService\\.java"]
+        },
+        {
+            "name": "FrameworksVpnTests",
+            "options": [
+                {
+                    "exclude-annotation": "com.android.testutils.SkipPresubmit"
+                }
+            ],
+            "file_patterns": ["VpnManagerService\\.java"]
         }
     ],
     "presubmit-large": [
@@ -116,11 +125,6 @@
                 }
             ],
             "file_patterns": ["VpnManagerService\\.java"]
-        }
-    ],
-    "postsubmit": [
-        {
-            "name": "FrameworksVpnTests"
         }
     ]
 }
