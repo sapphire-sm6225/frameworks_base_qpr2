@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e16d189_e4dfe5e5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 32
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-03-08T14:37:28Z",
+      "side": 1,
+      "message": "Sorry for the delay in responding -- this looks good, a few comments.",
+      "revId": "85d520a05e98fac3ed6b3e0315517ba64c219b48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "886190a3_13740c9b",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 32
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-03-08T14:37:28Z",
+      "side": 1,
+      "message": "We could make this persist.device_config.configuration.boot_loop_threshold if we wanted to be able to tweak this number via Phenotype I guess. (Sorry if this has already been suggested.)",
+      "revId": "85d520a05e98fac3ed6b3e0315517ba64c219b48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17b586db_add9bf77",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 32
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-03-08T14:37:28Z",
+      "side": 1,
+      "message": "Same as above.",
+      "revId": "85d520a05e98fac3ed6b3e0315517ba64c219b48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "57b31e9e_a0c525c3",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 32
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-03-08T14:37:28Z",
+      "side": 1,
+      "message": "In the context of onBootLoop(), are we skipping this one? (Seems like ideally we would... the device is already rebooting itself.)",
+      "revId": "85d520a05e98fac3ed6b3e0315517ba64c219b48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d2fc75f_7302d771",
+        "filename": "tests/PackageWatchdog/src/com/android/server/CrashRecoveryTest.java",
+        "patchSetId": 32
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-03-08T14:37:28Z",
+      "side": 1,
+      "message": "Where is the test that shows we actually execute level 7 (factory reset) eventually?\n\nAlso, can we keep going beyond that and show that throttling kicks in such that we don\u0027t attempt other high impact mitigations until the throttling period has passed?",
+      "revId": "85d520a05e98fac3ed6b3e0315517ba64c219b48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
