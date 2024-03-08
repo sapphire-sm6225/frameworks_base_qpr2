@@ -84,6 +84,24 @@
       "message": "Where is the test that shows we actually execute level 7 (factory reset) eventually?\n\nAlso, can we keep going beyond that and show that throttling kicks in such that we don\u0027t attempt other high impact mitigations until the throttling period has passed?",
       "revId": "85d520a05e98fac3ed6b3e0315517ba64c219b48",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dac0eb3c_7f254ab5",
+        "filename": "tests/PackageWatchdog/src/com/android/server/CrashRecoveryTest.java",
+        "patchSetId": 32
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1060436
+      },
+      "writtenOn": "2024-03-08T14:55:01Z",
+      "side": 1,
+      "message": "Sorry, I guess the throttling behavior is already tested in RescuePartyTest, not here... but seems like we can confirm that executeBootLoopMitigation(7) does get executed here.",
+      "parentUuid": "4d2fc75f_7302d771",
+      "revId": "85d520a05e98fac3ed6b3e0315517ba64c219b48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
