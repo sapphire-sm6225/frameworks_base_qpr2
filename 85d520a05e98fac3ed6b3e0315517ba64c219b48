@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d29477ee_1e6c764c",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 32
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-09T01:15:16Z",
+      "side": 1,
+      "message": "My miss, Shrinidhi suggested to do it for other field, I should have expanded to these fields as well.",
+      "parentUuid": "886190a3_13740c9b",
+      "revId": "85d520a05e98fac3ed6b3e0315517ba64c219b48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "17b586db_add9bf77",
@@ -52,6 +70,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f46d308_4b7de21f",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 32
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-09T01:15:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "17b586db_add9bf77",
+      "revId": "85d520a05e98fac3ed6b3e0315517ba64c219b48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "57b31e9e_a0c525c3",
@@ -65,6 +101,24 @@
       "writtenOn": "2024-03-08T14:37:28Z",
       "side": 1,
       "message": "In the context of onBootLoop(), are we skipping this one? (Seems like ideally we would... the device is already rebooting itself.)",
+      "revId": "85d520a05e98fac3ed6b3e0315517ba64c219b48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2b19cce_94e9181f",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 32
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-09T01:15:16Z",
+      "side": 1,
+      "message": "We can add changes to skip this, but I think it will hurt readability. Not sure if it\u0027s worth it. Mark it as resolved, if you think it\u0027s worth skipping feel free to unresolve the comment.",
+      "parentUuid": "57b31e9e_a0c525c3",
       "revId": "85d520a05e98fac3ed6b3e0315517ba64c219b48",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -100,6 +154,24 @@
       "side": 1,
       "message": "Sorry, I guess the throttling behavior is already tested in RescuePartyTest, not here... but seems like we can confirm that executeBootLoopMitigation(7) does get executed here.",
       "parentUuid": "4d2fc75f_7302d771",
+      "revId": "85d520a05e98fac3ed6b3e0315517ba64c219b48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5d893eb6_c6b3db65",
+        "filename": "tests/PackageWatchdog/src/com/android/server/CrashRecoveryTest.java",
+        "patchSetId": 32
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-09T01:15:16Z",
+      "side": 1,
+      "message": "For bootloop we skip one level, in this case factory reset happens at boot mitigation 6. If we keep going beyond we can confirm that executeBootLoopMitigation(7) and executeBootLoopMitigation(8) are being called. IIUC on a real device factory reset should reset everything and if phone is still crashlooping then all the mitigations should start from the beginning.",
+      "parentUuid": "dac0eb3c_7f254ab5",
       "revId": "85d520a05e98fac3ed6b3e0315517ba64c219b48",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
