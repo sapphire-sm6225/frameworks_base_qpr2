@@ -1,3 +1,5 @@
+<<<<<<< PATCH SET (46a171 [CrashRecovery] Add System Apis from RescueParty)
+=======
 /*
  * Copyright (C) 2017 The Android Open Source Project
  *
@@ -854,3 +856,4 @@ public class RescueParty {
         }
     }
 }
+>>>>>>> BASE      (a9d3ae Merge "Renaming isAttemptingFactoryReset to new name" into m)
