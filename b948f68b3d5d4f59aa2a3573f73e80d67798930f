@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ebb4ee71_4945cd87",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 12969,
+      "author": {
+        "id": 1561214
+      },
+      "writtenOn": "2024-03-11T23:54:49Z",
+      "side": 1,
+      "message": "What do we do for the `else` clause here?",
+      "revId": "b948f68b3d5d4f59aa2a3573f73e80d67798930f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
