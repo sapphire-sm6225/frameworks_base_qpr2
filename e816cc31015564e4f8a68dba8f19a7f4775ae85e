@@ -16,6 +16,46 @@
       "message": "We\u0027ve seen this and we\u0027re taking a look, will be in touch in a few days.",
       "revId": "e816cc31015564e4f8a68dba8f19a7f4775ae85e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76d20bc5_2b7a66eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1958248
+      },
+      "writtenOn": "2024-03-13T13:59:32Z",
+      "side": 1,
+      "message": "Could you give a little more information about when the scenario that this fixes occurs?",
+      "revId": "e816cc31015564e4f8a68dba8f19a7f4775ae85e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e695d4f3_3bb8c32d",
+        "filename": "services/core/java/com/android/server/wallpaper/WallpaperManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 367,
+      "author": {
+        "id": 1958248
+      },
+      "writtenOn": "2024-03-13T13:59:32Z",
+      "side": 1,
+      "message": "I believe this will cause an early broadcast in the home+lock scenario and should be removed - the broadcast will happen in the callback in the `sysWallpaperChanged` logic.",
+      "range": {
+        "startLine": 367,
+        "startChar": 0,
+        "endLine": 367,
+        "endChar": 39
+      },
+      "revId": "e816cc31015564e4f8a68dba8f19a7f4775ae85e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
