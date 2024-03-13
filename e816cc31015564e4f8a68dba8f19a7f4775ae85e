@@ -56,6 +56,29 @@
       },
       "revId": "e816cc31015564e4f8a68dba8f19a7f4775ae85e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61276f64_9c3b7a19",
+        "filename": "services/core/java/com/android/server/wallpaper/WallpaperManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3341,
+      "author": {
+        "id": 1958248
+      },
+      "writtenOn": "2024-03-13T14:14:01Z",
+      "side": 1,
+      "message": "nit: change to lower case \u0027c\u0027 `sendBroadcastLocked`",
+      "range": {
+        "startLine": 3341,
+        "startChar": 17,
+        "endLine": 3341,
+        "endChar": 36
+      },
+      "revId": "e816cc31015564e4f8a68dba8f19a7f4775ae85e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
