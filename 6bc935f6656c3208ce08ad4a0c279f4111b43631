@@ -261,6 +261,24 @@
       "message": "I think it was decided that we are not going ahead with any kind of flag resets in V, so even if `Flags.recoverabilityDetection()` is true, we should be skipping those steps.\n\nWhile I think if we are sequentially enabling the flag which include resets as well and it is working I don\u0027t see issue with it. But the assumption was that this would start causing problems with aconfig, so there\u0027s a chance that the flag might not be able enabled in next.\ncc: @ancr@google.com",
       "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4de2610a_b68e4dad",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 571,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-15T17:52:09Z",
+      "side": 1,
+      "message": "Temporary disabled deviceConfigReset.",
+      "parentUuid": "a7791613_f7f28e51",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
