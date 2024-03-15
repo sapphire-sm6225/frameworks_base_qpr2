@@ -1,0 +1,140 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28e434ac_6188c6f1",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 534,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-03-15T13:45:11Z",
+      "side": 1,
+      "message": "I didn\u0027t get why would this be not required anymore?",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a91580b3_93fe3ac7",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 558,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-03-15T13:45:11Z",
+      "side": 1,
+      "message": "Should we have a check for `currentObserverInternal` not being null?",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "872005dd_1b4eaddc",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-03-15T13:45:11Z",
+      "side": 1,
+      "message": "I think we should directly call `saveBootMitigationCountToMetadata` for `currentObserverInternal` as only it\u0027s value is changing.",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18fd10e5_f99e0f5b",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 1299,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-03-15T13:45:11Z",
+      "side": 1,
+      "message": "I think we should have some lock around read and write methods of the same file, as I think there might be cases concurrent read/writes. What do you think?",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12b0a35d_5fe162f3",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-03-15T13:45:11Z",
+      "side": 1,
+      "message": "Please make it small caps.\n```suggestion\n    static final String RESCUE_NON_REBOOT_LEVEL_LIMIT \u003d \"persist.sys.rescue_non_reboot_level_limit\";\n```",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fcde3514_3f48de7d",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 444,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-03-15T13:45:11Z",
+      "side": 1,
+      "message": "Can you please help me understand what happens in the current scenario? I think we are still calling those levels even if package is null, so why are we changing it?",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36674261_b3d2e93c",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-03-15T13:45:11Z",
+      "side": 1,
+      "message": "Is this check required? As I see we won\u0027t be calling this function if flag is true.",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a7791613_f7f28e51",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 571,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-03-15T13:45:11Z",
+      "side": 1,
+      "message": "I think it was decided that we are not going ahead with any kind of flag resets in V, so even if `Flags.recoverabilityDetection()` is true, we should be skipping those steps.\n\nWhile I think if we are sequentially enabling the flag which include resets as well and it is working I don\u0027t see issue with it. But the assumption was that this would start causing problems with aconfig, so there\u0027s a chance that the flag might not be able enabled in next.\ncc: @ancr@google.com",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
