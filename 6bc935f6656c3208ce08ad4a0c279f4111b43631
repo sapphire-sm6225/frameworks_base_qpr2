@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d73c1c25_24be9b7a",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 534,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-15T16:54:20Z",
+      "side": 1,
+      "message": "The way it used to work is that next mitigation happens every 5 restarts. We want to have 1st mitigation after the 5th restart and next mitigation every other restart.",
+      "parentUuid": "28e434ac_6188c6f1",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a91580b3_93fe3ac7",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-03-15T13:45:11Z",
       "side": 1,
       "message": "Should we have a check for `currentObserverInternal` not being null?",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "10ea86fb_cf610381",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 558,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-15T16:54:20Z",
+      "side": 1,
+      "message": "`currentObserverToNotify` is part of the `currentObserverInternal`, checking if `currentObserverToNotify` is null is enough.",
+      "parentUuid": "a91580b3_93fe3ac7",
       "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -52,6 +88,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fe97fb94_7200f535",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-15T16:54:20Z",
+      "side": 1,
+      "message": "Inside `incrementAndTest` we call `readAllObserversBootMitigationCountIfNecessary` which deletes all metadata. We need to save all metadata back again.",
+      "parentUuid": "872005dd_1b4eaddc",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "18fd10e5_f99e0f5b",
@@ -65,6 +119,24 @@
       "writtenOn": "2024-03-15T13:45:11Z",
       "side": 1,
       "message": "I think we should have some lock around read and write methods of the same file, as I think there might be cases concurrent read/writes. What do you think?",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef983403_6d4ccbb1",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 1299,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-15T16:54:20Z",
+      "side": 1,
+      "message": "GuardedBy lint showing it as a error. I assume there are issues in the lint where it has trouble figuring out lock in internal class. This function is used in `saveAllObserversBootMitigationCountToMetadata` which has lock.",
+      "parentUuid": "18fd10e5_f99e0f5b",
       "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -86,6 +158,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "70b415e0_718a02eb",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-15T16:54:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "12b0a35d_5fe162f3",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fcde3514_3f48de7d",
@@ -103,6 +193,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca4ab68a_cc447dcb",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 444,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-15T16:54:20Z",
+      "side": 1,
+      "message": "When package is null `RESCUE_LEVEL_SCOPED_DEVICE_CONFIG_RESET` doesn\u0027t do anything. In this case we start with `RESCUE_LEVEL_ALL_DEVICE_CONFIG_RESET`.",
+      "parentUuid": "fcde3514_3f48de7d",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "36674261_b3d2e93c",
@@ -116,6 +224,24 @@
       "writtenOn": "2024-03-15T13:45:11Z",
       "side": 1,
       "message": "Is this check required? As I see we won\u0027t be calling this function if flag is true.",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "82d7b98a_c8657942",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-15T16:54:20Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "36674261_b3d2e93c",
       "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
