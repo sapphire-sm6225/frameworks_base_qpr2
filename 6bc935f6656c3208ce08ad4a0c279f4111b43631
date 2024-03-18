@@ -108,6 +108,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ac511881_955950a1",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-03-18T23:21:15Z",
+      "side": 1,
+      "message": "okay got it, should we then store all the mitigation counts in same file? Not able to find how it exactly works, but we could reduce some latency.",
+      "parentUuid": "fe97fb94_7200f535",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "18fd10e5_f99e0f5b",
         "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
         "patchSetId": 34
@@ -137,6 +155,24 @@
       "side": 1,
       "message": "GuardedBy lint showing it as a error. I assume there are issues in the lint where it has trouble figuring out lock in internal class. This function is used in `saveAllObserversBootMitigationCountToMetadata` which has lock.",
       "parentUuid": "18fd10e5_f99e0f5b",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d288c6e8_ebc0eed0",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 1299,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-03-18T23:21:15Z",
+      "side": 1,
+      "message": "Maybe lets add a comment that both these functions should be called only from those methods, or the methods that hold those locks.",
+      "parentUuid": "ef983403_6d4ccbb1",
       "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -207,6 +243,24 @@
       "side": 1,
       "message": "When package is null `RESCUE_LEVEL_SCOPED_DEVICE_CONFIG_RESET` doesn\u0027t do anything. In this case we start with `RESCUE_LEVEL_ALL_DEVICE_CONFIG_RESET`.",
       "parentUuid": "fcde3514_3f48de7d",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4dd43c09_5c576ecb",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 444,
+      "author": {
+        "id": 1947766
+      },
+      "writtenOn": "2024-03-18T23:21:15Z",
+      "side": 1,
+      "message": "but isn\u0027t it being called in existing scenario as well? So if I understand we are fixing/changing this behaviour. right?",
+      "parentUuid": "ca4ab68a_cc447dcb",
       "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
