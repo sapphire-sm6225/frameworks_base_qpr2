@@ -177,6 +177,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "78ee7db1_83b57d47",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/PackageWatchdog.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 1299,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-19T07:09:49Z",
+      "side": 1,
+      "message": "Added @GuardedBy(\"mLock\") and @SuppressWarnings(\"GuardedBy\") to pass lint.",
+      "parentUuid": "d288c6e8_ebc0eed0",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "12b0a35d_5fe162f3",
@@ -261,6 +279,24 @@
       "side": 1,
       "message": "but isn\u0027t it being called in existing scenario as well? So if I understand we are fixing/changing this behaviour. right?",
       "parentUuid": "ca4ab68a_cc447dcb",
+      "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e5a7f24_1ba81083",
+        "filename": "packages/CrashRecovery/services/java/com/android/server/RescueParty.java",
+        "patchSetId": 34
+      },
+      "lineNbr": 444,
+      "author": {
+        "id": 2030150
+      },
+      "writtenOn": "2024-03-19T07:09:49Z",
+      "side": 1,
+      "message": "Not sure if I understand your question but to clarify getRescueLevel is an overloaded method. This implementation is specific to the new recoverability detection changes. It\u0027s being called for both boot loop and package crashes. For boot loops failedPackage is null and in this case scope device config reset doesn\u0027t do anything. For package crashes failedPackage is not null and scoped device config reset makes sense.\n\nTo be honest this `mitigationCount +\u003d 1` logic can be removed. It would take several extra reboots to get to the same mitigations.",
+      "parentUuid": "4dd43c09_5c576ecb",
       "revId": "6bc935f6656c3208ce08ad4a0c279f4111b43631",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
