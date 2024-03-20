@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "94b7cf39_e353e8aa",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1079424
+      },
+      "writtenOn": "2024-03-20T23:22:00Z",
+      "side": 1,
+      "message": "I don\u0027t think streaming mode would make a difference, but it would be nice to cover the `--streaming` code path in testing.",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 4
+      },
+      "revId": "2286eb99ac1fd2c1682e07707faa83e5eebacb00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "fc2c4be7_06b6840a",
@@ -14,6 +37,46 @@
       "writtenOn": "2024-03-20T09:45:24Z",
       "side": 1,
       "message": "Shukang, this is the flag I am adding for specifying the version. Let me know if you have any comments. Thanks!",
+      "revId": "2286eb99ac1fd2c1682e07707faa83e5eebacb00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c31e8afb_82f8b681",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1079424
+      },
+      "writtenOn": "2024-03-20T23:22:00Z",
+      "side": 1,
+      "message": "LGTM. I have a couple of very minor, non-blocking questions.",
+      "revId": "2286eb99ac1fd2c1682e07707faa83e5eebacb00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89cfafce_e5f53c91",
+        "filename": "core/java/android/app/ProfilerInfo.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1079424
+      },
+      "writtenOn": "2024-03-20T23:22:00Z",
+      "side": 1,
+      "message": "Can you point me to the specification for the flag (the meaning of various bits)? Out of curiosity, if there\u0027s only one bit for the output version, will we ever develop a new format in the future?",
+      "range": {
+        "startLine": 144,
+        "startChar": 19,
+        "endLine": 144,
+        "endChar": 29
+      },
       "revId": "2286eb99ac1fd2c1682e07707faa83e5eebacb00",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
