@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7bbcba5f_fece6da1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-03-20T12:19:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a97c8be1_38e1818c",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 5
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "024b1927_92b7f1ae",
@@ -37,6 +61,24 @@
       "writtenOn": "2024-02-29T00:14:44Z",
       "side": 1,
       "message": "Please add a comment indicating what\u0027s preventing this from running on host.",
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "998ef86d_c8db574e",
+        "filename": "native/graphics/jni/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-03-20T12:19:07Z",
+      "side": 1,
+      "message": "removed `host_supported` from imagedecoder_heif_fuzzer",
+      "parentUuid": "024b1927_92b7f1ae",
       "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -81,6 +123,48 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e02d44e6_592fedb2",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-03-20T12:19:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "30e045cc_cd5d7b18",
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b9a23c7_835da831",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-03-20T12:19:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dfdf5aa4_5ba4bb38",
+      "range": {
+        "startLine": 64,
+        "startChar": 9,
+        "endLine": 64,
+        "endChar": 23
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "00c67701_df9ad2c8",
@@ -94,6 +178,30 @@
       "writtenOn": "2024-02-23T22:36:23Z",
       "side": 1,
       "message": "I\u0027m surprised by this - I thought we could already decode HEIF, since I added the `startThreadPool` code.",
+      "range": {
+        "startLine": 93,
+        "startChar": 0,
+        "endLine": 98,
+        "endChar": 50
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12816908_b92a811e",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-03-20T12:19:07Z",
+      "side": 1,
+      "message": "When the data is of type `HEIF`, it tries to fetch the `media.player` service. The previous fuzzer gave timeout crash when it was ran locally. Added `media.player` and `media.extractor` services in process to resolve the timeout crash.",
+      "parentUuid": "00c67701_df9ad2c8",
       "range": {
         "startLine": 93,
         "startChar": 0,
@@ -129,6 +237,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "634d422c_d74e72eb",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-03-20T12:19:07Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "113f269c_bab46a05",
+      "range": {
+        "startLine": 104,
+        "startChar": 0,
+        "endLine": 105,
+        "endChar": 53
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "324dc37d_cbda23d7",
         "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
         "patchSetId": 2
@@ -140,6 +272,30 @@
       "writtenOn": "2024-02-23T22:36:23Z",
       "side": 1,
       "message": "This doesn\u0027t need a block comment. Also, this should be an imperative statement. e.g.\n\n```\n// Ignore HEIF data when fuzzing non-HEIF image decoders.\n```",
+      "range": {
+        "startLine": 108,
+        "startChar": 0,
+        "endLine": 110,
+        "endChar": 7
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6bd8b45d_d97c27df",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-03-20T12:19:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "324dc37d_cbda23d7",
       "range": {
         "startLine": 108,
         "startChar": 0,
@@ -175,6 +331,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0f15e1df_32b7b17f",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-03-20T12:19:07Z",
+      "side": 1,
+      "message": "The previous patch was skipping data with size less than 7 for all formats. Updated the code to pass data with any size to create decoder if possible.",
+      "parentUuid": "50ffaa2f_3fe1f647",
+      "range": {
+        "startLine": 111,
+        "startChar": 0,
+        "endLine": 113,
+        "endChar": 5
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "173460ea_2b6ba7cc",
         "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
         "patchSetId": 2
@@ -186,6 +366,30 @@
       "writtenOn": "2024-02-23T22:36:23Z",
       "side": 1,
       "message": "This should be a C++ style cast. I think `static_cast` will work here?",
+      "range": {
+        "startLine": 114,
+        "startChar": 22,
+        "endLine": 114,
+        "endChar": 33
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd620e26_27edc6c7",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-03-20T12:19:07Z",
+      "side": 1,
+      "message": "static_cast wont work while casting from a pointer-to-integer type to a pointer-to-object type. Hence, used reinterpret_cast",
+      "parentUuid": "173460ea_2b6ba7cc",
       "range": {
         "startLine": 114,
         "startChar": 22,
@@ -219,6 +423,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "52081570_1ca8e2fb",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-03-20T12:19:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4981ccac_e1aaca58",
+      "range": {
+        "startLine": 108,
+        "startChar": 0,
+        "endLine": 117,
+        "endChar": 5
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "094386a1_b14dc1ce",
@@ -232,6 +460,24 @@
       "writtenOn": "2024-02-29T00:04:54Z",
       "side": 1,
       "message": "If we consume a buffer from the FDP before passing to init (as recommended in https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2974972), then since we\u0027re also checking the header for kHeifFourCCVal above, we\u0027d need to split off the buffer first, then use that buffer for both the header check and to pass to the decoder...",
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1f504a38_510044bf",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-03-20T12:19:07Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "094386a1_b14dc1ce",
       "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
