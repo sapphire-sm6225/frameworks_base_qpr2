@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72e1fb47_d8f1ef89",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1894735
+      },
+      "writtenOn": "2024-03-21T15:48:51Z",
+      "side": 1,
+      "message": "Amith, PTAL. Thanks!",
+      "revId": "ab79ff3a6764e7b4ad8e4023b95bda4073fdc37b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

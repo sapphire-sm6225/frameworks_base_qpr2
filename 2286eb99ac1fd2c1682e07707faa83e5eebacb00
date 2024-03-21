@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "7894ce36_411c5894",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1894735
+      },
+      "writtenOn": "2024-03-21T15:48:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "94b7cf39_e353e8aa",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 4
+      },
+      "revId": "2286eb99ac1fd2c1682e07707faa83e5eebacb00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "fc2c4be7_06b6840a",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 3
@@ -71,6 +95,30 @@
       "writtenOn": "2024-03-20T23:22:00Z",
       "side": 1,
       "message": "Can you point me to the specification for the flag (the meaning of various bits)? Out of curiosity, if there\u0027s only one bit for the output version, will we ever develop a new format in the future?",
+      "range": {
+        "startLine": 144,
+        "startChar": 19,
+        "endLine": 144,
+        "endChar": 29
+      },
+      "revId": "2286eb99ac1fd2c1682e07707faa83e5eebacb00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0f2d936_af1a8e27",
+        "filename": "core/java/android/app/ProfilerInfo.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1894735
+      },
+      "writtenOn": "2024-03-21T15:48:51Z",
+      "side": 1,
+      "message": "Good point. Currently we only have one, but I extended it two bits. There\u0027s no proper documentation yet. I am adding it to dac and also add proper constants to OS.Debug. I will update you as soon as I add documentation for this.",
+      "parentUuid": "89cfafce_e5f53c91",
       "range": {
         "startLine": 144,
         "startChar": 19,
