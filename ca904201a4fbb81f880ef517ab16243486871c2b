@@ -83,6 +83,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbe18ee2_97ffd584",
+        "filename": "native/graphics/jni/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-01T14:17:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "998ef86d_c8db574e",
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dfdf5aa4_5ba4bb38",
@@ -212,6 +230,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "06322765_4ab52c59",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-01T14:17:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "12816908_b92a811e",
+      "range": {
+        "startLine": 93,
+        "startChar": 0,
+        "endLine": 98,
+        "endChar": 50
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "113f269c_bab46a05",
@@ -249,6 +291,30 @@
       "side": 1,
       "message": "Done.",
       "parentUuid": "113f269c_bab46a05",
+      "range": {
+        "startLine": 104,
+        "startChar": 0,
+        "endLine": 105,
+        "endChar": 53
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a336ce7e_7f4a2c6f",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-01T14:17:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "634d422c_d74e72eb",
       "range": {
         "startLine": 104,
         "startChar": 0,
@@ -353,6 +419,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4feb89f2_0f86ab85",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-01T14:17:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0f15e1df_32b7b17f",
+      "range": {
+        "startLine": 111,
+        "startChar": 0,
+        "endLine": 113,
+        "endChar": 5
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "173460ea_2b6ba7cc",
@@ -390,6 +480,30 @@
       "side": 1,
       "message": "static_cast wont work while casting from a pointer-to-integer type to a pointer-to-object type. Hence, used reinterpret_cast",
       "parentUuid": "173460ea_2b6ba7cc",
+      "range": {
+        "startLine": 114,
+        "startChar": 22,
+        "endLine": 114,
+        "endChar": 33
+      },
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e7d0af4_6b646668",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-01T14:17:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fd620e26_27edc6c7",
       "range": {
         "startLine": 114,
         "startChar": 22,
@@ -478,6 +592,24 @@
       "side": 1,
       "message": "Done.",
       "parentUuid": "094386a1_b14dc1ce",
+      "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bdaa1ab3_307c593b",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-01T14:17:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1f504a38_510044bf",
       "revId": "ca904201a4fbb81f880ef517ab16243486871c2b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
