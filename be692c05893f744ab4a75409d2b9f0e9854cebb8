@@ -1,0 +1,181 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23fad952_16ab055d",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-04-02T21:04:41Z",
+      "side": 1,
+      "message": "I think you can declare this where it\u0027s used?",
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a488e09a_9895492b",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-04-02T21:04:41Z",
+      "side": 1,
+      "message": "Looks like [you removed this](https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2974972/comment/3929664a_6a36c42d/) but re-added here?\n\nI think it\u0027s pretty odd to have a `using` statement only conditionally.",
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d2a75fc_2e34cdeb",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-04-02T21:04:41Z",
+      "side": 1,
+      "message": "If we need this line, it should be a part of I2e36e759c6d68700b4c6f27c77a366c8882b208e. You\u0027re not otherwise touching this line.",
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d83ca8b_4ff6af55",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-04-02T21:04:41Z",
+      "side": 1,
+      "message": "`static`",
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "800b8f1b_fa7c0b81",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-04-02T21:04:41Z",
+      "side": 1,
+      "message": "Is this still `FOURCC(\u0027f\u0027, \u0027t\u0027, \u0027y\u0027, \u0027p\u0027);`? I think the old definition is clearer.",
+      "range": {
+        "startLine": 71,
+        "startChar": 28,
+        "endLine": 71,
+        "endChar": 38
+      },
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ea47284_2f67db99",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-04-02T21:04:41Z",
+      "side": 1,
+      "message": "These can be `constexpr`.",
+      "range": {
+        "startLine": 69,
+        "startChar": 0,
+        "endLine": 71,
+        "endChar": 39
+      },
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f9c6eeb_185d4bff",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-04-02T21:04:41Z",
+      "side": 1,
+      "message": "Sorry, I should\u0027ve pointed this out earlier.\n\nWe\u0027re ignoring more than just HEIF, right? I\u0027d say something like:\n\n```\n// We want to ignore HEIF data when fuzzing non-HEIF image decoders. Use FTYP\n// as a signal to ignore, though note that this excludes more than just HEIF.\n// But when this code was added, `AImageDecoder` did not support any formats\n// in FTYP besides HEIF.\n```\n\n(Though feel free to clean that up. I\u0027m not sure I\u0027m referencing FTYP properly.)",
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7da085c_c8189a54",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-04-02T21:04:41Z",
+      "side": 1,
+      "message": "Follow on from [this comment](https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2974973/comment/00c67701_df9ad2c8/). I\u0027m pretty sure this wasn\u0027t necessary for Pixel devices. Maybe this is right, but would need confirmation from someone with more knowledge of the media service, e.g. @dichenzhang@google.com.",
+      "range": {
+        "startLine": 109,
+        "startChar": 0,
+        "endLine": 112,
+        "endChar": 41
+      },
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "348c7f37_480a7b27",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-04-02T21:04:41Z",
+      "side": 1,
+      "message": "Similarly, I have no idea whether this is the right way to handle this.\n\nBut why can\u0027t it be done in `LLVMFuzzerInitialize`?",
+      "range": {
+        "startLine": 122,
+        "startChar": 0,
+        "endLine": 129,
+        "endChar": 7
+      },
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
