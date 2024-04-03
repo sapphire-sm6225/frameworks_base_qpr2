@@ -124,6 +124,23 @@ public class VcnManager {
             "vcn_network_selection_ipsec_packet_loss_percent_threshold";
 
     /**
+     * Key for the maximum sequence number increase per second for the IPsec packet loss detector to
+     * work properly.
+     *
+     * <p>When the increase exceeds this value, it indicates that server might have added a big leap
+     * on the downlink sequence number intentionally. In this case the IPSec packet loss detector
+     * will not report packet loss.
+     *
+     * <p>By default, there will not be a max limit set for the detector. The detector will report
+     * packet loss not matter how big the sequence number increases.
+     *
+     * @hide
+     */
+    @NonNull
+    public static final String VCN_NETWORK_SELECTION_MAX_SEQ_NUM_INCREASE_PER_SECOND_KEY =
+            "vcn_network_selection_max_seq_num_increase_per_second";
+
+    /**
      * Key for the list of timeouts in minute to stop penalizing an underlying network candidate
      *
      * @hide
@@ -180,6 +197,7 @@ public class VcnManager {
                 VCN_NETWORK_SELECTION_WIFI_EXIT_RSSI_THRESHOLD_KEY,
                 VCN_NETWORK_SELECTION_POLL_IPSEC_STATE_INTERVAL_SECONDS_KEY,
                 VCN_NETWORK_SELECTION_IPSEC_PACKET_LOSS_PERCENT_THRESHOLD_KEY,
+                VCN_NETWORK_SELECTION_MAX_SEQ_NUM_INCREASE_PER_SECOND_KEY,
                 VCN_NETWORK_SELECTION_PENALTY_TIMEOUT_MINUTES_LIST_KEY,
                 VCN_RESTRICTED_TRANSPORTS_INT_ARRAY_KEY,
                 VCN_SAFE_MODE_TIMEOUT_SECONDS_KEY,
