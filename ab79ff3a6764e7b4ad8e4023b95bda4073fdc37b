@@ -84,6 +84,24 @@
       "message": "Is there a constant defined in the ART or somewhere which can represent these flags?",
       "revId": "ab79ff3a6764e7b4ad8e4023b95bda4073fdc37b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "737848fe_7bb5a261",
+        "filename": "core/java/android/app/ProfilerInfo.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1894735
+      },
+      "writtenOn": "2024-04-03T09:54:17Z",
+      "side": 1,
+      "message": "Thanks Jing! Yes, this is a constant defined in art here: https://cs.android.com/android/platform/superproject/main/+/main:art/runtime/trace.h;l\u003d365\n\nI reworked this part a bit and I have defined a constant here and added a reference to the art constant here.",
+      "parentUuid": "fb4f61dd_bc4b1980",
+      "revId": "ab79ff3a6764e7b4ad8e4023b95bda4073fdc37b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
