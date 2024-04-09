@@ -64,6 +64,10 @@ public class IpSecPacketLossDetector extends NetworkMetricMonitor {
 
     private static final int PACKET_LOSS_PERCENT_UNAVALAIBLE = -1;
 
+    // Solarwinds NPM uses 10 ICMP echos to calculate packet loss rate (as per
+    // https://thwack.solarwinds.com/products/network-performance-monitor-npm/f/forum/63829/how-is-packet-loss-calculated)
+    private static final int PACKET_LOSS_MIN_EXPECTED_NUM = 10;
+
     @Retention(RetentionPolicy.SOURCE)
     @IntDef(
             prefix = {"PACKET_LOSS_"},
@@ -113,7 +117,7 @@ public class IpSecPacketLossDetector extends NetworkMetricMonitor {
     private static final int MAX_SEQ_NUM_INCREASE_DEFAULT_DISABLED = -1;
 
     private long mPollIpSecStateIntervalMs;
-    private final int mPacketLossRatePercentThreshold;
+    private int mPacketLossRatePercentThreshold;
     private int mMaxSeqNumIncreasePerSecond;
 
     @NonNull private final Handler mHandler;
@@ -265,6 +269,7 @@ public class IpSecPacketLossDetector extends NetworkMetricMonitor {
         mPollIpSecStateIntervalMs = getPollIpSecStateIntervalMs(carrierConfig);
 
         if (Flags.handleSeqNumLeap()) {
+            mPacketLossRatePercentThreshold = getPacketLossRatePercentThreshold(carrierConfig);
             mMaxSeqNumIncreasePerSecond = getMaxSeqNumIncreasePerSecond(carrierConfig);
         }
     }
@@ -470,6 +475,11 @@ public class IpSecPacketLossDetector extends NetworkMetricMonitor {
                             + expectedPktCntDiff
                             + " actualPktCntDiff: "
                             + actualPktCntDiff);
+
+            if (Flags.handleSeqNumLeap() && expectedPktCntDiff < PACKET_LOSS_MIN_EXPECTED_NUM) {
+                // The sample size is too small to generate a reliable loss rate
+                return PacketLossCalculationResult.invalid();
+            }
 
             if (expectedPktCntDiff < 0
                     || expectedPktCntDiff == 0
