@@ -2101,7 +2101,8 @@ static status_t extractInfosFromObject(
             *initialOffset = offset;
         }
         if (CC_UNLIKELY((offset >  UINT32_MAX)
-                || ((long)(offset + size) > UINT32_MAX)
+                || (size > UINT32_MAX)
+                || ((ssize_t)(UINT32_MAX - offset) < (ssize_t)size)
                 || ((offset - *initialOffset) != *totalSize))) {
             if (errorDetailMsg) {
                 *errorDetailMsg = "Error: offset/size in BufferInfo";
