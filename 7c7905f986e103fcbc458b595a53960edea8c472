@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c52edc39_58fc4f88",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1455782
+      },
+      "writtenOn": "2024-04-15T17:41:00Z",
+      "side": 1,
+      "message": "Thank you Mehul for providing the patch! Can you please create a bug [here](https://issuetracker.google.com/issues/new?component\u003d1161519\u0026template\u003d1662302) and CC me (danielnorman@google.com)?\n\nNew Android APIs require a bit of internal process work for approval and public release timing, and API changes also need to use the new Android flagging infrastructure and come with CTS tests (both of which my team can give pointers), so we can discuss those details in the bug.",
+      "revId": "7c7905f986e103fcbc458b595a53960edea8c472",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
