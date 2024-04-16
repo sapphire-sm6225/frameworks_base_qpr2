@@ -3510,6 +3510,9 @@ final class InstallPackageHelper {
                     }
                     results.add(new ApexManager.ScanResult(ai, pkg, pkg.getPackageName()));
                 } catch (PackageManagerException e) {
+                    if (null != ai.modulePath && ai.modulePath.contains("/data/apex/active/")) {
+                        SystemProperties.set("sys.revert.data.apex", "1");
+                    }
                     throw new IllegalStateException("Failed to scan: " + ai.modulePath, e);
                 }
             } else if (throwable instanceof PackageManagerException) {
