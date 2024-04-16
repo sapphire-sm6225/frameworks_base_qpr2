@@ -17334,16 +17334,17 @@ public class ActivityManagerService extends IActivityManager.Stub
                 throw new IllegalArgumentException("null fd");
             }
 
+            mOomAdjuster.mCachedAppOptimizer.enableFreezer(false);
+
             synchronized (this) {
                 ProcessRecord proc = findProcessLOSP(process, userId, "dumpHeap");
                 IApplicationThread thread;
                 if (proc == null || (thread = proc.getThread()) == null) {
+                    mOomAdjuster.mCachedAppOptimizer.enableFreezer(true);
                     throw new IllegalArgumentException("Unknown process: " + process);
                 }
 
                 enforceDebuggable(proc);
-
-                mOomAdjuster.mCachedAppOptimizer.enableFreezer(false);
 
                 final RemoteCallback intermediateCallback = new RemoteCallback(
                         new RemoteCallback.OnResultListener() {
