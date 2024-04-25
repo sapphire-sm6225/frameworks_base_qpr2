@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "04c70689_43cc66ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1072623
+      },
+      "writtenOn": "2024-04-25T17:08:45Z",
+      "side": 1,
+      "message": "@ntmyren@google.com: could you help review this CL? Also, could you help advise on which tests could be run to validate and update the commit message?\n\nI\u0027m adding you here as it seems like you added this logic back in 2021 with:\n\n\u003e https://android.googlesource.com/platform/frameworks/base/+/7008c4d5e424585b8cbfd759bbe9343a6c7ac767%5E%21/#F0\n\nIf you\u0027re not the right point of contact, could you help add whoever should review this? Thank you 😊",
+      "revId": "bd181b686fb8e76bba105a2d0042d8aededa01ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
