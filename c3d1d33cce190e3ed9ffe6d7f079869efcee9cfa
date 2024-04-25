@@ -16,6 +16,24 @@
       "message": "If we don\u0027t want this blank line, it should be removed in I2e36e759c6d68700b4c6f27c77a366c8882b208e, but I think we probably want it?",
       "revId": "c3d1d33cce190e3ed9ffe6d7f079869efcee9cfa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "187f7d97_93d9e768",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-25T10:36:22Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "3367bcaf_29414159",
+      "revId": "c3d1d33cce190e3ed9ffe6d7f079869efcee9cfa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0c67a726_a29473f9",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-25T10:36:22Z",
+      "side": 1,
+      "message": "It has to be global bool variable since we have to add services only once (in the first fuzzer run).",
+      "parentUuid": "23fad952_16ab055d",
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a488e09a_9895492b",
         "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
         "patchSetId": 6
@@ -31,6 +49,24 @@
       "writtenOn": "2024-04-02T21:04:41Z",
       "side": 1,
       "message": "Looks like [you removed this](https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2974972/comment/3929664a_6a36c42d/) but re-added here?\n\nI think it\u0027s pretty odd to have a `using` statement only conditionally.",
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7912218f_571bfa4e",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-25T10:36:22Z",
+      "side": 1,
+      "message": "The definitions of `IServiceManager`, `FakeServiceManager`, `MediaplayerService` and `MediaExtractorService` for `imagedecoder_heif_fuzzer` are defined in `android`. Hence, android namespace was added here.",
+      "parentUuid": "a488e09a_9895492b",
       "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -52,6 +88,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "26e8b0df_a5cc63bf",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-25T10:36:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0d2a75fc_2e34cdeb",
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0d83ca8b_4ff6af55",
@@ -65,6 +119,24 @@
       "writtenOn": "2024-04-02T21:04:41Z",
       "side": 1,
       "message": "`static`",
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "252af2c8_5e5381ea",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-25T10:36:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0d83ca8b_4ff6af55",
       "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -115,6 +187,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9fbef630_7d9d7ce0",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-25T10:36:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0ea47284_2f67db99",
+      "range": {
+        "startLine": 69,
+        "startChar": 0,
+        "endLine": 71,
+        "endChar": 39
+      },
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cabedb26_4a010020",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-25T10:36:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "800b8f1b_fa7c0b81",
+      "range": {
+        "startLine": 71,
+        "startChar": 28,
+        "endLine": 71,
+        "endChar": 38
+      },
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9f9c6eeb_185d4bff",
@@ -128,6 +248,24 @@
       "writtenOn": "2024-04-02T21:04:41Z",
       "side": 1,
       "message": "Sorry, I should\u0027ve pointed this out earlier.\n\nWe\u0027re ignoring more than just HEIF, right? I\u0027d say something like:\n\n```\n// We want to ignore HEIF data when fuzzing non-HEIF image decoders. Use FTYP\n// as a signal to ignore, though note that this excludes more than just HEIF.\n// But when this code was added, `AImageDecoder` did not support any formats\n// in FTYP besides HEIF.\n```\n\n(Though feel free to clean that up. I\u0027m not sure I\u0027m referencing FTYP properly.)",
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5f65383_11c26e60",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-25T10:36:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9f9c6eeb_185d4bff",
       "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -168,6 +306,30 @@
       "writtenOn": "2024-04-02T21:04:41Z",
       "side": 1,
       "message": "Similarly, I have no idea whether this is the right way to handle this.\n\nBut why can\u0027t it be done in `LLVMFuzzerInitialize`?",
+      "range": {
+        "startLine": 122,
+        "startChar": 0,
+        "endLine": 129,
+        "endChar": 7
+      },
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62e90cb5_8af94b4e",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-04-25T10:36:22Z",
+      "side": 1,
+      "message": "`FuzzedDataProvider` is required to add services to `fakeServiceManager` via random binder. But since we cannot pass `FuzzedDataProvider` to `LLVMFuzzerInitialize`, it was done in `callOnceHEIF`.",
+      "parentUuid": "348c7f37_480a7b27",
       "range": {
         "startLine": 122,
         "startChar": 0,
