@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "21e49d56_72221866",
+        "filename": "api/StubLibraries.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1221,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2024-05-03T07:47:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7fe2c421_7aa52e28",
+      "revId": "723287e1e582f2623c915b822cca1af312c5afcf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "80e59dff_eba64255",
@@ -31,6 +49,30 @@
       "writtenOn": "2024-05-02T21:08:01Z",
       "side": 1,
       "message": "`android_system_server_stubs_complete_current_with_test_libs`?",
+      "range": {
+        "startLine": 1259,
+        "startChar": 11,
+        "endLine": 1259,
+        "endChar": 47
+      },
+      "revId": "723287e1e582f2623c915b822cca1af312c5afcf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41d3e552_5b875eb5",
+        "filename": "api/StubLibraries.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1259,
+      "author": {
+        "id": 1039338
+      },
+      "writtenOn": "2024-05-03T07:47:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "80e59dff_eba64255",
       "range": {
         "startLine": 1259,
         "startChar": 11,
