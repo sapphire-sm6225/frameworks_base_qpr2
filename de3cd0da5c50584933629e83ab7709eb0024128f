@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33a3db90_3892808c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1055548
+      },
+      "writtenOn": "2024-05-08T15:15:59Z",
+      "side": 1,
+      "message": "lgtm, I think this is great, and agree that we should shy away from specific solutions. (Maybe mentioning the new callingApp API may be worth considering tho.) Let\u0027s please have Torne check this as well.",
+      "revId": "de3cd0da5c50584933629e83ab7709eb0024128f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
