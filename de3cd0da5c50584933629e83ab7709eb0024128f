@@ -16,6 +16,92 @@
       "message": "lgtm, I think this is great, and agree that we should shy away from specific solutions. (Maybe mentioning the new callingApp API may be worth considering tho.) Let\u0027s please have Torne check this as well.",
       "revId": "de3cd0da5c50584933629e83ab7709eb0024128f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e38717fd_40fee2b8",
+        "filename": "core/java/android/webkit/WebChromeClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 524,
+      "author": {
+        "id": 1021004
+      },
+      "writtenOn": "2024-05-08T15:32:01Z",
+      "side": 1,
+      "message": "\"validity\" might be interpreted as \"does the file exist\" etc which isn\u0027t really what we mean.\n\nI think it\u0027d be good to be a bit more explicit here but not sure how to word it; we want to make it clear that WebView doesn\u0027t enforce any restrictions on the URIs returned here and can access anything that your app can access, so you shouldn\u0027t pass URIs from an untrusted source without checking what they refer to..",
+      "range": {
+        "startLine": 524,
+        "startChar": 7,
+        "endLine": 524,
+        "endChar": 15
+      },
+      "revId": "de3cd0da5c50584933629e83ab7709eb0024128f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dff77577_b943894b",
+        "filename": "core/java/android/webkit/WebChromeClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 1021004
+      },
+      "writtenOn": "2024-05-08T15:32:01Z",
+      "side": 1,
+      "message": "I don\u0027t think we should say \"data Uri\" here in case that reads like we mean `data:`, and \"sensitive app data\" doesn\u0027t seem like it really communicates what the risk is - the problem is that it might refer to *your app\u0027s* data, whereas developers might incorrectly assume that the picker can only return URIs to data *it* can access.\n\nMaybe something like: \"might return a Uri that points to something it could not access itself, such as your own app\u0027s sensitive data files\" ?",
+      "range": {
+        "startLine": 565,
+        "startChar": 64,
+        "endLine": 565,
+        "endChar": 68
+      },
+      "revId": "de3cd0da5c50584933629e83ab7709eb0024128f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0463d68a_59549155",
+        "filename": "core/java/android/webkit/WebChromeClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 566,
+      "author": {
+        "id": 1021004
+      },
+      "writtenOn": "2024-05-08T15:32:01Z",
+      "side": 1,
+      "message": "here I think we should also just say \"Uris should be validated...\" and not mention \"data\"",
+      "range": {
+        "startLine": 566,
+        "startChar": 34,
+        "endLine": 566,
+        "endChar": 44
+      },
+      "revId": "de3cd0da5c50584933629e83ab7709eb0024128f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "06a706e1_f8e62ada",
+        "filename": "core/java/android/webkit/WebChromeClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 632,
+      "author": {
+        "id": 1021004
+      },
+      "writtenOn": "2024-05-08T15:32:01Z",
+      "side": 1,
+      "message": "as above",
+      "revId": "de3cd0da5c50584933629e83ab7709eb0024128f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
