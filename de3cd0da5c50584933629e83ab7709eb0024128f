@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "82e7c377_4aaddff9",
+        "filename": "core/java/android/webkit/WebChromeClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 524,
+      "author": {
+        "id": 1966761
+      },
+      "writtenOn": "2024-05-09T14:09:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e38717fd_40fee2b8",
+      "range": {
+        "startLine": 524,
+        "startChar": 7,
+        "endLine": 524,
+        "endChar": 15
+      },
+      "revId": "de3cd0da5c50584933629e83ab7709eb0024128f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dff77577_b943894b",
@@ -54,6 +78,54 @@
       "writtenOn": "2024-05-08T15:32:01Z",
       "side": 1,
       "message": "I don\u0027t think we should say \"data Uri\" here in case that reads like we mean `data:`, and \"sensitive app data\" doesn\u0027t seem like it really communicates what the risk is - the problem is that it might refer to *your app\u0027s* data, whereas developers might incorrectly assume that the picker can only return URIs to data *it* can access.\n\nMaybe something like: \"might return a Uri that points to something it could not access itself, such as your own app\u0027s sensitive data files\" ?",
+      "range": {
+        "startLine": 565,
+        "startChar": 64,
+        "endLine": 565,
+        "endChar": 68
+      },
+      "revId": "de3cd0da5c50584933629e83ab7709eb0024128f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f61e828_d2028a2b",
+        "filename": "core/java/android/webkit/WebChromeClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 1966761
+      },
+      "writtenOn": "2024-05-09T14:09:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dff77577_b943894b",
+      "range": {
+        "startLine": 565,
+        "startChar": 64,
+        "endLine": 565,
+        "endChar": 68
+      },
+      "revId": "de3cd0da5c50584933629e83ab7709eb0024128f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "da128982_98d79564",
+        "filename": "core/java/android/webkit/WebChromeClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 1966761
+      },
+      "writtenOn": "2024-05-09T14:09:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dff77577_b943894b",
       "range": {
         "startLine": 565,
         "startChar": 64,
@@ -87,6 +159,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "58bd79da_8e8afda8",
+        "filename": "core/java/android/webkit/WebChromeClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 566,
+      "author": {
+        "id": 1966761
+      },
+      "writtenOn": "2024-05-09T14:09:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0463d68a_59549155",
+      "range": {
+        "startLine": 566,
+        "startChar": 34,
+        "endLine": 566,
+        "endChar": 44
+      },
+      "revId": "de3cd0da5c50584933629e83ab7709eb0024128f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "06a706e1_f8e62ada",
@@ -100,6 +196,24 @@
       "writtenOn": "2024-05-08T15:32:01Z",
       "side": 1,
       "message": "as above",
+      "revId": "de3cd0da5c50584933629e83ab7709eb0024128f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bea759f2_6b3eaf32",
+        "filename": "core/java/android/webkit/WebChromeClient.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 632,
+      "author": {
+        "id": 1966761
+      },
+      "writtenOn": "2024-05-09T14:09:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "06a706e1_f8e62ada",
       "revId": "de3cd0da5c50584933629e83ab7709eb0024128f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
