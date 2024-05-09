@@ -16,6 +16,23 @@
       "message": "friendly ping @frameworks folks",
       "revId": "0ce0461d9c4e364042601c674d193a9ebd970ed8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d379b3c_50e04e6e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1453063
+      },
+      "writtenOn": "2024-05-09T10:40:08Z",
+      "side": 1,
+      "message": "friendly ping @ chris/nicolas for OWNERS",
+      "revId": "0ce0461d9c4e364042601c674d193a9ebd970ed8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
