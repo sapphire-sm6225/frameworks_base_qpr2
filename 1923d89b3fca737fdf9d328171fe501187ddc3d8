@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "833a6020_098e5b0c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1396139
+      },
+      "writtenOn": "2024-05-13T07:17:07Z",
+      "side": 1,
+      "message": "Hello,\n\nWe are developers from Xiaomi team. We found that when an intent can match multiple PreferredActivities, only the first one will be matched, such as:\n// First\n605a75b com.miui.home/.launcher.Launcher\nmMatch\u003d0x100000 mAlways\u003dtrue\nSelected from:\n   com.miui.home/.launcher.Launcher\n   com.android.test/.Launcher\n   com.android.settings/.FallbackHome\nAction: \"android.intent.action.MAIN\"\nCategory: \"android.intent.category.HOME\"\nCategory: \"android.intent.category.DEFAULT\"\nCategory: \"android.intent.category.BROWSABLE\"\n// Second\n3414276 com.miui.home/.launcher.Launcher\nmMatch\u003d0x100000 mAlways\u003dtrue\nSelected from:\n   com.miui.home/.launcher.Launcher\n   com.android.settings/.FallbackHome\nAction: \"android.intent.action.MAIN\"\nCategory: \"android.intent.category.HOME\"\nCategory: \"android.intent.category.DEFAULT\"\nWhen com.android.test/.Launcher is disabled, if an application uses resolveActivity to query the default desktop through Intent \"android.intent.action.MAIN\" and \"android.intent.category.HOME\", the first PreferredActivity cannot be matched and will be null.",
+      "revId": "1923d89b3fca737fdf9d328171fe501187ddc3d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
