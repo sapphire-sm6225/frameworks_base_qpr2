@@ -33,6 +33,41 @@
       "message": "Alekhya,\n\nThank you for traiging this issue! However, we already have implemented a different solution, that will be released alongside android 15",
       "revId": "bd181b686fb8e76bba105a2d0042d8aededa01ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "265029c1_7dfb7b54",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2069320
+      },
+      "writtenOn": "2024-05-14T15:05:14Z",
+      "side": 1,
+      "message": "Hello Nate, We wanted to know if there is any plan to backport this change to Android 14. If not, can we get the patch so we can apply it on our end. Thank you.",
+      "revId": "bd181b686fb8e76bba105a2d0042d8aededa01ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6fd0005_b57aa332",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2069320
+      },
+      "writtenOn": "2024-05-14T15:05:14Z",
+      "side": 1,
+      "message": "Hello Nate, We wanted to know if there is any plan to backport this change to Android 14. If not, can we get the patch so we can apply it on our end. Thank you.",
+      "parentUuid": "c8714402_73dcd95e",
+      "revId": "bd181b686fb8e76bba105a2d0042d8aededa01ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
