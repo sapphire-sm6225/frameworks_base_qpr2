@@ -68,6 +68,24 @@
       "parentUuid": "c8714402_73dcd95e",
       "revId": "bd181b686fb8e76bba105a2d0042d8aededa01ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0fb79eb2_b30d2ff4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1572720
+      },
+      "writtenOn": "2024-05-14T15:34:16Z",
+      "side": 1,
+      "message": "The patch has been released as a GMS partner bulletin for May 2024, with backports back to Android 12.",
+      "parentUuid": "265029c1_7dfb7b54",
+      "revId": "bd181b686fb8e76bba105a2d0042d8aededa01ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
