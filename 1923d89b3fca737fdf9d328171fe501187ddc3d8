@@ -34,6 +34,24 @@
       "parentUuid": "833a6020_098e5b0c",
       "revId": "1923d89b3fca737fdf9d328171fe501187ddc3d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "57cc7786_e59088a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1396139
+      },
+      "writtenOn": "2024-05-14T02:05:28Z",
+      "side": 1,
+      "message": "The reason for this problem is more complicated.\nFirst, we will only make some optimizations for the system desktop in animation, gesture operations, etc. on the default desktop. But due to historical reasons, it has not used the RoleManager API.\nIn addition, we will replace the default desktop with a new desktop in extreme power saving scenarios. It also uses PackageManager#replacePreferredActivity, but CATEGORY_BROWSABLE is added during setting, resulting in two PreferredActivities appearing in HOME. When the user installs a desktop-type application, only the first one will be matched and null will be returned, causing the optimization to fail.\nThese scenes may not be reproduced on Pixel.\nWe have replaced the above scenarios with the RoleManager API and have solved the problem. However, I found that the second PreferredActivity that should return the result was not matched when matching here, so I repaired it and verified that the problem can be solved.",
+      "parentUuid": "6fac9f13_1ebbacf2",
+      "revId": "1923d89b3fca737fdf9d328171fe501187ddc3d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
