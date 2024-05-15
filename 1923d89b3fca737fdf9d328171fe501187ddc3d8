@@ -52,6 +52,24 @@
       "parentUuid": "6fac9f13_1ebbacf2",
       "revId": "1923d89b3fca737fdf9d328171fe501187ddc3d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c1450d3_03d4efbe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2024-05-15T00:21:20Z",
+      "side": 1,
+      "message": "The change here would apply to not only HOME but also other preferred activity selections. The scenario you described seems to be a peculiar scenario that only applies to your system. Normally there shouldn\u0027t be two preferred or previously chosen activities. The change here would change that behavior. `PackageManager#replacePreferredActivity` is also deprecated because apps are not supposed to change preferred activities. Maybe I\u0027m not fully understanding your scenario, but I wonder if you could just RoleManager to set the default desktop to the power-saving one only when the device needs it?",
+      "parentUuid": "57cc7786_e59088a5",
+      "revId": "1923d89b3fca737fdf9d328171fe501187ddc3d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
