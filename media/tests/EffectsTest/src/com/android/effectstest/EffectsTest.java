@@ -105,7 +105,7 @@ public class EffectsTest extends Activity {
         AudioEffect.Descriptor[] mDescriptors;
 
         public EffectListAdapter(Context context, AudioEffect.Descriptor[] descriptors) {
-            Log.d(TAG, "EffectListAdapter contructor");
+            Log.d(TAG, "EffectListAdapter constructor");
             mContext = context;
             mDescriptors = descriptors;
             for (int i = 0; i < mDescriptors.length; i++) {
