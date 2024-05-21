@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "287dd898_44473d17",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1455782
+      },
+      "writtenOn": "2024-05-21T22:31:10Z",
+      "side": 1,
+      "message": "Please add `Bug: 334954140` here.\n\nThat will help our infra automatically tie this change to the bug.",
+      "revId": "bd59f28fdabc6388c22fe83046f77be3cc24c1ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a695b3f4_0cedc6ef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1455782
+      },
+      "writtenOn": "2024-05-21T22:31:10Z",
+      "side": 1,
+      "message": "Adding Casey for API review.",
+      "revId": "bd59f28fdabc6388c22fe83046f77be3cc24c1ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
