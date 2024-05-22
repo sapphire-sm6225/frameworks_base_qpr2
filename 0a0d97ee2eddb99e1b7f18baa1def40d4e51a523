@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "debf9ad9_a8616cff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040388
+      },
+      "writtenOn": "2024-05-22T01:08:09Z",
+      "side": 1,
+      "message": "Thanks for the patch! API LGTM with doc nits. Adding alanv@ for API-Review +2.",
+      "revId": "0a0d97ee2eddb99e1b7f18baa1def40d4e51a523",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43759b38_f53857e7",
+        "filename": "core/java/android/accessibilityservice/AccessibilityService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 629,
+      "author": {
+        "id": 1040388
+      },
+      "writtenOn": "2024-05-22T01:08:09Z",
+      "side": 1,
+      "message": "```suggestion\n     * Action to trigger menu key event.\n```",
+      "range": {
+        "startLine": 629,
+        "startChar": 7,
+        "endLine": 629,
+        "endChar": 31
+      },
+      "revId": "0a0d97ee2eddb99e1b7f18baa1def40d4e51a523",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db4c1248_8742e416",
+        "filename": "packages/SystemUI/src/com/android/systemui/accessibility/SystemActions.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1040388
+      },
+      "writtenOn": "2024-05-22T01:08:09Z",
+      "side": 1,
+      "message": "```suggestion\n     * Action ID to trigger menu key event.\n```",
+      "range": {
+        "startLine": 182,
+        "startChar": 7,
+        "endLine": 182,
+        "endChar": 30
+      },
+      "revId": "0a0d97ee2eddb99e1b7f18baa1def40d4e51a523",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
