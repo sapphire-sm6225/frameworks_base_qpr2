@@ -115,6 +115,7 @@ import static com.android.server.LockGuard.INDEX_WINDOW;
 import static com.android.server.LockGuard.installLock;
 import static com.android.server.policy.PhoneWindowManager.TRACE_WAIT_FOR_ALL_WINDOWS_DRAWN_METHOD;
 import static com.android.server.policy.WindowManagerPolicy.FINISH_LAYOUT_REDO_WALLPAPER;
+import static com.android.server.wm.ActivityRecord.State.RESUMED;
 import static com.android.server.wm.ActivityTaskManagerService.POWER_MODE_REASON_CHANGE_DISPLAY;
 import static com.android.server.wm.DisplayContent.IME_TARGET_CONTROL;
 import static com.android.server.wm.DisplayContent.IME_TARGET_LAYERING;
@@ -2442,6 +2443,14 @@ public class WindowManagerService extends IWindowManager.Stub
                 }
 
                 Trace.traceEnd(TRACE_TAG_WINDOW_MANAGER);
+            }
+
+            ActivityRecord r = win.mActivityRecord;
+            if (r != null && !focusMayChange) {
+                if (r.getState() == RESUMED && r.isVisibleRequested()) {
+                    focusMayChange = true;
+                    Slog.d(TAG, "updateFocusedWindow for resumed activity which is visible requested");
+                }
             }
 
             if (focusMayChange) {
