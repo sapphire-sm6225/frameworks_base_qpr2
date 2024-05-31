@@ -808,6 +808,10 @@ public class InputMethodService extends AbstractInputMethodService {
         public void unbindInput() {
             if (DEBUG) Log.v(TAG, "unbindInput(): binding=" + mInputBinding
                     + " ic=" + mInputConnection);
+            // Finish current handwriting session, if exists. Without this, if there are any active
+            // handwriting sessions, and is not finished yet, the input method can keep capturing
+            // stylus MotionEvents.
+            finishStylusHandwriting();
             // Unbind input is per process per display.
             onUnbindInput();
             mInputBinding = null;
