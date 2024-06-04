@@ -783,6 +783,9 @@ public final class Parcel {
      * {@link #dataSize}.
      */
     public final void setDataPosition(int pos) {
+        if (pos < 0) {
+            throw new IllegalArgumentException("pos < 0 (actual: " + pos + ")");
+        }
         nativeSetDataPosition(mNativePtr, pos);
     }
 
