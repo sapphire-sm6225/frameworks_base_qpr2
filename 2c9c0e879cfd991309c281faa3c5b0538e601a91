@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58505f25_62fed382",
+        "filename": "services/core/java/com/android/server/om/OverlayManagerService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 922,
+      "author": {
+        "id": 1080076
+      },
+      "writtenOn": "2024-06-05T18:31:53Z",
+      "side": 1,
+      "message": "all our dogfooders are on userdebug builds, I think allowing non-root shell to just fabricate overlays for every Android team member is too dangerous. IMO it\u0027s fine to keep them over a reboot, but this part is definitely bad",
+      "range": {
+        "startLine": 922,
+        "startChar": 52,
+        "endLine": 922,
+        "endChar": 68
+      },
+      "revId": "2c9c0e879cfd991309c281faa3c5b0538e601a91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
