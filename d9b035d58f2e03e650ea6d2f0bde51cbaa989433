@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1cc2ef3b_cc9d210b",
+        "filename": "services/accessibility/java/com/android/server/accessibility/UiAutomationManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1455782
+      },
+      "writtenOn": "2024-06-05T16:51:37Z",
+      "side": 1,
+      "message": "With this version I believe we can still get a NPE: if another thread executes in between lines 289 and 290 and sets mUiAutomationService to null.\n\nI think we may want to make a local copy of this var inside the synchronized lock block near line 277, and then use the local var uiAutomationService outside the lock here.\n\n```suggestion\n                    final IAccessibilityServiceClient serviceInterface;\n                    final UiAutomationService uiAutomationService;\n                    synchronized (mLock) {\n                        serviceInterface \u003d mServiceInterface;\n                        uiAutomationService \u003d mUiAutomationService;\n                        if (serviceInterface \u003d\u003d null) {\n                            mService \u003d null;\n                        } else {\n                            mService \u003d mServiceInterface.asBinder();\n                            mService.linkToDeath(this, 0);\n                        }\n                    }\n                    // If the serviceInterface is null, the UiAutomation has been shut down on\n                    // another thread.\n                    if (serviceInterface !\u003d null) {\n                        if (Flags.addWindowTokenWithoutLock() \u0026\u0026 uiAutomationService !\u003d null) {\n                            uiAutomationService.addWindowTokensForAllDisplays();\n                        }\n```",
+      "range": {
+        "startLine": 276,
+        "startChar": 20,
+        "endLine": 291,
+        "endChar": 25
+      },
+      "revId": "d9b035d58f2e03e650ea6d2f0bde51cbaa989433",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
