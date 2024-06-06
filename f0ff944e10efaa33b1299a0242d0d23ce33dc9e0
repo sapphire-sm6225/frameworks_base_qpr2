@@ -16,6 +16,23 @@
       "message": "Adding Riley for the \"Review-Enforcement\" requirement of two Google reviewers.",
       "revId": "f0ff944e10efaa33b1299a0242d0d23ce33dc9e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22255ed8_0881330e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1455782
+      },
+      "writtenOn": "2024-06-06T18:36:28Z",
+      "side": 1,
+      "message": "There\u0027s a merge conflict into internal so I\u0027ll have to cherrypick this internally first.",
+      "revId": "f0ff944e10efaa33b1299a0242d0d23ce33dc9e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
