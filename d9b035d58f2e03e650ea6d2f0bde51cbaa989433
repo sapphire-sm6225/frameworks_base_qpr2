@@ -22,6 +22,30 @@
       },
       "revId": "d9b035d58f2e03e650ea6d2f0bde51cbaa989433",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e560b03_85087a68",
+        "filename": "services/accessibility/java/com/android/server/accessibility/UiAutomationManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1944626
+      },
+      "writtenOn": "2024-06-06T06:25:38Z",
+      "side": 1,
+      "message": "Yes, you are right, only add null check may still get NPE. I have considered adding lock protection, but there is a risk of deadlock in system_server. Yes, your plan is better.",
+      "parentUuid": "1cc2ef3b_cc9d210b",
+      "range": {
+        "startLine": 276,
+        "startChar": 20,
+        "endLine": 291,
+        "endChar": 25
+      },
+      "revId": "d9b035d58f2e03e650ea6d2f0bde51cbaa989433",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
