@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "793fd78f_c278b435",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1455782
+      },
+      "writtenOn": "2024-06-07T19:35:22Z",
+      "side": 1,
+      "message": "Adding Josh for `core/res` OWNERS",
+      "revId": "a67233312eea0ad0445edbfd368b369aa06e4e88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
