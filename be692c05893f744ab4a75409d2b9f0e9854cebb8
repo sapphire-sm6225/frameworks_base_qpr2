@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4965cf39_44951c4c",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-06-10T13:59:05Z",
+      "side": 1,
+      "message": "Looks like you\u0027ve made it `static` and moved it to where it\u0027s used, which should be fine.",
+      "parentUuid": "0c67a726_a29473f9",
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a488e09a_9895492b",
@@ -67,6 +85,24 @@
       "side": 1,
       "message": "The definitions of `IServiceManager`, `FakeServiceManager`, `MediaplayerService` and `MediaExtractorService` for `imagedecoder_heif_fuzzer` are defined in `android`. Hence, android namespace was added here.",
       "parentUuid": "a488e09a_9895492b",
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40a158b4_963b10a4",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-06-10T13:59:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7912218f_571bfa4e",
       "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
