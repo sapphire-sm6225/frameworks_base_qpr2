@@ -130,6 +130,12 @@ public class SafeActivityOptions {
         if (options == null && callerOptions == null) {
             return null;
         }
+        if (options != null) {
+            options.setLaunchWindowingMode(mOriginalOptions.getLaunchWindowingMode());
+        }
+        if (callerOptions != null) {
+            callerOptions.setLaunchWindowingMode(mCallerOptions.getLaunchWindowingMode());
+        }
 
         final SafeActivityOptions safeOptions = new SafeActivityOptions(options,
                 mOriginalCallingPid, mOriginalCallingUid);
