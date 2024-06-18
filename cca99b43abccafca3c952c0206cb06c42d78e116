@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14c4cb2b_45e2e15e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3475320
+      },
+      "writtenOn": "2024-06-18T13:15:37Z",
+      "side": 1,
+      "message": "https://source.android.com/docs/setup/download#verifying-git-tags",
+      "revId": "cca99b43abccafca3c952c0206cb06c42d78e116",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
