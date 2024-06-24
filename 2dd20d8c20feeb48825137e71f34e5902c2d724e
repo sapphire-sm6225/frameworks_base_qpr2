@@ -16,6 +16,23 @@
       "message": "+ogunwale, can you suggest an appropriate owner for review here?",
       "revId": "2dd20d8c20feeb48825137e71f34e5902c2d724e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "09fa47e0_b6cbdb60",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1972759
+      },
+      "writtenOn": "2024-06-24T23:33:30Z",
+      "side": 1,
+      "message": "Hi @yuanhuan@oppo.corp-partner.google.com\n\nb/343560313 is marked as fixed already. Do we still need this CL?",
+      "revId": "2dd20d8c20feeb48825137e71f34e5902c2d724e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
