@@ -352,7 +352,6 @@ cc_library_shared_for_libandroid_runtime {
                 "libpdfium",
                 "libimg_utils",
                 "libnetd_client",
-                "libprocessgroup",
                 "libnativebridge_lazy",
                 "libnativeloader_lazy",
                 "libmemunreachable",
