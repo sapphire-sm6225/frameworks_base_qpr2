@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "890dcbc2_ccb85d00",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1884045
+      },
+      "writtenOn": "2024-07-04T15:47:09Z",
+      "side": 1,
+      "message": "Hi all, this is a platform patch on `android13-dev` for OEMs, to fix an P1 issue that prevents them from using the August Mainline train prebuilts. Can anyone provide an owner\u0027s approval? Thanks!",
+      "revId": "66f68d0190040eb7497c0a07555d83c6a5abed50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
