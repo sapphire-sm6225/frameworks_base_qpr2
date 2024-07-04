@@ -16,6 +16,24 @@
       "message": "Hi all, this is a platform patch on `android13-dev` for OEMs, to fix an P1 issue that prevents them from using the August Mainline train prebuilts. Can anyone provide an owner\u0027s approval? Thanks!",
       "revId": "66f68d0190040eb7497c0a07555d83c6a5abed50",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5e0644b_184e7ea3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1045544
+      },
+      "writtenOn": "2024-07-04T16:03:41Z",
+      "side": 1,
+      "message": "Riddle can OWNERS-approve. You will have a better chance of him noticing if you remove the 5 other reviewers and self-+2 vote so it\u0027s clear the CL still needs review.",
+      "parentUuid": "890dcbc2_ccb85d00",
+      "revId": "66f68d0190040eb7497c0a07555d83c6a5abed50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
