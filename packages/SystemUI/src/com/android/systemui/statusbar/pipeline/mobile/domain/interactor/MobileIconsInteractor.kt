@@ -53,6 +53,7 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.mapLatest
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.transformLatest
+import kotlinx.coroutines.launch
 
 /**
  * Business layer logic for the set of mobile subscription icons.
@@ -219,6 +220,19 @@ constructor(
                 initialValue = listOf(),
             )
             .stateIn(scope, SharingStarted.WhileSubscribed(), listOf())
+
+    private val subscriptionIdsFlow: StateFlow<List<Int>> =
+        filteredSubscriptions
+            .mapLatest { subscriptions -> subscriptions.map { it.subscriptionId } }
+            .stateIn(scope, SharingStarted.WhileSubscribed(), listOf())
+
+    init {
+        scope.launch { subscriptionIdsFlow.collect { invalidateCache(it) } }
+    }
+
+    private fun invalidateCache(subIds: List<Int>) {
+        reuseCache.keys.filter { !subIds.contains(it) }.forEach { id -> reuseCache.remove(id) }
+    }
 
     private fun filterSubsBasedOnOpportunistic(
         subList: List<SubscriptionModel>,
