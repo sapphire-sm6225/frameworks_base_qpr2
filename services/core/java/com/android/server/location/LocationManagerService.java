@@ -1422,6 +1422,9 @@ public class LocationManagerService extends ILocationManager.Stub implements
         }
 
         final LocationProviderManager manager = getOrAddLocationProviderManager(provider);
+        if (D) {
+            Log.d(TAG, packageName + " added mock provider override for " + provider);
+        }
         manager.setMockProvider(new MockLocationProvider(properties, identity,
                 new ArraySet<>(extraAttributionTags)));
     }
@@ -1439,7 +1442,9 @@ public class LocationManagerService extends ILocationManager.Stub implements
             if (manager == null) {
                 return;
             }
-
+            if (D) {
+                Log.d(TAG, packageName + " removed mock provider override for " + provider);
+            }
             manager.setMockProvider(null);
             if (!manager.hasProvider()) {
                 removeLocationProviderManager(manager);
@@ -1464,7 +1469,9 @@ public class LocationManagerService extends ILocationManager.Stub implements
         if (manager == null) {
             throw new IllegalArgumentException("provider doesn't exist: " + provider);
         }
-
+        if (D) {
+            Log.d(TAG, packageName + " set mock location for " + provider + " provider");
+        }
         manager.setMockProviderLocation(location);
     }
 
