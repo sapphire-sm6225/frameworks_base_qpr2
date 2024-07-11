@@ -69,6 +69,24 @@
       "parentUuid": "b8f6c821_c38b0c30",
       "revId": "e8f765134315e64e61aef2ba3b52a16de25efe66",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3344d337_c1cd57be",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3019,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-07-11T22:56:17Z",
+      "side": 1,
+      "message": "\u003e This operation in LockSettingsStrongAuth is called removeUser. I think a better name for the operation would have been LockSettingsStrongAuth#clearUserState or something along those lines.\n\nWell it\u0027s this CL that makes the name an issue.  Could you update the name accordingly?",
+      "parentUuid": "9ad8570e_3a9a6add",
+      "revId": "e8f765134315e64e61aef2ba3b52a16de25efe66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
