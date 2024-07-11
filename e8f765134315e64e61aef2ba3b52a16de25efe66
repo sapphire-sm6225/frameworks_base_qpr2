@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa7d6fe0_7164e13b",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-07-11T20:54:27Z",
+      "side": 1,
+      "message": "Please don\u0027t import `Flags` like this, since there are a lot of different `Flags`.  This file already uses four of them (`android.app.admin.Flags`, `android.os.Flags`, `android.multiuser.Flags`, `android.security.Flags`).  Just use the fully-qualified name.",
+      "revId": "e8f765134315e64e61aef2ba3b52a16de25efe66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8f6c821_c38b0c30",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3019,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-07-11T20:54:27Z",
+      "side": 1,
+      "message": "Is this correct?  The user is not being removed, yet `removeUser` is being called.  Why is it not `reportUnlock` in both cases?",
+      "revId": "e8f765134315e64e61aef2ba3b52a16de25efe66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
