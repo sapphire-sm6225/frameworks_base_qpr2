@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6b72a98_43cf795b",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1950366
+      },
+      "writtenOn": "2024-07-11T22:07:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fa7d6fe0_7164e13b",
+      "revId": "e8f765134315e64e61aef2ba3b52a16de25efe66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b8f6c821_c38b0c30",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-07-11T20:54:27Z",
       "side": 1,
       "message": "Is this correct?  The user is not being removed, yet `removeUser` is being called.  Why is it not `reportUnlock` in both cases?",
+      "revId": "e8f765134315e64e61aef2ba3b52a16de25efe66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ad8570e_3a9a6add",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3019,
+      "author": {
+        "id": 1950366
+      },
+      "writtenOn": "2024-07-11T22:07:25Z",
+      "side": 1,
+      "message": "This is correct. In the case where a new credential is added, we want to report an unlock, i.e. set the Strong auth flag to `STRONG_AUTH_NOT_REQUIRED`, the same behaviour as if the user had verified the credential.\n\nIn the case where the credential cleared, i.e. set to None, I think we should \"clear\" the strong auth state to the vacuous state, i.e. whatever is the default flag, to be consistent with the current state for a user who has no credential. This operation in LockSettingsStrongAuth is called `removeUser`. I think a better name for the operation would have been `LockSettingsStrongAuth#clearUserState` or something along those lines. \n\nThe StrongAuth state doesn\u0027t really have meaning when there is no credential for the user, but I think we should err on being consistent with current state rather than introducing a new state.",
+      "parentUuid": "b8f6c821_c38b0c30",
       "revId": "e8f765134315e64e61aef2ba3b52a16de25efe66",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
