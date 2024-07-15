@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e11222be_cd43730a",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3003,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-07-15T19:13:48Z",
+      "side": 1,
+      "message": "Can you add a comment here that explains why this method is called here?  I guess it is because the user is assumed to have entered the new LSKF as part of setting it, and thus they should not be required to enter it again anytime soon?  In the case of a token-based reset it\u0027s not necessarily true that the user actually entered the new LSKF, so I wonder if this is actually the right behavior in that case.\n\nAlso, the new LSKF isn\u0027t actually set until the line `setCurrentLskfBasedProtectorId(newProtectorId, userId);` below.  I think that the strong auth flags should not be updated until after the LSKF is set.  Otherwise they could take effect for the old LSKF rather than the new one.",
+      "revId": "6e6eb809af67ee3ccbdf4df906a79248dceb7508",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ace91a4_a738cd9a",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3021,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-07-15T19:13:48Z",
+      "side": 1,
+      "message": "Is this needed for correctness?  I would expect that the strong auth flags of unsecured users are never used and that this part of the change isn\u0027t actually needed.  Setting the strong auth flags of unsecured users to a consistent value anyway could be a good idea, but I would expect that value to be `STRONG_AUTH_NOT_REQUIRED`, not the \"default value\" which is normally (maybe even always?) `STRONG_AUTH_REQUIRED_AFTER_BOOT`.  It seems weird for the flags to say that strong auth is required, when in fact the user does not have strong auth available.",
+      "range": {
+        "startLine": 3017,
+        "startChar": 0,
+        "endLine": 3021,
+        "endChar": 13
+      },
+      "revId": "6e6eb809af67ee3ccbdf4df906a79248dceb7508",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
