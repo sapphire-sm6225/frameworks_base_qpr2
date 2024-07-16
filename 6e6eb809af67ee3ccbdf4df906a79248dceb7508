@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a26b3860_6123363c",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3003,
+      "author": {
+        "id": 1950366
+      },
+      "writtenOn": "2024-07-16T21:40:37Z",
+      "side": 1,
+      "message": "\u003e In the case of a token-based reset it\u0027s not necessarily true that the user actually entered the new LSKF, so I wonder if this is actually the right behavior in that case.\n\nGood point. This logic should only happen after new credentials are set with the SP unlocked with a saved credential. I\u0027ve renamed `setLockCredentialInternal` to `setLockCredentialWithSavedCredential` to make the helper explicitly distinct from `setLockCredentialWithToken`.",
+      "parentUuid": "e11222be_cd43730a",
+      "revId": "6e6eb809af67ee3ccbdf4df906a79248dceb7508",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6ace91a4_a738cd9a",
@@ -31,6 +49,30 @@
       "writtenOn": "2024-07-15T19:13:48Z",
       "side": 1,
       "message": "Is this needed for correctness?  I would expect that the strong auth flags of unsecured users are never used and that this part of the change isn\u0027t actually needed.  Setting the strong auth flags of unsecured users to a consistent value anyway could be a good idea, but I would expect that value to be `STRONG_AUTH_NOT_REQUIRED`, not the \"default value\" which is normally (maybe even always?) `STRONG_AUTH_REQUIRED_AFTER_BOOT`.  It seems weird for the flags to say that strong auth is required, when in fact the user does not have strong auth available.",
+      "range": {
+        "startLine": 3017,
+        "startChar": 0,
+        "endLine": 3021,
+        "endChar": 13
+      },
+      "revId": "6e6eb809af67ee3ccbdf4df906a79248dceb7508",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "621cd5fd_c81429cc",
+        "filename": "services/core/java/com/android/server/locksettings/LockSettingsService.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 3021,
+      "author": {
+        "id": 1950366
+      },
+      "writtenOn": "2024-07-16T21:40:37Z",
+      "side": 1,
+      "message": "It\u0027s not needed for this fix, since the strong auth flag shouldn\u0027t have meaning for a user with a none credential.\n\n\u003e Setting the strong auth flags of unsecured users to a consistent value anyway could be a good idea\n\nI agree in principle, but would rather not do that without more analysis on potential side effects. Users without LSKF currently have the default flags until a `userPresent` call.\n\nAdditionally, there is interaction with the configuration for default strong auth flags. Should the consistent value override the default value? Should the default value be deprecated in favour of the consistent value? These questions warrant further discussion but don\u0027t need to be addressed in this change.\n https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/java/com/android/internal/widget/LockPatternUtils.java;l\u003d1743\n \nI\u0027d like to track the refactor of strong auth value for users with none credentials in a separate bug. Since we\u0027re already leaving a \"dirty\" strong auth state when removing LSKF from a user, I suppose we\u0027re fine excluding this part of the change since it\u0027s the status quo. I\u0027ll rename the flag accordingly.\n\n\nWDYT?",
+      "parentUuid": "6ace91a4_a738cd9a",
       "range": {
         "startLine": 3017,
         "startChar": 0,
