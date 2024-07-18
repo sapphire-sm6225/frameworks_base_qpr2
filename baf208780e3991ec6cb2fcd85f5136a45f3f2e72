@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0d04748_abade839",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 11
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1950366
+      },
+      "writtenOn": "2024-07-18T21:56:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea124a76_f1ae2cd9",
+      "range": {
+        "startLine": 7,
+        "startChar": 59,
+        "endLine": 7,
+        "endChar": 70
+      },
+      "revId": "baf208780e3991ec6cb2fcd85f5136a45f3f2e72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "13ea14ad_425f8d03",
@@ -41,6 +65,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ccdd7ae_6f5f17a4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 11
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1950366
+      },
+      "writtenOn": "2024-07-18T21:56:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "13ea14ad_425f8d03",
+      "revId": "baf208780e3991ec6cb2fcd85f5136a45f3f2e72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "243415ce_a1698430",
@@ -54,6 +96,24 @@
       "writtenOn": "2024-07-18T19:55:18Z",
       "side": 1,
       "message": "I recommend `atest com.android.server.locksettings` since it includes more tests that might be relevant here.",
+      "revId": "baf208780e3991ec6cb2fcd85f5136a45f3f2e72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d58904a_665f6907",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 11
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1950366
+      },
+      "writtenOn": "2024-07-18T21:56:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "243415ce_a1698430",
       "revId": "baf208780e3991ec6cb2fcd85f5136a45f3f2e72",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
