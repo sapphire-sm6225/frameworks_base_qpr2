@@ -33,6 +33,24 @@
       "message": "Hi @scroggo@google.com,\nDichen has reviewed the CL. Please have final look.",
       "revId": "34d01324ba380788f5d5137227442d7030eb12b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2aef8afb_5a9ef056",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-07-26T14:31:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c105b656_22cfb5f6",
+      "revId": "34d01324ba380788f5d5137227442d7030eb12b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
