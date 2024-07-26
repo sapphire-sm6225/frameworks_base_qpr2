@@ -329,6 +329,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f85e86ec_6e4f81fc",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-07-26T07:45:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b7da085c_c8189a54",
+      "range": {
+        "startLine": 109,
+        "startChar": 0,
+        "endLine": 112,
+        "endChar": 41
+      },
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "348c7f37_480a7b27",
@@ -366,6 +390,30 @@
       "side": 1,
       "message": "`FuzzedDataProvider` is required to add services to `fakeServiceManager` via random binder. But since we cannot pass `FuzzedDataProvider` to `LLVMFuzzerInitialize`, it was done in `callOnceHEIF`.",
       "parentUuid": "348c7f37_480a7b27",
+      "range": {
+        "startLine": 122,
+        "startChar": 0,
+        "endLine": 129,
+        "endChar": 7
+      },
+      "revId": "be692c05893f744ab4a75409d2b9f0e9854cebb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41d99265_f37f6490",
+        "filename": "native/graphics/jni/fuzz/fuzz_imagedecoder.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-07-26T07:45:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "62e90cb5_8af94b4e",
       "range": {
         "startLine": 122,
         "startChar": 0,
