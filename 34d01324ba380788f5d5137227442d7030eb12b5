@@ -51,6 +51,23 @@
       "parentUuid": "c105b656_22cfb5f6",
       "revId": "34d01324ba380788f5d5137227442d7030eb12b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b09c342_b9efdd82",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-07-30T12:53:54Z",
+      "side": 1,
+      "message": "Hi @scroggo@google.com,\n\nI cannot trigger autosubmit since lint is blocked with an issue regarding ownership of new fuzz target `imagedecoder_heif_fuzzer`. We are not able to fix it from our end. Please advise next steps.\n\nThanks.",
+      "revId": "34d01324ba380788f5d5137227442d7030eb12b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
