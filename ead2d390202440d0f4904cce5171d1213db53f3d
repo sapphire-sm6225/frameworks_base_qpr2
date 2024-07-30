@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5cc81a2f_8dd17935",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3545041
+      },
+      "writtenOn": "2024-07-30T17:09:50Z",
+      "side": 1,
+      "message": "Can it be merged? I have removed it from the topic.",
+      "revId": "ead2d390202440d0f4904cce5171d1213db53f3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
