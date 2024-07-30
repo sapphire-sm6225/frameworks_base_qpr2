@@ -103,6 +103,24 @@
       "message": "Moving from [the earlier comment](https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2974973/comments/0b09c342_b9efdd82), I think you need the following in this block:\n\n```\nteam: trendy_team_android_core_graphics_stack\n```",
       "revId": "34d01324ba380788f5d5137227442d7030eb12b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c1bac50_afb370ee",
+        "filename": "native/graphics/jni/Android.bp",
+        "patchSetId": 9
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-07-30T19:36:14Z",
+      "side": 1,
+      "message": "(I\u0027m basing this on ag/27411699.)",
+      "parentUuid": "bc4ff05c_dcb5cd61",
+      "revId": "34d01324ba380788f5d5137227442d7030eb12b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
