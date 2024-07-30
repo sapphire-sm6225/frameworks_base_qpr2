@@ -68,6 +68,41 @@
       "message": "Hi @scroggo@google.com,\n\nI cannot trigger autosubmit since lint is blocked with an issue regarding ownership of new fuzz target `imagedecoder_heif_fuzzer`. We are not able to fix it from our end. Please advise next steps.\n\nThanks.",
       "revId": "34d01324ba380788f5d5137227442d7030eb12b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7852b9ec_53b2a65e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-07-30T19:35:44Z",
+      "side": 1,
+      "message": "I think it should look like\n```\nteam: trendy_team_android_core_graphics_stack\n```\n\nin the `Android.bp`. Moving this comment there for clarity.",
+      "parentUuid": "0b09c342_b9efdd82",
+      "revId": "34d01324ba380788f5d5137227442d7030eb12b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc4ff05c_dcb5cd61",
+        "filename": "native/graphics/jni/Android.bp",
+        "patchSetId": 9
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1012974
+      },
+      "writtenOn": "2024-07-30T19:35:44Z",
+      "side": 1,
+      "message": "Moving from [the earlier comment](https://android-review.git.corp.google.com/c/platform/frameworks/base/+/2974973/comments/0b09c342_b9efdd82), I think you need the following in this block:\n\n```\nteam: trendy_team_android_core_graphics_stack\n```",
+      "revId": "34d01324ba380788f5d5137227442d7030eb12b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
