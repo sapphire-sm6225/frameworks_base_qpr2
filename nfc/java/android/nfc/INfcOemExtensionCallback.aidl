@@ -21,5 +21,19 @@ import android.nfc.Tag;
  * @hide
  */
 interface INfcOemExtensionCallback {
-   void onTagConnected(boolean connected, in Tag tag);
+   oneway void onTagConnected(boolean connected, in Tag tag);
+   oneway void onStateUpdated(int state);
+   boolean onApplyRouting();
+   boolean onNdefRead();
+   boolean onEnable();
+   boolean onDisable();
+   oneway void onBootStarted();
+   oneway void onEnableStarted();
+   oneway void onDisableStarted();
+   oneway void onBootFinished(boolean result);
+   oneway void onEnableFinished(boolean result);
+   oneway void onDisableFinished(boolean result);
+   boolean onTagDispatch();
+   oneway void onRoutingChanged();
+   oneway void onHceEventReceived(int action);
 }
