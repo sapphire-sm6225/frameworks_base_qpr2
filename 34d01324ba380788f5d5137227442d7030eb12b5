@@ -121,6 +121,24 @@
       "parentUuid": "bc4ff05c_dcb5cd61",
       "revId": "34d01324ba380788f5d5137227442d7030eb12b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b275ba57_f62f4ff6",
+        "filename": "native/graphics/jni/Android.bp",
+        "patchSetId": 9
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 2046576
+      },
+      "writtenOn": "2024-08-02T05:12:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4c1bac50_afb370ee",
+      "revId": "34d01324ba380788f5d5137227442d7030eb12b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
