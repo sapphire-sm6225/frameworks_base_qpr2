@@ -1458,6 +1458,11 @@ public class AudioDeviceBroker {
         sendIMsgNoDelay(MSG_I_BROADCAST_BT_CONNECTION_STATE, SENDMSG_QUEUE, state);
     }
 
+    /*package*/ void postBroadcastStickyIntentToCurrentProfileGroup(Intent intent) {
+        sendILMsgNoDelay(MSG_L_BROADCAST_STICKY_INTENT_TO_CURRENT_PROFILE_GROUP,
+                SENDMSG_REPLACE, intent);
+    }
+
     /*package*/ void postBroadcastBecomingNoisy() {
         sendMsgNoDelay(MSG_BROADCAST_AUDIO_BECOMING_NOISY, SENDMSG_REPLACE);
     }
@@ -1679,7 +1684,7 @@ public class AudioDeviceBroker {
         return mBtHelper.getLeAudioGroupAddresses(groupId);
     }
 
-    /*package*/ void broadcastStickyIntentToCurrentProfileGroup(Intent intent) {
+    /*package*/ void onBroadcastStickyIntentToCurrentProfileGroup(Intent intent) {
         mSystemServer.broadcastStickyIntentToCurrentProfileGroup(intent);
     }
 
@@ -1902,6 +1907,9 @@ public class AudioDeviceBroker {
                 } break;
                 case MSG_BROADCAST_AUDIO_BECOMING_NOISY:
                     onSendBecomingNoisyIntent();
+                    break;
+                case MSG_L_BROADCAST_STICKY_INTENT_TO_CURRENT_PROFILE_GROUP:
+                    onBroadcastStickyIntentToCurrentProfileGroup((Intent) msg.obj);
                     break;
                 case MSG_II_SET_HEARING_AID_VOLUME:
                     synchronized (mDeviceStateLock) {
@@ -2163,8 +2171,7 @@ public class AudioDeviceBroker {
     private static final int MSG_I_UPDATE_LE_AUDIO_GROUP_ADDRESSES = 57;
     private static final int MSG_L_SYNCHRONIZE_ADI_DEVICES_IN_INVENTORY = 58;
     private static final int MSG_L_UPDATED_ADI_DEVICE_STATE = 59;
-
-
+    private static final int MSG_L_BROADCAST_STICKY_INTENT_TO_CURRENT_PROFILE_GROUP = 60;
 
     private static boolean isMessageHandledUnderWakelock(int msgId) {
         switch(msgId) {
