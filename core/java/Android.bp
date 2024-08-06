@@ -14,6 +14,11 @@ aidl_library {
     hdrs: ["android/hardware/HardwareBuffer.aidl"],
 }
 
+aidl_library {
+    name: "AttributionSource_aidl",
+    hdrs: ["android/content/AttributionSource.aidl"],
+}
+
 filegroup {
     name: "framework-core-sources",
     srcs: [

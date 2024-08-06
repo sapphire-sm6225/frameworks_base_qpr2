@@ -17,4 +17,4 @@
 package android.content;
 
 @JavaOnlyStableParcelable
-parcelable AttributionSource;
+parcelable AttributionSource rust_type "android_content::AttributionSource";
