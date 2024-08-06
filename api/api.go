@@ -107,7 +107,7 @@ func (a *CombinedApis) apiFingerprintStubDeps(ctx android.BottomUpMutatorContext
 }
 
 func (a *CombinedApis) DepsMutator(ctx android.BottomUpMutatorContext) {
-	ctx.AddDependency(ctx.Module(), nil, a.apiFingerprintStubDeps(ctx)...)
+	ctx.AddFarVariationDependencies(nil, nil, a.apiFingerprintStubDeps(ctx)...)
 }
 
 func (a *CombinedApis) GenerateAndroidBuildActions(ctx android.ModuleContext) {
