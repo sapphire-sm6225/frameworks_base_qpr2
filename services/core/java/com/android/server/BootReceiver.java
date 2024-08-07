@@ -290,6 +290,8 @@ public class BootReceiver extends BroadcastReceiver {
                 .append("\n")
                 .append("Boot info:\n")
                 .append("Last boot reason: ").append(bootReason).append("\n")
+                // Add buffer for gmscore 2nd truncate
+                .append("------------------End of Footer------------------\n")
                 .toString();
         }
 
