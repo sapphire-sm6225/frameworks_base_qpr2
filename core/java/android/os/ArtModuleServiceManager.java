@@ -37,10 +37,12 @@ public class ArtModuleServiceManager {
     /** A class that exposes the method to obtain each system service. */
     public static final class ServiceRegisterer {
         @NonNull private final String mServiceName;
+        @NonNull private final int mTimeoutMs;
 
         /** @hide */
-        public ServiceRegisterer(@NonNull String serviceName) {
+        public ServiceRegisterer(@NonNull String serviceName, int timeoutMs) {
             mServiceName = serviceName;
+            mTimeoutMs = timeoutMs;
         }
 
         /**
@@ -49,31 +51,31 @@ public class ArtModuleServiceManager {
          * If the service is not running, servicemanager will attempt to start it, and this function
          * will wait for it to be ready.
          *
-         * @return {@code null} only if there are permission problems or fatal errors.
+         * @return {@code null} only if there are permission problems, timeout, or fatal errors.
          */
         @Nullable
         public IBinder waitForService() {
-            return ServiceManager.waitForService(mServiceName);
+            return ServiceManager.waitForService(mServiceName, mTimeoutMs);
         }
     }
 
     /** Returns {@link ServiceRegisterer} for the "artd" service. */
     @NonNull
     public ServiceRegisterer getArtdServiceRegisterer() {
-        return new ServiceRegisterer("artd");
+        return new ServiceRegisterer("artd", Integer.MAX_VALUE /* timeoutMs */);
     }
 
     /** Returns {@link ServiceRegisterer} for the "artd_pre_reboot" service. */
     @NonNull
     @FlaggedApi(Flags.FLAG_USE_ART_SERVICE_V2)
     public ServiceRegisterer getArtdPreRebootServiceRegisterer() {
-        return new ServiceRegisterer("artd_pre_reboot");
+        return new ServiceRegisterer("artd_pre_reboot", 5000 /* timeoutMs */);
     }
 
     /** Returns {@link ServiceRegisterer} for the "dexopt_chroot_setup" service. */
     @NonNull
     @FlaggedApi(Flags.FLAG_USE_ART_SERVICE_V2)
     public ServiceRegisterer getDexoptChrootSetupServiceRegisterer() {
-        return new ServiceRegisterer("dexopt_chroot_setup");
+        return new ServiceRegisterer("dexopt_chroot_setup", Integer.MAX_VALUE /* timeoutMs */);
     }
 }
