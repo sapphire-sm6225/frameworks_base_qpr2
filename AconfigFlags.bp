@@ -839,8 +839,20 @@ aconfig_declarations {
 java_aconfig_library {
     name: "android.net.platform.flags-aconfig-java",
     aconfig_declarations: "android.net.platform.flags-aconfig",
+    apex_available: [
+        "com.android.tethering",
+    ],
     defaults: ["framework-minus-apex-aconfig-java-defaults"],
-    visibility: [":__subpackages__"],
+    visibility: [
+        ":__subpackages__",
+        "//packages/modules/Connectivity:__subpackages__",
+    ],
+    min_sdk_version: "30",
+}
+
+cc_aconfig_library {
+    name: "android.net.platform.flags-aconfig-cc",
+    aconfig_declarations: "android.net.platform.flags-aconfig",
 }
 
 java_aconfig_library {
