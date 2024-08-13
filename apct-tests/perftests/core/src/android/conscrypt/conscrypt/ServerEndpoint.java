@@ -33,6 +33,7 @@ import javax.net.ssl.SSLException;
 import javax.net.ssl.SSLServerSocketFactory;
 import javax.net.ssl.SSLSocket;
 import javax.net.ssl.SSLSocketFactory;
+import org.conscrypt.TestUtils;
 
 /**
  * A simple socket-based test server.
@@ -77,7 +78,7 @@ final class ServerEndpoint {
     ServerEndpoint(SSLSocketFactory socketFactory, SSLServerSocketFactory serverSocketFactory,
             int messageSize, String[] protocols,
             String[] cipherSuites) throws IOException {
-        this.serverSocket = serverSocketFactory.createServerSocket();
+        this.serverSocket = serverSocketFactory.createServerSocket(TestUtils.pickUnusedPort());
         this.socketFactory = socketFactory;
         this.messageSize = messageSize;
         this.protocols = protocols;
