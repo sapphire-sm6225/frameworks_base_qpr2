@@ -55,7 +55,7 @@ fun main(args: Array<String>) {
         val outFile = File(aidlFileName)
         val outWriter = outFile.bufferedWriter()
         for (parcelable in parcelables) {
-            outWriter.write("parcelable ")
+            outWriter.write("@JavaOnlyStableParcelable parcelable ")
             outWriter.write(parcelable.replace('/', '.').replace('$', '.'))
             outWriter.write(";\n")
         }
