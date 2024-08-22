@@ -73,6 +73,7 @@ genrule {
     visibility: ["//visibility:public"],
 }
 
+<<<<<<< HEAD   (9b0459 Merge "Added new framework-pdf jar inside MediaProvider modu)
 genrule {
     name: "frameworks-base-api-current.txt",
     srcs: [
@@ -94,6 +95,62 @@ genrule {
         ":framework-wifi{.public.api.txt}",
         ":i18n.module.public.api{.public.api.txt}",
         ":non-updatable-current.txt",
+||||||| BASE
+combined_apis {
+    name: "frameworks-base-api",
+    bootclasspath: [
+        "android.net.ipsec.ike",
+        "art.module.public.api",
+        "conscrypt.module.public.api",
+        "framework-adservices",
+        "framework-appsearch",
+        "framework-bluetooth",
+        "framework-connectivity",
+        "framework-connectivity-t",
+        "framework-graphics",
+        "framework-media",
+        "framework-mediaprovider",
+        "framework-ondevicepersonalization",
+        "framework-pdf",
+        "framework-permission",
+        "framework-permission-s",
+        "framework-scheduling",
+        "framework-sdkextensions",
+        "framework-statsd",
+        "framework-sdksandbox",
+        "framework-tethering",
+        "framework-uwb",
+        "framework-wifi",
+        "i18n.module.public.api",
+=======
+combined_apis {
+    name: "frameworks-base-api",
+    bootclasspath: [
+        "android.net.ipsec.ike",
+        "art.module.public.api",
+        "conscrypt.module.public.api",
+        "framework-adservices",
+        "framework-appsearch",
+        "framework-bluetooth",
+        "framework-connectivity",
+        "framework-connectivity-t",
+        "framework-graphics",
+        "framework-media",
+        "framework-mediaprovider",
+        "framework-ondevicepersonalization",
+        "framework-pdf",
+        "framework-permission",
+        "framework-permission-s",
+        "framework-photopicker",
+        "framework-scheduling",
+        "framework-sdkextensions",
+        "framework-statsd",
+        "framework-sdksandbox",
+        "framework-tethering",
+        "framework-uwb",
+        "framework-wifi",
+        "i18n.module.public.api",
+>>>>>>> CHANGE (a52e52 Add new framework-photopicker inside MediaProvider module)
     ],
     out: ["current.txt"],
     tools: ["metalava"],
