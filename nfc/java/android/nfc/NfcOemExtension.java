@@ -25,6 +25,7 @@ import android.annotation.SuppressLint;
 import android.annotation.SystemApi;
 import android.content.Context;
 import android.os.Binder;
+import android.os.PersistableBundle;
 import android.os.RemoteException;
 import android.os.ResultReceiver;
 import android.util.Log;
@@ -215,6 +216,8 @@ public final class NfcOemExtension {
          * @param action Flag indicating actions to activate, start and stop cpu boost.
          */
         void onHceEventReceived(@HostCardEmulationAction int action);
+
+        void onLogEventNotified(@NonNull PersistableBundle item);
     }
 
 
@@ -396,6 +399,11 @@ public final class NfcOemExtension {
         @Override
         public void onHceEventReceived(int action) throws RemoteException {
             handleVoidCallback(action, mCallback::onHceEventReceived);
+        }
+
+        @Override
+        public void onLogEventNotified(PersistableBundle item) throws RemoteException  {
+            handleVoidCallback(item, mCallback::onLogEventNotified);
         }
 
         private <T> void handleVoidCallback(T input, Consumer<T> callbackMethod) {
