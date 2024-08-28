@@ -226,7 +226,7 @@ public final class ApduServiceInfo implements Parcelable {
      */
     @FlaggedApi(Flags.FLAG_ENABLE_NFC_MAINLINE)
     public ApduServiceInfo(@NonNull PackageManager pm, @NonNull ResolveInfo info, boolean onHost)
-            throws XmlPullParserException, IOException {
+            throws XmlPullParserException, IOException, OutOfMemoryError {
         ServiceInfo si = info.serviceInfo;
         XmlResourceParser parser = null;
         try {
@@ -438,6 +438,8 @@ public final class ApduServiceInfo implements Parcelable {
             }
         } catch (NameNotFoundException e) {
             throw new XmlPullParserException("Unable to create context for: " + si.packageName);
+        } catch (OutOfMemoryError e) {
+            throw new OutOfMemoryError("Unable to get resources for: " + si.packageName);
         } finally {
             if (parser != null) parser.close();
         }
