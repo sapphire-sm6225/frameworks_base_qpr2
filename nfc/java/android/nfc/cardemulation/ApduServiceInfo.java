@@ -438,6 +438,8 @@ public final class ApduServiceInfo implements Parcelable {
             }
         } catch (NameNotFoundException e) {
             throw new XmlPullParserException("Unable to create context for: " + si.packageName);
+        } catch (OutOfMemoryError e) {
+            throw new XmlPullParserException("Unable to get resources for: " + si.packageName);
         } finally {
             if (parser != null) parser.close();
         }
