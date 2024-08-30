@@ -20,6 +20,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.graphics.GraphicBuffer;
+import android.graphics.ImageFormat;
 import android.graphics.Rect;
 import android.hardware.HardwareBuffer;
 import android.hardware.camera2.CameraAccessException;
@@ -2539,7 +2540,8 @@ public class CameraExtensionsProxyService extends Service {
             if (EFV_SUPPORTED) {
                 ret.usage = imageReaderOutputConfig.getUsage();
             } else {
-                ret.usage = 0;
+                ret.usage = (ret.imageFormat == ImageFormat.PRIVATE) ? 0
+                        : HardwareBuffer.USAGE_CPU_READ_OFTEN;
             }
         } else if (output instanceof MultiResolutionImageReaderOutputConfigImpl) {
             MultiResolutionImageReaderOutputConfigImpl multiResReaderConfig =
