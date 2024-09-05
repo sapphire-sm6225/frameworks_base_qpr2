@@ -1806,6 +1806,9 @@ public final class ProcessList {
         }
         // Clear any residual death recipient link as the ProcessRecord could be reused.
         app.unlinkDeathRecipient();
+        if (mDyingProcesses.get(app.processName, app.uid) == app) {
+            mDyingProcesses.remove(app.processName, app.uid);
+        }
         app.setDyingPid(0);
 
         if (DEBUG_PROCESSES && mService.mProcessesOnHold.contains(app)) Slog.v(
