@@ -399,6 +399,7 @@ public class IpSecPacketLossDetector extends NetworkMetricMonitor {
     }
 
     private void onIpSecTransformStateReceived(@NonNull IpSecTransformState state) {
+        logV(state.toString());
         if (mLastIpSecTransformState == null) {
             // This is first time to poll the state
             mLastIpSecTransformState = state;

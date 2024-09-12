@@ -44,7 +44,7 @@ import java.util.concurrent.Executor;
 public abstract class NetworkMetricMonitor implements AutoCloseable {
     private static final String TAG = NetworkMetricMonitor.class.getSimpleName();
 
-    private static final boolean VDBG = false; // STOPSHIP: if true
+    private static final boolean VDBG = true; // STOPSHIP: if true
 
     @NonNull private final CloseGuard mCloseGuard = new CloseGuard();
 
