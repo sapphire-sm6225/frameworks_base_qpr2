@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aca7caab_023c718c",
+        "filename": "services/core/java/com/android/server/wm/Task.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2793,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2024-09-13T01:15:02Z",
+      "side": 1,
+      "message": "nit: final",
+      "range": {
+        "startLine": 2793,
+        "startChar": 7,
+        "endLine": 2793,
+        "endChar": 8
+      },
+      "revId": "9b38ac22e24ed085c8586645d23b6b481326aa7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4f1a143_85b5f1ce",
+        "filename": "services/core/java/com/android/server/wm/Task.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2799,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2024-09-13T01:15:02Z",
+      "side": 1,
+      "message": "Please fix this WARNING reported by Check Contents: Lines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details. See go/ayeaye-long-lines for ayeaye-specific info.\n\nAnalyzer Description: Validates that changes do not have prohibited expressions in them.\nOwner: ayeaye-team@google.com\n\nLines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details. See go/ayeaye-long-lines for ayeaye-specific info.",
+      "range": {
+        "startLine": 2799,
+        "startChar": 0,
+        "endLine": 2799,
+        "endChar": 102
+      },
+      "revId": "9b38ac22e24ed085c8586645d23b6b481326aa7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
