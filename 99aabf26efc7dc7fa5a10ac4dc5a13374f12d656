@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ac83e94_5f23255c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2024-09-16T00:16:07Z",
+      "side": 1,
+      "message": "Hi Dianne,\nCould I ask for your help with this OWNERS change in an AOSP-first OWNERS file, in support for a change that needs to land internally first?\nThank you.",
+      "revId": "99aabf26efc7dc7fa5a10ac4dc5a13374f12d656",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
