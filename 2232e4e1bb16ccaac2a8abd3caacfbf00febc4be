@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "137693ba_153f04d8",
+        "filename": "core/java/com/android/internal/widget/LockPatternUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1238,
+      "author": {
+        "id": 1958109
+      },
+      "writtenOn": "2024-09-19T14:14:53Z",
+      "side": 1,
+      "message": "this change not used or needed",
+      "revId": "2232e4e1bb16ccaac2a8abd3caacfbf00febc4be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
