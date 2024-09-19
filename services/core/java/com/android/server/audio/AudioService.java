@@ -6587,8 +6587,13 @@ public class AudioService extends IAudioService.Stub
     }
 
     /**
-     * @see AudioManager#setCommunicationDevice(int)
      * @see AudioManager#clearCommunicationDevice()
+     */
+    public void clearCommunicationDevice(IBinder cb) {
+        setCommunicationDevice(cb, 0);
+    }
+    /**
+     * @see AudioManager#setCommunicationDevice(int)
      */
     public boolean setCommunicationDevice(IBinder cb, int portId) {
         final int uid = Binder.getCallingUid();

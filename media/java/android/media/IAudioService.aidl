@@ -536,6 +536,7 @@ interface IAudioService {
     int[] getAvailableCommunicationDeviceIds();
 
     boolean setCommunicationDevice(IBinder cb, int portId);
+    oneway void clearCommunicationDevice(IBinder cb);
 
     int getCommunicationDevice();
 

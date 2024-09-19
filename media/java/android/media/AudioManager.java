@@ -8988,7 +8988,7 @@ public class AudioManager {
      */
     public void clearCommunicationDevice() {
         try {
-            getService().setCommunicationDevice(mICallBack, 0);
+            getService().clearCommunicationDevice(mICallBack);
         } catch (RemoteException e) {
             throw e.rethrowFromSystemServer();
         }
