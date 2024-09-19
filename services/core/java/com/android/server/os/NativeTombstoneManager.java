@@ -476,8 +476,7 @@ public final class NativeTombstoneManager {
             }
 
             if (!UserHandle.isApp(uid)) {
-                Slog.e(TAG, "Tombstone's UID (" + uid + ") not an app, ignoring");
-                return Optional.empty();
+                Slog.w(TAG, "Tombstone's UID (" + uid + ") not an app");
             }
 
             long timestampMs = 0;
@@ -492,8 +491,7 @@ public final class NativeTombstoneManager {
             final int appId = UserHandle.getAppId(uid);
 
             if (!selinuxLabel.startsWith("u:r:untrusted_app")) {
-                Slog.e(TAG, "Tombstone has invalid selinux label (" + selinuxLabel + "), ignoring");
-                return Optional.empty();
+                Slog.w(TAG, "Tombstone has invalid selinux label (" + selinuxLabel + ")");
             }
 
             TombstoneFile result = new TombstoneFile(pfd);

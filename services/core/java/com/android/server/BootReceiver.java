@@ -370,6 +370,9 @@ public class BootReceiver extends BroadcastReceiver {
                 // Add the header indicating how many events have been dropped due to rate limiting.
                 final String headers = getBootHeadersToLogAndUpdate()
                         + rateLimitResult.createHeader();
+                if (isNewFile(fileName, tombstone.lastModified(), timestamps)) {
+                    FrameworkStatsLog.write(FrameworkStatsLog.TOMB_STONE_OCCURRED, processName);
+                }
                 addFileToDropBox(db, timestamps, headers, tombstone.getPath(), LOG_SIZE,
                                  TAG_TOMBSTONE);
             }
@@ -457,19 +460,24 @@ public class BootReceiver extends BroadcastReceiver {
         if (tag.equals(TAG_TOMBSTONE) && fileContents.contains(">>> system_server <<<")) {
             addTextToDropBox(db, "system_server_native_crash", text, filename, maxSize);
         }
-        if (tag.equals(TAG_TOMBSTONE)) {
-            FrameworkStatsLog.write(FrameworkStatsLog.TOMB_STONE_OCCURRED);
-        }
         addTextToDropBox(db, tag, text, filename, maxSize);
+    }
+
+    private static boolean isNewFile(String filename, long fileTime,
+            HashMap<String, Long> timestamps) {
+        if (fileTime <= 0) return false;  // File does not exist
+
+        if (timestamps.containsKey(filename) && timestamps.get(filename) == fileTime) {
+            return false;  // Already logged this particular file
+        }
+        return true;
     }
 
     private static boolean recordFileTimestamp(File file, HashMap<String, Long> timestamps) {
         final long fileTime = file.lastModified();
-        if (fileTime <= 0) return false;  // File does not exist
-
         final String filename = file.getPath();
-        if (timestamps.containsKey(filename) && timestamps.get(filename) == fileTime) {
-            return false;  // Already logged this particular file
+        if (!isNewFile(filename, fileTime, timestamps)) {
+            return false;
         }
 
         timestamps.put(filename, fileTime);
