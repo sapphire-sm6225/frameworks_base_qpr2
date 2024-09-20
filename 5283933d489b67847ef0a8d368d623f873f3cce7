@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bf7fa29e_a7ba2a92",
+        "filename": "apex/blobstore/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2024-09-20T21:51:49Z",
+      "side": 1,
+      "message": "BlobStore doesn\u0027t have relation to ActivityManager. Can we consider placing this newly created `BlobStore` component directly under `Framework` instead of nesting it under `Activity Manager`?",
+      "range": {
+        "startLine": 1,
+        "startChar": 17,
+        "endLine": 1,
+        "endChar": 24
+      },
+      "revId": "5283933d489b67847ef0a8d368d623f873f3cce7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
