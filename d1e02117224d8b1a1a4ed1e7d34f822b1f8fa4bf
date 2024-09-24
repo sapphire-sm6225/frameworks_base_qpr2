@@ -16,6 +16,47 @@
       "message": "Hi AOSP team, can you help me to review? thank you!\n\nThis modification is similar to https://cs.android.com/android/_/android/platform/frameworks/base/+/26c305ad326602047ddf367e108652eab85473ea.",
       "revId": "d1e02117224d8b1a1a4ed1e7d34f822b1f8fa4bf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c2b165e_52ffe610",
+        "filename": "services/core/java/com/android/server/audio/BtHelper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 699,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2024-09-24T10:04:47Z",
+      "side": 1,
+      "message": "we should reset mLeAudioCallback to null here",
+      "range": {
+        "startLine": 699,
+        "startChar": 0,
+        "endLine": 699,
+        "endChar": 87
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "dd2e4f10_9ffe438f",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/audio/BtHelper.java",
+              "range": {
+                "startLine": 700,
+                "startChar": 0,
+                "endLine": 700,
+                "endChar": 0
+              },
+              "replacement": "                    mLeAudioCallback \u003d null;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d1e02117224d8b1a1a4ed1e7d34f822b1f8fa4bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
