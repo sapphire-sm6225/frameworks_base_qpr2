@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "92c5ba1e_a5115bf2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1963880
+      },
+      "writtenOn": "2024-09-24T04:02:36Z",
+      "side": 1,
+      "message": "Hi AOSP team, can you help me to review? thank you!\n\nThis modification is similar to https://cs.android.com/android/_/android/platform/frameworks/base/+/26c305ad326602047ddf367e108652eab85473ea.",
+      "revId": "d1e02117224d8b1a1a4ed1e7d34f822b1f8fa4bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
