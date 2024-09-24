@@ -6358,6 +6358,16 @@ package android.app {
     method public void showDialog();
   }
 
+  @FlaggedApi("android.app.app_start_info") public final class MethodDescriptor implements android.os.Parcelable {
+    ctor public MethodDescriptor(@NonNull String, @NonNull String, @NonNull String[]);
+    method public int describeContents();
+    method public void writeToParcel(@NonNull android.os.Parcel, int);
+    field @NonNull public static final android.os.Parcelable.Creator<android.app.MethodDescriptor> CREATOR;
+    field @NonNull public final String fullyQualifiedClassName;
+    field @NonNull public final String[] fullyQualifiedParameters;
+    field @NonNull public final String methodName;
+  }
+
   public final class MissingForegroundServiceTypeException extends android.app.ForegroundServiceTypeException implements android.os.Parcelable {
     ctor public MissingForegroundServiceTypeException(@NonNull String);
     method public int describeContents();
@@ -7534,6 +7544,16 @@ package android.app {
     method @Deprecated public android.widget.TabWidget getTabWidget();
     method @Deprecated public void setDefaultTab(String);
     method @Deprecated public void setDefaultTab(int);
+  }
+
+  @FlaggedApi("android.app.app_start_info") public final class TargetProcessInfo implements android.os.Parcelable {
+    ctor public TargetProcessInfo(int, int, @NonNull String);
+    method public int describeContents();
+    method public void writeToParcel(@NonNull android.os.Parcel, int);
+    field @NonNull public static final android.os.Parcelable.Creator<android.app.TargetProcessInfo> CREATOR;
+    field public final int pid;
+    field public final String processName;
+    field public final int uid;
   }
 
   public class TaskInfo {
