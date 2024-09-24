@@ -57,6 +57,30 @@
       ],
       "revId": "d1e02117224d8b1a1a4ed1e7d34f822b1f8fa4bf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a06c99f2_a24d9ded",
+        "filename": "services/core/java/com/android/server/audio/BtHelper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 699,
+      "author": {
+        "id": 1963880
+      },
+      "writtenOn": "2024-09-24T11:12:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0c2b165e_52ffe610",
+      "range": {
+        "startLine": 699,
+        "startChar": 0,
+        "endLine": 699,
+        "endChar": 87
+      },
+      "revId": "d1e02117224d8b1a1a4ed1e7d34f822b1f8fa4bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
