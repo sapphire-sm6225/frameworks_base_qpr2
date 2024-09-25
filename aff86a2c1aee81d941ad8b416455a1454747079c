@@ -16,6 +16,23 @@
       "message": "The code has been updated, please review it again, thank you.",
       "revId": "aff86a2c1aee81d941ad8b416455a1454747079c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1360dc9c_b87454a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1963880
+      },
+      "writtenOn": "2024-09-25T13:25:44Z",
+      "side": 1,
+      "message": "Hi Mikhail Naganov, please review +1/2, because \"Two Google employees must approve the change.\", thank you.",
+      "revId": "aff86a2c1aee81d941ad8b416455a1454747079c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
