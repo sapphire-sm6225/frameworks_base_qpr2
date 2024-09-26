@@ -1,0 +1,140 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b41208f_70904d75",
+        "filename": "media/java/android/media/tv/cam/ICamPinService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-09-26T19:09:23Z",
+      "side": 1,
+      "message": "rename to setCamPin?",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c986a644_daf455b3",
+        "filename": "media/java/android/media/tv/cam/ICamPinService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-09-26T19:09:23Z",
+      "side": 1,
+      "message": "can we eliminate the out bundle?",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a6c7be6d_cb696804",
+        "filename": "media/java/android/media/tv/cam/IMmiInterface.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-09-26T19:09:23Z",
+      "side": 1,
+      "message": "Do we need to have callback as a parameter? Can they be local/global variables? what is slot id used for, do we have to have it?",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "03d70cb0_60d4cb9f",
+        "filename": "media/java/android/media/tv/cam/IMmiSession.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-09-26T19:09:23Z",
+      "side": 1,
+      "message": "rename to selectMenuItem?",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e40baa7d_c44c9d23",
+        "filename": "media/java/android/media/tv/cam/IMmiSession.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-09-26T19:09:23Z",
+      "side": 1,
+      "message": "rename to enquireAnswer? IWedia needs abort boolean to indicate whether to abort the enquiry",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1236bd19_c159b0a4",
+        "filename": "media/java/android/media/tv/hdmisignal/IHdmiSignalInterface.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-09-26T19:09:23Z",
+      "side": 1,
+      "message": "Edid version and signal?",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6cba9ccd_4ba580e2",
+        "filename": "media/java/android/media/tv/rating/IRRTRatingInterface.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-09-26T19:09:23Z",
+      "side": 1,
+      "message": "can this be more specific? \nsetSelectedItemsForRRT5Level/rrt5BlockedList/getSelectedItemsForRRT5Level",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2e8642f_742eb188",
+        "filename": "media/java/android/media/tv/rating/IVbiRatingInterface.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-09-26T19:09:23Z",
+      "side": 1,
+      "message": "maybe this can be refactored to include in close caption/teletext?",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
