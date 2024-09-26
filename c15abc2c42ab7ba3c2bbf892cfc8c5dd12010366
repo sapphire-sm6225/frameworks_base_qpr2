@@ -16,6 +16,90 @@
       "message": "Hi:\n    Any update for it?",
       "revId": "c15abc2c42ab7ba3c2bbf892cfc8c5dd12010366",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "943e48f3_b347f1f9",
+        "filename": "media/tests/MediaFrameworkTest/src/com/android/mediaframeworktest/functional/mediarecorder/MediaRecorderTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1060750
+      },
+      "writtenOn": "2024-09-26T15:50:54Z",
+      "side": 1,
+      "message": "Is there a more reasonable default maximum, like 16K?",
+      "range": {
+        "startLine": 91,
+        "startChar": 36,
+        "endLine": 91,
+        "endChar": 45
+      },
+      "revId": "c15abc2c42ab7ba3c2bbf892cfc8c5dd12010366",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88fc15a6_391ba1e9",
+        "filename": "media/tests/MediaFrameworkTest/src/com/android/mediaframeworktest/functional/mediarecorder/MediaRecorderTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1060750
+      },
+      "writtenOn": "2024-09-26T15:50:54Z",
+      "side": 1,
+      "message": "352 and 288 appear multiple times. Please define a constant.",
+      "range": {
+        "startLine": 95,
+        "startChar": 30,
+        "endLine": 95,
+        "endChar": 33
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "e2a75a00_ac732af9",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/tests/MediaFrameworkTest/src/com/android/mediaframeworktest/functional/mediarecorder/MediaRecorderTest.java",
+              "range": {
+                "startLine": 68,
+                "startChar": 0,
+                "endLine": 68,
+                "endChar": 0
+              },
+              "replacement": "    private static int mVideoWidth_1 \u003d 352;\n    private static int mVideoHeight_1 \u003d 288;\n"
+            },
+            {
+              "path": "media/tests/MediaFrameworkTest/src/com/android/mediaframeworktest/functional/mediarecorder/MediaRecorderTest.java",
+              "range": {
+                "startLine": 95,
+                "startChar": 0,
+                "endLine": 98,
+                "endChar": 0
+              },
+              "replacement": "            if (size.width \u003d\u003d mVideoWidth_1 \u0026\u0026 size.height \u003d\u003d mVideoHeight_1) {\n                mVideoWidth \u003d mVideoWidth_1;\n                mVideoHeight \u003d mVideoHeight_1;\n"
+            },
+            {
+              "path": "media/tests/MediaFrameworkTest/src/com/android/mediaframeworktest/functional/mediarecorder/MediaRecorderTest.java",
+              "range": {
+                "startLine": 511,
+                "startChar": 0,
+                "endLine": 512,
+                "endChar": 0
+              },
+              "replacement": "            if(!(mVideoWidth \u003d\u003d mVideoWidth_1 \u0026\u0026 mVideoHeight \u003d\u003d mVideoHeight_1)){\n"
+            }
+          ]
+        }
+      ],
+      "revId": "c15abc2c42ab7ba3c2bbf892cfc8c5dd12010366",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
