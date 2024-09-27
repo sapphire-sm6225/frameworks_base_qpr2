@@ -33,6 +33,24 @@
       "message": "Build failures should be resolved with the landing of aosp/3283951 and aosp/3283952, will land afterward.",
       "revId": "236fdac7d1b94952bc389acf7377ee763fc6dfa4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b18164b7_b434bebf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2024-09-27T23:05:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5d78a13a_15503791",
+      "revId": "236fdac7d1b94952bc389acf7377ee763fc6dfa4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
