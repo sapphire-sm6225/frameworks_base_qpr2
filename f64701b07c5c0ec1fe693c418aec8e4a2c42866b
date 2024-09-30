@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecfecfb9_a4031b53",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1895602
+      },
+      "writtenOn": "2024-09-30T15:44:55Z",
+      "side": 1,
+      "message": "CP-ing ag/29604130 to aosp. PTAL.",
+      "revId": "f64701b07c5c0ec1fe693c418aec8e4a2c42866b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
