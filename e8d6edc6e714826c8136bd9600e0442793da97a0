@@ -16,6 +16,23 @@
       "message": "@lamontjones@google.com for Android.bp owners.",
       "revId": "e8d6edc6e714826c8136bd9600e0442793da97a0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b57600b0_24ef6261",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2024-09-30T18:18:30Z",
+      "side": 1,
+      "message": "I inspected the APK dex diff and the only delta is the removal of the (dormant) `com.android.networkstack.com.android.internal.annotations.Keep` annotation. It\u0027s not actually needed in the dex, as it\u0027s only used during compilation anyway, so this is expected.",
+      "revId": "e8d6edc6e714826c8136bd9600e0442793da97a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
