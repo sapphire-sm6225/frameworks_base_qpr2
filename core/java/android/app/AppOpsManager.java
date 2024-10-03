@@ -1608,9 +1608,16 @@ public class AppOpsManager {
     public static final int OP_RECEIVE_SENSITIVE_NOTIFICATIONS =
             AppProtoEnums.APP_OP_RECEIVE_SENSITIVE_NOTIFICATIONS;
 
+    /**
+     * Allows an app to range with nearby devices using any ranging technology available.
+     *
+     * @hide
+     */
+    public static final int OP_RANGING = AppProtoEnums.APP_OP_RANGING;
+
     /** @hide */
     @UnsupportedAppUsage(maxTargetSdk = Build.VERSION_CODES.R, trackingBug = 170729553)
-    public static final int _NUM_OP = 149;
+    public static final int _NUM_OP = 150;
 
     /**
      * All app ops represented as strings.
@@ -1733,6 +1740,7 @@ public class AppOpsManager {
             OPSTR_MANAGE_MEDIA,
             OPSTR_UWB_RANGING,
             OPSTR_NEARBY_WIFI_DEVICES,
+            OPSTR_RANGING,
             OPSTR_ACTIVITY_RECOGNITION_SOURCE,
             OPSTR_RECORD_INCOMING_PHONE_AUDIO,
             OPSTR_ESTABLISH_VPN_SERVICE,
@@ -2227,6 +2235,8 @@ public class AppOpsManager {
     public static final String OPSTR_UWB_RANGING = "android:uwb_ranging";
     /** @hide */
     public static final String OPSTR_NEARBY_WIFI_DEVICES = "android:nearby_wifi_devices";
+    /** @hide */
+    public static final String OPSTR_RANGING = "android:ranging";
 
     /**
      * Activity recognition being accessed by an activity recognition source, which
@@ -2571,6 +2581,7 @@ public class AppOpsManager {
             OP_BLUETOOTH_ADVERTISE,
             OP_UWB_RANGING,
             OP_NEARBY_WIFI_DEVICES,
+            OP_RANGING,
             // Notifications
             OP_POST_NOTIFICATION,
     };
@@ -2975,6 +2986,9 @@ public class AppOpsManager {
                 "RECORD_INCOMING_PHONE_AUDIO").setDefaultMode(AppOpsManager.MODE_ALLOWED).build(),
         new AppOpInfo.Builder(OP_NEARBY_WIFI_DEVICES, OPSTR_NEARBY_WIFI_DEVICES,
                 "NEARBY_WIFI_DEVICES").setPermission(Manifest.permission.NEARBY_WIFI_DEVICES)
+            .setDefaultMode(AppOpsManager.MODE_ALLOWED).build(),
+        new AppOpInfo.Builder(OP_RANGING, OPSTR_RANGING, "RANGING")
+            .setPermission(Manifest.permission.RANGING)
             .setDefaultMode(AppOpsManager.MODE_ALLOWED).build(),
         new AppOpInfo.Builder(OP_ESTABLISH_VPN_SERVICE, OPSTR_ESTABLISH_VPN_SERVICE,
                 "ESTABLISH_VPN_SERVICE").setDefaultMode(AppOpsManager.MODE_ALLOWED).build(),
