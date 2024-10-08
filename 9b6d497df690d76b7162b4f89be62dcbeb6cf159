@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4ad52c1_56b8d05d",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1761,
+      "author": {
+        "id": 1867056
+      },
+      "writtenOn": "2024-10-08T15:51:42Z",
+      "side": 1,
+      "message": "There could be hundreds of textures to release. How do we make sure this won\u0027t cause jank if it\u0027s done mid animation after each part?",
+      "revId": "9b6d497df690d76b7162b4f89be62dcbeb6cf159",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
