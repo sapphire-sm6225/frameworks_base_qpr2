@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e30b845f_c8338084",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1957790
+      },
+      "writtenOn": "2024-10-10T05:42:18Z",
+      "side": 1,
+      "message": "hi guys, see the patch was Code-Review +2. but Presubmit-Verified vote expired and seems the code-base update, \"merge conflict\" occurs, anything need to do now for this patch?",
+      "revId": "0c0f9a7465c052f6b814531d07d6ff265633c4f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
