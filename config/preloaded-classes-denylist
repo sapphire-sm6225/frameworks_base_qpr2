@@ -1,3 +1,19 @@
+<<<<<<< PATCH SET (4a670c Use preloaded-classes at framework/base/boot/ instead of the)
+||||||| BASE
+android.content.AsyncTaskLoader$LoadTask
+android.net.ConnectivityThread$Singleton
+android.os.FileObserver
+android.os.NullVibrator
+android.speech.tts.TextToSpeech$Connection$SetupConnectionAsyncTask
+android.widget.Magnifier
+gov.nist.core.net.DefaultNetworkLayer
+android.net.rtp.AudioGroup
+android.net.rtp.AudioStream
+android.net.rtp.RtpStream
+java.util.concurrent.ThreadLocalRandom
+java.util.ImmutableCollections
+com.android.internal.jank.InteractionJankMonitor$InstanceHolder
+=======
 android.content.AsyncTaskLoader$LoadTask
 android.media.MediaCodecInfo$CodecCapabilities$FeatureList
 android.net.ConnectivityThread$Singleton
@@ -14,3 +30,4 @@ gov.nist.core.net.DefaultNetworkLayer
 java.util.concurrent.ThreadLocalRandom
 java.util.ImmutableCollections
 sun.nio.fs.UnixChannelFactory
+>>>>>>> BASE      (783746 Merge "Add -t to run-ravenwood-tests.sh" into main)
