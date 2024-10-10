@@ -1,0 +1,15 @@
+workspace = { members = ["android_hardware_secure_element", "android_se_omapi", "binder"] }
+[package]
+name = "omapi"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+android_hardware_secure_element ={ path = "android_hardware_secure_element"}
+android_se_omapi = { path = "android_se_omapi" }
+binder = { path = "binder" }
+env_logger = "0.11.5"
+hex = "0.4.3"
+log = "0.4.22"
