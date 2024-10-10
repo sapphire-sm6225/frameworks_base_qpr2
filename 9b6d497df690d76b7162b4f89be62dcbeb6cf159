@@ -16,6 +16,24 @@
       "message": "There could be hundreds of textures to release. How do we make sure this won\u0027t cause jank if it\u0027s done mid animation after each part?",
       "revId": "9b6d497df690d76b7162b4f89be62dcbeb6cf159",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "49df3bb8_749afec9",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1761,
+      "author": {
+        "id": 1954530
+      },
+      "writtenOn": "2024-10-10T17:34:13Z",
+      "side": 1,
+      "message": "Agree with Shan.\n\nAlso, if you look at the git history, this was moved to post-animation in response to jank (so you\u0027re trying to undo that fix).\n\nhttps://cs.android.com/android/_/android/platform/frameworks/base/+/2fb30fb68e9acb121a3e0dae0cd2790b3a7cc17d\n\nDespite faster hardware, we\u0027d have the same problem today -- the GPU will certainly stall if O(100) textures are deleted at once.",
+      "parentUuid": "c4ad52c1_56b8d05d",
+      "revId": "9b6d497df690d76b7162b4f89be62dcbeb6cf159",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
