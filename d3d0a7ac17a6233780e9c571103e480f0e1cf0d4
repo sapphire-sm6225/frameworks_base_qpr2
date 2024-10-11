@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ff43d2d2_f86ae5d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1543914
+      },
+      "writtenOn": "2024-10-11T00:38:20Z",
+      "side": 1,
+      "message": "Hi Michael, could you please approve the CL to add OWNERS file?\nThanks in advance.:)",
+      "revId": "d3d0a7ac17a6233780e9c571103e480f0e1cf0d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
