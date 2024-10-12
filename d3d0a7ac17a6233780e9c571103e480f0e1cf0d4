@@ -16,6 +16,23 @@
       "message": "Hi Michael, could you please approve the CL to add OWNERS file?\nThanks in advance.:)",
       "revId": "d3d0a7ac17a6233780e9c571103e480f0e1cf0d4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d983034_e13fc3e9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1543914
+      },
+      "writtenOn": "2024-10-12T04:40:02Z",
+      "side": 1,
+      "message": "Hi Michael and Steven, the relevant CL on internal main branch is as following\nhttps://googleplex-android-review.git.corp.google.com/c/platform/frameworks/base/+/29822410",
+      "revId": "d3d0a7ac17a6233780e9c571103e480f0e1cf0d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
