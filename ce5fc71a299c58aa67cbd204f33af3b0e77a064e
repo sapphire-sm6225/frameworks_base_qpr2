@@ -16,6 +16,23 @@
       "message": "Thanks Michael, as we discussed offline, I\u0027ve created the \"/security\" directory under \"/services/tests\" to hold the tests.",
       "revId": "ce5fc71a299c58aa67cbd204f33af3b0e77a064e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "daf0bb3f_60e4078f",
+        "filename": "services/tests/security/forensic/OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2024-10-14T17:42:27Z",
+      "side": 1,
+      "message": "You also need buganizer information as well so that bugs go to the right place.",
+      "revId": "ce5fc71a299c58aa67cbd204f33af3b0e77a064e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
