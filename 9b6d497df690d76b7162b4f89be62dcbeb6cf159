@@ -34,6 +34,24 @@
       "parentUuid": "c4ad52c1_56b8d05d",
       "revId": "9b6d497df690d76b7162b4f89be62dcbeb6cf159",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2386f645_a9dc0fbd",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1761,
+      "author": {
+        "id": 1992501
+      },
+      "writtenOn": "2024-10-14T03:05:08Z",
+      "side": 1,
+      "message": "Hi @rahulbanerjee@google.com,\n\nThis change might introduce a risk of jank, but it greatly helps low-ram devices by reducing memory usage during boot animation. \nIt seems to be a trade-off between memory usage and the risk of jank. \nWe\u0027ve only observed significant boot time delays without noticeable jank for our low-ram devices.\nFor some low-RAM devices, speeding up the boot time seems more important than the risk of jank.\nCould we use a property to let each low-ram product decide whether to enable this feature? (Please check Patchset 2)",
+      "parentUuid": "49df3bb8_749afec9",
+      "revId": "9b6d497df690d76b7162b4f89be62dcbeb6cf159",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
