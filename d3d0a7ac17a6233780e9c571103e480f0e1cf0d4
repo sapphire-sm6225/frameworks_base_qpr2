@@ -33,6 +33,23 @@
       "message": "Hi Michael and Steven, the relevant CL on internal main branch is as following\nhttps://googleplex-android-review.git.corp.google.com/c/platform/frameworks/base/+/29822410",
       "revId": "d3d0a7ac17a6233780e9c571103e480f0e1cf0d4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b288853d_7925c6a3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2024-10-14T17:00:28Z",
+      "side": 1,
+      "message": "I would recommend putting your tests in your own package rather than re-using `servicetests` -- in my experience these big test targets tend to have trouble with test ownership finding and so get assigned to either a really broad triage group or to a random OWNER. Setting up your own test target avoids these issues.\n\n+Dario in case this is better now and there\u0027s guidance for how to correctly attribute ownership so that flakes and failures go to the right place.",
+      "revId": "d3d0a7ac17a6233780e9c571103e480f0e1cf0d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
