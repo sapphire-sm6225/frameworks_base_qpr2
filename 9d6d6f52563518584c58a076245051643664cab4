@@ -16,6 +16,23 @@
       "message": "+breadley for TelephonyCallback\n+rnlee for ColorDisplayService\n+christyfranks for DisplayEventReceiver",
       "revId": "9d6d6f52563518584c58a076245051643664cab4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9cf32fd_04ad3547",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1347463
+      },
+      "writtenOn": "2024-10-16T20:07:25Z",
+      "side": 1,
+      "message": "Approval for ColorDisplayService (+Fiona as current TL; I handed it off last year, please reach out to her going forward if there are additional changes)",
+      "revId": "9d6d6f52563518584c58a076245051643664cab4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
