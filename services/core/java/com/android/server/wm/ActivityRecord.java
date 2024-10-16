@@ -6963,6 +6963,11 @@ final class ActivityRecord extends WindowToken implements WindowManagerService.A
             final ActivityRecord r = associatedTask.topActivityContainsStartingWindow();
             if (r != null) {
                 r.removeStartingWindow();
+            } else {
+                // Starting window has not been added yet, but it is scheduled to be added.
+                // All the children in the associated task have completed their drawings,
+                // cancel the add request for starting window.
+                removeStartingWindow();
             }
         }
         updateReportedVisibilityLocked();
