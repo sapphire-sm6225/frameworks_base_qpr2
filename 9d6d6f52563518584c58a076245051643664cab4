@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5b263b3_a7bb3e9d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2024-10-16T19:53:18Z",
+      "side": 1,
+      "message": "+breadley for TelephonyCallback\n+rnlee for ColorDisplayService\n+christyfranks for DisplayEventReceiver",
+      "revId": "9d6d6f52563518584c58a076245051643664cab4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
