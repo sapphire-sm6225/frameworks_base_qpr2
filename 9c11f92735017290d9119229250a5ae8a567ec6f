@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "628c85c8_a8cbd5a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2024-10-18T23:37:06Z",
+      "side": 1,
+      "message": "Yep! I\u0027ll look into how we can make sure the generated class gets indexed for codesearch purposes (similar to trunk stable flags). It will be different depending on the device, but at least you\u0027ll be able to look at the APIs.",
+      "parentUuid": "3ee14458_6df1e550",
+      "revId": "9c11f92735017290d9119229250a5ae8a567ec6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "6032ac67_bdbfc8e7",
         "filename": "core/java/android/app/ApplicationPackageManager.java",
         "patchSetId": 3
@@ -31,6 +49,24 @@
       "writtenOn": "2024-10-18T23:07:42Z",
       "side": 1,
       "message": "We might want to elevate this out of the cache.  `maybeHasSystemFeature()` is probably no slower than the cache and would not incur extra memory use.  It\u0027s not necessary to do that now.",
+      "revId": "9c11f92735017290d9119229250a5ae8a567ec6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40a605ad_4665badc",
+        "filename": "core/java/android/app/ApplicationPackageManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 824,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2024-10-18T23:37:06Z",
+      "side": 1,
+      "message": "Agreed, I actually went back and forth, figured I\u0027d put it conservatively here for now, when the set of compile-time defined features is low, and we can move it out when that grows. That way we\u0027re not always potentially hitting an unnecessary/redundant string hash. Added a note.",
+      "parentUuid": "6032ac67_bdbfc8e7",
       "revId": "9c11f92735017290d9119229250a5ae8a567ec6f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
