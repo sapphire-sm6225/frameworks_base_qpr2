@@ -33,6 +33,23 @@
       "message": "Approval for ColorDisplayService (+Fiona as current TL; I handed it off last year, please reach out to her going forward if there are additional changes)",
       "revId": "9d6d6f52563518584c58a076245051643664cab4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "08a6cf17_f3099bfa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1879875
+      },
+      "writtenOn": "2024-10-18T22:04:38Z",
+      "side": 1,
+      "message": "+1 for DisplayEventReceiver, thanks.",
+      "revId": "9d6d6f52563518584c58a076245051643664cab4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
