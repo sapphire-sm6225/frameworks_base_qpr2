@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ee14458_6df1e550",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2024-10-18T23:07:42Z",
+      "side": 1,
+      "message": "Is the flagging inside RoSystemFeatures?  (That would be the best place for it - I just can\u0027t see in the code.)",
+      "revId": "9c11f92735017290d9119229250a5ae8a567ec6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6032ac67_bdbfc8e7",
+        "filename": "core/java/android/app/ApplicationPackageManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 824,
+      "author": {
+        "id": 1623611
+      },
+      "writtenOn": "2024-10-18T23:07:42Z",
+      "side": 1,
+      "message": "We might want to elevate this out of the cache.  `maybeHasSystemFeature()` is probably no slower than the cache and would not incur extra memory use.  It\u0027s not necessary to do that now.",
+      "revId": "9c11f92735017290d9119229250a5ae8a567ec6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
