@@ -765,22 +765,25 @@ public class SystemConfig {
                 Environment.getSystemExtDirectory(), "etc", "permissions"), ALLOW_ALL);
 
         // Skip loading configuration from apex if it is not a system process.
-        if (!isSystemProcess()) {
-            return;
-        }
-        // Read configuration of features, libs and priv-app permissions from apex module.
-        int apexPermissionFlag = ALLOW_LIBS | ALLOW_FEATURES | ALLOW_PRIVAPP_PERMISSIONS;
-        if (android.permission.flags.Flags.apexSignaturePermissionAllowlistEnabled()) {
-            apexPermissionFlag |= ALLOW_SIGNATURE_PERMISSIONS;
-        }
-        // TODO: Use a solid way to filter apex module folders?
-        for (File f: FileUtils.listFilesOrEmpty(Environment.getApexDirectory())) {
-            if (f.isFile() || f.getPath().contains("@")) {
-                continue;
+        if (isSystemProcess()) {
+            // Read configuration of features, libs and priv-app permissions from apex module.
+            int apexPermissionFlag = ALLOW_LIBS | ALLOW_FEATURES | ALLOW_PRIVAPP_PERMISSIONS;
+            if (android.permission.flags.Flags.apexSignaturePermissionAllowlistEnabled()) {
+                apexPermissionFlag |= ALLOW_SIGNATURE_PERMISSIONS;
             }
-            readPermissions(parser, Environment.buildPath(f, "etc", "permissions"),
-                    apexPermissionFlag);
+            // TODO: Use a solid way to filter apex module folders?
+            for (File f: FileUtils.listFilesOrEmpty(Environment.getApexDirectory())) {
+                if (f.isFile() || f.getPath().contains("@")) {
+                    continue;
+                }
+                readPermissions(parser, Environment.buildPath(f, "etc", "permissions"),
+                        apexPermissionFlag);
+            }
         }
+
+        // Features dependent on global properties, and/or explicitly unavailable features,
+        // need only be read and applied once after all other parsing is finished.
+        readGlobalFeatures();
     }
 
     @VisibleForTesting
@@ -1732,7 +1735,13 @@ public class SystemConfig {
         } finally {
             IoUtils.closeQuietly(permReader);
         }
+    }
 
+    // Add features dependent on global system properties (as opposed to XML
+    // permission files), and remove features explicitly marked as unavailable.
+    // This only needs to be called once after all features have been parsed
+    // from various partition/apex sources.
+    private void readGlobalFeatures() {
         // Some devices can be field-converted to FBE, so offer to splice in
         // those features if not already defined by the static config
         if (StorageManager.isFileEncrypted()) {
