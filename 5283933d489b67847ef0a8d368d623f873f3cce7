@@ -22,6 +22,30 @@
       },
       "revId": "5283933d489b67847ef0a8d368d623f873f3cce7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5da4dc3e_d37fd430",
+        "filename": "apex/blobstore/OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1060888
+      },
+      "writtenOn": "2024-10-18T15:07:02Z",
+      "side": 1,
+      "message": "Sure thing. I requested ownership of the parent component in b/374300055",
+      "parentUuid": "bf7fa29e_a7ba2a92",
+      "range": {
+        "startLine": 1,
+        "startChar": 17,
+        "endLine": 1,
+        "endChar": 24
+      },
+      "revId": "5283933d489b67847ef0a8d368d623f873f3cce7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
