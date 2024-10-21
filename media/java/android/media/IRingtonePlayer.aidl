@@ -43,5 +43,5 @@ interface IRingtonePlayer {
     /** Return the title of the media. */
     String getTitle(in Uri uri);
 
-    ParcelFileDescriptor openRingtone(in Uri uri);
+    void cacheRingtone(in Uri uri, in Uri cacheUri);
 }
