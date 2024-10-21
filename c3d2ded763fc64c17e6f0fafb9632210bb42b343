@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "783c54ff_f2b17406",
+        "filename": "services/core/jni/com_android_server_am_CachedAppOptimizer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1930620
+      },
+      "writtenOn": "2024-10-21T23:18:54Z",
+      "side": 1,
+      "message": "There is no more \"fallback\"",
+      "range": {
+        "startLine": 416,
+        "startChar": 28,
+        "endLine": 416,
+        "endChar": 36
+      },
+      "revId": "c3d2ded763fc64c17e6f0fafb9632210bb42b343",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
