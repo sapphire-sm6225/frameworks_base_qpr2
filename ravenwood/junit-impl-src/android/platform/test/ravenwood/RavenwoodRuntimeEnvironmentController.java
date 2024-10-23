@@ -191,7 +191,7 @@ public class RavenwoodRuntimeEnvironmentController {
     /**
      * Initialize the environment.
      */
-    public static void init(RavenwoodConfig config) throws IOException {
+    public static void init(RavenwoodConfig config) {
         if (RAVENWOOD_VERBOSE_LOGGING) {
             Log.i(TAG, "init() called here", new RuntimeException("STACKTRACE"));
         }
@@ -206,7 +206,9 @@ public class RavenwoodRuntimeEnvironmentController {
 
     private static void initInner(RavenwoodConfig config) throws IOException {
         if (sConfig != null) {
-            throw new RavenwoodRuntimeException("Internal error: init() called without reset()");
+            // For some reason, reset() was not called. Instead of crashing,
+            // let's just reset and init.
+            reset();
         }
         sConfig = config;
         if (ENABLE_UNCAUGHT_EXCEPTION_DETECTION) {
@@ -216,7 +218,7 @@ public class RavenwoodRuntimeEnvironmentController {
 
         android.os.Process.init$ravenwood(config.mUid, config.mPid);
         sOriginalIdentityToken = Binder.clearCallingIdentity();
-        Binder.restoreCallingIdentity(packBinderIdentityToken(false, config.mUid, config.mPid));
+        reinit();
         setSystemProperties(config.mSystemProperties);
 
         ServiceManager.init$ravenwood();
@@ -269,9 +271,7 @@ public class RavenwoodRuntimeEnvironmentController {
         config.mInstContext = instContext;
         config.mTargetContext = targetContext;
 
-        final Supplier<Resources> systemResourcesLoader = () -> {
-            return config.mState.loadResources(null);
-        };
+        final Supplier<Resources> systemResourcesLoader = () -> config.mState.loadResources(null);
 
         config.mState.mSystemServerContext =
                 new RavenwoodContext(ANDROID_PACKAGE_NAME, main, systemResourcesLoader);
@@ -292,6 +292,13 @@ public class RavenwoodRuntimeEnvironmentController {
         // Touch some references early to ensure they're <clinit>'ed
         Objects.requireNonNull(Build.TYPE);
         Objects.requireNonNull(Build.VERSION.SDK);
+    }
+
+    /**
+     * Partially re-initialize the environment for each test method (instead of test class)
+     */
+    public static void reinit() {
+        Binder.restoreCallingIdentity(packBinderIdentityToken(false, sConfig.mUid, sConfig.mPid));
     }
 
     /**

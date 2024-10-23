@@ -24,6 +24,8 @@ import android.app.Instrumentation;
 import android.content.Context;
 import android.platform.test.annotations.DisabledOnRavenwood;
 
+import androidx.test.platform.app.InstrumentationRegistry;
+
 import com.android.ravenwood.common.RavenwoodCommonUtils;
 
 import org.junit.rules.TestRule;
@@ -36,8 +38,7 @@ import java.util.regex.Pattern;
 /**
  * @deprecated Use {@link RavenwoodConfig} to configure the ravenwood environment instead.
  * A {@link RavenwoodRule} is no longer needed for {@link DisabledOnRavenwood}. To get the
- * {@link Context} and {@link Instrumentation}, use
- * {@link androidx.test.platform.app.InstrumentationRegistry} instead.
+ * {@link Context} and {@link Instrumentation}, use {@link InstrumentationRegistry} instead.
  */
 @Deprecated
 public final class RavenwoodRule implements TestRule {
@@ -214,24 +215,22 @@ public final class RavenwoodRule implements TestRule {
 
     /**
      * @deprecated Use
-     * {@code androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().getContext()}
+     * {@code InstrumentationRegistry.getInstrumentation().getContext()}
      * instead.
      */
     @Deprecated
     public Context getContext() {
-        return Objects.requireNonNull(mConfiguration.mInstContext,
-                "Context is only available during @Test execution");
+        return InstrumentationRegistry.getInstrumentation().getContext();
     }
 
     /**
      * @deprecated Use
-     * {@code androidx.test.platform.app.InstrumentationRegistry.getInstrumentation()}
+     * {@code InstrumentationRegistry.getInstrumentation()}
      * instead.
      */
     @Deprecated
     public Instrumentation getInstrumentation() {
-        return Objects.requireNonNull(mConfiguration.mInstrumentation,
-                "Instrumentation is only available during @Test execution");
+        return InstrumentationRegistry.getInstrumentation();
     }
 
     @Override

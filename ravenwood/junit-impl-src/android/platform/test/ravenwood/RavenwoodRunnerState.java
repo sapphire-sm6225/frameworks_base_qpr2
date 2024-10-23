@@ -21,7 +21,6 @@ import static org.junit.Assert.fail;
 
 import android.annotation.Nullable;
 
-import com.android.internal.annotations.GuardedBy;
 import com.android.ravenwood.common.RavenwoodRuntimeException;
 
 import org.junit.ClassRule;
@@ -31,7 +30,6 @@ import org.junit.runner.Description;
 
 import java.io.IOException;
 import java.lang.reflect.Field;
-import java.util.WeakHashMap;
 
 /**
  * Used to store various states associated with the current test runner that's inly needed
@@ -44,10 +42,6 @@ import java.util.WeakHashMap;
  */
 public final class RavenwoodRunnerState {
     private static final String TAG = "RavenwoodRunnerState";
-
-    @GuardedBy("sStates")
-    private static final WeakHashMap<RavenwoodAwareTestRunner, RavenwoodRunnerState> sStates =
-            new WeakHashMap<>();
 
     private final RavenwoodAwareTestRunner mRunner;
 
@@ -62,32 +56,42 @@ public final class RavenwoodRunnerState {
     private Description mMethodDescription;
 
     private RavenwoodConfig mCurrentConfig;
-    private RavenwoodRule mCurrentRule;
+    private RavenwoodConfig mConfig;
+    private RavenwoodRule mRule;
     private boolean mHasRavenwoodRule;
 
     public Description getClassDescription() {
         return mClassDescription;
     }
 
-    public void enterTestClass(Description classDescription) throws IOException {
-        mClassDescription = classDescription;
+    public void setupEnvironment() {
+        mHasRavenwoodRule = hasRavenwoodRule(mRunner.mTestJavaClass);
+        mConfig = extractConfiguration(mRunner.mTestJavaClass);
 
-        mHasRavenwoodRule = hasRavenwoodRule(mRunner.getTestClass().getJavaClass());
-        mCurrentConfig = extractConfiguration(mRunner.getTestClass().getJavaClass());
-
-        if (mCurrentConfig != null) {
+        if (mConfig != null) {
+            mCurrentConfig = mConfig;
             RavenwoodRuntimeEnvironmentController.init(mCurrentConfig);
         }
     }
 
-    public void exitTestClass() {
-        if (mCurrentConfig != null) {
-            try {
+    public void resetEnvironment() {
+        try {
+            if (mCurrentConfig != null) {
                 RavenwoodRuntimeEnvironmentController.reset();
-            } finally {
-                mClassDescription = null;
             }
+        } finally {
+            mCurrentConfig = null;
+            mConfig = null;
+            mRule = null;
         }
+    }
+
+    public void enterTestClass(Description classDescription) {
+        mClassDescription = classDescription;
+    }
+
+    public void exitTestClass() {
+        mClassDescription = null;
     }
 
     public void enterTestMethod(Description description) {
@@ -96,6 +100,7 @@ public final class RavenwoodRunnerState {
 
     public void exitTestMethod() {
         mMethodDescription = null;
+        RavenwoodRuntimeEnvironmentController.reinit();
     }
 
     public void enterRavenwoodRule(RavenwoodRule rule) throws IOException {
@@ -103,28 +108,26 @@ public final class RavenwoodRunnerState {
             fail("If you have a RavenwoodRule in your test, make sure the field type is"
                     + " RavenwoodRule so Ravenwood can detect it.");
         }
-        if (mCurrentConfig != null) {
+        if (mConfig != null) {
             fail("RavenwoodConfig and RavenwoodRule cannot be used in the same class."
                     + " Suggest migrating to RavenwoodConfig.");
         }
-        if (mCurrentRule != null) {
+        if (mRule != null) {
             fail("Multiple nesting RavenwoodRule's are detected in the same class,"
                     + " which is not supported.");
         }
-        mCurrentRule = rule;
-        RavenwoodRuntimeEnvironmentController.init(rule.getConfiguration());
+        mRule = rule;
+        if (mCurrentConfig == null) {
+            mCurrentConfig = rule.getConfiguration();
+            RavenwoodRuntimeEnvironmentController.init(mCurrentConfig);
+        }
     }
 
     public void exitRavenwoodRule(RavenwoodRule rule) {
-        if (mCurrentRule != rule) {
-            return; // This happens if the rule did _not_ take effect somehow.
+        if (mRule != rule) {
+            fail("RavenwoodRule did not take effect.");
         }
-
-        try {
-            RavenwoodRuntimeEnvironmentController.reset();
-        } finally {
-            mCurrentRule = null;
-        }
+        mRule = null;
     }
 
     /**
