@@ -1,0 +1,184 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "10043d69_61c56484",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1954530
+      },
+      "writtenOn": "2024-10-23T23:29:58Z",
+      "side": 1,
+      "message": "Putting this behind a sysprop works.\nWould you please address the minor grammar fixes? Thanks!",
+      "revId": "46353f5933e8920e8837b7a71c51762ecbb7f95c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3ad7c43c_74adaaf0",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1954530
+      },
+      "writtenOn": "2024-10-23T23:29:58Z",
+      "side": 1,
+      "message": "Please rename to `EARLY_DELETE_ENABLED_PROP_NAME`",
+      "range": {
+        "startLine": 111,
+        "startChar": 18,
+        "endLine": 111,
+        "endChar": 49
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "562a0944_8951725b",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "cmds/bootanimation/BootAnimation.cpp",
+              "range": {
+                "startLine": 111,
+                "startChar": 0,
+                "endLine": 112,
+                "endChar": 0
+              },
+              "replacement": "static const char EARLY_DELETE_ENABLED_PROP_NAME[] \u003d \"persist.service.bootanim.texture.early_delete\";\n"
+            },
+            {
+              "path": "cmds/bootanimation/BootAnimation.cpp",
+              "range": {
+                "startLine": 1436,
+                "startChar": 0,
+                "endLine": 1437,
+                "endChar": 0
+              },
+              "replacement": "     }\n"
+            },
+            {
+              "path": "cmds/bootanimation/BootAnimation.cpp",
+              "range": {
+                "startLine": 1438,
+                "startChar": 0,
+                "endLine": 1443,
+                "endChar": 0
+              },
+              "replacement": "     mEarlyDeleteEnabled \u003d android::base::GetBoolProperty(EARLY_DELETE_ENABLED_PROP_NAME, false);\n"
+            },
+            {
+              "path": "cmds/bootanimation/BootAnimation.cpp",
+              "range": {
+                "startLine": 1765,
+                "startChar": 0,
+                "endLine": 1766,
+                "endChar": 0
+              },
+              "replacement": "        if (mEarlyDeleteEnabled) {\n"
+            },
+            {
+              "path": "cmds/bootanimation/BootAnimation.cpp",
+              "range": {
+                "startLine": 1774,
+                "startChar": 0,
+                "endLine": 1775,
+                "endChar": 0
+              },
+              "replacement": "    if (!mEarlyDeleteEnabled) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "46353f5933e8920e8837b7a71c51762ecbb7f95c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bf6a8b4a_62f9deec",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1954530
+      },
+      "writtenOn": "2024-10-23T23:29:58Z",
+      "side": 1,
+      "message": "Please rename to `textures.early_delete`",
+      "range": {
+        "startLine": 111,
+        "startChar": 80,
+        "endLine": 111,
+        "endChar": 101
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "2f4298f5_e53776bc",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "cmds/bootanimation/BootAnimation.cpp",
+              "range": {
+                "startLine": 111,
+                "startChar": 0,
+                "endLine": 112,
+                "endChar": 0
+              },
+              "replacement": "static const char EARLY_DELETED_ENABLED_PROP_NAME[] \u003d \"persist.service.bootanim.textures.early_delete\";\n"
+            }
+          ]
+        }
+      ],
+      "revId": "46353f5933e8920e8837b7a71c51762ecbb7f95c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6349689_fc57a33b",
+        "filename": "cmds/bootanimation/BootAnimation.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1954530
+      },
+      "writtenOn": "2024-10-23T23:29:58Z",
+      "side": 1,
+      "message": "Please rename to `mEarlyDeleteEnabled`",
+      "range": {
+        "startLine": 238,
+        "startChar": 16,
+        "endLine": 238,
+        "endChar": 36
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "979d4d4b_3cb827ea",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "cmds/bootanimation/BootAnimation.h",
+              "range": {
+                "startLine": 238,
+                "startChar": 0,
+                "endLine": 239,
+                "endChar": 0
+              },
+              "replacement": "    bool        mEarlyDeleteEnabled \u003d false;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "46353f5933e8920e8837b7a71c51762ecbb7f95c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
