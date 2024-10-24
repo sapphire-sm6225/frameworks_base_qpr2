@@ -52,6 +52,24 @@
       "parentUuid": "49df3bb8_749afec9",
       "revId": "9b6d497df690d76b7162b4f89be62dcbeb6cf159",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18270ef1_70df4284",
+        "filename": "cmds/bootanimation/BootAnimation.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1761,
+      "author": {
+        "id": 1992501
+      },
+      "writtenOn": "2024-10-24T05:25:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2386f645_a9dc0fbd",
+      "revId": "9b6d497df690d76b7162b4f89be62dcbeb6cf159",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
