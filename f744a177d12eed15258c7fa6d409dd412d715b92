@@ -16,6 +16,23 @@
       "message": "Hi @rahulbanerjee@google.com\nI\u0027ve made the fixes. Could you please review it again? Thank you!",
       "revId": "f744a177d12eed15258c7fa6d409dd412d715b92",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b55bdb70_0c4f2e58",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1954530
+      },
+      "writtenOn": "2024-10-24T15:37:01Z",
+      "side": 1,
+      "message": "LGTM",
+      "revId": "f744a177d12eed15258c7fa6d409dd412d715b92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
