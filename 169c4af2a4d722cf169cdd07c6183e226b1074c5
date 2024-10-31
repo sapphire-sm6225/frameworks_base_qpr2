@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7e4a5770_b2ea3f3e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-10-31T09:06:57Z",
+      "side": 1,
+      "message": "It seems to be possible to add tests that would:\n\nparses a first file with \"disabled-in-sku\" and then\nparses a second file with \"enabled-in-sku-override\".\nconfirm that package is added to list and then removed again.\n\nSimilar to what is done in:\nhttps://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/services/tests/servicestests/src/com/android/server/systemconfig/SystemConfigTest.java;bpv\u003d1;bpt\u003d1;l\u003d103?q\u003dSystemConfigTest\u0026gsn\u003dtestInstallInUserType\u0026gs\u003dKYTHE%3A%2F%2Fkythe%3A%2F%2Fandroid.googlesource.com%2Fplatform%2Fsuperproject%2Fmain%2F%2Fmain%3Flang%3Djava%3Fpath%3Dcom.android.server.systemconfig.SystemConfigTest%23486a8af816a213e083462521f3188845da1c6f4f8e379ad8f8ae806ac86d664b\n\nWhere several sysconfigs are read from different folders.",
+      "parentUuid": "d1caabe3_f3a709e4",
+      "revId": "169c4af2a4d722cf169cdd07c6183e226b1074c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "41383918_448a3b07",
         "filename": "services/core/java/com/android/server/SystemConfig.java",
         "patchSetId": 2
