@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21f4759c_d535a2a0",
+        "filename": "tests/vcn/java/com/android/server/vcn/VcnGatewayConnectionTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2024-10-31T19:07:43Z",
+      "side": 0,
+      "message": "Remove it since this is always true now",
+      "range": {
+        "startLine": 363,
+        "startChar": 20,
+        "endLine": 363,
+        "endChar": 44
+      },
+      "revId": "8c9504a2faf4dd233525f948addce5f5fdbccb87",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
