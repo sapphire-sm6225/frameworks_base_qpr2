@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3dd49b2c_ab60a5c3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2024-11-04T13:21:36Z",
+      "side": 1,
+      "message": "Lint sets -1 without any visible message.\n\nCould you please assist in providing information about what is wrong?\n\nAll repo upload presubmit triggers passes.",
+      "revId": "aa9c789bc42c0a09e7ebe1ebbaab91e363c5d553",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
