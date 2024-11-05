@@ -995,7 +995,10 @@ public final class MediaCas implements AutoCloseable {
     @FlaggedApi(FLAG_UPDATE_CLIENT_PROFILE_PRIORITY)
     public boolean updateResourcePriority(
             @IntRange(from = 0) int priority, @IntRange(from = 0) int niceValue) {
-        return mTunerResourceManager.updateClientPriority(mClientId, priority, niceValue);
+        if (mTunerResourceManager != null) {
+            return mTunerResourceManager.updateClientPriority(mClientId, priority, niceValue);
+        }
+        return false;
     }
 
     /*
@@ -1009,7 +1012,9 @@ public final class MediaCas implements AutoCloseable {
      */
     @FlaggedApi(FLAG_SET_RESOURCE_HOLDER_RETAIN)
     public void setResourceHolderRetain(boolean resourceHolderRetain) {
-        mTunerResourceManager.setResourceHolderRetain(mClientId, resourceHolderRetain);
+        if (mTunerResourceManager != null) {
+            mTunerResourceManager.setResourceHolderRetain(mClientId, resourceHolderRetain);
+        }
     }
 
     IHwBinder getBinder() {
