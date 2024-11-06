@@ -848,4 +848,8 @@ interface IPackageManager {
     int getAppMetadataSource(String packageName, int userId);
 
     ComponentName getDomainVerificationAgent(int userId);
+
+    void setPageSizeAppCompatModeOverride(in String packageName, int mode);
+
+    int getPageSizeAppCompatMode(in String packageName);
 }

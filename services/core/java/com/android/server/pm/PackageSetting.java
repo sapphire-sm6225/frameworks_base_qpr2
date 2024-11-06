@@ -216,6 +216,8 @@ public class PackageSetting extends SettingBase implements PackageStateInternal 
     /** @see PackageState#getCategoryOverride() */
     private int categoryOverride = ApplicationInfo.CATEGORY_UNDEFINED;
 
+    private int mPageSizeAppCompatMode = ApplicationInfo.PAGE_SIZE_APP_COMPAT_MODE_UNDEFINED;
+
     @NonNull
     private final PackageStateUnserialized pkgState = new PackageStateUnserialized(this);
 
@@ -753,6 +755,8 @@ public class PackageSetting extends SettingBase implements PackageStateInternal 
         }
 
         copyMimeGroups(other.mimeGroups);
+        mPageSizeAppCompatMode = other.mPageSizeAppCompatMode;
+
         pkgState.updateFrom(other.pkgState);
         onChanged();
     }
@@ -1520,6 +1524,19 @@ public class PackageSetting extends SettingBase implements PackageStateInternal 
         this.categoryOverride = categoryHint;
         onChanged();
         return this;
+    }
+
+    /**
+     * @see Set 16lb App compat mode.
+     */
+    public PackageSetting setPageSizeAppCompatMode(int mode) {
+        this.mPageSizeAppCompatMode = mode;
+        onChanged();
+        return this;
+    }
+
+    public int getPageSizeAppCompatMode() {
+        return mPageSizeAppCompatMode;
     }
 
     public PackageSetting setLegacyNativeLibraryPath(

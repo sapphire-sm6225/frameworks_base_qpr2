@@ -198,6 +198,14 @@ public interface PackageState {
     int getCategoryOverride();
 
     /**
+     * Value set through {@link IPackageManager#setPageSizeAppCompatMode(String, int)}.
+     *
+     * @see AndroidPackage#getPageSizeAppCompatMode()
+     * @hide
+     */
+    int getPageSizeAppCompatMode();
+
+    /**
      * The install time CPU override, if any. This value is written at install time
      * and doesn't change during the life of an install. If non-null,
      * {@link #getPrimaryCpuAbiLegacy()} will also contain the same value.
