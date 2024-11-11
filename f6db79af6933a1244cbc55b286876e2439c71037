@@ -1,0 +1,91 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c349c39f_7596dbca",
+        "filename": "keystore/java/android/security/keystore/KeyStoreManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 327,
+      "author": {
+        "id": 1294681
+      },
+      "writtenOn": "2024-11-11T23:19:01Z",
+      "side": 1,
+      "message": "I don\u0027t think `IKeystoreService` is part of the public Javadocs, so I believe this link will end up being broken. You may need to include any pertinent information directly in this doc unless there\u0027s another method / page with more info that is available on developer.android.com.",
+      "range": {
+        "startLine": 327,
+        "startChar": 12,
+        "endLine": 327,
+        "endChar": 53
+      },
+      "revId": "f6db79af6933a1244cbc55b286876e2439c71037",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e1450bcd_826dcd1e",
+        "filename": "keystore/java/android/security/keystore/KeyStoreManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1294681
+      },
+      "writtenOn": "2024-11-11T23:19:01Z",
+      "side": 1,
+      "message": "These annotations should be filled out with additional information to explain how a developer would use the API and under what circumstances an exception may be thrown. \n\nFor additional details, see go/android-api-guidelines#docs.",
+      "range": {
+        "startLine": 328,
+        "startChar": 0,
+        "endLine": 331,
+        "endChar": 0
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "9ddf3263_a1e8830c",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "keystore/java/android/security/keystore/KeyStoreManager.java",
+              "range": {
+                "startLine": 328,
+                "startChar": 0,
+                "endLine": 331,
+                "endChar": 0
+              },
+              "replacement": "     * @param tag the tag for which to get the attestation input\n     * @return the attestation input for the tag\n     * @throws KeyStoreException if an error is encountered when attempting to get the attestation\n     * input\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f6db79af6933a1244cbc55b286876e2439c71037",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e78cd53_ddcb94d2",
+        "filename": "keystore/java/android/security/keystore/KeyStoreManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 332,
+      "author": {
+        "id": 1294681
+      },
+      "writtenOn": "2024-11-11T23:19:01Z",
+      "side": 1,
+      "message": "Currently the entire class requires the `FLAG_KEYSTORE_GRANT_API` flag, so your flag would become dependent on that one. This may be ok since `FLAG_KEYSTORE_GRANT_API` is rolling out to trunkfood, but you may need to apply the `FLAG_KEYSTORE_GRANT_API` flag to all other public methods instead so that you don\u0027t have a dependency on that flag.",
+      "range": {
+        "startLine": 332,
+        "startChar": 4,
+        "endLine": 332,
+        "endChar": 69
+      },
+      "revId": "f6db79af6933a1244cbc55b286876e2439c71037",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
