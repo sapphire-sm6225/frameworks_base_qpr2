@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d21b7ab5_02f440ae",
+        "filename": "keystore/java/android/security/keystore/KeyStoreManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 1954750
+      },
+      "writtenOn": "2024-11-12T22:20:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "493806f2_f21f6182",
+      "range": {
+        "startLine": 319,
+        "startChar": 0,
+        "endLine": 319,
+        "endChar": 5
+      },
+      "revId": "6eb0d57839a7d45eb158ab349cc593dc0fd0567f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3513250a_783343f7",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-11-12T21:19:10Z",
       "side": 1,
       "message": "public API needs javadoc. you can move the javadoc specific to MODULE_HASH from getAttestationInput() to here. probably useful to also document what KeyCreationResult actually contains in a high level (does it include all mainline modules? or just a subset of them?)",
+      "range": {
+        "startLine": 323,
+        "startChar": 28,
+        "endLine": 323,
+        "endChar": 39
+      },
+      "revId": "6eb0d57839a7d45eb158ab349cc593dc0fd0567f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4483fa6_0ef17164",
+        "filename": "keystore/java/android/security/keystore/KeyStoreManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1954750
+      },
+      "writtenOn": "2024-11-12T22:20:21Z",
+      "side": 1,
+      "message": "Thanks, added the javadoc.\n\nRegarding the high level documentation of what modules the information is for- I added that to KeyCreationResult.aidl (aosp/3342806). Preferred to add it there since changes in the semantics of what the structure contains wouldn\u0027t require a change here. Thanks for reminding me to add that somewhere :)",
+      "parentUuid": "3513250a_783343f7",
       "range": {
         "startLine": 323,
         "startChar": 28,
