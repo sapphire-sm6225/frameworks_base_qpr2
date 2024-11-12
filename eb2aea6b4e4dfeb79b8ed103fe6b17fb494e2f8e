@@ -35,6 +35,42 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb61bc44_398d78b3",
+        "filename": "media/java/android/media/tv/cam/ICamHostControlAskReleaseReplyCallback.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-11-12T22:19:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "013b7cb6_fb8165d5",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c4369f7_be168e9d",
+        "filename": "media/java/android/media/tv/cam/ICamHostControlAskReleaseReplyCallback.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-11-12T22:19:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "460747b9_9fa93912",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ee0fd668_91ee7bbf",
@@ -48,6 +84,24 @@
       "writtenOn": "2024-09-27T01:05:30Z",
       "side": 1,
       "message": "should be sessionToken",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "05319f24_e494630c",
+        "filename": "media/java/android/media/tv/cam/ICamHostControlInfoListener.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-11-12T22:19:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ee0fd668_91ee7bbf",
       "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -69,6 +123,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a8e4587_d7aea738",
+        "filename": "media/java/android/media/tv/cam/ICamHostControlService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-11-12T22:19:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d5fa15ee_1e419111",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b0ca9d73_ad2d63b3",
@@ -82,6 +154,24 @@
       "writtenOn": "2024-09-27T01:05:30Z",
       "side": 1,
       "message": "should be sessionToken",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "26a03cf6_430c0ad3",
+        "filename": "media/java/android/media/tv/cam/ICamHostControlService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-11-12T22:19:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0ca9d73_ad2d63b3",
       "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -103,6 +193,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fae936f8_3ecc0dbf",
+        "filename": "media/java/android/media/tv/cam/ICamHostControlTuneQuietlyFlag.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-11-12T22:19:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d64c5bd4_43becc21",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2d86c5d4_b885ea0e",
@@ -116,6 +224,24 @@
       "writtenOn": "2024-09-27T01:05:30Z",
       "side": 1,
       "message": "should be sessionToken",
+      "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1afbc05f_f53b0ec9",
+        "filename": "media/java/android/media/tv/cam/ICamHostControlTuneQuietlyFlagListener.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 3425039
+      },
+      "writtenOn": "2024-11-12T22:19:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d86c5d4_b885ea0e",
       "revId": "eb2aea6b4e4dfeb79b8ed103fe6b17fb494e2f8e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
