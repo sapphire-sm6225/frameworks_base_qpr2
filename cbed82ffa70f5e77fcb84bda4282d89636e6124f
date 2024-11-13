@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "98d6a0b3_ab057088",
+        "filename": "keystore/java/android/security/keystore/KeyStoreManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 1954750
+      },
+      "writtenOn": "2024-11-13T17:27:20Z",
+      "side": 1,
+      "message": "Thank you! Done",
+      "parentUuid": "7ed943c5_2d161b4f",
+      "range": {
+        "startLine": 319,
+        "startChar": 0,
+        "endLine": 324,
+        "endChar": 0
+      },
+      "revId": "cbed82ffa70f5e77fcb84bda4282d89636e6124f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cfeff39e_ed51b5d2",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-11-13T14:31:11Z",
       "side": 1,
       "message": "To future proof this API, I think you will want to pass in the attested value as well, so something like:\n\n`public @NonNull byte[] getAttestationData(@AttestationInputTagEnum int tag, @NonNull byte[] attestedValue);`\nor `getAttestationInfo`. I don\u0027t have a good naming TBH.",
+      "range": {
+        "startLine": 330,
+        "startChar": 27,
+        "endLine": 330,
+        "endChar": 80
+      },
+      "revId": "cbed82ffa70f5e77fcb84bda4282d89636e6124f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0fc44fd_de095627",
+        "filename": "keystore/java/android/security/keystore/KeyStoreManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1954750
+      },
+      "writtenOn": "2024-11-13T17:27:20Z",
+      "side": 1,
+      "message": "Yeah, I agree the naming is hard here. Wanted to stay away from Data/Info because that makes it seem like we\u0027re getting the *actual* attestation information. :/ How about `getSupplementaryAttestationInfo` or `getAttestationClarifyingInfo`?\n\nRegarding passing in the attested value:\nI believe in most cases, any processing Keystore does that involves taking the attestation as input could probably also be done after (by the client, or by our verification library). Exceptions to this include cases where (a) the conditional processing that Keystore does based on the attestation input involves information we don\u0027t want to leave Keystore, or (b) the size of the information to be returned would make it such that we would want Keystore to do the conditional processing (so that we return information of a smaller size).\nIn case we do hit an exception case in the future, we could overload this method to add in the new parameter (and create a new method in the underlying IKeystoreService.aidl vendor stable interface).",
+      "parentUuid": "cfeff39e_ed51b5d2",
       "range": {
         "startLine": 330,
         "startChar": 27,
