@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ed943c5_2d161b4f",
+        "filename": "keystore/java/android/security/keystore/KeyStoreManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2024-11-13T14:31:11Z",
+      "side": 1,
+      "message": "Returns tag-specific data required to interpret a tag\u0027s attested value.\n\nWhen performing key attestation, the obtained attestation certificate contains a list of tags and their corresponding attested values. For some tags, additional information about the attested value can be queried via this API. See individual tags for specifics.",
+      "range": {
+        "startLine": 319,
+        "startChar": 0,
+        "endLine": 324,
+        "endChar": 0
+      },
+      "revId": "cbed82ffa70f5e77fcb84bda4282d89636e6124f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cfeff39e_ed51b5d2",
+        "filename": "keystore/java/android/security/keystore/KeyStoreManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2024-11-13T14:31:11Z",
+      "side": 1,
+      "message": "To future proof this API, I think you will want to pass in the attested value as well, so something like:\n\n`public @NonNull byte[] getAttestationData(@AttestationInputTagEnum int tag, @NonNull byte[] attestedValue);`\nor `getAttestationInfo`. I don\u0027t have a good naming TBH.",
+      "range": {
+        "startLine": 330,
+        "startChar": 27,
+        "endLine": 330,
+        "endChar": 80
+      },
+      "revId": "cbed82ffa70f5e77fcb84bda4282d89636e6124f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
