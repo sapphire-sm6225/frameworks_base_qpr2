@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10d6722b_12baa739",
+        "filename": "keystore/java/android/security/KeyStore2.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 381,
+      "author": {
+        "id": 1294681
+      },
+      "writtenOn": "2024-11-14T00:36:05Z",
+      "side": 1,
+      "message": "Apologies, I may have missed some context, is it intended for this to return an empty byte array instead of the service method that was previously called?",
+      "range": {
+        "startLine": 381,
+        "startChar": 8,
+        "endLine": 381,
+        "endChar": 27
+      },
+      "revId": "e10c4f1333ee18d30c468795ca976c27d2f77610",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
