@@ -46,6 +46,30 @@
       },
       "revId": "e10c4f1333ee18d30c468795ca976c27d2f77610",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b884fc6d_dfc7e9df",
+        "filename": "keystore/java/android/security/KeyStore2.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 381,
+      "author": {
+        "id": 1294681
+      },
+      "writtenOn": "2024-11-14T00:48:02Z",
+      "side": 1,
+      "message": "Makes sense, thanks for the details!",
+      "parentUuid": "a235a2c7_88093e2d",
+      "range": {
+        "startLine": 381,
+        "startChar": 8,
+        "endLine": 381,
+        "endChar": 27
+      },
+      "revId": "e10c4f1333ee18d30c468795ca976c27d2f77610",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
