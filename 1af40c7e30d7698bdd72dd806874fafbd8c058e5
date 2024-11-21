@@ -1,0 +1,190 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b14e0e8b_12bb0813",
+        "filename": "ravenwood/junit-impl-src/android/platform/test/ravenwood/RavenwoodRunnerState.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2024-11-21T18:59:36Z",
+      "side": 1,
+      "message": "How about clearing the properties here, to be kind of \"more correct\"? (i.e. \"pop\" the property set in this rule.)",
+      "fixSuggestions": [
+        {
+          "fixId": "b34355d7_c4491aef",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "ravenwood/junit-impl-src/android/platform/test/ravenwood/RavenwoodRunnerState.java",
+              "range": {
+                "startLine": 123,
+                "startChar": 0,
+                "endLine": 123,
+                "endChar": 0
+              },
+              "replacement": "        RavenwoodRuntimeEnvironmentController.clearSystemProperties();\n"
+            }
+          ]
+        }
+      ],
+      "revId": "1af40c7e30d7698bdd72dd806874fafbd8c058e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c19592ad_aeb89bef",
+        "filename": "ravenwood/junit-impl-src/android/platform/test/ravenwood/RavenwoodRuntimeEnvironmentController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2024-11-21T18:59:36Z",
+      "side": 1,
+      "message": "This seems to be assuming rules won\u0027t try to change any of the default properties, right?  (otherwise, we should be restoring the default values, not just clearing them.)\n \nWhich I _think_ would be a valid restriction -- at least for now. Let\u0027s add a check for that?",
+      "fixSuggestions": [
+        {
+          "fixId": "5daf450b_82b3df5f",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "ravenwood/junit-impl-src/android/platform/test/ravenwood/RavenwoodRuntimeEnvironmentController.java",
+              "range": {
+                "startLine": 493,
+                "startChar": 0,
+                "endLine": 504,
+                "endChar": 0
+              },
+              "replacement": "    public static void setSystemProperties(RavenwoodTestProperties systemProperties) {\n        sActiveProperties.add(new RavenwoodTestProperties(systemProperties, true));\n        systemProperties.getValues().forEach(RavenwoodRuntimeNative::setSystemProperty);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "1af40c7e30d7698bdd72dd806874fafbd8c058e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f137e2ff_991c4a9c",
+        "filename": "ravenwood/junit-impl-src/android/platform/test/ravenwood/RavenwoodRuntimeEnvironmentController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 558,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2024-11-21T18:59:36Z",
+      "side": 1,
+      "message": "This has been bothering me TBH -- let\u0027s merge the methods and make it `isAccessible(String key, boolean forWrite)` to simplify it, while we\u0027re at it?",
+      "fixSuggestions": [
+        {
+          "fixId": "3eeae273_d03459e3",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "ravenwood/junit-impl-src/android/platform/test/ravenwood/RavenwoodRuntimeEnvironmentController.java",
+              "range": {
+                "startLine": 557,
+                "startChar": 0,
+                "endLine": 565,
+                "endChar": 0
+              },
+              "replacement": "        if (!RavenwoodSystemProperties.isAccessible(key, write)) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "1af40c7e30d7698bdd72dd806874fafbd8c058e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9c4a5b1_0be310d8",
+        "filename": "ravenwood/junit-src/android/platform/test/ravenwood/RavenwoodTestProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2024-11-21T18:59:36Z",
+      "side": 1,
+      "message": "nit: let\u0027s avoid double-negative -- just \"ensureMutable\"?.",
+      "range": {
+        "startLine": 73,
+        "startChar": 17,
+        "endLine": 73,
+        "endChar": 35
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "b7775be1_6b2ba67d",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "ravenwood/junit-src/android/platform/test/ravenwood/RavenwoodTestProperties.java",
+              "range": {
+                "startLine": 73,
+                "startChar": 0,
+                "endLine": 74,
+                "endChar": 0
+              },
+              "replacement": "    private void ensureMutable() {\n"
+            },
+            {
+              "path": "ravenwood/junit-src/android/platform/test/ravenwood/RavenwoodTestProperties.java",
+              "range": {
+                "startLine": 80,
+                "startChar": 0,
+                "endLine": 81,
+                "endChar": 0
+              },
+              "replacement": "        ensureMutable();\n"
+            },
+            {
+              "path": "ravenwood/junit-src/android/platform/test/ravenwood/RavenwoodTestProperties.java",
+              "range": {
+                "startLine": 91,
+                "startChar": 0,
+                "endLine": 92,
+                "endChar": 0
+              },
+              "replacement": "        ensureMutable();\n"
+            },
+            {
+              "path": "ravenwood/junit-src/android/platform/test/ravenwood/RavenwoodTestProperties.java",
+              "range": {
+                "startLine": 97,
+                "startChar": 0,
+                "endLine": 98,
+                "endChar": 0
+              },
+              "replacement": "        ensureMutable();\n"
+            },
+            {
+              "path": "ravenwood/junit-src/android/platform/test/ravenwood/RavenwoodTestProperties.java",
+              "range": {
+                "startLine": 103,
+                "startChar": 0,
+                "endLine": 104,
+                "endChar": 0
+              },
+              "replacement": "        ensureMutable();\n"
+            }
+          ]
+        }
+      ],
+      "revId": "1af40c7e30d7698bdd72dd806874fafbd8c058e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
