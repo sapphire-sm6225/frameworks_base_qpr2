@@ -1,0 +1,39 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "549efaf8_9f52266a",
+        "filename": "ravenwood/junit-impl-src/android/platform/test/ravenwood/RavenwoodRunnerState.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2024-11-22T21:01:57Z",
+      "side": 1,
+      "message": "Nit -- technically, we should be reverting to the original value, instead of always clearing it.\n\nIn practice, it probably would never matter, but I could come up with cases where it\u0027d matter, for example:\n\n```\n@ClassRule RavenwoodRule sRule ... setProperty(\"a\",\"1\"); // This may be in a super class\n@Rule RavenwoodRule mRule ... setProperty(\"a\",\"2\");\n\n@AfterClass\npublic void afterClass() {\n  // @AfterClass runs within the class rule, so it\u0027d be weird if it won\u0027t see \"1\".\n  assertEquals(\"1\", getProperty(\"a\"));\n}\n```\n\nOr else, we could disallow setting the same property with multiple rules, but IMO that\u0027d be too restrictive. (e.g. set a default value in the base class, but set another value in in some of the subclasses...)",
+      "fixSuggestions": [
+        {
+          "fixId": "4e54df8f_a15f9dcd",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "ravenwood/junit-impl-src/android/platform/test/ravenwood/RavenwoodRunnerState.java",
+              "range": {
+                "startLine": 102,
+                "startChar": 0,
+                "endLine": 103,
+                "endChar": 0
+              },
+              "replacement": "        pair.second.getValues().forEach(RavenwoodRuntimeNative::setSystemProperty);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "25af9884b72017ac372474bff907f86bee66ee69",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
