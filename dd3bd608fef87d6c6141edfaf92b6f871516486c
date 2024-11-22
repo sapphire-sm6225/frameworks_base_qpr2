@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "715a8123_a8afc6d1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2024-11-22T00:34:50Z",
+      "side": 1,
+      "message": "Still some comments, but you can do them in a follow-up CL.",
+      "revId": "dd3bd608fef87d6c6141edfaf92b6f871516486c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "936975e0_b6d19edb",
+        "filename": "ravenwood/junit-impl-src/android/platform/test/ravenwood/RavenwoodRuntimeEnvironmentController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2024-11-22T00:34:50Z",
+      "side": 1,
+      "message": "nit: the message would be misleading for this case.  Let\u0027s just throw here with a different message? (feel free to fix it in a follow-up CL)",
+      "revId": "dd3bd608fef87d6c6141edfaf92b6f871516486c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d072c71_c3647b77",
+        "filename": "ravenwood/runtime-jni/ravenwood_sysprop.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2024-11-22T00:34:50Z",
+      "side": 1,
+      "message": "Btw could you add @RavenwoodThrow to SystemProperties.find()?",
+      "revId": "dd3bd608fef87d6c6141edfaf92b6f871516486c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
