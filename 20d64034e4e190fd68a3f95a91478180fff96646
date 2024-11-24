@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "de58dc8c_bc525708",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1817772
+      },
+      "writtenOn": "2024-11-24T13:21:49Z",
+      "side": 1,
+      "message": "@nift4dev@gmail.com hi,the case of the landscape and portrait already added. thanks for your reminder.",
+      "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
