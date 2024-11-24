@@ -16,6 +16,23 @@
       "message": "hi everybody, PTAL, thanks.",
       "revId": "bf312734a928091ae37049d5daf3e54ca461729e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2cd43558_488640ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1964941
+      },
+      "writtenOn": "2024-11-24T09:29:19Z",
+      "side": 1,
+      "message": "I\u0027m the person who originally filed the bug. Thank you for creating this patch! I just wanted to note that I believe this issue extends to the mPortrait and mLandscape RemoteViews objects. Maybe could be fixed while at it? Thanks again!",
+      "revId": "bf312734a928091ae37049d5daf3e54ca461729e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
