@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "99374ded_d23794bf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-28T10:06:07Z",
+      "side": 1,
+      "message": "@jeffv@google.com @tweek@google.com for JNI\n\n@smoreland@google.com for java\n\n@ccross@android.com @colefaust@google.com for Android.bp",
+      "revId": "a96841103171609eff5c3938860262e341dde223",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
