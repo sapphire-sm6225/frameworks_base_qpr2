@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c0c9b89_774405c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1084998
+      },
+      "writtenOn": "2024-11-28T16:33:57Z",
+      "side": 1,
+      "message": "Hi there, let me know if there\u0027s some subtlety that I\u0027m missing here.",
+      "revId": "afdfd8a329d951363b91e9c113b0de10bda29033",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
