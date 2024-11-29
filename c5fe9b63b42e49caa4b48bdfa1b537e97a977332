@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f4bd6ce7_e1a973ba",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 23
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1836235
+      },
+      "writtenOn": "2024-11-29T14:57:38Z",
+      "side": 1,
+      "message": "This merged-in ID is a different CL (\"Add keystore2_flags_java-framework\"), and so I don\u0027t think this CL made it into internal main (ag/30654492 attempts to fix)",
+      "revId": "c5fe9b63b42e49caa4b48bdfa1b537e97a977332",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
