@@ -16,6 +16,67 @@
       "message": "@jeffv@google.com @tweek@google.com for JNI\n\n@smoreland@google.com for java\n\n@ccross@android.com @colefaust@google.com for Android.bp",
       "revId": "a96841103171609eff5c3938860262e341dde223",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4be71a0a_03002381",
+        "filename": "core/jni/android_os_SELinux.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 436,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-02T23:53:58Z",
+      "side": 1,
+      "message": "nit: is this the only thing changed? You might prefer to add \u0027clang-format off\u0027 \u0027clang-format on\u0027 around things like this to limit diff in review.",
+      "range": {
+        "startLine": 436,
+        "startChar": 0,
+        "endLine": 436,
+        "endChar": 72
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "3e91fb75_e01eada8",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/jni/android_os_SELinux.cpp",
+              "range": {
+                "startLine": 420,
+                "startChar": 0,
+                "endLine": 420,
+                "endChar": 0
+              },
+              "replacement": "// clang-format off\n"
+            },
+            {
+              "path": "core/jni/android_os_SELinux.cpp",
+              "range": {
+                "startLine": 437,
+                "startChar": 0,
+                "endLine": 437,
+                "endChar": 0
+              },
+              "replacement": "\n"
+            },
+            {
+              "path": "core/jni/android_os_SELinux.cpp",
+              "range": {
+                "startLine": 438,
+                "startChar": 0,
+                "endLine": 438,
+                "endChar": 0
+              },
+              "replacement": "// clang-format on\n"
+            }
+          ]
+        }
+      ],
+      "revId": "a96841103171609eff5c3938860262e341dde223",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
