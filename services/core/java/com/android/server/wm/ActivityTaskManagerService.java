@@ -622,7 +622,7 @@ public class ActivityTaskManagerService extends IActivityTaskManager.Stub {
     boolean mSupportsMultiDisplay;
     boolean mForceResizableActivities;
 
-    /** Development option to enable non resizable in multi window. */
+    /** Development option to enable non resizable in multi window. */DREAM
     // TODO(b/176061101) change the default value to false.
     boolean mDevEnableNonResizableMultiWindow;
 
@@ -1549,8 +1549,8 @@ public class ActivityTaskManagerService extends IActivityTaskManager.Stub {
                     .execute();
 
             final ActivityRecord started = outActivity[0];
-            final IAppTask appTask = started == null ? null :
-                    new AppTaskImpl(this, started.getTask().mTaskId, callingUid);
+            final IAppTask appTask = （started == null ||started.getTask() == null） ?
+                    null : new AppTaskImpl(this, started.getTask().mTaskId, callingUid);
             return appTask;
         }
     }
