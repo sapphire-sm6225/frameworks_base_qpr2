@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4055f07_8ea23fd5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1206103
+      },
+      "writtenOn": "2024-12-02T16:15:59Z",
+      "side": 1,
+      "message": "Information about packages and their uids is available in dumpsys. What\u0027s the advantage of writing it to logcat?",
+      "revId": "4700d9769d414ff66df94da538835ab028d82e4b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
