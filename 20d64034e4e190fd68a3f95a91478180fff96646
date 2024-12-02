@@ -67,6 +67,24 @@
       "message": "The current behavior is working as intended. partialUpdate is not intended to be used for merging tree structure.\nIn those cases, its safer to just push the full remoteViews, instead of keeping track to what sizes were pushed in the previous update (as the sizes could also have changed by then)",
       "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3cf364c1_a207c5a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1964941
+      },
+      "writtenOn": "2024-12-02T20:32:19Z",
+      "side": 1,
+      "message": "I believe partial updates are required for efficient scrolling in lists, as a full update would rebind the list item provider service every time for no reason.\nThis also doesn\u0027t seem documented at all anywhere, would it be possible to either reconsider, or document this limitation?\nMuch appreciated.",
+      "parentUuid": "3206c3d3_c34e247a",
+      "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
