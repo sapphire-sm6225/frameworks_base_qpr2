@@ -50,6 +50,23 @@
       "message": "@sunnygoyal@google.com hi sunny, please review this patch, thanks.",
       "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3206c3d3_c34e247a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060398
+      },
+      "writtenOn": "2024-12-02T18:27:13Z",
+      "side": 1,
+      "message": "The current behavior is working as intended. partialUpdate is not intended to be used for merging tree structure.\nIn those cases, its safer to just push the full remoteViews, instead of keeping track to what sizes were pushed in the previous update (as the sizes could also have changed by then)",
+      "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
