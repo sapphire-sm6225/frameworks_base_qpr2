@@ -85,6 +85,24 @@
       "parentUuid": "3206c3d3_c34e247a",
       "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2092aa51_3e471c16",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1817772
+      },
+      "writtenOn": "2024-12-03T12:43:47Z",
+      "side": 1,
+      "message": "I totally agree with Nick. this is a problem about the definition of partiallyUpdateAppWidget API. however, I would prefer to use partialUpdate instead of updateAppWidget in those cases.\n\nthis is currently definition of partiallyUpdateAppWidget.\nhttps://developer.android.com/reference/android/appwidget/AppWidgetManager#partiallyUpdateAppWidget(int,%20android.widget.RemoteViews)",
+      "parentUuid": "3cf364c1_a207c5a6",
+      "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
