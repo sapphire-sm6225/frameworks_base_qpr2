@@ -42,15 +42,14 @@
 
 namespace android {
 
-static const char* const OutOfResourcesException =
-    "android/view/Surface$OutOfResourcesException";
+static const char* const OutOfResourcesException = "android/view/Surface$OutOfResourcesException";
 static const char* const IllegalStateException = "java/lang/IllegalStateException";
 const char* const kSurfaceTextureClassPathName = "android/graphics/SurfaceTexture";
 
 struct fields_t {
-    jfieldID  surfaceTexture;
-    jfieldID  producer;
-    jfieldID  frameAvailableListener;
+    jfieldID surfaceTexture;
+    jfieldID producer;
+    jfieldID frameAvailableListener;
     jmethodID postEvent;
     jmethodID postOnSetFrameRateEvent;
 };
@@ -80,10 +79,8 @@ static bool isProtectedContext() {
 // ----------------------------------------------------------------------------
 
 static void SurfaceTexture_setSurfaceTexture(JNIEnv* env, jobject thiz,
-        const sp<SurfaceTexture>& surfaceTexture)
-{
-    SurfaceTexture* const p =
-        (SurfaceTexture*)env->GetLongField(thiz, fields.surfaceTexture);
+                                             const sp<SurfaceTexture>& surfaceTexture) {
+    SurfaceTexture* const p = (SurfaceTexture*)env->GetLongField(thiz, fields.surfaceTexture);
     if (surfaceTexture.get()) {
         surfaceTexture->incStrong((void*)SurfaceTexture_setSurfaceTexture);
     }
@@ -94,10 +91,9 @@ static void SurfaceTexture_setSurfaceTexture(JNIEnv* env, jobject thiz,
 }
 
 static void SurfaceTexture_setProducer(JNIEnv* env, jobject thiz,
-        const sp<IGraphicBufferProducer>& producer)
-{
+                                       const sp<IGraphicBufferProducer>& producer) {
     IGraphicBufferProducer* const p =
-        (IGraphicBufferProducer*)env->GetLongField(thiz, fields.producer);
+            (IGraphicBufferProducer*)env->GetLongField(thiz, fields.producer);
     if (producer.get()) {
         producer->incStrong((void*)SurfaceTexture_setProducer);
     }
@@ -107,12 +103,11 @@ static void SurfaceTexture_setProducer(JNIEnv* env, jobject thiz,
     env->SetLongField(thiz, fields.producer, (jlong)producer.get());
 }
 
-static void SurfaceTexture_setFrameAvailableListener(JNIEnv* env,
-        jobject thiz, sp<SurfaceTexture::FrameAvailableListener> listener)
-{
+static void SurfaceTexture_setFrameAvailableListener(
+        JNIEnv* env, jobject thiz, sp<SurfaceTexture::FrameAvailableListener> listener) {
     SurfaceTexture::FrameAvailableListener* const p =
-        (SurfaceTexture::FrameAvailableListener*)
-            env->GetLongField(thiz, fields.frameAvailableListener);
+            (SurfaceTexture::FrameAvailableListener*)
+                    env->GetLongField(thiz, fields.frameAvailableListener);
     if (listener.get()) {
         listener->incStrong((void*)SurfaceTexture_setSurfaceTexture);
     }
@@ -215,35 +210,29 @@ public:
 
 // ----------------------------------------------------------------------------
 
-
 #define ANDROID_GRAPHICS_SURFACETEXTURE_JNI_ID "mSurfaceTexture"
 #define ANDROID_GRAPHICS_PRODUCER_JNI_ID "mProducer"
-#define ANDROID_GRAPHICS_FRAMEAVAILABLELISTENER_JNI_ID \
-                                         "mFrameAvailableListener"
+#define ANDROID_GRAPHICS_FRAMEAVAILABLELISTENER_JNI_ID "mFrameAvailableListener"
 
-static void SurfaceTexture_classInit(JNIEnv* env, jclass clazz)
-{
-    fields.surfaceTexture = env->GetFieldID(clazz,
-            ANDROID_GRAPHICS_SURFACETEXTURE_JNI_ID, "J");
+static void SurfaceTexture_classInit(JNIEnv* env, jclass clazz) {
+    fields.surfaceTexture = env->GetFieldID(clazz, ANDROID_GRAPHICS_SURFACETEXTURE_JNI_ID, "J");
     if (fields.surfaceTexture == NULL) {
         ALOGE("can't find android/graphics/SurfaceTexture.%s",
-                ANDROID_GRAPHICS_SURFACETEXTURE_JNI_ID);
+              ANDROID_GRAPHICS_SURFACETEXTURE_JNI_ID);
     }
-    fields.producer = env->GetFieldID(clazz,
-            ANDROID_GRAPHICS_PRODUCER_JNI_ID, "J");
+    fields.producer = env->GetFieldID(clazz, ANDROID_GRAPHICS_PRODUCER_JNI_ID, "J");
     if (fields.producer == NULL) {
-        ALOGE("can't find android/graphics/SurfaceTexture.%s",
-                ANDROID_GRAPHICS_PRODUCER_JNI_ID);
+        ALOGE("can't find android/graphics/SurfaceTexture.%s", ANDROID_GRAPHICS_PRODUCER_JNI_ID);
     }
-    fields.frameAvailableListener = env->GetFieldID(clazz,
-            ANDROID_GRAPHICS_FRAMEAVAILABLELISTENER_JNI_ID, "J");
+    fields.frameAvailableListener =
+            env->GetFieldID(clazz, ANDROID_GRAPHICS_FRAMEAVAILABLELISTENER_JNI_ID, "J");
     if (fields.frameAvailableListener == NULL) {
         ALOGE("can't find android/graphics/SurfaceTexture.%s",
-                ANDROID_GRAPHICS_FRAMEAVAILABLELISTENER_JNI_ID);
+              ANDROID_GRAPHICS_FRAMEAVAILABLELISTENER_JNI_ID);
     }
 
     fields.postEvent = env->GetStaticMethodID(clazz, "postEventFromNative",
-            "(Ljava/lang/ref/WeakReference;)V");
+                                              "(Ljava/lang/ref/WeakReference;)V");
     if (fields.postEvent == NULL) {
         ALOGE("can't find android/graphics/SurfaceTexture.postEventFromNative");
     }
@@ -256,9 +245,8 @@ static void SurfaceTexture_classInit(JNIEnv* env, jclass clazz)
     }
 }
 
-static void SurfaceTexture_init(JNIEnv* env, jobject thiz, jboolean isDetached,
-        jint texName, jboolean singleBufferMode, jobject weakThiz)
-{
+static void SurfaceTexture_init(JNIEnv* env, jobject thiz, jboolean isDetached, jint texName,
+                                jboolean singleBufferMode, jobject weakThiz) {
     sp<IGraphicBufferProducer> producer;
     sp<IGraphicBufferConsumer> consumer;
     BufferQueue::createBufferQueue(&producer, &consumer);
@@ -269,22 +257,19 @@ static void SurfaceTexture_init(JNIEnv* env, jobject thiz, jboolean isDetached,
 
     sp<SurfaceTexture> surfaceTexture;
     if (isDetached) {
-        surfaceTexture = new SurfaceTexture(consumer, GL_TEXTURE_EXTERNAL_OES,
-                true, !singleBufferMode);
+        surfaceTexture =
+                new SurfaceTexture(consumer, GL_TEXTURE_EXTERNAL_OES, true, !singleBufferMode);
     } else {
-        surfaceTexture = new SurfaceTexture(consumer, texName,
-                GL_TEXTURE_EXTERNAL_OES, true, !singleBufferMode);
+        surfaceTexture = new SurfaceTexture(consumer, texName, GL_TEXTURE_EXTERNAL_OES, true,
+                                            !singleBufferMode);
     }
 
     if (surfaceTexture == 0) {
-        jniThrowException(env, OutOfResourcesException,
-                "Unable to create native SurfaceTexture");
+        jniThrowException(env, OutOfResourcesException, "Unable to create native SurfaceTexture");
         return;
     }
-    surfaceTexture->setName(String8::format("SurfaceTexture-%d-%d-%d",
-            (isDetached ? 0 : texName),
-            getpid(),
-            createProcessUniqueId()));
+    surfaceTexture->setName(String8::format("SurfaceTexture-%d-%d-%d", (isDetached ? 0 : texName),
+                                            getpid(), createProcessUniqueId()));
 
     // If the current context is protected, inform the producer.
     consumer->setConsumerIsProtected(isProtectedContext());
@@ -294,8 +279,7 @@ static void SurfaceTexture_init(JNIEnv* env, jobject thiz, jboolean isDetached,
 
     jclass clazz = env->GetObjectClass(thiz);
     if (clazz == NULL) {
-        jniThrowRuntimeException(env,
-                "Can't find android/graphics/SurfaceTexture");
+        jniThrowRuntimeException(env, "Can't find android/graphics/SurfaceTexture");
         return;
     }
 
@@ -311,8 +295,7 @@ static void SurfaceTexture_init(JNIEnv* env, jobject thiz, jboolean isDetached,
     }
 }
 
-static void SurfaceTexture_finalize(JNIEnv* env, jobject thiz)
-{
+static void SurfaceTexture_finalize(JNIEnv* env, jobject thiz) {
     sp<SurfaceTexture> surfaceTexture(SurfaceTexture_getSurfaceTexture(env, thiz));
     if (com::android::graphics::libgui::flags::bq_setframerate()) {
         surfaceTexture->setSurfaceTextureListener(0);
@@ -324,59 +307,66 @@ static void SurfaceTexture_finalize(JNIEnv* env, jobject thiz)
     SurfaceTexture_setProducer(env, thiz, 0);
 }
 
-static void SurfaceTexture_setDefaultBufferSize(
-        JNIEnv* env, jobject thiz, jint width, jint height) {
+static void SurfaceTexture_setDefaultBufferSize(JNIEnv* env, jobject thiz, jint width,
+                                                jint height) {
     sp<SurfaceTexture> surfaceTexture(SurfaceTexture_getSurfaceTexture(env, thiz));
     surfaceTexture->setDefaultBufferSize(width, height);
 }
 
-static void SurfaceTexture_updateTexImage(JNIEnv* env, jobject thiz)
-{
+static void SurfaceTexture_updateTexImage(JNIEnv* env, jobject thiz) {
     sp<SurfaceTexture> surfaceTexture(SurfaceTexture_getSurfaceTexture(env, thiz));
     status_t err = surfaceTexture->updateTexImage();
     if (err == INVALID_OPERATION) {
-        jniThrowException(env, IllegalStateException, "Unable to update texture contents (see "
-                "logcat for details)");
+        jniThrowException(env, IllegalStateException,
+                          "Unable to update texture contents (see "
+                          "logcat for details)");
     } else if (err < 0) {
         jniThrowRuntimeException(env, "Error during updateTexImage (see logcat for details)");
     }
 }
 
-static void SurfaceTexture_releaseTexImage(JNIEnv* env, jobject thiz)
-{
+static void SurfaceTexture_releaseTexImage(JNIEnv* env, jobject thiz) {
     sp<SurfaceTexture> surfaceTexture(SurfaceTexture_getSurfaceTexture(env, thiz));
     status_t err = surfaceTexture->releaseTexImage();
     if (err == INVALID_OPERATION) {
-        jniThrowException(env, IllegalStateException, "Unable to release texture contents (see "
-                "logcat for details)");
+        jniThrowException(env, IllegalStateException,
+                          "Unable to release texture contents (see "
+                          "logcat for details)");
     } else if (err < 0) {
         jniThrowRuntimeException(env, "Error during updateTexImage (see logcat for details)");
     }
 }
 
-static jint SurfaceTexture_detachFromGLContext(JNIEnv* env, jobject thiz)
-{
+static jint SurfaceTexture_detachFromGLContext(JNIEnv* env, jobject thiz) {
     sp<SurfaceTexture> surfaceTexture(SurfaceTexture_getSurfaceTexture(env, thiz));
     return surfaceTexture->detachFromContext();
 }
 
-static jint SurfaceTexture_attachToGLContext(JNIEnv* env, jobject thiz, jint tex)
-{
+static jint SurfaceTexture_attachToGLContext(JNIEnv* env, jobject thiz, jint tex) {
     sp<SurfaceTexture> surfaceTexture(SurfaceTexture_getSurfaceTexture(env, thiz));
     return surfaceTexture->attachToContext((GLuint)tex);
 }
 
-static void SurfaceTexture_getTransformMatrix(JNIEnv* env, jobject thiz,
-        jfloatArray jmtx)
-{
+static void SurfaceTexture_getTransformMatrix(JNIEnv* env, jobject thiz, jfloatArray jmtx) {
     sp<SurfaceTexture> surfaceTexture(SurfaceTexture_getSurfaceTexture(env, thiz));
     float* mtx = env->GetFloatArrayElements(jmtx, NULL);
     surfaceTexture->getTransformMatrix(mtx);
     env->ReleaseFloatArrayElements(jmtx, mtx, 0);
 }
 
-static jlong SurfaceTexture_getTimestamp(JNIEnv* env, jobject thiz)
-{
+static jint SurfaceTexture_getCurrentBufferWidth(JNIEnv* env, jobject thiz) {
+    sp<SurfaceTexture> surfaceTexture(SurfaceTexture_getSurfaceTexture(env, thiz));
+    sp<GraphicBuffer> buf = surfaceTexture->getCurrentBuffer();
+    return buf != NULL ? buf->getWidth() : 0;
+}
+
+static jint SurfaceTexture_getCurrentBufferHeight(JNIEnv* env, jobject thiz) {
+    sp<SurfaceTexture> surfaceTexture(SurfaceTexture_getSurfaceTexture(env, thiz));
+    sp<GraphicBuffer> buf = surfaceTexture->getCurrentBuffer();
+    return buf != NULL ? buf->getHeight() : 0;
+}
+
+static jlong SurfaceTexture_getTimestamp(JNIEnv* env, jobject thiz) {
     sp<SurfaceTexture> surfaceTexture(SurfaceTexture_getSurfaceTexture(env, thiz));
     return surfaceTexture->getTimestamp();
 }
@@ -386,14 +376,12 @@ static jint SurfaceTexture_getDataSpace(JNIEnv* env, jobject thiz) {
     return surfaceTexture->getCurrentDataSpace();
 }
 
-static void SurfaceTexture_release(JNIEnv* env, jobject thiz)
-{
+static void SurfaceTexture_release(JNIEnv* env, jobject thiz) {
     sp<SurfaceTexture> surfaceTexture(SurfaceTexture_getSurfaceTexture(env, thiz));
     surfaceTexture->abandon();
 }
 
-static jboolean SurfaceTexture_isReleased(JNIEnv* env, jobject thiz)
-{
+static jboolean SurfaceTexture_isReleased(JNIEnv* env, jobject thiz) {
     sp<SurfaceTexture> surfaceTexture(SurfaceTexture_getSurfaceTexture(env, thiz));
     return surfaceTexture->isAbandoned();
 }
@@ -413,10 +401,11 @@ static const JNINativeMethod gSurfaceTextureMethods[] = {
         {"nativeGetDataSpace", "()I", (void*)SurfaceTexture_getDataSpace},
         {"nativeRelease", "()V", (void*)SurfaceTexture_release},
         {"nativeIsReleased", "()Z", (void*)SurfaceTexture_isReleased},
+        {"nativeGetCurrentBufferWidth", "()I", (void*)SurfaceTexture_getCurrentBufferWidth},
+        {"nativeGetCurrentBufferHeight", "()I", (void*)SurfaceTexture_getCurrentBufferHeight},
 };
 
-int register_android_graphics_SurfaceTexture(JNIEnv* env)
-{
+int register_android_graphics_SurfaceTexture(JNIEnv* env) {
     // Cache some fields.
     ScopedLocalRef<jclass> klass(env, FindClassOrDie(env, kSurfaceTextureClassPathName));
     SurfaceTexture_classInit(env, klass.get());
@@ -427,5 +416,5 @@ int register_android_graphics_SurfaceTexture(JNIEnv* env)
 
 } // namespace android
 
-//TODO: Move this file to frameworks/base/core/jni/android_graphics_SurfaceTexture.cpp. See
-//TODO: android_view_Surface.cpp for example.
+// TODO: Move this file to frameworks/base/core/jni/android_graphics_SurfaceTexture.cpp. See
+// TODO: android_view_Surface.cpp for example.
