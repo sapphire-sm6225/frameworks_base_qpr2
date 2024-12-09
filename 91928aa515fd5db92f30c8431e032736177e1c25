@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b954bd2_0fc3f4ca",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2024-12-09T23:30:16Z",
+      "side": 1,
+      "message": "The script isn\u0027t used by anything. There\u0027s no way it could break anything. Ignoring the failure and merging it.",
+      "revId": "91928aa515fd5db92f30c8431e032736177e1c25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
