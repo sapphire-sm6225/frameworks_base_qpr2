@@ -22,6 +22,30 @@
       },
       "revId": "f7d95bc67d96bd266b07c03331b28ba428492696",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10bba2f7_25386ac7",
+        "filename": "config/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1757736
+      },
+      "writtenOn": "2024-12-10T19:56:59Z",
+      "side": 1,
+      "message": "Thanks for taking a look! This is just a mock for now (works manually but not as a build target, also assumes arm64), but I\u0027m thinking this could be a safe way to trim out the no-op loads.",
+      "parentUuid": "393043f1_508422aa",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 142
+      },
+      "revId": "f7d95bc67d96bd266b07c03331b28ba428492696",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
