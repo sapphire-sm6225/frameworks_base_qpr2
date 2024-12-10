@@ -63,6 +63,30 @@
       },
       "revId": "0bb5e508b0da824a7180c9bdafcce1768c0c576f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc2c2755_856385ef",
+        "filename": "core/java/android/os/ServiceManagerNative.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-10T20:34:06Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "8b12fda4_df537553",
+      "range": {
+        "startLine": 54,
+        "startChar": 33,
+        "endLine": 54,
+        "endChar": 63
+      },
+      "revId": "0bb5e508b0da824a7180c9bdafcce1768c0c576f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
