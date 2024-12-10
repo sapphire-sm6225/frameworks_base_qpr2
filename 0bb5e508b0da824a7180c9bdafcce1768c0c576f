@@ -22,6 +22,30 @@
       },
       "revId": "0bb5e508b0da824a7180c9bdafcce1768c0c576f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b12fda4_df537553",
+        "filename": "core/java/android/os/ServiceManagerNative.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2024-12-10T19:22:21Z",
+      "side": 1,
+      "message": "Oh I see the comment bellow that says apps are using `mRemote` and we likely don\u0027t want to change their behavior by using `this.getNativeServiceManager()` instead.\n\n```\n    /**\n     * Same as mServiceManager but used by apps.\n     *\n     * Once this can be removed, ServiceManagerProxy should be removed entirely.\n     */\n     @UnsupportedAppUsage\n    private IBinder mRemote;\n```",
+      "parentUuid": "57933613_2abe0e22",
+      "range": {
+        "startLine": 54,
+        "startChar": 33,
+        "endLine": 54,
+        "endChar": 63
+      },
+      "revId": "0bb5e508b0da824a7180c9bdafcce1768c0c576f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
