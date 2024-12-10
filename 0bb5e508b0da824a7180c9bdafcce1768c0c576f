@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "57933613_2abe0e22",
+        "filename": "core/java/android/os/ServiceManagerNative.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2024-12-10T19:19:35Z",
+      "side": 1,
+      "message": "We used to use `remote` here. I\u0027m not sure why we store a different `mRemote` than the `this.getNativeServiceManager()`. Should `mRemote` be the same? I\u0027ll look deeper unless one of you have the answer.",
+      "range": {
+        "startLine": 54,
+        "startChar": 33,
+        "endLine": 54,
+        "endChar": 63
+      },
+      "revId": "0bb5e508b0da824a7180c9bdafcce1768c0c576f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
