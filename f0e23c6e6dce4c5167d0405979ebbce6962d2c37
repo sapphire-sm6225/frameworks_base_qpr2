@@ -16,6 +16,23 @@
       "message": "Hi，please help to review the patch, thanks",
       "revId": "f0e23c6e6dce4c5167d0405979ebbce6962d2c37",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "208e5681_e15799eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2024-12-12T08:11:50Z",
+      "side": 1,
+      "message": "Hi Riddle,\n\nDo you know who may know the most to review this change?",
+      "revId": "f0e23c6e6dce4c5167d0405979ebbce6962d2c37",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
