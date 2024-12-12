@@ -6284,6 +6284,12 @@
     <bool name="config_cecVolumeControlModeDisabled_allowed">true</bool>
     <bool name="config_cecVolumeControlModeDisabled_default">false</bool>
 
+    <bool name="config_cecOneKeyPlay_userConfigurable">true</bool>
+    <bool name="config_cecOneKeyPlayEnabled_allowed">true</bool>
+    <bool name="config_cecOneKeyPlayEnabled_default">true</bool>
+    <bool name="config_cecOneKeyPlayDisabled_allowed">true</bool>
+    <bool name="config_cecOneKeyPlayDisabled_default">false</bool>
+
     <bool name="config_cecTvWakeOnOneTouchPlay_userConfigurable">true</bool>
     <bool name="config_cecTvWakeOnOneTouchPlayEnabled_allowed">true</bool>
     <bool name="config_cecTvWakeOnOneTouchPlayEnabled_default">true</bool>

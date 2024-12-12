@@ -4879,6 +4879,12 @@
   <java-symbol type="bool" name="config_cecTvWakeOnOneTouchPlayDisabled_allowed" />
   <java-symbol type="bool" name="config_cecTvWakeOnOneTouchPlayDisabled_default" />
 
+  <java-symbol type="bool" name="config_cecOneKeyPlay_userConfigurable" />
+  <java-symbol type="bool" name="config_cecOneKeyPlayEnabled_allowed" />
+  <java-symbol type="bool" name="config_cecOneKeyPlayEnabled_default" />
+  <java-symbol type="bool" name="config_cecOneKeyPlayDisabled_allowed" />
+  <java-symbol type="bool" name="config_cecOneKeyPlayDisabled_default" />
+
   <java-symbol type="bool" name="config_cecTvSendStandbyOnSleep_userConfigurable" />
   <java-symbol type="bool" name="config_cecTvSendStandbyOnSleepEnabled_allowed" />
   <java-symbol type="bool" name="config_cecTvSendStandbyOnSleepEnabled_default" />
