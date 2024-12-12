@@ -16,6 +16,23 @@
       "message": "Dear google Engineer,\n\nPlease help to review, I also create a issue for this patch review\nhttps://partnerissuetracker.corp.google.com/u/0/issues/383713441",
       "revId": "b966ab94c6065de178c5b47c603546411ce3f67e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52f81161_8403175e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121338
+      },
+      "writtenOn": "2024-12-12T20:59:09Z",
+      "side": 1,
+      "message": "This fix seems extremely device specific. It may or may not apply to other devices or different OS versions. Also the camera framework may be adding / fixing up other tags on a CaptureResult metadata\u0027s journey to the client, so it makes this work-around susceptible to breakdown. Instead, we could avoid the resizing and re-allocation by having the camera HAL allocate a larger metadata with a few extra entries in the first place ?",
+      "revId": "b966ab94c6065de178c5b47c603546411ce3f67e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
