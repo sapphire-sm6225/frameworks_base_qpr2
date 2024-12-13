@@ -33,6 +33,23 @@
       "message": "This fix seems extremely device specific. It may or may not apply to other devices or different OS versions. Also the camera framework may be adding / fixing up other tags on a CaptureResult metadata\u0027s journey to the client, so it makes this work-around susceptible to breakdown. Instead, we could avoid the resizing and re-allocation by having the camera HAL allocate a larger metadata with a few extra entries in the first place ?",
       "revId": "b966ab94c6065de178c5b47c603546411ce3f67e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf0be61b_bc2bf51e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2037961
+      },
+      "writtenOn": "2024-12-13T05:08:48Z",
+      "side": 1,
+      "message": "Dear jchowdhary,\n\nThank you for your code review.\n\nInstead, we should probably have the camera HAL allocate a slightly larger metadata and send it to the camera framework.\n\u003d\u003e\nFor this viewpoint, I agree with you.\n\n///////////////////////////////////////////////////////\n\nI have the following two ideas, please help to review.\n\n1. Actually the vendor hal has set LENS_INFO_SHADING_MAP_SIZE on the final meta.\nIf google framework want to re-update  LENS_INFO_SHADING_MAP_SIZE ,\nI think LENS_INFO_SHADING_MAP_SIZE is just needed to be updated on the final meta.\nIt is not needed to be re-updated on both partial and final meta.\nSo I think my patch is better than the current code.\n\n2. The patch can make the perfmormance of many phone to  be better, such as \"qualcomm camx hal\".",
+      "revId": "b966ab94c6065de178c5b47c603546411ce3f67e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
