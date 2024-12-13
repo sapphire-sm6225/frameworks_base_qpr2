@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "766eab0a_d24631f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-12-13T19:42:03Z",
+      "side": 1,
+      "message": "This one is a cherry-pick from internal main to AOSP main, and it would still be useful to submit it.",
+      "revId": "0bde9f0ea0da2b42eede9af725b587d913283a43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
