@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c018b5b_d387d91b",
+        "filename": "services/core/java/com/android/server/wm/TransitionController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1240085
+      },
+      "writtenOn": "2024-12-17T01:58:39Z",
+      "side": 1,
+      "message": "this is happening while building finishTransaction, not startTransaction, so it shouldn\u0027t effect anything during merge -- only at the end where all transactions are applied together.\n\nYou might be accidentally applying the finishTransaction in merge.",
+      "range": {
+        "startLine": 627,
+        "startChar": 12,
+        "endLine": 627,
+        "endChar": 33
+      },
+      "revId": "5824c816345a976a6f474915c0fabb611a5d4538",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
