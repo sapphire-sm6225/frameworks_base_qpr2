@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1924105b_625750cd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1693933
+      },
+      "writtenOn": "2024-12-17T02:35:28Z",
+      "side": 1,
+      "message": "The flag tracking bug should reflect what is being guarded (requested by the Android release team",
+      "revId": "7f0adcd9c0e67542fabcf7694e6d02990ed23f2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
