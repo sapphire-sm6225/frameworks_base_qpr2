@@ -1,0 +1,49 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f555491_c20080d7",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2024-12-18T13:29:32Z",
+      "side": 1,
+      "message": "This is better to be done in an init function. Also you need to make sure that the socket gets closed. Maybe make this class an Autocloseable?",
+      "fixSuggestions": [
+        {
+          "fixId": "edf5b33e_c5f92a58",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+              "range": {
+                "startLine": 88,
+                "startChar": 0,
+                "endLine": 89,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+              "range": {
+                "startLine": 97,
+                "startChar": 0,
+                "endLine": 97,
+                "endChar": 0
+              },
+              "replacement": "        serverSocket.bind(new InetSocketAddress(getLoopbackAddress(), 0));\n"
+            }
+          ]
+        }
+      ],
+      "revId": "e7b90cc141de824453dea067ec484bddcd7abc30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
