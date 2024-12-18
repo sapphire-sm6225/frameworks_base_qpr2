@@ -1,0 +1,66 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f3b41a4_7d6f742b",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2024-12-18T14:19:36Z",
+      "side": 1,
+      "message": "You need to add close() for closing the socket. And in the ClientEndpoint.",
+      "fixSuggestions": [
+        {
+          "fixId": "906d181a_abeff4b6",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+              "range": {
+                "startLine": 25,
+                "startChar": 0,
+                "endLine": 26,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+              "range": {
+                "startLine": 44,
+                "startChar": 0,
+                "endLine": 45,
+                "endChar": 0
+              },
+              "replacement": "final class ServerEndpoint {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "78218b6c59ab04771c235967f8714c4b826a416f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9dbd91c8_536f9bc4",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2024-12-18T14:19:36Z",
+      "side": 1,
+      "message": "This should be in the c\u0027tor.",
+      "revId": "78218b6c59ab04771c235967f8714c4b826a416f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

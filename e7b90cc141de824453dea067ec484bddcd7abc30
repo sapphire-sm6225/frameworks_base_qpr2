@@ -62,6 +62,24 @@
       "parentUuid": "3f555491_c20080d7",
       "revId": "e7b90cc141de824453dea067ec484bddcd7abc30",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d20e38e4_2c06ab9b",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2024-12-18T14:19:36Z",
+      "side": 1,
+      "message": "Thanks. You\u0027ll also need to update wherever they are used to have try-with-resource for these.",
+      "parentUuid": "1ee87dee_0ad88ef7",
+      "revId": "e7b90cc141de824453dea067ec484bddcd7abc30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
