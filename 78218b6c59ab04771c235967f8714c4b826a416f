@@ -46,6 +46,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0158c2d2_e24bb188",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1893966
+      },
+      "writtenOn": "2024-12-18T14:30:35Z",
+      "side": 1,
+      "message": "Applied the fix. The calls to close are in the stop() function within tests.",
+      "parentUuid": "3f3b41a4_7d6f742b",
+      "revId": "78218b6c59ab04771c235967f8714c4b826a416f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9dbd91c8_536f9bc4",
@@ -59,6 +77,24 @@
       "writtenOn": "2024-12-18T14:19:36Z",
       "side": 1,
       "message": "This should be in the c\u0027tor.",
+      "revId": "78218b6c59ab04771c235967f8714c4b826a416f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d9ad43a3_7b9abbbc",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1893966
+      },
+      "writtenOn": "2024-12-18T14:30:35Z",
+      "side": 1,
+      "message": "Whoops, copied too much",
+      "parentUuid": "9dbd91c8_536f9bc4",
       "revId": "78218b6c59ab04771c235967f8714c4b826a416f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
