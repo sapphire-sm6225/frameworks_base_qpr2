@@ -64,6 +64,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f20c9c44_ede6dc59",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2024-12-18T14:49:23Z",
+      "side": 1,
+      "message": "I just want to avoid tests failing, or somehow else missing the stop(), and then the port remains bound, which affects other tests.\nWhat I meant is you need to override close in `ServerEndpoint` and call stop() from it.",
+      "parentUuid": "0158c2d2_e24bb188",
+      "revId": "78218b6c59ab04771c235967f8714c4b826a416f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9dbd91c8_536f9bc4",
