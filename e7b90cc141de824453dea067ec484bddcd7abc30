@@ -44,6 +44,24 @@
       ],
       "revId": "e7b90cc141de824453dea067ec484bddcd7abc30",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ee87dee_0ad88ef7",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1893966
+      },
+      "writtenOn": "2024-12-18T14:05:57Z",
+      "side": 1,
+      "message": "Done, and made ClientEndpointAutoCloseable too",
+      "parentUuid": "3f555491_c20080d7",
+      "revId": "e7b90cc141de824453dea067ec484bddcd7abc30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
