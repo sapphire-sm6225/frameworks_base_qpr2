@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "77ee8ef5_268a4654",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ClientSocketPerfTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1893966
+      },
+      "writtenOn": "2024-12-19T10:43:38Z",
+      "side": 1,
+      "message": "Actually, got rid of this now, since I think the AutoCloseable deals with it, and try-with-resource requires me to declare the server as a variable in that call.",
+      "parentUuid": "861868dc_970e5300",
+      "range": {
+        "startLine": 144,
+        "startChar": 0,
+        "endLine": 146,
+        "endChar": 35
+      },
+      "revId": "0f552cab0ba582a3eef3e1be9deb8cf6a9024101",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3952e48f_c0a59508",
@@ -41,6 +65,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2f78dbc_fbdab859",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ClientSocketPerfTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1893966
+      },
+      "writtenOn": "2024-12-19T10:43:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3952e48f_c0a59508",
+      "revId": "0f552cab0ba582a3eef3e1be9deb8cf6a9024101",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e8af9050_1e96fb57",
@@ -54,6 +96,30 @@
       "writtenOn": "2024-12-18T14:51:34Z",
       "side": 1,
       "message": "No need for finally as server is AutoCloseable.",
+      "range": {
+        "startLine": 179,
+        "startChar": 0,
+        "endLine": 182,
+        "endChar": 5
+      },
+      "revId": "0f552cab0ba582a3eef3e1be9deb8cf6a9024101",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9edecc71_0d34ce87",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ClientSocketPerfTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1893966
+      },
+      "writtenOn": "2024-12-19T10:43:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e8af9050_1e96fb57",
       "range": {
         "startLine": 179,
         "startChar": 0,
