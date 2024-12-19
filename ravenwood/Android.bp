@@ -345,14 +345,37 @@ java_library {
     ],
 }
 
+// We define our own version of platform_compat_config's here, bacause:
+// - The original version (e.g. "framework-platform-compat-config) is built from
+//   the output file of the device side module (e.g. "framework-minus-apex), meaning
+//   they're slow to be rebuilt because of D8/R8.
+// - The original services one ("services-platform-compat-config") is built from services.jar,
+//   which incldues service.permission, which is very slow to rebuild because of kotlin.
+//
+// Because we're re-defining the same compat-IDs that are defined elsewhere,
+// they should all have `include_in_merged_xml: false`.
+platform_compat_config {
+    name: "framework-platform-compat-config-from-host-jar",
+    src: ":framework-minus-apex-for-host",
+    include_in_merged_xml: false,
+    visibility: ["//visibility:private"],
+}
+
+platform_compat_config {
+    name: "services.core-platform-compat-config-from-host-jar",
+    src: ":services.core-for-host",
+    include_in_merged_xml: false,
+    visibility: ["//visibility:private"],
+}
+
 filegroup {
     name: "ravenwood-data",
     device_common_srcs: [
         ":system-build.prop",
         ":framework-res",
         ":ravenwood-empty-res",
-        ":framework-platform-compat-config",
-        ":services-platform-compat-config",
+        ":framework-platform-compat-config-from-host-jar",
+        ":services.core-platform-compat-config-from-host-jar",
         "texts/ravenwood-build.prop",
     ],
     device_first_srcs: [
@@ -616,6 +639,10 @@ android_ravenwood_libgroup {
         "android.test.mock.ravenwood",
         "ravenwood-helper-runtime",
         "hoststubgen-helper-runtime.ravenwood",
+
+        // Note, when we include other services.* jars, we'll need to add
+        // platform_compat_config for that module too.
+        // See services.core-platform-compat-config-from-host-jar above.
         "services.core.ravenwood-jarjar",
         "services.fakes.ravenwood-jarjar",
 
