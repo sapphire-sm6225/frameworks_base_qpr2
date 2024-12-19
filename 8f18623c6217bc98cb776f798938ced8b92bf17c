@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "225da9fc_49951e26",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ClientSocketPerfTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2024-12-19T12:51:16Z",
+      "side": 1,
+      "message": "Create a TestRunSetup class which is AutoCloseable. The class should have an `init(config)` that does what this setup does. The `close()` method should be moved inside the TestRunSetup. The in time you just use try-with-resource and you won\u0027t need the setup and tearDown.",
+      "revId": "8f18623c6217bc98cb776f798938ced8b92bf17c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae28b898_46044623",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2024-12-19T12:51:16Z",
+      "side": 1,
+      "message": "This must be called by whoever creates the ServerEndpoint. I just want to avoid the bind() call to happen from within the constructor.",
+      "fixSuggestions": [
+        {
+          "fixId": "041b0665_010e8385",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+              "range": {
+                "startLine": 25,
+                "startChar": 0,
+                "endLine": 26,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+              "range": {
+                "startLine": 44,
+                "startChar": 0,
+                "endLine": 45,
+                "endChar": 0
+              },
+              "replacement": "final class ServerEndpoint {\n"
+            },
+            {
+              "path": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+              "range": {
+                "startLine": 90,
+                "startChar": 0,
+                "endLine": 91,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+              "range": {
+                "startLine": 93,
+                "startChar": 0,
+                "endLine": 94,
+                "endChar": 0
+              },
+              "replacement": "    void bind() throws IOException {\n"
+            },
+            {
+              "path": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerEndpoint.java",
+              "range": {
+                "startLine": 105,
+                "startChar": 0,
+                "endLine": 110,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "8f18623c6217bc98cb776f798938ced8b92bf17c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "932c194d_c7160246",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ServerSocketPerfTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2024-12-19T12:51:16Z",
+      "side": 1,
+      "message": "Please see my comment from the client test.",
+      "revId": "8f18623c6217bc98cb776f798938ced8b92bf17c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
