@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "620e26bc_39fddb2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3772401
+      },
+      "writtenOn": "2024-12-20T18:02:10Z",
+      "side": 1,
+      "message": "Happy to modify the wording, but wanted to make it clear that these methods should NOT be called on the main thread.",
+      "revId": "71a8ed3a4b2f54b515ef66da3e92cf05b5ce49ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
