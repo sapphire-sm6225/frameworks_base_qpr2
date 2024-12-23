@@ -22,6 +22,30 @@
       },
       "revId": "5824c816345a976a6f474915c0fabb611a5d4538",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "032e8b6a_4f7fe1e9",
+        "filename": "services/core/java/com/android/server/wm/TransitionController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1904881
+      },
+      "writtenOn": "2024-12-23T02:40:54Z",
+      "side": 1,
+      "message": "The variable \"mBuildingFinishLayers\" is not only used when finishingTransition, as shown in the following call chain:\n\n12-15 15:23:34.483  4096  4559 I fwk_debug: canAssignLayers -- mBuildingFinishLayers:true, isPlaying():true, isCollecting():true, wc is:Task{f5dae26 #9 type\u003dstandard A\u003d1000:com.miui.securitycenter.applicationlock}\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry: setLayer (tx\u003d17592186047260  sc\u003dTask\u003d9#147) z\u003d4\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry: java.lang.Throwable\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at android.view.SurfaceControlRegistry.checkCallStackDebugging(SurfaceControlRegistry.java:354)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at android.view.SurfaceControl$Transaction.setLayer(SurfaceControl.java:3545)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.SurfaceAnimator.setLayer(SurfaceAnimator.java:283)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.WindowContainer.setLayer(WindowContainer.java:2878)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.WindowContainer.assignLayer(WindowContainer.java:2850)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.TaskDisplayArea.adjustRootTaskLayer(TaskDisplayArea.java:817)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.TaskDisplayArea.assignRootTaskOrdering(TaskDisplayArea.java:780)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.TaskDisplayArea.assignRootTaskOrdering(TaskDisplayArea.java:726)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.TaskDisplayArea.assignChildLayers(TaskDisplayArea.java:717)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.WindowContainer.assignChildLayers(WindowContainer.java:2922)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.WindowContainer.assignChildLayers(WindowContainer.java:2922)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.WindowContainer.assignChildLayers(WindowContainer.java:2922)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.WindowContainer.assignChildLayers(WindowContainer.java:2922)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.WindowContainer.assignChildLayers(WindowContainer.java:2922)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.DisplayContent.assignChildLayers(DisplayContent.java:6249)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.Transition.assignLayers(Transition.java:1344)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.Transition.calculateTransitionRoots(Transition.java:3371)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.Transition.calculateTransitionInfo(Transition.java:3431)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.Transition.onTransactionReady(Transition.java:2218)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.BLASTSyncEngine$SyncGroup.finishNow(BLASTSyncEngine.java:318)\n12-15 15:23:34.483  4096  4559 E SurfaceControlRegistry:         at com.android.server.wm.BLASTSyncEngine$SyncGroup.tryFinish(BLASTSyncEngine.java:247)",
+      "parentUuid": "3c018b5b_d387d91b",
+      "range": {
+        "startLine": 627,
+        "startChar": 12,
+        "endLine": 627,
+        "endChar": 33
+      },
+      "revId": "5824c816345a976a6f474915c0fabb611a5d4538",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
