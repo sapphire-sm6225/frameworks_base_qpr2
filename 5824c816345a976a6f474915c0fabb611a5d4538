@@ -70,6 +70,30 @@
       },
       "revId": "5824c816345a976a6f474915c0fabb611a5d4538",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "629fad3c_8f01c028",
+        "filename": "services/core/java/com/android/server/wm/TransitionController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1240085
+      },
+      "writtenOn": "2024-12-23T18:10:47Z",
+      "side": 1,
+      "message": "Hmm, it\u0027s supposed to be set only during build-finish. Seems as if the method is being used in more places now.\n\n@riddlehsu@google.com, do all the current uses of `Transition.assignLayers` need to set `mBuildingFinishLayers`? If not, we should probably move setting `mBuildingFinishLayers` up to the caller so it is only used in, eg, `buildFinishTransaction()`.",
+      "parentUuid": "691a0ea3_14ec51f3",
+      "range": {
+        "startLine": 627,
+        "startChar": 12,
+        "endLine": 627,
+        "endChar": 33
+      },
+      "revId": "5824c816345a976a6f474915c0fabb611a5d4538",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
