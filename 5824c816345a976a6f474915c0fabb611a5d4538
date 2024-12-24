@@ -94,6 +94,30 @@
       },
       "revId": "5824c816345a976a6f474915c0fabb611a5d4538",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1937357f_d5b3a62a",
+        "filename": "services/core/java/com/android/server/wm/TransitionController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2024-12-24T05:06:48Z",
+      "side": 1,
+      "message": "From the commit message of the other cases, it looks like both need mBuildingFinishLayers\u003dtrue.\ncalculateTransitionRoots: https://android.googlesource.com/platform/frameworks/base/+/f35452be%5E%21/#F0\nNeed to allow assignment when isCollecting()\u003d\u003dtrue\n\nsetWindowingModeInner: https://android.googlesource.com/platform/frameworks/base/+/67d168ed%5E%21/#F0\nNeed to allow assignment when isPlaying()\u003d\u003dtrue",
+      "parentUuid": "629fad3c_8f01c028",
+      "range": {
+        "startLine": 627,
+        "startChar": 12,
+        "endLine": 627,
+        "endChar": 33
+      },
+      "revId": "5824c816345a976a6f474915c0fabb611a5d4538",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
