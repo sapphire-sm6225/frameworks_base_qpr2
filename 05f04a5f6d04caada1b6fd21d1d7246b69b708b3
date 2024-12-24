@@ -22,6 +22,30 @@
       },
       "revId": "05f04a5f6d04caada1b6fd21d1d7246b69b708b3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa0d47ac_daa5f09c",
+        "filename": "apct-tests/perftests/core/src/android/conscrypt/conscrypt/ClientSocketPerfTest.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1893966
+      },
+      "writtenOn": "2024-12-24T09:00:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d67bbfd6_67e36ad4",
+      "range": {
+        "startLine": 176,
+        "startChar": 0,
+        "endLine": 176,
+        "endChar": 111
+      },
+      "revId": "05f04a5f6d04caada1b6fd21d1d7246b69b708b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
