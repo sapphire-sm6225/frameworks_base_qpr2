@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1a146ba0_24a1471f",
+        "filename": "services/core/java/com/android/server/wm/TaskDisplayArea.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 845,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2024-12-26T03:09:06Z",
+      "side": 0,
+      "message": "Though there seems to have other places that assume it is not null.",
+      "range": {
+        "startLine": 845,
+        "startChar": 26,
+        "endLine": 845,
+        "endChar": 49
+      },
+      "revId": "6407e3b6f6cdc205d20980e8ff32d84c550ceac6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
