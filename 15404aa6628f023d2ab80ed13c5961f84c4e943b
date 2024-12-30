@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7159637d_f98a8c6c",
+        "filename": "libs/androidfw/include/androidfw/LocaleDataLookup.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1080076
+      },
+      "writtenOn": "2024-12-30T18:55:43Z",
+      "side": 1,
+      "message": "`#pragma once` please",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 40
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "1f334cd0_3a739951",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libs/androidfw/include/androidfw/LocaleDataLookup.h",
+              "range": {
+                "startLine": 18,
+                "startChar": 0,
+                "endLine": 20,
+                "endChar": 0
+              },
+              "replacement": "#pragma once\n"
+            },
+            {
+              "path": "libs/androidfw/include/androidfw/LocaleDataLookup.h",
+              "range": {
+                "startLine": 76,
+                "startChar": 0,
+                "endLine": 78,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "15404aa6628f023d2ab80ed13c5961f84c4e943b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f93f2333_e7e3a3ff",
+        "filename": "libs/androidfw/include/androidfw/LocaleDataLookup.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1080076
+      },
+      "writtenOn": "2024-12-30T18:55:43Z",
+      "side": 1,
+      "message": "nit: please use the same style of includes here",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 18
+      },
+      "revId": "15404aa6628f023d2ab80ed13c5961f84c4e943b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d9b5721_2684e40b",
+        "filename": "libs/androidfw/include/androidfw/LocaleDataLookup.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1080076
+      },
+      "writtenOn": "2024-12-30T18:55:43Z",
+      "side": 1,
+      "message": "here and later: please make all inline functions constexpr, those get opimized better",
+      "range": {
+        "startLine": 32,
+        "startChar": 16,
+        "endLine": 32,
+        "endChar": 26
+      },
+      "revId": "15404aa6628f023d2ab80ed13c5961f84c4e943b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98fcc1d2_2de72f03",
+        "filename": "libs/androidfw/include/androidfw/LocaleDataLookup.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1080076
+      },
+      "writtenOn": "2024-12-30T18:55:43Z",
+      "side": 1,
+      "message": "should this be uint32_t?",
+      "range": {
+        "startLine": 33,
+        "startChar": 14,
+        "endLine": 33,
+        "endChar": 21
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "2d81786b_4785c5ae",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libs/androidfw/include/androidfw/LocaleDataLookup.h",
+              "range": {
+                "startLine": 33,
+                "startChar": 0,
+                "endLine": 35,
+                "endChar": 0
+              },
+              "replacement": "    return (((uint32_t) language[0]) \u003c\u003c 24u) | (((uint32_t) language[1]) \u003c\u003c 16u) |\n           (((uint32_t) region[0]) \u003c\u003c 8u) | ((uint32_t) region[1]);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "15404aa6628f023d2ab80ed13c5961f84c4e943b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
