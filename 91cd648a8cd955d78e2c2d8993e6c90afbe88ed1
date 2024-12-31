@@ -47,6 +47,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "571186d1_d34f2f7a",
+        "filename": "libs/androidfw/include/androidfw/LocaleDataLookup.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2024-12-31T14:30:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "44dfbe66_5f6574f7",
+      "range": {
+        "startLine": 45,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 48
+      },
+      "revId": "91cd648a8cd955d78e2c2d8993e6c90afbe88ed1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6bfc7a44_86550207",
@@ -93,6 +117,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "995ca61b_152137c9",
+        "filename": "tools/localedata/extract_icu_data.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2024-12-31T14:30:02Z",
+      "side": 1,
+      "message": "The `isRepresentative` method is declared in the header file. Actually, the namespace isn\u0027t needed, and this function can be inlined by hand. Removed the namespace.",
+      "parentUuid": "f4c816ea_b86685a5",
+      "range": {
+        "startLine": 184,
+        "startChar": 21,
+        "endLine": 184,
+        "endChar": 27
+      },
+      "revId": "91cd648a8cd955d78e2c2d8993e6c90afbe88ed1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0fbcc2c2_0e56ac5c",
@@ -106,6 +154,30 @@
       "writtenOn": "2024-12-30T18:48:59Z",
       "side": 1,
       "message": "this function is a prime candidate for a comparison between the switch and a sorted array binary search to figure if the performane is good enough and the code size savings are worth it",
+      "range": {
+        "startLine": 186,
+        "startChar": 16,
+        "endLine": 186,
+        "endChar": 32
+      },
+      "revId": "91cd648a8cd955d78e2c2d8993e6c90afbe88ed1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f766a79_91e85cae",
+        "filename": "tools/localedata/extract_icu_data.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2024-12-31T14:30:02Z",
+      "side": 1,
+      "message": "https://godbolt.org/z/M9G5cMPjE\n\nThe external Clang generates 8 32-bit instructions for every 64-bit case here. It\u0027s roughly 4x larger in disk. It seems to be a linear search in the default optimization option.\n\nHowever, I haven\u0027t checked the generated asssembly on Android, but I heard that Android has enabled clang PGO and AFDO. go/android-afdo The instructions generated could be vastly different in production. For example, IIRC, `en_Latn_US` is used by 30% of the users, while `std::binary_search` may run into the wrost case, and don\u0027t get future compiler improvement in the future.\n\nHowever, I think that bisect should win in the code size after playing around different -O options in the compiler explorer. \n\nI don\u0027t have an opinion. Do you perfer binary search here?",
+      "parentUuid": "0fbcc2c2_0e56ac5c",
       "range": {
         "startLine": 186,
         "startChar": 16,
@@ -157,6 +229,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e08b9985_87e41951",
+        "filename": "tools/localedata/extract_icu_data.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2024-12-31T14:30:02Z",
+      "side": 1,
+      "message": "I think that you are right. I think that the script can\u0027t have a number, I changed `___B` to `000B`. PTAL.",
+      "parentUuid": "b11f39a2_0eec46f5",
+      "range": {
+        "startLine": 220,
+        "startChar": 3,
+        "endLine": 220,
+        "endChar": 35
+      },
+      "revId": "91cd648a8cd955d78e2c2d8993e6c90afbe88ed1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "396363f0_27d95e7a",
@@ -170,6 +266,30 @@
       "writtenOn": "2024-12-30T18:48:59Z",
       "side": 1,
       "message": "can you all these functions `constexpr`? It seems that a whole bunch of them can be even better optimized in the compiler if allowed",
+      "range": {
+        "startLine": 322,
+        "startChar": 11,
+        "endLine": 322,
+        "endChar": 19
+      },
+      "revId": "91cd648a8cd955d78e2c2d8993e6c90afbe88ed1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5030b615_5855fe4c",
+        "filename": "tools/localedata/extract_icu_data.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2024-12-31T14:30:02Z",
+      "side": 1,
+      "message": "It\u0027s currently in the .cpp file, and the caller isn\u0027t in the same compliation unit. I believe that the linker doesn\u0027t inline it.\n\nI have instead cached the value in the runtime. Is it okay? https://android-review.git.corp.google.com/c/platform/frameworks/base/+/3432461/5/libs/androidfw/LocaleData.cpp\n\nOr do you prefer to move it to a header file with `constexpr`?",
+      "parentUuid": "396363f0_27d95e7a",
       "range": {
         "startLine": 322,
         "startChar": 11,
@@ -217,6 +337,30 @@
           ]
         }
       ],
+      "revId": "91cd648a8cd955d78e2c2d8993e6c90afbe88ed1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6a6c5c3_148349c6",
+        "filename": "tools/localedata/extract_icu_data.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2024-12-31T14:30:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a21080ad_8aa271a0",
+      "range": {
+        "startLine": 350,
+        "startChar": 17,
+        "endLine": 350,
+        "endChar": 21
+      },
       "revId": "91cd648a8cd955d78e2c2d8993e6c90afbe88ed1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
