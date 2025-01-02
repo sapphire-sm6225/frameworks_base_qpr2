@@ -300,6 +300,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d6d0412_a7ffc0b8",
+        "filename": "tools/localedata/extract_icu_data.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1080076
+      },
+      "writtenOn": "2025-01-02T23:02:55Z",
+      "side": 1,
+      "message": "I\u0027m fine with keeping them in .cpp to separate the generated code, makes total sense.",
+      "parentUuid": "5030b615_5855fe4c",
+      "range": {
+        "startLine": 322,
+        "startChar": 11,
+        "endLine": 322,
+        "endChar": 19
+      },
+      "revId": "91cd648a8cd955d78e2c2d8993e6c90afbe88ed1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a21080ad_8aa271a0",
