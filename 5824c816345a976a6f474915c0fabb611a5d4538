@@ -118,6 +118,30 @@
       },
       "revId": "5824c816345a976a6f474915c0fabb611a5d4538",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d84da46_45fb2e64",
+        "filename": "services/core/java/com/android/server/wm/TransitionController.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1904881
+      },
+      "writtenOn": "2025-01-06T03:16:44Z",
+      "side": 1,
+      "message": "So how do I modify this CL now?Thanks",
+      "parentUuid": "1937357f_d5b3a62a",
+      "range": {
+        "startLine": 627,
+        "startChar": 12,
+        "endLine": 627,
+        "endChar": 33
+      },
+      "revId": "5824c816345a976a6f474915c0fabb611a5d4538",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
