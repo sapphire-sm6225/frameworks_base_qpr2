@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "861b2971_10645f62",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 8
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2025-01-06T10:05:08Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "20007859_27efa95e",
+      "range": {
+        "startLine": 10,
+        "startChar": 27,
+        "endLine": 10,
+        "endChar": 32
+      },
+      "revId": "91cd648a8cd955d78e2c2d8993e6c90afbe88ed1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "44dfbe66_5f6574f7",
@@ -84,6 +108,30 @@
       "writtenOn": "2024-12-30T18:48:59Z",
       "side": 1,
       "message": "most of the valid values here have the lower 2 bytes \u003d\u003d 0000. We could take advantage of it by using separate lookups, and shrinking the tables to the upper 2 bytes (hopefully making the code much smaller). It would also allow for a smaller sorted array if you went that path",
+      "range": {
+        "startLine": 135,
+        "startChar": 51,
+        "endLine": 135,
+        "endChar": 69
+      },
+      "revId": "91cd648a8cd955d78e2c2d8993e6c90afbe88ed1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5788d708_718cb0ad",
+        "filename": "tools/localedata/extract_icu_data.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2025-01-06T10:05:08Z",
+      "side": 1,
+      "message": "It\u0027s a good point. As discussed, I will do as a follow-up CL.",
+      "parentUuid": "6bfc7a44_86550207",
       "range": {
         "startLine": 135,
         "startChar": 51,
@@ -178,6 +226,30 @@
       "side": 1,
       "message": "https://godbolt.org/z/M9G5cMPjE\n\nThe external Clang generates 8 32-bit instructions for every 64-bit case here. It\u0027s roughly 4x larger in disk. It seems to be a linear search in the default optimization option.\n\nHowever, I haven\u0027t checked the generated asssembly on Android, but I heard that Android has enabled clang PGO and AFDO. go/android-afdo The instructions generated could be vastly different in production. For example, IIRC, `en_Latn_US` is used by 30% of the users, while `std::binary_search` may run into the wrost case, and don\u0027t get future compiler improvement in the future.\n\nHowever, I think that bisect should win in the code size after playing around different -O options in the compiler explorer. \n\nI don\u0027t have an opinion. Do you perfer binary search here?",
       "parentUuid": "0fbcc2c2_0e56ac5c",
+      "range": {
+        "startLine": 186,
+        "startChar": 16,
+        "endLine": 186,
+        "endChar": 32
+      },
+      "revId": "91cd648a8cd955d78e2c2d8993e6c90afbe88ed1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1a475af_7398e427",
+        "filename": "tools/localedata/extract_icu_data.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2025-01-06T10:05:08Z",
+      "side": 1,
+      "message": "As discussed, I will do as a follow-up CL.",
+      "parentUuid": "7f766a79_91e85cae",
       "range": {
         "startLine": 186,
         "startChar": 16,
