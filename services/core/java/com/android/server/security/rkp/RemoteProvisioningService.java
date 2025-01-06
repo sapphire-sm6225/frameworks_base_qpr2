@@ -24,6 +24,7 @@ import android.os.RemoteException;
 import android.security.rkp.IGetRegistrationCallback;
 import android.security.rkp.IRemoteProvisioning;
 import android.security.rkp.service.RegistrationProxy;
+import android.security.rkp.service.RemoteProvisioningShellCommand;
 import android.util.Log;
 
 import com.android.internal.util.DumpUtils;
