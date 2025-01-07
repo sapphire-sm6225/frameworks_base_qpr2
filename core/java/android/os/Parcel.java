@@ -5040,7 +5040,9 @@ public final class Parcel {
      * will be used to load any enclosed Parcelables.  If it is null, the default
      * class loader will be used.
      * @param loader A ClassLoader from which to instantiate the Parcelable
-     * object, or null for the default class loader.
+     * object, or null for the default class loader. WARNING: The default class
+     * loader is a system class loader and is not able to find app-internal
+     * classes.
      * @return Returns the newly created Parcelable, or null if a null
      * object has been written.
      * @throws BadParcelableException Throws BadParcelableException if there
