@@ -695,6 +695,7 @@ public class VcnManagementService extends IVcnManagementService.Stub {
 
         // Remove in 2 steps. Make sure teardownAsync is triggered before removing from the map.
         final Vcn vcnToTeardown = mVcns.get(uuidToTeardown);
+        logInfo("vcnToTeardown " + vcnToTeardown);
         if (vcnToTeardown == null) {
             return;
         }
