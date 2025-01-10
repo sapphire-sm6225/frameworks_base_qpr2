@@ -4235,6 +4235,12 @@
          2: gestures only for back, home and overview -->
     <integer name="config_navBarInteractionMode">0</integer>
 
+    <!-- Controls the navigation bar interaction mode for Hidden Navigation Bar:
+     0: 3 button mode (back, home, overview buttons)
+     1: gesture mode
+     2: gesture mode with tip -->
+    <integer name="config_oemNavBarInteractionMode">0</integer>
+
     <!-- Controls whether the nav bar can move from the bottom to the side in landscape.
          Only applies if the device display is not square. -->
     <bool name="config_navBarCanMove">true</bool>
