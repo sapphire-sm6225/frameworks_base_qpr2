@@ -83,7 +83,7 @@ public class SystemUIApplication extends Application implements
         if (!isSubprocess()) {
             Trace.registerWithPerfetto();
         }
-        Log.v(TAG, "SystemUIApplication constructed.");
+        Log.v(TAG, "SystemUIApplication constructed.--");
         // SysUI may be building without protolog preprocessing in some cases
         ProtoLog.REQUIRE_PROTOLOGTOOL = false;
     }
