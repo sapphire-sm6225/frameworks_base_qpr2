@@ -119,6 +119,16 @@ public class VolumeDialogControllerImpl implements VolumeDialogController, Dumpa
                     .setUsage(AudioAttributes.USAGE_ASSISTANCE_SONIFICATION)
                     .build();
 
+    private static final int MUSIC_STREAM_BLUETOOTH_DEVICES_MASK =
+            AudioManager.DEVICE_OUT_BLUETOOTH_A2DP
+                    | AudioManager.DEVICE_OUT_BLUETOOTH_A2DP_HEADPHONES
+                    | AudioManager.DEVICE_OUT_BLUETOOTH_A2DP_SPEAKER
+                    | AudioManager.DEVICE_OUT_BLE_HEADSET;
+    private static final int MUSIC_STREAM_HEADSET_DEVICES_MASK =
+            AudioManager.DEVICE_OUT_WIRED_HEADSET
+                    | AudioManager.DEVICE_OUT_WIRED_HEADPHONE
+                    | AudioManager.DEVICE_OUT_USB_HEADSET;
+
     static final ArrayMap<Integer, Integer> STREAMS = new ArrayMap<>();
     static {
         STREAMS.put(AudioSystem.STREAM_ALARM, R.string.stream_alarm);
@@ -544,11 +554,7 @@ public class VolumeDialogControllerImpl implements VolumeDialogController, Dumpa
                     // sharing here.
                     mInAudioSharing
                             || (mAudio.getDevicesForStream(AudioManager.STREAM_MUSIC)
-                                            & (AudioManager.DEVICE_OUT_BLUETOOTH_A2DP
-                                                    | AudioManager
-                                                            .DEVICE_OUT_BLUETOOTH_A2DP_HEADPHONES
-                                                    | AudioManager.DEVICE_OUT_BLUETOOTH_A2DP_SPEAKER
-                                                    | AudioManager.DEVICE_OUT_BLE_HEADSET))
+                                            & MUSIC_STREAM_BLUETOOTH_DEVICES_MASK)
                                     != 0;
             changed |= updateStreamRoutedToBluetoothW(stream, routedToBluetooth);
         } else if (stream == AudioManager.STREAM_VOICE_CALL) {
@@ -558,6 +564,29 @@ public class VolumeDialogControllerImpl implements VolumeDialogController, Dumpa
                     | AudioManager.DEVICE_OUT_BLUETOOTH_SCO_CARKIT);
             changed |= updateStreamRoutedToBluetoothW(stream,
                     (devices & bluetoothDevicesMask) != 0);
+        }
+        return changed;
+    }
+
+    private boolean checkRoutedToARCW(int stream) {
+        boolean changed = false;
+        if (stream == AudioManager.STREAM_MUSIC) {
+            // eARC is multi-bit device, the high bit is same as ARC
+            final boolean routedToARC =
+                    (mAudio.getDevicesForStream(AudioManager.STREAM_MUSIC)
+                     & AudioManager.DEVICE_OUT_HDMI_ARC) != 0;
+            changed |= updateStreamRoutedToARCW(stream, routedToARC);
+        }
+        return changed;
+    }
+
+    private boolean checkRoutedToHeadsetW(int stream) {
+        boolean changed = false;
+        if (stream == AudioManager.STREAM_MUSIC) {
+            final boolean routedToHeadset =
+                    (mAudio.getDevicesForStream(AudioManager.STREAM_MUSIC)
+                     & MUSIC_STREAM_HEADSET_DEVICES_MASK) != 0;
+            changed |= updateStreamRoutedToHeadsetW(stream, routedToHeadset);
         }
         return changed;
     }
@@ -582,6 +611,8 @@ public class VolumeDialogControllerImpl implements VolumeDialogController, Dumpa
         int lastAudibleStreamVolume = getAudioManagerStreamVolume(stream);
         changed |= updateStreamLevelW(stream, lastAudibleStreamVolume);
         changed |= checkRoutedToBluetoothW(showUI ? AudioManager.STREAM_MUSIC : stream);
+        changed |= checkRoutedToARCW(showUI ? AudioManager.STREAM_MUSIC : stream);
+        changed |= checkRoutedToHeadsetW(showUI ? AudioManager.STREAM_MUSIC : stream);
         if (changed && sendChanges) {
             mCallbacks.onStateChanged(mState);
         }
@@ -668,6 +699,28 @@ public class VolumeDialogControllerImpl implements VolumeDialogController, Dumpa
         ss.routedToBluetooth = routedToBluetooth;
         if (D.BUG) Log.d(TAG, "updateStreamRoutedToBluetoothW stream=" + stream
                 + " routedToBluetooth=" + routedToBluetooth);
+        return true;
+    }
+
+    private boolean updateStreamRoutedToARCW(int stream, boolean routedToARC) {
+        final StreamState ss = streamStateW(stream);
+        if (ss.routedToARC == routedToARC) return false;
+        ss.routedToARC = routedToARC;
+        if (D.BUG) {
+            Log.d(TAG, "updateStreamRoutedToARCW stream=" + stream
+                    + " routedToARC=" + routedToARC);
+        }
+        return true;
+    }
+
+    private boolean updateStreamRoutedToHeadsetW(int stream, boolean routedToHeadset) {
+        final StreamState ss = streamStateW(stream);
+        if (ss.routedToHeadset == routedToHeadset) return false;
+        ss.routedToHeadset = routedToHeadset;
+        if (D.BUG) {
+            Log.d(TAG, "updateStreamRoutedToHeadsetW stream=" + stream
+                    + " routedToHeadset=" + routedToHeadset);
+        }
         return true;
     }
 
