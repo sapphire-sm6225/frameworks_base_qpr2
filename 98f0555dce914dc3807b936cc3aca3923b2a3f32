@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e361acc0_13fbd950",
+        "filename": "libs/WindowManager/Shell/src/com/android/wm/shell/transition/Transitions.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 655,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2025-01-13T13:49:33Z",
+      "side": 0,
+      "message": "IIUC, this shouldn\u0027t be needed if the leash is not reparented to the root? Would it work if moving this into the `if (!hasParent)` block?",
+      "range": {
+        "startLine": 654,
+        "startChar": 12,
+        "endLine": 655,
+        "endChar": 37
+      },
+      "revId": "98f0555dce914dc3807b936cc3aca3923b2a3f32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
