@@ -94,6 +94,8 @@ public interface VolumeDialogController {
         public @StringRes int name;
         public String remoteLabel;
         public boolean routedToBluetooth;
+        public boolean routedToARC;
+        public boolean routedToHeadset;
 
         public StreamState copy() {
             final StreamState rt = new StreamState();
@@ -106,6 +108,8 @@ public interface VolumeDialogController {
             rt.name = name;
             rt.remoteLabel = remoteLabel;
             rt.routedToBluetooth = routedToBluetooth;
+            rt.routedToARC = routedToARC;
+            rt.routedToHeadset = routedToHeadset;
             return rt;
         }
     }
