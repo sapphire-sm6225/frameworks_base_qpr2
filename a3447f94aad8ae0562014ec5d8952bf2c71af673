@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5685acd7_ae61ac47",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010211
+      },
+      "writtenOn": "2025-01-13T18:00:59Z",
+      "side": 1,
+      "message": "Thanks for the change -- this has been fixed internally in I14e33e902b14f1dd06e3220aad493feee4068456, we still want to send drag start, just without the extras that are derived from the null data.",
+      "revId": "a3447f94aad8ae0562014ec5d8952bf2c71af673",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
