@@ -46,6 +46,30 @@
       },
       "revId": "98f0555dce914dc3807b936cc3aca3923b2a3f32",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac9829c2_78a39754",
+        "filename": "libs/WindowManager/Shell/src/com/android/wm/shell/transition/Transitions.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 655,
+      "author": {
+        "id": 1934851
+      },
+      "writtenOn": "2025-01-14T02:30:26Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "a1efbba0_906d2d93",
+      "range": {
+        "startLine": 654,
+        "startChar": 12,
+        "endLine": 655,
+        "endChar": 37
+      },
+      "revId": "98f0555dce914dc3807b936cc3aca3923b2a3f32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
