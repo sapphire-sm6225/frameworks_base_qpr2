@@ -16,6 +16,23 @@
       "message": "Thanks for the change, a similar fix has already been applied internally",
       "revId": "2e641ef24d3bb09e1d06dba2157eec1505a84530",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "27182d95_62067c6d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010211
+      },
+      "writtenOn": "2025-01-16T18:18:58Z",
+      "side": 1,
+      "message": "I think this can be abandoned as it was fixed internally in I9c9ca15146b853675a2931bd949e3a25bfa314de",
+      "revId": "2e641ef24d3bb09e1d06dba2157eec1505a84530",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
