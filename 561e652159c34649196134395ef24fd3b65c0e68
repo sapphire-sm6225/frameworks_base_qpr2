@@ -33,6 +33,23 @@
       "message": "Michael, friendly ping on this. Thanks!",
       "revId": "561e652159c34649196134395ef24fd3b65c0e68",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9aa245c_4f30c79c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1894735
+      },
+      "writtenOn": "2025-01-16T20:20:13Z",
+      "side": 1,
+      "message": "Friendly ping on this CL. Thanks!",
+      "revId": "561e652159c34649196134395ef24fd3b65c0e68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
