@@ -16,6 +16,24 @@
       "message": "Thanks for the change -- this has been fixed internally in I14e33e902b14f1dd06e3220aad493feee4068456, we still want to send drag start, just without the extras that are derived from the null data.",
       "revId": "a3447f94aad8ae0562014ec5d8952bf2c71af673",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b83d83cf_7fffdc73",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2012745
+      },
+      "writtenOn": "2025-01-16T05:24:42Z",
+      "side": 1,
+      "message": "@winsonc@google.com Introduction of this patch leads to drag events being dispatched with null ClipData. We already tried this solution but it resulted in multiple Nullpointer crashes in DragUtils.java in wmshell . The traces are updated in Google partner ticket. Kindly check them and review this patch.",
+      "parentUuid": "5685acd7_ae61ac47",
+      "revId": "a3447f94aad8ae0562014ec5d8952bf2c71af673",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
