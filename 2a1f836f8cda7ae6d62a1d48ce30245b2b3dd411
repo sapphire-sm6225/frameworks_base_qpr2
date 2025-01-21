@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f30846b_d932659d",
+        "filename": "packages/SystemUI/src/com/android/systemui/SystemUIInitializerImpl.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1060413
+      },
+      "writtenOn": "2025-01-21T14:41:29Z",
+      "side": 1,
+      "message": "Looks wrong?",
+      "range": {
+        "startLine": 28,
+        "startChar": 6,
+        "endLine": 28,
+        "endChar": 12
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "2a487bbf_678a9b70",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "packages/SystemUI/src/com/android/systemui/SystemUIInitializerImpl.kt",
+              "range": {
+                "startLine": 28,
+                "startChar": 0,
+                "endLine": 29,
+                "endChar": 0
+              },
+              "replacement": "      return DaggerReferenceGlobalRootComponent.builder().applicationContext(context)\n"
+            }
+          ]
+        }
+      ],
+      "revId": "2a1f836f8cda7ae6d62a1d48ce30245b2b3dd411",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
