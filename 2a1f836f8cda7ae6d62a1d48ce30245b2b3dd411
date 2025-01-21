@@ -40,6 +40,30 @@
       ],
       "revId": "2a1f836f8cda7ae6d62a1d48ce30245b2b3dd411",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "674cf353_f00f83b0",
+        "filename": "packages/SystemUI/src/com/android/systemui/SystemUIInitializerImpl.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1387509
+      },
+      "writtenOn": "2025-01-21T14:41:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2f30846b_d932659d",
+      "range": {
+        "startLine": 28,
+        "startChar": 6,
+        "endLine": 28,
+        "endChar": 12
+      },
+      "revId": "2a1f836f8cda7ae6d62a1d48ce30245b2b3dd411",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
