@@ -16,7 +16,12 @@
 
 package com.android.settingslib.bluetooth;
 
+import static android.media.AudioDeviceInfo.TYPE_BLE_HEADSET;
+import static android.media.AudioDeviceInfo.TYPE_BLE_SPEAKER;
+import static android.media.AudioDeviceInfo.TYPE_BLUETOOTH_A2DP;
+
 import static com.android.settingslib.flags.Flags.enableSetPreferredTransportForLeAudioDevice;
+import static com.android.settingslib.flags.Flags.setPreferredAudioRouteForBtDeviceWhenWiredConnected;
 
 import android.annotation.CallbackExecutor;
 import android.annotation.StringRes;
@@ -32,6 +37,12 @@ import android.content.SharedPreferences;
 import android.content.res.Resources;
 import android.graphics.drawable.BitmapDrawable;
 import android.graphics.drawable.Drawable;
+import android.media.AudioAttributes;
+import android.media.AudioDeviceAttributes;
+import android.media.AudioDeviceCallback;
+import android.media.AudioDeviceInfo;
+import android.media.AudioManager;
+import android.media.audiopolicy.AudioProductStrategy;
 import android.net.Uri;
 import android.os.Handler;
 import android.os.Looper;
@@ -63,6 +74,7 @@ import com.google.common.util.concurrent.ListenableFuture;
 
 import java.sql.Timestamp;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Collection;
 import java.util.HashSet;
 import java.util.List;
@@ -107,6 +119,9 @@ public class CachedBluetoothDevice implements Comparable<CachedBluetoothDevice> 
     private int mGroupId;
     private Timestamp mBondTimestamp;
     private LocalBluetoothManager mBluetoothManager;
+    private final AudioManager mAudioManager;
+    @VisibleForTesting final AudioManagerAudioDeviceCallback mAudioManagerAudioDeviceCallback;
+    private boolean mWiredDeviceConnected;
 
     // Need this since there is no method for getting RSSI
     short mRssi;
@@ -191,10 +206,14 @@ public class CachedBluetoothDevice implements Comparable<CachedBluetoothDevice> 
         mGroupId = BluetoothCsipSetCoordinator.GROUP_ID_INVALID;
         initDrawableCache();
         mUnpairing = false;
+        mAudioManager = mContext.getSystemService(AudioManager.class);
+        mAudioManagerAudioDeviceCallback = new AudioManagerAudioDeviceCallback();
+        mAudioManager.registerAudioDeviceCallback(mAudioManagerAudioDeviceCallback, mHandler);
     }
 
     /** Clears any pending messages in the message queue. */
     public void release() {
+        mAudioManager.unregisterAudioDeviceCallback(mAudioManagerAudioDeviceCallback);
         mHandler.removeCallbacksAndMessages(null);
     }
 
@@ -689,6 +708,19 @@ public class CachedBluetoothDevice implements Comparable<CachedBluetoothDevice> 
                 result = true;
             }
         }
+
+        if (setPreferredAudioRouteForBtDeviceWhenWiredConnected()) {
+            Log.d(
+                    TAG,
+                    "OnPreferenceClickListener: result="
+                            + result
+                            + ", mWiredDeviceConnected="
+                            + mWiredDeviceConnected);
+            if (result && mWiredDeviceConnected) {
+                setPreferredDeviceForAudioRoute(getDevice());
+            }
+        }
+
         return result;
     }
 
@@ -2018,5 +2050,95 @@ public class CachedBluetoothDevice implements Comparable<CachedBluetoothDevice> 
     @VisibleForTesting
     void setLocalBluetoothManager(LocalBluetoothManager bluetoothManager) {
         mBluetoothManager = bluetoothManager;
+    }
+
+    /** Notifications of audio device connection and disconnection events. */
+    @VisibleForTesting
+    class AudioManagerAudioDeviceCallback extends AudioDeviceCallback {
+        private static boolean isWiredAudioHeadset(AudioDeviceInfo deviceInfo) {
+            switch (deviceInfo.getType()) {
+                case AudioDeviceInfo.TYPE_WIRED_HEADSET:
+                case AudioDeviceInfo.TYPE_WIRED_HEADPHONES:
+                case AudioDeviceInfo.TYPE_USB_HEADSET:
+                    return true;
+                default:
+                    break;
+            }
+            return false;
+        }
+
+        @Override
+        public void onAudioDevicesAdded(AudioDeviceInfo[] addedDevices) {
+            if (!setPreferredAudioRouteForBtDeviceWhenWiredConnected()) {
+                return;
+            }
+            if (!Arrays.stream(addedDevices)
+                    .anyMatch(AudioManagerAudioDeviceCallback::isWiredAudioHeadset)) {
+                return;
+            }
+            Log.d(TAG, "onAudioDevicesAdded: wired device connected");
+            mWiredDeviceConnected = true;
+        }
+
+        @Override
+        public void onAudioDevicesRemoved(AudioDeviceInfo[] removedDevices) {
+            if (!setPreferredAudioRouteForBtDeviceWhenWiredConnected()) {
+                return;
+            }
+            if (!Arrays.stream(removedDevices)
+                    .anyMatch(AudioManagerAudioDeviceCallback::isWiredAudioHeadset)) {
+                return;
+            }
+            Log.d(TAG, "onAudioDevicesRemoved: wired device disconnected");
+            mWiredDeviceConnected = false;
+        }
+    }
+
+    /**
+     * Set the preferred device for audio route.
+     *
+     * @return true on success, otherwise false
+     */
+    public boolean setPreferredDeviceForAudioRoute(@NonNull BluetoothDevice device) {
+        AudioProductStrategy preferredStrategy = null;
+        AudioDeviceAttributes preferredAudioDeviceAttributes = null;
+        AudioAttributes preferredAudioAttributes =
+                new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).build();
+
+        for (AudioDeviceInfo audioDeviceInfo :
+                mAudioManager.getDevices(AudioManager.GET_DEVICES_OUTPUTS)) {
+            int deviceType = audioDeviceInfo.getType();
+            if (audioDeviceInfo.getAddress().equals(device.getAddress())
+                    && (deviceType == TYPE_BLUETOOTH_A2DP
+                            || deviceType == TYPE_BLE_SPEAKER
+                            || deviceType == TYPE_BLE_HEADSET)) {
+                preferredAudioDeviceAttributes = new AudioDeviceAttributes(audioDeviceInfo);
+                Log.d(TAG, "preferredAudioDeviceAttributes: " + preferredAudioDeviceAttributes);
+                break;
+            }
+        }
+
+        if (preferredAudioDeviceAttributes == null) {
+            Log.e(TAG, "preferredAudioDeviceAttributes is null");
+            return false;
+        }
+
+        List<AudioProductStrategy> audioProductStrategies =
+                mAudioManager.getAudioProductStrategies();
+        for (AudioProductStrategy strategy : audioProductStrategies) {
+            if (strategy.supportsAudioAttributes(preferredAudioAttributes)) {
+                preferredStrategy = strategy;
+                Log.d(TAG, "preferredStrategy: " + preferredStrategy);
+                break;
+            }
+        }
+
+        if (preferredStrategy == null) {
+            Log.e(TAG, "preferredStrategy is null");
+            return false;
+        }
+
+        return mAudioManager.setPreferredDeviceForStrategy(
+                preferredStrategy, preferredAudioDeviceAttributes);
     }
 }
