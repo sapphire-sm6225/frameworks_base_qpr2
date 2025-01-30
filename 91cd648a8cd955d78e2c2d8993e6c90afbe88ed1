@@ -260,6 +260,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "252406e4_46c957e3",
+        "filename": "tools/localedata/extract_icu_data.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2025-01-30T14:58:26Z",
+      "side": 1,
+      "message": "I added a benchmark test. https://r.android.com/3471369\n\nswitch statement seems to be fastest compared to `unordered_set` or binary search. I put the benchmark results into the commit message. PTAL.",
+      "parentUuid": "b1a475af_7398e427",
+      "range": {
+        "startLine": 186,
+        "startChar": 16,
+        "endLine": 186,
+        "endChar": 32
+      },
+      "revId": "91cd648a8cd955d78e2c2d8993e6c90afbe88ed1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b11f39a2_0eec46f5",
