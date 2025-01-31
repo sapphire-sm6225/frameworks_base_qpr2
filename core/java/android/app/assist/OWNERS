@@ -1,1 +1,7 @@
+# Bug component: 533220
+
+# Former
 srazdan@google.com
+
+# Contextual Search
+include /core/java/android/service/contextualsearch/OWNERS
