@@ -244,6 +244,7 @@ java_library_static {
         "powerstats_flags_lib",
         "locksettings_flags_lib",
         "mmd_flags_lib",
+        "MmdProperties",
     ],
     javac_shard_size: 50,
     javacflags: [
