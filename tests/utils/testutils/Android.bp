@@ -27,11 +27,13 @@ java_library {
     name: "frameworks-base-testutils",
 
     srcs: ["java/**/*.java"],
+    exclude_srcs: ["java/android/os/test/TestLooper.java"],
 
     static_libs: [
-        "junit",
-        "hamcrest-library",
         "androidx.test.runner",
+        "hamcrest-library",
+        "junit",
+        "os-testlooper",
     ],
 
     libs: [
