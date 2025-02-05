@@ -875,6 +875,16 @@ public final class SystemServer implements Dumpable {
 
             SystemServiceRegistry.sEnableServiceNotFoundWtf = true;
 
+            // Prepare the thread pool for init tasks that can be parallelized
+            SystemServerInitThreadPool tp = SystemServerInitThreadPool.start();
+            mDumper.addDumpable(tp);
+
+            Slog.i(TAG, "Reading configuration...");
+            final String TAG_SYSTEM_CONFIG = "ReadingSystemConfig";
+            t.traceBegin(TAG_SYSTEM_CONFIG);
+            SystemServerInitThreadPool.submit(SystemConfig::getInstance, TAG_SYSTEM_CONFIG);
+            t.traceEnd();
+
             // Initialize native services.
             System.loadLibrary("android_servers");
 
@@ -907,9 +917,6 @@ public final class SystemServer implements Dumpable {
             mDumper.addDumpable(mSystemServiceManager);
 
             LocalServices.addService(SystemServiceManager.class, mSystemServiceManager);
-            // Prepare the thread pool for init tasks that can be parallelized
-            SystemServerInitThreadPool tp = SystemServerInitThreadPool.start();
-            mDumper.addDumpable(tp);
 
             // Lazily load the pre-installed system font map in SystemServer only if we're not doing
             // the optimized font loading in the FontManagerService.
@@ -1093,12 +1100,6 @@ public final class SystemServer implements Dumpable {
         final Watchdog watchdog = Watchdog.getInstance();
         watchdog.start();
         mDumper.addDumpable(watchdog);
-        t.traceEnd();
-
-        Slog.i(TAG, "Reading configuration...");
-        final String TAG_SYSTEM_CONFIG = "ReadingSystemConfig";
-        t.traceBegin(TAG_SYSTEM_CONFIG);
-        SystemServerInitThreadPool.submit(SystemConfig::getInstance, TAG_SYSTEM_CONFIG);
         t.traceEnd();
 
         // Orchestrates some ProtoLogging functionality.
