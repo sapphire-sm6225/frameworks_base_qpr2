@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e4176bb_54cbba98",
+        "filename": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 437,
+      "author": {
+        "id": 1355266
+      },
+      "writtenOn": "2025-02-11T03:18:40Z",
+      "side": 1,
+      "message": "It is a final variable. It seems that if you assign the value to it here, it is not allowed to be changed again on line#443 and line#446.",
+      "range": {
+        "startLine": 437,
+        "startChar": 16,
+        "endLine": 437,
+        "endChar": 49
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "a3cc5238_e6dc3a02",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+              "range": {
+                "startLine": 437,
+                "startChar": 0,
+                "endLine": 438,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "0fde18d3fed9639b469b4ece922f03f9f08b0a33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
