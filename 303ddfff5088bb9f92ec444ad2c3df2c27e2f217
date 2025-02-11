@@ -1,0 +1,75 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61f728be_308c7e29",
+        "filename": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 429,
+      "author": {
+        "id": 1355266
+      },
+      "writtenOn": "2025-02-11T04:32:56Z",
+      "side": 1,
+      "message": "Could we keep it final? It can avoid it being changed later unexpectedly.",
+      "range": {
+        "startLine": 429,
+        "startChar": 12,
+        "endLine": 429,
+        "endChar": 50
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "7e962e35_9e38c09a",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+              "range": {
+                "startLine": 429,
+                "startChar": 0,
+                "endLine": 430,
+                "endChar": 0
+              },
+              "replacement": "            final PackageStateInternal callingPkgSetting;\n"
+            },
+            {
+              "path": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+              "range": {
+                "startLine": 443,
+                "startChar": 0,
+                "endLine": 444,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+              "range": {
+                "startLine": 449,
+                "startChar": 0,
+                "endLine": 450,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+              "range": {
+                "startLine": 452,
+                "startChar": 0,
+                "endLine": 452,
+                "endChar": 0
+              },
+              "replacement": "                callingPkgSetting \u003d null;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "303ddfff5088bb9f92ec444ad2c3df2c27e2f217",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
