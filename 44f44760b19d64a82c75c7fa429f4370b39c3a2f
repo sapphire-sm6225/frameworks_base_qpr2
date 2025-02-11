@@ -40,6 +40,30 @@
       ],
       "revId": "44f44760b19d64a82c75c7fa429f4370b39c3a2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f0f516e_5744f0a8",
+        "filename": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2025-02-11T05:07:54Z",
+      "side": 1,
+      "message": "I think we shoul need it,beacuse in line 451 line,the callingPkgSetting is still null but the callingSharedPkgSettings may be not empty.",
+      "parentUuid": "df3133ac_e699e1ed",
+      "range": {
+        "startLine": 627,
+        "startChar": 24,
+        "endLine": 628,
+        "endChar": 30
+      },
+      "revId": "44f44760b19d64a82c75c7fa429f4370b39c3a2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
