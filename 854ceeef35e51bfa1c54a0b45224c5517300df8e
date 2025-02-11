@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7beb52c8_481a4a44",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1355266
+      },
+      "writtenOn": "2025-02-11T05:19:12Z",
+      "side": 1,
+      "message": "Thanks for the quick fix.",
+      "revId": "854ceeef35e51bfa1c54a0b45224c5517300df8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
