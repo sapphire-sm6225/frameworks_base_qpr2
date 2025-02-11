@@ -16,6 +16,57 @@
       "message": "@schfan@google.com @patb@google.com\n\n Sorry for my mistake for code error.I have test pass in local.Please help review this CL.\n \n Thanks.",
       "revId": "77e16cb0b8474d2af12a36dcdd5f4d29df5f1c81",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30356431_c7eec003",
+        "filename": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2025-02-11T02:20:10Z",
+      "side": 1,
+      "message": "Instead of adding an NPE, can you try reset the callingPkgSetting back to non-null here? Or only set `callingPkgSetting` to null if `sharedUserApi` is non-null. E.g., \n\n```\nif (callingSetting instanceof PackageStateInternal) {\n    final PackageStateInternal packageState \u003d (PackageStateInternal\n    if (packageState.hasSharedUser()) {\n        final SharedUserApi sharedUserApi \u003d\n                snapshot.getSharedUser(packageState.getSharedUserAppId());\n        if (sharedUserApi !\u003d null) {\n            callingSharedPkgSettings.addAll(sharedUserApi.getPackageStates());\n            callingPkgSetting \u003d null;\n        } else {\n           callingPkgSetting \u003d packageState; \n        }\n    } else {\n        callingPkgSetting \u003d packageState;\n    }\n}\n```",
+      "range": {
+        "startLine": 443,
+        "startChar": 20,
+        "endLine": 443,
+        "endChar": 21
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "dfa09d37_b2e897f4",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+              "range": {
+                "startLine": 437,
+                "startChar": 0,
+                "endLine": 439,
+                "endChar": 0
+              },
+              "replacement": "                callingPkgSetting \u003d packageState;\n                if (callingPkgSetting.hasSharedUser()) {\n"
+            },
+            {
+              "path": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+              "range": {
+                "startLine": 443,
+                "startChar": 0,
+                "endLine": 443,
+                "endChar": 0
+              },
+              "replacement": "                        callingPkgSetting \u003d null;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "77e16cb0b8474d2af12a36dcdd5f4d29df5f1c81",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
