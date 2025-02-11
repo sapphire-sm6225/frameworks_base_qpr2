@@ -67,6 +67,30 @@
       ],
       "revId": "77e16cb0b8474d2af12a36dcdd5f4d29df5f1c81",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "43dfc491_a6cbc57a",
+        "filename": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2025-02-11T02:32:15Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "30356431_c7eec003",
+      "range": {
+        "startLine": 443,
+        "startChar": 20,
+        "endLine": 443,
+        "endChar": 21
+      },
+      "revId": "77e16cb0b8474d2af12a36dcdd5f4d29df5f1c81",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
