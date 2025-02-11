@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "82af1438_2e7a729d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3349393
+      },
+      "writtenOn": "2025-02-11T12:13:12Z",
+      "side": 1,
+      "message": "Hi, aosp team. Could you please help review the patch? Thanks!",
+      "revId": "ac9ae5639eb3997de1c68c810eea28f2262bfcd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
