@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df3133ac_e699e1ed",
+        "filename": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1355266
+      },
+      "writtenOn": "2025-02-11T04:55:31Z",
+      "side": 1,
+      "message": "Do we still need it? It should not be null now.",
+      "range": {
+        "startLine": 627,
+        "startChar": 24,
+        "endLine": 628,
+        "endChar": 30
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "fc922fed_a2472489",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/pm/AppsFilterBase.java",
+              "range": {
+                "startLine": 627,
+                "startChar": 0,
+                "endLine": 630,
+                "endChar": 0
+              },
+              "replacement": "                    if (mOverlayReferenceMapper.isValidActor(targetName,\n                            callingPkgSetting.getPackageName())) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "44f44760b19d64a82c75c7fa429f4370b39c3a2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
