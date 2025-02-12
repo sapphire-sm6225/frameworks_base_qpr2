@@ -32,6 +32,8 @@ import android.content.Intent;
 import android.content.ServiceConnection;
 import android.os.IBinder;
 import android.os.RemoteException;
+import android.os.UserHandle;
+import android.os.UserManager;
 import android.util.Log;
 
 import java.util.HashMap;
@@ -154,6 +156,24 @@ public final class SEService {
     private final HashMap<String, Reader> mReaders = new HashMap<String, Reader>();
 
     /**
+     * Returns parent user if a profile userHandle is passed, otherwise returns the incoming
+     * userHandle if not a profile.
+     */
+    @NonNull
+    private UserHandle getProfileParent(UserHandle userHandle) {
+        UserHandle uh = null;
+        try {
+            UserManager um = mContext.createContextAsUser(
+                            userHandle, /*flags=*/0)
+                    .getSystemService(UserManager.class);
+            uh = um.getProfileParent(userHandle);
+        } catch (IllegalStateException e) {
+            Log.d(TAG, "Failed to query parent for profile:" + userHandle);
+        }
+        return uh == null ? userHandle: uh;
+    }
+
+    /**
      * Establishes a new connection that can be used to connect to all the
      * Secure Elements available in the system. The connection process can be
      * quite long, so it happens in an asynchronous way. It is usable only if
@@ -203,7 +223,8 @@ public final class SEService {
         intent.setClassName("com.android.se",
                             "com.android.se.SecureElementService");
         boolean bindingSuccessful =
-                mContext.bindService(intent, mConnection, Context.BIND_AUTO_CREATE);
+                mContext.bindServiceAsUser(intent, mConnection, Context.BIND_AUTO_CREATE,
+                        getProfileParent(UserHandle.of(UserHandle.myUserId())));
         if (bindingSuccessful) {
             Log.i(TAG, "bindService successful");
         }
