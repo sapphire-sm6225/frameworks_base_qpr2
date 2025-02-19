@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b86c1c6b_948f3c17",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2025-02-19T05:25:57Z",
+      "side": 1,
+      "message": "@olb@google.com @mariiasand@google.com if you know who the current owner of this class is?",
+      "revId": "34a815c68d14b47f29fd596efa089ee8be70a62b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5aa2c89_28bccb6d",
+        "filename": "services/core/java/com/android/server/wm/ContentRecorder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2025-02-19T05:25:57Z",
+      "side": 1,
+      "message": "Do you know what this is when failed? \n\nThe concern is that: when `mRecordedWindowContainer.mDisplayContent` becomes null, it should stop recording, and never which this method, so there is a root cause that we haven\u0027t found.",
+      "range": {
+        "startLine": 562,
+        "startChar": 28,
+        "endLine": 562,
+        "endChar": 52
+      },
+      "revId": "34a815c68d14b47f29fd596efa089ee8be70a62b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
