@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8d4c17a1_67a54277",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1165189
+      },
+      "writtenOn": "2025-02-21T00:47:40Z",
+      "side": 1,
+      "message": "For reviewer\u0027s information, this is a part of MUMD feature.",
+      "revId": "794d4cafe558f364e29d36ec028553b9b42fdccd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
