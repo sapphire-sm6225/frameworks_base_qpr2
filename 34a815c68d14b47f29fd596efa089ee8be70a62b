@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c8bce1ce_17709dae",
+        "filename": "services/core/java/com/android/server/wm/ContentRecorder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2025-02-26T11:08:18Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "15b5c0ba_616bdff5",
+      "range": {
+        "startLine": 223,
+        "startChar": 16,
+        "endLine": 223,
+        "endChar": 35
+      },
+      "revId": "34a815c68d14b47f29fd596efa089ee8be70a62b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "96ec8219_94660c36",
@@ -191,6 +215,30 @@
       "side": 1,
       "message": "So far, only one case has been found, and it cannot be reproduced again. However, I believe there is still a risk.",
       "parentUuid": "c5aa2c89_28bccb6d",
+      "range": {
+        "startLine": 562,
+        "startChar": 28,
+        "endLine": 562,
+        "endChar": 52
+      },
+      "revId": "34a815c68d14b47f29fd596efa089ee8be70a62b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d9e1960b_69a0b0d1",
+        "filename": "services/core/java/com/android/server/wm/ContentRecorder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2025-02-26T11:08:18Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "6dbc56d3_b175bac2",
       "range": {
         "startLine": 562,
         "startChar": 28,
