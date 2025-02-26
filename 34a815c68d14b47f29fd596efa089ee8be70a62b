@@ -20,6 +20,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "15b5c0ba_616bdff5",
+        "filename": "services/core/java/com/android/server/wm/ContentRecorder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 3869110
+      },
+      "writtenOn": "2025-02-26T01:32:01Z",
+      "side": 1,
+      "message": "@lihongyu@google.com\nAdd a non-null judgment before executing updateMirroredSurface?\n`if(surfaceSize !\u003d null \u0026\u0026 mRecordedWindowContainer.mDisplayContent !\u003d null)`",
+      "range": {
+        "startLine": 223,
+        "startChar": 16,
+        "endLine": 223,
+        "endChar": 35
+      },
+      "revId": "34a815c68d14b47f29fd596efa089ee8be70a62b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c5aa2c89_28bccb6d",
         "filename": "services/core/java/com/android/server/wm/ContentRecorder.java",
         "patchSetId": 1
@@ -31,6 +54,30 @@
       "writtenOn": "2025-02-19T05:25:57Z",
       "side": 1,
       "message": "Do you know what this is when failed? \n\nThe concern is that: when `mRecordedWindowContainer.mDisplayContent` becomes null, it should stop recording, and never which this method, so there is a root cause that we haven\u0027t found.",
+      "range": {
+        "startLine": 562,
+        "startChar": 28,
+        "endLine": 562,
+        "endChar": 52
+      },
+      "revId": "34a815c68d14b47f29fd596efa089ee8be70a62b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6dbc56d3_b175bac2",
+        "filename": "services/core/java/com/android/server/wm/ContentRecorder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 3869110
+      },
+      "writtenOn": "2025-02-26T01:32:01Z",
+      "side": 1,
+      "message": "So far, only one case has been found, and it cannot be reproduced again. However, I believe there is still a risk.",
+      "parentUuid": "c5aa2c89_28bccb6d",
       "range": {
         "startLine": 562,
         "startChar": 28,
