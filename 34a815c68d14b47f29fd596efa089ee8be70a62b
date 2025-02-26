@@ -43,6 +43,47 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "96ec8219_94660c36",
+        "filename": "services/core/java/com/android/server/wm/ContentRecorder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 477,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2025-02-26T05:39:30Z",
+      "side": 1,
+      "message": "Check if `taskToRecord` is attached?\n\nIf it has been attached, `registerWindowContainerListener` below will stop recording when the Task is removed.",
+      "range": {
+        "startLine": 477,
+        "startChar": 20,
+        "endLine": 477,
+        "endChar": 43
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "c0320ca1_561bd588",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/wm/ContentRecorder.java",
+              "range": {
+                "startLine": 477,
+                "startChar": 0,
+                "endLine": 478,
+                "endChar": 0
+              },
+              "replacement": "                if (taskToRecord \u003d\u003d null || !taskToRecord.isAttached()) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "34a815c68d14b47f29fd596efa089ee8be70a62b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c5aa2c89_28bccb6d",
         "filename": "services/core/java/com/android/server/wm/ContentRecorder.java",
         "patchSetId": 1
