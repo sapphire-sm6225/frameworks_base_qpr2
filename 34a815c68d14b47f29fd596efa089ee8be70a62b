@@ -108,6 +108,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "dc5e071d_d559def2",
+        "filename": "services/core/java/com/android/server/wm/ContentRecorder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 477,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2025-02-26T09:10:17Z",
+      "side": 1,
+      "message": "No, I mean that `mRecordedWindowContainer` can be either a DisplayContent, or a Task.\n\nIf it is a DisplayContent, mDisplayContent should never be null.\nIf it is a Task, the `registerWindowContainerListener` below should make sure that when the Task is detached (mDisplayContent becomes null), ContentRecorder will stop recording and unset `mRecordedWindowContainer`.\n\nThe only exception I can think of, is that the Task has been detached here before register.\n\nCan you please change this null check to `if (taskToRecord \u003d\u003d null || !taskToRecord.isAttached())` instead of the current fix?",
+      "parentUuid": "712ca862_4b9519a2",
+      "range": {
+        "startLine": 477,
+        "startChar": 20,
+        "endLine": 477,
+        "endChar": 43
+      },
+      "revId": "34a815c68d14b47f29fd596efa089ee8be70a62b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c5aa2c89_28bccb6d",
         "filename": "services/core/java/com/android/server/wm/ContentRecorder.java",
         "patchSetId": 1
