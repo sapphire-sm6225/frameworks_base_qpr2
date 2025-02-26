@@ -84,6 +84,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "712ca862_4b9519a2",
+        "filename": "services/core/java/com/android/server/wm/ContentRecorder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 477,
+      "author": {
+        "id": 3869110
+      },
+      "writtenOn": "2025-02-26T06:43:08Z",
+      "side": 1,
+      "message": "Yes, this CL may be related to that https://android-review.googlesource.com/c/platform/frameworks/base/+/3502916.\n\n`listener.onDisplayChanged(getDisplayContent())` in`WindowContainer#registerWindowContainerListener` may cause `mDisplayContent\u003dnull`",
+      "parentUuid": "96ec8219_94660c36",
+      "range": {
+        "startLine": 477,
+        "startChar": 20,
+        "endLine": 477,
+        "endChar": 43
+      },
+      "revId": "34a815c68d14b47f29fd596efa089ee8be70a62b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c5aa2c89_28bccb6d",
         "filename": "services/core/java/com/android/server/wm/ContentRecorder.java",
         "patchSetId": 1
