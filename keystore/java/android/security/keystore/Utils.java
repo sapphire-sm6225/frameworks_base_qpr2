@@ -23,7 +23,7 @@ import java.util.Date;
  *
  * @hide
  */
-public final class Utils {
+abstract class Utils {
     private Utils() {}
 
     static Date cloneIfNotNull(Date value) {

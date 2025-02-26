@@ -30,7 +30,7 @@ import java.security.spec.InvalidParameterSpecException;
 /**
  * @hide
  */
-public final class KeymasterUtils {
+public abstract class KeymasterUtils {
 
     private KeymasterUtils() {}
 

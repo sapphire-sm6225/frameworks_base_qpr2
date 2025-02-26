@@ -23,7 +23,7 @@ import java.util.function.Consumer;
 /**
  * @hide
  */
-public final class ArrayUtils {
+public abstract class ArrayUtils {
     private ArrayUtils() {}
 
     public static String[] nullToEmpty(String[] array) {
