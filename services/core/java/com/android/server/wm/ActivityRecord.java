@@ -807,6 +807,7 @@ final class ActivityRecord extends WindowToken implements WindowManagerService.A
     WindowState mStartingWindow;
     StartingSurfaceController.StartingSurface mStartingSurface;
     boolean startingMoved;
+    boolean startingMovedCompleted;
 
     /** The last set {@link DropInputMode} for this activity surface. */
     @DropInputMode
@@ -4567,6 +4568,8 @@ final class ActivityRecord extends WindowToken implements WindowManagerService.A
                         "Removing starting %s from %s", tStartingWindow, fromActivity);
                 mTransitionController.collect(tStartingWindow);
                 tStartingWindow.reparent(this, POSITION_TOP);
+                tStartingWindow.getSyncTransaction().addTransactionCommittedListener(Runnable::run,
+                        () -> fromActivity.startingMovedCompleted = true);
 
                 // Clear the frozen insets state when transferring the existing starting window to
                 // the next target activity.  In case the frozen state from a trampoline activity
@@ -5547,6 +5550,12 @@ final class ActivityRecord extends WindowToken implements WindowManagerService.A
         // If we are preparing an app transition, then delay changing
         // the visibility of this token until we execute that transition.
         if (deferCommitVisibilityChange(visible)) {
+            return;
+        }
+        // Starting window needs to be transferred, but the transfer has not been completed yet
+        // and it is still in playing transition, hiding activity may cause abnormal transition.
+        if (mTransitionController.inPlayingTransition(this)
+                && !visible && startingMoved && !startingMovedCompleted) {
             return;
         }
 
