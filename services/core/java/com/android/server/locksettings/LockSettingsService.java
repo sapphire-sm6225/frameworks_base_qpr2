@@ -3687,7 +3687,12 @@ public class LockSettingsService extends ILockSettings.Stub {
 
         private void reportDeviceSetupComplete() {
             try {
-                getGateKeeperService().reportDeviceSetupComplete();
+                IGateKeeperService gateKeeperService = getGateKeeperService();
+                if (gateKeeperService == null) {
+                    Slog.e(TAG, "IGateKeeperService is not available");
+                    return;
+                }
+                gateKeeperService.reportDeviceSetupComplete();
             } catch (RemoteException e) {
                 Slog.e(TAG, "Failure reporting to IGateKeeperService", e);
             }
