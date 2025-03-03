@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc47ce5b_0e001297",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2025-03-03T10:55:52Z",
+      "side": 1,
+      "message": "This doesn\u0027t worth a change as it will also make the git history harder to find the original cl.",
+      "revId": "a40fde1fef6327470fad58fa18a7b512c0fad140",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
