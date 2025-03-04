@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff28b48f_ee920422",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1240085
+      },
+      "writtenOn": "2025-03-04T17:15:04Z",
+      "side": 1,
+      "message": "Might be worth looking into this. There shouldn\u0027t be an arbitrary limit on number of apps/participants, so if you\u0027re seeing an issue that only applies to some cutoff like this, we should figure out why there\u0027s some magic number that breaks things.\n\nI don\u0027t think any of the logic in WMCore or this Transition logic in shell has any hard-coded numbers like this (calculateAnimLayer is parameterized on the number of changes in the transitionInfo) so this issue you are seeing is likely unrelated to the transition setup logic.",
+      "range": {
+        "startLine": 9,
+        "startChar": 5,
+        "endLine": 9,
+        "endChar": 43
+      },
+      "revId": "31e8f6b501d49281e0ce7b215785d96dc8ea75fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "829dd84d_ea7e4251",
@@ -14,6 +37,29 @@
       "writtenOn": "2025-03-04T02:09:09Z",
       "side": 1,
       "message": "This has caused another, even more serious bug.",
+      "revId": "31e8f6b501d49281e0ce7b215785d96dc8ea75fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb5e74a9_15104fcb",
+        "filename": "libs/WindowManager/Shell/src/com/android/wm/shell/transition/Transitions.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 653,
+      "author": {
+        "id": 1240085
+      },
+      "writtenOn": "2025-03-04T17:15:04Z",
+      "side": 1,
+      "message": "Yeah, this seems like it\u0027d break any actually-independent animation arrangements (eg. maybe split or AE).",
+      "range": {
+        "startLine": 652,
+        "startChar": 16,
+        "endLine": 653,
+        "endChar": 41
+      },
       "revId": "31e8f6b501d49281e0ce7b215785d96dc8ea75fb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
