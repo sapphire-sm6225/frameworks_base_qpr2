@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8313e4e7_6ac1a80c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2025-03-05T19:00:38Z",
+      "side": 1,
+      "message": "Unclear if this is the root cause, but +2 to unblock if it needs to be reverted",
+      "revId": "3bdb91d8ad31d1339218142b924755d96a38f525",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
