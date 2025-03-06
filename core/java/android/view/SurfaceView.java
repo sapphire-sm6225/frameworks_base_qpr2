@@ -1054,7 +1054,6 @@ public class SurfaceView extends View implements ViewRootImpl.SurfaceChangedCall
             }
 
             updateBackgroundVisibility(surfaceUpdateTransaction);
-            updateBackgroundColor(surfaceUpdateTransaction);
             if (mLimitedHdrEnabled && (hdrHeadroomChanged || creating)) {
                 surfaceUpdateTransaction.setDesiredHdrHeadroom(
                         mBlastSurfaceControl, mHdrHeadroom);
@@ -1077,45 +1076,8 @@ public class SurfaceView extends View implements ViewRootImpl.SurfaceChangedCall
             if ((sizeChanged || hintChanged) && !creating) {
                 setBufferSize(surfaceUpdateTransaction);
             }
-            if (sizeChanged || creating || !isHardwareAccelerated()) {
-
-                if (!mRtDrivenClipping || !isHardwareAccelerated()) {
-                    // Set a window crop when creating the surface or changing its size to
-                    // crop the buffer to the surface size since the buffer producer may
-                    // use SCALING_MODE_SCALE and submit a larger size than the surface
-                    // size.
-                    if (mClipSurfaceToBounds && mClipBounds != null) {
-                        surfaceUpdateTransaction.setWindowCrop(mSurfaceControl, mClipBounds);
-                    } else {
-                        surfaceUpdateTransaction.setWindowCrop(mSurfaceControl, mSurfaceWidth,
-                                mSurfaceHeight);
-                    }
-                }
-
-                surfaceUpdateTransaction.setDestinationFrame(mBlastSurfaceControl, mSurfaceWidth,
-                            mSurfaceHeight);
-
-                if (isHardwareAccelerated()) {
-                    // This will consume the passed in transaction and the transaction will be
-                    // applied on a render worker thread.
-                    replacePositionUpdateListener(mSurfaceWidth, mSurfaceHeight);
-                } else {
-                    onSetSurfacePositionAndScale(surfaceUpdateTransaction, mSurfaceControl,
-                            mScreenRect.left /*positionLeft*/,
-                            mScreenRect.top /*positionTop*/,
-                            mScreenRect.width() / (float) mSurfaceWidth /*postScaleX*/,
-                            mScreenRect.height() / (float) mSurfaceHeight /*postScaleY*/);
-                }
-                if (DEBUG_POSITION) {
-                    Log.d(TAG, TextUtils.formatSimple(
-                            "%d performSurfaceTransaction %s "
-                                + "position = [%d, %d, %d, %d] surfaceSize = %dx%d",
-                            System.identityHashCode(this),
-                            isHardwareAccelerated() ? "RenderWorker" : "UI Thread",
-                            mScreenRect.left, mScreenRect.top, mScreenRect.right,
-                            mScreenRect.bottom, mSurfaceWidth, mSurfaceHeight));
-                }
-            }
+            updateWindowCrop(surfaceUpdateTransaction, sizeChanged, creating);
+            updateSurfacePositionAndScale(surfaceUpdateTransaction, sizeChanged, creating);
             applyTransactionOnVriDraw(surfaceUpdateTransaction);
             updateEmbeddedAccessibilityMatrix(false);
 
@@ -1140,6 +1102,53 @@ public class SurfaceView extends View implements ViewRootImpl.SurfaceChangedCall
         }
 
         return realSizeChanged;
+    }
+
+    private void updateWindowCrop(Transaction surfaceUpdateTransaction, boolean sizeChanged,
+            boolean creating) {
+        if (sizeChanged || creating || !isHardwareAccelerated()) {
+            if (!mRtDrivenClipping || !isHardwareAccelerated()) {
+                // Set a window crop when creating the surface or changing its size to
+                // crop the buffer to the surface size since the buffer producer may
+                // use SCALING_MODE_SCALE and submit a larger size than the surface
+                // size.
+                if (mClipSurfaceToBounds && mClipBounds != null) {
+                    surfaceUpdateTransaction.setWindowCrop(mSurfaceControl, mClipBounds);
+                } else {
+                    surfaceUpdateTransaction.setWindowCrop(mSurfaceControl, mSurfaceWidth,
+                            mSurfaceHeight);
+                }
+            }
+        }
+    }
+
+    private void updateSurfacePositionAndScale(Transaction surfaceUpdateTransaction, boolean sizeChanged,
+            boolean creating) {
+        if (sizeChanged || creating || !isHardwareAccelerated()) {
+            surfaceUpdateTransaction.setDestinationFrame(mBlastSurfaceControl, mSurfaceWidth,
+                    mSurfaceHeight);
+
+            if (isHardwareAccelerated()) {
+                // This will consume the passed in transaction and the transaction will be
+                // applied on a render worker thread.
+                replacePositionUpdateListener(mSurfaceWidth, mSurfaceHeight);
+            } else {
+                onSetSurfacePositionAndScale(surfaceUpdateTransaction, mSurfaceControl,
+                        mScreenRect.left /*positionLeft*/,
+                        mScreenRect.top /*positionTop*/,
+                        mScreenRect.width() / (float) mSurfaceWidth /*postScaleX*/,
+                        mScreenRect.height() / (float) mSurfaceHeight /*postScaleY*/);
+            }
+            if (DEBUG_POSITION) {
+                Log.d(TAG, TextUtils.formatSimple(
+                        "%d performSurfaceTransaction %s "
+                                + "position = [%d, %d, %d, %d] surfaceSize = %dx%d",
+                        System.identityHashCode(this),
+                        isHardwareAccelerated() ? "RenderWorker" : "UI Thread",
+                        mScreenRect.left, mScreenRect.top, mScreenRect.right,
+                        mScreenRect.bottom, mSurfaceWidth, mSurfaceHeight));
+            }
+        }
     }
 
     private boolean requiresSurfaceControlCreation(boolean formatChanged, boolean visibleChanged) {
@@ -1559,6 +1568,8 @@ public class SurfaceView extends View implements ViewRootImpl.SurfaceChangedCall
                     .setCallsite("SurfaceView.updateSurface")
                     .build();
         }
+
+        updateBackgroundColor(surfaceUpdateTransaction);
 
         // Always recreate the IGBP for compatibility. This can be optimized in the future but
         // the behavior change will need to be gated by SDK version.
