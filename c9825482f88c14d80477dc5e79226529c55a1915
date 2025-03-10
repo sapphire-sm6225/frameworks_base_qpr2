@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fea2c095_b9057e82",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2025-03-10T07:47:48Z",
+      "side": 1,
+      "message": "From the exmaple video, should the start bounds and end bounds be the same in the same split-parent task?\nFor exmaple:\n```\n{m\u003dOPEN f\u003dNONE leash\u003dSurface(name\u003dTask\u003d2003)/@0xa2a83c sb\u003dRect(1237, 0 - 2340, 1080) eb\u003dRect(1237, 0 - 2340, 1080) epz\u003dPoint(1103, 1080) d\u003d0 taskParent\u003d1987},\n{m\u003dTO_BACK f\u003dNONE leash\u003dSurface(name\u003dTask\u003d1990)/@0x2dd2a4b sb\u003dRect(1237, 0 - 2340, 1080) eb\u003dRect(1237, 0 - 2340, 1080) epz\u003dPoint(1103, 1080) d\u003d0 taskParent\u003d1987}\n```",
+      "revId": "c9825482f88c14d80477dc5e79226529c55a1915",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
