@@ -16,6 +16,24 @@
       "message": "From the exmaple video, should the start bounds and end bounds be the same in the same split-parent task?\nFor exmaple:\n```\n{m\u003dOPEN f\u003dNONE leash\u003dSurface(name\u003dTask\u003d2003)/@0xa2a83c sb\u003dRect(1237, 0 - 2340, 1080) eb\u003dRect(1237, 0 - 2340, 1080) epz\u003dPoint(1103, 1080) d\u003d0 taskParent\u003d1987},\n{m\u003dTO_BACK f\u003dNONE leash\u003dSurface(name\u003dTask\u003d1990)/@0x2dd2a4b sb\u003dRect(1237, 0 - 2340, 1080) eb\u003dRect(1237, 0 - 2340, 1080) epz\u003dPoint(1103, 1080) d\u003d0 taskParent\u003d1987}\n```",
       "revId": "c9825482f88c14d80477dc5e79226529c55a1915",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8902d832_78b2bdb4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1969520
+      },
+      "writtenOn": "2025-03-11T01:43:15Z",
+      "side": 1,
+      "message": "If an app customizes the Back behavior to use moveTaskToBack(), it will exit split-screen mode.\nAs a result, the start bounds and end bounds will not be the same.\n\n\n{WCT{RemoteToken{8d0c3d2 Task{84bd881 #83 type\u003dstandard A\u003d10311:.MainActivity}}} m\u003dTO_FRONT leash\u003dSurface(name\u003dTask\u003d83#194)/@0x908ad26 sb\u003dRect(0, 1272 - 1080, 2520) eb\u003dRect(0, 1272 - 1080, 2520) d\u003d0 taskParent\u003d5},\n\n{WCT{RemoteToken{d2af4d7 Task{c4b5dda #84 type\u003dstandard A\u003d10311:.MainActivity2}}} m\u003dTO_BACK leash\u003dSurface(name\u003dTask\u003d84#215)/@0x34b920b sb\u003dRect(0, 1272 - 1080, 2520) eb\u003dRect(0, 0 - 1080, 2520) d\u003d0 windowMode\u003d6-\u003e1 ...}",
+      "parentUuid": "fea2c095_b9057e82",
+      "revId": "c9825482f88c14d80477dc5e79226529c55a1915",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
