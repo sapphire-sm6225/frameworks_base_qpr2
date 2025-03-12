@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00cbfcc1_e18cd170",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2025-03-12T18:55:03Z",
+      "side": 1,
+      "message": "The change is fine but I\u0027m curious how did your device enter the state where a system app lost it\u0027s AndroidPackage? That would mean that the APK has been removed.",
+      "revId": "af4bdb2370332122e6f443ffacd332201c5cb1e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
