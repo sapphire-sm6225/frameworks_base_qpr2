@@ -16,6 +16,24 @@
       "message": "The change is fine but I\u0027m curious how did your device enter the state where a system app lost it\u0027s AndroidPackage? That would mean that the APK has been removed.",
       "revId": "af4bdb2370332122e6f443ffacd332201c5cb1e2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "743ba6e9_e33fafd6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2025-03-13T11:26:33Z",
+      "side": 1,
+      "message": "Regarding your question, I have not yet determined which scenarios cause the problem, and I will continue to study this area. Because the return value of this method is Nullable, it is best to make a judgment when using it to prevent abnormal problems.",
+      "parentUuid": "00cbfcc1_e18cd170",
+      "revId": "af4bdb2370332122e6f443ffacd332201c5cb1e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
