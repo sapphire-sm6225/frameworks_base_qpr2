@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "289272be_e5d1482f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1376883
+      },
+      "writtenOn": "2025-03-21T21:31:05Z",
+      "side": 1,
+      "message": "see my comment below; I\u0027ll patch something in internal today to address this in a more efficient way.",
+      "revId": "0520a5f7331f1f761da7dcaba395f3ed2195b963",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5e3f2338_225a1f00",
@@ -36,6 +53,29 @@
         "startChar": 0,
         "endLine": 540,
         "endChar": 102
+      },
+      "revId": "0520a5f7331f1f761da7dcaba395f3ed2195b963",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e419172a_e1e081ae",
+        "filename": "services/core/java/com/android/server/content/SyncStorageEngine.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 568,
+      "author": {
+        "id": 1376883
+      },
+      "writtenOn": "2025-03-21T21:31:05Z",
+      "side": 1,
+      "message": "the use of getIdentifier is discouraged because it restricts build time optimizations.",
+      "range": {
+        "startLine": 568,
+        "startChar": 43,
+        "endLine": 568,
+        "endChar": 56
       },
       "revId": "0520a5f7331f1f761da7dcaba395f3ed2195b963",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
