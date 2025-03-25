@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "08c36140_0a921cd4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1376883
+      },
+      "writtenOn": "2025-03-25T18:46:37Z",
+      "side": 1,
+      "message": "this issue has already been fixed by `Change-Id: I9a6b9c6442a37fa86f7ed0f7cdd7f6c0bdb7df56` and will soon be CP\u0027d to aosp.",
+      "revId": "d1b9b78e8382486bbebd61195bb28ccf6d858d82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
