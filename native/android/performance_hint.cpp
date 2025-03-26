@@ -707,7 +707,8 @@ int APerformanceHintSession::reportActualWorkDurationInternal(AWorkDuration* wor
         }
         mLastTargetMetTimestamp = now;
     }
-
+    ALOGE("%s: HintSession reportActualWorkDuration call from session %ld ", __FUNCTION__,
+          mSessionConfig->id);
     if (!getFMQ().reportActualWorkDurations(mSessionConfig, mActualWorkDurations.data(),
                                             mActualWorkDurations.size())) {
         ndk::ScopedAStatus ret = mHintSession->reportActualWorkDuration2(mActualWorkDurations);

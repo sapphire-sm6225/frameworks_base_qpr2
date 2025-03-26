@@ -1350,6 +1350,7 @@ public final class HintManagerService extends SystemService {
                     ArrayMap<IBinder, ArraySet<AppHintSession>> tokenMap =
                             mActiveSessions.get(callingUid);
                     if (tokenMap == null) {
+<<<<<<< HEAD
                         tokenMap = new ArrayMap<>(1);
                         mActiveSessions.put(callingUid, tokenMap);
                     }
@@ -1357,6 +1358,17 @@ public final class HintManagerService extends SystemService {
                     if (sessionSet == null) {
                         sessionSet = new ArraySet<>(1);
                         tokenMap.put(token, sessionSet);
+=======
+            if (!isHintSessionSupported()) {
+                throw new UnsupportedOperationException("PowerHintSessions are not supported!");
+            }
+            Slog.d(TAG, "createHintSessionWithConfig from " + Binder.getCallingUid() + " - "
+                    + Binder.getCallingPid() + " - " + mPackageManager.getNameForUid(
+                    Binder.getCallingUid()));
+            java.util.Objects.requireNonNull(token);
+            java.util.Objects.requireNonNull(creationConfig.tids);
+
+>>>>>>> PATCH
                     }
                     sessionSet.add(hs);
                     mUsesFmq = mUsesFmq || hasChannel(callingTgid, callingUid);
@@ -2243,6 +2255,8 @@ public final class HintManagerService extends SystemService {
             synchronized (this) {
                 pw.println(prefix + "SessionPID: " + mPid);
                 pw.println(prefix + "SessionUID: " + mUid);
+                pw.println(prefix + "SessionID: " + mSessionId);
+                pw.println(prefix + "Package: " + mPackageManager.getNameForUid(mUid));
                 pw.println(prefix + "SessionTIDs: " + Arrays.toString(mThreadIds));
                 pw.println(prefix + "SessionTargetDurationNanos: " + mTargetDurationNanos);
                 pw.println(prefix + "SessionAllowedByProcState: " + mUpdateAllowedByProcState);
