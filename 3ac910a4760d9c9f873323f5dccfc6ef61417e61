@@ -16,6 +16,24 @@
       "message": "This modification doesn\u0027t seem to improve debug.\nBecause the log is already easy to find where it is printed. And the information provided by the log is still the same.",
       "revId": "3ac910a4760d9c9f873323f5dccfc6ef61417e61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4408a5c3_b4bf42fc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2025-03-26T08:55:08Z",
+      "side": 1,
+      "message": "I want to fix the incomplete class name problem, and I feel that UAVC will be repeated when TAG_WITH_CLASS_NAME \u003d true. If you think it is unnecessary to modify, I will abondon this modification.\nThanks.",
+      "parentUuid": "3ed23576_4070aa96",
+      "revId": "3ac910a4760d9c9f873323f5dccfc6ef61417e61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
