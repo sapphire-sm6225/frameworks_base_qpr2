@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3ed23576_4070aa96",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2025-03-26T08:42:33Z",
+      "side": 1,
+      "message": "This modification doesn\u0027t seem to improve debug.\nBecause the log is already easy to find where it is printed. And the information provided by the log is still the same.",
+      "revId": "3ac910a4760d9c9f873323f5dccfc6ef61417e61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
