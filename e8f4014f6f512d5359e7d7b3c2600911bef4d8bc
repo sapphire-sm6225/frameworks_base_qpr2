@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b39002de_2f751ee0",
+        "filename": "libs/hwui/pipeline/skia/SkiaVulkanPipeline.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1470474
+      },
+      "writtenOn": "2025-03-26T20:32:53Z",
+      "side": 1,
+      "message": "I think we should pull in VulkanSurface\u0027s pixel snap matrix: https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/libs/hwui/renderthread/VulkanSurface.cpp;l\u003d68;drc\u003d3785475f912c360b93faffd111e89eed47715b80, and call it with an identity transform",
+      "range": {
+        "startLine": 220,
+        "startChar": 3,
+        "endLine": 220,
+        "endChar": 45
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "d9c72a2c_0c71e9d0",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libs/hwui/pipeline/skia/SkiaVulkanPipeline.cpp",
+              "range": {
+                "startLine": 220,
+                "startChar": 0,
+                "endLine": 222,
+                "endChar": 0
+              },
+              "replacement": "    return SkM44::Scale(1.f / 2.f, 1.f / 2.f);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "e8f4014f6f512d5359e7d7b3c2600911bef4d8bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
