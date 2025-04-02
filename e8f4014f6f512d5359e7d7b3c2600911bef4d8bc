@@ -64,6 +64,30 @@
       },
       "revId": "e8f4014f6f512d5359e7d7b3c2600911bef4d8bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68d36597_3eb9d213",
+        "filename": "libs/hwui/pipeline/skia/SkiaVulkanPipeline.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1470474
+      },
+      "writtenOn": "2025-04-02T14:54:53Z",
+      "side": 1,
+      "message": "the window size is only used when there\u0027s a transform, so you could pass in an emprty window or a 1x1 window",
+      "parentUuid": "1e7bc74c_c54aaab0",
+      "range": {
+        "startLine": 220,
+        "startChar": 3,
+        "endLine": 220,
+        "endChar": 45
+      },
+      "revId": "e8f4014f6f512d5359e7d7b3c2600911bef4d8bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
