@@ -88,6 +88,30 @@
       },
       "revId": "e8f4014f6f512d5359e7d7b3c2600911bef4d8bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61b7674b_3a9a0626",
+        "filename": "libs/hwui/pipeline/skia/SkiaVulkanPipeline.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1746367
+      },
+      "writtenOn": "2025-04-03T13:25:53Z",
+      "side": 1,
+      "message": "Thanks! I\u0027ve uploaded new patch, please take a look.",
+      "parentUuid": "68d36597_3eb9d213",
+      "range": {
+        "startLine": 220,
+        "startChar": 3,
+        "endLine": 220,
+        "endChar": 45
+      },
+      "revId": "e8f4014f6f512d5359e7d7b3c2600911bef4d8bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
