@@ -2588,7 +2588,9 @@ class RootWindowContainer extends WindowContainer<DisplayContent>
             if (display.mTransitionController.isShellTransitionsEnabled()
                     && !scheduledSleepTransition
                     // Only care if there are actual sleep tokens.
-                    && displayShouldSleep && !display.mAllSleepTokens.isEmpty()) {
+                    && displayShouldSleep && !display.mAllSleepTokens.isEmpty()
+                    // do not send sleep transition when display is switching
+                    && !display.mDisplayUpdater.isDisplaySwitching()) {
                 scheduledSleepTransition = true;
 
                 if (!mHandler.hasMessages(MSG_SEND_SLEEP_TRANSITION)) {

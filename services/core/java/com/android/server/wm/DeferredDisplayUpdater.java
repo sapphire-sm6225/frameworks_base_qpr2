@@ -346,6 +346,10 @@ class DeferredDisplayUpdater {
         return true;
     }
 
+    boolean isDisplaySwitching() {
+        return mShouldWaitForTransitionWhenScreenOn;
+    }
+
     /**
      * Continues the screen unblocking flow, could be called either on a binder thread as
      * a result of surface transaction completed listener or from {@link WindowManagerService#mH}
