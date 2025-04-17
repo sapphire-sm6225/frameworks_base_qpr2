@@ -103,6 +103,24 @@
       "parentUuid": "3cf364c1_a207c5a6",
       "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ffaf8694_2f8ff3d0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1964941
+      },
+      "writtenOn": "2025-04-17T17:55:43Z",
+      "side": 1,
+      "message": "Hi @sunnygoyal@google.com, it\u0027s been a while, could you explain recommended approach for scrolling lists? Replacing list every time we scroll is a very heavy operation",
+      "parentUuid": "2092aa51_3e471c16",
+      "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
