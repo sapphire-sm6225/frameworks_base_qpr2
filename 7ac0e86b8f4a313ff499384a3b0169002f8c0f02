@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f05dfd1e_1bc0eadf",
+        "filename": "core/java/android/view/WindowManagerGlobal.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2025-04-21T08:01:02Z",
+      "side": 1,
+      "message": "Fix the indent?",
+      "range": {
+        "startLine": 565,
+        "startChar": 0,
+        "endLine": 565,
+        "endChar": 7
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "fff45f08_27bad282",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/view/WindowManagerGlobal.java",
+              "range": {
+                "startLine": 565,
+                "startChar": 0,
+                "endLine": 566,
+                "endChar": 0
+              },
+              "replacement": "        final boolean allViewsRemoved;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "7ac0e86b8f4a313ff499384a3b0169002f8c0f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
