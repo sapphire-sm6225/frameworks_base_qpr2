@@ -34,6 +34,24 @@
       "parentUuid": "7f18cad1_796217cb",
       "revId": "2a555992dcd6ec6f6f4c4d5c56fc1e8e1c1f099a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55113ef4_ab2a8095",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2025-04-21T11:53:29Z",
+      "side": 1,
+      "message": "Helo,Riddle:\n  I have find the reason,it is because the code we added caused the exception. This modification is not necessary. Thank you for your help.",
+      "parentUuid": "fc353242_f8aa1cc2",
+      "revId": "2a555992dcd6ec6f6f4c4d5c56fc1e8e1c1f099a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
