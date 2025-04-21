@@ -40,6 +40,72 @@
       ],
       "revId": "7ac0e86b8f4a313ff499384a3b0169002f8c0f02",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ea148ca_8b5f7507",
+        "filename": "core/java/android/view/WindowManagerGlobal.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2025-04-21T08:13:07Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "f05dfd1e_1bc0eadf",
+      "range": {
+        "startLine": 565,
+        "startChar": 0,
+        "endLine": 565,
+        "endChar": 7
+      },
+      "revId": "7ac0e86b8f4a313ff499384a3b0169002f8c0f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8a8d239_c5a031af",
+        "filename": "core/java/android/view/WindowManagerGlobal.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2025-04-21T08:13:07Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "f05dfd1e_1bc0eadf",
+      "range": {
+        "startLine": 565,
+        "startChar": 0,
+        "endLine": 565,
+        "endChar": 7
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "1f906732_b7d9ac83",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/view/WindowManagerGlobal.java",
+              "range": {
+                "startLine": 565,
+                "startChar": 0,
+                "endLine": 566,
+                "endChar": 0
+              },
+              "replacement": "        final boolean allViewsRemoved;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "7ac0e86b8f4a313ff499384a3b0169002f8c0f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
