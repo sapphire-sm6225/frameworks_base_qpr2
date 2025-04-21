@@ -16,6 +16,24 @@
       "message": "How can this leak? If DisplayPolic#release is called, it means that the DisplayContent#removeImmediately will be called, which calls mPointerEventDispatcher.dispose(). Also there shouldn\u0027t be any references to the DisplayContent and its PointerEventDispatcher if the display is removed.",
       "revId": "2a555992dcd6ec6f6f4c4d5c56fc1e8e1c1f099a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc353242_f8aa1cc2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2025-04-21T09:53:36Z",
+      "side": 1,
+      "message": "we find the PolicyHandler leak in W version,I will submit a Google issue later and add the hprof file. Please help me analyze it.",
+      "parentUuid": "7f18cad1_796217cb",
+      "revId": "2a555992dcd6ec6f6f4c4d5c56fc1e8e1c1f099a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
