@@ -121,6 +121,24 @@
       "parentUuid": "2092aa51_3e471c16",
       "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eed884ff_878033f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1455854
+      },
+      "writtenOn": "2025-04-22T19:58:34Z",
+      "side": 1,
+      "message": "[setRemoteAdapter(viewId, Intent)](https://developer.android.com/reference/android/widget/RemoteViews#setRemoteAdapter(int,%20android.content.Intent)) (which uses the RemoteViewsService) was deprecated in API 35.\n\nThe current implementation of lists in RemoteViews is [`setRemoteAdapter(viewId, RemoteCollectionItems)`](https://developer.android.com/reference/android/widget/RemoteViews#setRemoteAdapter(int,%20android.widget.RemoteViews.RemoteCollectionItems)), and it no longer uses a service to provide list items. Instead, the list items are provided inside of the `RemoteCollectionItems` object.\n\nWhen you update a list with this API, the list adapter inside of the widget host view is [reused](https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/java/android/widget/RemoteViews.java;drc\u003d61197364367c9e404c7da6900658f1b16c42d0da;l\u003d1258) if possible. Even if the adapter must be recreated on the host, it is much cheaper operation than the old way of binding a RemoteViewsService.\n\nI agree with Sunny that using `updateAppWidget` with the full RemoteViews is probably the best option here.",
+      "parentUuid": "ffaf8694_2f8ff3d0",
+      "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
