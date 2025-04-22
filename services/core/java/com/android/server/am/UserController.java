@@ -2285,33 +2285,37 @@ class UserController implements Handler.Callback {
     }
 
     private void dispatchForegroundProfileChanged(@UserIdInt int userId) {
-        final int observerCount = mUserSwitchObservers.beginBroadcast();
-        for (int i = 0; i < observerCount; i++) {
-            try {
-                mUserSwitchObservers.getBroadcastItem(i).onForegroundProfileSwitch(userId);
-            } catch (RemoteException e) {
-                // Ignore
+        synchronized (mUserSwitchObservers) {
+            final int observerCount = mUserSwitchObservers.beginBroadcast();
+            for (int i = 0; i < observerCount; i++) {
+                try {
+                    mUserSwitchObservers.getBroadcastItem(i).onForegroundProfileSwitch(userId);
+                } catch (RemoteException e) {
+                    // Ignore
+                }
             }
+            mUserSwitchObservers.finishBroadcast();
         }
-        mUserSwitchObservers.finishBroadcast();
     }
 
     private void dispatchOnBeforeUserSwitching(@UserIdInt int newUserId) {
         final TimingsTraceAndSlog t = new TimingsTraceAndSlog();
         t.traceBegin("dispatchOnBeforeUserSwitching-" + newUserId);
-        final int observerCount = mUserSwitchObservers.beginBroadcast();
-        for (int i = 0; i < observerCount; i++) {
-            final String name = "#" + i + " " + mUserSwitchObservers.getBroadcastCookie(i);
-            t.traceBegin("onBeforeUserSwitching-" + name);
-            try {
-                mUserSwitchObservers.getBroadcastItem(i).onBeforeUserSwitching(newUserId);
-            } catch (RemoteException e) {
-                // Ignore
-            } finally {
-                t.traceEnd();
+        synchronized (mUserSwitchObservers) {
+            final int observerCount = mUserSwitchObservers.beginBroadcast();
+            for (int i = 0; i < observerCount; i++) {
+                final String name = "#" + i + " " + mUserSwitchObservers.getBroadcastCookie(i);
+                t.traceBegin("onBeforeUserSwitching-" + name);
+                try {
+                    mUserSwitchObservers.getBroadcastItem(i).onBeforeUserSwitching(newUserId);
+                } catch (RemoteException e) {
+                    // Ignore
+                } finally {
+                    t.traceEnd();
+                }
             }
+            mUserSwitchObservers.finishBroadcast();
         }
-        mUserSwitchObservers.finishBroadcast();
         t.traceEnd();
     }
 
@@ -2321,18 +2325,20 @@ class UserController implements Handler.Callback {
         final TimingsTraceAndSlog t = new TimingsTraceAndSlog();
         t.traceBegin("dispatchUserSwitchComplete-" + newUserId);
         mInjector.getWindowManager().setSwitchingUser(false);
-        final int observerCount = mUserSwitchObservers.beginBroadcast();
-        for (int i = 0; i < observerCount; i++) {
-            try {
-                t.traceBegin("onUserSwitchComplete-" + newUserId + " #" + i + " "
-                        + mUserSwitchObservers.getBroadcastCookie(i));
-                mUserSwitchObservers.getBroadcastItem(i).onUserSwitchComplete(newUserId);
-                t.traceEnd();
-            } catch (RemoteException e) {
-                // Ignore
+        synchronized (mUserSwitchObservers) {
+            final int observerCount = mUserSwitchObservers.beginBroadcast();
+            for (int i = 0; i < observerCount; i++) {
+                try {
+                    t.traceBegin("onUserSwitchComplete-" + newUserId + " #" + i + " "
+                            + mUserSwitchObservers.getBroadcastCookie(i));
+                    mUserSwitchObservers.getBroadcastItem(i).onUserSwitchComplete(newUserId);
+                    t.traceEnd();
+                } catch (RemoteException e) {
+                    // Ignore
+                }
             }
+            mUserSwitchObservers.finishBroadcast();
         }
-        mUserSwitchObservers.finishBroadcast();
         t.traceBegin("sendUserSwitchBroadcasts-" + oldUserId + "-" + newUserId);
         sendUserSwitchBroadcasts(oldUserId, newUserId);
         t.traceEnd();
@@ -2357,15 +2363,17 @@ class UserController implements Handler.Callback {
     }
 
     private void dispatchLockedBootComplete(@UserIdInt int userId) {
-        final int observerCount = mUserSwitchObservers.beginBroadcast();
-        for (int i = 0; i < observerCount; i++) {
-            try {
-                mUserSwitchObservers.getBroadcastItem(i).onLockedBootComplete(userId);
-            } catch (RemoteException e) {
-                // Ignore
+        synchronized (mUserSwitchObservers) {
+            final int observerCount = mUserSwitchObservers.beginBroadcast();
+            for (int i = 0; i < observerCount; i++) {
+                try {
+                    mUserSwitchObservers.getBroadcastItem(i).onLockedBootComplete(userId);
+                } catch (RemoteException e) {
+                    // Ignore
+                }
             }
+            mUserSwitchObservers.finishBroadcast();
         }
-        mUserSwitchObservers.finishBroadcast();
     }
 
     /**
@@ -2527,69 +2535,70 @@ class UserController implements Handler.Callback {
         t.traceBegin("dispatchUserSwitch-" + oldUserId + "-to-" + newUserId);
 
         EventLog.writeEvent(EventLogTags.UC_DISPATCH_USER_SWITCH, oldUserId, newUserId);
+        synchronized (mUserSwitchObservers) {
+            final int observerCount = mUserSwitchObservers.beginBroadcast();
+            if (observerCount > 0) {
+                final ArraySet<String> curWaitingUserSwitchCallbacks = new ArraySet<>();
+                synchronized (mLock) {
+                    uss.switching = true;
+                    mCurWaitingUserSwitchCallbacks = curWaitingUserSwitchCallbacks;
+                }
+                final AtomicInteger waitingCallbacksCount = new AtomicInteger(observerCount);
+                final long userSwitchTimeoutMs = getUserSwitchTimeoutMs();
+                final long dispatchStartedTime = SystemClock.elapsedRealtime();
+                for (int i = 0; i < observerCount; i++) {
+                    final long dispatchStartedTimeForObserver = SystemClock.elapsedRealtime();
+                    try {
+                        // Prepend with unique prefix to guarantee that keys are unique
+                        final String name = "#" + i + " " + mUserSwitchObservers.getBroadcastCookie(i);
+                        synchronized (mLock) {
+                            curWaitingUserSwitchCallbacks.add(name);
+                        }
+                        final IRemoteCallback callback = new IRemoteCallback.Stub() {
+                            @Override
+                            public void sendResult(Bundle data) throws RemoteException {
+                                asyncTraceEnd("onUserSwitching-" + name, newUserId);
+                                synchronized (mLock) {
+                                    long delayForObserver = SystemClock.elapsedRealtime()
+                                            - dispatchStartedTimeForObserver;
+                                    if (delayForObserver > LONG_USER_SWITCH_OBSERVER_WARNING_TIME_MS) {
+                                        Slogf.w(TAG, "User switch slowed down by observer " + name
+                                                + ": result took " + delayForObserver
+                                                + " ms to process.");
+                                    }
 
-        final int observerCount = mUserSwitchObservers.beginBroadcast();
-        if (observerCount > 0) {
-            final ArraySet<String> curWaitingUserSwitchCallbacks = new ArraySet<>();
-            synchronized (mLock) {
-                uss.switching = true;
-                mCurWaitingUserSwitchCallbacks = curWaitingUserSwitchCallbacks;
-            }
-            final AtomicInteger waitingCallbacksCount = new AtomicInteger(observerCount);
-            final long userSwitchTimeoutMs = getUserSwitchTimeoutMs();
-            final long dispatchStartedTime = SystemClock.elapsedRealtime();
-            for (int i = 0; i < observerCount; i++) {
-                final long dispatchStartedTimeForObserver = SystemClock.elapsedRealtime();
-                try {
-                    // Prepend with unique prefix to guarantee that keys are unique
-                    final String name = "#" + i + " " + mUserSwitchObservers.getBroadcastCookie(i);
-                    synchronized (mLock) {
-                        curWaitingUserSwitchCallbacks.add(name);
-                    }
-                    final IRemoteCallback callback = new IRemoteCallback.Stub() {
-                        @Override
-                        public void sendResult(Bundle data) throws RemoteException {
-                            asyncTraceEnd("onUserSwitching-" + name, newUserId);
-                            synchronized (mLock) {
-                                long delayForObserver = SystemClock.elapsedRealtime()
-                                        - dispatchStartedTimeForObserver;
-                                if (delayForObserver > LONG_USER_SWITCH_OBSERVER_WARNING_TIME_MS) {
-                                    Slogf.w(TAG, "User switch slowed down by observer " + name
-                                            + ": result took " + delayForObserver
-                                            + " ms to process.");
-                                }
+                                    long totalDelay = SystemClock.elapsedRealtime()
+                                            - dispatchStartedTime;
+                                    if (totalDelay > userSwitchTimeoutMs) {
+                                        Slogf.e(TAG, "User switch timeout: observer " + name
+                                                + "'s result was received " + totalDelay
+                                                + " ms after dispatchUserSwitch.");
+                                    }
 
-                                long totalDelay = SystemClock.elapsedRealtime()
-                                        - dispatchStartedTime;
-                                if (totalDelay > userSwitchTimeoutMs) {
-                                    Slogf.e(TAG, "User switch timeout: observer " + name
-                                            + "'s result was received " + totalDelay
-                                            + " ms after dispatchUserSwitch.");
-                                }
-
-                                curWaitingUserSwitchCallbacks.remove(name);
-                                // Continue switching if all callbacks have been notified and
-                                // user switching session is still valid
-                                if (waitingCallbacksCount.decrementAndGet() == 0
-                                        && (curWaitingUserSwitchCallbacks
-                                        == mCurWaitingUserSwitchCallbacks)) {
-                                    sendContinueUserSwitchLU(uss, oldUserId, newUserId);
+                                    curWaitingUserSwitchCallbacks.remove(name);
+                                    // Continue switching if all callbacks have been notified and
+                                    // user switching session is still valid
+                                    if (waitingCallbacksCount.decrementAndGet() == 0
+                                            && (curWaitingUserSwitchCallbacks
+                                            == mCurWaitingUserSwitchCallbacks)) {
+                                        sendContinueUserSwitchLU(uss, oldUserId, newUserId);
+                                    }
                                 }
                             }
-                        }
-                    };
-                    asyncTraceBegin("onUserSwitching-" + name, newUserId);
-                    mUserSwitchObservers.getBroadcastItem(i).onUserSwitching(newUserId, callback);
-                } catch (RemoteException e) {
-                    // Ignore
+                        };
+                        asyncTraceBegin("onUserSwitching-" + name, newUserId);
+                        mUserSwitchObservers.getBroadcastItem(i).onUserSwitching(newUserId, callback);
+                    } catch (RemoteException e) {
+                        // Ignore
+                    }
+                }
+            } else {
+                synchronized (mLock) {
+                    sendContinueUserSwitchLU(uss, oldUserId, newUserId);
                 }
             }
-        } else {
-            synchronized (mLock) {
-                sendContinueUserSwitchLU(uss, oldUserId, newUserId);
-            }
+            mUserSwitchObservers.finishBroadcast();
         }
-        mUserSwitchObservers.finishBroadcast();
         t.traceEnd(); // end dispatchUserSwitch-
     }
 
