@@ -139,6 +139,24 @@
       "parentUuid": "ffaf8694_2f8ff3d0",
       "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "486f80f5_92375f32",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1964941
+      },
+      "writtenOn": "2025-04-22T20:28:56Z",
+      "side": 1,
+      "message": "Hi, thanks for the answer, I really appreciate it! That makes sense to me. And I\u0027ll have to migrate away from that old API anyway - it crashes my app in 16 betas (b/402677797).\n\nHowever, lists aside, wouldn\u0027t partiallyUpdateAppWidget still somewhat make sense with sized RemoteViews anyway? I\u0027m purely thinking about using it while my process is running anyway, hence the size tracking issues Sunny mentioned wouldn\u0027t really apply.\n\nFor example, with a music player widget that uses sized API, to update ProgressBar every second while music is playing views have to be inflated over and over again every second because I can\u0027t push a partial update. It seems unneccessarily inefficient to me, tbh. And as this patch isn\u0027t specific to lists at all, it would solve that as well. Considering RemoteCompose (love it btw) still seems to be some time away from launching it\u0027d be good to have in my opinion. So I\u0027d appreciate if you could reconsider this patch!",
+      "parentUuid": "eed884ff_878033f7",
+      "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
