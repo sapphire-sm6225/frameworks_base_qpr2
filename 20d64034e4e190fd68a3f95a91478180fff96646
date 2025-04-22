@@ -175,6 +175,24 @@
       "parentUuid": "486f80f5_92375f32",
       "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3aa08b22_d5838910",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1964941
+      },
+      "writtenOn": "2025-04-22T21:02:51Z",
+      "side": 1,
+      "message": "Good to know, thanks. This alleviates my concerns. It\u0027s your call wheter you want to proceed with merging or not. Just one last ask: if you decide to not merge this patch, would you consider updating the javadoc of partiallyUpdateAppWidget to note this limitation? I\u0027ve found more than one internet stranger confused by this. Thanks! ^^",
+      "parentUuid": "827f335a_46cc1a83",
+      "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
