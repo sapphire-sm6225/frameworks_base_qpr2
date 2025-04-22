@@ -157,6 +157,24 @@
       "parentUuid": "eed884ff_878033f7",
       "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "827f335a_46cc1a83",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1455854
+      },
+      "writtenOn": "2025-04-22T20:50:24Z",
+      "side": 1,
+      "message": "One thing to note here is that AppWidgetHostView/RemoteViews will always [attempt](https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/java/android/appwidget/AppWidgetHostView.java;drc\u003d61197364367c9e404c7da6900658f1b16c42d0da;l\u003d590) to [recycle](https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/java/android/widget/RemoteViews.java;drc\u003d61197364367c9e404c7da6900658f1b16c42d0da;l\u003d8329) the view hierarchy if possible, even when you use `updateAppWidget`. This is also the case if you add views to the hierarchy with [addStableView/addView](https://developer.android.com/reference/android/widget/RemoteViews#addStableView(int,%20android.widget.RemoteViews,%20int)).\n\nIn the case you described, it\u0027s very likely that the ProgressBar would not be re-inflated on every update, unless the you change the root layout ID of the RemoteViews from update to update.",
+      "parentUuid": "486f80f5_92375f32",
+      "revId": "20d64034e4e190fd68a3f95a91478180fff96646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
