@@ -1,0 +1,91 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7fccbc3d_b60e9a93",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3008,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2025-04-23T17:54:17Z",
+      "side": 1,
+      "message": "Similar to the other method, can call `e.rethrowFromSystemServer()` instead of defaulting to return `CALL_CONNECTED_INDICATOR_BITMASK_NONE`.",
+      "range": {
+        "startLine": 3008,
+        "startChar": 22,
+        "endLine": 3008,
+        "endChar": 39
+      },
+      "revId": "76bf6a5ffb506108e134e0489d107cde4cb53112",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "233274dc_0d399dba",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3023,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2025-04-23T17:54:17Z",
+      "side": 1,
+      "message": "MODIFY_PHONE_STATE for writing values is preferred.",
+      "range": {
+        "startLine": 3023,
+        "startChar": 53,
+        "endLine": 3023,
+        "endChar": 80
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "2c0a96ba_d8968ad8",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "telecomm/java/android/telecom/TelecomManager.java",
+              "range": {
+                "startLine": 3023,
+                "startChar": 0,
+                "endLine": 3024,
+                "endChar": 0
+              },
+              "replacement": "    @RequiresPermission(allOf \u003d {Manifest.permission.MODIFY_PHONE_STATE},\n"
+            }
+          ]
+        }
+      ],
+      "revId": "76bf6a5ffb506108e134e0489d107cde4cb53112",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8358c8f4_7920e799",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3025,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2025-04-23T17:54:17Z",
+      "side": 1,
+      "message": "A boolean return value shouldn\u0027t be required; the nominal case is just returning true, so we\u0027d only be returning false if there was a RemoteException.\n\nInstead of just absorbing the `RemoteException`, can call `e.rethrowFromSystemServer()` from the catch block.  Realistically it is not expected for there to be errors.\n\nShould be fine to make this a void return.",
+      "range": {
+        "startLine": 3025,
+        "startChar": 11,
+        "endLine": 3025,
+        "endChar": 18
+      },
+      "revId": "76bf6a5ffb506108e134e0489d107cde4cb53112",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
