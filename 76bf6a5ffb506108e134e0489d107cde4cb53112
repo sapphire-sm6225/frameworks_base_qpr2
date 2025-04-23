@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "526b7039_a313f1e7",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3003,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2025-04-23T17:57:22Z",
+      "side": 1,
+      "message": "Can remove \"bitmask\" from the method name.",
+      "range": {
+        "startLine": 3003,
+        "startChar": 46,
+        "endLine": 3003,
+        "endChar": 88
+      },
+      "revId": "76bf6a5ffb506108e134e0489d107cde4cb53112",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7fccbc3d_b60e9a93",
         "filename": "telecomm/java/android/telecom/TelecomManager.java",
         "patchSetId": 1
@@ -83,6 +106,29 @@
         "startChar": 11,
         "endLine": 3025,
         "endChar": 18
+      },
+      "revId": "76bf6a5ffb506108e134e0489d107cde4cb53112",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7346337c_077b38fc",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3025,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2025-04-23T17:57:22Z",
+      "side": 1,
+      "message": "CAn remove \"bitmask\" from the method name.",
+      "range": {
+        "startLine": 3025,
+        "startChar": 19,
+        "endLine": 3025,
+        "endChar": 61
       },
       "revId": "76bf6a5ffb506108e134e0489d107cde4cb53112",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
