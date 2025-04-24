@@ -16,6 +16,23 @@
       "message": "Please can you link a bug with a full description, repro steps \u0026 stack trace of the error you\u0027re seeing so we can understand the problem and proposed solution.",
       "revId": "e448338c403eeed18efd2f195e2d33a57608b65a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a1653240_598eab0a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1643005
+      },
+      "writtenOn": "2025-04-24T09:14:53Z",
+      "side": 1,
+      "message": "Please can you also send this change against the `main` branch instead, as we won\u0027t merge this directly into `android15-qpr-release`",
+      "revId": "e448338c403eeed18efd2f195e2d33a57608b65a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
