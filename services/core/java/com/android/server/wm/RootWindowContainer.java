@@ -2882,6 +2882,7 @@ class RootWindowContainer extends WindowContainer<DisplayContent>
     void removeSleepToken(SleepToken token) {
         if (!mSleepTokens.contains(token.mHashKey)) {
             Slog.d(TAG, "Remove non-exist sleep token: " + token + " from " + Debug.getCallers(6));
+            return;
         }
         mSleepTokens.remove(token.mHashKey);
         final DisplayContent display = getDisplayContent(token.mDisplayId);
