@@ -33,6 +33,42 @@
       "message": "Please can you also send this change against the `main` branch instead, as we won\u0027t merge this directly into `android15-qpr-release`",
       "revId": "e448338c403eeed18efd2f195e2d33a57608b65a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "93a16146_c1591cd6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3507701
+      },
+      "writtenOn": "2025-04-30T23:49:50Z",
+      "side": 1,
+      "message": "@ibaker@google.com this is an old fix and we dont have repro steps or stack trace. It seems this issue shows up as an edge case, unfortunately we dont have all the relevant info regarding this bug anymore.",
+      "parentUuid": "36e57086_0f5b3fd9",
+      "revId": "e448338c403eeed18efd2f195e2d33a57608b65a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a908a27_d4be32df",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3507701
+      },
+      "writtenOn": "2025-04-30T23:49:50Z",
+      "side": 1,
+      "message": "@ibaker@google.com the latest AOSP guidelines mention that aosp-main is now read-only https://source.android.com/docs/setup/about/faqs#changes-aosp and latest-release manifest points to android15-qpr2-release \n https://android.googlesource.com/platform/manifest/+/refs/heads/android-latest-release/default.xml",
+      "parentUuid": "a1653240_598eab0a",
+      "revId": "e448338c403eeed18efd2f195e2d33a57608b65a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
