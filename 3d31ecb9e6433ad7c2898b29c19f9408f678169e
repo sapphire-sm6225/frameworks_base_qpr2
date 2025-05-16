@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4bd069c5_96076b13",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2005120
+      },
+      "writtenOn": "2025-05-16T22:28:58Z",
+      "side": 1,
+      "message": "elaurent@google.com, could you help on reviewing this patch? Thank you in advance!",
+      "revId": "3d31ecb9e6433ad7c2898b29c19f9408f678169e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
