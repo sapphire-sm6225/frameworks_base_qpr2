@@ -41,8 +41,6 @@ import com.android.internal.R;
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.util.ArrayUtils;
 
-import java.lang.ref.WeakReference;
-
 /**
  * Class responsible for toast presentation inside app's process and in system UI.
  *
@@ -89,7 +87,7 @@ public class ToastPresenter {
         return view;
     }
 
-    private final WeakReference<Context> mContext;
+    private final Context mContext;
     private final Resources mResources;
     private final IAccessibilityManager mAccessibilityManagerService;
     private final INotificationManager mNotificationManager;
@@ -101,7 +99,7 @@ public class ToastPresenter {
 
     public ToastPresenter(Context context, IAccessibilityManager accessibilityManager,
             INotificationManager notificationManager, String packageName) {
-        mContext = new WeakReference<>(context);
+        mContext = context.getApplicationContext();
         mResources = context.getResources();
         mNotificationManager = notificationManager;
         mPackageName = packageName;
@@ -272,7 +270,7 @@ public class ToastPresenter {
     public void hide(@Nullable ITransientNotificationCallback callback) {
         checkState(mView != null, "No toast to hide.");
 
-        final WindowManager windowManager = getWindowManager(mView);
+        final WindowManager windowManager = mContext.getSystemService(WindowManager.class);
         if (mView.getParent() != null && windowManager != null) {
             windowManager.removeViewImmediate(mView);
         }
@@ -293,35 +291,19 @@ public class ToastPresenter {
         mToken = null;
     }
 
-    private WindowManager getWindowManager(View view) {
-        Context context = mContext.get();
-        if (context == null && view != null) {
-            context = view.getContext();
-        }
-        if (context != null) {
-            return context.getSystemService(WindowManager.class);
-        }
-        return null;
-    }
-
     /**
      * Sends {@link AccessibilityEvent#TYPE_NOTIFICATION_STATE_CHANGED} event if accessibility is
      * enabled.
      */
     public void trySendAccessibilityEvent(View view, String packageName) {
-        final Context context = mContext.get();
-        if (context == null) {
-            return;
-        }
-
         // We obtain AccessibilityManager manually via its constructor instead of using method
         // AccessibilityManager.getInstance() for 2 reasons:
         //   1. We want to be able to inject IAccessibilityManager in tests to verify behavior.
         //   2. getInstance() caches the instance for the process even if we pass a different
         //      context to it. This is problematic for multi-user because callers can pass a context
         //      created via Context.createContextAsUser().
-        final AccessibilityManager accessibilityManager = new AccessibilityManager(context,
-                    mAccessibilityManagerService, context.getUserId());
+        final AccessibilityManager accessibilityManager = new AccessibilityManager(mContext,
+                    mAccessibilityManagerService, mContext.getUserId());
 
         if (!accessibilityManager.isEnabled()) {
             accessibilityManager.removeClient();
@@ -340,7 +322,7 @@ public class ToastPresenter {
     }
 
     private void addToastView() {
-        final WindowManager windowManager = getWindowManager(mView);
+        final WindowManager windowManager = mContext.getSystemService(WindowManager.class);
         if (windowManager == null) {
             return;
         }
