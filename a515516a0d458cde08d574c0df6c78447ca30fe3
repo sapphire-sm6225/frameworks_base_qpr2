@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e31f2f2_b0850222",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4078603
+      },
+      "writtenOn": "2025-05-17T19:42:18Z",
+      "side": 1,
+      "message": "Hello, I am trying to create my 1st ever patch to AOSP project.\nI am following https://source.android.com/docs/setup/contribute/source-editor.\nPlease guide me.\nThank you.\nHave a great day to all.",
+      "revId": "a515516a0d458cde08d574c0df6c78447ca30fe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
