@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c02e3b5f_c54945b7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2025-05-19T15:40:02Z",
+      "side": 1,
+      "message": "This is looking good; minor comment.",
+      "revId": "59bb9b2c13251ddad194a572ec2fa4df1619ec2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "300f3272_b9c5ffc5",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3024,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2025-05-19T15:40:02Z",
+      "side": 1,
+      "message": "Looking at the `CallsManager` implementation this is only going to return `false` if the caller provides an invalid preference.  I would recommend making the method `void` in return type and throwing `IllegalArgumentException` when the return value from the service is `false`.  You can add `@throws` to the javadoc to indicate to the caller that it can throw `IllegalArgumentException` in that case.",
+      "range": {
+        "startLine": 3024,
+        "startChar": 11,
+        "endLine": 3024,
+        "endChar": 18
+      },
+      "revId": "59bb9b2c13251ddad194a572ec2fa4df1619ec2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
