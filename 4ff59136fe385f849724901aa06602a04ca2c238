@@ -50,6 +50,57 @@
       "message": "@mwachens@google.com @sudheersai@google.com can I please get a 2nd +2 review? Thanks.",
       "revId": "4ff59136fe385f849724901aa06602a04ca2c238",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3703763_827d41ff",
+        "filename": "services/core/java/com/android/server/am/ActiveServices.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5624,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2025-05-19T16:50:46Z",
+      "side": 1,
+      "message": "Do we need to invoke `r.resetRestartCounter()` or call `clearRestartingIfNeededLocked(r)` after removing it from `mRestartingServices`. @varunshah@google.com Do you know?",
+      "range": {
+        "startLine": 5624,
+        "startChar": 12,
+        "endLine": 5624,
+        "endChar": 42
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "e9269c69_7653a48f",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/am/ActiveServices.java",
+              "range": {
+                "startLine": 5625,
+                "startChar": 0,
+                "endLine": 5625,
+                "endChar": 0
+              },
+              "replacement": "            clearRestartingIfNeededLocked(r);\n"
+            },
+            {
+              "path": "services/core/java/com/android/server/am/ActiveServices.java",
+              "range": {
+                "startLine": 6521,
+                "startChar": 0,
+                "endLine": 6521,
+                "endChar": 0
+              },
+              "replacement": "        r.resetRestartCounter();\n"
+            }
+          ]
+        }
+      ],
+      "revId": "4ff59136fe385f849724901aa06602a04ca2c238",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
