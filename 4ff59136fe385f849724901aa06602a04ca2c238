@@ -125,6 +125,30 @@
       },
       "revId": "4ff59136fe385f849724901aa06602a04ca2c238",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c99990f_d50822d4",
+        "filename": "services/core/java/com/android/server/am/ActiveServices.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5624,
+      "author": {
+        "id": 3524514
+      },
+      "writtenOn": "2025-05-19T18:05:01Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "69524c1d_7e9d8d54",
+      "range": {
+        "startLine": 5624,
+        "startChar": 12,
+        "endLine": 5624,
+        "endChar": 42
+      },
+      "revId": "4ff59136fe385f849724901aa06602a04ca2c238",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
