@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "26eeb243_52dbcdbd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1367099
+      },
+      "writtenOn": "2025-05-19T05:44:00Z",
+      "side": 1,
+      "message": "Please refine the commit message here.\n\nUse a brief first line as a title to describe what is the patch, you can do something like \"Fix calculation inconsistency in overlap handling\". The key is to describe the function of the patch.\n\nThen use the following lines (leave 2nd line blank) to describe what is the problem, what is your fix, and why this is necessary.\n\nThe fix itself is clear, though it would be really helpful to help other engineers understand what this patch is doing without actually reading the code.\n\nPlease try to add a description of a symptom caused by this bug, and state that your patch will fix the issue.\n\nThank you for contributing to this and it is a great start!",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 140
+      },
+      "revId": "a515516a0d458cde08d574c0df6c78447ca30fe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "9e31f2f2_b0850222",
