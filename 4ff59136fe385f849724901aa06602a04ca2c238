@@ -101,6 +101,30 @@
       ],
       "revId": "4ff59136fe385f849724901aa06602a04ca2c238",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69524c1d_7e9d8d54",
+        "filename": "services/core/java/com/android/server/am/ActiveServices.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 5624,
+      "author": {
+        "id": 1376883
+      },
+      "writtenOn": "2025-05-19T18:00:18Z",
+      "side": 1,
+      "message": "good catch, a call to `clearRestartingIfNeededLocked` should be sufficient.",
+      "parentUuid": "b3703763_827d41ff",
+      "range": {
+        "startLine": 5624,
+        "startChar": 12,
+        "endLine": 5624,
+        "endChar": 42
+      },
+      "revId": "4ff59136fe385f849724901aa06602a04ca2c238",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
