@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "691864ae_31200fe3",
+        "filename": "services/core/java/com/android/server/am/ActiveServices.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5625,
+      "author": {
+        "id": 1101746
+      },
+      "writtenOn": "2025-05-20T00:22:26Z",
+      "side": 1,
+      "message": "```\nif (mRestartingServices.remove(r)) {\n    clearRestartingIfNeededLocked(r);\n}\n```",
+      "range": {
+        "startLine": 5624,
+        "startChar": 12,
+        "endLine": 5625,
+        "endChar": 45
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "96614efc_8bb250ad",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/am/ActiveServices.java",
+              "range": {
+                "startLine": 5624,
+                "startChar": 0,
+                "endLine": 5626,
+                "endChar": 0
+              },
+              "replacement": "            if (mRestartingServices.remove(r)) {\n                clearRestartingIfNeededLocked(r);\n            }\n"
+            },
+            {
+              "path": "services/core/java/com/android/server/am/ActiveServices.java",
+              "range": {
+                "startLine": 5767,
+                "startChar": 0,
+                "endLine": 5768,
+                "endChar": 0
+              },
+              "replacement": "        // restarting state. Remove it from mRestartingServices if it\u0027s there.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "e2f740a0f883ebe028eb338ab719ab3025b4c160",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
