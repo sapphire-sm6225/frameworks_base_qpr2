@@ -50,6 +50,54 @@
       ],
       "revId": "e2f740a0f883ebe028eb338ab719ab3025b4c160",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "901474f3_5d077d54",
+        "filename": "services/core/java/com/android/server/am/ActiveServices.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5625,
+      "author": {
+        "id": 3524514
+      },
+      "writtenOn": "2025-05-20T12:35:36Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "691864ae_31200fe3",
+      "range": {
+        "startLine": 5624,
+        "startChar": 12,
+        "endLine": 5625,
+        "endChar": 45
+      },
+      "revId": "e2f740a0f883ebe028eb338ab719ab3025b4c160",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a15d999_aafc80ab",
+        "filename": "services/core/java/com/android/server/am/ActiveServices.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5625,
+      "author": {
+        "id": 3524514
+      },
+      "writtenOn": "2025-05-20T12:35:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "691864ae_31200fe3",
+      "range": {
+        "startLine": 5624,
+        "startChar": 12,
+        "endLine": 5625,
+        "endChar": 45
+      },
+      "revId": "e2f740a0f883ebe028eb338ab719ab3025b4c160",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
