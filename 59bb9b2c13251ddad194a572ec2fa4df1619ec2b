@@ -39,6 +39,30 @@
       },
       "revId": "59bb9b2c13251ddad194a572ec2fa4df1619ec2b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "106a6160_a79f36e1",
+        "filename": "telecomm/java/android/telecom/TelecomManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3024,
+      "author": {
+        "id": 1301463
+      },
+      "writtenOn": "2025-05-20T01:11:38Z",
+      "side": 1,
+      "message": "sure, Thanks for your suggestion, will follow it",
+      "parentUuid": "300f3272_b9c5ffc5",
+      "range": {
+        "startLine": 3024,
+        "startChar": 11,
+        "endLine": 3024,
+        "endChar": 18
+      },
+      "revId": "59bb9b2c13251ddad194a572ec2fa4df1619ec2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
