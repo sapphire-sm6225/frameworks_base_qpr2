@@ -239,6 +239,7 @@ public final class MessageQueue {
     }
 
     /*
+<<<<<<< HEAD
      * Tracks the number of queued and cancelled messages in our stack.
      *
      * On item cancellation, determine whether to wake next() to flush tombstoned messages.
@@ -278,6 +279,106 @@ public final class MessageQueue {
             return ((long) queued << Integer.SIZE) | (long) cancelled;
         }
 
+=======
+    }
+
+    // Use MSB to indicate quitting state. Lower 63 bits hold ref count.
+    private static final long QUITTING_MASK = 1L << 63;
+
+    /**
+     * Increment the mPtr ref count.
+     *
+     * If this method returns true then the caller may use mPtr until they call
+     * {@link #decrementMptrRefs()}.
+     * If this method returns false then the caller must not use mPtr, and must
+     * instead assume that the MessageQueue is quitting or has already quit and
+     * act accordingly.
+     */
+    private boolean incrementMptrRefs() {
+        while (true) {
+            final long oldVal = mQuittingRefCountValue;
+            if ((oldVal & QUITTING_MASK) != 0) {
+                // If we're quitting then we're not allowed to increment the ref count.
+                return false;
+            }
+            if (sQuittingRefCount.compareAndSet(this, oldVal, oldVal + 1)) {
+                // Successfully incremented the ref count without quitting.
+                return true;
+            }
+        }
+    }
+
+    /**
+     * Decrement the mPtr ref count.
+     *
+     * Call after {@link #incrementMptrRefs()} to release the ref on mPtr.
+     */
+    private void decrementMptrRefs() {
+        long oldVal = (long)sQuittingRefCount.getAndAdd(this, -1);
+        // If quitting and we were the last ref, wake up looper thread
+        if (oldVal - 1 == QUITTING_MASK) {
+            LockSupport.unpark(mLooperThread);
+        }
+    }
+
+    private boolean incrementMptrRefsAndSetQuitting() {
+        while (true) {
+            final long oldVal = mQuittingRefCountValue;
+            if ((oldVal & QUITTING_MASK) != 0) {
+                // If we're quitting then we're not allowed to increment the ref count.
+                return false;
+            }
+<<<<<<< HEAD
+            if (sQuittingRefCount.compareAndSet(this, oldVal, (oldVal + 1) | QUITTING_MASK)) {
+                // Successfully incremented the ref count and set quitting.
+                return true;
+            }
+        }
+    }
+
+=======
+        }
+        boolean wasInterrupted = false;
+        try {
+                while ((mQuittingRefCountValue & ~QUITTING_MASK) != 0) {
+                LockSupport.park();
+                wasInterrupted |= Thread.interrupted();
+            }
+>>>>>>> PATCH
+    /**
+     * Wake the looper thread.
+     *
+     * {@link #nativeWake(long)} may be called directly only by the looper thread.
+     * Otherwise, call this method to ensure safe access to mPtr.
+     */
+    private void concurrentWake() {
+        if (incrementMptrRefs()) {
+            try {
+                nativeWake(mPtr);
+            } finally {
+                decrementMptrRefs();
+            }
+        }
+    }
+
+    private void setFileDescriptorEvents(int fdNum, int events) {
+        if (incrementMptrRefs()) {
+            try {
+                nativeSetFileDescriptorEvents(mPtr, fdNum, events);
+            } finally {
+                decrementMptrRefs();
+            }
+        }
+    }
+
+    private boolean getQuitting() {
+        return (mQuittingRefCountValue & QUITTING_MASK) != 0;
+    }
+
+    // Must only be called from looper thread
+    private boolean checkQuittingAndWaitForRefsToDrop() {
+        if (!getQuitting()) {
+>>>>>>> PATCH
         public void incrementQueued() {
             while (true) {
                 long oldVal = mCountsValue;
@@ -323,6 +424,7 @@ public final class MessageQueue {
     }
 
     private final MessageCounts mMessageCounts = new MessageCounts();
+    private final Thread mLooperThread;
 
     private final Object mIdleHandlersLock = new Object();
     @GuardedBy("mIdleHandlersLock")
@@ -365,6 +467,7 @@ public final class MessageQueue {
     MessageQueue(boolean quitAllowed) {
         mQuitAllowed = quitAllowed;
         mPtr = nativeInit();
+        mLooperThread = Thread.currentThread();
     }
 
     @android.ravenwood.annotation.RavenwoodReplace
@@ -506,6 +609,7 @@ public final class MessageQueue {
      *
      * @return True if the looper is currently polling for events.
      * @hide
+<<<<<<< HEAD
      */
     public boolean isPolling() {
         // If the loop is quitting then it must not be idling.
@@ -520,6 +624,22 @@ public final class MessageQueue {
         } else {
             mPriorityQueue.add(msgNode);
         }
+=======
+     */
+    public boolean isPolling() {
+        // If the loop is quitting then it must not be idling.
+        if (incrementMptrRefs()) {
+            try {
+                return nativeIsPolling(mPtr);
+            } finally {
+                decrementMptrRefs();
+            }
+        }
+        return false;
+    }
+
+    /* Helper to choose the correct queue to insert into. */
+>>>>>>> PATCH
     }
 
     private boolean removeFromPriorityQueue(MessageNode msgNode) {
@@ -716,7 +836,11 @@ public final class MessageQueue {
              */
             StateNode nextOp = sStackStateActive;
             if (found == null) {
-                if (next == null) {
+                if (getQuitting()) {
+                    mNextPollTimeoutMillis = 0;
+                    // State change will be Active->Active, so can immediately return here.
+                    return null;
+                } else if (next == null) {
                     /* No message to deliver, sleep indefinitely */
                     mNextPollTimeoutMillis = -1;
                     nextOp = sStackStateParked;
@@ -846,6 +970,7 @@ public final class MessageQueue {
         if (!mQuitAllowed) {
             throw new IllegalStateException("Main thread not allowed to quit.");
         }
+<<<<<<< HEAD
         synchronized (mIdleHandlersLock) {
             if (sQuitting.compareAndSet(this, false, true)) {
                 if (safe) {
@@ -868,6 +993,28 @@ public final class MessageQueue {
         if (msg.isInUse()) {
             throw new IllegalStateException(msg + " This message is already in use.");
         }
+=======
+            throw new IllegalStateException("Main thread not allowed to quit.");
+        }
+
+        if (!incrementMptrRefsAndSetQuitting()) {
+            return;
+        }
+        try {
+            if (safe) {
+                removeAllFutureMessages();
+            } else {
+                removeAllMessages();
+            }
+
+            // We can assume mPtr != 0 while we hold a ref on our quitting state
+            nativeWake(mPtr);
+        } finally {
+            decrementMptrRefs();
+        }
+    }
+
+>>>>>>> PATCH
 
         return enqueueMessageUnchecked(msg, when);
     }
@@ -957,7 +1104,7 @@ public final class MessageQueue {
             if (sState.compareAndSet(this, old, node)) {
                 if (inactive) {
                     if (wakeNeeded) {
-                        nativeWake(mPtr);
+                        concurrentWake();
                     } else {
                         mMessageCounts.incrementQueued();
                     }
@@ -1058,7 +1205,7 @@ public final class MessageQueue {
             Message m = first.mMessage;
             if (m.target == null && m.arg1 == token) {
                 /* Wake up next() in case it was sleeping on this barrier. */
-                nativeWake(mPtr);
+                concurrentWake();
             }
         } else if (!removed) {
             throw new IllegalStateException("The specified message queue synchronization "
@@ -1202,7 +1349,7 @@ public final class MessageQueue {
                     if (p.removeFromStack()) {
                         p.mMessage.recycleUnchecked();
                         if (mMessageCounts.incrementCancelled()) {
-                            nativeWake(mPtr);
+                            concurrentWake();
                         }
                     }
                 } else {
@@ -1641,11 +1788,11 @@ public final class MessageQueue {
                 record.mEvents = events;
                 record.mSeq += 1;
             }
-            nativeSetFileDescriptorEvents(mPtr, fdNum, events);
+            setFileDescriptorEvents(fdNum, events);
         } else if (record != null) {
             record.mEvents = 0;
             mFileDescriptorRecords.removeAt(index);
-            nativeSetFileDescriptorEvents(mPtr, fdNum, 0);
+            setFileDescriptorEvents(fdNum, 0);
         }
     }
 
