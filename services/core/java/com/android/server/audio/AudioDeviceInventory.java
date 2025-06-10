@@ -800,12 +800,14 @@ public class AudioDeviceInventory {
             List<DeviceInfo> failedReconnectionDeviceList = new ArrayList<>(/*initialCapacity*/ 0);
             //TODO iterate on mApmConnectedDevices instead once it handles all device types
             for (DeviceInfo di : mConnectedDevices.values()) {
-                res = mAudioSystem.setDeviceConnectionState(new AudioDeviceAttributes(
-                        di.mDeviceType,
-                        di.mDeviceAddress,
-                        di.mDeviceName),
-                        AudioSystem.DEVICE_STATE_AVAILABLE,
-                        di.mDeviceCodecFormat);
+                AudioDeviceAttributes ada = new AudioDeviceAttributes(
+                        AudioManager.isInputDevice(di.mDeviceType) ?
+                        AudioDeviceAttributes.ROLE_INPUT : AudioDeviceAttributes.ROLE_OUTPUT,
+                        AudioDeviceInfo.convertInternalDeviceToDeviceType(di.mDeviceType),
+                        di.mDeviceAddress, di.mDeviceName, di.mAudioProfiles,
+                        di.mAudioDescriptors);
+                res = mAudioSystem.setDeviceConnectionState(ada, AudioSystem.DEVICE_STATE_AVAILABLE,
+                    di.mDeviceCodecFormat);
                 if (asDeviceConnectionFailure() && res != AudioSystem.AUDIO_STATUS_OK) {
                     failedReconnectionDeviceList.add(di);
                 }
