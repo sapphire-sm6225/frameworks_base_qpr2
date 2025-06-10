@@ -245,6 +245,11 @@ public class SoundTriggerHalEnforcer implements ISoundTriggerHal {
         mUnderlying.detach();
     }
 
+    @Override
+    public void removeModelFromLoadedList(int modelHandle) {
+        mUnderlying.removeModelFromLoadedList(modelHandle);
+    }
+
     private class ModelCallbackEnforcer implements ModelCallback {
         private final ModelCallback mUnderlying;
 

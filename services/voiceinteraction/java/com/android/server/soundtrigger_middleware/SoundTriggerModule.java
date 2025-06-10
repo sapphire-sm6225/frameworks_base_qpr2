@@ -547,6 +547,8 @@ class SoundTriggerModule implements IBinder.DeathRecipient, ISoundTriggerHal.Glo
                     callback = mCallback;
                 }
 
+                mHalService.removeModelFromLoadedList(mHandle);
+
                 // The callback must be invoked outside of the lock.
                 try {
                     if (callback != null) {

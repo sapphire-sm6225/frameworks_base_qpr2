@@ -169,6 +169,13 @@ interface ISoundTriggerHal {
     void detach();
 
     /**
+    * Remove model from SoudTrigger service loaded models list
+    *
+    * @param modelHandle the handle of the sound model.
+    */
+    void removeModelFromLoadedList(int modelHandle);
+
+    /**
      * Callback interface for model-related events.
      */
     interface ModelCallback {

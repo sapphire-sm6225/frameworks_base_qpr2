@@ -293,6 +293,11 @@ public class SoundTriggerHalConcurrentCaptureHandler implements ISoundTriggerHal
         mDelegate.clientDetached(binder);
     }
 
+    @Override
+    public void removeModelFromLoadedList(int modelHandle) {
+        mDelegate.removeModelFromLoadedList(modelHandle);
+    }
+
     /**
      * This is a thread for asynchronous delivery of callback events, having the following features:
      * <ul>

@@ -189,6 +189,16 @@ public class SoundTriggerDuplicateModelHandler implements ISoundTriggerHal {
         mDelegate.clientDetached(binder);
     }
 
+    @Override
+    public void removeModelFromLoadedList(int modelHandle) {
+        for (int i = 0; i < mModelList.size(); i++) {
+            if (mModelList.get(i).getModelId() == modelHandle) {
+                var modelData = mModelList.remove(i);
+                return;
+            }
+        }
+    }
+
     /**
      * Helper for handling duplicate model. If there is a load attempt for a model with a UUID which
      * is already loaded: 1) Reject with {@link Status.RESOURCE_CONTENTION} 2) Mark the already

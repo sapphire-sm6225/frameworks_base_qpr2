@@ -175,4 +175,9 @@ public class SoundTriggerHalMaxModelLimiter implements ISoundTriggerHal {
     public void clientDetached(IBinder binder) {
         mDelegate.clientDetached(binder);
     }
+
+    @Override
+    public void removeModelFromLoadedList(int modelHandle) {
+        mDelegate.removeModelFromLoadedList(modelHandle);
+    }
 }

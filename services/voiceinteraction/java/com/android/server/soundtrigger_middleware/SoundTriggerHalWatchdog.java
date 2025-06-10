@@ -164,6 +164,11 @@ public class SoundTriggerHalWatchdog implements ISoundTriggerHal {
         mTimer.quit();
     }
 
+    @Override
+    public void removeModelFromLoadedList(int modelHandle) {
+        mUnderlying.removeModelFromLoadedList(modelHandle);
+    }
+
     private class Watchdog implements AutoCloseable {
         private final @NonNull UptimeTimer.Task mTask;
         // This exception is used merely for capturing a stack trace at the time of creation.

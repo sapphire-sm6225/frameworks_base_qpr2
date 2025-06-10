@@ -210,6 +210,11 @@ public class SoundTriggerHw3Compat implements ISoundTriggerHal {
         // No-op.
     }
 
+    @Override
+    public void removeModelFromLoadedList(int modelHandle) {
+        // No-op.
+    }
+
     private static class GlobalCallbackAdaper extends ISoundTriggerHwGlobalCallback.Stub {
         private final @NonNull GlobalCallback mDelegate;
 
