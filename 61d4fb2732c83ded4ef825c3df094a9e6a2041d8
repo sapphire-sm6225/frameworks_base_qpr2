@@ -33,6 +33,24 @@
       "message": "It looks good to me! Could you please elaborate if it fixes a real issue, or just an perf improvement?",
       "revId": "61d4fb2732c83ded4ef825c3df094a9e6a2041d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb7424ae_adfd0dd7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3869110
+      },
+      "writtenOn": "2025-06-19T07:30:31Z",
+      "side": 1,
+      "message": "I think it\u0027s improving performance, reducing mGlobalLock contention, and reducing system_server input anr.",
+      "parentUuid": "6dd3f496_885448ef",
+      "revId": "61d4fb2732c83ded4ef825c3df094a9e6a2041d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
