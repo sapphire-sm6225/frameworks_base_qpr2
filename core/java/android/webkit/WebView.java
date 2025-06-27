@@ -448,6 +448,18 @@ public class WebView extends AbsoluteLayout
     }
 
     /**
+     * Specifies platform specific selection menu modification client.
+     *
+     * @param PlatformSelectionActionMenuClient {@code true} client which provides selection menu
+     *     modification implementation
+     */
+    @FlaggedApi(android.webkit.Flags.FLAG_SET_PLATFORM_SELECTION_MENU_CLIENT)
+    public void setPlatformSelectionActionMenuClient(
+        @NonNull PlatformSelectionActionMenuClient platformSelectionActionMenuClient) {
+        mProvider.setPlatformSelectionActionMenuClient(platformSelectionActionMenuClient);
+    }
+
+    /**
      * Specifies whether the horizontal scrollbar has overlay style.
      *
      * @deprecated This method has no effect.
