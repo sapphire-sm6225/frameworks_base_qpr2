@@ -26189,6 +26189,13 @@ public class View implements Drawable.Callback, KeyEvent.Callback,
      * @param highlight the highlight drawable, or {@code null} if it's no longer needed.
      */
     private void setDefaultFocusHighlight(Drawable highlight) {
+        if (mDefaultFocusHighlight != null) {
+            if (isAttachedToWindow()) {
+                mDefaultFocusHighlight.setVisible(false, false);
+            }
+            mDefaultFocusHighlight.setCallback(null);
+            unscheduleDrawable(mDefaultFocusHighlight);
+        }
         mDefaultFocusHighlight = highlight;
         mDefaultFocusHighlightSizeChanged = true;
         if (highlight != null) {
