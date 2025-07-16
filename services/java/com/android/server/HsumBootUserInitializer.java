@@ -17,8 +17,11 @@ package com.android.server;
 
 import android.annotation.Nullable;
 import android.annotation.UserIdInt;
+import android.content.ComponentName;
 import android.content.ContentResolver;
+import android.content.Intent;
 import android.content.pm.PackageManager;
+import android.content.pm.ResolveInfo;
 import android.content.pm.UserInfo;
 import android.database.ContentObserver;
 import android.os.Handler;
@@ -32,6 +35,8 @@ import com.android.server.pm.PackageManagerService;
 import com.android.server.pm.UserManagerInternal;
 import com.android.server.utils.Slogf;
 import com.android.server.utils.TimingsTraceAndSlog;
+
+import java.util.List;
 
 /**
  * Class responsible for booting the device in the proper user on headless system user mode.
@@ -57,6 +62,8 @@ final class HsumBootUserInitializer {
                         Settings.Secure.putInt(mContentResolver,
                                 Settings.Secure.USER_SETUP_COMPLETE, 1);
                         mContentResolver.unregisterContentObserver(mDeviceProvisionedObserver);
+
+                        disableSetupWizardIfApplicable();
                     }
                 }
             };
@@ -168,6 +175,45 @@ final class HsumBootUserInitializer {
         } catch (Exception e) {
             Slogf.wtf(TAG, "DEVICE_PROVISIONED setting not found.", e);
             return false;
+        }
+    }
+
+    private void disableSetupWizardIfApplicable() {
+        final String setupWizardPackageName = mPms.getSetupWizardPackageNameImpl(
+                mPms.snapshotComputer());
+
+        if (setupWizardPackageName == null) {
+            Slogf.d(TAG, "Setup Wizard package name not found.");
+            return;
+        }
+
+        ComponentName setupWizardHomeComponent = null;
+        Intent homeIntent = new Intent(Intent.ACTION_MAIN);
+        homeIntent.addCategory(Intent.CATEGORY_HOME);
+        homeIntent.setPackage(setupWizardPackageName);
+
+        List<ResolveInfo> homeActivities = mPms.queryIntentActivitiesInternal(
+                mPms.snapshotComputer(), homeIntent, null,
+                PackageManager.MATCH_SYSTEM_ONLY | PackageManager.MATCH_DIRECT_BOOT_AWARE | PackageManager.MATCH_DIRECT_BOOT_UNAWARE,
+                UserHandle.USER_SYSTEM);
+
+        if (!homeActivities.isEmpty()) {
+            setupWizardHomeComponent = homeActivities.get(0).getComponentInfo().getComponentName();
+        } else {
+            Slogf.d(TAG, "No home activity found for Setup Wizard package: " + setupWizardPackageName);
+        }
+
+        if (setupWizardHomeComponent != null) {
+            final int flags = PackageManager.DONT_KILL_APP;
+            final int userId = UserHandle.USER_SYSTEM;
+            final String callingPackage = PackageManagerService.PLATFORM_PACKAGE_NAME;
+
+            Slogf.i(TAG, "Disabling Setup Wizard component: " + setupWizardHomeComponent);
+            mPms.setComponentEnabledSetting(setupWizardHomeComponent,
+                    PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
+                    flags,
+                    userId,
+                    callingPackage);
         }
     }
 
