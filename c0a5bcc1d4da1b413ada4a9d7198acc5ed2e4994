@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f26705d8_4a8e28bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1643016
+      },
+      "writtenOn": "2025-07-18T09:56:46Z",
+      "side": 1,
+      "message": "We are not accepting new feature work on MediaPlayer at the moment as we advise all developers to use ExoPlayer instead. That means we won\u0027t merge this change I\u0027m afraid.",
+      "revId": "c0a5bcc1d4da1b413ada4a9d7198acc5ed2e4994",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
