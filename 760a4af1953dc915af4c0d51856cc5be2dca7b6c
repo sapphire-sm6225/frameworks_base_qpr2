@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3381c1d2_307d90ef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1883287
+      },
+      "writtenOn": "2025-07-23T21:17:28Z",
+      "side": 1,
+      "message": "Hi, Evan! Could you review flag only update? Thank you!",
+      "revId": "760a4af1953dc915af4c0d51856cc5be2dca7b6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
