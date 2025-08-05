@@ -155,6 +155,10 @@ public class DefaultSurfaceAnimator {
             final Transformation transformation = mTransformation;
             final SurfaceControl.Transaction t = mTransaction;
             final SurfaceControl leash = mLeash;
+            if (leash == null || !leash.isValid()) {
+                Slog.e(TAG, "Surface " + leash + " is inValid");
+                return;
+            }
             transformation.clear();
             mAnim.getTransformation(currentPlayTime, transformation);
             if (mPosition != null) {
