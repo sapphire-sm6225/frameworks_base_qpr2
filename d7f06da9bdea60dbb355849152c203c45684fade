@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d63f675b_3d3fe95b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1809300
+      },
+      "writtenOn": "2025-08-20T15:50:11Z",
+      "side": 1,
+      "message": "Thanks for bringing this to our attention! We already had a similar fix for the Sharesheet/Chooser project (in the IntentResolver module), so I ported that existing fix back to Resolver (in frameworks) instead. The fix should go out in the next release.",
+      "revId": "d7f06da9bdea60dbb355849152c203c45684fade",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
