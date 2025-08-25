@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6606a783_8403a1cb",
+        "filename": "services/core/java/com/android/server/BootReceiver.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 577,
+      "author": {
+        "id": 1165189
+      },
+      "writtenOn": "2025-08-25T16:26:04Z",
+      "side": 1,
+      "message": "`ProtoOutputStream` doesn\u0027t throw IOException for flush() or write(). I think it\u0027s better to replace IOException with RuntimeException at line 574.",
+      "range": {
+        "startLine": 574,
+        "startChar": 0,
+        "endLine": 577,
+        "endChar": 93
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "21fc01eb_ce55a7fe",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/BootReceiver.java",
+              "range": {
+                "startLine": 574,
+                "startChar": 0,
+                "endLine": 576,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "e1e754f85a96ffa7f11fac0acc2978a1dcce0497",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
