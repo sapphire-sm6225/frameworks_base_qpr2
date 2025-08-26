@@ -16,6 +16,23 @@
       "message": "Thanks for checking.",
       "revId": "2535c11584d83aa58e0b12daa486751162448f62",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "064f2437_0e5aacff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1898965
+      },
+      "writtenOn": "2025-08-26T16:27:31Z",
+      "side": 1,
+      "message": "Please add a comment to the code explaining why RuntimeException is being caught here.",
+      "revId": "2535c11584d83aa58e0b12daa486751162448f62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
