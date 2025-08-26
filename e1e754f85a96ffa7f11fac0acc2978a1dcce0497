@@ -40,6 +40,30 @@
       ],
       "revId": "e1e754f85a96ffa7f11fac0acc2978a1dcce0497",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d20ebe65_690a46f8",
+        "filename": "services/core/java/com/android/server/BootReceiver.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 577,
+      "author": {
+        "id": 4096784
+      },
+      "writtenOn": "2025-08-26T01:24:00Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "6606a783_8403a1cb",
+      "range": {
+        "startLine": 574,
+        "startChar": 0,
+        "endLine": 577,
+        "endChar": 93
+      },
+      "revId": "e1e754f85a96ffa7f11fac0acc2978a1dcce0497",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
