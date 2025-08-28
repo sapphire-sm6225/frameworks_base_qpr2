@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c336e3c5_b130ea89",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2015495
+      },
+      "writtenOn": "2025-08-28T12:51:40Z",
+      "side": 1,
+      "message": "Hi, Google team, please help review the change, thanks!",
+      "revId": "6592017d2d38302a0e7125976569e566a9efb39c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
