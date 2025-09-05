@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "238951d4_d98e7fc2",
+        "filename": "media/java/android/media/tv/extension/scan/ILcnConflict.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 4316400
+      },
+      "writtenOn": "2025-09-05T06:11:26Z",
+      "side": 1,
+      "message": "the bundle of lcn conflict group contains a list of lcn conflict information for each conflict lcn. It is a list of {lcn, service name}. So it must contain lcn and  service name.",
+      "revId": "ed5d5f0f673fd5f62d7e71203b1fe6136497e3e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "457b37a2_4f3143d9",
+        "filename": "media/java/android/media/tv/extension/scan/ILcnConflict.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 4316400
+      },
+      "writtenOn": "2025-09-05T06:11:26Z",
+      "side": 1,
+      "message": "the bundle of lcnConflictSettings is user selected lcn conflict results. It is a list of user selected result of each conflict {lcn, id}. The id is index of user selected service for each conflict lcn. So the bundle must contain lcn and id.",
+      "revId": "ed5d5f0f673fd5f62d7e71203b1fe6136497e3e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
