@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "cd270331_f28a6e77",
+        "filename": "media/java/android/media/tv/extension/scan/IHDPlusInfo.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 4315596
+      },
+      "writtenOn": "2025-09-08T07:12:34Z",
+      "side": 1,
+      "message": "Here should be onScanCompleted()",
+      "range": {
+        "startLine": 24,
+        "startChar": 21,
+        "endLine": 24,
+        "endChar": 35
+      },
+      "revId": "ed5d5f0f673fd5f62d7e71203b1fe6136497e3e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "238951d4_d98e7fc2",
         "filename": "media/java/android/media/tv/extension/scan/ILcnConflict.aidl",
         "patchSetId": 2
@@ -31,6 +54,52 @@
       "writtenOn": "2025-09-05T06:11:26Z",
       "side": 1,
       "message": "the bundle of lcnConflictSettings is user selected lcn conflict results. It is a list of user selected result of each conflict {lcn, id}. The id is index of user selected service for each conflict lcn. So the bundle must contain lcn and id.",
+      "revId": "ed5d5f0f673fd5f62d7e71203b1fe6136497e3e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4503e8af_6e2934ce",
+        "filename": "media/java/android/media/tv/extension/scan/IOperatorDetection.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 4315596
+      },
+      "writtenOn": "2025-09-08T07:12:34Z",
+      "side": 1,
+      "message": "there has no operator_orbit_position and operator_orbit_info cotains orbit position",
+      "range": {
+        "startLine": 35,
+        "startChar": 7,
+        "endLine": 35,
+        "endChar": 30
+      },
+      "revId": "ed5d5f0f673fd5f62d7e71203b1fe6136497e3e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01321975_96be31ce",
+        "filename": "media/java/android/media/tv/extension/scan/IRegionChannelList.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 4315596
+      },
+      "writtenOn": "2025-09-08T07:12:34Z",
+      "side": 1,
+      "message": "It is not an array, it is a string, it indicates the region channel list selected by End-Users.",
+      "range": {
+        "startLine": 31,
+        "startChar": 38,
+        "endLine": 31,
+        "endChar": 40
+      },
       "revId": "ed5d5f0f673fd5f62d7e71203b1fe6136497e3e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
