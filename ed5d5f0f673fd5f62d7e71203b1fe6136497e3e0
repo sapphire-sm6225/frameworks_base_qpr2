@@ -102,6 +102,57 @@
       },
       "revId": "ed5d5f0f673fd5f62d7e71203b1fe6136497e3e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9de99177_c0e71b3d",
+        "filename": "media/java/android/media/tv/extension/scan/IScanInterface.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 4323084
+      },
+      "writtenOn": "2025-09-09T02:24:28Z",
+      "side": 1,
+      "message": "Also includes cable operators.",
+      "revId": "ed5d5f0f673fd5f62d7e71203b1fe6136497e3e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a79b8202_e0ece7c4",
+        "filename": "media/java/android/media/tv/extension/scan/IScanInterface.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 4323084
+      },
+      "writtenOn": "2025-09-09T02:24:28Z",
+      "side": 1,
+      "message": "Also includes cable operators.",
+      "revId": "ed5d5f0f673fd5f62d7e71203b1fe6136497e3e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34a24ddf_097bb12d",
+        "filename": "media/java/android/media/tv/extension/scan/IScanSession.aidl",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 4323084
+      },
+      "writtenOn": "2025-09-09T02:24:28Z",
+      "side": 1,
+      "message": "Also includes cable operators.",
+      "revId": "ed5d5f0f673fd5f62d7e71203b1fe6136497e3e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
