@@ -153,6 +153,29 @@
       "message": "Also includes cable operators.",
       "revId": "ed5d5f0f673fd5f62d7e71203b1fe6136497e3e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d17d1213_3a2718ad",
+        "filename": "media/java/android/media/tv/extension/scan/ScanConstants.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 4343222
+      },
+      "writtenOn": "2025-09-10T01:58:44Z",
+      "side": 1,
+      "message": "We are currently working on Brazil TV3.0, and we would like to add a new broadcast type for Brazil TV3.0: TYPE_ISDB_T3.",
+      "range": {
+        "startLine": 54,
+        "startChar": 4,
+        "endLine": 54,
+        "endChar": 44
+      },
+      "revId": "ed5d5f0f673fd5f62d7e71203b1fe6136497e3e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
