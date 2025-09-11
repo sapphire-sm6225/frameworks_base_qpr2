@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef018dd2_d559cf39",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2034140
+      },
+      "writtenOn": "2025-09-11T05:24:20Z",
+      "side": 1,
+      "message": "Seems like duplicate of https://android-review.googlesource.com/c/platform/frameworks/base/+/3349286",
+      "revId": "ad80cd70ce6faadc0b89d97b413998c977f10b97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
