@@ -277,6 +277,9 @@ class AppWidgetServiceImpl extends IAppWidgetService.Stub implements WidgetBacku
                     if (!android.content.pm.Flags.stayStopped()) return;
                     updateWidgetPackageStoppedMaskedState(intent);
                     break;
+                case Intent.ACTION_USER_PRESENT:
+                    updateAllWidgets(0);
+                    break;
                 default:
                     onPackageBroadcastReceived(intent, getSendingUserId());
                     break;
@@ -527,6 +530,11 @@ class AppWidgetServiceImpl extends IAppWidgetService.Stub implements WidgetBacku
         suspendPackageFilter.addAction(Intent.ACTION_PACKAGES_UNSUSPENDED);
         mContext.registerReceiverAsUser(mBroadcastReceiver, UserHandle.ALL,
                 suspendPackageFilter, null, mCallbackHandler);
+
+        IntentFilter userPresentFilter = new IntentFilter();
+        userPresentFilter.addAction(Intent.ACTION_USER_PRESENT);
+        mContext.registerReceiverAsUser(mBroadcastReceiver, UserHandle.ALL,
+                userPresentFilter, null, mCallbackHandler);
     }
 
     /**
@@ -852,6 +860,42 @@ class AppWidgetServiceImpl extends IAppWidgetService.Stub implements WidgetBacku
                             }
                             saveGroupStateAsync(provider.id.getProfile().getIdentifier());
                         }
+                    }
+                }
+            }
+        }
+    }
+
+    /**
+     * Triggers updates for all active widgets belonging to providers for the specified user.
+     */
+    private void updateAllWidgets(int userId) {
+        synchronized (mLock) {
+            final int N = mProviders.size();
+            for (int i = 0; i < N; i++) {
+                Provider provider = mProviders.get(i);
+                // Send broadcast only to the providers of the user.
+                if (provider.getUserId() != userId) {
+                    continue;
+                }
+                if (provider.widgets.size() > 0 && !provider.maskedByStoppedPackage) {
+                    if (provider.widgets.size() > 0) {
+                        provider.widgets.forEach(widget -> {
+                            Slog.d(TAG, "updateAllWidgets Widget update scheduled, widget: " + widget.toString());
+                        });
+                        int[] appWidgetIds = getWidgetIds(provider.widgets);
+                        try {
+                            Handler handler = new Handler();
+                            handler.postDelayed(
+                                () -> {
+                                    String componentName = provider.id.componentName != null ? provider.id.componentName.toString() : "";
+                                    Slog.d(TAG, "updateAllWidgets delayed 500ms to sendEnableAndUpdateIntentLocked, componentName:" + componentName);
+                                    sendEnableAndUpdateIntentLocked(provider, appWidgetIds);
+                                }, 500);
+                        } catch (Exception e) {
+                              Slog.e(TAG, "sendEnableAndUpdateIntentLocked e :" + e);
+                        }
+                        registerForBroadcastsLocked(provider, appWidgetIds);
                     }
                 }
             }
