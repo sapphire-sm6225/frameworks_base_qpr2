@@ -16,6 +16,24 @@
       "message": "I don\u0027t see why this is necessary, this variable is only accessed with the lock or on the handler thread",
       "revId": "d4048516ee5b97f13b8b97763bf126a7f82f002f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04e5a378_f31fec68",
+        "filename": "services/core/java/com/android/server/display/DisplayPowerController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1936915
+      },
+      "writtenOn": "2025-09-23T16:37:16Z",
+      "side": 1,
+      "message": "mPowerState is only set to null on the handler thread, so it\u0027s not possible for the lambda in onDisplayChanged() to run at the same time. By the time mPowerState is set to null, mStopped was already set to true",
+      "parentUuid": "12b10e89_77837400",
+      "revId": "d4048516ee5b97f13b8b97763bf126a7f82f002f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
