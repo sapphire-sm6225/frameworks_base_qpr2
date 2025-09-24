@@ -34,6 +34,24 @@
       "parentUuid": "12b10e89_77837400",
       "revId": "d4048516ee5b97f13b8b97763bf126a7f82f002f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5b3c819b_9bf3ee96",
+        "filename": "services/core/java/com/android/server/display/DisplayPowerController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 3183690
+      },
+      "writtenOn": "2025-09-24T02:13:21Z",
+      "side": 1,
+      "message": "Hello,google:\n   The mStopped var is accessed without the lock  on the handler thread,just like on onDisplayChanged method in line 917.The mStopped var is set true in another thread,but we get the the mStopped var in hander thread,it may be from the cache,we can not get the right value at once.So we should make the var to volatile.",
+      "parentUuid": "04e5a378_f31fec68",
+      "revId": "d4048516ee5b97f13b8b97763bf126a7f82f002f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
