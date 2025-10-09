@@ -22,6 +22,30 @@
       },
       "revId": "055beea34185a481b5f3da4eff109156b3b573a1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2dca17c9_70b50e2d",
+        "filename": "services/usb/java/com/android/server/usb/UsbAlsaManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1981633
+      },
+      "writtenOn": "2025-10-09T04:01:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce4ce905_5d090fb0",
+      "range": {
+        "startLine": 340,
+        "startChar": 0,
+        "endLine": 340,
+        "endChar": 105
+      },
+      "revId": "055beea34185a481b5f3da4eff109156b3b573a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
