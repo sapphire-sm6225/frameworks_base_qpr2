@@ -138,7 +138,16 @@ void RenderNode::prepareTree(TreeInfo& info) {
     MarkAndSweepRemoved observer(&info);
 
     const int before = info.disableForceDark;
+    bool isRefuseDamage = false;
+    if (info.canvasContext.isRefuseDamage()) {
+        isRefuseDamage = true;
+        info.damageAccumulator->setRefuseDamage(true);
+        info.damageAccumulator->dirty(DIRTY_MIN, DIRTY_MIN, DIRTY_MAX, DIRTY_MAX);
+    }
     prepareTreeImpl(observer, info, false);
+    if (isRefuseDamage) {
+        info.damageAccumulator->setRefuseDamage(false);
+    }
     LOG_ALWAYS_FATAL_IF(before != info.disableForceDark, "Mis-matched force dark");
 }
 

@@ -240,6 +240,10 @@ public:
 
     void visitAllRenderNodes(std::function<void(const RenderNode&)>) const;
 
+    bool isRefuseDamage() {
+        return mHaveNewSurface || mLastFrameWidth == 0 || mLastFrameHeight == 0;
+    }
+
 private:
     CanvasContext(RenderThread& thread, bool translucent, RenderNode* rootRenderNode,
                   IContextFactory* contextFactory, std::unique_ptr<IRenderPipeline> renderPipeline,
