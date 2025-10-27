@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f68186b4_1378e25b",
+        "filename": "services/core/java/com/android/server/wm/InsetsSourceProvider.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 574,
+      "author": {
+        "id": 1367099
+      },
+      "writtenOn": "2025-10-27T06:07:11Z",
+      "side": 1,
+      "message": "We are calling to get the sync transaction because this is expected to be a part of another transaction and the other operation should make sure everything is ready and then apply the transaction. Does this mean, the unlock transaction missed this and applied the transaction too early? Can you help me understand how the transaction was not applied while the updateControlTarget is called.",
+      "range": {
+        "startLine": 574,
+        "startChar": 47,
+        "endLine": 574,
+        "endChar": 65
+      },
+      "revId": "500f01a6349ddfb04adfa8ba9dfa02f757e1db41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
