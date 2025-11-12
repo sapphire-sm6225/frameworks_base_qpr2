@@ -34,6 +34,24 @@
       "parentUuid": "b5856eb3_3e780480",
       "revId": "babe631fda03516eebeecdf394349206bd4622c2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "385463d0_aa584735",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1083168
+      },
+      "writtenOn": "2025-11-12T18:13:30Z",
+      "side": 1,
+      "message": "Indeed. This CL can be abandoned. The internal refactor sherif is talking about will be published and available in aosp soon.",
+      "parentUuid": "0868ad55_8709dfc8",
+      "revId": "babe631fda03516eebeecdf394349206bd4622c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
