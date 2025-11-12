@@ -16,6 +16,24 @@
       "message": "Sherif, do you want to try to cherry-pick this to internal?",
       "revId": "babe631fda03516eebeecdf394349206bd4622c2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0868ad55_8709dfc8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3839546
+      },
+      "writtenOn": "2025-11-12T11:59:00Z",
+      "side": 1,
+      "message": "I think this case has been already handled in a recent refactoring.\n\n```\n        @Override\n        public void run() {\n            Slog.d(TAG, \"Entering thread\");\n            while (true) {\n                try {\n                    synchronized (this) {\n                        mConnected \u003d false;\n                        openSocketLocked();\n                        mConnected \u003d true;\n                    }\n\n                    listenToSocket();\n                } catch (Exception e) {\n                    /* Don\u0027t loop too fast if adbd dies, before init restarts it */\n                    SystemClock.sleep(1000);\n                }\n            }\n        }\n```",
+      "parentUuid": "b5856eb3_3e780480",
+      "revId": "babe631fda03516eebeecdf394349206bd4622c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
