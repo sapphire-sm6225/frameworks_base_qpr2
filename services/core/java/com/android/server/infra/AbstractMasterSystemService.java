@@ -612,6 +612,13 @@ public abstract class AbstractMasterSystemService<M extends AbstractMasterSystem
     }
 
     /**
+     * Called when the device has been provisioned for the first time.
+     */
+    @GuardedBy("mLock")
+    protected void onDeviceProvisionedLocked() {
+    }
+
+    /**
      * Gets the service instance for an user, creating an instance if not present in the cache.
      */
     @GuardedBy("mLock")
@@ -1365,9 +1372,11 @@ public abstract class AbstractMasterSystemService<M extends AbstractMasterSystem
     }
 
     private final class SettingsObserver extends ContentObserver {
+        private final ContentResolver resolver;
+        private boolean mDeviceProvisioned;
         SettingsObserver(Handler handler) {
             super(handler);
-            ContentResolver resolver = getContext().getContentResolver();
+            resolver = getContext().getContentResolver();
             final String serviceProperty = getServiceSettingsProperty();
             if (serviceProperty != null) {
                 resolver.registerContentObserver(Settings.Secure.getUriFor(
@@ -1375,6 +1384,13 @@ public abstract class AbstractMasterSystemService<M extends AbstractMasterSystem
             }
             resolver.registerContentObserver(Settings.Secure.getUriFor(
                     Settings.Secure.USER_SETUP_COMPLETE), false, this, UserHandle.USER_ALL);
+            mDeviceProvisioned = Settings.Global.getInt(getContext().getContentResolver(),
+                Settings.Global.DEVICE_PROVISIONED, 0) == 1;
+            if (!mDeviceProvisioned) {
+                resolver.registerContentObserver(Settings.Global.getUriFor(
+                    Settings.Global.DEVICE_PROVISIONED), false, this,
+                    UserHandle.USER_ALL);
+            }
             registerForExtraSettingsChanges(resolver, this);
         }
 
@@ -1390,6 +1406,22 @@ public abstract class AbstractMasterSystemService<M extends AbstractMasterSystem
                 synchronized (mLock) {
                     updateCachedServiceLocked(userId);
                 }
+            } else if (property.equals(Settings.Global.DEVICE_PROVISIONED)){
+                synchronized (mLock) {
+                    if (mDeviceProvisioned) {
+                        return;
+                    }
+                    final int isProvisioned = Settings.Global.getInt(
+                            getContext().getContentResolver(),
+                            Settings.Global.DEVICE_PROVISIONED, 0);
+                    if (isProvisioned != 1) {
+                        return;
+                    }
+                    mDeviceProvisioned = true;
+                    onDeviceProvisionedLocked();
+                    resolver.unregisterContentObserver(this);
+                }
+                return;
             } else {
                 onSettingsChanged(userId, property);
             }
