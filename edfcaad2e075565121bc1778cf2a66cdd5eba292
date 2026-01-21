@@ -86,6 +86,23 @@
       "message": "This changes a UX which exists more than 10 years, so we cannot decide only on the code review.\nSo, can you file a bug ticket? However, please also understand that we are focusing on Jetpack Compose, so we may not have enough resource for fixing EditText issues.\n\nThank you for your understanding.",
       "revId": "edfcaad2e075565121bc1778cf2a66cdd5eba292",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f93b2a17_a3ff1829",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1376662
+      },
+      "writtenOn": "2026-01-21T23:07:12Z",
+      "side": 1,
+      "message": "I\u0027m going to close out this CL",
+      "revId": "edfcaad2e075565121bc1778cf2a66cdd5eba292",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
