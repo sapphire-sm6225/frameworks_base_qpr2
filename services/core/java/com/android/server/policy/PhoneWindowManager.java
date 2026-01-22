@@ -6321,9 +6321,14 @@ public class PhoneWindowManager implements WindowManagerPolicy {
                     0 /* cookie */);
             mDefaultDisplayPolicy.screenTurningOn(screenOnListener);
             mBootAnimationDismissable = false;
+            final boolean isTV = mContext != null &&
+               mContext.getPackageManager().hasSystemFeature(FEATURE_LEANBACK);
 
             synchronized (mLock) {
-                if (mKeyguardDelegate != null && mKeyguardDelegate.hasKeyguard()) {
+                if (isTV) {
+                    Slog.i(TAG, "screenTurningOn: skip Keyguard (TV device)");
+                    mHandler.sendEmptyMessage(MSG_KEYGUARD_DRAWN_COMPLETE);
+                }else if(mKeyguardDelegate != null && mKeyguardDelegate.hasKeyguard()){
                     mHandler.removeMessages(MSG_KEYGUARD_DRAWN_TIMEOUT);
                     mHandler.sendEmptyMessageDelayed(MSG_KEYGUARD_DRAWN_TIMEOUT,
                             getKeyguardDrawnTimeout());
