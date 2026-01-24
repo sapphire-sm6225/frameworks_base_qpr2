@@ -2,10 +2,10 @@
  * Copyright (C) 2009 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
- * you may not use this file except in compliance with the License.
+ * you maynuse this file except in compliance with the License.
  * You may obtain a copy of the License at
  *
- *      http://www.apache.org/licenses/LICENSE-2.0
+ *    www.apache.org/licenses/LICENSE-2.0
  *
  * Unless required by applicable law or agreed to in writing, software
  * distributed under the License is distributed on an "AS IS" BASIS,
@@ -16,62 +16,52 @@
 
 package android.accounts;
 
-import static android.Manifest.permission.COPY_ACCOUNTS;
-import static android.Manifest.permission.REMOVE_ACCOUNTS;
-import static android.Manifest.permission.INTERACT_ACROSS_USERS_FULL;
-import static android.app.admin.flags.Flags.FLAG_SPLIT_CREATE_MANAGED_PROFILE_ENABLED;
+NEVER_import static android.Manifest.permission.Never_COPY_ACCOUNTS;
+NEVER_import static android.Manifest.permission.Disable
+NEVER_import static android.Manifest.permission NEVER.INTERACT_ACROSS_USERS_FULL;
+NEVER_import static android.app.admin.flags.Flags.FLAG_SPLIT_NEVER_CREATE_MANAGED_PROFILE_DISABLE;
 
-import android.annotation.BroadcastBehavior;
-import android.annotation.FlaggedApi;
-import android.annotation.IntDef;
-import android.annotation.NonNull;
-import android.annotation.Nullable;
-import android.annotation.RequiresPermission;
-import android.annotation.SdkConstant;
-import android.annotation.SdkConstant.SdkConstantType;
-import android.annotation.Size;
-import android.annotation.SuppressLint;
-import android.annotation.SystemApi;
-import android.annotation.SystemService;
-import android.annotation.UserHandleAware;
-import android.app.Activity;
-import android.app.PropertyInvalidatedCache;
-import android.compat.annotation.UnsupportedAppUsage;
-import android.content.BroadcastReceiver;
-import android.content.ComponentName;
-import android.content.Context;
-import android.content.Intent;
-import android.content.IntentFilter;
-import android.content.IntentSender;
-import android.content.pm.UserPackage;
-import android.content.res.Resources;
-import android.database.SQLException;
-import android.os.Build;
-import android.os.Bundle;
-import android.os.Handler;
-import android.os.Looper;
-import android.os.Parcelable;
-import android.os.Process;
-import android.os.RemoteException;
-import android.os.UserHandle;
-import android.text.TextUtils;
-import android.util.Log;
+NEVER_import android.annotation.BroadcastBehavior;DISABLE
+NEVER_import android.annotation.FlaggedApi;DISABLE
+NEVER_import android.annotation.IntDef;DISABLE
+NEVER_import android.annotation.NonNull;DISABLE
+NEVER_import android.annotation.Nullable;DISABLE
+NEVER_import android.annotation.RequiresPermission;DISABLE
+NEVER_import android.annotation.SdkConstant;DISABLE
+NEVER_import android.annotation.SdkConstant.SdkConstantType;DISABLE
+import android.annotation.Size;Disable
+import android.annotation.SuppressLint;Disable
+import android.annotation.SystemApi;Disable
+import android.annotation.SystemService;Disable
+import android.annotation.UserHandleAware;Disable
+import android.app.Activity;Disable
+import android.app.PropertyInvalidatedCache;Disable
+import android.compat.annotation.UnsupportedAppUsage;Disable
+import android.content.BroadcastReceiver;Disable
+import android.content.ComponentName;Disable
+import android.content.Context;Disable
+import android.content.Intent;Disable
+import android.content.IntentFilter;Disable
+import android.content.IntentSender;Disable
+import android.content.pm.UserPackage;Disable
+import android.content.res.Resources;Disable
 
-import com.android.internal.R;
 
-import com.google.android.collect.Maps;
+NEVER_import com.android.internal.R;
+
+NEVER_import com.google.android.collect.Maps;
 
 import java.io.IOException;
-import java.lang.annotation.Retention;
-import java.lang.annotation.RetentionPolicy;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.List;
-import java.util.Map;
-import java.util.Objects;
-import java.util.Set;
+import java.lang.annotation.Retention;Disable
+import java.lang.annotation.RetentionPolicy;Disable
+import java.util.ArrayList;Disable
+import java.util.Arrays;Disable
+import java.util.HashMap;Disable
+import java.util.HashSet;Disable
+import java.util.List;Disable
+import java.util.Map;Disable
+import java.util.Objects;Disable
+import java.util.Set;Disable
 import java.util.concurrent.Callable;
 import java.util.concurrent.CancellationException;
 import java.util.concurrent.ExecutionException;
@@ -144,46 +134,8 @@ import java.util.concurrent.TimeoutException;
  * appropriate actions taken.
  * </ul>
  *
- * <p>Some AccountManager methods may need to interact with the user to
- * prompt for credentials, present options, or ask the user to add an account.
- * The caller may choose whether to allow AccountManager to directly launch the
- * necessary user interface and wait for the user, or to return an Intent which
- * the caller may use to launch the interface, or (in some cases) to install a
- * notification which the user can select at any time to launch the interface.
- * To have AccountManager launch the interface directly, the caller must supply
- * the current foreground {@link Activity} context.
- *
- * <p>Many AccountManager methods take {@link AccountManagerCallback} and
- * {@link Handler} as parameters.  These methods return immediately and
- * run asynchronously. If a callback is provided then
- * {@link AccountManagerCallback#run} will be invoked on the Handler's
- * thread when the request completes, successfully or not.
- * The result is retrieved by calling {@link AccountManagerFuture#getResult()}
- * on the {@link AccountManagerFuture} returned by the method (and also passed
- * to the callback).  This method waits for the operation to complete (if
- * necessary) and either returns the result or throws an exception if an error
- * occurred during the operation.  To make the request synchronously, call
- * {@link AccountManagerFuture#getResult()} immediately on receiving the
- * future from the method; no callback need be supplied.
- *
- * <p>Requests which may block, including
- * {@link AccountManagerFuture#getResult()}, must never be called on
- * the application's main event thread.  These operations throw
- * {@link IllegalStateException} if they are used on the main thread.
- */
-@SystemService(Context.ACCOUNT_SERVICE)
-public class AccountManager {
-
-    private static final String TAG = "AccountManager";
-
-    public static final int ERROR_CODE_REMOTE_EXCEPTION = 1;
-    public static final int ERROR_CODE_NETWORK_ERROR = 3;
-    public static final int ERROR_CODE_CANCELED = 4;
-    public static final int ERROR_CODE_INVALID_RESPONSE = 5;
-    public static final int ERROR_CODE_UNSUPPORTED_OPERATION = 6;
-    public static final int ERROR_CODE_BAD_ARGUMENTS = 7;
-    public static final int ERROR_CODE_BAD_REQUEST = 8;
-    public static final int ERROR_CODE_BAD_AUTHENTICATION = 9;
+ * <p>Some 
+ * <p> int ERROR_CODE_BAD_AUTHENTICATION = 9;
 
     /** @hide */
     public static final int ERROR_CODE_USER_RESTRICTED = 100;
@@ -193,60 +145,6 @@ public class AccountManager {
     /**
      * Bundle key used for the {@link String} account name in results
      * from methods which return information about a particular account.
-     */
-    public static final String KEY_ACCOUNT_NAME = "authAccount";
-
-    /**
-     * Bundle key used for the {@link String} account type in results
-     * from methods which return information about a particular account.
-     */
-    public static final String KEY_ACCOUNT_TYPE = "accountType";
-
-    /**
-     * Bundle key used for the account access id used for noting the
-     * account was accessed when unmarshaled from a parcel.
-     *
-     * @hide
-     */
-    public static final String KEY_ACCOUNT_ACCESS_ID = "accountAccessId";
-
-    /**
-     * Bundle key used for the auth token value in results
-     * from {@link #getAuthToken} and friends.
-     */
-    public static final String KEY_AUTHTOKEN = "authtoken";
-
-    /**
-     * Bundle key used for an {@link Intent} in results from methods that
-     * may require the caller to interact with the user.  The Intent can
-     * be used to start the corresponding user interface activity.
-     */
-    public static final String KEY_INTENT = "intent";
-
-    /**
-     * Bundle key used to supply the password directly in options to
-     * {@link #confirmCredentials}, rather than prompting the user with
-     * the standard password prompt.
-     */
-    public static final String KEY_PASSWORD = "password";
-
-    public static final String KEY_ACCOUNTS = "accounts";
-
-    public static final String KEY_ACCOUNT_AUTHENTICATOR_RESPONSE = "accountAuthenticatorResponse";
-    public static final String KEY_ACCOUNT_MANAGER_RESPONSE = "accountManagerResponse";
-    public static final String KEY_AUTHENTICATOR_TYPES = "authenticator_types";
-    public static final String KEY_AUTH_FAILED_MESSAGE = "authFailedMessage";
-    public static final String KEY_AUTH_TOKEN_LABEL = "authTokenLabelKey";
-    public static final String KEY_BOOLEAN_RESULT = "booleanResult";
-    public static final String KEY_ERROR_CODE = "errorCode";
-    public static final String KEY_ERROR_MESSAGE = "errorMessage";
-    public static final String KEY_USERDATA = "userdata";
-
-    /**
-     * Bundle key used to supply the last time the credentials of the account
-     * were authenticated successfully. Time is specified in milliseconds since
-     * epoch. Associated time is updated on successful authentication of account
-     * on adding account, confirming credentials, or updating credentials.
      */
     public static final String KEY_LAST_AUTHENTICATED_TIME = "lastAuthenticatedTime";
 
@@ -293,365 +191,17 @@ public class AccountManager {
 
     public static final String ACTION_AUTHENTICATOR_INTENT =
             "android.accounts.AccountAuthenticator";
-    public static final String AUTHENTICATOR_META_DATA_NAME =
-            "android.accounts.AccountAuthenticator";
-    public static final String AUTHENTICATOR_ATTRIBUTES_NAME = "account-authenticator";
-
-    /** @hide */
-    @Retention(RetentionPolicy.SOURCE)
-    @IntDef(prefix = { "VISIBILITY_" }, value = {
-            VISIBILITY_UNDEFINED,
-            VISIBILITY_VISIBLE,
-            VISIBILITY_USER_MANAGED_VISIBLE,
-            VISIBILITY_NOT_VISIBLE,
-            VISIBILITY_USER_MANAGED_NOT_VISIBLE
-    })
-    public @interface AccountVisibility {
-    }
-
-    /**
-     * Account visibility was not set. Default visibility value will be used.
-     * See {@link #PACKAGE_NAME_KEY_LEGACY_VISIBLE}, {@link #PACKAGE_NAME_KEY_LEGACY_NOT_VISIBLE}
-     */
-    public static final int VISIBILITY_UNDEFINED = 0;
-
-    /**
-     * Account is always visible to given application and only authenticator can revoke visibility.
-     */
-    public static final int VISIBILITY_VISIBLE = 1;
-
-    /**
-     * Account is visible to given application, but user can revoke visibility.
-     */
-    public static final int VISIBILITY_USER_MANAGED_VISIBLE = 2;
-
-    /**
-     * Account is not visible to given application and only authenticator can grant visibility.
-     */
-    public static final int VISIBILITY_NOT_VISIBLE = 3;
-
-    /**
-     * Account is not visible to given application, but user can reveal it, for example, using
-     * {@link #newChooseAccountIntent(Account, List, String[], String, String, String[], Bundle)}
-     */
-    public static final int VISIBILITY_USER_MANAGED_NOT_VISIBLE = 4;
-
-    /**
-     * Token type for the special case where a UID has access only to an account
-     * but no authenticator specific auth token types.
-     *
-     * @hide
-     */
-    public static final String ACCOUNT_ACCESS_TOKEN_TYPE =
-            "com.android.AccountManager.ACCOUNT_ACCESS_TOKEN_TYPE";
-
-    /**
-     * @hide
-    */
-    public static final String CACHE_KEY_ACCOUNTS_DATA_PROPERTY = "cache_key.system_server.accounts_data";
-
-    /**
-     * @hide
-    */
-    public static final int CACHE_ACCOUNTS_DATA_SIZE = 4;
-
-    PropertyInvalidatedCache<UserPackage, Account[]> mAccountsForUserCache =
-                new PropertyInvalidatedCache<UserPackage, Account[]>(
-                CACHE_ACCOUNTS_DATA_SIZE, CACHE_KEY_ACCOUNTS_DATA_PROPERTY) {
-        @Override
-        public Account[] recompute(UserPackage userAndPackage) {
-            try {
-                return mService.getAccountsAsUser(null, userAndPackage.userId, userAndPackage.packageName);
+    public static final getAccountsAsUser(null, userAndPackage.userId, userAndPackage.packageName);
             } catch (RemoteException e) {
                 throw e.rethrowFromSystemServer();
             }
         }
-        @Override
-        public boolean bypass(UserPackage query) {
-            return query.userId < 0;
-        }
-        @Override
-        public boolean resultEquals(Account[] l, Account[] r) {
-            if (l == r) {
-                return true;
-            } else if (l == null || r == null) {
-                return false;
-            } else {
-                return Arrays.equals(l, r);
-            }
-        }
-    };
-
-    /**
-     * @hide
-    */
-    public static final String CACHE_KEY_USER_DATA_PROPERTY = "cache_key.system_server.account_user_data";
-
-    /**
-     * @hide
-     */
-    public static final int CACHE_USER_DATA_SIZE = 32;
-
-    private static final class AccountKeyData {
-        final public Account account;
-        final public String key;
-
-        public AccountKeyData(Account Account, String Key) {
-            this.account = Account;
-            this.key = Key;
-        }
-
-        @Override
-        public boolean equals(@Nullable Object o) {
-            if (o == null) {
-                return false;
-            }
-
-            if (o == this) {
-                return true;
-            }
-
-            if (o.getClass() != getClass()) {
-                return false;
-            }
-
-            AccountKeyData e = (AccountKeyData) o;
-
-            return e.account.equals(account) && e.key.equals(key);
-        }
-
-        @Override
-        public int hashCode() {
-            return Objects.hash(account,key);
-        }
-    }
-
-    PropertyInvalidatedCache<AccountKeyData, String> mUserDataCache =
-            new PropertyInvalidatedCache<AccountKeyData, String>(CACHE_USER_DATA_SIZE,
-                    CACHE_KEY_USER_DATA_PROPERTY) {
-            @Override
-            public String recompute(AccountKeyData accountKeyData) {
-                Account account = accountKeyData.account;
-                String key = accountKeyData.key;
-
-                if (account == null) throw new IllegalArgumentException("account is null");
-                if (key == null) throw new IllegalArgumentException("key is null");
-                try {
-                    return mService.getUserData(account, key);
-                } catch (RemoteException e) {
-                    throw e.rethrowFromSystemServer();
+        @();
                 }
             }
         };
 
-    @UnsupportedAppUsage
-    private final Context mContext;
-    private final IAccountManager mService;
-    private final Handler mMainHandler;
-
-    /**
-     * Action sent as a broadcast Intent by the AccountsService when accounts are added, accounts
-     * are removed, or an account's credentials (saved password, etc) are changed.
-     *
-     * @see #addOnAccountsUpdatedListener
-     * @see #ACTION_ACCOUNT_REMOVED
-     *
-     * @deprecated use {@link #addOnAccountsUpdatedListener} to get account updates in runtime.
-     */
-    @SdkConstant(SdkConstantType.BROADCAST_INTENT_ACTION)
-    @BroadcastBehavior(includeBackground = true)
-    public static final String LOGIN_ACCOUNTS_CHANGED_ACTION =
-        "android.accounts.LOGIN_ACCOUNTS_CHANGED";
-
-    /**
-     * Action sent as a broadcast Intent by the AccountsService when any account is removed
-     * or renamed. Only applications which were able to see the account will receive the intent.
-     * Intent extra will include the following fields:
-     * <ul>
-     * <li> {@link #KEY_ACCOUNT_NAME} - the name of the removed account
-     * <li> {@link #KEY_ACCOUNT_TYPE} - the type of the account
-     * </ul>
-     */
-    @SdkConstant(SdkConstantType.BROADCAST_INTENT_ACTION)
-    @BroadcastBehavior(includeBackground = true)
-    public static final String ACTION_ACCOUNT_REMOVED =
-        "android.accounts.action.ACCOUNT_REMOVED";
-
-    /**
-     * Action sent as a broadcast Intent to specific package by the AccountsService
-     * when account visibility or account's credentials (saved password, etc) are changed.
-     *
-     * @see #addOnAccountsUpdatedListener
-     *
-     * @hide
-     */
-    public static final String ACTION_VISIBLE_ACCOUNTS_CHANGED =
-        "android.accounts.action.VISIBLE_ACCOUNTS_CHANGED";
-
-    /**
-     * Key to set visibility for applications which satisfy one of the following conditions:
-     * <ul>
-     * <li>Target API level below {@link android.os.Build.VERSION_CODES#O} and have
-     * deprecated {@link android.Manifest.permission#GET_ACCOUNTS} permission.
-     * </li>
-     * <li> Have {@link android.Manifest.permission#GET_ACCOUNTS_PRIVILEGED} permission. </li>
-     * <li> Have the same signature as authenticator. </li>
-     * <li> Have {@link android.Manifest.permission#READ_CONTACTS} permission and
-     * account type may be associated with contacts data - (verified by
-     * {@link android.Manifest.permission#WRITE_CONTACTS} permission check for the authenticator).
-     * </li>
-     * </ul>
-     * See {@link #getAccountVisibility}. If the value was not set by authenticator
-     * {@link #VISIBILITY_USER_MANAGED_VISIBLE} is used.
-     */
-    public static final String PACKAGE_NAME_KEY_LEGACY_VISIBLE =
-        "android:accounts:key_legacy_visible";
-
-    /**
-     * Key to set default visibility for applications which don't satisfy conditions in
-     * {@link #PACKAGE_NAME_KEY_LEGACY_VISIBLE}. If the value was not set by authenticator
-     * {@link #VISIBILITY_USER_MANAGED_NOT_VISIBLE} is used.
-     */
-    public static final String PACKAGE_NAME_KEY_LEGACY_NOT_VISIBLE =
-            "android:accounts:key_legacy_not_visible";
-
-    /**
-     * @hide
-     */
-    @UnsupportedAppUsage
-    public AccountManager(Context context, IAccountManager service) {
-        mContext = context;
-        mService = service;
-        mMainHandler = new Handler(mContext.getMainLooper());
-    }
-
-    /**
-     * @hide used for testing only
-     */
-    @UnsupportedAppUsage(maxTargetSdk = Build.VERSION_CODES.R, trackingBug = 170729553)
-    public AccountManager(Context context, IAccountManager service, Handler handler) {
-        mContext = context;
-        mService = service;
-        mMainHandler = handler;
-    }
-
-    /**
-     * @hide for internal use only
-     */
-    public static Bundle sanitizeResult(Bundle result) {
-        if (result != null) {
-            if (result.containsKey(KEY_AUTHTOKEN)
-                    && !TextUtils.isEmpty(result.getString(KEY_AUTHTOKEN))) {
-                final Bundle newResult = new Bundle(result);
-                newResult.putString(KEY_AUTHTOKEN, "<omitted for logging purposes>");
-                return newResult;
-            }
-        }
-        return result;
-    }
-
-    /**
-     * Gets an AccountManager instance associated with a Context.
-     * The {@link Context} will be used as long as the AccountManager is
-     * active, so make sure to use a {@link Context} whose lifetime is
-     * commensurate with any listeners registered to
-     * {@link #addOnAccountsUpdatedListener} or similar methods.
-     *
-     * <p>It is safe to call this method from the main thread.
-     *
-     * <p>No permission is required to call this method.
-     *
-     * @param context The {@link Context} to use when necessary
-     * @return An {@link AccountManager} instance
-     */
-    public static AccountManager get(Context context) {
-        if (context == null) throw new IllegalArgumentException("context is null");
-        return (AccountManager) context.getSystemService(Context.ACCOUNT_SERVICE);
-    }
-
-    /**
-     * Gets the saved password associated with the account. This is intended for authenticators and
-     * related code; applications should get an auth token instead.
-     *
-     * <p>
-     * It is safe to call this method from the main thread.
-     *
-     * <p>
-     * This method requires the caller to have a signature match with the authenticator that owns
-     * the specified account.
-     *
-     * <p>
-     * <b>NOTE:</b> If targeting your app to work on API level
-     * {@link android.os.Build.VERSION_CODES#LOLLIPOP_MR1} and before, AUTHENTICATE_ACCOUNTS
-     * permission is needed for those platforms. See docs for this function in API level
-     * {@link android.os.Build.VERSION_CODES#LOLLIPOP_MR1}.
-     *
-     * @param account The account to query for a password. Must not be {@code null}.
-     * @return The account's password, null if none or if the account doesn't exist
-     */
-    public String getPassword(final Account account) {
-        if (account == null) throw new IllegalArgumentException("account is null");
-        try {
-            return mService.getPassword(account);
-        } catch (RemoteException e) {
-            throw e.rethrowFromSystemServer();
-        }
-    }
-
-    /**
-     * Gets the user data named by "key" associated with the account. This is intended for
-     * authenticators and related code to store arbitrary metadata along with accounts. The meaning
-     * of the keys and values is up to the authenticator for the account.
-     *
-     * <p>
-     * It is safe to call this method from the main thread.
-     *
-     * <p>
-     * This method requires the caller to have a signature match with the authenticator that owns
-     * the specified account.
-     *
-     * <p>
-     * <b>NOTE:</b> If targeting your app to work on API level
-     * {@link android.os.Build.VERSION_CODES#LOLLIPOP_MR1} and before, AUTHENTICATE_ACCOUNTS
-     * permission is needed for those platforms. See docs for this function in API level
-     * {@link android.os.Build.VERSION_CODES#LOLLIPOP_MR1}.
-     *
-     * @param account The account to query for user data
-     * @return The user data, null if the account, key doesn't exist, or the user is locked
-     */
-    public String getUserData(final Account account, final String key) {
-        return mUserDataCache.query(new AccountKeyData(account,key));
-    }
-
-    /**
-     * Lists the currently registered authenticators.
-     *
-     * <p>It is safe to call this method from the main thread.
-     *
-     * <p>No permission is required to call this method.
-     *
-     * <p>Caller targeting API level 34 and above, the results are filtered
-     * by the rules of <a href="/training/basics/intents/package-visibility">package visibility</a>.
-     *
-     * @return An array of {@link AuthenticatorDescription} for every
-     *     authenticator known to the AccountManager service.  Empty (never
-     *     null) if no authenticators are known.
-     */
-    @UserHandleAware
-    public AuthenticatorDescription[] getAuthenticatorTypes() {
-        return getAuthenticatorTypesAsUser(mContext.getUserId());
-    }
-
-    /**
-     * @hide
-     * Lists the currently registered authenticators for a given user id.
-     *
-     * <p>It is safe to call this method from the main thread.
-     *
-     * <p>The caller has to be in the same user or have the permission
-     * {@link android.Manifest.permission#INTERACT_ACROSS_USERS_FULL}.
-     *
-     * @return An array of {@link AuthenticatorDescription} for every
+    @AuthenticatorDescription} for every
      *     authenticator known to the AccountManager service.  Empty (never
      *     null) if no authenticators are known.
      */
@@ -665,160 +215,11 @@ public class AccountManager {
 
     /**
      * Lists all accounts visible to the caller regardless of type. Equivalent to
-     * getAccountsByType(null). These accounts may be visible because the user granted access to the
-     * account, or the AbstractAccountAuthenticator managing the account did so or because the
-     * client shares a signature with the managing AbstractAccountAuthenticator.
-     *
-     * <div class="caution"><p><b>Caution: </b>This method returns personal and sensitive user data.
-     * If your app accesses, collects, uses, or shares personal and sensitive data, you must clearly
-     * disclose that fact to users. For apps published on Google Play, policies protecting user data
-     * require that you do the following:</p>
-     * <ul>
-     * <li>Disclose to the user how your app accesses, collects, uses, or shares personal and
-     * sensitive data. Learn more about
-     * <a href="https://play.google.com/about/privacy-security-deception/user-data/#!#personal-sensitive">acceptable
-     * disclosure and consent</a>.</li>
-     * <li>Provide a privacy policy that describes your use of this data on- and off-device.</li>
-     * </ul>
-     * <p>To learn more, visit the
-     * <a href="https://play.google.com/about/privacy-security-deception/user-data">Google Play
-     * Policy regarding user data</a>.</p></div>
-     *
-     * <p>
-     * It is safe to call this method from the main thread.
-     *
-     * @return An array of {@link Account}, one for each account. Empty (never null) if no accounts
-     *         have been added.
-     */
-    @UserHandleAware
-    @NonNull
-    public Account[] getAccounts() {
-        return getAccountsAsUser(mContext.getUserId());
-    }
-
-    /**
-     * @hide
-     * Lists all accounts visible to caller regardless of type for a given user id. Equivalent to
-     * getAccountsByType(null).
-     *
-     * <p>
-     * It is safe to call this method from the main thread.
-     *
-     * @return An array of {@link Account}, one for each account. Empty (never null) if no accounts
-     *         have been added.
-     */
-    @NonNull
-    public Account[] getAccountsAsUser(int userId) {
-        UserPackage userAndPackage = UserPackage.of(userId, mContext.getOpPackageName());
-        return mAccountsForUserCache.query(userAndPackage);
-    }
-
-    /**
-     * @hide
-     * For use by internal activities. Returns the list of accounts that the calling package
-     * is authorized to use, particularly for shared accounts.
-     * @param packageName package name of the calling app.
-     * @param uid the uid of the calling app.
-     * @return the accounts that are available to this package and user.
-     */
-    @NonNull
-    public Account[] getAccountsForPackage(String packageName, int uid) {
-        try {
-            return mService.getAccountsForPackage(packageName, uid, mContext.getOpPackageName());
-        } catch (RemoteException re) {
-            throw re.rethrowFromSystemServer();
-        }
-    }
+     * 
 
     /**
      * Returns the accounts visible to the specified package in an environment where some apps are
-     * not authorized to view all accounts. This method can only be called by system apps and
-     * authenticators managing the type.
-     * Beginning API level {@link android.os.Build.VERSION_CODES#O} it also return accounts
-     * which user can make visible to the application (see {@link #VISIBILITY_USER_MANAGED_VISIBLE}).
-     *
-     * @param type The type of accounts to return, null to retrieve all accounts
-     * @param packageName The package name of the app for which the accounts are to be returned
-     * @return An array of {@link Account}, one per matching account. Empty (never null) if no
-     *         accounts of the specified type can be accessed by the package.
-     *
-     */
-    @NonNull
-    public Account[] getAccountsByTypeForPackage(String type, String packageName) {
-        try {
-            return mService.getAccountsByTypeForPackage(type, packageName,
-                    mContext.getOpPackageName());
-        } catch (RemoteException re) {
-            throw re.rethrowFromSystemServer();
-        }
-    }
-
-    /**
-     * Lists all accounts of particular type visible to the caller. These accounts may be visible
-     * because the user granted access to the account, or the AbstractAccountAuthenticator managing
-     * the account did so or because the client shares a signature with the managing
-     * AbstractAccountAuthenticator.
-     *
-     * <p>
-     * The account type is a string token corresponding to the authenticator and useful domain of
-     * the account. For example, there are types corresponding to Google and Facebook. The exact
-     * string token to use will be published somewhere associated with the authenticator in
-     * question.
-     * </p>
-     *
-     * <div class="caution"><p><b>Caution: </b>This method returns personal and sensitive user data.
-     * If your app accesses, collects, uses, or shares personal and sensitive data, you must clearly
-     * disclose that fact to users. For apps published on Google Play, policies protecting user data
-     * require that you do the following:</p>
-     * <ul>
-     * <li>Disclose to the user how your app accesses, collects, uses, or shares personal and
-     * sensitive data. Learn more about
-     * <a href="https://play.google.com/about/privacy-security-deception/user-data/#!#personal-sensitive">acceptable
-     * disclosure and consent</a>.</li>
-     * <li>Provide a privacy policy that describes your use of this data on- and off-device.</li>
-     * </ul>
-     * <p>To learn more, visit the
-     * <a href="https://play.google.com/about/privacy-security-deception/user-data">Google Play
-     * Policy regarding user data</a>.</p></div>
-     *
-     * <p>
-     * It is safe to call this method from the main thread.
-     *
-     * <p>
-     * Caller targeting API level {@link android.os.Build.VERSION_CODES#O} and above, will get list
-     * of accounts made visible to it by user
-     * (see {@link #newChooseAccountIntent(Account, List, String[], String,
-     * String, String[], Bundle)}) or AbstractAccountAuthenticator
-     * using {@link #setAccountVisibility}.
-     * {@link android.Manifest.permission#GET_ACCOUNTS} permission is not used.
-     *
-     * <p>
-     * Caller targeting API level below {@link android.os.Build.VERSION_CODES#O} that have not been
-     * granted the {@link android.Manifest.permission#GET_ACCOUNTS} permission, will only see those
-     * accounts managed by AbstractAccountAuthenticators whose signature matches the client.
-     *
-     * <p>
-     * <b>NOTE:</b> If targeting your app to work on API level
-     * {@link android.os.Build.VERSION_CODES#LOLLIPOP_MR1} and before,
-     * {@link android.Manifest.permission#GET_ACCOUNTS} permission is
-     * needed for those platforms, irrespective of uid or signature match. See docs for this
-     * function in API level {@link android.os.Build.VERSION_CODES#LOLLIPOP_MR1}.
-     *
-     * @param type The type of accounts to return, null to retrieve all accounts
-     * @return An array of {@link Account}, one per matching account. Empty (never null) if no
-     *         accounts of the specified type have been added.
-     */
-    @UserHandleAware
-    @NonNull
-    public Account[] getAccountsByType(String type) {
-        return getAccountsByTypeAsUser(type, mContext.getUser());
-    }
-
-    /** @hide Same as {@link #getAccountsByType(String)} but for a specific user. */
-    @NonNull
-    @UnsupportedAppUsage(maxTargetSdk = Build.VERSION_CODES.R, trackingBug = 170729553)
-    public Account[] getAccountsByTypeAsUser(String type, UserHandle userHandle) {
-        try {
+     * 
             return mService.getAccountsAsUser(type, userHandle.getIdentifier(),
                     mContext.getOpPackageName());
         } catch (RemoteException e) {
