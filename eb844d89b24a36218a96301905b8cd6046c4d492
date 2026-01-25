@@ -16,6 +16,88 @@
       "message": "@rajgoparaju@google.com you can cherry-pick this CL to correct internal branch.",
       "revId": "eb844d89b24a36218a96301905b8cd6046c4d492",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7d80fed_5cdb286f",
+        "filename": "services/core/java/com/android/server/broadcastradio/aidl/ConversionUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 351,
+      "author": {
+        "id": 1968286
+      },
+      "writtenOn": "2026-01-25T05:02:56Z",
+      "side": 1,
+      "message": "should this be `identifierTypeToHalIdentifierType()` to handle the conversion of identifier types?",
+      "range": {
+        "startLine": 351,
+        "startChar": 20,
+        "endLine": 351,
+        "endChar": 54
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "2143e7fb_a8e25896",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/broadcastradio/aidl/ConversionUtils.java",
+              "range": {
+                "startLine": 351,
+                "startChar": 0,
+                "endLine": 352,
+                "endChar": 0
+              },
+              "replacement": "        hwId.type \u003d identifierTypeToHalIdentifierType(id.getType());\n"
+            }
+          ]
+        }
+      ],
+      "revId": "eb844d89b24a36218a96301905b8cd6046c4d492",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f243c6f1_777e37dd",
+        "filename": "services/core/java/com/android/server/broadcastradio/aidl/ConversionUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1968286
+      },
+      "writtenOn": "2026-01-25T05:02:56Z",
+      "side": 1,
+      "message": "this can be `static`.",
+      "range": {
+        "startLine": 361,
+        "startChar": 4,
+        "endLine": 361,
+        "endChar": 11
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "8eeec111_117d30a1",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/broadcastradio/aidl/ConversionUtils.java",
+              "range": {
+                "startLine": 361,
+                "startChar": 0,
+                "endLine": 362,
+                "endChar": 0
+              },
+              "replacement": "    private static @IdentifierType int identifierTypeToHalIdentifierType(int identifierType) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "eb844d89b24a36218a96301905b8cd6046c4d492",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
