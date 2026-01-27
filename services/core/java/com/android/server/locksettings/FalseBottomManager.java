@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 The Android Open Source Project
+ * Copyright (C) 2024 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -11,7 +11,7 @@
  * distributed under the License is distributed on an "AS IS" BASIS,
  * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
  * See the License for the specific language governing permissions and
- * limitations under the License
+ * limitations under the License.
  */
 
 package com.android.server.locksettings;
@@ -40,25 +40,9 @@ import java.util.List;
 /**
  * Manages the "False Bottom" dual-profile authentication feature.
  *
- * <p>
- * This feature allows users to configure a secondary credential (PIN, password,
- * pattern,
- * fingerprint, or face) that unlocks a different hidden Android user profile.
- * When the secondary
- * credential is entered at the lock screen, the system seamlessly switches to
- * and unlocks the
- * secondary profile, providing plausible deniability.
- *
- * <p>
- * Key design principles:
- * <ul>
- * <li>The secondary profile is a hidden full secondary user
- * (USER_TYPE_FULL_SECONDARY_HIDDEN)
- * <li>Primary credentials always take precedence over secondary credentials
- * <li>Credential verification is performed in constant time to prevent timing
- * attacks
- * <li>Secondary profile existence is not revealed through storage metadata
- * </ul>
+ * False bottom allows users to set up a secondary credential that unlocks a hidden
+ * user profile instead of the primary one. The secondary profile is completely
+ * separate and provides plausible deniability.
  *
  * @hide
  */

@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 The Android Open Source Project
+ * Copyright (C) 2024 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -11,7 +11,7 @@
  * distributed under the License is distributed on an "AS IS" BASIS,
  * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
  * See the License for the specific language governing permissions and
- * limitations under the License
+ * limitations under the License.
  */
 
 package com.android.server.biometrics;
@@ -39,17 +39,10 @@ import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 /**
- * Helper class to manage false bottom biometric authentication.
+ * Handles biometric authentication routing for false bottom profiles.
  *
- * <p>This class provides methods to determine if a biometric authentication should
- * route to a hidden secondary user profile (false bottom) instead of the current user.
- *
- * <p>Key responsibilities:
- * <ul>
- *   <li>Check if false bottom is enabled for biometric unlock
- *   <li>Determine if an authenticated biometric belongs to a false bottom user
- *   <li>Initiate user switch when false bottom biometric is detected
- * </ul>
+ * When a biometric matches a secondary (hidden) user's enrollment, this helper
+ * initiates the user switch to reveal the false bottom profile.
  *
  * @hide
  */
@@ -260,16 +253,7 @@ public class FalseBottomBiometricHelper {
         return false;
     }
 
-    /**
-     * Initiates a user switch to the false bottom user with async completion callback.
-     *
-     * <p>This method registers a UserSwitchObserver to track the user switch completion,
-     * providing a callback when the switch finishes or times out. This prevents race
-     * conditions where authentication completes before the user switch is finished.
-     *
-     * @param targetUserId The user ID to switch to
-     * @param callback Callback to notify on completion or failure
-     */
+    /** Async user switch with callback. Times out after USER_SWITCH_TIMEOUT_MS. */
     public void switchToFalseBottomUserAsync(@UserIdInt int targetUserId,
             @NonNull UserSwitchCallback callback) {
         final AtomicBoolean completed = new AtomicBoolean(false);
@@ -314,7 +298,6 @@ public class FalseBottomBiometricHelper {
                 @Override
                 public void onUserSwitching(int newUserId, android.os.IRemoteCallback reply)
                         throws RemoteException {
-                    // Called when switch is starting, not complete yet
                     if (reply != null) {
                         reply.sendResult(null);
                     }
@@ -322,12 +305,10 @@ public class FalseBottomBiometricHelper {
 
                 @Override
                 public void onForegroundProfileSwitch(int newProfileId) throws RemoteException {
-                    // Not relevant for our use case
                 }
 
                 @Override
                 public void onLockedBootComplete(int newUserId) throws RemoteException {
-                    // Not relevant for our use case
                 }
             }, TAG);
 
@@ -352,16 +333,8 @@ public class FalseBottomBiometricHelper {
     }
 
     /**
-     * Called when biometric authentication succeeds on the lock screen.
-     * Determines if false bottom routing is needed and initiates user switch with callback.
-     *
-     * <p>This is the preferred method for handling biometric unlock as it properly
-     * waits for user switch completion before reporting success.
-     *
-     * @param authenticatedUserId User whose biometric was authenticated
-     * @param currentUserId Currently active foreground user
-     * @param callback Callback for user switch completion
-     * @return true if false bottom routing was detected and switch is being initiated
+     * Handles biometric unlock with async user switch.
+     * Returns true if false bottom routing was initiated.
      */
     public boolean handleBiometricUnlockAsync(
             @UserIdInt int authenticatedUserId,

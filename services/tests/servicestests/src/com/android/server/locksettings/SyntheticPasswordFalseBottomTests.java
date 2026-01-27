@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 The Android Open Source Project
+ * Copyright (C) 2024 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -61,7 +61,6 @@ public class SyntheticPasswordFalseBottomTests extends BaseLockSettingsServiceTe
         PropertyInvalidatedCache.disableForTestMode();
     }
 
-    // ==================== Primary Credential Tests ====================
 
     @Test
     public void testSetAndVerifyPrimaryCredential() throws RemoteException {
@@ -94,7 +93,6 @@ public class SyntheticPasswordFalseBottomTests extends BaseLockSettingsServiceTe
                         .getResponseCode());
     }
 
-    // ==================== False Bottom Credential Tests ====================
 
     @Test
     public void testSetAndVerifyFalseBottomCredential() throws RemoteException {
@@ -129,7 +127,6 @@ public class SyntheticPasswordFalseBottomTests extends BaseLockSettingsServiceTe
                         .getResponseCode());
     }
 
-    // ==================== Credential Change Tests ====================
 
     @Test
     public void testChangeFalseBottomCredential() throws RemoteException {
@@ -165,7 +162,6 @@ public class SyntheticPasswordFalseBottomTests extends BaseLockSettingsServiceTe
         assertEquals(CREDENTIAL_TYPE_NONE, mService.getCredentialType(FALSE_BOTTOM_USER));
     }
 
-    // ==================== PIN Tests ====================
 
     @Test
     public void testSetAndVerifyFalseBottomPIN() throws RemoteException {
@@ -202,7 +198,6 @@ public class SyntheticPasswordFalseBottomTests extends BaseLockSettingsServiceTe
                 mService.verifyCredential(falseBottomPin, PRIMARY_USER, 0).getResponseCode());
     }
 
-    // ==================== Helper Constants ====================
 
     private static final int CREDENTIAL_TYPE_NONE =
             com.android.internal.widget.LockPatternUtils.CREDENTIAL_TYPE_NONE;

@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 The Android Open Source Project
+ * Copyright (C) 2024 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -11,7 +11,7 @@
  * distributed under the License is distributed on an "AS IS" BASIS,
  * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
  * See the License for the specific language governing permissions and
- * limitations under the License
+ * limitations under the License.
  */
 
 package com.android.server.locksettings;
@@ -55,7 +55,7 @@ public class FalseBottomServiceTests extends BaseLockSettingsServiceTests {
                 FalseBottomManager.SETTINGS_FALSE_BOTTOM_ENABLED, 1);
     }
 
-    // ==================== Feature Enable/Disable Tests ====================
+
 
     @Test
     public void testIsFalseBottomFeatureEnabled_whenDisabled_returnsFalse() {
@@ -73,7 +73,7 @@ public class FalseBottomServiceTests extends BaseLockSettingsServiceTests {
         assertTrue(mService.isFalseBottomFeatureEnabled());
     }
 
-    // ==================== Per-User Enable/Disable Tests ====================
+
 
     @Test
     public void testIsFalseBottomEnabled_defaultsToFalse() {
@@ -95,7 +95,6 @@ public class FalseBottomServiceTests extends BaseLockSettingsServiceTests {
         assertFalse(mService.isFalseBottomEnabled(PRIMARY_USER_ID));
     }
 
-    // ==================== Secondary User Configuration Tests ====================
 
     @Test
     public void testGetFalseBottomSecondaryUserId_defaultsToNoSecondaryUser() {
@@ -112,7 +111,6 @@ public class FalseBottomServiceTests extends BaseLockSettingsServiceTests {
         assertEquals(HIDDEN_SECONDARY_USER_ID, retrieved);
     }
 
-    // ==================== Credential Configuration Tests ====================
 
     @Test
     public void testHasFalseBottomSecondaryCredential_defaultsToFalse() {
@@ -144,7 +142,6 @@ public class FalseBottomServiceTests extends BaseLockSettingsServiceTests {
         secondaryCredential.zeroize();
     }
 
-    // ==================== Credential Verification Tests ====================
 
     @Test
     public void testVerifyCredential_primaryTakesPrecedence() throws Exception {
@@ -180,7 +177,6 @@ public class FalseBottomServiceTests extends BaseLockSettingsServiceTests {
         assertFalse(mService.hasFalseBottomSecondaryCredential(PRIMARY_USER_ID));
     }
 
-    // ==================== FalseBottomManager Unit Tests ====================
 
     @Test
     public void testFalseBottomManager_getCandidateUsers_returnsOnlyConfiguredUsers() {
@@ -240,7 +236,6 @@ public class FalseBottomServiceTests extends BaseLockSettingsServiceTests {
         assertEquals(HIDDEN_SECONDARY_USER_ID, result.secondaryUserId);
     }
 
-    // ==================== Cache Invalidation Tests ====================
 
     @Test
     public void testFalseBottomManager_cacheInvalidation_clearsEnabledCache() {
@@ -278,7 +273,6 @@ public class FalseBottomServiceTests extends BaseLockSettingsServiceTests {
         assertEquals(HIDDEN_SECONDARY_USER_ID, manager.getSecondaryProfileId(PRIMARY_USER_ID));
     }
 
-    // ==================== Credential Cleanup Tests ====================
 
     @Test
     public void testClearFalseBottomCredential_clearsConfiguration() {

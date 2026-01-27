@@ -4057,16 +4057,10 @@ public class LockSettingsService extends ILockSettings.Stub {
     }
 
     /**
-     * Attempts to verify a credential against false bottom configurations.
-     * This is called by doVerifyCredential when the primary credential check fails.
+     * Tries to verify a credential against false bottom configurations.
+     * Called when primary credential check fails.
      *
-     * <p>IMPORTANT: This method is designed to be constant-time to prevent timing attacks.
-     * It always iterates through ALL candidates and only returns the result at the end,
-     * preventing an attacker from determining which users have false bottom configured
-     * by measuring response times.
-     *
-     * @param credential The credential to verify
-     * @return FalseBottomVerificationResult with match info, or NO_MATCH
+     * Uses constant-time verification to prevent timing attacks.
      */
     private FalseBottomManager.FalseBottomVerificationResult tryFalseBottomVerification(
             LockscreenCredential credential) {
@@ -4076,15 +4070,12 @@ public class LockSettingsService extends ILockSettings.Stub {
 
         List<Integer> candidates = mFalseBottomManager.getCandidateUsersForFalseBottomVerification();
 
-        // Use constant-time approach: always check ALL candidates
-        // Store the first match but continue iterating to prevent timing attacks
+        // Check all candidates in constant time - don't return early on match
         FalseBottomManager.FalseBottomVerificationResult matchedResult = null;
 
         for (int primaryUserId : candidates) {
             int secondaryUserId = mFalseBottomManager.getSecondaryProfileId(primaryUserId);
             if (secondaryUserId == FalseBottomManager.NO_SECONDARY_USER) {
-                // Still need to do some work to maintain constant time
-                // Perform a dummy operation that takes similar time
                 performDummyCredentialWork();
                 continue;
             }
@@ -4105,8 +4096,6 @@ public class LockSettingsService extends ILockSettings.Stub {
                 if (authResult.gkResponse != null
                         && authResult.gkResponse.getResponseCode()
                                 == VerifyCredentialResponse.RESPONSE_OK) {
-                    // Found a match - store it but DON'T return early
-                    // This prevents timing attacks by always completing all iterations
                     if (matchedResult == null) {
                         Slogf.i(TAG, "False bottom credential matched for primary user %d, "
                                 + "switching to secondary user %d", primaryUserId, secondaryUserId);

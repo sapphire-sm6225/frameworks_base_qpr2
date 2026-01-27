@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 The Android Open Source Project
+ * Copyright (C) 2024 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -58,7 +58,6 @@ public class FalseBottomBiometricTests {
         mHelper = new FalseBottomBiometricHelper(mContext);
     }
 
-    // ==================== Feature Enable/Disable Tests ====================
 
     @Test
     public void testIsFeatureEnabled_whenDisabled_returnsFalse() {
@@ -76,7 +75,6 @@ public class FalseBottomBiometricTests {
         assertTrue(mHelper.isFeatureEnabled());
     }
 
-    // ==================== Biometric Enable/Disable Tests ====================
 
     @Test
     public void testIsBiometricFalseBottomEnabled_whenFeatureDisabled_returnsFalse() {
@@ -97,7 +95,6 @@ public class FalseBottomBiometricTests {
         assertFalse(mHelper.isBiometricFalseBottomEnabled(PRIMARY_USER_ID));
     }
 
-    // ==================== Biometric Route Result Tests ====================
 
     @Test
     public void testBiometricRouteResult_noRoute() {
@@ -117,7 +114,6 @@ public class FalseBottomBiometricTests {
         assertEquals(HIDDEN_PROFILE_ID, result.targetUserId);
     }
 
-    // ==================== Check Biometric Route Tests ====================
 
     @Test
     public void testCheckBiometricRoute_whenFeatureDisabled_returnsNoRoute() {
@@ -142,7 +138,6 @@ public class FalseBottomBiometricTests {
         assertFalse(result.shouldRoute);
     }
 
-    // ==================== Secondary User ID Tests ====================
 
     @Test
     public void testGetSecondaryBiometricUserId_whenNotConfigured_returnsNull() {
@@ -151,14 +146,12 @@ public class FalseBottomBiometricTests {
         assertEquals(UserHandle.USER_NULL, secondaryUserId);
     }
 
-    // ==================== Helper Instance Tests ====================
 
     @Test
     public void testHelperCreation_notNull() {
         assertNotNull(mHelper);
     }
 
-    // ==================== UserSwitchCallback Tests ====================
 
     @Test
     public void testUserSwitchCallback_onComplete_callsCallback() {
@@ -224,7 +217,6 @@ public class FalseBottomBiometricTests {
         assertFalse(timedOutFlag[0]);
     }
 
-    // ==================== handleBiometricUnlockAsync Tests ====================
 
     @Test
     public void testHandleBiometricUnlockAsync_whenFeatureDisabled_returnsFalse() {
