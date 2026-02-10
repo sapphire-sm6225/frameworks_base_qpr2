@@ -1810,6 +1810,11 @@ public class MediaRouter {
         @UnsupportedAppUsage(maxTargetSdk = Build.VERSION_CODES.R, trackingBug = 170729553)
         CharSequence getName(Resources res) {
             if (mNameResId != 0) {
+                String characteristics = android.os.SystemProperties.get("ro.build.characteristics");
+                if (mNameResId == com.android.internal.R.string.default_audio_route_name &&
+                    characteristics != null && characteristics.contains("tv")) {
+                    return Build.MODEL;
+                }
                 return res.getText(mNameResId);
             }
             return mName;
