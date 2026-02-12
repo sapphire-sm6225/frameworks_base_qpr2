@@ -717,7 +717,13 @@ public class PipTouchHandler {
 
     private void animateToNormalSize(Runnable callback) {
         // Save the current bounds as the user-resize bounds.
-        mPipResizeGestureHandler.setUserResizeBounds(mPipBoundsState.getBounds());
+        Rect currentBounds = mPipBoundsState.getBounds();
+        if (currentBounds.isEmpty()) {
+            ProtoLog.d(ShellProtoLogGroup.WM_SHELL_PICTURE_IN_PICTURE,
+                    "animateToNormalSize, Current bounds is empty, using normal bounds for userResizeBounds");
+            currentBounds = mPipBoundsState.getNormalBounds();
+        }
+        mPipResizeGestureHandler.setUserResizeBounds(currentBounds);
 
         final Size minMenuSize = mMenuController.getEstimatedMinMenuSize();
         final Rect normalBounds = mPipBoundsState.getNormalBounds();
@@ -731,6 +737,11 @@ public class PipTouchHandler {
     }
 
     private void animateToUnexpandedState(Rect restoreBounds) {
+        if (restoreBounds.isEmpty()) {
+            ProtoLog.d(ShellProtoLogGroup.WM_SHELL_PICTURE_IN_PICTURE,
+                    "animateToUnexpandedState, RestoreBounds is empty in animateToUnexpandedState, using normal bounds");
+            restoreBounds = mPipBoundsState.getNormalBounds();
+        }
         Rect restoredMovementBounds = new Rect();
         mPipBoundsAlgorithm.getMovementBounds(restoreBounds,
                 mInsetBounds, restoredMovementBounds, mIsImeShowing ? mImeHeight : 0);
