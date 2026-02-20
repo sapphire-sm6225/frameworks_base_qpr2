@@ -574,7 +574,7 @@ public class RescueParty {
                 // escalates to next level i.e. factory reset, as they happen in separate threads.
                 // Adding a check to prevent factory reset to execute before above reboot completes.
                 // Note: this reboot property is not persistent resets after reboot is completed.
-                if (isRebootPropertySet()) {
+                if (isRebootPropertySet() || isFactoryResetPropertySet()) {
                     return;
                 }
                 executeFactoryReset(context, level, failedPackage);
