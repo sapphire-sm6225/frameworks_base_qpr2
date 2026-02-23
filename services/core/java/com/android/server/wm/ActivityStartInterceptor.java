@@ -59,6 +59,9 @@ import android.util.Pair;
 import android.util.Slog;
 import android.util.SparseArray;
 
+import java.util.Arrays;
+import java.util.List;
+
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.app.BlockedAppActivity;
 import com.android.internal.app.HarmfulAppWarningActivity;
@@ -77,6 +80,15 @@ import com.android.server.wm.ActivityInterceptorCallback.ActivityInterceptResult
  */
 class ActivityStartInterceptor {
     private static final String TAG = "ActivityStartInterceptor";
+    private static final String DIGITAL_WELLBEING_PACKAGE = "com.google.android.apps.wellbeing";
+    private static final String ACTION_CONFIRM_APP_LAUNCH =
+            "com.google.android.apps.wellbeing.action.CONFIRM_APP_LAUNCH";
+    private static final List<String> INTERCEPT_PACKAGES = Arrays.asList(
+            "com.google.android.youtube",
+            "com.google.android.apps.messaging",
+            "com.google.android.gm",
+            "com.android.chrome"
+    );
 
     private final ActivityTaskManagerService mService;
     private final ActivityTaskSupervisor mSupervisor;
@@ -218,6 +230,9 @@ class ActivityStartInterceptor {
             return true;
         }
         if (interceptLockTaskModeViolationPackageIfNeeded()) {
+            return true;
+        }
+        if (interceptDigitalWellbeingIfNeeded()) {
             return true;
         }
         if (interceptHarmfulAppIfNeeded()) {
@@ -378,6 +393,32 @@ class ActivityStartInterceptor {
         mRInfo = mSupervisor.resolveIntent(mIntent, mResolvedType, mUserId, 0,
                 mRealCallingUid, mRealCallingPid);
         mAInfo = mSupervisor.resolveActivity(mIntent, mRInfo, mStartFlags, null /*profilerInfo*/);
+        return true;
+    }
+
+    private boolean interceptDigitalWellbeingIfNeeded() {
+        Slog.i(TAG, "Considering SpeedBump intercept");
+        if (mAInfo == null || mAInfo.packageName == null) {
+            Slog.i(TAG, "SpeedBump contemplation for " + mAInfo.packageName + ".");
+            return false;
+        }
+
+        if (DIGITAL_WELLBEING_PACKAGE.equals(mCallingPackage)) {
+            Slog.i(TAG, "SpeedBump launch from in DWB.");
+            return false;
+        }
+
+        if (!INTERCEPT_PACKAGES.contains(mAInfo.packageName)) {
+            Slog.i(TAG, "Item not in list.");
+            return false;
+        }
+
+        Slog.i(TAG, "Intercepting " + mAInfo.packageName + " for Digital Wellbeing confirmation.");
+
+        Intent launchIntent = getPackageManager().getLaunchIntentForPackage("com.google.android.apps.wellbeing");
+        if (launchIntent != null) {
+            startActivity(launchIntent);//null pointer check in case package name was not found
+        }
         return true;
     }
 
