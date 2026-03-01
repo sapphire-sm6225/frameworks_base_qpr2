@@ -1633,4 +1633,17 @@ public final class UsageStatsManager {
             throw re.rethrowFromSystemServer();
         }
     }
+
+    /**
+     * @hide
+     */
+    @SystemApi
+    @RequiresPermission(android.Manifest.permission.SUSPEND_APPS)
+    public void setAppInterception(String packageName, Intent interceptIntent) {
+        try {
+            mService.setAppInterception(packageName, interceptIntent, mContext.getUserId());
+        } catch (RemoteException re) {
+            throw re.rethrowFromSystemServer();
+        }
+    }
 }
