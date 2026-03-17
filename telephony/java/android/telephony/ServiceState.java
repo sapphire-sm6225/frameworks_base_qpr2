@@ -93,8 +93,10 @@ public class ServiceState implements Parcelable {
 
     /**
      * The phone is registered and locked.  Only emergency numbers are allowed. {@more}
+     * @deprecated This state is no longer used. Use {@link #STATE_OUT_OF_SERVICE} and
+     * {@link #isEmergencyOnly()} to check for emergency only service.
      */
-    //TODO: This state is not used anymore. It should be deprecated in a future release.
+    @Deprecated
     public static final int STATE_EMERGENCY_ONLY =
             TelephonyProtoEnums.SERVICE_STATE_EMERGENCY_ONLY;  // 2
 
@@ -181,9 +183,19 @@ public class ServiceState implements Parcelable {
     public static final int RIL_RADIO_TECHNOLOGY_EDGE = 2;
     /** @hide */
     public static final int RIL_RADIO_TECHNOLOGY_UMTS = 3;
-    /** @hide */
+    /**
+     * IS95A
+     * @deprecated This is no longer used.
+     * @hide
+     */
+    @Deprecated
     public static final int RIL_RADIO_TECHNOLOGY_IS95A = 4;
-    /** @hide */
+    /**
+     * IS95B
+     * @deprecated This is no longer used.
+     * @hide
+     */
+    @Deprecated
     public static final int RIL_RADIO_TECHNOLOGY_IS95B = 5;
     /** @hide */
     public static final int RIL_RADIO_TECHNOLOGY_1xRTT = 6;
@@ -221,8 +233,10 @@ public class ServiceState implements Parcelable {
 
     /**
      * LTE_CA
+     * @deprecated This is no longer used. Use {@link #RIL_RADIO_TECHNOLOGY_LTE} instead.
      * @hide
      */
+    @Deprecated
     public static final int RIL_RADIO_TECHNOLOGY_LTE_CA = 19;
 
     /**
