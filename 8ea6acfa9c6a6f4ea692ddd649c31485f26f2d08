@@ -33,6 +33,24 @@
       "message": "Hi @alecmouri@google.com \u0026 @aii@google.com, I see you have reviewed this patch, and if this patch can be merged into master branch? Or does this patch still need to be reviewed by someone else? If so, who else should I add to review this patch?",
       "revId": "8ea6acfa9c6a6f4ea692ddd649c31485f26f2d08",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df5fce71_7def6a30",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470474
+      },
+      "writtenOn": "2026-03-31T18:10:39Z",
+      "side": 1,
+      "message": "this has been merged internally, and will be published as part of AOSP releases. Please see https://source.android.com/docs/setup/about/faqs#android-latest-release",
+      "parentUuid": "d2d82fed_123339ed",
+      "revId": "8ea6acfa9c6a6f4ea692ddd649c31485f26f2d08",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
