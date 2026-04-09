@@ -146,8 +146,14 @@ final class RadioModule {
                             ConversionUtils.chunkFromHalProgramListChunk(programListChunk);
                     mProgramInfoCache.filterAndApplyChunk(chunk);
 
+                    int currentUserId = RadioServiceUserController.getCurrentUser();
                     for (int i = 0; i < mAidlTunerSessions.size(); i++) {
-                        mAidlTunerSessions.valueAt(i).onMergedProgramListUpdateFromHal(chunk);
+                        TunerSession session = mAidlTunerSessions.valueAt(i);
+                        if (session.mUserId != currentUserId
+                                && session.mUserId != UserHandle.USER_SYSTEM) {
+                            continue;
+                        }
+                        session.onMergedProgramListUpdateFromHal(chunk);
                     }
                 }
             });
