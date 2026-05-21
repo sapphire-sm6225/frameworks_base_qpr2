@@ -80,6 +80,7 @@ import android.os.Trace;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.os.storage.StorageManager;
+import android.os.storage.StorageVolume;
 import android.permission.PermissionControllerManager;
 import android.permission.PermissionManager;
 import android.system.ErrnoException;
@@ -3584,6 +3585,9 @@ class ContextImpl extends Context {
         final File[] result = new File[dirs.length];
         for (int i = 0; i < dirs.length; i++) {
             File dir = dirs[i];
+            // Whether vold IPC was skipped because the volume appeared unmounted.
+            // Null should indicate actual directory creation failure only.
+            boolean volumeMounted = true;
             if (!dir.exists()) {
                 try {
                     if (!tryCreateInProcess || !dir.mkdirs()) {
@@ -3591,7 +3595,14 @@ class ContextImpl extends Context {
                         if (!dir.exists()) {
                             // Failing to mkdir() may be okay, since we might not have
                             // enough permissions; ask vold to create on our behalf.
-                            sm.mkdirs(dir);
+                            // Skip vold IPC if volume is not mounted to avoid blocking mSync
+                            final StorageVolume vol = sm.getStorageVolume(dir);
+                            if (vol != null && !Environment.MEDIA_MOUNTED
+                                    .equals(vol.getState())) {
+                                volumeMounted = false;
+                            } else {
+                                sm.mkdirs(dir);
+                            }
                         }
                     }
                 } catch (Exception e) {
@@ -3599,7 +3610,7 @@ class ContextImpl extends Context {
                     dir = null;
                 }
             }
-            if (dir != null && !dir.canWrite()) {
+            if (dir != null && volumeMounted && !dir.canWrite()) {
                 // Older versions of the MediaProvider mainline module had a rare early boot race
                 // condition where app-private dirs could be created with the wrong permissions;
                 // fix this up here. This check should be very fast, because dir.exists() above
