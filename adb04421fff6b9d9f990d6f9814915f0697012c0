@@ -16,6 +16,29 @@
       "message": "Hi Malek,\nCould you review this patch? There\u0027s more context in the bug, in case you have a better suggestion.\n\nThanks",
       "revId": "adb04421fff6b9d9f990d6f9814915f0697012c0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d04d7ed9_dcde33ab",
+        "filename": "core/java/android/app/ContextImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 3597,
+      "author": {
+        "id": 3403653
+      },
+      "writtenOn": "2026-05-26T16:11:54Z",
+      "side": 1,
+      "message": "```suggestion\n                            // Skip vold IPC if volume is not mounted to avoid blocking mSync\n```",
+      "range": {
+        "startLine": 3596,
+        "startChar": 26,
+        "endLine": 3597,
+        "endChar": 34
+      },
+      "revId": "adb04421fff6b9d9f990d6f9814915f0697012c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
