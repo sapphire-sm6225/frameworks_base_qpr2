@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "777d3a59_57317566",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 3403653
+      },
+      "writtenOn": "2026-05-27T07:31:43Z",
+      "side": 1,
+      "message": "```suggestion\nall threads sharing mSync.\n```",
+      "range": {
+        "startLine": 12,
+        "startChar": 55,
+        "endLine": 14,
+        "endChar": 43
+      },
+      "revId": "36c87866f2789cf8650a950d7fac7d5cbf44431b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ccf08428_dca39cb9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 3403653
+      },
+      "writtenOn": "2026-05-27T07:31:43Z",
+      "side": 1,
+      "message": "```suggestion\nblock while preserving normal behavior once the volume is mounted.\n```",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 76
+      },
+      "revId": "36c87866f2789cf8650a950d7fac7d5cbf44431b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
