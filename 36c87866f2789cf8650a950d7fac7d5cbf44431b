@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e67ece7c_a67174ba",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 4493799
+      },
+      "writtenOn": "2026-05-27T10:16:39Z",
+      "side": 1,
+      "message": "I’ve applied the suggestion.",
+      "parentUuid": "777d3a59_57317566",
+      "range": {
+        "startLine": 12,
+        "startChar": 55,
+        "endLine": 14,
+        "endChar": 43
+      },
+      "revId": "36c87866f2789cf8650a950d7fac7d5cbf44431b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ccf08428_dca39cb9",
@@ -37,6 +61,30 @@
       "writtenOn": "2026-05-27T07:31:43Z",
       "side": 1,
       "message": "```suggestion\nblock while preserving normal behavior once the volume is mounted.\n```",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 76
+      },
+      "revId": "36c87866f2789cf8650a950d7fac7d5cbf44431b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71e0501e_48b9a33a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 4493799
+      },
+      "writtenOn": "2026-05-27T10:16:39Z",
+      "side": 1,
+      "message": "I’ve applied the suggestion.",
+      "parentUuid": "ccf08428_dca39cb9",
       "range": {
         "startLine": 19,
         "startChar": 0,

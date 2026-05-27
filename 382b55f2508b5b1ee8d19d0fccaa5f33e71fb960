@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "268824d0_51feb5c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4493799
+      },
+      "writtenOn": "2026-05-27T10:16:39Z",
+      "side": 1,
+      "message": "Update commit message",
+      "revId": "382b55f2508b5b1ee8d19d0fccaa5f33e71fb960",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
