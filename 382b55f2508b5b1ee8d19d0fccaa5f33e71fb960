@@ -50,6 +50,24 @@
       "message": "@gangsu.baek@lge.com,\nThe first call to sm.mkdirs(dir) shall be deleted. \nWhy do you keep it ?\nThanks and regards",
       "revId": "382b55f2508b5b1ee8d19d0fccaa5f33e71fb960",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a45ac482_91e87093",
+        "filename": "core/java/android/app/ContextImpl.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3595,
+      "author": {
+        "id": 4493799
+      },
+      "writtenOn": "2026-06-01T14:32:26Z",
+      "side": 1,
+      "message": "That\u0027s the part I missed. Thank you for checking.",
+      "parentUuid": "1ef72339_251a35ff",
+      "revId": "382b55f2508b5b1ee8d19d0fccaa5f33e71fb960",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
