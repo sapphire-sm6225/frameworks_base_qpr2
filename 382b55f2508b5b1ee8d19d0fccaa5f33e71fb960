@@ -33,6 +33,23 @@
       "message": "Shouldn\u0027t be merged to android14-tests-dev. Likely only relevant for main.",
       "revId": "382b55f2508b5b1ee8d19d0fccaa5f33e71fb960",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ef72339_251a35ff",
+        "filename": "core/java/android/app/ContextImpl.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 3595,
+      "author": {
+        "id": 1625934
+      },
+      "writtenOn": "2026-06-01T14:10:55Z",
+      "side": 1,
+      "message": "@gangsu.baek@lge.com,\nThe first call to sm.mkdirs(dir) shall be deleted. \nWhy do you keep it ?\nThanks and regards",
+      "revId": "382b55f2508b5b1ee8d19d0fccaa5f33e71fb960",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
