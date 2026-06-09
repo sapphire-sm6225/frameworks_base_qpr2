@@ -1031,6 +1031,8 @@ public class RingtoneManager {
                 return Environment.DIRECTORY_NOTIFICATIONS;
             case TYPE_ALARM:
                 return Environment.DIRECTORY_ALARMS;
+            case TYPE_ALL:
+                return Environment.DIRECTORY_RINGTONES;
             default:
                 throw new IllegalArgumentException("Unsupported ringtone type: " + type);
         }
