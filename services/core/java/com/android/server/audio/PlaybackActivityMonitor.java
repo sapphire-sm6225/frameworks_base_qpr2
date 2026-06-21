@@ -53,6 +53,7 @@ import android.os.RemoteException;
 import android.os.UserHandle;
 import android.text.TextUtils;
 import android.util.Log;
+import android.util.SparseArray;
 import android.util.SparseIntArray;
 
 import com.android.internal.annotations.GuardedBy;
@@ -164,7 +165,16 @@ public final class PlaybackActivityMonitor
     private int mPrivilegedAlarmActiveCount = 0;
     private final Consumer<AudioDeviceAttributes> mMuteAwaitConnectionTimeoutCb;
     private final FadeOutManager mFadeOutManager = new FadeOutManager();
-
+    /** Delay before executing fade-out, to verify winner actually has audible playback */
+    private static final int FADE_OUT_DELAY_CHECK_MS = 300;
+    /**
+     * Pending fade-out player lists keyed by loser uid, guarded by mPlayerLock.
+     * When a new fade-out is requested for the same loser, the old entry is removed
+     * (invalidating the stale delayed message which becomes a no-op).
+     */
+    @GuardedBy("mPlayerLock")
+    private final SparseArray<ArrayList<AudioPlaybackConfiguration>> mPendingFadeLists =
+            new SparseArray<>();
     PlaybackActivityMonitor(Context context, int maxAlarmVolume,
             Consumer<AudioDeviceAttributes> muteTimeoutCallback,
             Function<Integer, Boolean> isStreamMutedCb) {
@@ -1011,11 +1021,92 @@ public final class PlaybackActivityMonitor
                 }
             }
             if (loserHasActivePlayers) {
-                mFadeOutManager.fadeOutUid(loser.getClientUid(), apcsToFadeOut);
+                final int winnerUsage = winner.getAudioAttributes().getUsage();
+                // Only delay fade-out for USAGE_MEDIA and USAGE_GAME winners.
+                // Other usages (notifications, alarms, voice calls, etc.) must
+                // fade out the loser immediately without delay.
+                if (winnerUsage == AudioAttributes.USAGE_MEDIA
+                        || winnerUsage == AudioAttributes.USAGE_GAME) {
+                    final int winnerUid = winner.getClientUid();
+                    final int loserUid = loser.getClientUid();
+
+                    // Invalidate any previous pending fade-out for the same loser uid.
+                    // The stale message will arrive and find no fadeList -> no-op.
+                    mPendingFadeLists.remove(loserUid);
+
+                    // Store the fade list and send delayed message.
+                    mPendingFadeLists.put(loserUid, apcsToFadeOut);
+
+                    Message msg = mEventHandler.obtainMessage(
+                            MSG_L_DELAYED_FADE_OUT_CHECK, winnerUid, loserUid);
+                    mEventHandler.sendMessageDelayed(msg, FADE_OUT_DELAY_CHECK_MS);
+                } else {
+                    // Non-media/game usage: fade out immediately (original behavior).
+                    mFadeOutManager.fadeOutUid(loser.getClientUid(), apcsToFadeOut);
+                }
             }
         }
 
         return loserHasActivePlayers;
+    }
+
+    private void handleDelayedFadeOutCheck(int winnerUid, int loserUid) {
+        synchronized (mPlayerLock) {
+            final ArrayList<AudioPlaybackConfiguration> fadeList =
+                    mPendingFadeLists.get(loserUid);
+            if (fadeList == null) {
+                // Invalidated by a newer request or already processed.
+                return;
+            }
+            mPendingFadeLists.remove(loserUid);
+            // Verify loser still has active players (may have abandoned focus)
+            if (!hasActivePlayersForUidLocked(loserUid)) {
+                Log.i(TAG, "fadeOutPlayers() skipped: loser uid:" + loserUid
+                        + " no longer has active players");
+                return;
+            }
+            if (hasAudiblePlayerLocked(winnerUid)) {
+                mFadeOutManager.fadeOutUid(loserUid, fadeList);
+            } else {
+                Log.i(TAG, "fadeOutPlayers() skipped: winner uid:" + winnerUid
+                        + " has no audible playback, not fading out uid:" + loserUid);
+            }
+        }
+    }
+
+    /**
+     * Check if the given uid has any active player that is actually producing audible output.
+     * Must be called with mPlayerLock held.
+     */
+    @GuardedBy("mPlayerLock")
+    private boolean hasAudiblePlayerLocked(int uid) {
+        for (AudioPlaybackConfiguration apc : mPlayers.values()) {
+            if (apc.getClientUid() == uid
+                    && apc.getPlayerState()
+                        == AudioPlaybackConfiguration.PLAYER_STATE_STARTED) {
+                int mutedState = apc.getMutedBy();
+                if ((mutedState & MUTED_BY_CLIENT_VOLUME) == 0) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    /**
+     * Check if the given uid still has any active (started) players.
+     * Must be called with mPlayerLock held.
+     */
+    @GuardedBy("mPlayerLock")
+    private boolean hasActivePlayersForUidLocked(int uid) {
+        for (AudioPlaybackConfiguration apc : mPlayers.values()) {
+            if (apc.getClientUid() == uid
+                    && apc.getPlayerState()
+                        == AudioPlaybackConfiguration.PLAYER_STATE_STARTED) {
+                return true;
+            }
+        }
+        return false;
     }
 
     @Override
@@ -1713,6 +1804,8 @@ public final class PlaybackActivityMonitor
      */
     private static final int MSG_IIL_UPDATE_PLAYER_FORMAT = 3;
 
+    private static final int MSG_L_DELAYED_FADE_OUT_CHECK = 4;
+
     private void initEventHandler() {
         mEventThread = new HandlerThread(TAG);
         mEventThread.start();
@@ -1720,6 +1813,10 @@ public final class PlaybackActivityMonitor
             @Override
             public void handleMessage(Message msg) {
                 switch (msg.what) {
+                    case MSG_L_DELAYED_FADE_OUT_CHECK:
+                        handleDelayedFadeOutCheck(msg.arg1, msg.arg2);
+                        break;
+
                     case MSG_L_TIMEOUT_MUTE_AWAIT_CONNECTION:
                         sEventLogger.enqueueAndLog("Timeout for muting waiting for "
                                 + (AudioDeviceAttributes) msg.obj + ", unmuting",
