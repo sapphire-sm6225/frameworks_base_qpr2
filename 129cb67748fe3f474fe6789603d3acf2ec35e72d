@@ -16,6 +16,23 @@
       "message": "Hi AOSP team, can you help me to review? thank you!",
       "revId": "129cb67748fe3f474fe6789603d3acf2ec35e72d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b7a38a6_08430fc4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1570284
+      },
+      "writtenOn": "2026-06-22T17:27:44Z",
+      "side": 1,
+      "message": "This issue was already addressed by change Ie3af9d72825e58c5d4ffa18fdd595dcd6dc39f99 on Mar 27th. Somehow this did not land in this branch. It would be best to CP that change to avoid conflicts",
+      "revId": "129cb67748fe3f474fe6789603d3acf2ec35e72d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
