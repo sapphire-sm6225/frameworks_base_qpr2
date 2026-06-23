@@ -843,6 +843,56 @@ public class CachedAppOptimizer {
     }
 
     /**
+     * Restores the freezer after dump. Unlike enableFreezer(true), this only restores
+     * frozen state for processes that are still freezable now.
+     */
+    public synchronized boolean restoreFreezerForDump() {
+        if (!mUseFreezer) {
+            return false;
+        }
+
+        mFreezerDisableCount--;
+
+        if (mFreezerDisableCount > 0) {
+            return true;
+        } else if (mFreezerDisableCount < 0) {
+            Slog.e(TAG_AM, "unbalanced call to restoreFreezerForDump, ignoring");
+            mFreezerDisableCount = 0;
+            return false;
+        }
+
+        synchronized (mAm) {
+            synchronized (mProcLock) {
+                mFreezerOverride = false;
+                Slog.d(TAG_AM, "freezer override set to false for dump");
+
+                mAm.mProcessList.forEachLruProcessesLOSP(true, process -> {
+                    if (process == null) {
+                        return;
+                    }
+
+                    final ProcessCachedOptimizerRecord opt = process.mOptRecord;
+                    if (!opt.hasFreezerOverride()) {
+                        return;
+                    }
+
+                    if (process.isFreezable()) {
+                        freezeAppAsyncLSP(process);
+                    } else if (DEBUG_FREEZER) {
+                        Slog.d(TAG_AM, "Skip restoring freeze after dump for "
+                                + process.getPid() + " " + process.processName
+                                + " curAdj=" + process.mState.getCurAdj());
+                    }
+
+                    opt.setFreezerOverride(false);
+                });
+            }
+        }
+
+        return true;
+    }
+
+    /**
      * Reads the flag value from DeviceConfig to determine whether app freezer
      * should be enabled, and starts the freeze/compaction thread if needed.
      */

@@ -2138,7 +2138,7 @@ public class ActivityManagerService extends IActivityManager.Stub
                         "meminfo", pw)) return;
                 PriorityDump.dump(mPriorityDumper, fd, pw, args);
             } finally {
-                mActivityManagerService.mOomAdjuster.mCachedAppOptimizer.enableFreezer(true);
+                mActivityManagerService.mOomAdjuster.mCachedAppOptimizer.restoreFreezerForDump();
             }
         }
     }
