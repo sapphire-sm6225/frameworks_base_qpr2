@@ -1748,8 +1748,7 @@ public class LogicalDisplayMapperTest {
 
     @Test
     @RequiresFlagsEnabled({Flags.FLAG_ENABLE_DISPLAY_EVENT_MERGING,
-            Flags.FLAG_COMMITTED_STATE_SEPARATE_EVENT,
-            Flags.FLAG_DISPLAY_LISTENER_PERFORMANCE_IMPROVEMENTS})
+            Flags.FLAG_COMMITTED_STATE_SEPARATE_EVENT})
     public void testUpdateLogicalDisplays_multiplePropertyChangesAreBatched() {
         // This test verifies that when multiple properties of a single display change in one
         // update cycle, they are batched into a single event notification with a combined mask.
@@ -1797,8 +1796,7 @@ public class LogicalDisplayMapperTest {
     }
 
     @Test
-    @RequiresFlagsEnabled({Flags.FLAG_ENABLE_DISPLAY_EVENT_MERGING,
-            Flags.FLAG_DISPLAY_LISTENER_PERFORMANCE_IMPROVEMENTS})
+    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_DISPLAY_EVENT_MERGING)
     public void testUpdateLogicalDisplays_multipleDisplaysChange_sendsDisplayCentricEvents() {
         // This test verifies that when two different displays change, the system sends two
         // separate, display-specific notifications.
