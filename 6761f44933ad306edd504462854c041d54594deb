@@ -50,6 +50,23 @@
       "message": "repo download -b change-1754662 platform/frameworks/base 1754662",
       "revId": "6761f44933ad306edd504462854c041d54594deb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9d091a8_49e3c92f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4886520
+      },
+      "writtenOn": "2026-07-01T15:45:14Z",
+      "side": 1,
+      "message": "1754662: Snap for 7514810 from 65cef543b4e8cfe062bb08344889a645414b04d2 to simpleperf-release | https://android-review.googlesource.com/c/platform/frameworks/base/+/1754662",
+      "revId": "6761f44933ad306edd504462854c041d54594deb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
