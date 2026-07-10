@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a46e6c7_294885a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1870696
+      },
+      "writtenOn": "2026-07-10T16:29:08Z",
+      "side": 1,
+      "message": "The change LGTM. I will wait for approval from @shikhamalhotra@google.com. Once approve, I can cherry-pick it to git_main.",
+      "revId": "7237b1eea894abb0cc76874bc2aa99c8a1c1d0f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
