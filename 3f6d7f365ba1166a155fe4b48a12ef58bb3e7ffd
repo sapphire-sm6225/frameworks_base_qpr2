@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2b80c7e_75644b0a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1970830
+      },
+      "writtenOn": "2026-07-17T02:30:34Z",
+      "side": 1,
+      "message": "Hi AOSP team, can you help me to review? thank you!",
+      "revId": "3f6d7f365ba1166a155fe4b48a12ef58bb3e7ffd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
