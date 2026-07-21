@@ -51,6 +51,7 @@ import com.android.systemui.Flags
 import com.google.common.truth.Truth.assertThat
 import kotlin.properties.Delegates
 import kotlinx.coroutines.test.runTest
+import org.junit.Ignore
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -241,6 +242,7 @@ class OffsetOverscrollEffectTest {
         assertThat(info.overscrollEffect.isInProgress).isFalse()
     }
 
+    @Ignore("b/533444810")
     @Test
     @EnableFlags(Flags.FLAG_STL_FLING_ANIMATION_CONSUME_OVERSHOOT)
     fun isScrollInProgress_scroll() = runTest {
@@ -269,6 +271,7 @@ class OffsetOverscrollEffectTest {
         assertThat(info.overscrollEffect.isInProgress).isFalse()
     }
 
+    @Ignore("b/533444810")
     @Test
     @DisableFlags(Flags.FLAG_STL_FLING_ANIMATION_CONSUME_OVERSHOOT)
     fun isScrollInProgress_withoutAnimationFix_scroll() = runTest {

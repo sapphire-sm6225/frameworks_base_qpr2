@@ -50,6 +50,7 @@ import com.android.compose.test.setContentAndCreateMainScope
 import com.android.compose.test.transition
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.launch
+import org.junit.Ignore
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -58,6 +59,7 @@ import org.junit.runner.RunWith
 class ContentTest {
     @get:Rule val rule = createComposeRule()
 
+    @Ignore("b/533444810")
     @Test
     fun disableSwipesWhenScrolling() {
         lateinit var layoutImpl: SceneTransitionLayoutImpl

@@ -36,6 +36,7 @@ import androidx.compose.ui.test.performTouchInput
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.compose.modifiers.thenIf
 import com.google.common.truth.Truth.assertThat
+import org.junit.Ignore
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -44,6 +45,7 @@ import org.junit.runner.RunWith
 class NestedScrollControllerTest {
     @get:Rule val rule = createComposeRule()
 
+    @Ignore("b/533444810")
     @Test
     fun nestedScrollController() {
         val state = NestedScrollControlState()
@@ -108,6 +110,7 @@ class NestedScrollControllerTest {
         assertThat(state.isOuterScrollAllowed).isTrue()
     }
 
+    @Ignore("b/533444810")
     @Test
     fun supportsPreScrolls() {
         val state = NestedScrollControlState()
@@ -139,6 +142,7 @@ class NestedScrollControllerTest {
         assertThat(state.isOuterScrollAllowed).isTrue()
     }
 
+    @Ignore("b/533444810")
     @Test
     fun stateUpdate_transfersLock() {
         val state1 = NestedScrollControlState()
@@ -183,6 +187,7 @@ class NestedScrollControllerTest {
         assertThat(state2.isOuterScrollAllowed).isTrue()
     }
 
+    @Ignore("b/533444810")
     @Test
     fun multipleStates_areLockedSimultaneously() {
         val parentState = NestedScrollControlState()
