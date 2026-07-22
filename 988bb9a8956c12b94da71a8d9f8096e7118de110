@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0375e053_8b755538",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006497
+      },
+      "writtenOn": "2026-07-22T11:26:08Z",
+      "side": 1,
+      "message": "Need to reformat. Not sure why my local checkout didn\u0027t automatically do this, but will apply to the whole stack.",
+      "revId": "988bb9a8956c12b94da71a8d9f8096e7118de110",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
