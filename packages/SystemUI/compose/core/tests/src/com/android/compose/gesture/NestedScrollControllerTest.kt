@@ -79,6 +79,7 @@ class NestedScrollControllerTest {
 
         // Outer scrolling is enabled again when stopping the scroll.
         rule.onRoot().performTouchInput { up() }
+        rule.waitForIdle()
         assertThat(state.isOuterScrollAllowed).isTrue()
     }
 
@@ -136,6 +137,7 @@ class NestedScrollControllerTest {
         assertThat(state.isOuterScrollAllowed).isFalse()
 
         rule.onRoot().performTouchInput { up() }
+        rule.waitForIdle()
         assertThat(state.isOuterScrollAllowed).isTrue()
     }
 
@@ -178,6 +180,7 @@ class NestedScrollControllerTest {
 
         // Finish the gesture.
         rule.onRoot().performTouchInput { up() }
+        rule.waitForIdle()
 
         // Everything is released.
         assertThat(state2.isOuterScrollAllowed).isTrue()
@@ -206,6 +209,7 @@ class NestedScrollControllerTest {
 
         // Release.
         rule.onRoot().performTouchInput { up() }
+        rule.waitForIdle()
         assertThat(parentState.isOuterScrollAllowed).isTrue()
         assertThat(grandParentState.isOuterScrollAllowed).isTrue()
     }

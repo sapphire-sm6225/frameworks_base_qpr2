@@ -85,6 +85,7 @@ class ContentTest {
 
         assertThat(content.areNestedSwipesAllowed()).isFalse()
         rule.onRoot().performTouchInput { up() }
+        rule.waitForIdle()
         assertThat(content.areNestedSwipesAllowed()).isTrue()
     }
 
