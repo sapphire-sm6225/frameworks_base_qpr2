@@ -774,6 +774,12 @@ class UserController implements Handler.Callback {
                 Slogf.w(TAG, "User's CE storage got locked unexpectedly, leaving user locked.");
                 return;
             }
+            synchronized (mLock) {
+                // Do not proceed if unexpected state or a stale user
+                if (mStartedUsers.get(userId) != uss || uss.state != STATE_RUNNING_LOCKED) {
+                    return;
+                }
+            }
 
             final TimingsTraceAndSlog t = new TimingsTraceAndSlog();
             t.traceBegin("UM.onBeforeUnlockUser-" + userId);
