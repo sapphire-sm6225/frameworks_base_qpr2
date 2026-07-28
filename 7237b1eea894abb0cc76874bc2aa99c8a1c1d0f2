@@ -51,6 +51,47 @@
       "message": "Adding Dipankar to review. The change looks good to me overall, if the volume itself is null, should we still make directories?",
       "revId": "7237b1eea894abb0cc76874bc2aa99c8a1c1d0f2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1782d54b_287715c6",
+        "filename": "core/java/android/app/ContextImpl.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3602,
+      "author": {
+        "id": 1941871
+      },
+      "writtenOn": "2026-07-28T13:21:30Z",
+      "side": 1,
+      "message": "we should make the directory null in this case otherwise it will crash subsequent file operations. You can then remove volumeMounted variable check on line 3613.",
+      "range": {
+        "startLine": 3600,
+        "startChar": 28,
+        "endLine": 3602,
+        "endChar": 54
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "17870af5_4d466926",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/app/ContextImpl.java",
+              "range": {
+                "startLine": 1,
+                "startChar": 0,
+                "endLine": 1,
+                "endChar": 0
+              },
+              "replacement": "                                dir \u003d null;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "7237b1eea894abb0cc76874bc2aa99c8a1c1d0f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
