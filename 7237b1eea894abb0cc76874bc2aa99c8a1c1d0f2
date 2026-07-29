@@ -92,6 +92,30 @@
       ],
       "revId": "7237b1eea894abb0cc76874bc2aa99c8a1c1d0f2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b07b1fbc_02ff2b95",
+        "filename": "core/java/android/app/ContextImpl.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 3602,
+      "author": {
+        "id": 4493799
+      },
+      "writtenOn": "2026-07-29T01:35:56Z",
+      "side": 1,
+      "message": "Setting dir \u003d null can cause external directory APIs such as getExternalCacheDir() to return null. Some callers do not expect a null return and may dereference the result without a null check, leading to an NPE. We previously observed this behavior in CTS test. Therefore, I introduced the volumeMounted flag to track the mount state separately while preserving the directory entry. This allows us to skip the potentially blocking vold IPC when the volume is not mounted without changing the API behavior by unexpectedly returning null",
+      "parentUuid": "1782d54b_287715c6",
+      "range": {
+        "startLine": 3600,
+        "startChar": 28,
+        "endLine": 3602,
+        "endChar": 54
+      },
+      "revId": "7237b1eea894abb0cc76874bc2aa99c8a1c1d0f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
