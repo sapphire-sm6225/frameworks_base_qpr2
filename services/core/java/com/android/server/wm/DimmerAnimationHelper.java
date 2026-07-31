@@ -188,18 +188,29 @@ public class DimmerAnimationHelper {
 
         if (!startProperties.hasSameVisualProperties(mRequestedProperties)) {
             EventLogTags.writeWmDimCancelAnim(dim.mDimSurface.getLayerId(), "new target values");
+            final boolean zeroDuration = getDimAnimationDuration(startProperties,
+                    mRequestedProperties) == 0;
             stopCurrentAnimation(dim.mDimSurface);
 
             if (dim.mSkipAnimation
+                    || zeroDuration
                     // If the container doesn't change but requests a dim change, then it is
                     // directly providing us the animated values
                     || (startProperties.hasSameDimmingContainer(mRequestedProperties)
                     && dim.isDimming())) {
+                if (zeroDuration) {
+                    // Cancelling an animation replaces the current state with its intermediate
+                    // value. A zero-duration update must apply the newly requested final state.
+                    mCurrentProperties.copyFrom(mRequestedProperties);
+                }
                 ProtoLog.d(WM_DEBUG_DIMMER,
                         "%s skipping animation and directly setting alpha=%f, blur=%d, color=%x",
                         dim, mRequestedProperties.mAlpha,
                         mRequestedProperties.mBlurRadius, mRequestedProperties.mColor);
                 setCurrentState(dim, t);
+                if (zeroDuration && mRequestedProperties.mAlpha == 0f && !dim.isDimming()) {
+                    dim.remove(t);
+                }
                 dim.mSkipAnimation = false;
             } else {
                 startAnimation(t, dim, startProperties, mRequestedProperties);
@@ -215,12 +226,25 @@ public class DimmerAnimationHelper {
             @NonNull SurfaceControl.Transaction t, @NonNull Dimmer.DimState dim,
             @NonNull Change from, @NonNull Change to) {
         ProtoLog.v(WM_DEBUG_DIMMER, "Starting animation on %s", dim);
+        float targetAlpha = to.mAlpha;
+        long targetColor = to.mColor;
         mAlphaAnimationSpec = getRequestedAnimationSpec(from, to);
+
+        if (mAlphaAnimationSpec.getDuration() == 0) {
+            // A zero-duration animation still finishes asynchronously on AnimationThread. Apply
+            // its final state in this transaction so it is visible to the next screen capture.
+            mCurrentProperties.copyFrom(to);
+            setCurrentState(dim, t);
+            if (targetAlpha == 0f && !dim.isDimming()) {
+                dim.remove(t);
+            }
+            mAlphaAnimationSpec = null;
+            return;
+        }
+
         mLocalAnimationAdapter = new LocalAnimationAdapter(mAlphaAnimationSpec,
                 mSurfaceAnimationRunner);
 
-        float targetAlpha = to.mAlpha;
-        long targetColor = to.mColor;
         EventLogTags.writeWmDimAnimate(dim.mDimSurface.getLayerId(), targetAlpha, to.mBlurRadius);
 
         mLocalAnimationAdapter.startAnimation(dim.mDimSurface, t,
@@ -255,8 +279,7 @@ public class DimmerAnimationHelper {
             @NonNull Change to) {
         final float startAlpha = Math.max(from.mAlpha, 0f);
         final int startBlur = Math.max(from.mBlurRadius, 0);
-        long duration = (long) (getDimDuration(to.mDimmingContainer)
-                * Math.abs(to.mAlpha - startAlpha));
+        final long duration = getDimAnimationDuration(from, to);
 
         final AnimationSpec spec =  new AnimationSpec(
                 new AnimationSpec.AnimationExtremes<>(startAlpha, to.mAlpha),
@@ -266,6 +289,12 @@ public class DimmerAnimationHelper {
         );
         ProtoLog.v(WM_DEBUG_DIMMER, "Dim animation requested: %s", spec);
         return spec;
+    }
+
+    private static long getDimAnimationDuration(@NonNull Change from, @NonNull Change to) {
+        final float startAlpha = Math.max(from.mAlpha, 0f);
+        return (long) (getDimDuration(to.mDimmingContainer)
+                * Math.abs(to.mAlpha - startAlpha));
     }
 
     /**
