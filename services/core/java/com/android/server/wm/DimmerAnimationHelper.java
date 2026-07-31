@@ -188,18 +188,29 @@ public class DimmerAnimationHelper {
 
         if (!startProperties.hasSameVisualProperties(mRequestedProperties)) {
             EventLogTags.writeWmDimCancelAnim(dim.mDimSurface.getLayerId(), "new target values");
+            final boolean zeroDuration = getDimAnimationDuration(startProperties,
+                    mRequestedProperties) == 0;
             stopCurrentAnimation(dim.mDimSurface);
 
             if (dim.mSkipAnimation
+                    || zeroDuration
                     // If the container doesn't change but requests a dim change, then it is
                     // directly providing us the animated values
                     || (startProperties.hasSameDimmingContainer(mRequestedProperties)
                     && dim.isDimming())) {
+                if (zeroDuration) {
+                    // Cancelling an animation replaces the current state with its intermediate
+                    // value. A zero-duration update must apply the newly requested final state.
+                    mCurrentProperties.copyFrom(mRequestedProperties);
+                }
                 ProtoLog.d(WM_DEBUG_DIMMER,
                         "%s skipping animation and directly setting alpha=%f, blur=%d, color=%x",
                         dim, mRequestedProperties.mAlpha,
                         mRequestedProperties.mBlurRadius, mRequestedProperties.mColor);
                 setCurrentState(dim, t);
+                if (zeroDuration && mRequestedProperties.mAlpha == 0f && !dim.isDimming()) {
+                    dim.remove(t);
+                }
                 dim.mSkipAnimation = false;
             } else {
                 startAnimation(t, dim, startProperties, mRequestedProperties);
@@ -255,8 +266,7 @@ public class DimmerAnimationHelper {
             @NonNull Change to) {
         final float startAlpha = Math.max(from.mAlpha, 0f);
         final int startBlur = Math.max(from.mBlurRadius, 0);
-        long duration = (long) (getDimDuration(to.mDimmingContainer)
-                * Math.abs(to.mAlpha - startAlpha));
+        final long duration = getDimAnimationDuration(from, to);
 
         final AnimationSpec spec =  new AnimationSpec(
                 new AnimationSpec.AnimationExtremes<>(startAlpha, to.mAlpha),
@@ -266,6 +276,12 @@ public class DimmerAnimationHelper {
         );
         ProtoLog.v(WM_DEBUG_DIMMER, "Dim animation requested: %s", spec);
         return spec;
+    }
+
+    private static long getDimAnimationDuration(@NonNull Change from, @NonNull Change to) {
+        final float startAlpha = Math.max(from.mAlpha, 0f);
+        return (long) (getDimDuration(to.mDimmingContainer)
+                * Math.abs(to.mAlpha - startAlpha));
     }
 
     /**
