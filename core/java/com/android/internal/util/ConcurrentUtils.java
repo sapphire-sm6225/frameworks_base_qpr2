@@ -19,6 +19,8 @@ package com.android.internal.util;
 import android.os.Process;
 import android.util.Slog;
 
+import java.util.ArrayDeque;
+import java.util.Deque;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.Executor;
@@ -34,6 +36,7 @@ import java.util.concurrent.atomic.AtomicInteger;
  *
  * @hide
  */
+@android.ravenwood.annotation.RavenwoodKeepWholeClass
 public class ConcurrentUtils {
 
     private ConcurrentUtils() {
@@ -93,8 +96,8 @@ public class ConcurrentUtils {
     }
 
     /**
-     * Waits for {@link CountDownLatch#countDown()} to be called on the {@param countDownLatch}.
-     * <p>If {@link CountDownLatch#countDown()} doesn't occur within {@param timeoutMs}, this
+     * Waits for {@link CountDownLatch#countDown()} to be called on the {@code countDownLatch}.
+     * <p>If {@link CountDownLatch#countDown()} doesn't occur within {@code timeoutMs}, this
      * method will throw {@code IllegalStateException}
      * <p>If {@code InterruptedException} occurs, this method will interrupt the current thread
      * and throw {@code IllegalStateException}
@@ -134,6 +137,17 @@ public class ConcurrentUtils {
         }
     }
 
+    /**
+     * Creates an {@link Executor} that executes submitted tasks sequentially on the given delegate
+     * executor.
+     *
+     * @param executor the underlying executor to run tasks on
+     * @return a sequential executor
+     */
+    public static Executor newSequentialExecutor(Executor executor) {
+        return new SequentialExecutor(executor);
+    }
+
     private static class DirectExecutor implements Executor {
 
         @Override
@@ -144,6 +158,104 @@ public class ConcurrentUtils {
         @Override
         public String toString() {
             return "DIRECT_EXECUTOR";
+        }
+    }
+
+    private static final class SequentialExecutor implements Executor {
+        private enum WorkerState {
+            IDLE,
+            QUEUING,
+            QUEUED,
+            RUNNING,
+        }
+
+        private final Executor mExecutor;
+        private final Deque<Runnable> mQueue = new ArrayDeque<>();
+        private WorkerState mState = WorkerState.IDLE;
+        private long mWorkerRunCount = 0;
+        private final QueueWorker mWorker = new QueueWorker();
+
+        SequentialExecutor(Executor executor) {
+            if (executor == null) {
+                throw new NullPointerException("executor cannot be null");
+            }
+            this.mExecutor = executor;
+        }
+
+        @Override
+        public void execute(Runnable task) {
+            if (task == null) {
+                throw new NullPointerException("task cannot be null");
+            }
+            long oldRunCount;
+            synchronized (mQueue) {
+                if (mState == WorkerState.RUNNING || mState == WorkerState.QUEUED) {
+                    mQueue.add(task);
+                    return;
+                }
+                oldRunCount = mWorkerRunCount;
+                mQueue.add(task);
+                mState = WorkerState.QUEUING;
+            }
+
+            boolean submitted = false;
+            try {
+                mExecutor.execute(mWorker);
+                submitted = true;
+            } finally {
+                if (!submitted) {
+                    synchronized (mQueue) {
+                        if ((mState == WorkerState.QUEUING || mState == WorkerState.QUEUED)
+                                && mQueue.removeLastOccurrence(task)) {
+                            mState = WorkerState.IDLE;
+                        }
+                    }
+                }
+            }
+
+            synchronized (mQueue) {
+                if (mState == WorkerState.QUEUING && mWorkerRunCount == oldRunCount) {
+                    mState = WorkerState.QUEUED;
+                }
+            }
+        }
+
+        private class QueueWorker implements Runnable {
+            @Override
+            public void run() {
+                try {
+                    workOnQueue();
+                } catch (Error e) {
+                    synchronized (mQueue) {
+                        mState = WorkerState.IDLE;
+                    }
+                    throw e;
+                }
+            }
+
+            private void workOnQueue() {
+                while (true) {
+                    Runnable task;
+                    synchronized (mQueue) {
+                        if (mState == WorkerState.QUEUING) {
+                            // execute() has not returned yet, but worker has started.
+                        }
+                        task = mQueue.poll();
+                        if (task == null) {
+                            mState = WorkerState.IDLE;
+                            return;
+                        }
+                        mState = WorkerState.RUNNING;
+                        mWorkerRunCount++;
+                    }
+
+                    try {
+                        task.run();
+                    } catch (Throwable t) {
+                        Slog.e("SequentialExecutor", "Exception executing task " + task, t);
+                    }
+                }
+            }
         }
     }
 }
