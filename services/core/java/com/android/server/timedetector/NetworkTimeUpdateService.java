@@ -45,6 +45,7 @@ import com.android.internal.annotations.GuardedBy;
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.util.DumpUtils;
 import com.android.server.LocalServices;
+import com.android.server.concurrent.SystemServerExecutors;
 
 import java.io.FileDescriptor;
 import java.io.PrintWriter;
@@ -77,10 +78,10 @@ public class NetworkTimeUpdateService extends Binder {
     private final Engine.RefreshCallbacks mRefreshCallbacks;
     private final Engine mEngine;
 
-    // Blocking NTP lookup is done using this handler
-    private final Handler mHandler;
+    // Blocking NTP lookup is done using this dispatcher
+    private final SystemServerExecutors.Dispatcher mDispatcher;
 
-    // This field is only updated and accessed by the mHandler thread (except dump()).
+    // This field is only updated and accessed by the mDispatcher thread (except dump()).
     @GuardedBy("mLock")
     @Nullable
     private Network mDefaultNetwork = null;
@@ -126,21 +127,20 @@ public class NetworkTimeUpdateService extends Binder {
             }
         };
 
-        HandlerThread thread = new HandlerThread(TAG);
-        thread.start();
-        mHandler = thread.getThreadHandler();
+        mDispatcher = SystemServerExecutors.Dispatcher.createSequentialBlocking(TAG);
     }
 
     /** Initialize the receivers and initiate the first NTP request */
     public void systemRunning() {
         // Listen for network connectivity changes.
         NetworkConnectivityCallback networkConnectivityCallback = new NetworkConnectivityCallback();
-        mCM.registerDefaultNetworkCallback(networkConnectivityCallback, mHandler);
+        mCM.registerDefaultNetworkCallback(networkConnectivityCallback,
+                mDispatcher.getRegistrationHandler());
 
         // Listen for user settings changes.
         ContentResolver resolver = mContext.getContentResolver();
         AutoTimeSettingObserver autoTimeSettingObserver =
-                new AutoTimeSettingObserver(mHandler, mContext);
+                new AutoTimeSettingObserver(mDispatcher.getRegistrationHandler(), mContext);
         resolver.registerContentObserver(Settings.Global.getUriFor(Settings.Global.AUTO_TIME),
                 false, autoTimeSettingObserver);
     }
@@ -211,9 +211,9 @@ public class NetworkTimeUpdateService extends Binder {
         public void onAlarm() {
             // The OnAlarmListener has to complete quickly or an ANR will be triggered by the
             // platform regardless of the receiver thread used. Instead of blocking the receiver
-            // thread, the long-running / blocking work is posted to mHandler to allow onAlarm()
+            // thread, the long-running / blocking work is dispatched to mDispatcher to allow onAlarm()
             // to return immediately.
-            mHandler.post(this);
+            mDispatcher.execute(this);
         }
 
         @Override
@@ -222,7 +222,7 @@ public class NetworkTimeUpdateService extends Binder {
         }
     }
 
-    // All callbacks will be invoked using mHandler because of how the callback is registered.
+    // All callbacks will be invoked using mDispatcher because of how the callback is registered.
     private class NetworkConnectivityCallback extends ConnectivityManager.NetworkCallback {
         @Override
         public void onAvailable(@NonNull Network network) {
@@ -231,8 +231,8 @@ public class NetworkTimeUpdateService extends Binder {
                 mDefaultNetwork = network;
             }
 
-            // Running on mHandler so invoke directly.
-            onPollNetworkTime("network available");
+            // Dispatched via mDispatcher so shared background looper is never blocked by socket queries.
+            mDispatcher.execute(() -> onPollNetworkTime("network available"));
         }
 
         @Override

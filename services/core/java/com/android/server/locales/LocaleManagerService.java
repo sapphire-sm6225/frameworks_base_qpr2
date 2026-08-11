@@ -114,24 +114,18 @@ public class LocaleManagerService extends SystemService {
         mActivityManagerInternal = LocalServices.getService(ActivityManagerInternal.class);
         mPackageManager = mContext.getPackageManager();
 
-        HandlerThread broadcastHandlerThread = new HandlerThread(TAG,
-                Process.THREAD_PRIORITY_BACKGROUND);
-        broadcastHandlerThread.start();
+        SystemServerExecutors.Dispatcher dispatcher =
+                SystemServerExecutors.Dispatcher.createBackground(TAG);
 
         SystemAppUpdateTracker systemAppUpdateTracker =
                 new SystemAppUpdateTracker(this);
-        broadcastHandlerThread.getThreadHandler().postAtFrontOfQueue(new Runnable() {
-            @Override
-            public void run() {
-                systemAppUpdateTracker.init();
-            }
-        });
+        dispatcher.execute(systemAppUpdateTracker::init);
 
         mBackupHelper = new LocaleManagerBackupHelper(this,
-                mPackageManager, broadcastHandlerThread);
+                mPackageManager, dispatcher.getRegistrationHandler());
         mPackageMonitor = new LocaleManagerServicePackageMonitor(mBackupHelper,
                 systemAppUpdateTracker, this);
-        mPackageMonitor.register(context, broadcastHandlerThread.getLooper(),
+        mPackageMonitor.register(context, dispatcher.getRegistrationLooper(),
                 UserHandle.ALL,
                 true);
     }

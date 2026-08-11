@@ -111,14 +111,14 @@ class LocaleManagerBackupHelper {
     private final BroadcastReceiver mUserMonitor;
 
     LocaleManagerBackupHelper(LocaleManagerService localeManagerService,
-            PackageManager packageManager, HandlerThread broadcastHandlerThread) {
+            PackageManager packageManager, Handler handler) {
         this(localeManagerService.mContext, localeManagerService, packageManager, Clock.systemUTC(),
-                broadcastHandlerThread, null, null, null);
+                handler, null, null, null);
     }
 
     @VisibleForTesting
     LocaleManagerBackupHelper(Context context, LocaleManagerService localeManagerService,
-            PackageManager packageManager, Clock clock, HandlerThread broadcastHandlerThread,
+            PackageManager packageManager, Clock clock, Handler handler,
             SparseArray<File> stagedDataFiles, File archivedPackagesFile,
             SharedPreferences delegateAppLocalePackages) {
         mContext = context;
@@ -133,7 +133,7 @@ class LocaleManagerBackupHelper {
         IntentFilter filter = new IntentFilter();
         filter.addAction(Intent.ACTION_USER_REMOVED);
         context.registerReceiverAsUser(mUserMonitor, UserHandle.ALL, filter,
-                null, broadcastHandlerThread.getThreadHandler());
+                null, handler);
     }
 
     @VisibleForTesting
