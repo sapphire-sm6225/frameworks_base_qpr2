@@ -3902,6 +3902,34 @@ public final class TvInputManagerService extends SystemService {
                 }
             }
         }
+
+        @Override
+        public void onBindingDied(ComponentName component) {
+            if (DEBUG) {
+                Slog.d(TAG, "onBindingDied(component=" + component + ")");
+            }
+            if (!mComponent.equals(component)) {
+                throw new IllegalArgumentException("Mismatched ComponentName: "
+                    mComponent + " (expected), " + component + " (actual).");
+            }
+            synchronized (mLock) {
+                UserState userState = getOrCreateUserStateLocked(mUserId);
+                ServiceState serviceState = userState.serviceStateMap.get(mComponent);
+                if (serviceState != null) {
+                    serviceState.reconnecting = true;
+                    serviceState.bound = false;
+                    serviceState.service = null;
+                    serviceState.callback = null;
+
+                    abortPendingCreateSessionRequestsLocked(serviceState, null, mUserId);
+                }
+            }
+        }
+
+        @Override
+        public void onNullBinding(ComponentName component) {
+            onBindingDied(component);
+        }
     }
 
     private final class ServiceCallback extends ITvInputServiceCallback.Stub {
