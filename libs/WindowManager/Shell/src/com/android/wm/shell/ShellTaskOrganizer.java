@@ -289,6 +289,7 @@ public class ShellTaskOrganizer extends TaskOrganizer {
     // Keeps track of all the tasks reported to this organizer (changes in windowing mode will
     // require us to report to both old and new listeners)
     private final SparseArray<TaskAppearedInfo> mTasks = new SparseArray<>();
+    private final ForegroundTaskRepository mForegroundTaskRepository;
 
     /** @see #setPendingLaunchCookieListener */
     private final ArrayMap<IBinder, TaskListener> mLaunchCookieToListener = new ArrayMap<>();
@@ -412,6 +413,7 @@ public class ShellTaskOrganizer extends TaskOrganizer {
         mCompatUI = compatUI;
         mRecentTasks = recentTasks;
         mUnfoldAnimationController = unfoldAnimationController.orElse(null);
+        mForegroundTaskRepository = new ForegroundTaskRepository(mainExecutor);
         if (shellInit != null) {
             shellInit.addInitCallback(this::onInit, this);
         }
@@ -993,6 +995,7 @@ public class ShellTaskOrganizer extends TaskOrganizer {
     private void onTaskAppeared(TaskAppearedInfo info) {
         final int taskId = info.getTaskInfo().taskId;
         mTasks.put(taskId, info);
+        mForegroundTaskRepository.onTaskAppeared(info.getTaskInfo());
         final TaskListener listener =
                 getTaskListener(info.getTaskInfo(), true /*removeLaunchCookieIfNeeded*/);
         ProtoLog.v(WM_SHELL_TASK_ORG, "Task appeared taskId=%d listener=%s", taskId, listener);
@@ -1072,6 +1075,7 @@ public class ShellTaskOrganizer extends TaskOrganizer {
             taskInfo.isInteractive = data.getTaskInfo().isInteractive;
 
             mTasks.put(taskInfo.taskId, new TaskAppearedInfo(taskInfo, data.getLeash()));
+            mForegroundTaskRepository.onTaskInfoChanged(taskInfo);
             final boolean updated = updateTaskListenerIfNeeded(
                     taskInfo, data.getLeash(), oldListener, newListener);
             if (!updated && oldListener != null) {
@@ -1149,6 +1153,7 @@ public class ShellTaskOrganizer extends TaskOrganizer {
             final TaskAppearedInfo appearedInfo = mTasks.get(taskId);
             final TaskListener listener = getTaskListener(appearedInfo.getTaskInfo());
             mTasks.remove(taskId);
+            mForegroundTaskRepository.onTaskVanished(taskId);
             if (listener != null) {
                 listener.onTaskVanished(taskInfo);
             }
@@ -1590,6 +1595,9 @@ public class ShellTaskOrganizer extends TaskOrganizer {
                         + " wmMode=" + windowingMode + " pkg=" + pkg + " bounds=" + bounds
                         + " running=" + running + " visible=" + visible + " focused=" + focused);
             }
+
+            pw.println();
+            mForegroundTaskRepository.dump(pw, innerPrefix);
 
             pw.println();
             pw.println(innerPrefix + mLaunchCookieToListener.size()
