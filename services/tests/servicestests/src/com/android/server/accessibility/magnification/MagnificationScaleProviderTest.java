@@ -35,6 +35,7 @@ import org.junit.Test;
 public class MagnificationScaleProviderTest {
 
     private static final int TEST_DISPLAY = Display.DEFAULT_DISPLAY + 1;
+    private static final int SECOND_TEST_DISPLAY = Display.DEFAULT_DISPLAY + 2;
     private static final int CURRENT_USER_ID = UserHandle.USER_SYSTEM;
     private static final int SECOND_USER_ID = CURRENT_USER_ID + 1;
 
@@ -96,5 +97,43 @@ public class MagnificationScaleProviderTest {
         mScaleProvider.onDisplayRemoved(TEST_DISPLAY);
 
         assertEquals(DEFAULT_SCALE, mScaleProvider.getScale(TEST_DISPLAY), 0);
+    }
+
+    @Test
+    public void onDisplayRemoved_scaleReadOnNonZeroUser_noCrash() {
+        // A non-zero user ID differs from its index in mUsersScales.
+        mScaleProvider.onUserChanged(SECOND_USER_ID);
+        assertEquals(DEFAULT_SCALE, mScaleProvider.getScale(TEST_DISPLAY), 0);
+
+        mScaleProvider.onDisplayRemoved(SECOND_TEST_DISPLAY);
+    }
+
+    @Test
+    public void onDisplayRemoved_multipleNonContiguousUsers_allClearedNoCrash() {
+        // Non-contiguous user IDs ensure keys do not match their array indices.
+        final int[] userIds = {UserHandle.USER_SYSTEM, 10, 13};
+        for (int userId : userIds) {
+            mScaleProvider.onUserChanged(userId);
+            mScaleProvider.putScale(TEST_SCALE, TEST_DISPLAY);
+        }
+
+        mScaleProvider.onDisplayRemoved(TEST_DISPLAY);
+
+        for (int userId : userIds) {
+            mScaleProvider.onUserChanged(userId);
+            assertEquals(DEFAULT_SCALE, mScaleProvider.getScale(TEST_DISPLAY), 0);
+        }
+    }
+
+    @Test
+    public void onDisplayRemoved_onlyClearsRemovedDisplay_otherDisplayRetained() {
+        mScaleProvider.onUserChanged(SECOND_USER_ID);
+        mScaleProvider.putScale(TEST_SCALE, TEST_DISPLAY);
+        mScaleProvider.putScale(TEST_SCALE, SECOND_TEST_DISPLAY);
+
+        mScaleProvider.onDisplayRemoved(TEST_DISPLAY);
+
+        assertEquals(DEFAULT_SCALE, mScaleProvider.getScale(TEST_DISPLAY), 0);
+        assertEquals(TEST_SCALE, mScaleProvider.getScale(SECOND_TEST_DISPLAY), 0);
     }
 }

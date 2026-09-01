@@ -121,7 +121,8 @@ public class MagnificationScaleProvider {
         synchronized (mLock) {
             final int userCounts = mUsersScales.size();
             for (int i = userCounts - 1; i >= 0; i--) {
-                mUsersScales.get(i).remove(displayId);
+                // Iterate outer values by index; removing from an inner array does not affect iteration.
+                mUsersScales.valueAt(i).remove(displayId);
             }
         }
     }
