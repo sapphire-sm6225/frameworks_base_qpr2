@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "451758c1_c53d7e8e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4087480
+      },
+      "writtenOn": "2026-09-02T21:01:58Z",
+      "side": 1,
+      "message": "Hi Chris, could you please approve this CP of https://googleplex-android-review.git.corp.google.com/c/platform/frameworks/base/+/29076611\n\nThis is needed for the other test cl in the topic to reference the constants",
+      "revId": "4ab936ed4e6aebc6c135c68e141056692083ccc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
