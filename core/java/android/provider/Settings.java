@@ -6825,6 +6825,18 @@ public final class Settings {
                 sProviderHolder,
                 Secure.class);
 
+        /**
+         * Stores the flattened ComponentName string of the current user-selected primary media
+         * source managed by CarMediaService (com.android.car). Written by CarMediaService on
+         * every playback source switch; read by MediaSessionService to force-update
+         * mMediaButtonSession to the new source's MediaSessionRecord, solving the problem
+         * AudioPlayerStateMonitor refect the old source (e.g. during INTERIM of AVRCP Passthrough Pause).
+         *
+         * @hide
+         */
+        @Readable
+        public static final String CAR_MEDIA_PRIMARY_SOURCE = "car_media_primary_source";
+
         @UnsupportedAppUsage
         private static final HashSet<String> MOVED_TO_LOCK_SETTINGS;
         @UnsupportedAppUsage

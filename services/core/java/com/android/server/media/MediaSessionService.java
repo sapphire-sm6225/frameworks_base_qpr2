@@ -46,6 +46,8 @@ import android.content.Intent;
 import android.content.IntentFilter;
 import android.content.pm.PackageManager;
 import android.content.pm.PackageManagerInternal;
+import android.database.ContentObserver;
+import android.net.Uri;
 import android.media.AudioManager;
 import android.media.AudioPlaybackConfiguration;
 import android.media.AudioSystem;
@@ -170,6 +172,7 @@ public class MediaSessionService extends SystemService implements Monitor {
     private AudioManager mAudioManager;
     private NotificationListener mNotificationListener;
     private boolean mHasFeatureLeanback;
+    private boolean mHasFeatureAutomotive;
     private ActivityManagerInternal mActivityManagerInternal;
     private UsageStatsManagerInternal mUsageStatsManagerInternal;
 
@@ -287,6 +290,8 @@ public class MediaSessionService extends SystemService implements Monitor {
                 }, null /* handler */);
         mHasFeatureLeanback = mContext.getPackageManager().hasSystemFeature(
                 PackageManager.FEATURE_LEANBACK);
+        mHasFeatureAutomotive = mContext.getPackageManager().hasSystemFeature(
+                PackageManager.FEATURE_AUTOMOTIVE);
 
         updateUser();
 
@@ -1227,6 +1232,53 @@ public class MediaSessionService extends SystemService implements Monitor {
             mLastMediaButtonReceiverHolder =
                     MediaButtonReceiverHolder.unflattenFromString(
                             mContext, mediaButtonReceiverInfo);
+            if (mHasFeatureAutomotive) {
+                registerCarMediaPrimarySourceObserver();
+            }
+        }
+
+        // Observe Settings.Secure.CAR_MEDIA_PRIMARY_SOURCE written by CarMediaService on every
+        // playback source switch. On change, force mMediaButtonSession to the new source's record
+        // directly, to solve the problem AudioPlayerStateMonitor which still reflects the old source
+        // (e.g. during AVRCP Pause Passthrough INTERIM)
+        private void registerCarMediaPrimarySourceObserver() {
+            Uri uri = Settings.Secure.getUriFor(Settings.Secure.CAR_MEDIA_PRIMARY_SOURCE);
+            mContentResolver.registerContentObserver(uri, false,
+                    new ContentObserver(mHandler) {
+                        @Override
+                        public void onChange(boolean selfChange) {
+                            onCarMediaPrimarySourceChanged();
+                        }
+                    });
+        }
+
+        private void onCarMediaPrimarySourceChanged() {
+            String flat = Settings.Secure.getString(mContentResolver,
+                    Settings.Secure.CAR_MEDIA_PRIMARY_SOURCE);
+            if (flat == null || flat.isEmpty()) {
+                return;
+            }
+            String targetPackage = ComponentName.unflattenFromString(flat) != null
+                    ? ComponentName.unflattenFromString(flat).getPackageName() : null;
+            if (targetPackage == null) {
+                return;
+            }
+            synchronized (mLock) {
+                List<MediaSessionRecord> sessions =
+                        mPriorityStack.getPriorityList(/* activeOnly= */ false, mFullUserId);
+                for (MediaSessionRecord session : sessions) {
+                    if (targetPackage.equals(session.getPackageName())) {
+                        if (DEBUG) {
+                            Log.d(TAG, "CarMedia source changed to " + targetPackage
+                                    + ", updating mMediaButtonSession to " + session);
+                        }
+                        mPriorityStack.updateMediaButtonSession(session);
+                        return;
+                    }
+                }
+                Log.w(TAG, "CarMedia source changed to " + targetPackage
+                        + " but no matching MediaSessionRecord found in stack");
+            }
         }
 
         public void destroySessionsForUserLocked(int userId) {
