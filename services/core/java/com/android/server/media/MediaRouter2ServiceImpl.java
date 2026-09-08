@@ -3524,15 +3524,17 @@ class MediaRouter2ServiceImpl {
         @NonNull
         private static List<RouterRecord> getIndividuallyActiveRouters(
                 MediaRouter2ServiceImpl service, List<RouterRecord> allRouterRecords) {
-            if (!service.mPowerManager.isInteractive() && !Flags.enableScreenOffScanning()) {
+            boolean isInteractive = service.mPowerManager.isInteractive();
+            if (!isInteractive && !Flags.enableScreenOffScanning()) {
                 return Collections.emptyList();
             }
 
             return allRouterRecords.stream()
                     .filter(
                             record ->
-                                    isPackageImportanceSufficientForScanning(
-                                                    service, record.mPackageName)
+                                    (isInteractive
+                                                    && isPackageImportanceSufficientForScanning(
+                                                            service, record.mPackageName))
                                             || record.mScanningState
                                                     == SCANNING_STATE_SCANNING_FULL)
                     .collect(Collectors.toList());
@@ -3540,12 +3542,14 @@ class MediaRouter2ServiceImpl {
 
         private static boolean areManagersScanning(
                 MediaRouter2ServiceImpl service, List<ManagerRecord> managerRecords) {
-            if (!service.mPowerManager.isInteractive() && !Flags.enableScreenOffScanning()) {
+            boolean isInteractive = service.mPowerManager.isInteractive();
+            if (!isInteractive && !Flags.enableScreenOffScanning()) {
                 return false;
             }
 
             return managerRecords.stream().anyMatch(manager ->
-                    (manager.mScanningState == SCANNING_STATE_WHILE_INTERACTIVE
+                    (isInteractive
+                            && manager.mScanningState == SCANNING_STATE_WHILE_INTERACTIVE
                             && isPackageImportanceSufficientForScanning(service,
                             manager.mOwnerPackageName))
                             || manager.mScanningState == SCANNING_STATE_SCANNING_FULL);
