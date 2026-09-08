@@ -33,6 +33,24 @@
       "message": "Hi @lihongyu@google.com could you please approve this CP of https://googleplex-android-review.git.corp.google.com/c/platform/frameworks/base/+/29076611\n\nThis is needed for the other test cl in the topic to reference the constants\n\nThank you!",
       "revId": "4ab936ed4e6aebc6c135c68e141056692083ccc4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "088e3ab7_57682099",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1650177
+      },
+      "writtenOn": "2026-09-08T08:04:35Z",
+      "side": 1,
+      "message": "I don\u0027t think we can cherrypick API to previous branch, especially that this is for test only.\n\nIs it possible to just hardcode the string in the CTS cherrypick?",
+      "parentUuid": "8cb548a6_91b6214e",
+      "revId": "4ab936ed4e6aebc6c135c68e141056692083ccc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
