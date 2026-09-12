@@ -1199,12 +1199,10 @@ public class ThermalManagerService extends SystemService {
         protected abstract void dump(PrintWriter pw, String prefix);
 
         protected void resendCurrentTemperatures() {
-            synchronized (mHalLock) {
-                List<Temperature> temperatures = getCurrentTemperatures(false, 0);
-                final int count = temperatures.size();
-                for (int i = 0; i < count; i++) {
-                    mCallback.onTemperatureChanged(temperatures.get(i));
-                }
+            List<Temperature> temperatures = getCurrentTemperatures(false, 0);
+            final int count = temperatures.size();
+            for (int i = 0; i < count; i++) {
+                mCallback.onTemperatureChanged(temperatures.get(i));
             }
         }
 
@@ -1213,11 +1211,9 @@ public class ThermalManagerService extends SystemService {
             public void serviceDied(long cookie) {
                 if (cookie == THERMAL_HAL_DEATH_COOKIE) {
                     Slog.e(TAG, "Thermal HAL service died cookie: " + cookie);
-                    synchronized (mHalLock) {
-                        connectToHal();
-                        // Post to listeners after reconnect to HAL.
-                        resendCurrentTemperatures();
-                    }
+                    connectToHal();
+                    // Post to listeners after reconnect to HAL.
+                    resendCurrentTemperatures();
                 }
             }
         }
