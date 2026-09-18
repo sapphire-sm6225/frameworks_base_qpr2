@@ -16,6 +16,23 @@
       "message": "Hi Reviewers, could you kindly review this CL?",
       "revId": "9bc01d9aa49ca38857abd0d1effc2f001d34e8bd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d49217c4_84afeb7e",
+        "filename": "services/core/java/com/android/server/display/DisplayManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1382,
+      "author": {
+        "id": 1936915
+      },
+      "writtenOn": "2026-09-18T11:32:09Z",
+      "side": 1,
+      "message": "When mirroring is switched on, we should get a callback `onDisplayBelongToTopologyChanged()` from Window Manager, that removes the display from the topology",
+      "revId": "9bc01d9aa49ca38857abd0d1effc2f001d34e8bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
