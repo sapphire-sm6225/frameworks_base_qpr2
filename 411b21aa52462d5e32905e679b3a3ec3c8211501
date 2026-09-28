@@ -1,0 +1,140 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbcfe111_6c5b6cec",
+        "filename": "services/core/java/com/android/server/power/stats/BatteryExternalStatsWorker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 1969763
+      },
+      "writtenOn": "2026-09-28T23:59:21Z",
+      "side": 1,
+      "message": "**[Internal Review - Alin Tcaciu] Comment placement for legacy Wi-Fi power reporting check**\n\nThe comment `// Only fetch WiFi power data if it is supported.` applies specifically to the legacy `mWifiManager.isEnhancedPowerReportingSupported()` path (`WifiPowerStatsCollector` still collects network stats, scan times, and active duration even when enhanced power reporting is unsupported).\n\nConsider moving the comments into the `else` block to match `UPDATE_BT` and `UPDATE_RADIO`.",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "889755b7_1c4de3d1",
+        "filename": "services/core/java/com/android/server/power/stats/BatteryExternalStatsWorker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1969763
+      },
+      "writtenOn": "2026-09-28T23:59:21Z",
+      "side": 1,
+      "message": "**[Internal Review - Mayank Agarwal]**\n\nSince `BatteryStatsImpl.getPowerStatsCollector()` is annotated `@Nullable`, consider adding a null check: `if (collector !\u003d null \u0026\u0026 collector.isEnabled())` before scheduling. While `POWER_COMPONENT_WIFI` is always present in production `BatteryStatsImpl`, a defensive check guards against `NullPointerExceptions` in test harnesses or custom injector environments where the collector may be absent.",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "14156c8f_313f7ac0",
+        "filename": "services/core/java/com/android/server/power/stats/BatteryStatsImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 12470,
+      "author": {
+        "id": 1969763
+      },
+      "writtenOn": "2026-09-28T23:59:21Z",
+      "side": 1,
+      "message": "**[Internal Review - Alin Tcaciu] Incorrect `@GuardedBy(\"this\")` annotation on `updateWifiState()`**\n\n`updateWifiState()` is annotated with `@GuardedBy(\"this\")`, even though it is designed to be called without holding the `BatteryStatsImpl` lock (it acquires `mWifiNetworkLock` for network stats I/O before `updateWifiBatteryStats()` acquires `synchronized (this)`). Both production callers (`BatteryExternalStatsWorker` and `BatteryStatsService.noteWifiControllerActivityInternal()`) invoke it unlocked.\n\nConsider removing `@GuardedBy(\"this\")` here (matching `noteModemControllerActivity()`) so callers and tests do not need to suppress `GuardedBy` warnings for `updateWifiState()`.",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9da6c2bf_dfbd69d3",
+        "filename": "services/core/java/com/android/server/power/stats/BatteryStatsImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 12474,
+      "author": {
+        "id": 1969763
+      },
+      "writtenOn": "2026-09-28T23:59:21Z",
+      "side": 1,
+      "message": "**[Internal Review - Mayank Agarwal]**\n\nConsider whether dynamic runtime toggling of `mWifiPowerStatsCollector.isEnabled()` could cause a historical traffic delta spike in `mLastWifiNetworkStats`.\n\nIf the collector is disabled after having been active (e.g. via an experiment rollback or device config update), `mLastWifiNetworkStats` will have remained frozen at its older baseline. A resumed call to `updateWifiState()` would compute `networkStatsDelta(latestStats, mLastWifiNetworkStats)`, attributing all traffic accumulated during that period to a single interval and skewing battery attribution.\n\nAdditionally, returning early here bypasses `mWifiActivity.getMonitoredRailChargeConsumedMaMs()`. It might be worth ensuring that devices equipped with energy monitoring rails still record rail charge into `BatteryStats` when the collector path is active.",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d7afa482_b89e4bcf",
+        "filename": "services/core/java/com/android/server/power/stats/BatteryStatsImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 12474,
+      "author": {
+        "id": 1969763
+      },
+      "writtenOn": "2026-09-28T23:59:21Z",
+      "side": 1,
+      "message": "**[Internal Review - Alin Tcaciu] Boot-window ordering before `onSystemReady()` and parity with `noteModemControllerActivity()`**\n\n1. In `BatteryStatsService.systemServicesReady()`, `setPowerStatsCollectorEnabled(POWER_COMPONENT_WIFI, true)` and `mWorker.systemServicesReady()` run during `PHASE_SYSTEM_SERVICES_READY`, whereas `mWifiPowerStatsCollector.setEnabled(...)` is only called later in `onSystemReady()` (`PHASE_ACTIVITY_MANAGER_READY`). If an `UPDATE_WIFI` sync runs in between, `isEnabled()` is still `false`, so `updateWifiState()` will record boot traffic into `mLastWifiNetworkStats` before `WifiPowerStatsCollector` takes its first baseline (`mLastNetworkStats \u003d\u003d null`), counting that early boot traffic twice.\n\n2. For parity with `updateWifiState()`, would it make sense to also guard `noteModemControllerActivity()` with `if (mMobileRadioPowerStatsCollector.isEnabled()) return;` in case `IBatteryStats.noteModemControllerActivity()` is invoked directly?",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "de89f4e5_66bbbfc1",
+        "filename": "services/tests/powerstatstests/src/com/android/server/power/stats/WifiPowerStatsCollectorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1969763
+      },
+      "writtenOn": "2026-09-28T23:59:21Z",
+      "side": 1,
+      "message": "**[Internal Review - Alin Tcaciu] Document the two consecutive `waitForBackgroundThread()` calls**\n\nTwo consecutive `waitForBackgroundThread()` calls can look like an accidental duplicate at first glance, even though both are needed here (the first drains the worker `sync()` task on the handler thread, and the second drains the `collectAndDeliverStats` task posted when `sync()` calls `collector.schedule()`).\n\nConsider adding a brief inline comment explaining the two handler hops so the second wait is not inadvertently removed in future cleanups.",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f7b6cee_a8c6a869",
+        "filename": "services/tests/powerstatstests/src/com/android/server/power/stats/WifiPowerStatsCollectorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1969763
+      },
+      "writtenOn": "2026-09-28T23:59:21Z",
+      "side": 1,
+      "message": "**[Internal Review - Alin Tcaciu] Pass a mock `NetworkStatsManager` to `@NonNull` parameter**\n\n`updateWifiState()` declares `@NonNull NetworkStatsManager networkStatsManager`, but `null` is passed here. Consider passing `mock(NetworkStatsManager.class)` to respect the `@NonNull` contract.",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4fa218cf_99fd9662",
+        "filename": "services/tests/powerstatstests/src/com/android/server/power/stats/WifiPowerStatsCollectorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1969763
+      },
+      "writtenOn": "2026-09-28T23:59:21Z",
+      "side": 1,
+      "message": "**[Internal Review - Alin Tcaciu] Assert controller activity durations and `APP_UID2` packet counts**\n\nSince line 415 passes non-zero controller durations (`new WifiActivityEnergyInfo(1100, 0, 1000, 6000, 200, 300)`) to `updateWifiState()`, consider also asserting `getScanTimeMillis()`, `getRxTimeMillis()`, `getTxTimeMillis()`, `getIdleTimeMillis()`, and `getSleepTimeMillis()` on `stats` (as in `getWifiBatteryStats()` at lines 355-359), as well as RX/TX packet counts on `uid2`, to verify that controller activity durations are not double-counted either.",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
