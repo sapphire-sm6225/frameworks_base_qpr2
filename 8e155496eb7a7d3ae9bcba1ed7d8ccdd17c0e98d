@@ -16,6 +16,24 @@
       "message": "Will it fail to remove for a race by the link https://android-review.googlesource.com/c/platform/frameworks/base/+/3665371?usp\u003dsearch ?\n\nAnd if it does, ViewRootImpl may crash directly, which will crash the app. Isn\u0027t it?",
       "revId": "8e155496eb7a7d3ae9bcba1ed7d8ccdd17c0e98d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e482d83a_44c8fed9",
+        "filename": "core/java/android/os/CombinedMessageQueue/MessageQueue.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1113,
+      "author": {
+        "id": 1059977
+      },
+      "writtenOn": "2026-09-29T03:28:28Z",
+      "side": 1,
+      "message": "Correct! 🎯\n\nIn the Android 16 (25Q2) `ConcurrentSkipListSet\u003cMessageNode\u003e` implementation, there was an ABA / mutable-key issue caused by `Message` object pooling while `MessageNode` wrappers were still in the skip list. When `queue.remove(msg)` failed as a result:\n\n- Without https://android-review.googlesource.com/c/platform/frameworks/base/+/3665371, `findOrRemoveMessages()` still returned `true`, silently leaving the sync barrier in `mPriorityQueue` and freezing the Looper thread.\n- With https://android-review.googlesource.com/c/platform/frameworks/base/+/3665371, `findOrRemoveMessages()` returns `false`, causing `removeSyncBarrier()` to throw `IllegalStateException` and crash `ViewRootImpl`.\n\nBoth https://android-review.googlesource.com/c/platform/frameworks/base/+/3665371 and this change were diagnostic patches and were abandoned because neither addressed that underlying root cause.\n\nIf you are maintaining an Android 16 (25Q2) tree, I recommend taking https://android-review.googlesource.com/c/platform/frameworks/base/+/3722310 instead, which disables the concurrent `MessageQueue` in `SystemUI` (the only process affected on 25Q2). Starting in Android 16 QPR1 (25Q3), I resolved the root cause by removing the `MessageNode` wrapper, disabling `Message` pooling when concurrent `MessageQueue` is active, and reworking the `removeSyncBarrier()` wakeup logic. In newer releases, I also replaced `ConcurrentSkipListSet` with `DeliQueue` and made `ViewRootImpl` barrier state transitions atomic.",
+      "parentUuid": "c61872e4_1b1f115c",
+      "revId": "8e155496eb7a7d3ae9bcba1ed7d8ccdd17c0e98d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
