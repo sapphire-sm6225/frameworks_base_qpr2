@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c61872e4_1b1f115c",
+        "filename": "core/java/android/os/CombinedMessageQueue/MessageQueue.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1113,
+      "author": {
+        "id": 1950678
+      },
+      "writtenOn": "2026-09-29T01:21:00Z",
+      "side": 1,
+      "message": "Will it fail to remove for a race by the link https://android-review.googlesource.com/c/platform/frameworks/base/+/3665371?usp\u003dsearch ?\n\nAnd if it does, ViewRootImpl may crash directly, which will crash the app. Isn\u0027t it?",
+      "revId": "8e155496eb7a7d3ae9bcba1ed7d8ccdd17c0e98d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
