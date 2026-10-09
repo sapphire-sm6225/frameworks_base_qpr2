@@ -16,6 +16,23 @@
       "message": "Thank you for the fix!",
       "revId": "f1b27f281556fe90815e1398ca016dc782a3d13b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "003e80b1_0d0bf3a8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4270481
+      },
+      "writtenOn": "2026-10-09T22:35:20Z",
+      "side": 1,
+      "message": "No need for this fix, the service is completely cleaned up. more details here http://b/571806585#comment8",
+      "revId": "f1b27f281556fe90815e1398ca016dc782a3d13b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
