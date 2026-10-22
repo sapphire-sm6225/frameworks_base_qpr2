@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e69e993_d47d51ba",
+        "filename": "services/core/java/com/android/server/power/stats/BatteryExternalStatsWorker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 489,
+      "author": {
+        "id": 5165760
+      },
+      "writtenOn": "2026-10-22T08:45:13Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "fbcfe111_6c5b6cec",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "889755b7_1c4de3d1",
@@ -35,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a2254d7_b98a8816",
+        "filename": "services/core/java/com/android/server/power/stats/BatteryExternalStatsWorker.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 5165760
+      },
+      "writtenOn": "2026-10-22T08:45:13Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "889755b7_1c4de3d1",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "14156c8f_313f7ac0",
@@ -48,6 +84,24 @@
       "writtenOn": "2026-09-28T23:59:21Z",
       "side": 1,
       "message": "**[Internal Review - Alin Tcaciu] Incorrect `@GuardedBy(\"this\")` annotation on `updateWifiState()`**\n\n`updateWifiState()` is annotated with `@GuardedBy(\"this\")`, even though it is designed to be called without holding the `BatteryStatsImpl` lock (it acquires `mWifiNetworkLock` for network stats I/O before `updateWifiBatteryStats()` acquires `synchronized (this)`). Both production callers (`BatteryExternalStatsWorker` and `BatteryStatsService.noteWifiControllerActivityInternal()`) invoke it unlocked.\n\nConsider removing `@GuardedBy(\"this\")` here (matching `noteModemControllerActivity()`) so callers and tests do not need to suppress `GuardedBy` warnings for `updateWifiState()`.",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f2371ce_69798bbb",
+        "filename": "services/core/java/com/android/server/power/stats/BatteryStatsImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 12470,
+      "author": {
+        "id": 5165760
+      },
+      "writtenOn": "2026-10-22T08:45:13Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "14156c8f_313f7ac0",
       "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -86,6 +140,42 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3d923f7_578af162",
+        "filename": "services/core/java/com/android/server/power/stats/BatteryStatsImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 12474,
+      "author": {
+        "id": 5165760
+      },
+      "writtenOn": "2026-10-22T08:45:13Z",
+      "side": 1,
+      "message": "1. Runtime toggling: not applicable, the collector cannot be toggled at runtime.  `mPowerStatsCollectorEnabled[WIFI]` is only written once in    `systemServicesReady()`, and `mWifiPowerStatsCollector.setEnabled()` is only called from `onSystemReady()`. A flag rollback takes effect after reboot, when `mLastWifiNetworkStats` starts from null again.\n\n2. Rail charge: not skipped. The collector path goes through `onWifiPowerStatsRetrieved()` -\u003e `updateWifiBatteryStats()`, which records `getMonitoredRailChargeConsumedMaMs()` in the same `\"info !\u003d null\"` branch as the legacy path, and the worker still calls `updateRailStatsLocked()` for `UPDATE_WIFI`. The early return only skips the duplicate `updateWifiBatteryStats()` call.",
+      "parentUuid": "9da6c2bf_dfbd69d3",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f28ca564_68a99162",
+        "filename": "services/core/java/com/android/server/power/stats/BatteryStatsImpl.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 12474,
+      "author": {
+        "id": 5165760
+      },
+      "writtenOn": "2026-10-22T08:45:13Z",
+      "side": 1,
+      "message": "1. Boot window: confirmed and fixed. `updateWifiState()` now checks `mPowerStatsCollectorEnabled[WIFI]` instead of `mWifiPowerStatsCollector.isEnabled()`. The flag is set in `systemServicesReady()`, so the legacy path is skipped before `onSystemReady()`, and boot traffic is only recorded once by the collector\u0027s first sample. Added a test for this window.\n\n2. Modem parity: not changed in this CL. Both internal modem paths are already guarded: the `UPDATE_RADIO` branch in the worker and `noteMobileRadioPowerStateLocked()` only schedule the collector when it is enabled (since ab14d22510ef). Tested mobile traffic on device, no double counting.",
+      "parentUuid": "d7afa482_b89e4bcf",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "de89f4e5_66bbbfc1",
@@ -99,6 +189,24 @@
       "writtenOn": "2026-09-28T23:59:21Z",
       "side": 1,
       "message": "**[Internal Review - Alin Tcaciu] Document the two consecutive `waitForBackgroundThread()` calls**\n\nTwo consecutive `waitForBackgroundThread()` calls can look like an accidental duplicate at first glance, even though both are needed here (the first drains the worker `sync()` task on the handler thread, and the second drains the `collectAndDeliverStats` task posted when `sync()` calls `collector.schedule()`).\n\nConsider adding a brief inline comment explaining the two handler hops so the second wait is not inadvertently removed in future cleanups.",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f4381d2_539a31e3",
+        "filename": "services/tests/powerstatstests/src/com/android/server/power/stats/WifiPowerStatsCollectorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 5165760
+      },
+      "writtenOn": "2026-10-22T08:45:13Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "de89f4e5_66bbbfc1",
       "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -120,6 +228,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed70599d_31a04742",
+        "filename": "services/tests/powerstatstests/src/com/android/server/power/stats/WifiPowerStatsCollectorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 5165760
+      },
+      "writtenOn": "2026-10-22T08:45:13Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "4f7b6cee_a8c6a869",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4fa218cf_99fd9662",
@@ -133,6 +259,24 @@
       "writtenOn": "2026-09-28T23:59:21Z",
       "side": 1,
       "message": "**[Internal Review - Alin Tcaciu] Assert controller activity durations and `APP_UID2` packet counts**\n\nSince line 415 passes non-zero controller durations (`new WifiActivityEnergyInfo(1100, 0, 1000, 6000, 200, 300)`) to `updateWifiState()`, consider also asserting `getScanTimeMillis()`, `getRxTimeMillis()`, `getTxTimeMillis()`, `getIdleTimeMillis()`, and `getSleepTimeMillis()` on `stats` (as in `getWifiBatteryStats()` at lines 355-359), as well as RX/TX packet counts on `uid2`, to verify that controller activity durations are not double-counted either.",
+      "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "73ebcb61_1107b7f6",
+        "filename": "services/tests/powerstatstests/src/com/android/server/power/stats/WifiPowerStatsCollectorTest.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 5165760
+      },
+      "writtenOn": "2026-10-22T08:45:13Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "4fa218cf_99fd9662",
       "revId": "411b21aa52462d5e32905e679b3a3ec3c8211501",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
