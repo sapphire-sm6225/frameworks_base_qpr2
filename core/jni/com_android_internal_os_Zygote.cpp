@@ -2159,6 +2159,11 @@ static void SpecializeCommon(JNIEnv* env, uid_t uid, gid_t gid, jintArray gids, 
         }
     }
 
+    if (gOpenFdTable == nullptr) {
+        fail_fn("NULL gOpenFdTable in SpecializeCommon");
+    }
+    gOpenFdTable->ReopenFiles(fail_fn);
+
     if (is_child_zygote) {
         initUnsolSocketToSystemServer();
     }
@@ -2487,9 +2492,11 @@ pid_t zygote::ForkCommon(JNIEnv* env, bool is_system_server,
     // Invalidate the entries in the USAP table.
     ClearUsapTable();
 
-    // Re-open all remaining open file descriptors so that they aren't shared
-    // with the zygote across a fork.
-    gOpenFdTable->ReopenOrDetach(fail_fn);
+    // Detach any remaining open socket descriptors so that they aren't shared
+    // with the zygote across a fork. Regular files and character devices are
+    // reopened in SpecializeCommon after transitioning to the child's SELinux
+    // context.
+    gOpenFdTable->DetachSockets(fail_fn);
 
     // Turn fdsan back on.
     android_fdsan_set_error_level(fdsan_error_level);

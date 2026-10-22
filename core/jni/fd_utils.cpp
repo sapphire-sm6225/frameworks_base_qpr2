@@ -33,6 +33,9 @@
 #include <android-base/strings.h>
 
 // Static allowlist of open paths that the zygote is allowed to keep open.
+// Note: Non-socket paths in this list are reopened in SpecializeCommon after
+// UID/GID and SELinux context transitions, so they must be accessible to all
+// target child domains.
 static const char* kPathAllowlist[] = {
         "/dev/null",
         "/dev/socket/zygote",
@@ -184,7 +187,8 @@ class FileDescriptorInfo {
   // the same description.
   bool RefersToSameFile() const;
 
-  void ReopenOrDetach(fail_fn_t fail_fn) const;
+  void DetachSocket(fail_fn_t fail_fn) const;
+  void ReopenFile(fail_fn_t fail_fn) const;
 
   const int fd;
   const struct stat stat;
@@ -212,7 +216,6 @@ class FileDescriptorInfo {
   //   address).
   static bool GetSocketName(const int fd, std::string* result);
 
-  void DetachSocket(fail_fn_t fail_fn) const;
 
   DISALLOW_COPY_AND_ASSIGN(FileDescriptorInfo);
 };
@@ -333,11 +336,7 @@ bool FileDescriptorInfo::RefersToSameFile() const {
   return f_stat.st_ino == stat.st_ino && f_stat.st_dev == stat.st_dev;
 }
 
-void FileDescriptorInfo::ReopenOrDetach(fail_fn_t fail_fn) const {
-  if (is_sock) {
-    return DetachSocket(fail_fn);
-  }
-
+void FileDescriptorInfo::ReopenFile(fail_fn_t fail_fn) const {
   // Children can directly use the in-memory file created by ART through memfd_create.
   if (IsArtMemfd(file_path)) {
     return;
@@ -538,15 +537,20 @@ void FileDescriptorTable::Restat(const std::vector<int>& fds_to_ignore, fail_fn_
   RestatInternal(*open_fds, fail_fn);
 }
 
-// Reopens all file descriptors that are contained in the table.
-void FileDescriptorTable::ReopenOrDetach(fail_fn_t fail_fn) {
-  std::unordered_map<int, std::unique_ptr<FileDescriptorInfo>>::const_iterator it;
-  for (it = open_fd_map_.begin(); it != open_fd_map_.end(); ++it) {
+void FileDescriptorTable::DetachSockets(fail_fn_t fail_fn) {
+  for (auto it = open_fd_map_.begin(); it != open_fd_map_.end(); ++it) {
     const FileDescriptorInfo* info = it->second.get();
-    if (info == nullptr) {
-      return;
-    } else {
-      info->ReopenOrDetach(fail_fn);
+    if (info != nullptr && info->is_sock) {
+      info->DetachSocket(fail_fn);
+    }
+  }
+}
+
+void FileDescriptorTable::ReopenFiles(fail_fn_t fail_fn) {
+  for (auto it = open_fd_map_.begin(); it != open_fd_map_.end(); ++it) {
+    const FileDescriptorInfo* info = it->second.get();
+    if (info != nullptr && !info->is_sock) {
+      info->ReopenFile(fail_fn);
     }
   }
 }

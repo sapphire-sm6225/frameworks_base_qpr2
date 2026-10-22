@@ -93,10 +93,13 @@ class FileDescriptorTable {
   // implementation.
   void Restat(const std::vector<int>& fds_to_ignore, fail_fn_t fail_fn);
 
-  // Reopens all file descriptors that are contained in the table. Returns true
-  // if all descriptors were successfully re-opened or detached, and false if an
-  // error occurred.
-  void ReopenOrDetach(fail_fn_t fail_fn);
+  // Detaches all socket descriptors in the table by pointing them to /dev/null.
+  // Invokes |fail_fn| if an error occurs.
+  void DetachSockets(fail_fn_t fail_fn);
+
+  // Reopens all non-socket file descriptors in the table with the same flags
+  // and offset. Invokes |fail_fn| if an error occurs.
+  void ReopenFiles(fail_fn_t fail_fn);
 
  private:
   explicit FileDescriptorTable(std::unordered_map<int, std::unique_ptr<FileDescriptorInfo>> map);
