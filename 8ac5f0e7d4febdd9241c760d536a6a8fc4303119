@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6eff2658_fd6c1590",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1969763
+      },
+      "writtenOn": "2026-10-26T08:10:09Z",
+      "side": 1,
+      "message": "dear google reviewers, this is now conflicting with internal main. i have rebased internally.  original author has address the previous comments.  please kindly continue review internal resolved conflict result:  https://googleplex-android-review.git.corp.google.com/c/platform/frameworks/base/+/42261207",
+      "revId": "8ac5f0e7d4febdd9241c760d536a6a8fc4303119",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
