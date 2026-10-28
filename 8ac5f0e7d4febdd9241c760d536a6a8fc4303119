@@ -16,6 +16,23 @@
       "message": "dear google reviewers, this is now conflicting with internal main. i have rebased internally.  original author has address the previous comments.  please kindly continue review internal resolved conflict result:  https://googleplex-android-review.git.corp.google.com/c/platform/frameworks/base/+/42261207",
       "revId": "8ac5f0e7d4febdd9241c760d536a6a8fc4303119",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad01b0ca_0b5fdce6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1969763
+      },
+      "writtenOn": "2026-10-28T00:10:40Z",
+      "side": 1,
+      "message": "This patch should be abandoned because the root issue was already fixed by ag/42649998 (attached). That upstream fix correctly skips the legacy Wi-Fi path in BatteryExternalStatsWorker, preventing the expensive IPC at its source. the fix should be included in next major android release.",
+      "revId": "8ac5f0e7d4febdd9241c760d536a6a8fc4303119",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
