@@ -16,6 +16,24 @@
       "message": "instead of checking the sysprop, let\u0027s use the standard platform feature check (PackageManager.FEATURE_TELEPHONY) and cache TelephonyManager once in Notifier\u0027s constructor while checking for null here.\n\ncreate a unit test as well.",
       "revId": "20120eef3a929ba407a1f68c135d2912b429b774",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "609ab683_56670502",
+        "filename": "services/core/java/com/android/server/power/Notifier.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1139,
+      "author": {
+        "id": 4972372
+      },
+      "writtenOn": "2026-10-28T17:03:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c4f64ba8_a12f38ef",
+      "revId": "20120eef3a929ba407a1f68c135d2912b429b774",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
