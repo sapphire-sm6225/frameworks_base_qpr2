@@ -195,6 +195,46 @@ class MediaRepositoryTest : SysuiTestCase() {
         }
 
     @Test
+    fun addCurrentUserMediaEntry_nullArtist_usesEmptySubtitle() =
+        testScope.runTest {
+            val instanceId = InstanceId.fakeInstanceId(123)
+            val mediaData =
+                createMediaData("app", true, LOCAL, false, instanceId).copy(artist = null)
+
+            addCurrentUserMediaEntry(mediaData)
+
+            assertThat(underTest.currentMedia.single().subtitle).isEmpty()
+        }
+
+    @Test
+    fun addCurrentUserMediaEntry_emptyArtist_keepsEmptySubtitle() =
+        testScope.runTest {
+            val instanceId = InstanceId.fakeInstanceId(123)
+            val mediaData =
+                createMediaData("app", true, LOCAL, false, instanceId).copy(artist = "")
+
+            addCurrentUserMediaEntry(mediaData)
+
+            assertThat(underTest.currentMedia.single().subtitle).isEmpty()
+        }
+
+    @Test
+    fun addCurrentUserMediaEntry_artistRemoved_clearsSubtitle() =
+        testScope.runTest {
+            val instanceId = InstanceId.fakeInstanceId(123)
+            val mediaData =
+                createMediaData("app", true, LOCAL, false, instanceId).copy(artist = "Artist")
+
+            addCurrentUserMediaEntry(mediaData)
+
+            assertThat(underTest.currentMedia.single().subtitle).isEqualTo("Artist")
+
+            addCurrentUserMediaEntry(mediaData.copy(artist = null))
+
+            assertThat(underTest.currentMedia.single().subtitle).isEmpty()
+        }
+
+    @Test
     fun addMediaControlPlayingThenRemote() =
         testScope.runTest {
             val playingInstanceId = InstanceId.fakeInstanceId(123)
@@ -696,7 +736,7 @@ class MediaRepositoryTest : SysuiTestCase() {
             appIcon = Icon.Loaded(drawable, null),
             background = null,
             title = song.toString(),
-            subtitle = artist.toString(),
+            subtitle = artist?.toString().orEmpty(),
             colorScheme = mediaModel.colorScheme,
             notificationActions = actions,
             notificationActionsCompressed = mutableListOf(),
