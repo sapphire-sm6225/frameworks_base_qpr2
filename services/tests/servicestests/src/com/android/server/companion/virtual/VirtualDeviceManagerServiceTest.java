@@ -36,6 +36,7 @@ import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.anyLong;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.ArgumentMatchers.isNull;
 import static org.mockito.ArgumentMatchers.nullable;
 import static org.mockito.Mockito.argThat;
 import static org.mockito.Mockito.clearInvocations;
@@ -50,6 +51,8 @@ import static org.mockito.Mockito.verifyNoMoreInteractions;
 import static org.mockito.Mockito.when;
 import static org.testng.Assert.assertThrows;
 
+import android.app.AppOpsManager;
+import android.app.AppOpsManagerInternal;
 import android.app.WindowConfiguration;
 import android.app.admin.DevicePolicyManager;
 import android.companion.AssociationInfo;
@@ -256,6 +259,8 @@ public class VirtualDeviceManagerServiceTest {
     @Mock
     private SensorManagerInternal mSensorManagerInternalMock;
     @Mock
+    private AppOpsManagerInternal mAppOpsManagerInternalMock;
+    @Mock
     private VirtualSensorCallback mSensorCallback;
     @Mock
     private IVirtualDeviceActivityListener mActivityListener;
@@ -348,6 +353,9 @@ public class VirtualDeviceManagerServiceTest {
 
         LocalServices.removeServiceForTest(SensorManagerInternal.class);
         LocalServices.addService(SensorManagerInternal.class, mSensorManagerInternalMock);
+
+        LocalServices.removeServiceForTest(AppOpsManagerInternal.class);
+        LocalServices.addService(AppOpsManagerInternal.class, mAppOpsManagerInternalMock);
 
         final DisplayInfo displayInfo = new DisplayInfo();
         displayInfo.uniqueId = UNIQUE_ID;
@@ -2081,5 +2089,40 @@ public class VirtualDeviceManagerServiceTest {
                 /* notifyOnDeviceNearby= */ false, /* revoked= */ false, /* pending= */ false,
                 /* timeApprovedMs= */0, /* lastTimeConnectedMs= */0,
                 /* systemDataSyncFlags= */ -1, /* deviceIcon= */ null, /* deviceId= */ null);
+    }
+
+    @Test
+    public void setAudioCaptureRestricted_enforcesPermissions() {
+        IVirtualDevice unownedDevice = extractBinderInterface(mUnownedVirtualDevice);
+        assertThrows(SecurityException.class, () -> unownedDevice.setAudioCaptureRestricted(true));
+        assertThrows(SecurityException.class, () -> unownedDevice.isAudioCaptureRestricted());
+    }
+
+    @Test
+    public void setAudioCaptureRestricted_togglesStateAndNotifiesAppOps() {
+        assertThat(mDeviceImpl.isAudioCaptureRestricted()).isFalse();
+        assertThat(mLocalService.isAudioCaptureRestricted(mDeviceImpl.getDeviceId())).isFalse();
+
+        mDeviceImpl.setAudioCaptureRestricted(true);
+        assertThat(mDeviceImpl.isAudioCaptureRestricted()).isTrue();
+        assertThat(mLocalService.isAudioCaptureRestricted(mDeviceImpl.getDeviceId())).isTrue();
+        verify(mAppOpsManagerInternalMock).notifyOpChanged(
+                eq(AppOpsManager.OP_RECORD_AUDIO),
+                eq(AppOpsManagerInternal.UID_ANY),
+                isNull(),
+                eq(mDeviceImpl.getPersistentDeviceId()));
+
+        mDeviceImpl.setAudioCaptureRestricted(false);
+        assertThat(mDeviceImpl.isAudioCaptureRestricted()).isFalse();
+        assertThat(mLocalService.isAudioCaptureRestricted(mDeviceImpl.getDeviceId())).isFalse();
+    }
+
+    @Test
+    public void close_clearsAudioCaptureRestriction() {
+        mDeviceImpl.setAudioCaptureRestricted(true);
+        assertThat(mDeviceImpl.isAudioCaptureRestricted()).isTrue();
+
+        mDeviceImpl.close();
+        assertThat(mLocalService.isAudioCaptureRestricted(mDeviceImpl.getDeviceId())).isFalse();
     }
 }

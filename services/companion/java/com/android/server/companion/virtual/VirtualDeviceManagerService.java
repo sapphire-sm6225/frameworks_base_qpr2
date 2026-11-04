@@ -776,6 +776,15 @@ public class VirtualDeviceManagerService extends SystemService {
         }
 
         @Override
+        public boolean isAudioCaptureRestricted(int deviceId) {
+            VirtualDeviceImpl virtualDevice;
+            synchronized (mVirtualDeviceManagerLock) {
+                virtualDevice = mVirtualDevices.get(deviceId);
+            }
+            return virtualDevice != null && virtualDevice.isAudioCaptureRestrictedInternal();
+        }
+
+        @Override
         public @Nullable VirtualSensor getVirtualSensor(int deviceId, int handle) {
             VirtualDeviceImpl virtualDevice;
             synchronized (mVirtualDeviceManagerLock) {

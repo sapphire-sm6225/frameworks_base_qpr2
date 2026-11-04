@@ -5037,6 +5037,15 @@ public class AppOpsService extends IAppOpsService.Stub {
             boolean isCheckOp) {
         // Restrictions only apply to the default device.
         if (virtualDeviceId != Context.DEVICE_ID_DEFAULT) {
+            if (code == AppOpsManager.OP_RECORD_AUDIO) {
+                VirtualDeviceManagerInternal vdm = mVirtualDeviceManagerInternal;
+                if (vdm == null) {
+                    vdm = LocalServices.getService(VirtualDeviceManagerInternal.class);
+                }
+                if (vdm != null && vdm.isAudioCaptureRestricted(virtualDeviceId)) {
+                    return true;
+                }
+            }
             return false;
         }
         int restrictionSetCount = mOpGlobalRestrictions.size();
@@ -6710,6 +6719,20 @@ public class AppOpsService extends IAppOpsService.Stub {
         notifyOpChanged(modeChangedListenerSet,  code, uid, null, PERSISTENT_DEVICE_ID_DEFAULT);
     }
 
+    private void notifyOpChangedOnDevice(int code, int uid, @Nullable String packageName,
+            @Nullable String persistentDeviceId) {
+        ArraySet<OnOpModeChangedListener> modeChangedListenerSet;
+        synchronized (this) {
+            modeChangedListenerSet = mOpModeWatchers.get(code);
+            if (modeChangedListenerSet == null) {
+                return;
+            }
+            modeChangedListenerSet = new ArraySet<>(modeChangedListenerSet);
+        }
+        notifyOpChanged(modeChangedListenerSet, code, uid, packageName,
+                persistentDeviceId != null ? persistentDeviceId : PERSISTENT_DEVICE_ID_DEFAULT);
+    }
+
     @Override
     public void removeUser(int userHandle) throws RemoteException {
         checkSystemUid("removeUser");
@@ -7349,6 +7372,14 @@ public class AppOpsService extends IAppOpsService.Stub {
                     restrictionState.destroy();
                 }
             }
+        }
+
+        @Override
+        public void notifyOpChanged(int code, int uid, @Nullable String packageName,
+                @Nullable String persistentDeviceId) {
+            mHandler.sendMessage(PooledLambda.obtainMessage(
+                    AppOpsService::notifyOpChangedOnDevice, AppOpsService.this,
+                    code, uid, packageName, persistentDeviceId));
         }
 
         @Override

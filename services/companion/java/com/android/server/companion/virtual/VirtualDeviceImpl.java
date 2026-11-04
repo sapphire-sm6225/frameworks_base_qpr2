@@ -40,6 +40,8 @@ import android.annotation.StringRes;
 import android.annotation.UserIdInt;
 import android.app.Activity;
 import android.app.ActivityOptions;
+import android.app.AppOpsManager;
+import android.app.AppOpsManagerInternal;
 import android.app.PendingIntent;
 import android.app.admin.DevicePolicyManager;
 import android.app.compat.CompatChanges;
@@ -194,6 +196,8 @@ final class VirtualDeviceImpl extends IVirtualDevice.Stub
     @Nullable // Null if virtual camera flag is off.
     private final VirtualCameraController mVirtualCameraController;
     private VirtualAudioController mVirtualAudioController;
+    @GuardedBy("mVirtualDeviceLock")
+    private boolean mIsAudioCaptureRestricted;
     private final IBinder mAppToken;
     private final VirtualDeviceParams mParams;
     @GuardedBy("mVirtualDeviceLock")
@@ -791,8 +795,15 @@ final class VirtualDeviceImpl extends IVirtualDevice.Stub
 
         final long ident = Binder.clearCallingIdentity();
         try {
+            boolean wasAudioCaptureRestricted = false;
+            String persistentDeviceId = null;
             VirtualDisplayWrapper[] virtualDisplaysToBeReleased;
             synchronized (mVirtualDeviceLock) {
+                if (mIsAudioCaptureRestricted) {
+                    wasAudioCaptureRestricted = true;
+                    mIsAudioCaptureRestricted = false;
+                    persistentDeviceId = mPersistentDeviceId;
+                }
                 if (mVirtualAudioController != null) {
                     mVirtualAudioController.stopListening();
                     mVirtualAudioController = null;
@@ -803,6 +814,17 @@ final class VirtualDeviceImpl extends IVirtualDevice.Stub
                     virtualDisplaysToBeReleased[i] = mVirtualDisplays.valueAt(i);
                 }
                 mVirtualDisplays.clear();
+            }
+            if (wasAudioCaptureRestricted) {
+                final AppOpsManagerInternal appOps =
+                        LocalServices.getService(AppOpsManagerInternal.class);
+                if (appOps != null) {
+                    appOps.notifyOpChanged(
+                            AppOpsManager.OP_RECORD_AUDIO,
+                            AppOpsManagerInternal.UID_ANY,
+                            /* packageName= */ null,
+                            persistentDeviceId);
+                }
             }
             // Destroy the display outside locked section.
             for (VirtualDisplayWrapper virtualDisplayWrapper : virtualDisplaysToBeReleased) {
@@ -879,6 +901,43 @@ final class VirtualDeviceImpl extends IVirtualDevice.Stub
                 mVirtualAudioController.stopListening();
                 mVirtualAudioController = null;
             }
+        }
+    }
+
+    @Override // Binder call
+    public void setAudioCaptureRestricted(boolean restricted) {
+        checkCallerIsDeviceOwner();
+        final String persistentDeviceId;
+        synchronized (mVirtualDeviceLock) {
+            if (mIsAudioCaptureRestricted == restricted) {
+                return;
+            }
+            mIsAudioCaptureRestricted = restricted;
+            persistentDeviceId = mPersistentDeviceId;
+        }
+
+        final AppOpsManagerInternal appOps = LocalServices.getService(AppOpsManagerInternal.class);
+        if (appOps != null) {
+            appOps.notifyOpChanged(
+                    AppOpsManager.OP_RECORD_AUDIO,
+                    AppOpsManagerInternal.UID_ANY,
+                    /* packageName= */ null,
+                    persistentDeviceId);
+        }
+    }
+
+    @Override // Binder call
+    public boolean isAudioCaptureRestricted() {
+        checkCallerIsDeviceOwner();
+        synchronized (mVirtualDeviceLock) {
+            return mIsAudioCaptureRestricted;
+        }
+    }
+
+    /** Package-private getter without permission check for internal system server use. */
+    boolean isAudioCaptureRestrictedInternal() {
+        synchronized (mVirtualDeviceLock) {
+            return mIsAudioCaptureRestricted;
         }
     }
 

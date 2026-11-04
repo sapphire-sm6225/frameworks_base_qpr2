@@ -190,6 +190,11 @@ public abstract class VirtualDeviceManagerInternal {
     public abstract @NonNull Set<String> getAllPersistentDeviceIds();
 
     /**
+     * Checks whether audio capture is restricted for the given device ID.
+     */
+    public abstract boolean isAudioCaptureRestricted(int deviceId);
+
+    /**
      * Creates a virtual device where applications can launch and receive input events injected by
      * the creator.
      *

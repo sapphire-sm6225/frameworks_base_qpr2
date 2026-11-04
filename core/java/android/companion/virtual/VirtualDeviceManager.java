@@ -1087,6 +1087,35 @@ public final class VirtualDeviceManager {
         }
 
         /**
+         * Sets whether audio capture is restricted for this virtual device.
+         *
+         * <p>When restricted, audio recording on this virtual device will be silenced and
+         * {@link android.media.AudioRecordingConfiguration#isClientSilenced()} will report
+         * {@code true} for applications recording audio from this virtual device.</p>
+         *
+         * @param restricted Whether audio capture should be restricted.
+         * @hide
+         */
+        @SystemApi
+        @RequiresPermission(android.Manifest.permission.CREATE_VIRTUAL_DEVICE)
+        @FlaggedApi(Flags.FLAG_DYNAMIC_POLICY)
+        public void setAudioCaptureRestricted(boolean restricted) {
+            mVirtualDeviceInternal.setAudioCaptureRestricted(restricted);
+        }
+
+        /**
+         * Returns whether audio capture is restricted for this virtual device.
+         *
+         * @hide
+         */
+        @SystemApi
+        @RequiresPermission(android.Manifest.permission.CREATE_VIRTUAL_DEVICE)
+        @FlaggedApi(Flags.FLAG_DYNAMIC_POLICY)
+        public boolean isAudioCaptureRestricted() {
+            return mVirtualDeviceInternal.isAudioCaptureRestricted();
+        }
+
+        /**
          * Creates a new virtual camera with the given {@link VirtualCameraConfig}. A virtual device
          * can create a virtual camera only if it has
          * {@link VirtualDeviceParams#DEVICE_POLICY_CUSTOM} as its

@@ -306,4 +306,14 @@ interface IVirtualDevice {
      */
     void setListeners(in IVirtualDeviceActivityListener activityListener,
             in IVirtualDeviceSoundEffectListener soundEffectListener);
+
+    /**
+     * Sets whether audio capture is restricted on this virtual device.
+     */
+    void setAudioCaptureRestricted(boolean restricted);
+
+    /**
+     * Returns whether audio capture is restricted on this virtual device.
+     */
+    boolean isAudioCaptureRestricted();
 }

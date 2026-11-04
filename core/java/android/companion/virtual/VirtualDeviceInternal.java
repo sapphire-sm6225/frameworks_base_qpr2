@@ -331,6 +331,22 @@ public class VirtualDeviceInternal {
         }
     }
 
+    void setAudioCaptureRestricted(boolean restricted) {
+        try {
+            mVirtualDevice.setAudioCaptureRestricted(restricted);
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
+    boolean isAudioCaptureRestricted() {
+        try {
+            return mVirtualDevice.isAudioCaptureRestricted();
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
     void setDevicePolicy(@VirtualDeviceParams.DynamicPolicyType int policyType,
             @VirtualDeviceParams.DevicePolicy int devicePolicy) {
         switch (policyType) {

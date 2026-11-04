@@ -233,4 +233,10 @@ public abstract class AppOpsManagerInternal {
      */
     public abstract int getOpRestrictionCount(int code, UserHandle user, String pkg,
             String attributionTag);
+
+    /**
+     * Notify watchers that an app op has changed on a specific device.
+     */
+    public abstract void notifyOpChanged(int code, int uid, @Nullable String packageName,
+            @Nullable String persistentDeviceId);
 }
