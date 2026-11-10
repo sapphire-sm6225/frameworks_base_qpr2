@@ -46,7 +46,9 @@ public class LocaleStore {
     private static final HashMap<String, LocaleInfo> sLocaleCache = new HashMap<>();
     private static final String TAG = LocaleStore.class.getSimpleName();
     private static boolean sFullyInitialized = false;
-    private static Set<String> sSimCountries;
+    // Non-null so that updateSimCountries() / isSimOrNwCountryAvailable() are safe before
+    // fillCache(), e.g. when SetupWizard receives onSubscriptionsChanged early in boot.
+    private static Set<String> sSimCountries = new HashSet<>();
 
     public static class LocaleInfo implements Serializable {
         public static final int SUGGESTION_TYPE_NONE = 0;
