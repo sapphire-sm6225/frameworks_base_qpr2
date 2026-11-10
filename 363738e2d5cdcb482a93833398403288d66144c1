@@ -33,6 +33,24 @@
       "message": "While this check looks fine, wondering in what case the `mSurfaceControl` was released too early and caused the exception?",
       "revId": "363738e2d5cdcb482a93833398403288d66144c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07b7dbee_b24f93a4",
+        "filename": "services/core/java/com/android/server/wm/Task.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2543,
+      "author": {
+        "id": 4591625
+      },
+      "writtenOn": "2026-11-10T16:04:23Z",
+      "side": 1,
+      "message": "During restartNavBars(), removing/recreating the navigation bar windows can trigger task/window surface cleanup. One thread may therefore call release() on the SurfaceControl as part of that cleanup, while the android.ui thread is still processing the configuration/display change and reaches Task.updateSurfaceSize().",
+      "parentUuid": "c100891d_83ed1253",
+      "revId": "363738e2d5cdcb482a93833398403288d66144c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
