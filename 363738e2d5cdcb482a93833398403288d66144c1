@@ -16,6 +16,23 @@
       "message": "Change makes sense to me. Your thoughts, Louis?",
       "revId": "363738e2d5cdcb482a93833398403288d66144c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c100891d_83ed1253",
+        "filename": "services/core/java/com/android/server/wm/Task.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2543,
+      "author": {
+        "id": 1381446
+      },
+      "writtenOn": "2026-11-10T07:44:59Z",
+      "side": 1,
+      "message": "While this check looks fine, wondering in what case the `mSurfaceControl` was released too early and caused the exception?",
+      "revId": "363738e2d5cdcb482a93833398403288d66144c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
