@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d50c3a7c_b79ff83e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1981633
+      },
+      "writtenOn": "2026-11-17T17:49:54Z",
+      "side": 1,
+      "message": "Febin, PTAL and cherry-pick into the internal branch if appropriate",
+      "revId": "65175c5f0a848c5e9ccc1e20c0bd60211fa14225",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
