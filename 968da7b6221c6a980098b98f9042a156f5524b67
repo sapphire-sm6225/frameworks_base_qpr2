@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "310948c5_7c25e42b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3790301
+      },
+      "writtenOn": "2026-11-23T08:50:03Z",
+      "side": 1,
+      "message": "The toggle for Colour inversion and Colour correction works as expected.",
+      "revId": "968da7b6221c6a980098b98f9042a156f5524b67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
