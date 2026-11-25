@@ -66,6 +66,7 @@ import android.graphics.Rect;
 import android.graphics.Region;
 import android.os.Bundle;
 import android.os.Handler;
+import android.os.Looper;
 import android.os.Trace;
 import android.os.UserManager;
 import android.provider.Settings;
@@ -2877,6 +2878,10 @@ public final class NotificationPanelViewController implements ShadeSurface, Dump
     }
 
     private void falsingAdditionalTapRequired() {
+        if (!Looper.getMainLooper().isCurrentThread()) {
+            mView.post(this::falsingAdditionalTapRequired);
+            return;
+        }
         if (mStatusBarStateController.getState() == StatusBarState.SHADE_LOCKED) {
             mTapAgainViewController.show();
         } else {
