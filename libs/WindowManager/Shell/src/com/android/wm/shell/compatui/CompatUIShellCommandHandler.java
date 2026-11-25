@@ -50,6 +50,10 @@ public final class CompatUIShellCommandHandler implements
 
     @Override
     public boolean onShellCommand(String[] args, PrintWriter pw) {
+        if (args.length == 0) {
+            printShellCommandHelp(pw, "");
+            return false;
+        }
         if (args.length != 2) {
             pw.println("Invalid command: " + args[0]);
             return false;

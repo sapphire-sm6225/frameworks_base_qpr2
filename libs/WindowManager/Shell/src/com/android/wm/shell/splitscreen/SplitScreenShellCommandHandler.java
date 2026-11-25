@@ -37,6 +37,10 @@ public class SplitScreenShellCommandHandler implements
 
     @Override
     public boolean onShellCommand(String[] args, PrintWriter pw) {
+        if (args.length == 0) {
+            printShellCommandHelp(pw, "");
+            return false;
+        }
         switch (args[0]) {
             case "moveToSideStage":
                 return runMoveToSideStage(args, pw);

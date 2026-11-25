@@ -48,6 +48,10 @@ public class ProtoLogController implements ShellCommandHandler.ShellCommandActio
 
     @Override
     public boolean onShellCommand(String[] args, PrintWriter pw) {
+        if (args.length == 0) {
+            printShellCommandHelp(pw, "");
+            return false;
+        }
         final ILogger logger = pw::println;
         switch (args[0]) {
             case "status": {
