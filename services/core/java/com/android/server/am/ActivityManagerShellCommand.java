@@ -505,6 +505,9 @@ final class ActivityManagerShellCommand extends ShellCommand {
                     return -1;
                 }
             }
+            if (userId == UserHandle.USER_CURRENT) {
+                userId = mInternal.getCurrentUserId();
+            }
             final String pkgName = getNextArgRequired();
             final int notificationId = Integer.parseInt(getNextArgRequired());
             if (notificationId == 0) {
